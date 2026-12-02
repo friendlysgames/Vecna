@@ -49,6 +49,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/1._Introduction.md` | Chapters 0.1 to 0.3: Session 0, character flaws, bonds and secrets, the multiverse primer, factions, history timeline, Vecna's roleplaying notes, adventure summary, Vecna's Link, the Power of Secrets. |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
+| `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
 | `.claude/skills/` | 16 skills, imported from Waterdeep. See below. |
 | `.claude/agents/` | 7 agents, imported from Waterdeep. See below. |
@@ -66,9 +67,13 @@ Resolve these before treating the files as final. Do not silently pick a side.
 - **NPC profiles are incomplete.** None exist for Chapter 9. The Chapter 5 section says the Strahd profiles are "in the previous document", which is not in the repo.
 - **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) is a draft and has not been checked against the other files.
   - Its Planescape factions (Harmonium, Mercykillers, Dustmen, Fraternity of Order, Society of Sensation, Athar, Xaositects, Believers of the Source) do not appear in `1._Introduction.md` or the outline.
-  - It cites "Magic in the Sanctum" in Chapter 2, which exists only in the original adventure (`sources/adventure-veor.json`, line 3993). The remix has no such page yet.
+  - Its "Running Sigil" callout cites "Magic in the Sanctum" in Chapter 2. The Chapter 2 draft (`drafts/chapter-2-the-wizards-three.md`, line 141) has those rules under the heading "Magic in Sigil". Pick one name and fix the citation.
   - Shemeshka's reward is information about "one of Vecna's generals". That overlaps what Vecna's Link already does, so decide what it should give instead.
   - Its wards are not tied to the Chapter 11 "Sigil Penumbra" (distorted districts built from Vecna's stolen secrets). Decide whether the Penumbra reuses them.
+- **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
+  - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
+  - `sigil-side-quests.md` repeats the gazetteer's other six hooks and has the same Shemeshka reward (a tip about "one of his generals"). It also assumes the Cobalt Soul and Alustriel as faction hand-offs.
+  - The Chapter 2 and Chapter 3 drafts already use the General Hunt premise, so the "rod" in the source guide does not apply to them. Chapter 2 introduces a *Chime of Exile* as Kas's banishment device.
 - **Viewer scope (decided).** The viewer shows only finished campaign content, currently just `1._Introduction.md`. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---
