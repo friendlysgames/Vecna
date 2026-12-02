@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaign Compendium</title>
+<style>
+:root {
+  --sidebar-bg: #1a1a2e;
+  --sidebar-text: #c8c8d0;
+  --sidebar-hover: #2a2a4e;
+  --sidebar-selected: #3a3a5e;
+  --sidebar-border: #333355;
+  --page-sidebar-bg: #1e1e32;
+  --content-bg: #faf6ef;
+  --content-text: #1a1a1a;
+  --content-heading: #4a2800;
+  --content-border: #d4c8a8;
+  --content-link: #7b341e;
+  --gm-zone-bg: #fff8e1;
+  --gm-zone-border: #f0c040;
+  --narrative-bg: #f5f0e0;
+  --narrative-border: #c4a870;
+  --advice-bg: #f0f4f8;
+  --toolbar-bg: #eee8d8;
+  --toolbar-border: #d4c8a8;
+  --blockquote-bg: #f5f0e0;
+  --blockquote-border: #c4a870;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --sidebar-bg: #0d0d1a;
+    --sidebar-text: #b0b0b8;
+    --sidebar-hover: #1a1a30;
+    --sidebar-selected: #252545;
+    --page-sidebar-bg: #17172c;
+    --content-bg: #1e1e2a;
+    --content-text: #d4d0c8;
+    --content-heading: #e8c878;
+    --content-link: #d4956a;
+    --gm-zone-bg: #2a2510;
+    --gm-zone-border: #806020;
+    --narrative-bg: #252218;
+    --narrative-border: #6a5530;
+    --advice-bg: #1a1e24;
+    --toolbar-bg: #16161e;
+    --toolbar-border: #333;
+    --blockquote-bg: #252218;
+    --blockquote-border: #6a5530;
+  }
+}
+
+:root[data-theme="dark"] {
+  --sidebar-bg: #0d0d1a;
+  --sidebar-text: #b0b0b8;
+  --sidebar-hover: #1a1a30;
+  --sidebar-selected: #252545;
+  --page-sidebar-bg: #17172c;
+  --content-bg: #1e1e2a;
+  --content-text: #d4d0c8;
+  --content-heading: #e8c878;
+  --content-link: #d4956a;
+  --gm-zone-bg: #2a2510;
+  --gm-zone-border: #806020;
+  --narrative-bg: #252218;
+  --narrative-border: #6a5530;
+  --advice-bg: #1a1e24;
+  --toolbar-bg: #16161e;
+  --toolbar-border: #333;
+  --blockquote-bg: #252218;
+  --blockquote-border: #6a5530;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  background: var(--content-bg);
+  color: var(--content-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+#app {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  height: 100vh;
+  height: 100dvh;
+  transition: grid-template-columns 0.2s ease;
+}
+
+body.journal-sidebar-collapsed #app {
+  grid-template-columns: 1fr 34px;
+}
+
+body.journal-open #app {
+  grid-template-columns: 220px 1fr 280px;
+}
+
+body.journal-open.page-sidebar-collapsed #app {
+  grid-template-columns: 34px 1fr 280px;
+}
+
+body.journal-open.journal-sidebar-collapsed #app {
+  grid-template-columns: 220px 1fr 34px;
+}
+
+body.journal-open.page-sidebar-collapsed.journal-sidebar-collapsed #app {
+  grid-template-columns: 34px 1fr 34px;
+}
+
+#page-sidebar {
+  background: var(--page-sidebar-bg);
+  color: var(--sidebar-text);
+  overflow-y: auto;
+  padding: 0 12px 16px;
+  display: none;
+  flex-direction: column;
+  border-right: 1px solid var(--sidebar-border);
+  font-size: 13px;
+  position: relative;
+}
+
+body.journal-open #page-sidebar {
+  display: flex;
+}
+
+body.page-sidebar-collapsed #page-sidebar .page-sidebar-header,
+body.page-sidebar-collapsed #page-sidebar #page-list {
+  display: none;
+}
+
+.page-sidebar-header {
+  position: sticky;
+  top: 0;
+  background: var(--page-sidebar-bg);
+  padding-top: 16px;
+  padding-bottom: 10px;
+  padding-right: 26px;
+  z-index: 2;
+}
+
+.page-sidebar-header h3 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f0f0f5;
+  letter-spacing: 0.02em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#page-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+}
+
+#page-list li {
+  margin: 0;
+}
+
+#page-list .empty-state {
+  color: var(--sidebar-text);
+  opacity: 0.7;
+  font-size: 12px;
+  padding: 8px 4px;
+}
+
+.page-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.page-item:hover {
+  background: var(--sidebar-hover);
+}
+
+.page-item:focus-visible {
+  outline: 2px solid var(--sidebar-selected);
+  outline-offset: -2px;
+}
+
+.page-item.selected {
+  background: var(--sidebar-selected);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.page-item .icon {
+  flex: none;
+  font-size: 13px;
+}
+
+.page-item .label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-toggle-btn {
+  position: absolute;
+  top: 12px;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--sidebar-border);
+  background: var(--sidebar-hover);
+  color: var(--sidebar-text);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 4px;
+  z-index: 3;
+}
+
+.sidebar-toggle-btn:hover {
+  background: var(--sidebar-selected);
+  color: #fff;
+}
+
+.sidebar-toggle-btn.right-edge {
+  right: 6px;
+}
+
+.sidebar-toggle-btn.left-edge {
+  left: 6px;
+}
+
+#journal-sidebar {
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  overflow-y: auto;
+  padding: 0 16px 16px;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--sidebar-border);
+  font-size: 13px;
+  position: relative;
+}
+
+body.journal-sidebar-collapsed #journal-sidebar .sidebar-header,
+body.journal-sidebar-collapsed #journal-sidebar #tree,
+body.journal-sidebar-collapsed #journal-sidebar .sidebar-footer {
+  display: none;
+}
+
+.sidebar-header {
+  position: sticky;
+  top: 0;
+  background: var(--sidebar-bg);
+  padding-top: 16px;
+  padding-bottom: 10px;
+  padding-left: 24px;
+  z-index: 2;
+}
+
+.sidebar-header h2 {
+  margin: 0 0 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #f0f0f5;
+  letter-spacing: 0.02em;
+}
+
+#search {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--sidebar-border);
+  background: #fff;
+  color: #1a1a1a;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+#search:focus {
+  outline: 2px solid var(--sidebar-selected);
+  outline-offset: 1px;
+}
+
+.sidebar-controls {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.sidebar-controls button {
+  flex: 1;
+  background: var(--sidebar-hover);
+  color: var(--sidebar-text);
+  border: 1px solid var(--sidebar-border);
+  border-radius: 4px;
+  padding: 4px 0;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.sidebar-controls button:hover {
+  background: var(--sidebar-selected);
+  color: #fff;
+}
+
+#tree {
+  flex: 1;
+}
+
+#tree .empty-state {
+  color: var(--sidebar-text);
+  opacity: 0.7;
+  font-size: 12px;
+  padding: 8px 4px;
+}
+
+.tree-root, .tree-children {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+.tree-children {
+  padding-left: 16px;
+}
+
+.tree-node.collapsed > .tree-children {
+  display: none;
+}
+
+.tree-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.tree-item:hover {
+  background: var(--sidebar-hover);
+}
+
+.tree-item:focus-visible {
+  outline: 2px solid var(--sidebar-selected);
+  outline-offset: -2px;
+}
+
+.tree-item.selected {
+  background: var(--sidebar-selected);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.tree-header.selected-journal {
+  background: var(--sidebar-selected);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.tree-item .caret {
+  display: inline-block;
+  width: 11px;
+  flex: none;
+  font-size: 9px;
+  opacity: 0.75;
+}
+
+.tree-page .tree-item {
+  padding-left: 8px;
+}
+
+.tree-page .tree-item .icon {
+  margin-left: 17px;
+}
+
+.tree-item .icon {
+  flex: none;
+  font-size: 13px;
+}
+
+.tree-item .label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-hidden {
+  display: none !important;
+}
+
+.tree-node.search-expanded > .tree-children {
+  display: block !important;
+}
+
+.sidebar-footer {
+  border-top: 1px solid var(--sidebar-border);
+  margin-top: auto;
+  padding: 10px 4px 4px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+#content {
+  background: var(--content-bg);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0; /* grid 1fr = minmax(auto,1fr): without this, a long breadcrumb widens the page on mobile */
+}
+
+#panes {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.reading-pane {
+  flex: 1;
+  overflow-y: auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#pane-secondary {
+  display: none;
+  border-left: 2px solid var(--content-border);
+}
+
+body.split-view #pane-secondary {
+  display: flex;
+}
+
+.pane-header {
+  display: none;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: var(--toolbar-bg);
+  border-bottom: 1px solid var(--toolbar-border);
+  padding: 0.3rem 1rem;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 34px;
+  flex: none;
+}
+
+body.split-view .pane-header {
+  display: flex;
+}
+
+body.split-view #breadcrumb {
+  display: none;
+}
+
+.pane-breadcrumb {
+  flex: 1;
+  font-size: 0.75rem;
+  color: var(--content-text);
+  opacity: 0.75;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.pane-breadcrumb .crumb-part:last-child {
+  opacity: 1;
+  font-weight: 600;
+}
+
+body.split-view .reading-pane.active-pane .pane-header {
+  border-bottom: 2px solid var(--sidebar-selected);
+}
+
+.pane-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--content-text);
+  cursor: pointer;
+  font-size: 13px;
+  padding: 2px 5px;
+  border-radius: 3px;
+  opacity: 0.6;
+  flex: none;
+}
+
+.pane-close-btn:hover {
+  background: var(--sidebar-hover);
+  opacity: 1;
+}
+
+#split-toggle {
+  background: transparent;
+  border: 1px solid var(--toolbar-border);
+  border-radius: 4px;
+  color: var(--content-text);
+  font-size: 15px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+body.split-view #split-toggle {
+  background: var(--sidebar-selected);
+  color: #fff;
+  border-color: var(--sidebar-selected);
+}
+
+.open-split-btn {
+  display: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: var(--sidebar-text);
+  font-size: 11px;
+  padding: 1px 4px;
+  cursor: pointer;
+  flex: none;
+  opacity: 0.7;
+  line-height: 1.4;
+}
+
+.page-item:hover .open-split-btn {
+  display: inline-block;
+}
+
+.open-split-btn:hover {
+  opacity: 1;
+  background: var(--sidebar-selected);
+  color: #fff;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--toolbar-bg);
+  border-bottom: 1px solid var(--toolbar-border);
+  padding: 0.65rem 1.25rem;
+}
+
+#sidebar-toggle,
+#page-list-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--toolbar-border);
+  border-radius: 4px;
+  color: var(--content-text);
+  font-size: 16px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+#breadcrumb {
+  min-width: 0;
+  flex: 1 1 auto;
+  font-size: 0.8rem;
+  color: var(--content-text);
+  opacity: 0.75;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.crumb-part:last-child {
+  opacity: 1;
+  font-weight: 600;
+}
+
+.page-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+  width: 100%;
+}
+
+/* Previous / Next buttons at the foot of every page */
+.page-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--content-border);
+}
+
+.page-nav-btn {
+  flex: 0 1 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-height: 44px;
+  padding: 0.6rem 0.9rem;
+  background: var(--toolbar-bg);
+  border: 1px solid var(--toolbar-border);
+  border-radius: 6px;
+  color: var(--content-link);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.page-nav-btn:hover,
+.page-nav-btn:focus-visible { border-color: var(--content-link); }
+
+.page-nav-btn.next { margin-left: auto; text-align: right; }
+
+.page-nav-btn .page-nav-dir {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--content-text);
+  opacity: 0.65;
+}
+
+.page-nav-btn .page-nav-title { overflow-wrap: anywhere; }
+
+.page-content .empty-state {
+  color: var(--content-text);
+  opacity: 0.6;
+  font-style: italic;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.hint-mobile { display: none; }
+
+@media (max-width: 768px) {
+  .hint-desktop { display: none; }
+  .hint-mobile { display: inline; }
+}
+
+.page-content h1, .page-content h2, .page-content h3,
+.page-content h4, .page-content h5, .page-content h6 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--content-heading);
+  line-height: 1.3;
+}
+
+.page-content h1 {
+  font-size: 2rem;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--content-border);
+}
+
+.page-content h2 {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--content-border);
+}
+
+.page-content h3 {
+  font-size: 1.25rem;
+  margin: 1.75rem 0 0.75rem;
+}
+
+.page-content h4 {
+  font-size: 1.05rem;
+  margin: 1.4rem 0 0.6rem;
+}
+
+.page-content p {
+  line-height: 1.7;
+  margin: 0.85rem 0;
+}
+
+.page-content ul, .page-content ol {
+  line-height: 1.7;
+  padding-left: 1.5rem;
+}
+
+.page-content li {
+  margin: 0.3rem 0;
+}
+
+.page-content a {
+  color: var(--content-link);
+}
+
+.page-content hr {
+  border: none;
+  border-top: 1px solid var(--content-border);
+  margin: 2rem 0;
+}
+
+.narrative {
+  background: var(--narrative-bg);
+  border-left: 4px solid var(--narrative-border);
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  font-style: italic;
+  border-radius: 0 4px 4px 0;
+}
+
+
+/* ---- Ember block model ------------------------------------------------ */
+section.block {
+  margin: 1rem 0;
+  padding: 0.9rem 1.1rem;
+  border-radius: 6px;
+  border: 1px solid;
+}
+section.block > h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+section.block > h4:not(:first-child) { margin-top: 0.9rem; }
+section.block blockquote {
+  background: transparent;
+  border-left: 3px solid currentColor;
+  opacity: 0.95;
+  margin: 0.5rem 0 0.5rem 0.25rem;
+  padding: 0 0 0 0.9rem;
+  font-style: italic;
+}
+section.block.readaloud {
+  background: var(--narrative-bg);
+  border-color: var(--narrative-border);
+  box-shadow: inset 0 0 0 3px rgba(196,168,112,0.18);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+section.block.gamemaster {
+  background: var(--gm-zone-bg);
+  border-color: var(--gm-zone-border);
+  border-left-width: 5px;
+}
+section.block.social {
+  background: rgba(70,120,190,0.10);
+  border-color: rgba(70,120,190,0.55);
+}
+section.block.qna {
+  background: rgba(125,80,170,0.10);
+  border-color: rgba(125,80,170,0.55);
+}
+section.block.qna .question {
+  font-weight: 700;
+  margin: 0 0 0.4rem;
+  color: #7d50aa;
+}
+section.block.exploration {
+  background: rgba(70,150,90,0.10);
+  border-color: rgba(70,150,90,0.55);
+}
+section.block.hazard {
+  background: rgba(190,70,60,0.09);
+  border-color: rgba(190,70,60,0.55);
+}
+section.block.wip {
+  background: rgba(128,128,128,0.10);
+  border-color: rgba(128,128,128,0.5);
+  border-style: dashed;
+}
+section.block dl { margin: 0 0 0.6rem; }
+section.block dt p { margin: 0; font-weight: 700; }
+section.block dd { margin: 0.2rem 0 0; }
+section.block dd p { margin: 0; font-style: italic; }
+ul.complex-check { list-style: none; padding-left: 0.5rem; }
+ul.complex-check li { padding-left: 0.4rem; border-left: 3px solid rgba(128,128,128,0.4); margin: 0.35rem 0; }
+ul.complex-check li.automatic-success { border-left-color: #4a9a5a; }
+ul.complex-check li.critical-success { border-left-color: #c89b2a; }
+ul.complex-check li.advantage { border-left-color: #4678be; }
+ul.complex-check li.disadvantage, ul.complex-check li.critical-failure { border-left-color: #be463c; }
+
+.fvtt.advice {
+  background: var(--advice-bg);
+  border-left: 4px solid #5588cc;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+}
+
+.fvtt.advice .icon {
+  display: none;
+}
+
+.fvtt.advice article {
+  flex: 1;
+}
+
+.fvtt.advice h4 {
+  margin: 0 0 0.5rem;
+  color: var(--content-heading);
+}
+
+.gm-zone {
+  background: var(--gm-zone-bg);
+  border-left: 4px solid var(--gm-zone-border);
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.gm-zone blockquote {
+  background: transparent;
+  border-left: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.npc-narrative {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.npc-narrative .npc-name {
+  font-variant: small-caps;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.npc-narrative .portrait {
+  display: none;
+}
+
+.dialogue {
+  margin: 1rem 0;
+}
+
+.dialogue .dialogue-q p {
+  font-variant: small-caps;
+  color: #8b3a3a;
+  font-weight: 600;
+}
+
+.dialogue .dialogue-a {
+  padding-left: 1.5rem;
+}
+
+aside.notable {
+  background: var(--advice-bg);
+  border: 1px solid var(--content-border);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 4px;
+}
+
+aside.notable h4 {
+  margin: 0 0 0.5rem;
+  color: var(--content-heading);
+}
+
+blockquote {
+  background: var(--blockquote-bg);
+  border-left: 4px solid var(--blockquote-border);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+blockquote > *:first-child {
+  margin-top: 0;
+}
+
+blockquote > *:last-child {
+  margin-bottom: 0;
+}
+
+blockquote blockquote {
+  border-left-color: #888;
+  background: transparent;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+th, td {
+  border: 1px solid var(--content-border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+th {
+  background: var(--toolbar-bg);
+  font-weight: 600;
+}
+
+code {
+  background: rgba(0,0,0,0.06);
+  padding: 0.15em 0.3em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+pre code {
+  display: block;
+  padding: 1rem;
+  overflow-x: auto;
+  background: rgba(0,0,0,0.06);
+}
+
+#sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  #app,
+  body.journal-sidebar-collapsed #app,
+  body.journal-open #app,
+  body.journal-open.page-sidebar-collapsed #app,
+  body.journal-open.journal-sidebar-collapsed #app,
+  body.journal-open.page-sidebar-collapsed.journal-sidebar-collapsed #app {
+    grid-template-columns: 1fr;
+  }
+
+  /* Journal sidebar: right-side drawer (matches its desktop position) */
+  #journal-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 84%;
+    max-width: 320px;
+    transform: translateX(100%);
+    transition: transform 0.25s ease;
+    z-index: 100;
+    box-shadow: -2px 0 16px rgba(0,0,0,0.4);
+  }
+
+  body.sidebar-open #journal-sidebar {
+    transform: translateX(0);
+  }
+
+  #sidebar-toggle {
+    display: inline-block;
+    margin-right: 0;
+    min-width: 36px;
+    min-height: 36px;
+    font-size: 18px;
+  }
+
+  /* Page sidebar: left-side drawer (matches its desktop position) */
+  #page-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 84%;
+    max-width: 300px;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    z-index: 100;
+    box-shadow: 2px 0 16px rgba(0,0,0,0.4);
+  }
+
+  body.journal-open:not(.page-sidebar-collapsed) #page-sidebar {
+    display: flex;
+    transform: translateX(0);
+  }
+
+  /* Pages toggle: visible when a journal is open */
+  #page-list-toggle {
+    display: none;
+    min-width: 36px;
+    min-height: 36px;
+    font-size: 18px;
+    margin-right: 0;
+  }
+
+  body.journal-open #page-list-toggle {
+    display: inline-block;
+  }
+
+  /* Overlay */
+  body.sidebar-open #sidebar-overlay,
+  body.journal-open:not(.page-sidebar-collapsed) #sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 90;
+  }
+
+  /* Comfortable reading on small screens */
+  .page-content {
+    padding: 1.25rem 1rem 3rem;
+  }
+
+  /* Touch-friendly tree and page list items */
+  .tree-item,
+  .page-item {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
+
+  /* Tables scroll horizontally rather than overflowing */
+  table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Tighter toolbar on small screens */
+  .toolbar {
+    padding: 0.4rem 0.75rem;
+    gap: 0.5rem;
+  }
+
+  #split-toggle, .open-split-btn { display: none !important; }
+}
+@media (max-width: 900px) { #search { font-size: 16px; } }
+</style>
+<link rel="stylesheet" href="ember.css">
+</head>
+<body>
+<div id="app">
+  <nav id="page-sidebar">
+    <div class="page-sidebar-header">
+      <h3 id="journal-title">Pages</h3>
+    </div>
+    <ul id="page-list"></ul>
+    <button id="page-sidebar-collapse" class="sidebar-toggle-btn right-edge" title="Collapse pages">&lsaquo;</button>
+  </nav>
+  <main id="content">
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <button id="page-list-toggle" title="Pages" aria-label="Toggle page list">&#8801;</button>
+        <div id="breadcrumb"></div>
+      </div>
+      <button id="split-toggle" title="Split view" aria-label="Toggle split view">&#10697;</button>
+      <button id="sidebar-toggle" title="Journals" aria-label="Toggle journal list">&#9776;</button>
+    </div>
+    <div id="panes">
+      <div id="pane-primary" class="reading-pane active-pane">
+        <div class="pane-header">
+          <div id="breadcrumb-primary" class="pane-breadcrumb"></div>
+        </div>
+        <article id="page-content-primary" class="page-content">
+          <p class="empty-state">
+            <span class="hint-desktop">Select a page from the sidebar.</span>
+            <span class="hint-mobile">Tap <strong>&#9776;</strong> to browse journals.</span>
+          </p>
+        </article>
+      </div>
+      <div id="pane-secondary" class="reading-pane">
+        <div class="pane-header">
+          <div id="breadcrumb-secondary" class="pane-breadcrumb"></div>
+          <button id="close-secondary" class="pane-close-btn" title="Close pane">&#x2715;</button>
+        </div>
+        <article id="page-content-secondary" class="page-content">
+          <p class="empty-state">Select a page to open here.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+  <nav id="journal-sidebar">
+    <button id="journal-sidebar-collapse" class="sidebar-toggle-btn left-edge" title="Collapse journals">&rsaquo;</button>
+    <div class="sidebar-header">
+      <h2>Campaign Compendium</h2>
+      <input type="search" id="search" placeholder="Search pages...">
+      <div class="sidebar-controls">
+        <button id="expand-all" title="Expand all">+</button>
+        <button id="collapse-all" title="Collapse all">&minus;</button>
+      </div>
+    </div>
+    <div id="tree"></div>
+    <div class="sidebar-footer">
+      <span id="stats"></span>
+    </div>
+  </nav>
+</div>
+<div id="sidebar-overlay"></div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+const CAMPAIGN_DATA = /*CAMPAIGN_DATA*/null;
+
+(function () {
+'use strict';
+
+const ROOT_ORDER = ['guides', 'locations', 'gazetteer', 'quests', 'setting'];
+const QUESTS_ORDER = ['act-i', 'act-ii', 'faction-missions'];
+const TITLE_WORD_OVERRIDES = { gm: 'GM', npc: 'NPC', i: 'I', ii: 'II', iii: 'III', iv: 'IV' };
+const MINOR_WORDS = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'a', 'an', 'to', 'for', 'or', 'nor', 'with', 'from']);
+
+const journalSidebarEl = document.getElementById('journal-sidebar');
+const pageSidebarEl = document.getElementById('page-sidebar');
+const treeEl = document.getElementById('tree');
+const pageListEl = document.getElementById('page-list');
+const journalTitleEl = document.getElementById('journal-title');
+const searchInput = document.getElementById('search');
+const expandAllBtn = document.getElementById('expand-all');
+const collapseAllBtn = document.getElementById('collapse-all');
+const statsEl = document.getElementById('stats');
+const breadcrumbEl = document.getElementById('breadcrumb');
+const splitToggleEl = document.getElementById('split-toggle');
+const paneEls = { primary: document.getElementById('page-content-primary'), secondary: document.getElementById('page-content-secondary') };
+const paneBreadcrumbEls = { primary: document.getElementById('breadcrumb-primary'), secondary: document.getElementById('breadcrumb-secondary') };
+const paneContainerEls = { primary: document.getElementById('pane-primary'), secondary: document.getElementById('pane-secondary') };
+const closeSecondaryBtn = document.getElementById('close-secondary');
+const hamburgerEl = document.getElementById('sidebar-toggle');
+const pageListToggleEl = document.getElementById('page-list-toggle');
+const overlayEl = document.getElementById('sidebar-overlay');
+const pageSidebarCollapseBtn = document.getElementById('page-sidebar-collapse');
+const journalSidebarCollapseBtn = document.getElementById('journal-sidebar-collapse');
+
+let treeData = null;
+let collapsedState = null;
+let currentPathByPane = { primary: null, secondary: null };
+let activePaneId = 'primary';
+let currentJournal = null;
+let currentSearchQuery = '';
+let pageIndexByPath = new Map();
+let itemIndexByPath = new Map();
+let branchIndex = new Map();
+let allBranchIds = [];
+let searchIndex = [];
+let searchTimer = null;
+
+function titleCaseWord(word, isFirst) {
+  const lower = word.toLowerCase();
+  if (Object.prototype.hasOwnProperty.call(TITLE_WORD_OVERRIDES, lower)) return TITLE_WORD_OVERRIDES[lower];
+  if (!isFirst && MINOR_WORDS.has(lower)) return lower;
+  return lower.charAt(0).toUpperCase() + lower.slice(1);
+}
+
+function kebabToTitleCase(str) {
+  return str.split('-').filter(Boolean).map(function (w, i) { return titleCaseWord(w, i === 0); }).join(' ');
+}
+
+function dirDisplayName(name) {
+  return kebabToTitleCase(name);
+}
+
+function syntheticJournalName(name) {
+  if (name.toLowerCase() === 'setting') return 'World Setting';
+  return dirDisplayName(name);
+}
+
+function missionInfo(name) {
+  const m = /^m(\d+)([a-z]?)-(.+)$/i.exec(name);
+  if (!m) return null;
+  const numPart = m[1];
+  const letterPart = m[2] ? m[2].toUpperCase() : '';
+  const rest = kebabToTitleCase(m[3]);
+  return {
+    title: 'M' + numPart + letterPart + ': ' + rest,
+    sortNum: parseInt(numPart, 10) * 100 + (letterPart ? letterPart.charCodeAt(0) - 64 : 0),
+  };
+}
+
+function pageDisplayName(path, dataTitle) {
+  if (dataTitle) return dataTitle;
+  const base = path.split('/').pop().replace(/\.md$/i, '');
+  const evMatch = /^ev-\d+-(.+)$/i.exec(base);
+  const rest = evMatch ? evMatch[1] : base.replace(/^\d+-/, '');
+  return kebabToTitleCase(rest);
+}
+
+function pageSortKey(fileName) {
+  const base = fileName.replace(/\.md$/i, '');
+  const lower = base.toLowerCase();
+  if (lower === 'overview' || lower === 'area-overview') return [0, lower];
+  if (lower === 'flowchart') return [1, lower];
+  let m = /^ev-(\d+)-/i.exec(base);
+  if (m) return [100 + parseInt(m[1], 10), lower];
+  m = /^(\d+)-/.exec(base);
+  if (m) return [200 + parseInt(m[1], 10), lower];
+  m = /^[a-z]+(\d+)-/i.exec(base);
+  if (m) return [200 + parseInt(m[1], 10), lower];
+  if (lower === 'design-notes') return [9999, lower];
+  return [5000, lower];
+}
+
+function sortChildren(children, dirPath) {
+  let orderList = null;
+  if (dirPath === '') orderList = ROOT_ORDER;
+  else if (dirPath.split('/').pop() === 'quests') orderList = QUESTS_ORDER;
+
+  return children.slice().sort(function (a, b) {
+    if (a.synthetic && !b.synthetic) return -1;
+    if (b.synthetic && !a.synthetic) return 1;
+    if (a.missionSort != null && b.missionSort != null) return a.missionSort - b.missionSort;
+    if (orderList) {
+      const ai = orderList.indexOf(a.slug);
+      const bi = orderList.indexOf(b.slug);
+      if (ai !== -1 || bi !== -1) {
+        if (ai === -1) return 1;
+        if (bi === -1) return -1;
+        return ai - bi;
+      }
+    }
+    return a.name.localeCompare(b.name);
+  });
+}
+
+function buildTree(pages) {
+  const dirMap = new Map();
+
+  function ensureDir(p) {
+    if (!dirMap.has(p)) dirMap.set(p, { subdirs: new Set(), files: [] });
+    return dirMap.get(p);
+  }
+
+  ensureDir('');
+  Object.keys(pages).forEach(function (path) {
+    const parts = path.split('/');
+    const fileName = parts.pop();
+    let cur = '';
+    ensureDir(cur);
+    parts.forEach(function (part) {
+      const parent = cur;
+      cur = cur ? cur + '/' + part : part;
+      ensureDir(cur);
+      ensureDir(parent).subdirs.add(part);
+    });
+    ensureDir(cur).files.push({ name: fileName, path: path });
+  });
+
+  function classify(p) {
+    const info = dirMap.get(p);
+    const hasFiles = info.files.length > 0;
+    const hasSubdirs = info.subdirs.size > 0;
+    if (hasFiles && hasSubdirs) return 'mixed';
+    if (hasFiles) return 'journal';
+    if (hasSubdirs) return 'folder';
+    return 'empty';
+  }
+
+  function makePageNode(file) {
+    const data = pages[file.path] || {};
+    return { type: 'page', name: pageDisplayName(file.path, data.title), path: file.path };
+  }
+
+  function sortedPageNodes(files) {
+    return files.slice().sort(function (a, b) {
+      const ka = pageSortKey(a.name);
+      const kb = pageSortKey(b.name);
+      if (ka[0] !== kb[0]) return ka[0] - kb[0];
+      return ka[1].localeCompare(kb[1]);
+    }).map(makePageNode);
+  }
+
+  function makeBranchNode(dirPath, name, type, files) {
+    const mission = missionInfo(name);
+    return {
+      type: type,
+      name: mission ? mission.title : dirDisplayName(name),
+      slug: name.toLowerCase(),
+      id: (type === 'journal' ? 'j:' : 'f:') + dirPath,
+      missionSort: mission ? mission.sortNum : null,
+      children: sortedPageNodes(files),
+    };
+  }
+
+  function buildDir(dirPath) {
+    const info = dirMap.get(dirPath);
+    const name = dirPath === '' ? '' : dirPath.split('/').pop();
+    const type = classify(dirPath);
+
+    if (type === 'journal') {
+      return makeBranchNode(dirPath, name, 'journal', info.files);
+    }
+
+    const subNodes = Array.from(info.subdirs).map(function (sub) {
+      const subPath = dirPath ? dirPath + '/' + sub : sub;
+      return buildDir(subPath);
+    });
+
+    let children = subNodes;
+
+    if (type === 'mixed') {
+      const synth = makeBranchNode(dirPath, name, 'journal', info.files);
+      synth.name = syntheticJournalName(name);
+      synth.id = synth.id + '::loose';
+      synth.synthetic = true;
+      synth.missionSort = null;
+      children = subNodes.concat([synth]);
+    }
+
+    children = sortChildren(children, dirPath);
+
+    if (dirPath === '') return { type: 'root', children: children };
+
+    return {
+      type: 'folder',
+      name: dirDisplayName(name),
+      slug: name.toLowerCase(),
+      id: 'f:' + dirPath,
+      children: children,
+    };
+  }
+
+  const root = buildDir('');
+  return { root: root, pageCount: Object.keys(pages).length };
+}
+
+function loadCollapsedState() {
+  try {
+    const raw = localStorage.getItem('campaign-viewer-collapsed');
+    if (raw) return new Set(JSON.parse(raw));
+  } catch (e) {}
+  return null;
+}
+
+function persistCollapsedState() {
+  try {
+    localStorage.setItem('campaign-viewer-collapsed', JSON.stringify(Array.from(collapsedState || [])));
+  } catch (e) {}
+}
+
+function loadSidebarCollapse(which) {
+  try {
+    const raw = localStorage.getItem('campaign-viewer-' + which + '-sidebar-collapsed');
+    if (raw !== null) return JSON.parse(raw);
+  } catch (e) {}
+  return false;
+}
+
+function persistSidebarCollapse(which, v) {
+  try { localStorage.setItem('campaign-viewer-' + which + '-sidebar-collapsed', JSON.stringify(v)); } catch (e) {}
+}
+
+function updateHeaderIcons(header, type, collapsed) {
+  if (type !== 'journal') header.querySelector('.caret').textContent = collapsed ? '▶' : '▼';
+  if (type === 'folder') header.querySelector('.icon').textContent = collapsed ? '📁' : '📂';
+}
+
+function onBranchHeaderClick(node) {
+  if (node.type === 'journal') {
+    openJournal(node);
+    return;
+  }
+  const entry = branchIndex.get(node.id);
+  if (!entry) return;
+  const collapsed = entry.li.classList.toggle('collapsed');
+  updateHeaderIcons(entry.header, node.type, collapsed);
+  if (!collapsedState) collapsedState = new Set(allBranchIds);
+  if (collapsed) collapsedState.add(node.id); else collapsedState.delete(node.id);
+  persistCollapsedState();
+}
+
+function renderNode(node, ancestorNames, ancestorIds) {
+  if (node.type === 'page') {
+    node.breadcrumb = ancestorNames.concat([node.name]);
+    node.ancestorIds = ancestorIds.slice();
+    pageIndexByPath.set(node.path, node);
+    const pageData = CAMPAIGN_DATA.pages[node.path] || {};
+    searchIndex.push({
+      path: node.path,
+      titleLower: (node.name || '').toLowerCase(),
+      contentLower: (pageData.content || '').toLowerCase(),
+    });
+    return null;
+  }
+
+  const li = document.createElement('li');
+  allBranchIds.push(node.id);
+  const collapsed = collapsedState ? collapsedState.has(node.id) : true;
+  li.className = 'tree-node tree-' + node.type + (collapsed ? ' collapsed' : '');
+
+  const header = document.createElement('div');
+  header.className = 'tree-item tree-header';
+  header.tabIndex = 0;
+  header.setAttribute('role', 'button');
+
+  const caret = document.createElement('span');
+  caret.className = 'caret';
+  caret.textContent = (node.type === 'journal') ? '' : (collapsed ? '▶' : '▼');
+
+  const icon = document.createElement('span');
+  icon.className = 'icon';
+  icon.textContent = node.type === 'folder' ? (collapsed ? '📁' : '📂') : '📖';
+
+  const label = document.createElement('span');
+  label.className = 'label';
+  label.textContent = node.name;
+
+  header.appendChild(caret);
+  header.appendChild(icon);
+  header.appendChild(label);
+  header.addEventListener('click', function () { onBranchHeaderClick(node); });
+  header.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onBranchHeaderClick(node); }
+  });
+  li.appendChild(header);
+
+  branchIndex.set(node.id, { li: li, header: header, node: node });
+
+  const childAncestorNames = ancestorNames.concat([node.name]);
+  const childAncestorIds = ancestorIds.concat([node.id]);
+
+  if (node.type === 'journal') {
+    node.children.forEach(function (child) {
+      renderNode(child, childAncestorNames, childAncestorIds);
+    });
+    return li;
+  }
+
+  const childUl = document.createElement('ul');
+  childUl.className = 'tree-children';
+  node.children.forEach(function (child) {
+    const childEl = renderNode(child, childAncestorNames, childAncestorIds);
+    if (childEl) childUl.appendChild(childEl);
+  });
+  li.appendChild(childUl);
+
+  return li;
+}
+
+function renderSidebarTree() {
+  treeEl.innerHTML = '';
+  pageIndexByPath = new Map();
+  itemIndexByPath = new Map();
+  branchIndex = new Map();
+  allBranchIds = [];
+  searchIndex = [];
+
+  const ul = document.createElement('ul');
+  ul.className = 'tree-root';
+  treeData.root.children.forEach(function (child) {
+    const childEl = renderNode(child, [], []);
+    if (childEl) ul.appendChild(childEl);
+  });
+  treeEl.appendChild(ul);
+}
+
+function renderEmptyTreeState(message) {
+  treeEl.innerHTML = '';
+  const p = document.createElement('p');
+  p.className = 'empty-state';
+  p.textContent = message;
+  treeEl.appendChild(p);
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+
+function processGmZones(root) {
+  Array.from(root.querySelectorAll('blockquote')).forEach(function (bq) {
+    const first = bq.firstElementChild;
+    if (!first || first.tagName !== 'P') return;
+    const strong = first.querySelector('strong');
+    if (!strong || strong.textContent.trim() !== '[GM]') return;
+    strong.remove();
+    if (!first.textContent.trim()) first.remove();
+    const zone = document.createElement('div');
+    zone.className = 'gm-zone';
+    bq.parentNode.insertBefore(zone, bq);
+    zone.appendChild(bq);
+  });
+}
+
+function renderPageContent(node, targetEl) {
+  const data = CAMPAIGN_DATA.pages[node.path] || {};
+  const content = data.content || '';
+  const html = (typeof marked !== 'undefined') ? marked.parse(content) : '<pre>' + escapeHtml(content) + '</pre>';
+
+  const wrapper = document.createElement('div');
+  wrapper.innerHTML = html;
+  processGmZones(wrapper);
+
+  targetEl.innerHTML = '';
+  if (!wrapper.querySelector('h1')) {
+    const h1 = document.createElement('h1');
+    h1.textContent = data.title || node.name;
+    targetEl.appendChild(h1);
+  }
+  while (wrapper.firstChild) targetEl.appendChild(wrapper.firstChild);
+}
+
+function renderBreadcrumb(node, targetEl) {
+  const el = targetEl || breadcrumbEl;
+  el.innerHTML = '';
+  (node.breadcrumb || []).forEach(function (part, i) {
+    if (i > 0) {
+      const sep = document.createElement('span');
+      sep.className = 'crumb-sep';
+      sep.textContent = ' > ';
+      el.appendChild(sep);
+    }
+    const span = document.createElement('span');
+    span.className = 'crumb-part';
+    span.textContent = part;
+    el.appendChild(span);
+  });
+}
+
+function setActivePaneId(paneId) {
+  activePaneId = paneId;
+  Object.keys(paneContainerEls).forEach(function (id) {
+    paneContainerEls[id].classList.toggle('active-pane', id === paneId);
+  });
+}
+
+function syncMainBreadcrumb() {
+  const path = currentPathByPane[activePaneId];
+  if (!path) { breadcrumbEl.innerHTML = ''; return; }
+  const node = pageIndexByPath.get(path);
+  if (node) renderBreadcrumb(node);
+}
+
+function highlightSelected(path) {
+  itemIndexByPath.forEach(function (entry) { entry.item.classList.remove('selected'); });
+  const entry = itemIndexByPath.get(path);
+  if (entry) entry.item.classList.add('selected');
+}
+
+function highlightSelectedJournal(journalId) {
+  branchIndex.forEach(function (entry) {
+    if (entry.node.type === 'journal') entry.header.classList.remove('selected-journal');
+  });
+  const entry = branchIndex.get(journalId);
+  if (entry) entry.header.classList.add('selected-journal');
+}
+
+function revealAndExpandTo(node) {
+  if (!node.ancestorIds || !node.ancestorIds.length) return;
+  if (!collapsedState) collapsedState = new Set(allBranchIds);
+  let changed = false;
+  node.ancestorIds.forEach(function (id) {
+    if (collapsedState.has(id)) {
+      collapsedState.delete(id);
+      changed = true;
+      const entry = branchIndex.get(id);
+      if (entry) {
+        entry.li.classList.remove('collapsed');
+        updateHeaderIcons(entry.header, entry.node.type, false);
+      }
+    }
+  });
+  if (changed) persistCollapsedState();
+}
+
+function closeMobileSidebar() {
+  document.body.classList.remove('sidebar-open');
+  if (window.matchMedia('(max-width: 768px)').matches) {
+    document.body.classList.add('page-sidebar-collapsed');
+  }
+}
+
+function renderPageList(journalNode) {
+  journalTitleEl.textContent = journalNode.name;
+  pageListEl.innerHTML = '';
+  itemIndexByPath = new Map();
+
+  if (!journalNode.children.length) {
+    const empty = document.createElement('li');
+    empty.className = 'empty-state';
+    empty.textContent = 'No pages.';
+    pageListEl.appendChild(empty);
+    return;
+  }
+
+  journalNode.children.forEach(function (pageNode) {
+    const li = document.createElement('li');
+    const item = document.createElement('div');
+    item.className = 'page-item';
+    item.tabIndex = 0;
+    item.setAttribute('role', 'button');
+
+    const iconSpan = document.createElement('span');
+    iconSpan.className = 'icon';
+    iconSpan.textContent = '📄';
+
+    const labelSpan = document.createElement('span');
+    labelSpan.className = 'label';
+    labelSpan.textContent = pageNode.name;
+
+    const splitBtn = document.createElement('button');
+    splitBtn.className = 'open-split-btn';
+    splitBtn.title = 'Open in split view';
+    splitBtn.textContent = '⧉';
+    splitBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      document.body.classList.add('split-view');
+      selectPage(pageNode.path, { paneId: 'secondary' });
+    });
+
+    item.appendChild(iconSpan);
+    item.appendChild(labelSpan);
+    item.appendChild(splitBtn);
+    item.addEventListener('click', function () { selectPage(pageNode.path); });
+    item.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectPage(pageNode.path); }
+    });
+    li.appendChild(item);
+    pageListEl.appendChild(li);
+    itemIndexByPath.set(pageNode.path, { li: li, item: item });
+  });
+
+  if (currentSearchQuery) {
+    const matched = computeMatches(currentSearchQuery);
+    itemIndexByPath.forEach(function (entry, path) {
+      entry.li.classList.toggle('search-hidden', !matched.has(path));
+    });
+  }
+}
+
+function openJournal(journalNode, opts) {
+  opts = opts || {};
+  currentJournal = journalNode;
+  renderPageList(journalNode);
+  document.body.classList.add('journal-open');
+  highlightSelectedJournal(journalNode.id);
+
+  const isMobile = window.matchMedia('(max-width: 768px)').matches;
+  const hasTarget = opts.selectPath && journalNode.children.some(function (c) { return c.path === opts.selectPath; });
+  // Opening a journal always loads a page: the requested one for a deep link,
+  // otherwise the journal's first page.
+  const targetPath = hasTarget ? opts.selectPath : (journalNode.children[0] ? journalNode.children[0].path : null);
+
+  if (isMobile) {
+    // Close the journal drawer and show the page list as an overlay.
+    document.body.classList.remove('sidebar-open');
+    document.body.classList.remove('page-sidebar-collapsed');
+  }
+  if (targetPath) selectPage(targetPath, { skipHash: !!opts.skipHash });
+}
+
+function renderPageNav(node, targetEl, paneId) {
+  // Previous / Next move through the pages of the journal that holds this
+  // page, in the same order as the page list.
+  const journalId = node.ancestorIds && node.ancestorIds[node.ancestorIds.length - 1];
+  const journalEntry = journalId && branchIndex.get(journalId);
+  if (!journalEntry) return;
+  const siblings = journalEntry.node.children.filter(function (c) { return c.path; });
+  const i = siblings.findIndex(function (c) { return c.path === node.path; });
+  if (i < 0 || siblings.length < 2) return;
+
+  const nav = document.createElement('nav');
+  nav.className = 'page-nav';
+  nav.setAttribute('aria-label', 'Page navigation');
+
+  function addButton(target, dir) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'page-nav-btn ' + dir;
+    const label = document.createElement('span');
+    label.className = 'page-nav-dir';
+    label.textContent = dir === 'prev' ? '‹ Previous' : 'Next ›';
+    const title = document.createElement('span');
+    title.className = 'page-nav-title';
+    title.textContent = target.name;
+    btn.appendChild(label);
+    btn.appendChild(title);
+    btn.addEventListener('click', function () { selectPage(target.path, { paneId: paneId }); });
+    nav.appendChild(btn);
+  }
+
+  if (i > 0) addButton(siblings[i - 1], 'prev');
+  if (i < siblings.length - 1) addButton(siblings[i + 1], 'next');
+  targetEl.appendChild(nav);
+}
+
+function resetPaneScroll(paneId) {
+  // Every newly loaded page starts at the top, whichever element scrolls
+  // at the current breakpoint.
+  [paneContainerEls[paneId], paneEls[paneId], document.getElementById('content')].forEach(function (el) {
+    if (el) el.scrollTop = 0;
+  });
+  if (paneId === 'primary') window.scrollTo(0, 0);
+}
+
+function openHashPage(path) {
+  const node = pageIndexByPath.get(path);
+  if (!node || !node.ancestorIds || !node.ancestorIds.length) {
+    selectPage(path, { skipHash: true });
+    return;
+  }
+  const journalId = node.ancestorIds[node.ancestorIds.length - 1];
+  const journalEntry = branchIndex.get(journalId);
+  if (journalEntry) {
+    openJournal(journalEntry.node, { selectPath: path, skipHash: true });
+  } else {
+    selectPage(path, { skipHash: true });
+  }
+}
+
+function selectPage(path, opts) {
+  opts = opts || {};
+  const paneId = opts.paneId || activePaneId;
+  const node = pageIndexByPath.get(path);
+  if (!node) return;
+  currentPathByPane[paneId] = path;
+  setActivePaneId(paneId);
+  renderBreadcrumb(node, paneBreadcrumbEls[paneId]);
+  syncMainBreadcrumb();
+  renderPageContent(node, paneEls[paneId]);
+  renderPageNav(node, paneEls[paneId], paneId);
+  resetPaneScroll(paneId);
+  if (paneId === 'primary') {
+    highlightSelected(path);
+    if (!opts.skipHash) {
+      try { location.hash = encodeURIComponent(path); } catch (e) {}
+    }
+    revealAndExpandTo(node);
+    closeMobileSidebar();
+  }
+}
+
+function computeMatches(query) {
+  const q = query.toLowerCase();
+  const matched = new Set();
+  searchIndex.forEach(function (entry) {
+    if (entry.titleLower.indexOf(q) !== -1 || entry.contentLower.indexOf(q) !== -1) matched.add(entry.path);
+  });
+  return matched;
+}
+
+function computeVisibleBranches(node, matched, visible) {
+  if (node.type === 'page') return matched.has(node.path);
+  let any = false;
+  (node.children || []).forEach(function (child) {
+    if (computeVisibleBranches(child, matched, visible)) any = true;
+  });
+  if (any && node.id) visible.add(node.id);
+  return any;
+}
+
+function clearSearch() {
+  currentSearchQuery = '';
+  itemIndexByPath.forEach(function (entry) { entry.li.classList.remove('search-hidden'); });
+  branchIndex.forEach(function (entry) { entry.li.classList.remove('search-hidden', 'search-expanded'); });
+}
+
+function applySearch(query) {
+  const q = query.trim();
+  currentSearchQuery = q;
+  if (!q) { clearSearch(); return; }
+  const matched = computeMatches(q);
+  const visibleBranches = new Set();
+  computeVisibleBranches(treeData.root, matched, visibleBranches);
+
+  itemIndexByPath.forEach(function (entry, path) {
+    entry.li.classList.toggle('search-hidden', !matched.has(path));
+  });
+  branchIndex.forEach(function (entry, id) {
+    const vis = visibleBranches.has(id);
+    entry.li.classList.toggle('search-hidden', !vis);
+    entry.li.classList.toggle('search-expanded', vis);
+  });
+}
+
+function expandAll() {
+  collapsedState = new Set();
+  branchIndex.forEach(function (entry) {
+    entry.li.classList.remove('collapsed');
+    updateHeaderIcons(entry.header, entry.node.type, false);
+  });
+  persistCollapsedState();
+}
+
+function collapseAll() {
+  collapsedState = new Set(allBranchIds);
+  branchIndex.forEach(function (entry) {
+    entry.li.classList.add('collapsed');
+    updateHeaderIcons(entry.header, entry.node.type, true);
+  });
+  persistCollapsedState();
+}
+
+function wireControls() {
+  expandAllBtn.addEventListener('click', expandAll);
+  collapseAllBtn.addEventListener('click', collapseAll);
+
+  searchInput.addEventListener('input', function () {
+    clearTimeout(searchTimer);
+    const val = searchInput.value;
+    searchTimer = setTimeout(function () { applySearch(val); }, 200);
+  });
+
+  hamburgerEl.addEventListener('click', function () {
+    const opening = !document.body.classList.contains('sidebar-open');
+    document.body.classList.toggle('sidebar-open');
+    if (opening && window.matchMedia('(max-width: 768px)').matches) {
+      document.body.classList.add('page-sidebar-collapsed');
+    }
+  });
+  if (pageListToggleEl) {
+    pageListToggleEl.addEventListener('click', function () {
+      document.body.classList.remove('sidebar-open');
+      document.body.classList.remove('page-sidebar-collapsed');
+    });
+  }
+  overlayEl.addEventListener('click', closeMobileSidebar);
+
+  if (splitToggleEl) {
+    splitToggleEl.addEventListener('click', function () {
+      const entering = !document.body.classList.contains('split-view');
+      document.body.classList.toggle('split-view');
+      if (!entering) {
+        currentPathByPane.secondary = null;
+        paneEls.secondary.innerHTML = '<p class="empty-state">Select a page to open here.</p>';
+        paneBreadcrumbEls.secondary.innerHTML = '';
+        setActivePaneId('primary');
+        syncMainBreadcrumb();
+      }
+    });
+  }
+  if (closeSecondaryBtn) {
+    closeSecondaryBtn.addEventListener('click', function () {
+      document.body.classList.remove('split-view');
+      currentPathByPane.secondary = null;
+      paneEls.secondary.innerHTML = '<p class="empty-state">Select a page to open here.</p>';
+      paneBreadcrumbEls.secondary.innerHTML = '';
+      setActivePaneId('primary');
+      syncMainBreadcrumb();
+    });
+  }
+  Object.keys(paneContainerEls).forEach(function (paneId) {
+    paneContainerEls[paneId].addEventListener('click', function () {
+      if (activePaneId !== paneId) {
+        setActivePaneId(paneId);
+        syncMainBreadcrumb();
+      }
+    });
+  });
+
+  pageSidebarCollapseBtn.addEventListener('click', function () {
+    const collapsed = document.body.classList.toggle('page-sidebar-collapsed');
+    pageSidebarCollapseBtn.innerHTML = collapsed ? '&rsaquo;' : '&lsaquo;';
+    pageSidebarCollapseBtn.title = collapsed ? 'Expand pages' : 'Collapse pages';
+    persistSidebarCollapse('page', collapsed);
+  });
+
+  journalSidebarCollapseBtn.addEventListener('click', function () {
+    const collapsed = document.body.classList.toggle('journal-sidebar-collapsed');
+    journalSidebarCollapseBtn.innerHTML = collapsed ? '&lsaquo;' : '&rsaquo;';
+    journalSidebarCollapseBtn.title = collapsed ? 'Expand journals' : 'Collapse journals';
+    persistSidebarCollapse('journal', collapsed);
+  });
+
+  window.addEventListener('hashchange', function () {
+    const hash = location.hash ? decodeURIComponent(location.hash.replace(/^#/, '')) : '';
+    if (hash && hash !== currentPathByPane.primary && pageIndexByPath.has(hash)) {
+      openHashPage(hash);
+    }
+  });
+}
+
+function init() {
+  collapsedState = loadCollapsedState();
+
+  if (loadSidebarCollapse('page')) {
+    document.body.classList.add('page-sidebar-collapsed');
+    pageSidebarCollapseBtn.innerHTML = '&rsaquo;';
+    pageSidebarCollapseBtn.title = 'Expand pages';
+  }
+  if (loadSidebarCollapse('journal')) {
+    document.body.classList.add('journal-sidebar-collapsed');
+    journalSidebarCollapseBtn.innerHTML = '&lsaquo;';
+    journalSidebarCollapseBtn.title = 'Expand journals';
+  }
+
+  if (typeof marked !== 'undefined' && marked.setOptions) {
+    marked.setOptions({ gfm: true, breaks: false });
+  }
+
+  const pages = (CAMPAIGN_DATA && CAMPAIGN_DATA.pages) || null;
+  if (!pages || !Object.keys(pages).length) {
+    renderEmptyTreeState('No campaign data loaded yet.');
+    statsEl.textContent = '0 pages';
+    wireControls();
+    return;
+  }
+
+  treeData = buildTree(pages);
+  renderSidebarTree();
+  statsEl.textContent = treeData.pageCount + (treeData.pageCount === 1 ? ' page' : ' pages');
+
+  wireControls();
+
+  const hash = location.hash ? decodeURIComponent(location.hash.replace(/^#/, '')) : '';
+  if (hash && pageIndexByPath.has(hash)) {
+    openHashPage(hash);
+  }
+}
+
+init();
+
+})();
+</script>
+</body>
+</html>
