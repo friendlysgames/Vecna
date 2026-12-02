@@ -1,6 +1,6 @@
 Overall Campaign Plot: The General Hunt
 Vecna's plan to remake the multiverse is a vast undertaking supported by his most powerful generals, each tasked with securing a critical component for his Ritual of Remaking. The campaign is a strategic, multiversal hunt to eliminate these lieutenants and sabotage the ritual piece by piece. The characters, marked by a unique "Vecna's Link," are the only ones who can bypass the magical protections surrounding these key targets.
-They are guided by a council of archmagesâ€”Alustriel Silverhand, Tasha, and an imposter Mordenkainenâ€”who function as their intelligence directors. Unbeknownst to the heroes and the other wizards, "Mordenkainen" is the vampire lord Kas, who is subtly manipulating the party. He uses them as a weapon to dismantle Vecna's power base, clearing the way for him to usurp the lich-god's power in the final moments.
+They are guided by a council of archmages—Alustriel Silverhand, Tasha, and an imposter Mordenkainen—who function as their intelligence directors. Unbeknownst to the heroes and the other wizards, "Mordenkainen" is the vampire lord Kas, who is subtly manipulating the party. He uses them as a weapon to dismantle Vecna's power base, clearing the way for him to usurp the lich-god's power in the final moments.
 Chapter 1: Return from Neverdeath Graveyard (Forgotten Realms)
 The adventure begins in Neverwinter, where the characters stumble upon and disrupt a Vecnan cult ritual. In the process, they are shunted to the Shadowfell and gain the "Vecna's Link," a metaphysical connection to the lich-god himself. This link, rather than being a simple curse, becomes the key to the entire campaign, marking them as individuals uniquely capable of navigating Vecna's multiversal web of influence.
 Chapter 2: The Wizards Three (Sigil & The Underdark)
@@ -22,7 +22,7 @@ The trail leads to the sun-scorched continent of Marquet on Exandria. In the met
 Chapter 5: Death House (Remixed to The House on Gryphon Hill)
 The next target is located within the gothic horror domain of Mordent. This chapter is a direct adaptation of the classic adventure Ravenloft II: The House on Gryphon Hill.
  * The General: The vampire creature, Strahd von Zarovich. This is the evil, separated half of the original man, now serving Vecna.
- * Role: The "Soul Harvester." Using the alchemical Apparatus he seized from his good half, this Strahd is forcibly splitting the souls of Mordent's inhabitantsâ€”a process called transpossessionâ€”and siphoning their spiritual agony to Vecna.
+ * Role: The "Soul Harvester." Using the alchemical Apparatus he seized from his good half, this Strahd is forcibly splitting the souls of Mordent's inhabitants—a process called transpossession—and siphoning their spiritual agony to Vecna.
  * Ally: The good Alchemist Strahd von Zarovich, who is horrified by his dark half's actions and provides the party with critical knowledge of the vampire, the Apparatus, and the haunted estate.
  * Objective: Aid the Alchemist in confronting and destroying his vampire counterpart, thereby demolishing the Apparatus and cutting off another source of Vecna's power.
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
