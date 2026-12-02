@@ -68,12 +68,11 @@ Resolve these before treating the files as final. Do not silently pick a side.
 - **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) is a draft and has not been checked against the other files.
   - Its Planescape factions (Harmonium, Mercykillers, Dustmen, Fraternity of Order, Society of Sensation, Athar, Xaositects, Believers of the Source) do not appear in `1._Introduction.md` or the outline.
   - Its "Running Sigil" callout cites "Magic in the Sanctum" in Chapter 2. The Chapter 2 draft (`drafts/chapter-2-the-wizards-three.md`, line 141) has those rules under the heading "Magic in Sigil". Pick one name and fix the citation.
-  - Shemeshka's reward is information about "one of Vecna's generals". That overlaps what Vecna's Link already does, so decide what it should give instead.
   - Its wards are not tied to the Chapter 11 "Sigil Penumbra" (distorted districts built from Vecna's stolen secrets). Decide whether the Penumbra reuses them.
 - **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
   - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
-  - `sigil-side-quests.md` repeats the gazetteer's other six hooks and has the same Shemeshka reward (a tip about "one of his generals"). It also assumes the Cobalt Soul and Alustriel as faction hand-offs.
-  - The Chapter 2 and Chapter 3 drafts already use the General Hunt premise, so the "rod" in the source guide does not apply to them. Chapter 2 introduces a *Chime of Exile* as Kas's banishment device.
+  - `sigil-side-quests.md` expands the gazetteer's other hooks. It assumes the Cobalt Soul and Alustriel as faction hand-offs.
+  - The *Chime of Exile* (Kas's banishment device) appears only in the Chapter 2 draft, not in the outline or introduction.
 - **Viewer scope (decided).** The viewer shows only finished campaign content, currently just `1._Introduction.md`. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---
