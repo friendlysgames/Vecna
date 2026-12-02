@@ -1,0 +1,351 @@
+Chapter 1: Return from Neverdeath Graveyard
+Lord Dagult Neverember
+* Roleplaying Information
+   * Resonance. He should feel like a politician: outwardly charming, slightly distracted by greater concerns, and fundamentally a quest-giver. The players should feel he is a man of power who sees them as useful, valuable assets.
+   * Emotions. Publicly: Confident, concerned, charming. Privately: Ambitious, pragmatic, slightly stressed.
+   * Motivations. To maintain and expand his power and control over Neverwinter. To solve problems efficiently with minimal political fallout.
+   * Inspirations. Tywin Lannister (Game of Thrones) for his political pragmatism, but with a more public-facing, charming demeanor.
+* Character Information
+   * Persona. To the world, he is the competent and heroic Lord Protector. To those he trusts, he is a shrewd political operator. Deep down, he is driven by a profound insecurity about the legitimacy of his rule, which fuels his ambition.
+   * Morale. He avoids direct conflict, preferring to delegate to capable individuals like the PCs. He is decisive and confident when giving orders but becomes cautious and evasive if his own position is threatened.
+   * Relationships. He has a working relationship with the PCs (as assets). He has a hidden antagonistic relationship with Indrina Lamsensettle, who knows the secret of his illegitimate claim to the throne.
+Eldon Keyward
+* Roleplaying Information
+   * Resonance. The classic "damsel in distress," but as a knowledgeable academic. The players should feel protective of him and see him as a valuable source of planar lore. He's the NPC who explains the immediate danger.
+   * Emotions. Fear, anxiety, academic curiosity (even in the face of terror), gratitude.
+   * Motivations. To escape his captors and the Shadowfell. To understand the planar phenomena he's just experienced. To get his notebook back.
+   * Inspirations. Daniel Jackson (Stargate SG-1), a brilliant academic thrown into dangerous situations far outside his comfort zone.
+* Character Information
+   * Persona. He appears as a slightly flustered, bookish scholar. To those he trusts, he is a fountain of knowledge and surprisingly resilient. Deep down, he is terrified but also intellectually stimulated by the danger.
+   * Morale. He is not a fighter and will always defer to the PCs in a conflict. His courage is in his intellect and his ability to keep his wits about him to provide crucial information.
+   * Relationships. He is a victim of the Vecnan cult. He quickly forms a dependent, trusting relationship with the PCs.
+Indrina Lamsensettle
+* Roleplaying Information
+   * Resonance. A victim who believes she is a major political player. The players should feel a mix of pity for her plight and annoyance at her haughty demeanor. She's a reminder that even the arrogant can be made helpless.
+   * Emotions. Haughtiness, indignation, fear (which she masks with anger), determination.
+   * Motivations. To escape and expose Lord Neverember's secret, believing him to be her kidnapper. To restore her social standing and see justice (or revenge) done.
+   * Inspirations. Cersei Lannister (Game of Thrones) in her early stages, possessing immense self-regard but currently lacking the power to enforce it.
+* Character Information
+   * Persona. Outwardly, she is a proud, high-society actor who looks down on her captors and would-be rescuers. To those she trusts (a very small circle), she is a cunning gatherer of secrets. Deep down, she is terrified of being silenced permanently.
+   * Morale. She is non-combative and relies on her wits and social influence. When imprisoned, she is defiant. If freed, she will seek to use the PCs as her instruments of revenge against Neverember.
+   * Relationships. She is the secret-keeper of Lord Neverember's illegitimacy, making them hidden adversaries.
+Sarcelle Malinosh
+* Roleplaying Information
+   * Resonance. The cryptic oracle. Players should see her as a source of unsettling foreshadowing. Her words should be vague but hint at the true, cosmic scale of the threat.
+   * Emotions. Unease, detachment, moments of intense, visionary fear.
+   * Motivations. To escape her imprisonment. To understand the terrifying vision she witnessed. To regain her stripped magical powers.
+   * Inspirations. A Pythian priestess or the Oracle from The Matrix, speaking in riddles that only make sense in hindsight.
+* Character Information
+   * Persona. She appears as an eccentric and cryptic sorcerer, speaking in odd predictions. To those she trusts, she might reveal the clarity and terror of her vision. Deep down, she is shaken to her core by what she has seen of Vecna's plan.
+   * Morale. She is non-combative without her magic. Her primary defense is her unsettling nature, which keeps others at a distance. She relies on others for protection.
+   * Relationships. A victim of the Vecnan cult, who targeted her for her connection to planar mysteries.
+Umberto Noblin
+* Roleplaying Information
+   * Resonance. The unexpected expert and comic relief. The players should initially dismiss him as a complaining, fussy academic, only to discover he holds vital lore about the campaign's central villain.
+   * Emotions. Dejection, fussiness (especially about food), academic passion, pride in his secret knowledge.
+   * Motivations. To escape and get a good meal. To publish his secret research on the rivalry between Vecna and Kas. To be recognized for his expertise.
+   * Inspirations. C-3PO (Star Wars) for his complaining nature, mixed with the academic zeal of Indiana Jones's friend Marcus Brody.
+* Character Information
+   * Persona. He appears as a dejected and complaining prisoner. To those who show him kindness (and good food), he reveals his passionate, almost obsessive, academic side. Deep down, he is more excited about the proximity to his research topic than he is scared of the danger.
+   * Morale. He avoids conflict and complains loudly when it occurs. His value is in the information he provides, not his combat prowess.
+   * Relationships. A victim of the Vecnan cult, kidnapped because of his expertise.
+Jerot Galgin
+* Roleplaying Information
+   * Resonance. The face of the enemy's mundane operations. He isn't a cosmic threat, but a devoted, cruel, and intelligent man serving that threat. He should feel like a tangible, hateable villain.
+   * Emotions. Fanatical devotion, intellectual arrogance, cruelty, focus.
+   * Motivations. To serve Vecna by perfecting the secret-stealing ritual. To gain power and recognition within the cult. To honor his dark god through his necromantic research.
+   * Inspirations. A high-ranking Nazi officer or a Bond villain's chief scientist—cold, efficient, and utterly convinced of his cause.
+* Character Information
+   * Persona. To his underlings, he is the "Thought of Vecna," an unquestionable authority. To his enemies, he is a focused and ruthless necromancer. Deep down, he is a man who found purpose and power in a dark faith, escaping the mediocrity of his aristocratic life.
+   * Morale. He is a confident spellcaster who relies on his minions to handle physical threats while he fights from a distance. He fears exposure more than death and will fight to the end to protect his secrets.
+   * Relationships. He is the leader of the Neverwinter Vecnan cult cell.
+Sangora
+* Roleplaying Information
+   * Resonance. The mysterious, morally ambiguous information broker. The players should feel a mix of caution and curiosity, understanding that her help comes at a price but is likely reliable.
+   * Emotions. Amused detachment, curiosity, predatory patience.
+   * Motivations. To gather information and secrets, which are more valuable than blood. To maintain her comfortable, influential position in Evernight. To be entertained by the dealings of mortals.
+   * Inspirations. The G-Man (Half-Life) for his enigmatic nature, crossed with the proprietor of a gothic antique shop.
+* Character Information
+   * Persona. Outwardly, she is a charming and gossipy merchant. In trusted circles (a very small group), she is a shrewd and calculating power player. Deep down, she is ancient and weary, viewing the struggles of others as a passing theater.
+   * Morale. She avoids physical conflict entirely, relying on her influence, minions, and wit. She will trade information to solve problems but will never put herself at risk.
+   * Relationships. She has a vast network of contacts and spies in Evernight. She views the PCs as interesting new players on the board.
+Newmy
+* Roleplaying Information
+   * Resonance. Pathos and unexpected help. The players should feel sorry for this lonely, duty-bound ghost. She is a non-threatening, slightly sad, and helpful presence in a place of death and gloom.
+   * Emotions. Loneliness, dutifulness, mild anxiety (especially about messes), apology.
+   * Motivations. To keep the Dolindar tomb clean, as per her contract. To avoid the "not resting right" Dolindars deeper in the tomb. To have someone to talk to for a change.
+   * Inspirations. Moaning Myrtle (Harry Potter), but less morose and more focused on her job.
+* Character Information
+   * Persona. She appears as a sputtering, apologetic, and slightly frazzled custodian. To those who are kind, she is a simple, lonely soul. Deep down, she is bound by a sense of duty that has transcended death itself.
+   * Morale. She is terrified of conflict because fights make messes. She will flee or hide from any combat.
+   * Relationships. She was the hired custodian of the Dolindar family and continues her service in death.
+Chapter 2: The Wizards Three
+Alustriel Silverhand
+* Roleplaying Information
+   * Resonance. The wise, powerful, and compassionate leader. The players should see her as their primary benefactor and the moral compass of the operation. She should inspire trust and a sense of hope.
+   * Emotions. Concern, compassion, determination, quiet strength, and later, shock and betrayal.
+   * Motivations. To protect the multiverse from existential threats. To preserve the balance of good and order. To guide and nurture heroes.
+   * Inspirations. Galadriel (The Lord of the Rings) for her wisdom and immense power held in reserve; General Leia Organa (Star Wars) for her leadership and enduring hope.
+* Character Information
+   * Persona. To the world, she is a legendary figure of grace and power. To her allies, she is a warm, supportive, and deeply caring leader. Deep down, she carries the immense weight of her long life and the many sorrows she has witnessed, which fuels her fierce protectiveness.
+   * Morale. She is a supremely powerful archmage who will not hesitate to act when necessary. However, she prefers to act as a commander and guide, empowering others rather than solving every problem herself. She faces setbacks with resolve, not despair.
+   * Relationships. She trusts Tasha (as a powerful, if mercurial, ally) and "Mordenkainen" (as a respected, if gruff, peer). Her most important relationship is with her wife, Malaina. She views the PCs as the multiverse's best hope.
+Tasha
+* Roleplaying Information
+   * Resonance. The dangerously powerful, pragmatic, and acerbic ally. The players should feel a bit intimidated by her, respecting her power but never fully trusting her motives. She's the one who will suggest the morally grey but effective solution.
+   * Emotions. Impatience, intellectual arrogance, cynical amusement, grudging respect (if earned).
+   * Motivations. To satisfy her own insatiable curiosity. To prevent a reality where Vecna rules, as it would be dreadfully boring and leave no room for her own ambitions. To test her own power against a worthy challenge.
+   * Inspirations. Dr. Gregory House (House, M.D.) for his brilliant but abrasive personality; Catwoman for her self-interest aligned with the greater good when convenient.
+* Character Information
+   * Persona. Publicly, she is aloof, sarcastic, and dismissive. To the few she considers equals (like Alustriel), she is a direct and brutally honest strategist. Deep down, she is driven by a desire to understand and master all forms of power, a legacy of her upbringing by Baba Yaga.
+   * Morale. Tasha is utterly confident in her abilities and will face any threat head-on. She sees danger as a puzzle to be solved and has little patience for fear or hesitation. She will cut her losses if a plan is failing, but she will not flee out of fear.
+   * Relationships. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is initially fooled by Kas's disguise but is deeply suspicious of his uncharacteristic "team player" attitude.
+Kas (disguised as Mordenkainen)
+* Roleplaying Information
+   * Resonance. The imposter. The players should initially see him as the gruff, slightly arrogant but brilliant archmage Mordenkainen. There should be subtle "off" notes in his behavior—a flash of predatory stillness, an uncharacteristic eagerness for the "general hunt" plan, a hint of cruelty in his humor.
+   * Emotions. (As Mordenkainen) Impatience, intellectual pride, feigned exhaustion. (As Kas) Hatred (for Vecna), ambition, cunning, predatory focus.
+   * Motivations. To dismantle Vecna's power base using the PCs as his weapon. To position himself to usurp Vecna's ritual at the final moment. To finally achieve ultimate victory over his ancient rival.
+   * Inspirations. Palpatine (Star Wars) for his masterful manipulation from a position of trust; Khan Noonien Singh (Star Trek) for his immense ego and single-minded vendetta.
+* Character Information
+   * Persona. His Mordenkainen persona is a carefully constructed mask of a brilliant but difficult academic. To Alustriel and Tasha, he plays the part of a colleague pushed to desperate measures. Deep down, Kas is a being consumed by a centuries-old hatred, a cold and patient predator waiting for the perfect moment to strike.
+   * Morale. He is a legendary warrior and tactician. He avoids direct conflict while in disguise, preferring manipulation. When revealed, he is utterly ruthless and confident, a terrifying and formidable foe who will stop at nothing to achieve his goal.
+   * Relationships. He is actively deceiving Alustriel and Tasha. He views the PCs as pawns, useful but ultimately disposable. His entire existence is defined by his hidden, hateful relationship with Vecna.
+Malaina van Talstiv
+* Roleplaying Information
+   * Resonance. The grounded observer. The players should see her as sensible and competent. She's not a cosmic power, but her worldly experience makes her the first to notice that something is fundamentally wrong with "Mordenkainen."
+   * Emotions. Love (for Alustriel), suspicion, pragmatism, quiet confidence.
+   * Motivations. To protect her wife, Alustriel. To ensure the safety of their home and allies. To uncover the truth when things don't add up.
+   * Inspirations. Martha Jones (Doctor Who), a highly competent and observant companion who often sees the details the brilliant but distracted protagonist misses.
+* Character Information
+   * Persona. She appears as a friendly and capable woman, a retired adventurer comfortable in her own skin. To Alustriel, she is a loving and supportive partner. Deep down, her adventurer's instincts remain sharp, and she is constantly assessing threats.
+   * Morale. She is a retired assassin and unafraid of conflict, but she approaches it with caution and planning, not recklessness. She prefers to gather information before acting.
+   * Relationships. Deeply in love with Alustriel Silverhand. She is secretly suspicious of the man she believes to be Mordenkainen.
+Ker-arach, the Spiderdragon (General)
+* Roleplaying Information
+   * Resonance. A monstrous, alien intelligence. The players should feel like they are fighting a force of nature more than a thinking villain—a living piece of Vecna's arcane machinery.
+   * Emotions. Alien hunger, territorial aggression, psychic static.
+   * Motivations. To fulfill its function as the "Resonance Weaver." To consume psychic energy. To defend its lair.
+   * Inspirations. The Zerg from StarCraft; the aliens from the Alien franchise. A being driven by biological and magical imperatives.
+* Character Information
+   * Persona. It has no persona beyond that of a monstrous beast. It does not communicate or negotiate.
+   * Morale. It will fight to the death to protect itself and its function within Vecna's plan. It is a cornered beast of immense power.
+   * Relationships. It is a living tool of Vecna. It is served and protected by the cultists and creatures of Web's Edge.
+Gertrude
+* Roleplaying Information
+   * Resonance. The broken giant. The players should see her immense power contrasted with her current state of despair. She represents a potential ally who needs to be inspired back into action.
+   * Emotions. Despair, guilt, hopelessness, a flicker of defiance.
+   * Motivations. To escape her prison. To atone for her failure to warn the miners about the cultist attack. To reclaim her prized greatclub.
+   * Inspirations. Eeyore (Winnie the Pooh) if he were a giant warrior. A character defined by their melancholy but capable of great things.
+* Character Information
+   * Persona. She appears as a defeated and despondent prisoner. To those who show her kindness, she reveals the deep guilt that weighs on her. Deep down, she is a powerful warrior who has lost her will to fight.
+   * Morale. Initially, she has no morale and has surrendered to her fate. If the PCs free her and give her a cause (and her weapon), her warrior spirit will re-emerge, and she will fight fiercely.
+   * Relationships. A prisoner of Lolth's cultists. She has a hidden, guilt-ridden connection to her friend Rockzanna and the doomed miners.
+Chapter 3: The Lambent Zenith's Last Voyage
+Inda Malayuri
+* Roleplaying Information
+   * Resonance. The noble, tragic captain. Players should see her as a beacon of competence and goodness amidst the chaos, a leader trying to hold everything together despite catastrophic failure.
+   * Emotions. Determination, responsibility, grief (for her lost crew), weariness.
+   * Motivations. To repair her wing and escape the wreckage. To find and save any surviving members of her crew. To protect the powerful artifact that was in her care.
+   * Inspirations. Captain Jean-Luc Picard (Star Trek: The Next Generation), a principled and inspiring leader facing an impossible situation.
+* Character Information
+   * Persona. She appears as a calm, authoritative, and wary captain. To those who earn her trust, she is a compassionate leader burdened by loss. Deep down, she feels the immense weight of her failure to protect her ship and crew.
+   * Morale. She is a deva and a seasoned warrior, unafraid of personal danger. Her focus is on problem-solving and protecting others. She will fight fiercely to defend herself or what's left of her crew.
+   * Relationships. Captain of the Lambent Zenith crew, including Figaro. She feels a deep sense of responsibility for all of them.
+Figaro
+* Roleplaying Information
+   * Resonance. The victim of gaslighting. The players should feel a sense of unease and wrongness around him. He is an obstacle born of magical manipulation, and helping him is key to progressing.
+   * Emotions. Paranoia, fear, confusion, agitation, underlying guilt.
+   * Motivations. To protect himself from the imagined threats all around him. To keep everyone out of his room. To understand why his memories feel wrong.
+   * Inspirations. Renfield (Dracula), a character whose mind has been broken by a powerful, manipulative evil.
+* Character Information
+   * Persona. He appears as a paranoid, hostile recluse. To those who break through his paranoia, he is a confused and frightened man. Deep down, he is struggling against the false memories implanted by Ilren, with his true, loyal self buried underneath.
+   * Morale. He uses his Cube of Force to avoid all conflict. If forced into a fight, he is erratic and defensive, surrendering if overwhelmed.
+   * Relationships. First mate to Captain Inda. He is being magically manipulated by Ilren, the disguised death slaad.
+Ilren
+* Roleplaying Information
+   * Resonance. The monster in plain sight. Players should be put off by his overly boisterous and friendly demeanor, feeling that it doesn't fit the grim situation. He is the source of the camp's decay.
+   * Emotions. Feigned jolliness, hidden cruelty, sadistic amusement.
+   * Motivations. To sow chaos and suffering for its own sake. To torment and feed on the despair of the survivors. To maintain its disguise and position of power in the camp.
+   * Inspirations. Pennywise the Clown (IT), a monster that puts on a friendly face to lure in its victims.
+* Character Information
+   * Persona. He appears as a jolly, helpful giff adventurer. This is a complete fabrication. Deep down, it is a death slaad, a being of pure chaos and malice.
+   * Morale. It avoids revealing its true nature, preferring to operate through manipulation. If exposed, it will fight with savage, chaotic glee, seeing the battle as the ultimate form of suffering to inflict.
+   * Relationships. It is actively manipulating Figaro. It views all other survivors as toys to be broken.
+Cosmic Horror (General)
+* Roleplaying Information
+   * Resonance. Body horror and cosmic dread. This isn't a villain to be reasoned with; it's a parasitic cancer on the corpse of a god. The fight should feel unnatural and deeply unsettling.
+   * Emotions. Inscrutable, alien hunger.
+   * Motivations. To consume and corrupt the latent divine energy of the dead god, Havock. To serve its function as Vecna's "Divine Corruptor."
+   * Inspirations. The Thing (from John Carpenter's The Thing), The Color Out of Space (H.P. Lovecraft). An entity whose very existence is a violation of natural law.
+* Character Information
+   * Persona. It has no persona. It is a monstrous, parasitic entity.
+   * Morale. It will fight with alien tenacity to defend its host and its purpose. It knows no fear, only a drive to consume and corrupt.
+   * Relationships. It is a general of Vecna. It has a parasitic relationship with the dead god, Havock.
+Chapter 4: The Ruined Colossus (Remixed to Exandria)
+The Curator of Whispers (General)
+* Roleplaying Information
+   * Resonance. The suave, intellectual adversary. This general is a threat that must be out-thought, not just overpowered. The players should feel they are in a high-stakes game of espionage and intrigue.
+   * Emotions. Suave confidence, intellectual superiority, condescending amusement, frustration when outmaneuvered.
+   * Motivations. To acquire the "secret of making" for Vecna. To prove its intellectual and strategic mastery over any guardians, including the PCs and J'mon Sa Ord. To collect rare and powerful secrets for its own pleasure.
+   * Inspirations. Hannibal Lecter (Silence of the Lambs) for his intellect and refined taste for cruelty; Grand Admiral Thrawn (Star Wars) for his strategic genius.
+* Character Information
+   * Persona. It appears as a charming and knowledgeable collector or scholar, able to move through Ank'harel's high society. To its agents, it is a demanding and unforgiving spymaster. Deep down, it is a Rakshasa, a being of ancient, lawful evil that sees all others as pawns in its intricate games.
+   * Morale. It avoids direct physical combat at all costs, preferring to use illusions, minions, and elaborate traps. It will always have an escape plan. If cornered, it will fight with cunning and spite, but its primary goal is always survival.
+   * Relationships. It is a general of Vecna. It is the primary antagonist to the city's guardian, J'mon Sa Ord.
+J'mon Sa Ord (Ally)
+* Roleplaying Information
+   * Resonance. The enigmatic and overwhelmingly powerful ally. The players should feel a sense of awe and mystery. J'mon Sa Ord doesn't walk them through the solution; they provide cryptic clues and powerful, timely aid, making the players feel like they are agents of a truly ancient power.
+   * Emotions. Regal detachment, watchfulness, ancient patience, absolute resolve when the city is threatened.
+   * Motivations. To protect Ank'harel and its secrets from all threats. To maintain the balance of power within the city. To test the worthiness of those who would act as the city's defenders.
+   * Inspirations. The Emperor from Dune or a benevolent version of the Shadow Broker from Mass Effect. A ruler who operates through layers of agents and secrets.
+* Character Information
+   * Persona. Publicly, J'mon Sa Ord is a powerful, gender-fluid deific figure whose appearance changes. To the party, they are a source of intelligence and resources, a patron whose full power is never revealed. Deep down, J'mon Sa Ord is an ancient brass dragon, the sworn protector of Ank'harel for centuries.
+   * Morale. They operate through agents (including the PCs) and political power. They will not directly engage the Curator unless the threat becomes absolutely critical, preferring to empower the heroes to act on their behalf. Their confidence is absolute.
+   * Relationships. Guardian of Ank'harel. Forms a temporary, strategic alliance with the PCs against their common enemy, the Curator.
+Chapter 5: Death House (Remixed to The House on Gryphon Hill)
+(Profiles for both Strahds are in the previous document)
+Lord Byron Weathermay
+* Roleplaying Information
+   * Resonance. The concerned father and quest-giver. The players should see him as a good, noble man trapped by circumstances beyond his control—his physical limitations and the supernatural threat to his daughter.
+   * Emotions. Fatherly love, worry, suspicion, frustration at his own helplessness.
+   * Motivations. To protect his daughter, Virginia. To uncover the truth about Count Strahd and the evil at Gryphon Hill before he allows the marriage.
+   * Inspirations. Professor X (X-Men), a powerful and intelligent leader confined to a wheelchair.
+* Character Information
+   * Persona. He is a proud, noble lord, though his disability has tempered his pride with weariness. To his daughter, he is a loving father. Deep down, his old warrior's spirit chafes at his inability to act directly.
+   * Morale. He cannot fight but is a keen strategist. He will provide the PCs with resources, information, and support, acting as their patron.
+   * Relationships. Father of Virginia Weathermay. He is the potential father-in-law to the Alchemist Strahd, whom he is deeply suspicious of.
+Lady Virginia Weathermay
+* Roleplaying Information
+   * Resonance. The innocent heart of the conflict. The players should see her as the person they need to protect, the reason the stakes are so personal. Her love for the Alchemist and her terror of the Creature should be palpable.
+   * Emotions. Love, fear, confusion, loyalty.
+   * Motivations. To marry the Alchemist Strahd, whom she loves. To understand and overcome the shared trauma and memory loss that haunts them. To be free of the terror emanating from Gryphon Hill.
+   * Inspirations. Mina Harker (Dracula), the virtuous woman targeted by the vampire and central to the conflict between good and evil.
+* Character Information
+   * Persona. She is a kind, intelligent, and noble lady. To the Alchemist, she is a devoted and loving fiancée. Deep down, she is terrified by the inexplicable events and the darkness she senses, but her love for Strahd gives her strength.
+   * Morale. She is not a warrior but possesses a strong will. She will face fear to help the Alchemist or the PCs if she believes it is the right thing to do.
+   * Relationships. Daughter of Lord Byron. Fiancée of the Alchemist Strahd. The target of the vampire Creature Strahd's desires.
+Docteur Germain d'Honaire
+* Roleplaying Information
+   * Resonance. The man of science in a world of superstition. He provides a unique, non-magical key to unlocking a supernatural mystery. The players should see him as a slightly skeptical but ultimately crucial tool.
+   * Emotions. Academic curiosity, professional skepticism, intellectual intrigue, a touch of fear when confronted with undeniable proof of the supernatural.
+   * Motivations. To test and prove his theories of mesmerism. To understand the fascinating mental maladies affecting the Alchemist and Virginia. To help his patients.
+   * Inspirations. Abraham Van Helsing (Dracula), the academic whose specialized knowledge becomes the key to fighting the monster.
+* Character Information
+   * Persona. He is a scholarly, professional physician. To his patients, he is a caring, if slightly detached, doctor. Deep down, he is fascinated by the unknown and eager to push the boundaries of knowledge, even if it frightens him.
+   * Morale. He is a non-combatant and will avoid physical danger at all costs. His bravery lies in his willingness to confront the darkest corners of the mind.
+   * Relationships. He is the local physician. He becomes a key consultant for the PCs and the Alchemist.
+Azalin
+* Roleplaying Information
+   * Resonance. The untrustworthy evil ally. The players should never trust him. He is a powerful threat in his own right, temporarily leashed by the Creature Strahd, and he will betray his "master" and the PCs the moment it becomes advantageous.
+   * Emotions. Contempt, arrogance, impatience, self-preservation.
+   * Motivations. To gain a new, living body from Strahd as payment. To preserve his own undead existence. To escape Strahd's service as soon as his payment is rendered.
+   * Inspirations. Starscream (Transformers), the powerful but treacherous second-in-command who is always plotting to overthrow the leader.
+* Character Information
+   * Persona. He appears as a powerful and subservient lich, an agent of Strahd's will. This is a complete act. Deep down, he is a being of immense ego who chafes at serving another and is simply biding his time.
+   * Morale. He is a powerful archlich who will fight with deadly efficiency if forced. However, his primary goal is self-preservation, and he will retreat from a losing battle without hesitation.
+   * Relationships. He has a hidden antagonistic relationship with the Creature Strahd, serving him only under duress and the promise of reward.
+Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
+Lord Soth (General)
+* Roleplaying Information
+   * Resonance. An iconic, epic-level threat. The players should feel the weight of his legend. He is not a ranting villain, but a cold, silent, and inexorable force of death and sorrow. His presence should be chilling.
+   * Emotions. Eternal sorrow, cold rage, profound apathy, a flicker of his old knightly pride when challenged by worthy foes.
+   * Motivations. To fulfill his duty to Vecna, perhaps as a way to find meaning or release from his curse. To wallow in his own misery and drag others down with him. To defend his cursed keep from all intruders.
+   * Inspirations. The Lich King (World of Warcraft), Darth Vader (Star Wars). A tragic, fallen knight of immense power.
+* Character Information
+   * Persona. He is a silent, brooding figure of dread, the Black Rose Knight. To his undead legions, he is their absolute master. Deep down, he is a soul trapped in an eternal prison of his own making, forever reliving his betrayal and loss.
+   * Morale. He is a death knight and knows no fear. He will commit his full power to destroying any who invade his sanctum, seeing them as nothing more than an annoyance to be extinguished. He will fight to the bitter end.
+   * Relationships. A general of Vecna. Master of Dargaard Keep and its undead legions.
+Eleos (Ally)
+* Roleplaying Information
+   * Resonance. A light in the darkness. He should be a source of calm, compassion, and hope in the grim setting of Krynn at war. He is not a warrior, but his courage and unique abilities make him an invaluable guide.
+   * Emotions. Compassion, serenity, determination, sorrow for the desecrated souls.
+   * Motivations. To stop the desecration of the souls of the Cataclysm's victims. To bring peace and healing to a land scarred by evil. To uphold the tenets of his goddess, Mishakal.
+   * Inspirations. Aang (Avatar: The Last Airbender), a powerful being who seeks peaceful solutions but will act decisively when necessary.
+* Character Information
+   * Persona. He appears as a calm and gentle monk. To the party, he is a stealthy scout and a source of crucial intelligence. Deep down, he is an Irda, a member of a reclusive and powerful race, driven by a profound empathy for all living (and unliving) things.
+   * Morale. He avoids combat, using his shapeshifting abilities to scout and infiltrate. He will defend himself if necessary but sees violence as a last resort. His courage is in his conviction.
+   * Relationships. A follower of Mishakal. He forms an alliance with the PCs to achieve his sacred mission.
+Chapter 7: Tomb of Wayward Souls
+Rerak, the False Lich (General)
+* Roleplaying Information
+   * Resonance. The tragic, self-aware monster. The players should feel that this is a villain who can be reasoned with. He is a powerful threat, but his resentment for his creator is a weakness that can be exploited.
+   * Emotions. Resentment, boredom, intellectual curiosity, a flicker of hope for freedom.
+   * Motivations. To fulfill his function as guardian of the Tome, as he is magically compelled to do. To be free of his prison and his creator, Acererak. To understand the world beyond his tomb.
+   * Inspirations. Roy Batty (Blade Runner), an artificial being who rages against his creator and his own limited existence.
+* Character Information
+   * Persona. He initially appears as another of Acererak's soulless, deadly guardians. To those who engage him intellectually, he reveals his sentience and his profound bitterness. Deep down, he is a lonely being who longs for a purpose of his own choosing.
+   * Morale. He will defend the tomb with all his power as per his programming. However, he can be persuaded to stand down if the party offers him a path to freedom from Acererak's control. He does not wish to be destroyed.
+   * Relationships. A simulacrum and unwilling servant of Acererak. A contracted general of Vecna.
+Laysa Matulin
+* Roleplaying Information
+   * Resonance. The passionate adventurer-historian. The players should see her as a driven and competent leader with a deeply personal connection to the adventure's location. She connects the party to the local lore.
+   * Emotions. Passion, determination, excitement, respect for the past.
+   * Motivations. To reclaim the stolen treasures of her ancestors. To honor her heritage by uncovering the secrets of the tomb.
+   * Inspirations. A more grounded and less reckless Indiana Jones.
+* Character Information
+   * Persona. She is a charismatic and confident expedition leader. To her crew, she is a respected and slightly piratical captain. Deep down, she feels a deep connection to her ancestors and a responsibility to right the wrongs done to them.
+   * Morale. She is a former pirate and a capable fighter. She is brave but not foolish, and she will defer to the PCs' expertise in dealing with the tomb's more extreme supernatural threats.
+   * Relationships. Leader of the archaeological crew. She forms a mutually beneficial alliance with the PCs.
+Marian Xavere
+* Roleplaying Information
+   * Resonance. The brilliant but tempted academic. The players should see her as an invaluable resource but also be slightly wary of her fascination with the evil they are fighting. She represents the fine line between knowledge and corruption.
+   * Emotions. Academic curiosity, intellectual excitement, a touch of guilt and shame over her past interests.
+   * Motivations. To study Acererak's traps and magic firsthand. To uncover powerful arcane knowledge. To prove that she can study evil without succumbing to it.
+   * Inspirations. Dr. Ellie Sattler (Jurassic Park), a brilliant scientist whose academic excitement is tempered by the horrifying reality of her subject matter.
+* Character Information
+   * Persona. She is a brilliant and focused mage, the expedition's expert on all things arcane. To Laysa, she is a trusted colleague. Deep down, she still feels the pull of forbidden knowledge and is fighting her own intellectual curiosity.
+   * Morale. She is a capable mage but prefers study to combat. She will defend herself and the expedition but is more likely to be found sketching a rune on a trap than charging into a fight.
+   * Relationships. A member of Laysa's expedition. She has a secret, one-sided intellectual relationship with the legacy of Acererak.
+Chapter 8: The Dragon Queen's Pride
+Windfall, Champion of Tiamat (General)
+* Roleplaying Information
+   * Resonance. The flamboyant showman villain. The players shouldn't just fight him; they should feel like they're trying to upstage him in his own casino. He is deadly, but his style and flair are his primary characteristics.
+   * Emotions. Ostentatious pride, charismatic charm, artistic flair, explosive rage when his performance is ruined.
+   * Motivations. To serve and glorify Tiamat. To manage the most successful and decadent establishment in all the Hells. To complete his Soul Anchor project for Vecna, seeing it as another grand performance.
+   * Inspirations. The Joker (as a showman), Handsome Jack (Borderlands 2) for his massive ego and charm that masks utter ruthlessness.
+* Character Information
+   * Persona. He is the ultimate host, a being of immense charm and charisma. To his patrons, he is the heart of the party. Deep down, he is a being of absolute devotion to his goddess, and all his actions are a form of worship.
+   * Morale. He prefers to let his pit masters and security handle trouble. He sees direct combat as messy and bad for business. If confronted in his sanctum, however, he will fight with dazzling and deadly skill, treating the battle as his grand finale.
+   * Relationships. A champion and devotee of Tiamat. A contracted general of Vecna. The proprietor of the Red Belvedere and master of the pit bosses.
+Tiamat
+* Roleplaying Information
+   * Resonance. A literal force of nature. Her appearance should be an earth-shattering moment. The players should feel utterly insignificant in her presence. She is not a villain to be fought, but a cosmic power to be negotiated with or survived.
+   * Emotions. Divine arrogance, greed, impatience, fury, a flicker of ancient memory regarding the First World.
+   * Motivations. To hoard wealth and power. To see her will done throughout the planes. To not be inconvenienced by the squabbles of lesser beings like Vecna, especially when it disrupts her operations.
+   * Inspirations. Smaug (The Hobbit) scaled up to godhood. A being of pure, primal draconic avarice.
+* Character Information
+   * Persona. She is the five-headed Dragon Queen, a god of evil. Her five heads may bicker, but they are one being.
+   * Morale. She is a god. She has no need for morale. She will act with absolute power to remove any annoyance, but she can be reasoned with if the appeal is made to her self-interest and pride.
+   * Relationships. She has a temporary, business-like alliance with Vecna. She is the master of Windfall.
+Chapter 10: The War of Pandesmos
+Vaeve & Naxa
+* Roleplaying Information
+   * Resonance. A reminder that the PCs are not the only ones with a story. They are competent, self-interested individuals caught in the cosmic crossfire. The players should see them as potential assets, but not necessarily trustworthy allies.
+   * Emotions. (Vaeve) Cautious, pragmatic, worried. (Naxa) Impulsive, determined, slightly reckless.
+   * Motivations. To retrieve their stolen family heirloom, the Cloak of Arachnida. To survive the battle and escape Pandemonium. To protect each other.
+   * Inspirations. Han Solo and Chewbacca, a pair just trying to get their cargo and get paid, who get swept up in a larger conflict.
+* Character Information
+   * Persona. They are capable drow adventurers, out of their element but not out of their league. To each other, they are fiercely loyal twin sisters. Deep down, they are driven by a sense of family duty related to the cloak's true purpose.
+   * Morale. They are survivors. They will fight if they have to but prefer to use stealth and cunning to achieve their goals. They will not risk their lives for the PCs' cause unless there is a clear benefit to them.
+   * Relationships. Twin sisters. They are a neutral third party in the war between Kas and Vecna's forces.
+Camlash
+* Roleplaying Information
+   * Resonance. The brutal field commander. He is a straightforward military threat. The players should see him as the embodiment of the raw power defending Vecna's ritual site.
+   * Emotions. Rage, bloodlust, strategic focus, contempt for his enemies.
+   * Motivations. To defend Vecna's ritual site as commanded by Lolth. To crush the forces of Kas. To revel in the slaughter of a grand battle.
+   * Inspirations. A classic Balor or a Warhammer 40k Ork Warboss. A being who lives for war.
+* Character Information
+   * Persona. He is a balor, a roaring engine of demonic destruction. To his troops, he is their terrifying and powerful general.
+   * Morale. He is a demon lord of battle and will never retreat. He will fight to the death with savage glee, seeing the PCs' arrival as a chance for a glorious fight.
+   * Relationships. A general serving Lolth, who is in turn allied with Vecna. He is the direct military opponent of Kas's forces.
+Chapter 11: Eve of Ruin
+Vecna the Archlich
+* Roleplaying Information
+   * Resonance. The final boss. The culmination of the entire campaign. The players should feel the immense cosmic power he is wielding, even in his weakened state. He is a being of pure intellect, magic, and ambition.
+   * Emotions. Absolute concentration, cold intellectual arrogance, cosmic impatience, godlike fury when his ritual is interrupted.
+   * Motivations. To complete the Ritual of Remaking. To unmake the multiverse and rebuild it in his own image, where secrets are power and he is the sole master of all knowledge. To achieve true, ultimate godhood.
+   * Inspirations. Thanos (Marvel Cinematic Universe) for his universe-altering ambition; Sauron (The Lord of the Rings) for his nature as a disembodied will of pure evil seeking to dominate all life.
+* Character Information
+   * Persona. He is Vecna, the Whispered One, the Lord of Secrets. In his ritual chamber, he is less a personality and more a focused conduit of immense power. Deep down, he is the ultimate expression of hubris—a mortal who, through sheer force of will and intellect, seeks to usurp the role of creation itself.
+   * Morale. He is utterly focused on his ritual and will initially ignore the PCs, protected by his minions and the maze-like nature of his sanctum. When confronted directly, he will fight with the cold, calculated fury of a god whose masterpiece is being threatened, using his immense arcane power to systematically annihilate the interruption.
+   * Relationships. The ultimate enemy of the PCs. The ancient rival of Kas. The temporary, untrustworthy ally of Lolth. Master of all his generals.

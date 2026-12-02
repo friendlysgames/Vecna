@@ -1,0 +1,56 @@
+Overall Campaign Plot: The General Hunt
+Vecna's plan to remake the multiverse is a vast undertaking supported by his most powerful generals, each tasked with securing a critical component for his Ritual of Remaking. The campaign is a strategic, multiversal hunt to eliminate these lieutenants and sabotage the ritual piece by piece. The characters, marked by a unique "Vecna's Link," are the only ones who can bypass the magical protections surrounding these key targets.
+They are guided by a council of archmagesâ€”Alustriel Silverhand, Tasha, and an imposter Mordenkainenâ€”who function as their intelligence directors. Unbeknownst to the heroes and the other wizards, "Mordenkainen" is the vampire lord Kas, who is subtly manipulating the party. He uses them as a weapon to dismantle Vecna's power base, clearing the way for him to usurp the lich-god's power in the final moments.
+Chapter 1: Return from Neverdeath Graveyard (Forgotten Realms)
+The adventure begins in Neverwinter, where the characters stumble upon and disrupt a Vecnan cult ritual. In the process, they are shunted to the Shadowfell and gain the "Vecna's Link," a metaphysical connection to the lich-god himself. This link, rather than being a simple curse, becomes the key to the entire campaign, marking them as individuals uniquely capable of navigating Vecna's multiversal web of influence.
+Chapter 2: The Wizards Three (Sigil & The Underdark)
+Drawn by the disturbance, Alustriel and Tasha conduct a powerful scrying ritual to locate the heart of Vecna's plan. Kas, disguised as Mordenkainen, sabotages the spell, preventing it from revealing Vecna's own location. Instead, the magic latches onto the characters' Vecna's Link and pinpoints the first general. Kas then "improvises" the strategy of hunting the generals. The party is sent to the Underdark to assassinate their first target.
+ * The General: Ker-arach, the spiderdragon.
+ * Role: The "Resonance Weaver." From its lair in Web's Edge, Ker-arach spins psychically-conductive webs that act as a multiversal antenna, gathering the psychic torment harvested by Vecna's cults and transmitting it to the main ritual.
+ * Objective: Slay Ker-arach to destroy the psychic network, dealing a significant blow to Vecna's power supply.
+Chapter 3: The Lambent Zenith's Last Voyage (Spelljammer)
+The Vecna's Link now guides the party to their next target in the Astral Sea. The mission leads them to the colossal corpse of a dead god, Havock, where a crashed spelljamming ship holds the key to reaching the general within.
+ * The General: A Cosmic Horror, a unique Aberration.
+ * Role: The "Divine Corruptor." This being has burrowed into the dead god's heart, twisting its latent divine energy into a font of necrotic power for the Ritual of Remaking.
+ * Objective: Navigate the wreckage of the Lambent Zenith and the body of Havock to confront and destroy the Cosmic Horror, purifying the divine energy it was poisoning.
+Chapter 4: The Ruined Colossus (Remixed to Exandria)
+The trail leads to the sun-scorched continent of Marquet on Exandria. In the metropolis of Ank'harel, the party must operate with subtlety and diplomacy.
+ * The General: The Curator of Whispers, a powerful Rakshasa spymaster.
+ * Role: The "Secret Thief." The Curator's mission is to infiltrate the most secure vaults of the Cobalt Soul and steal a foundational "secret of making" that Vecna needs to give his new reality true substance.
+ * Ally: The city's guardian, J'mon Sa Ord. Detecting the arcane intrusion, J'mon Sa Ord forms an alliance with the party, providing intelligence and resources to help them corner the elusive general.
+ * Objective: Work with J'mon Sa Ord to uncover the Curator's plot and defeat them within a hidden demiplane inside the Cobalt Soul's archives.
+Chapter 5: Death House (Remixed to The House on Gryphon Hill)
+The next target is located within the gothic horror domain of Mordent. This chapter is a direct adaptation of the classic adventure Ravenloft II: The House on Gryphon Hill.
+ * The General: The vampire creature, Strahd von Zarovich. This is the evil, separated half of the original man, now serving Vecna.
+ * Role: The "Soul Harvester." Using the alchemical Apparatus he seized from his good half, this Strahd is forcibly splitting the souls of Mordent's inhabitantsâ€”a process called transpossessionâ€”and siphoning their spiritual agony to Vecna.
+ * Ally: The good Alchemist Strahd von Zarovich, who is horrified by his dark half's actions and provides the party with critical knowledge of the vampire, the Apparatus, and the haunted estate.
+ * Objective: Aid the Alchemist in confronting and destroying his vampire counterpart, thereby demolishing the Apparatus and cutting off another source of Vecna's power.
+Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
+The party travels to Krynn, the world of Dragonlance. The mission takes them not to a remote outpost, but to the infamous seat of a legendary evil: Dargaard Keep.
+ * The General: Lord Soth, the death knight.
+ * Role: The "Sorrow Collector." Lord Soth is using the immense necrotic power of his cursed keep to create a Soul Siphon. This device is aimed at the nearby ruins of Tarsis, drawing upon the lingering psychic echoes of the millions who died in the Cataclysm to fuel Vecna's ritual.
+ * Ally: Eleos, a rare Irda monk. A follower of the goddess of compassion, Mishakal, Eleos is determined to stop the desecration of those lost souls and has used his shapeshifting abilities to scout the fortress.
+ * Objective: With Eleos's intelligence, the party must launch a direct assault on Dargaard Keep, fighting through Soth's undead legions to destroy the Soul Siphon and defeat the death knight general.
+Chapter 7: Tomb of Wayward Souls (Oerth)
+The hunt takes the party to the Isle of Serpents on Oerth, and to a tomb constructed by a legendary and sadistic architect of death.
+ * The General: Rerak, the False Lich. An empowered simulacrum of Acererak, Rerak and its tomb have been contracted into Vecna's service.
+ * Role: The "Secret Keeper." Rerak's sole purpose is to guard Vecna's ultimate failsafe: the Tome of Lost Time. This artifact holds the key to rewriting history, which Vecna will use to make his victory retroactive and absolute should the ritual succeed.
+ * Objective: Survive the deadly traps of the Tomb of Wayward Souls, confront Rerak, and destroy the Tome of Lost Time to ensure Vecna's new reality can be undone if he is defeated.
+Chapter 8: The Dragon Queen's Pride (Avernus)
+The penultimate general operates from Avernus, the first layer of the Nine Hells. Vecna has secured a crucial alliance through diplomacy rather than conquest.
+ * The General: Windfall, Champion of Tiamat.
+ * Role: The "Forge Master." Windfall oversees the creation of Soul Anchors in infernal forges beneath the Red Belvedere casino. These hellfire-infused devices are meant to be drilled into the metaphysical foundations of reality, tethering Vecna's new multiverse to the immutable evil of the Nine Hells.
+ * Objective: Infiltrate the casino, gain access to the hidden forges, and destroy the Master Soul Anchor. Tiamat herself may intervene, but more out of annoyance at the disruption than loyalty to Vecna.
+Chapter 9: The Betrayer Revealed (Pandemonium)
+With Vecna's generals eliminated and the ritual critically weakened, Kas makes his move. The events begin in the Sigil sanctum.
+ * The Betrayal: Kas reveals his true identity, attacks Alustriel and Tasha, and declares his intent to claim Vecna's power for himself. He escapes through a portal not to free an ally, but to make a direct strike on Vecna.
+ * Objective: The party must pursue the treacherous vampire lord through his portal into the howling madness of Pandemonium.
+Chapter 10: The War of Pandesmos (Pandemonium)
+The party arrives on Carapace Ridge in Pandesmos to find a raging battle.
+ * The War: The battlefield is not between Lolth and Miska, but between Kas's Ambush Force (undead and mercenaries he summoned) and Vecna's Last Guard (aberrations and constructs defending the ritual site).
+ * Objective: The party must fight through the chaotic warzone. The chapter culminates in a confrontation with Kas himself at the entrance to the Cave of Shattered Reflection. He is the final gatekeeper. By defeating him, the characters learn the final secrets needed to navigate the ritual site and face the lich-god.
+Chapter 11: Eve of Ruin (Remixed to Sigil)
+The final battle for the multiverse takes place not in a remote cave, but at the center of all reality.
+ * The Location: Sigil, the City of Doors. Vecna has anchored his ritual to the Spire itself, intending to usurp the Lady of Pain and gain absolute control over the planes.
+ * The Approach: The dungeon known as Vecna's Grasp is now the "Sigil Penumbra," a series of distorted, nightmarish city districts created from Vecna's stolen secrets. The characters must navigate these unrealities and destroy their manifested secrets to break through to the final chamber.
+ * The Final Battle: The party confronts the weakened Vecna the Archlich on a fractured, crystalline platform in the heart of the demiplane, with the entirety of Sigil and the Spire hanging in the void around them. They fight not just to stop the unmaking of existence, but to save the nexus of the multiverse from falling under the tyrannical rule of the Whispered One.
