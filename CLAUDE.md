@@ -63,7 +63,7 @@ Resolve these before treating the files as final. Do not silently pick a side.
 
 - **Chapter titles differ between files.** Chapter 4 is "The Ruined Colossus" (outline) vs "The Curator's Gambit" (introduction). Chapter 6 is "Night of Blue Fire" vs "The Sorrow of Dargaard Keep". Chapter 11 is "Eve of Ruin" vs "The Spire of Secrets".
 - **NPC profiles are incomplete.** None exist for Chapter 9. The Chapter 5 section says the Strahd profiles are "in the previous document", which is not in the repo.
-- **File formats.** The outline and NPC profiles are `.txt`. The viewer reads only `.md` under `campaign/`, so those two do not appear in it until converted.
+- **Viewer scope (decided).** The viewer shows only finished campaign content, currently just `1._Introduction.md`. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---
 
