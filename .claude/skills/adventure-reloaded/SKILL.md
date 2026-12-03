@@ -128,7 +128,7 @@ The landing page for the chapter journal. Opens with a `[!gamemaster]` block, fo
 > [The general or threat, its role in the Ritual of Remaking, and any ally]
 >
 > #### Vecna's Link
-> [Where the Link pulls the party in this chapter and how it is narrated. Narration only; no rules are written for the Link.]
+> [Where the Link pulls the party in this chapter and how it is narrated. The Introduction gives it two functions, guidance and bypassing protections, and no further rules; do not add any.]
 >
 > #### Power of Secrets
 > [The secrets this chapter highlights and where each is learned. Spend and keep rules live in the Introduction; do not restate them.]

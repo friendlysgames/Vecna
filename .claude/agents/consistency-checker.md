@@ -47,7 +47,7 @@ Take the full list from the facts sheet. A file that breaks one is an ERROR unle
 - 2024 D&D 5th Edition rules only. Heroic Inspiration, not bare "Inspiration".
 - Levels 10 to 20, one level per chapter. No XP and no Milestone Points.
 - The Wizards Three (no apostrophe): Alustriel Silverhand, Tasha, and Kas posing as Mordenkainen. Kas is revealed in Chapter 9. Nothing before that in player-facing text, and no tell in narration, marks "Mordenkainen" as Kas. DM-only text may name him.
-- Vecna's Link is gained at the end of Chapter 1 and is narration only. No file may give it rules the Introduction does not.
+- Vecna's Link is gained at the end of Chapter 1. The Introduction gives it two functions, guidance toward the next general and bypassing the generals' protections, and writes no further rules. No file may give it rules, numbers or checks the Introduction does not.
 - The Power of Secrets: spend once per chapter, one effect from three (Heroic Surge, Moment of Clarity, Reality Rebuke), and a spent secret is gone. Kept secrets give the four Chapter 11 tiers (1 to 4, 5 to 8, 9 to 12, 13+).
 - The remix is a General Hunt. The source's Rod of Seven Parts does not carry over.
 - "DM" is the working term and the Introduction uses it (open item O3). Mixed "DM" and "GM" inside one file is a NIT, not an ERROR. Block type names (`gamemaster`) are exempt.

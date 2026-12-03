@@ -9,7 +9,7 @@ The one place skills and agents look for campaign facts instead of hard-coding t
 ## Edition and terms
 
 - 2024 D&D 5th Edition only. Heroic Inspiration, not 2014 Inspiration. Never default to 2014 rules.
-- **DM, not GM.** `1._Introduction.md` uses "DM" (3 uses, 0 uses of "GM") and CLAUDE.md calls the user the DM. This reverses the Waterdeep rule. *Open item O3: the user has not ruled yet. Treat DM as the working term and confirm.*
+- **DM, not GM.** `1._Introduction.md` uses "DM" (3 uses of the word, 0 uses of "GM") and CLAUDE.md calls the user the DM. This reverses the Waterdeep rule. *Open item O3: the user has not ruled yet. Treat DM as the working term and confirm.*
 - Characters are levels 10 to 20, one level per chapter, milestone advancement. No XP, no Milestone Points.
 
 ## Chapters
@@ -43,7 +43,7 @@ Role titles are from the Introduction's General Hunt section. The Chapter 5 outl
 
 - Gained at the end of Chapter 1. Acts as an in-world compass toward the next closest or most vulnerable general, narrated as a shared feeling, recurring dream or physical sensation.
 - After the first general is located by the Wizards Three, it guides the party onward. It lets them bypass the generals' protections.
-- No mechanical rules beyond narration are written. Do not invent any.
+- The Introduction calls it "the central narrative and mechanical device of the campaign" and gives it two functions: **guidance** (a compass toward the next closest or most vulnerable general) and **bypassing protections** (it lets the party locate and target generals whom powerful magic would otherwise hide). It writes no further rules, no numbers and no checks. Do not invent any.
 
 ## The Power of Secrets
 
@@ -92,6 +92,8 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 - Chapter titles differ between outline and intro for chapters 4, 6 and 11. (CLAUDE.md Known Gaps.)
 - No NPC profiles for Chapter 9. The Strahd profiles are "in the previous document", which is not in the repo. No Kas profile for Chapter 10.
 - The intro's Flaws and Bonds tables name Valendar and Gazaia, who have no profile.
+- The outline heads Chapter 9 "(Pandemonium)" but says its events begin in the Sigil sanctum; the Introduction and CLAUDE.md place it in Sigil. Chapter 5's outline title is "Death House (Remixed to The House on Gryphon Hill)"; the Introduction title is "The House on Gryphon Hill".
+- Wording left in the Introduction, for the user to rule on: Secret 12 uses the source term "Vecna's Grasp" where the remix says Sigil Penumbra; Heroic Inspiration is written as "a point of Heroic Inspiration" in three places (lines 447, 454, 469) though the 2024 rule is a yes/no state; chapters 0.1 and 0.3 share the heading "Beginning the Campaign".
 - Lolth's role in Chapter 10 is undecided (the source has her forces opposing Kas; the outline uses Vecna's Last Guard).
 - Chapter 11's manifested-secret structure and the Link and Sigil Penumbra mechanics have no written rules.
 - "DM" vs "GM" (open item O3).
