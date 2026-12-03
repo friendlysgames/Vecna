@@ -21,37 +21,37 @@ The Astral Sea is the campaign's name for the Astral Plane, a realm of thought a
 
 ## The Silver Void
 
-Silver stretches away in every direction, and a traveler cannot tell up from down. Wisps of white and gray curl through it, and motes of light drift between them. The silver is the plane's own light, and the air can be breathed. Nothing has weight except near a large mass such as a wrecked ship, where gravity holds.
+Silver stretches away in every direction, and a traveler can't tell up from down. Wisps of white and gray curl through it, with motes of light drifting between them. The silver is the plane's own light. The air can be breathed, and nothing has weight except near a large mass such as a wrecked ship, where gravity holds.
 
-A traveler who arrives in the body moves by thought alone, flying at a speed of 5 × Intelligence in feet, and can stop and hover wherever they like. Distance means little, and a trek to a known place takes days, though nobody ages, hungers or thirsts on the way. The *Astral Projection* spell sends a caster's soul out on a silver cord, while a portal or *Plane Shift* carries the body.
+Arriving in the body, a traveler moves by thought alone at a flying speed of 5 × Intelligence in feet and can stop and hover wherever they like. Distance means little, and a trek to a known place takes days. Nobody ages, hungers or thirsts on the way. The *Astral Projection* spell sends a caster's soul out on a silver cord. A portal or *Plane Shift* carries the body instead.
 
 ## Color Pools
 
-Color pools are flat pools of rippling color that float in the silver, and each one is a gateway to a single plane. A traveler who wants a particular plane must find its pool, and the search takes hours. Silver leads to the Material Plane, ruby to the Nine Hells, magenta to Pandemonium, leather brown to the Outlands and amethyst to the Abyss.
+Color pools float in the silver as flat, rippling sheets of color, each a gateway to a single plane. Reaching a particular plane means finding its pool, which takes hours. Silver pools lead to the Material Plane, ruby to the Nine Hells, magenta to Pandemonium, leather brown to the Outlands and amethyst to the Abyss.
 
 ## Dead Gods
 
-A god slain by a stronger being, or left without worshippers, leaves a petrified body that drifts in the silver. Each appears as a colossal stone figure that barely resembles the god it was. Githyanki, mind flayers and others build outposts and cities on and inside the stone. Aoskar, the dead god of portals, has a temple in the Lower Ward of **Sigil, the City of Doors**, rebuilt by the Athar, and some claim the decaying husk inside is what remains of him.
+When a stronger being slays a god, or a god is left without worshippers, the petrified body drifts in the silver. Githyanki, mind flayers and others build outposts and cities on and inside these colossal stone figures, which barely resemble the gods they were. Aoskar, the dead god of portals, has a temple in the Lower Ward of **Sigil, the City of Doors**, that the Athar rebuilt. Some claim the decaying husk inside is what remains of him.
 
 ## Wildspace
 
-Wildspace is an airless stretch of void within the Astral Plane that overlaps the Material Plane, so it exists in both at once. Creatures and objects age normally there, and a traveler who crosses into it loses the breathable air and the timelessness together.
+Wildspace is an airless stretch of void within the Astral Plane that overlaps the Material Plane, so it exists in both at once. Creatures and objects age normally there, and anyone who crosses into it leaves the breathable air behind.
 
 ## Psychic Wind
 
-Psychic wind is a storm of thought that strikes the mind rather than the body. A traveler caught in one makes a DC 15 Intelligence saving throw, and a failure can leave them stunned, wounded or unconscious. The wind can also push a traveler off course, strand them, or fling them through a color pool they did not choose. The event that uses a storm sets the result.
+Psychic wind is a storm of thought that strikes the mind rather than the body. Anyone caught in one makes a DC 15 Intelligence saving throw, and a failure can leave them stunned, wounded or unconscious. The wind can also push a traveler off course, strand them or fling them through a color pool they didn't choose. The chapter that uses a storm fixes the result.
 
 ## Who Lives There
 
-**Githyanki** are natives of the plane, and they swear unquestioning obedience to their lich-queen, Vlaakith. Their raiders ride astral skiffs, thirty-foot patrol craft that hold up to a dozen, and larger astral brigs that hold up to sixty. Their buccaneers haul loot to hidden fortresses in the Deep Astral, and war bands carrying plunder from their raids march through the streets of Sigil.
+**Githyanki** are natives of the plane who serve their lich-queen, Vlaakith, and never question her orders. Their raiders ride astral skiffs, thirty-foot patrol craft that hold up to a dozen, and larger astral brigs that carry up to sixty. Their buccaneers haul loot to hidden fortresses in the Deep Astral. War bands carrying plunder from their raids march through the streets of Sigil.
 
-**Astral elves** are elves who crossed to the plane long ago to be closer to their gods, and they were among the first to settle it. They sail ships of their own design and reshape the petrified bodies of dead gods.
+**Astral elves** crossed to the plane long ago to be closer to their gods, and they were among its first settlers. They sail ships of their own design and reshape the petrified bodies of dead gods.
 
-**Astral dreadnoughts** are colossal creatures native to the plane, and they cannot leave it. The gods of many worlds keep dominions here, floating islands and cities outside time. Spelljammers, adventurers who sail the dark between worlds in ships powered by magic, sail the silver too. Star anglers, night scavvers, cloakers, grells and astral wolves hunt travelers.
+**Astral dreadnoughts** are colossal creatures native to the plane, and they can't leave it. The gods of many worlds keep dominions here, floating islands and cities outside time. Spelljammers, adventurers who sail the dark between worlds in ships powered by magic, cross the silver too. Star anglers, night scavvers, cloakers, grells and astral wolves hunt travelers.
 
 ## Landmarks
 
-**Tu'narath** (githyanki metropolis). Vlaakith's capital stands on and inside the corpse of a six-armed god, and it is the most infamous of the cities raised on dead gods.
+**Tu'narath** (githyanki metropolis). Vlaakith's capital, the most infamous of the cities raised on dead gods, stands on and inside the corpse of a six-armed god.
 
 **The Rock of Bral** (trading hub). A hive of business that spans the Astral Sea.
 
@@ -61,7 +61,7 @@ Psychic wind is a storm of thought that strikes the mind rather than the body. A
 
 ## In the Hunt
 
-The portal from the Wizards Three's sanctum opens near Havock's body, and Vecna's Link draws the party toward the dead god. **The General Hunt** and **Vecna's Link** explain why the party goes there. The psychic wind and the predators of the silver work against the party on the way.
+The portal from the Wizards Three's sanctum opens near Havock's body, and Vecna's Link draws the party toward the dead god. **The General Hunt** and **Vecna's Link** explain why the party goes there. The psychic wind and the predators of the silver work against them on the way.
 
 > [!gamemaster]**DM Notes**
 >
@@ -70,4 +70,4 @@ The portal from the Wizards Three's sanctum opens near Havock's body, and Vecna'
 > - **Chapter 3:** The portal's distance and duration, the wreck's crew and every encounter are set in **The Lambent Zenith's Last Voyage**.
 
 > [!readaloud]
-> You step through the doorway, your feet leave the floor, and all the weight goes out of your body. Silver stretches away in every direction, the same above you as below, with wisps of white and gray curling through it and small lights drifting between them. The air is easy to breathe, and nothing makes a sound. Behind you the doorway hangs open in the silver with no wall around it, and when you think about turning toward it, your body begins to turn.
+> As you step through the doorway, your feet leave the floor and all the weight goes out of your body. Silver stretches away in every direction, the same above you as below. Wisps of white and gray curl through it, and small lights drift between them. The air is easy to breathe, and nothing makes a sound. Behind you the doorway hangs open in the silver with no wall around it. As soon as you think of facing it, your body begins to turn.
