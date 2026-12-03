@@ -4,10 +4,10 @@
 >
 > - **Role:** The world where the party hunts Lord Soth, a general of Vecna.
 > - **Featured in:** **The Sorrow of Dargaard Keep** (Chapter 6, level 15).
-> - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, which opens in Nightlund.
+> - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, opens in Nightlund.
 > - **Rule, moons:** Solinari feeds good magic, Lunitari feeds neutral magic and Nuitari feeds dark magic.
 
-Krynn is a world of the multiverse whose land is still scarred by the Cataclysm, the punishment its gods sent down about three hundred years ago.
+Krynn is a world of the multiverse whose land is still scarred by the Cataclysm, which struck about three hundred years ago.
 
 **At a Glance**
 
@@ -20,31 +20,31 @@ Krynn is a world of the multiverse whose land is still scarred by the Cataclysm,
 
 ## The Cataclysm
 
-About three hundred years ago the gods punished Krynn for the pride of the Kingpriest of Istar, whose empire spanned eastern Ansalon. A burning mountain fell on Istar and sent the whole empire beneath the waves, and the water that covers it is now called the Blood Sea of Istar. The same blow split the empire of Ergoth into two nations, and a new sea appeared where there had been none. Millions died, and the survivors found the coasts and the nations of Ansalon redrawn around them.
+The gods sent the Cataclysm to punish the pride of the Kingpriest of Istar, whose empire spanned eastern Ansalon. A burning mountain fell on Istar and sank the whole empire beneath what is now the Blood Sea of Istar. The same blow split the empire of Ergoth into two nations, and a new sea appeared where there had been none. Millions died, and the survivors found the coasts and the nations of Ansalon redrawn around them.
 
 ## Ansalon
 
-Ansalon is the main continent of Krynn, and humans, elves and kender, among other peoples, live in the nations the Cataclysm left behind. Solamnia was once a mighty empire and has fallen from its glory. After the Cataclysm the province of Knightlund was cut away from Solamnia and renamed Nightlund. It lies north of Lemish and Throt under a sky of ash-gray cloud that never breaks, and Dargaard Keep stands in the northern Dargaard Mountains. **Dargaard Keep and Nightlund** describes the province and the keep.
+Humans, elves, kender and other peoples live on Ansalon, the main continent of Krynn, in the nations that remain. Solamnia was once a mighty empire and has fallen from its glory. After the Cataclysm the province of Knightlund was cut away from Solamnia and renamed Nightlund. It lies north of Lemish and Throt under a sky of ash-gray cloud that never breaks, and Dargaard Keep stands in the northern Dargaard Mountains. **Dargaard Keep and Nightlund** describes the province and the keep.
 
 ## The Knights of Solamnia
 
-The Knights of Solamnia are the most storied knighthood on Ansalon, an order founded to guard Solamnia and the whole continent. After the Cataclysm many people blamed the Knights for failing to protect the continent, and the order was persecuted. Lord Loren Soth was counted among the greatest of them, once the most honored of knights. He could have prevented the Cataclysm and did not, and he is now the Knight of the Black Rose, the death knight who holds Dargaard Keep. **Dargaard Keep and Nightlund** tells his story.
+Founded to guard Solamnia and the whole continent, the Knights of Solamnia are the most storied knighthood on Ansalon. After the Cataclysm many people blamed the order for failing to protect the continent, and it faced persecution. Lord Loren Soth ranked among its greatest, once the most honored of knights, yet he could have prevented the Cataclysm and did not. He is now the Knight of the Black Rose, the death knight who holds Dargaard Keep. **Dargaard Keep and Nightlund** tells his story.
 
 ## The Three Moons
 
-Krynn has three moons, and each is the face of one of the gods of magic. Solinari, the white moon, feeds good magic and favors abjuration and divination. Lunitari, the red moon, feeds neutral magic and favors illusion. Nuitari, the black moon, feeds dark magic and favors arcane secrets, and only people who draw on its magic can see it, so to everyone else the sky holds only two moons.
+Each of Krynn's three moons is the face of one of the gods of magic. Solinari, the white moon, feeds good magic and favors abjuration and divination. Lunitari, the red one, favors illusion and feeds neutral magic. Nuitari, the black one, feeds dark magic and favors arcane secrets. Only people who draw on its magic can see it, so to everyone else the sky holds only two.
 
 ## The Gods
 
-Paladine is the good god of rulers and guardians, and the Knights of Solamnia counted him as their chief god in ancient times. He stands against all the gods of evil, above all Takhisis, the Queen of Darkness, whom other worlds know as Tiamat. Gilean, the neutral god of knowledge, is brother to them both. Mishakal is the goddess of healing. Solinari, Lunitari and Nuitari are gods as well as moons, and many lesser gods hold portfolios of their own.
+In ancient times the Knights of Solamnia counted Paladine, the good god of rulers and guardians, as their chief god. Every god of evil is his enemy, most of all Takhisis, the Queen of Darkness, whom other worlds know as Tiamat. Brother to them both, Gilean is the neutral god of knowledge. Healing belongs to the goddess Mishakal. The three gods of magic, Solinari, Lunitari and Nuitari, are moons as well, and many lesser gods hold portfolios of their own.
 
 ## The Irda
 
-The Irda are a reclusive, inherently magical people who rarely use weapons in combat. Eleos, the party's ally on Krynn, is an Irda monk of the Way of Mercy and a follower of Mishakal. **Dargaard Keep and Nightlund** says more about him.
+A reclusive, inherently magical people, the Irda rarely use weapons in combat. Eleos, the party's ally on Krynn, is an Irda monk of the Way of Mercy and a follower of Mishakal. **Dargaard Keep and Nightlund** says more about him.
 
 ## In the Hunt
 
-The party comes to Krynn in **The Sorrow of Dargaard Keep** to find and end Lord Soth, and **The General Hunt** and **Vecna's Link** explain why the hunt leads here. The Link draws them to Nightlund, where Soth rules Dargaard Keep and the undead who serve him. **Dargaard Keep and Nightlund** covers the keep, and **Lord Soth's Legion** describes his army.
+The party comes to Krynn in **The Sorrow of Dargaard Keep** to find and end Lord Soth. **The General Hunt** and **Vecna's Link** explain why the hunt leads here. The Link draws them to Nightlund, where Soth rules Dargaard Keep and the undead who serve him. **Dargaard Keep and Nightlund** covers the keep, and **Lord Soth's Legion** describes his army.
 
 > [!gamemaster]**DM Notes**
 >
