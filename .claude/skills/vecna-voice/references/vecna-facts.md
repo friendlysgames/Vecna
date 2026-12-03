@@ -53,6 +53,20 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
   - **Moment of Clarity:** the DM reveals a hint about a current puzzle, a present enemy's weakness, or an NPC's true intention.
   - **Reality Rebuke:** one creature the party can see has disadvantage on all saving throws until the end of its next turn.
 - **Keep:** secrets held into Chapter 11 grant a cumulative bonus.
+- **Character secrets (user ruling R1).** Every character secret a PC holds and has not spent counts toward the Keeping Secrets table in Chapter 11. They count silently: the DM does not announce "You have learned a powerful secret" and the party makes no decision. They are in the pool from the start. Secrets learned in play are announced and counted as before. A PC with no character secret adds none.
+- **The chosen character secrets (user ruling R2).** The campaign is written for one party. There are three character secrets, numbered as in the original d12 table: 1 The Survivor's Debt (Daelilah), 3 The Infernal Contract (Rudolph), 4 The Forbidden Text (Anya). Morana has none. The other nine (2, 5 to 12) were removed from the guides and are in git history. There is no d12 table any more.
+
+## The party (source: `sources/campaign-bible.md`, DM-only, contains Kas spoilers)
+
+| PC | Species and class | Character secret |
+|---|---|---|
+| Anya Stonepond | Tortle Wizard (Abjurer) | The Forbidden Text |
+| Daelilah Amanyova | Aasimar Paladin (carries the Sunsword) | The Survivor's Debt |
+| Rudolph Ismarkovich | Half-Elf Monk (Astral Self) | The Infernal Contract |
+| Morana Belasco | Dhampir Bard (College of Spirits) | None |
+
+- Anya, Daelilah and Rudolph are childhood friends. Daelilah and Rudolph are cousins.
+- Chapter 5 (Mordent) centres on Daelilah. The Infernal Contract is called in during Chapter 8 (Avernus). Morana's father Escher Belasco appears in Chapter 1.
 
 | Secrets kept | Benefit in the final battle |
 |---|---|
