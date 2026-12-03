@@ -47,9 +47,9 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 |---|---|
 | `campaign/Chapter_by_chapter_remix_1.txt` | The 11-chapter outline. Treat as the master plot. |
 | `campaign/guides/dm-guide/` | DM Guide: Session 0, triggers, character flaws, bonds and secrets (flaws and bonds in full tables, secrets trimmed to the party's chosen three), secret explanations, history of the multiverse, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions. |
-| `campaign/guides/players-guide/` | 8 pages: welcome, setting expectations, flaws, bonds, secrets, Vecna's Link, the Power of Secrets, milestone progression. Spoiler-free. |
-| `campaign/setting/multiverse/` | 13 pages: lore of the multiverse and one page per plane, world or realm. |
-| `campaign/setting/organizations/` | 6 pages: factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Lord Soth's Legion, forces of Tiamat. The Ulmist Inquisition and the Blue Fire Wardens were cut (user ruling). Four more faction pages are planned (Academy, Lolth's Forces, Kas's Ambush Force, Vecna's Last Guard). |
+| `campaign/guides/players-guide/` | Welcome, setting expectations, flaws, bonds, secrets, Vecna's Link, the Power of Secrets, milestone progression, triggers and accommodations. Spoiler-free. |
+| `campaign/setting/multiverse/` | Lore of the multiverse and one page per plane, world or realm. |
+| `campaign/setting/organizations/` | Factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Lord Soth's Legion, forces of Tiamat. The Ulmist Inquisition and the Blue Fire Wardens were cut (user ruling). Four more faction pages are planned (Academy, Lolth's Forces, Kas's Ambush Force, Vecna's Last Guard). |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
@@ -95,7 +95,7 @@ Resolve these before treating the files as final. Do not silently pick a side.
 - **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
   - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
   - `sigil-side-quests.md` expands the gazetteer's other hooks. It assumes the Cobalt Soul and Alustriel as faction hand-offs.
-  - The *Chime of Exile* (Kas's banishment device) appears only in the Chapter 2 draft, not in the outline or introduction.
+  - The *Chime of Exile* (Kas's banishment device) is in the Chapter 2 draft and in the published adventure's Chapter 2, where Kas, posing as Mordenkainen, retrieves it from one of the sanctum's cabinets. In the source it is Alustriel's property and can send Vecna back to Oerth. It is not in the outline or the remix guides, so whether it carries over is still open.
 - **Viewer scope (decided).** The viewer shows only finished campaign content, the guides and setting journals. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---

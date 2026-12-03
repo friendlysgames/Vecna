@@ -87,8 +87,9 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 
 ## The Wizards Three (user rulings)
 
-- **They are not a proper faction.** They banded together. They have no formal name beyond "Wizards Three", no emblem, no membership, no hierarchy and no ties to other factions. Do not invent any. Write them as an alliance of three archmages, not an order or an institution.
+- **They are not a proper faction.** They banded together. They have no formal name beyond "Wizards Three", no emblem, no membership, no hierarchy and no ties to other factions. Do not invent any. Write them as an alliance of three archmages, not an order, a guild or an institution. Both "alliance" and "council" are right (user ruling), so leave either word where a page already uses it, including the outline and DM 10.
 - **Tasha is both.** The Witch Queen of Prismeer answered Alustriel's call and sent a version of herself from when she was just Tasha. The Tasha in the sanctum is that younger version. Do not call the party's Tasha "the Witch Queen", and do not give her the Witch Queen's deeds (for example, authorship of the *Demonomicon*) without a backing file.
+- **What they know (user ruling).** They give the party an extensive library and their knowledge of the places the party visits. They may know nothing about a general, but they may know about the place the party is heading for. They locate only the first general; after that Vecna's Link guides the party. Do not write that they research every general's abilities.
 - **Kas's epithet is "the Betrayer"** (DM 08, DM 09, the bible). The Chapter 2 draft's "the Destroyer" is superseded.
 - **Alustriel's Silverymoon tenure has no stated length.** The files disagree (decades, over a century, centuries). Say only that she was High Mage of Silverymoon.
 
