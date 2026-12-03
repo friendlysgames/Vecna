@@ -130,7 +130,7 @@ If any of these readings is wrong, the user can correct it; each was a short ins
 - **Quotes inside the style skills come from Ember** (verbatim reference text such as Krafton and Helkas). They are not Vecna canon. The Ember zip is `01 - Ember.zip`.
 - **`GM` still appears** in `dnd-adventure-converter` (intentional), in `md2html.py` and `viewer-template.html` (legacy `[GM]` tokens), and the block type stays `gamemaster`. Do not "fix" those.
 - **Grep false positives:** "sharper" matches "harper" in `dnd-adventure-text` and `boss-design`; "matches" matches "Ches". Neither is a Waterdeep leftover.
-- **`settings.json` and merging.** This session removed `mcp__github__merge_pull_request` from the allow list, reading "Change settings.json" as tightening permissions. CLAUDE.md now says Claude merges its own PRs. Merges were done through `gh api`, which that entry does not govern, but the two instructions point in opposite directions. The user should say whether to restore the entry.
+- **`settings.json` and merging.** This session first removed `mcp__github__merge_pull_request` from the allow list, then restored it at the user's instruction ("Restore it"), because CLAUDE.md has Claude merge its own pull requests. The model pins stay removed. The restore is committed on the feature branch only, because opening a pull request for it falls outside the handoff exception.
 - **Default branch is `claude/new-session-vrhhwr`**, not `main`. The Pages workflow triggers on `main` or `master`, so it will not fire on this repo until that is settled.
 
 ---
