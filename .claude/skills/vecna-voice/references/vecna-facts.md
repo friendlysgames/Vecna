@@ -41,7 +41,7 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
 
 ## Vecna's Link
 
-- Gained at the end of Chapter 1. Acts as an in-world compass toward the next closest or most vulnerable general, narrated as a shared feeling, recurring dream or physical sensation.
+- Gained partway through Chapter 1, before the party reaches Evernight (user ruling). Acts as an in-world compass toward the next closest or most vulnerable general, narrated as a shared feeling, recurring dream or physical sensation.
 - After the first general is located by the Wizards Three, it guides the party onward. It lets them bypass the generals' protections.
 - The DM Guide (Vecna's Link page) calls it "the central narrative and mechanical device of the campaign" and gives it two functions: **guidance** (a compass toward the next closest or most vulnerable general) and **bypassing protections** (it lets the party locate and target generals whom powerful magic would otherwise hide). It writes no further rules, no numbers and no checks. Do not invent any.
 
@@ -106,6 +106,13 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 ## Van Richten's Academy (user statement)
 
 - **Van Richten's Academy of Monster Hunters is the user's own homebrew.** No published book, mirror or wiki mentions it, so an empty search is expected and is not a gap. Take everything about it from the campaign files (DM 18, the NPC profiles, the outline) and the Chapter 5 and Chapter 1 reference. Published canon applies only to the real people and places around it: Rudolph Van Richten, Barovia, Argynvostholt, the Domains of Dread. Do not flag the Academy, its Dean, Archivist or Headmistress, or its Wild Cards as unbacked.
+
+## Barovia, Mordent and the Apparatus (user rulings)
+
+- **Barovia is no longer a Domain of Dread.** It has been reintegrated into the Forgotten Realms; Van Richten's Academy stands in it. Say "was the domain of Strahd", never "is".
+- **Vecna's Link is gained partway through Chapter 1, before the party reaches Evernight, which is also in Chapter 1.** Not at the end of the chapter, and not in Evernight.
+- **Mordent's one Darklord is Lord Wilfred Godefroy.** Strahd's halves and Azalin are prisoners in his domain, not Darklords. A Darklord is the being a domain's demiplane is tailored to.
+- **The Apparatus.** Strahd and the lich Azalin built it together to escape Mordent, and it split them both. Strahd became the good Alchemist and the evil Creature. Azalin, as his lore says, became Firan and Darcalus Rex. Azalin got out of Mordent and Strahd did not. The NPC profile line that has Azalin "leashed" by the Creature in Chapter 5 no longer fits this and awaits the user's Chapter 5 decision.
 
 ## Ritual components and devices
 

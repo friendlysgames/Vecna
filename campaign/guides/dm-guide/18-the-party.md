@@ -64,4 +64,4 @@ Three of the four characters hold a secret: The Forbidden Text, The Survivor's D
 
 ## Where the Party Is
 
-The party is on the *Lambent Zenith* in Chapter 3, The Lambent Zenith's Last Voyage, at level 12. They gained Vecna's Link at the end of Chapter 1. Kas has already shaped their course as "Mordenkainen," and Anya has not yet begun to suspect him.
+The party is on the *Lambent Zenith* in Chapter 3, The Lambent Zenith's Last Voyage, at level 12. They gained Vecna's Link partway through Chapter 1. Kas has already shaped their course as "Mordenkainen," and Anya has not yet begun to suspect him.
