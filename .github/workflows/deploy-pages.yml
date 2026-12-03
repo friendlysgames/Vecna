@@ -2,7 +2,7 @@ name: Deploy Campaign Compendium to GitHub Pages
 
 on:
   push:
-    branches: [main, master]
+    branches: [main, master, claude/new-session-vrhhwr]
     paths:
       - "campaign/**"
       - ".claude/skills/update-campaign-viewer/references/viewer-template.html"

@@ -123,7 +123,7 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 
 `scripts/build-viewer.py` reads every `.md` file under `campaign/` (skipping `campaign/structure/`), converts callouts to Foundry-style HTML with `foundry-journal/scripts/md2html.py`, and writes `docs/index.html` from the template in `.claude/skills/update-campaign-viewer/references/viewer-template.html`. Styling is `docs/ember.css` plus `docs/assets/`, which is still the Ember look. **The CSS is to be changed later to fit this campaign.**
 
-`.github/workflows/deploy-pages.yml` rebuilds the viewer and deploys `docs/` to GitHub Pages on every push to `main` or `master` that touches `campaign/**`, `docs/**`, the template or the build script. `docs/index.html` is generated and gitignored. Never hand-edit it. GitHub Pages must be set to the "GitHub Actions" source in the repository settings before the first deploy works.
+`.github/workflows/deploy-pages.yml` rebuilds the viewer and deploys `docs/` to GitHub Pages on every push to `main`, `master` or the default branch `claude/new-session-vrhhwr` that touches `campaign/**`, `docs/**`, the template or the build script. `docs/index.html` is generated and gitignored. Never hand-edit it. GitHub Pages must be set to the "GitHub Actions" source in the repository settings before the first deploy works.
 
 ---
 
