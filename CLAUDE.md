@@ -50,6 +50,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/guides/players-guide/` | Welcome, setting expectations, flaws, bonds, secrets, Vecna's Link, the Power of Secrets, milestone progression, triggers and accommodations. Spoiler-free. |
 | `campaign/setting/multiverse/` | Lore of the multiverse and one page per plane, world or realm. |
 | `campaign/setting/organizations/` | Factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Lord Soth's Legion, forces of Tiamat. The Ulmist Inquisition and the Blue Fire Wardens were cut (user ruling). Four more faction pages are planned (Academy, Lolth's Forces, Kas's Ambush Force, Vecna's Last Guard). |
+| `campaign/setting/places/` | One lore page per place the party visits (Ank'Harel and Marquet first; more come with each batch). New journal, one page per place, in chapter order. |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
@@ -73,7 +74,7 @@ campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-no
 campaign/locations/slug/     area-overview.md and keyed rooms
 campaign/npcs/               NPC pages
 campaign/guides/             players-guide/, dm-guide/, secrets tracker
-campaign/setting/            multiverse/, organizations/   (lore and faction pages)
+campaign/setting/            multiverse/, organizations/, places/   (lore, faction and place pages)
 ```
 
 `sources/` holds the published adventure JSON and `sources/SOURCE_GUIDE.md`, which maps it. Read the guide before working from the source. Remix planning drafts such as the Sigil gazetteer live in `campaign/` as `.txt`, not in `sources/`.

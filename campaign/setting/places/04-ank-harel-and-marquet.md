@@ -58,7 +58,7 @@ The Hands of Ord enforce the laws of Ank'Harel, which rest on the Code of Ord. J
 
 **J'mon Sa Ord** (lawful neutral, they/them). The Soul of the Jeweled City has ruled Ank'Harel since its founding and rarely appears in public. Slender, androgynous and beautiful, J'mon has black eyes whose pupils burn like molten metal.
 
-**Jamil A'alithiya**, High Curator of the Temple of the Mentor, appears in **The Cobalt Soul**.
+**Jamil A'alithiya**, High Curator of the Marquesian archive, appears in **The Cobalt Soul**.
 
 ## In the Hunt
 
@@ -68,7 +68,7 @@ The Hands of Ord enforce the laws of Ank'Harel, which rest on the Code of Ord. J
 >
 > - **J'mon's true form:** J'mon Sa Ord is Devo'ssa, an ancient brass dragon and the city's guardian. Devo'ssa fought Thordak in the battle for the city.
 > - **The Curator of Whispers:** A general of Vecna works in the city. The NPC profile makes the Curator a rakshasa that passes as a collector or scholar in high society. Published Exandria has nothing on it, so it's remix only.
-> - **Canon over the reference:** The Chapter 4 reference put the Ord Bastion in the Alluvium District, stressed Marquet's desert heat and used Marquesian as a stand-in for Common. This page follows canon on all three.
+> - **Canon over the reference:** The Chapter 4 reference stressed Marquet's desert heat and used Marquesian as a stand-in for Common. This page follows canon on both, and canon puts the Ord Bastion in the Sand-Herald District.
 
 > [!readaloud]
 > You step out of the doorway into dry heat that settles on your shoulders at once. Sandstone buildings with pointed roofs and painted murals crowd the red cobblestone street, and strips of colored cloth hang between them, stirring in a faint breeze. Above the rooftops, a palace of blue towers trimmed in turquoise catches the sun. A canal of green water glints between two houses. From somewhere close comes the noise of a bazaar, with merchants calling and carts rattling over stone, while the smell of spiced meat drifts down the street.
