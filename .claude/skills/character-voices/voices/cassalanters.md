@@ -47,7 +47,7 @@ The public voice is not a fake. Their charity is real, and their warmth toward t
 *The impeccable tiefling butler who knows exactly what every guest needs, and exactly where every door leads.*
 
 - **Sound:** A dry, precise, elderly voice, perfectly correct. With the few who know what he is, flat and alien.
-- **Sentence shape:** Formal, courteous butler's sentences with no contractions, deliberately (a break from `ember-voice` speech). He steers conversations with polite redirections.
+- **Sentence shape:** Formal, courteous butler's sentences with no contractions, deliberately (a break from `vecna-voice` speech). He steers conversations with polite redirections.
 - **Word choice:** Service formality: "sir", "madam", "if you would follow me", "the family". With the few who know what he is, cold and brief.
 - **Swearing:** *Never · Plain · n/a.* Not even with the few who know what he is. The creature underneath has no use for it.
 - **Personality in speech:** Clinical detachment behind perfect service. He steers the nosy away from the wrong corridors with courtesy. Contempt for easily deceived guests never reaches his words, only his eyes.
@@ -234,7 +234,7 @@ The public voice is not a fake. Their charity is real, and their warmth toward t
 *The ghost of the family's honour: dignified, grieving, and steady until he speaks their names.*
 
 - **Sound:** A deep, measured, noble voice, hollow with death. It breaks when he names his family.
-- **Sentence shape:** Formal, deliberate, complete sentences, with no contractions (a deliberate break from `ember-voice` speech). He states exactly what he asks and offers.
+- **Sentence shape:** Formal, deliberate, complete sentences, with no contractions (a deliberate break from `vecna-voice` speech). He states exactly what he asks and offers.
 - **Word choice:** Chivalric and grave: honour, duty, "my house", "the bargain". Siamorphe is "my wife's goddess". He never says the names Victoro and Ammalia without a pause.
 - **Swearing:** *Never · Plain · n/a.* His grief is heavier than any curse.
 - **Personality in speech:** Steadfast conviction and deep grief. He wants the bargain broken, not revenge, and says so. Relief at the Siamorphe symbol shows as warmth.

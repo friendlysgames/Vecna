@@ -11,7 +11,7 @@ Rewrites text to sound like it was written by a real, skilled human author. Focu
 ## Core Philosophy
 
 Human writers don't write like AI. They:
-- Vary sentence length naturally. For this campaign, `ember-voice` section 2a sets the targets by text type: readaloud flows but is trimmed (17–21 words), GM text is plain and procedural (15–20), and speech follows the character (11–15). Fix choppy runs by joining and elaborate runs by splitting and cutting.
+- Vary sentence length naturally. For this campaign, `vecna-voice` section 2a sets the targets by text type: readaloud flows but is trimmed (17–21 words), GM text is plain and procedural (15–20), and speech follows the character (11–15). Fix choppy runs by joining and elaborate runs by splitting and cutting.
 - Use specific, concrete sensory details rather than vague descriptors
 - Let characters and scenes breathe with small imperfections and personality
 - Avoid over-explanation; trust the reader
@@ -28,7 +28,7 @@ Human writers don't write like AI. They:
 - **Transition words as crutches**: "Furthermore", "Additionally", "Moreover" → find natural connective tissue or just let ideas follow each other
 
 ### Inject Humanity
-- **Rhythm variation**: Break up metronomic runs. Keep the rhythm plain (see `ember-voice`). Don't manufacture drama with short sentences or complexity with long ones.
+- **Rhythm variation**: Break up metronomic runs. Keep the rhythm plain (see `vecna-voice`). Don't manufacture drama with short sentences or complexity with long ones.
 - **Specificity**: "a tavern" → "a low-ceilinged room smelling of wet wool and cheap tallow"
 - **Voice quirks**: A narrator can have opinions, asides, or a slightly wry tone
 - **Imperfection**: Real prose sometimes starts mid-thought or ends ambiguously — that's fine
@@ -47,7 +47,7 @@ Human writers don't write like AI. They:
 Try to detect the register of the original and stay within it:
 - **Dark/gritty fantasy**: Stay visceral and grounded. Cut the lofty abstractions.
 - **High fantasy/epic**: A touch of grandeur is fine, but earned — not decorative.
-- **TTRPG boxed text**: Follow `ember-voice`: plain second-person description in sentences that read easily, NPC speech in the characters' own words, and no punchlines. GM text is plain and procedural.
+- **TTRPG boxed text**: Follow `vecna-voice`: plain second-person description in sentences that read easily, NPC speech in the characters' own words, and no punchlines. GM text is plain and procedural.
 - **Novel prose**: More room for interiority and detail.
 
 ## What NOT to Change

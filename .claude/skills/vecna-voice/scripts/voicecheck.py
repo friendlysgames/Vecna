@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Measure a campaign .md file against Ember's voice and flag AI tells.
+"""Measure a campaign .md file against the baseline voice and flag AI tells.
 
 Usage: python3 voicecheck.py FILE.md [FILE.md ...]
 
 Splits each file into narration (readaloud blocks, minus speech), speech
 (`> >` lines and quoted qna answers) and GM prose (everything else), prints
-sentence statistics next to Ember's measured baseline, and lists every line
+sentence statistics next to the baseline figures, and lists every line
 that trips a tell pattern. Exit code 1 when any hard tell is found.
 """
 import re
 import sys
 
-# Measured on the Ember export (quests, standalone events, area walkthroughs).
+# PROVISIONAL baseline, measured on the Ember export (a Level 3 fantasy adventure),
+# not on Vecna text. Re-measure once one finished Vecna chapter exists (open item O2).
 BASELINE = {
     "narration": {"avg": 21.0, "short": 5, "long": 17, "dash": 2.4},
     "speech": {"avg": 14.5, "short": None, "long": None, "dash": 4.0},
@@ -108,10 +109,10 @@ def check(path):
         if not st:
             continue
         b = BASELINE[kind]
-        row = f"  {kind:<9} {st['words']:>5} words  avg sentence {st['avg']:4.1f} (Ember {b['avg']})"
+        row = f"  {kind:<9} {st['words']:>5} words  avg sentence {st['avg']:4.1f} (base {b['avg']})"
         if b["short"] is not None:
-            row += f"  <=7w {st['short']:3.0f}% (Ember {b['short']}%)  >=30w {st['long']:3.0f}% (Ember {b['long']}%)"
-        row += f"  em-dash/1kw {st['dash']:4.1f} (Ember {b['dash']})"
+            row += f"  <=7w {st['short']:3.0f}% (base {b['short']}%)  >=30w {st['long']:3.0f}% (base {b['long']}%)"
+        row += f"  em-dash/1kw {st['dash']:4.1f} (base {b['dash']})"
         print(row)
     hard = 0
     for kind, n, text in items:

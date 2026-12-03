@@ -14,7 +14,7 @@ For **visual formatting** (HTML classes, sidebar callout types, `[!info]` / `[!c
 
 ## Voice and Register
 
-Adventure text addresses the GM directly in second person: "you", "the party", "the characters." It is a colleague briefing a colleague: plain, complete and friendly, never cinematic. Sentence-level voice for every kind of adventure text follows `ember-voice`.
+Adventure text addresses the GM directly in second person: "you", "the party", "the characters." It is a colleague briefing a colleague: plain, complete and friendly, never cinematic. Sentence-level voice for every kind of adventure text follows `vecna-voice`.
 
 **Do:** "The goblins spot the party and draw their weapons."
 **Don't:** "If the goblins see the player characters, they will draw their weapons and prepare to fight."
@@ -22,7 +22,7 @@ Adventure text addresses the GM directly in second person: "you", "the party", "
 - Present tense for descriptions of static spaces and persistent facts.
 - Past tense only for backstory, history, or what has already happened in-world before the party arrived.
 - No padding. Say it once, precisely.
-- Contractions are normal everywhere, as in Ember: most common in NPC speech, common in GM prose, occasional in read-aloud narration.
+- Contractions are normal everywhere, as in published adventures: most common in NPC speech, common in GM prose, occasional in read-aloud narration.
 
 ---
 
@@ -57,7 +57,7 @@ A conditional readaloud is introduced in the surrounding GM prose: "If X, read o
 
 ### Voice
 
-**The voice of all read-aloud text is set by `ember-voice`.** Read it before writing any read-aloud; its rules, numbers and examples override anything here. In short:
+**The voice of all read-aloud text is set by `vecna-voice`.** Read it before writing any read-aloud; its rules, numbers and examples override anything here. In short:
 - Plain, generous, literal description in flowing sentences of about 21 words.
 - The wide shot first, then the person or thing that matters, then their speech or the detail that invites the party to act.
 - NPCs speak in their own chatty words, introduced by a physical action tag.
@@ -255,9 +255,9 @@ If a portcullis or barrier has an unusual resolution method, note that too: "The
 
 ## Block Usage
 
-This skill does not define block HTML or syntax. Use the `foundry-journal` skill for that. However, the *purpose* of different Ember blocks maps to adventure text sections as follows:
+This skill does not define block HTML or syntax. Use the `foundry-journal` skill for that. However, the *purpose* of the campaign's blocks maps to adventure text sections as follows:
 
-| Adventure content | Ember block |
+| Adventure content | Campaign block |
 |---|---|
 | Narration read aloud to players | `[!readaloud]` |
 | GM-only event context, summaries, outcomes, next steps | `[!gamemaster]` |

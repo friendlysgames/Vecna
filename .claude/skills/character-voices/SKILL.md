@@ -5,13 +5,13 @@ description: >
   Notable Figures (124 profiles: Jarlaxle and his Zardoz Zord cover are separate) (sound, sentence shape, word choice, how personality shows in speech, quirks,
   signature phrases, what they never say, sample lines), one doc per faction group. Load it
   whenever writing or revising NPC dialogue, qna answers, readaloud speech, or social blocks, and
-  whenever a GM needs to perform a character at the table. Works with ember-voice, which sets the
+  whenever a GM needs to perform a character at the table. Works with vecna-voice, which sets the
   narration around the speech.
 ---
 
 # Character Voices
 
-`ember-voice` sets the narrator's voice: plain, friendly and easy to read. Colour belongs to the characters, and this skill holds that colour. Every Notable Figure has a profile here that says how they sound, so that Mirt, Davil and Jarlaxle never sound like the same person reading different lines.
+`vecna-voice` sets the narrator's voice: plain, friendly and easy to read. Colour belongs to the characters, and this skill holds that colour. Every Notable Figure has a profile here that says how they sound, so that Mirt, Davil and Jarlaxle never sound like the same person reading different lines.
 
 ## Where the profiles live
 
@@ -69,12 +69,12 @@ Every profile uses this shape. Keep each field to one to three lines.
    - how directly they answer
 
    Read a line with the name removed. If it could belong to three other characters, the voice is not done.
-3. **Signature phrases are habits, not slogans.** A signature phrase is something a person really says again and again: a greeting, an oath, a pet name, a filler, a way of closing a deal. It is never a poster-worthy aphorism. `ember-voice` bans those, and a catchphrase that sounds like one is still an AI tell. Use a signature phrase at most once or twice per event, so it stays theirs and does not become a gag.
+3. **Signature phrases are habits, not slogans.** A signature phrase is something a person really says again and again: a greeting, an oath, a pet name, a filler, a way of closing a deal. It is never a poster-worthy aphorism. `vecna-voice` bans those, and a catchphrase that sounds like one is still an AI tell. Use a signature phrase at most once or twice per event, so it stays theirs and does not become a gag.
 4. **Quirks are light.** A quirk shows up once in a speech, not in every sentence. Accents and dialects are suggested with word choice and rhythm, never with phonetic spelling ("Oi'll be 'avin' that").
 5. **Personality comes through what they choose to say.** A greedy character steers toward money, a frightened one hedges and over-explains, and a proud one corrects small details. Adjectives in the tag line can't do this job; the words have to.
 6. **Secrets stay secret.** A voice never leaks what the character hides. The Cassalanters sound devout, generous and well bred, and nothing in their speech hints at infernalism (CLAUDE.md: suspicion only, never knowledge). Jarlaxle has a separate profile for his Zardoz Zord persona, and as Zardoz he never sounds like Jarlaxle. A hidden identity gets its own cover voice and a note on what slips when the cover strains.
 7. **Voices evolve with phases.** Where a Notable Figures page has phases or states (Davil before and after his arrest, the Xanathar's moods, the villains' escalation), the profile says how the voice changes in each.
-8. **Speech still follows `ember-voice`** for rhythm (speech averages about 14 words a sentence, with contractions, hesitations and ordinary talk), except where a profile deliberately goes against it. A terse soldier talks in short sentences; a pompous noble never contracts. Those deliberate breaks are written into the profile.
+8. **Speech still follows `vecna-voice`** for rhythm (speech averages about 14 words a sentence, with contractions, hesitations and ordinary talk), except where a profile deliberately goes against it. A terse soldier talks in short sentences; a pompous noble never contracts. Those deliberate breaks are written into the profile.
 9. **Existing lines are canon.** Quoted lines already in the campaign stay as written. A profile is built to fit them.
 10. **Sample lines show a voice. They are not facts.** The details inside a sample line (a shipment, a song, a street) are there to demonstrate how the character talks. Never lift them into quest content as facts; write new lines from the event's own facts.
 
@@ -119,7 +119,7 @@ Every profile uses this shape. Keep each field to one to three lines.
 
   A Stingy speaker's one curse and a Pearls speaker's gem are the lines players remember, so spend them on big moments. Punctuation swearers should be written consistently, or the voice goes flat.
 - Each profile's **Swearing** field says how the character swears: never, mild, casual, filthy, or only when pushed past a limit. That makes a sudden curse from a careful speaker land.
-- The narrator doesn't swear. The readaloud narration stays in `ember-voice`'s plain voice, and the profanity lives inside the quotation marks.
+- The narrator doesn't swear. The readaloud narration stays in `vecna-voice`'s plain voice, and the profanity lives inside the quotation marks.
 - Profanity is not a tell, and `voicecheck.py` doesn't flag it.
 
 ## How to use a profile when writing dialogue
@@ -128,4 +128,4 @@ Every profile uses this shape. Keep each field to one to three lines.
 2. Write the line in their sentence shape and vocabulary, then check it against Never.
 3. Pick the tag line from Quirks for the readaloud beat before they speak.
 4. Use a signature phrase only where it fits naturally, and no more than once or twice per event.
-5. Run `ember-voice`'s `voicecheck.py`. Speech that is short on purpose (a clipped soldier, a monosyllabic thug) is exempt from the sentence-length target. It is never exempt from the tells.
+5. Run `vecna-voice`'s `voicecheck.py`. Speech that is short on purpose (a clipped soldier, a monosyllabic thug) is exempt from the sentence-length target. It is never exempt from the tells.

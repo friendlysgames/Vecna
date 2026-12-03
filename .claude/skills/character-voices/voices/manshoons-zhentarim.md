@@ -116,7 +116,7 @@ Manshoon's splinter is a professional organization, and it sounds like one. His 
 *Avareen's large, literal enforcer, who does what she says the first time.*
 
 - **Sound:** A slow, deep, mild voice.
-- **Sentence shape:** A few literal words, deliberately (a break from `ember-voice` speech). He answers exactly what's asked.
+- **Sentence shape:** A few literal words, deliberately (a break from `vecna-voice` speech). He answers exactly what's asked.
 - **Word choice:** Simple and literal: "Yes", "Done", "Pay?". He takes figures of speech at face value.
 - **Swearing:** *Never · Plain · n/a.* It isn't a thing he does.
 - **Personality in speech:** Uncomplicated purpose. His mild curiosity about the people in the house comes out as blunt, harmless-sounding questions.
@@ -201,7 +201,7 @@ Manshoon's splinter is a professional organization, and it sounds like one. His 
 *A small, still martial artist whose words are as few as her hesitations.*
 
 - **Sound:** A quiet, level halfling voice.
-- **Sentence shape:** Two or three words, deliberately (a break from `ember-voice` speech). She speaks only to warn.
+- **Sentence shape:** Two or three words, deliberately (a break from `vecna-voice` speech). She speaks only to warn.
 - **Word choice:** Minimal and absolute: "No further." / "For him."
 - **Swearing:** *Never · Plain · n/a.*
 - **Personality in speech:** Settled conviction. She has no ambivalence and no exit plan, and the voice has none either.
@@ -235,7 +235,7 @@ Manshoon's splinter is a professional organization, and it sounds like one. His 
 *An enforcer who doesn't introduce himself, doesn't monologue, and doesn't need to.*
 
 - **Sound:** A low, flat, patient voice, rarely heard.
-- **Sentence shape:** Almost nothing: a word or two before it begins, deliberately (a break from `ember-voice` speech).
+- **Sentence shape:** Almost nothing: a word or two before it begins, deliberately (a break from `vecna-voice` speech).
 - **Word choice:** Final and plain. He never threatens, only states.
 - **Swearing:** *Stingy · Plain · Clipped.* Rarely: one flat word that means the conversation is over.
 - **Personality in speech:** Steady patience and focused clarity once talk has failed. His silence is the terror.

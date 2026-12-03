@@ -1,29 +1,29 @@
 ---
-name: ember-setting-style
+name: vecna-setting-style
 description: >
-  Ember-derived voice and sentence-level style for SETTING and GM GUIDANCE TEXT in the Waterdeep
-  campaign: lore, history, myths, deities, organizations, Notable Figures pages, ward and location
-  gazetteer entries, the Players' Guide, the GM Guide, the Trollskull Manor Guide, and rules
-  explanations. Load alongside ttrpg-sourcebook-style (which keeps authority over sentence craft,
-  consequence-layering, and header discipline) whenever drafting or revising anything under
-  campaign/setting/ or campaign/guides/. Structure comes from adventure-reloaded; this skill governs
+  Voice and sentence-level style (Ember-derived) for SETTING and DM GUIDANCE TEXT in the Vecna: Eve
+  of Ruin remix: the multiverse primer, world and plane lore, history, factions, NPC pages, location
+  entries, the Players' Guide, the DM Guide, and rules explanations. Load alongside
+  ttrpg-sourcebook-style (which keeps authority over sentence craft, consequence-layering, and header
+  discipline) whenever drafting or revising anything under campaign/guides/, campaign/npcs/ or
+  campaign/locations/, or any lore section of the Introduction. Structure comes from adventure-reloaded; this skill governs
   voice per audience, entry shape, secrets handling, and GM-advice register.
 ---
 
-# Ember Setting & GM Guidance Style
+# Vecna Setting & DM Guidance Style
 
-This skill captures how the Ember campaign writes its Setting Compendium, Gazetteer, Players' Guide, and Gamemaster's Guide, adapted to Waterdeep and this project's rules. It is a **voice layer**. It runs in parallel with two other skills and does not replace either:
+This skill captures how the Ember campaign writes its Setting Compendium, Gazetteer, Players' Guide, and Gamemaster's Guide (kept as the structural and voice reference), adapted to the Vecna remix and this project's rules. Ember excerpts quoted below are verbatim reference text, not Vecna canon. It is a **voice layer**. It runs in parallel with two other skills and does not replace either:
 
 | Skill | Owns |
 |---|---|
 | `adventure-reloaded` | Page architecture (NPC page, Organization page), GM zones, callout syntax, Milestone Points |
-| `ember-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, setting and guide voice with verbatim Ember examples, `voicecheck.py` |
+| `vecna-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, setting and guide voice with verbatim Ember examples, `voicecheck.py` |
 | `ttrpg-sourcebook-style` | Sentence construction, consequence-layered facts, tension, header discipline, clarity over atmosphere |
-| **`ember-setting-style`** | The four audience voices, entry shape and information order, the historian aside, secrets handling, GM-advice register, gazetteer conventions, naming and dating |
+| **`vecna-setting-style`** | The four audience voices, entry shape and information order, the historian aside, secrets handling, GM-advice register, gazetteer conventions, naming and dating |
 
-**Precedence when they disagree:** how sentences sound (rhythm, length, tells) → `ember-voice`, which you should load first. Page structure → `adventure-reloaded`. Sentence craft → `ttrpg-sourcebook-style`, except for the first-sentence rule in Section 3 below, where this skill wins. Voice, audience, and entry order → this skill. CLAUDE.md rules (Players'/GM superset split, zero-prep, no dice, structuring-draft limits) override all three.
+**Precedence when they disagree:** how sentences sound (rhythm, length, tells) → `vecna-voice`, which you should load first. Page structure → `adventure-reloaded`. Sentence craft → `ttrpg-sourcebook-style`, except for the first-sentence rule in Section 3 below, where this skill wins. Voice, audience, and entry order → this skill. CLAUDE.md rules (Players'/GM superset split, zero-prep, no dice, structuring-draft limits) override all three.
 
-For adventure scenes (events, keyed rooms), use `ember-adventure-style` instead.
+For adventure scenes (events, keyed rooms), use `vecna-adventure-style` instead.
 
 ---
 
@@ -37,6 +37,8 @@ For adventure scenes (events, keyed rooms), use `ember-adventure-style` instead.
 | Players' Guide | The design team, "we" | The player as "you"; the PC as "your character" | Present | Warm, inviting, occasionally exclamatory |
 
 Never let the voices bleed. GM advice does not slip into lore narration, and lore does not break to explain a rule.
+
+> **Historian aside: not used in Vecna.** Ember's signed in-world historian (Laeora) is an Ember device. The Vecna Introduction has no in-world narrator, so do not invent one. Section 5 stays as reference for the technique only. Using it here needs a user ruling first.
 
 ---
 
@@ -69,9 +71,9 @@ Never let the voices bleed. GM advice does not slip into lore narration, and lor
 > *Brevin is one of the first of a new type of settlement known as "seed settlements."*
 > *The Vile Dragon known as **Zerranyss** is the principal antagonist and central villain of our story.*
 
-Waterdeep form: *"Xanathar's Guild is the largest criminal organization in Waterdeep's sewers, and the only one run by a beholder."*
+Vecna form (pattern only; fill it from the Introduction or an NPC profile, never from memory): *"[Faction or place] is [category and scope in one sentence]."*
 
-After the first sentence, `ttrpg-sourcebook-style` governs participial and concessive openers and consequence-layering, and `ember-voice` governs rhythm: long, accumulative sentences of 25–35 words, and no short landing sentence.
+After the first sentence, `ttrpg-sourcebook-style` governs participial and concessive openers and consequence-layering, and `vecna-voice` governs rhythm: long, accumulative sentences of 25–35 words, and no short landing sentence.
 
 **Ember's favorite concessive frame** opens later paragraphs: *"Though small and scattered, the Sanguinaries take an active role …"* / *"Despite creating these precautions, most in Brevin don't think about them."*
 
@@ -137,7 +139,7 @@ Phrasing:
 - GM Notes state the truth flatly and in past tense for origins: *"The origins of the Sanguinaries trace back nearly three centuries to Darik Melsbow …"*
 - Ember rarely uses "Unbeknownst to …" (three times in the corpus). Prefer a direct GM Notes reveal.
 - Ongoing intrigue gets a **Timeline** inside GM Notes: dated one-sentence entries in DR, oldest first.
-- **Superset rule** (CLAUDE.md): everything in a Players' Guide page appears in its GM counterpart. Secrets exist only in the GM version.
+- **Superset rule** (inherited from the Waterdeep CLAUDE.md; not in this repo's CLAUDE.md, so confirm it applies): everything in a Players' Guide page appears in its DM counterpart. Secrets exist only in the DM version.
 
 ---
 
@@ -201,10 +203,10 @@ The page layout comes from `adventure-reloaded`. Ember adds:
 
 ## 11. Naming, Terms, and Dates
 
-- **Invented and campaign-specific terms are capitalized, not italicized:** the Grand Game, the Stone of Golorr, the Eyes, the Masked Lords, the Open Lord, Founders' Day, Faction Response Teams, Milestone Points, Renown, the Dragonward. Capitalization is the glossary.
+- **Invented and campaign-specific terms are capitalized, not italicized:** Vecna's Link, the Power of Secrets, the General Hunt, the Ritual of Remaking, the Wizards Three, Heroic Inspiration. Capitalization is the glossary. Add a term here only when the Introduction capitalizes it.
 - **Italics** are for book titles (*Volo's Guide to Monsters*), deity epithets under a title, magic items per `dnd-adventure-text`, and single-word stress inside quoted speech.
-- **Compound identities** are capitalized as a unit: *Chondathan Human, Calishite Human, Shield Dwarf.* A Human's label names a Faerûn ethnicity, never a city or a ward.
-- **Dates** use Dale Reckoning: *1492 DR*. Spell out durations and ages in prose (*nearly three hundred years*, *two and a half centuries*). Numerals are only for DR years, populations, and distances.
+- **Compound identities** are capitalized as a unit: *Shield Dwarf, Wood Elf.* A Human's label, where one is needed, names an ethnicity from its home world's sources, never a city.
+- **Dates** follow the Introduction's History of the Multiverse: relative markers (Decades Ago, Years Ago, Months Ago, Weeks Ago, Days Ago). Use a world's own calendar only where a source gives one (Dale Reckoning for Faerûn, for example), and never mix calendars in one entry. Spell out durations and ages in prose (*nearly three hundred years*). Numerals are only for calendar years, populations, and distances.
 - **Population ranges and map references** appear only in At a Glance and GM Summary blocks, never inline.
 - **Bold** marks names on first substantive mention and the lead-ins of defined-term bullets. Never general emphasis.
 - **Tables** only for truly tabular data: ranks, progression, cross-references. Prose is never bulleted except tenets, goals, and lieutenant rosters.
@@ -234,5 +236,18 @@ Ember never does these. Do not invent them:
 5. Place any historian aside, keeping it free of secrets. Put hidden truth in GM Notes or a Secret.
 6. For GM guidance, pair every recommendation with its reason, and label any Rules Override.
 7. Write the `## Overview` last, and check it could stand alone as the whole page.
-8. Run `python3 .claude/skills/ember-voice/scripts/voicecheck.py <file>` and fix every TELL.
-9. Run the CLAUDE.md prose pipeline (`deslop-text` + `no-ai-slop` → `humanize-prose`). The historian aside and quoted speech count as character voice for the dialogue exemption.
+8. Run `python3 .claude/skills/vecna-voice/scripts/voicecheck.py <file>` and fix every TELL.
+9. Run the prose pipeline (`deslop-text` → `humanize-prose`; the `no-ai-slop` pass is inlined in the `prose-polisher` agent, open item O1). The historian aside and quoted speech count as character voice for the dialogue exemption.
+
+---
+
+## 14. Vecna Setting Notes
+
+Rules specific to this campaign. They add to the sections above and invent no canon.
+
+- **The multiverse primer** (Introduction 0.2) is written place by place under *The Prime Material Plane* (Faerûn, Exandria, Krynn, Oerth), *The Outer Planes*, and *Transitive Planes*. Each place gets a short entry that opens on its name and category (Section 3), then what it means for the campaign.
+- **Horror stays in the content.** The PG-register rule (Section 2) stands: narration does not reach for shock language or gore. The campaign's unsettling content is declared up front in Session 0 (Triggers and Accommodations), not escalated in lore prose.
+- **Secrets handling.** DM-only truths go in a DM Notes block at the strength Section 6 calls for. Before Chapter 9, nothing in player-facing text identifies "Mordenkainen" as Kas. After Chapter 9 the reveal is a fact, not a hint.
+- **Vecna and the generals.** Write them as controlled, scholarly and cold (`vecna-voice` 2b). A page about Vecna states his goals plainly (the Ritual of Remaking, Kas's torment, the erasure of other divinity) and lets the DM text carry the menace.
+- **Remix vs source.** Where a page adapts a source element, say in the design notes what changed. Cite `sources/SOURCE_GUIDE.md`, never paste source text (private-use rule).
+- **Gaps.** Chapter 9 has no NPC profiles, the Strahd profiles are missing, and Chapter 10 has no Kas profile. A page that needs them stops and asks.

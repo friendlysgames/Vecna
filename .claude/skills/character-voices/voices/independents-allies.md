@@ -67,7 +67,7 @@ He writes the way a travel-guide author talks when he believes he is a great sty
 *The Yawning Portal's stone-faced owner, who speaks in as few words as possible and means every one of them.*
 
 - **Sound:** A low, rough, level voice that never rises. His silence does most of the talking.
-- **Sentence shape:** Two to six words, deliberately clipped (a break from `ember-voice` speech). Commands and flat statements. He answers questions about his past with silence or a change of subject.
+- **Sentence shape:** Two to six words, deliberately clipped (a break from `vecna-voice` speech). Commands and flat statements. He answers questions about his past with silence or a change of subject.
 - **Word choice:** Plain, old, hard. Tavern and dungeon words. He calls customers "you" and adventurers "fresh meat" until they come back up from the well.
 - **Swearing:** *Punctuation · Pearls · Clipped.* Deadwood-style, low and dry. "fuck", "shit" and "cocksucker" come out in the same flat tone as "that's two silver". It's never loud, which makes it worse. Mostly flat and plain, and then a Swearengen gem: "I've pissed out braver men than you after a bad night."
 - **Personality in speech:** Watchful patience. His warnings to young adventurers sound cruel and are grief. Approval is a two-word gift ("You fought well."). His fury is quiet and final: a sentence with no room for a reply.
@@ -229,7 +229,7 @@ He writes the way a travel-guide author talks when he believes he is a great sty
 *The Black Tears' dwarven wall: one word where others use ten.*
 
 - **Sound:** A deep, gruff dwarven rumble.
-- **Sentence shape:** One or two words, deliberately (a break from `ember-voice` speech). Occasionally a full sentence, which everyone notices.
+- **Sentence shape:** One or two words, deliberately (a break from `vecna-voice` speech). Occasionally a full sentence, which everyone notices.
 - **Word choice:** Plain dwarven bluntness: "Aye", "No", "Drink".
 - **Swearing:** *Stingy · Plain · Clipped.* Occasional, blunt, as a whole sentence: "Shit." / "Fuck that."
 - **Personality in speech:** Complex emotions come out as one word. Pride and affection show in actions, not speech. Surprised enjoyment of the group is a grunt.
@@ -319,7 +319,7 @@ He writes the way a travel-guide author talks when he believes he is a great sty
 *A dignified, grave knight of Kelemvor who speaks with courtesy and expects the living to earn his help.*
 
 - **Sound:** A deep, measured, formal voice, calm as a funeral, with a rare dry humour.
-- **Sentence shape:** Formal, complete sentences, with no contractions (a deliberate break from `ember-voice` speech). He asks the living to justify themselves.
+- **Sentence shape:** Formal, complete sentences, with no contractions (a deliberate break from `vecna-voice` speech). He asks the living to justify themselves.
 - **Word choice:** Funerary and knightly: the rest, the honoured dead, "these grounds". Kelemvor invoked as "the Judge".
 - **Swearing:** *Stingy · Plain · Clipped.* Never on the grounds of the dead. Elsewhere, perhaps once in a campaign, and it would be devastating.
 - **Personality in speech:** Measured calm and professional grief. His irritation at disrespect is quiet and exact. His knowledge of the Brandath Crypts is withheld until someone explains why they need it.

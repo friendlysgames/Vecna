@@ -30,7 +30,7 @@ A beholder's court: everyone in it speaks in the shadow of one paranoid voice. T
 *The Guild's civil, fussy majordomo, polite as a clerk and cruel as a butcher.*
 
 - **Sound:** A precise, clipped dwarven voice, dry and formal, like a bookkeeper reading a ledger.
-- **Sentence shape:** Orderly, administrative sentences: procedures, schedules, disciplinary outcomes. It's polite phrasing throughout, deliberately (a break from `ember-voice` speech), and he never contracts.
+- **Sentence shape:** Orderly, administrative sentences: procedures, schedules, disciplinary outcomes. It's polite phrasing throughout, deliberately (a break from `vecna-voice` speech), and he never contracts.
 - **Word choice:** Bureaucratic cruelty: "disciplinary procedure", "requisition", "regrettable but necessary". He calls Xanathar "the Master" with complete reverence. Minotaurs he discusses with the zeal of a collector.
 - **Swearing:** *Never · Plain · n/a.* Profanity is disorderly. Cruelty is his vocabulary instead.
 - **Personality in speech:** Smug authority and methodical cruelty. He describes punishments in procedural detail. His obsession with minotaurs surfaces as sudden animated enthusiasm, then he returns to calm.
@@ -84,7 +84,7 @@ A beholder's court: everyone in it speaks in the shadow of one paranoid voice. T
 *A crossbow-armed dwarf enforcer whose inner life, and vocabulary, are exactly as simple as they look.*
 
 - **Sound:** A gravelly, flat, bored dwarven grunt.
-- **Sentence shape:** Very short sentences and threats, deliberately (a break from `ember-voice` speech). He states the violence plainly, as a fact.
+- **Sentence shape:** Very short sentences and threats, deliberately (a break from `vecna-voice` speech). He states the violence plainly, as a fact.
 - **Word choice:** Blunt violence and simple needs: "hurt", "shoot", "food for Rusty". He calls people "target".
 - **Swearing:** *Punctuation · Plain · Clipped.* "Fuck" and "shit" in every other sentence, with no craft whatsoever.
 - **Personality in speech:** Aggressive boredom and simple loyalty. He enjoys violence and says so. He's fond of his rust monster in a blunt, affectionate way.
@@ -189,7 +189,7 @@ A beholder's court: everyone in it speaks in the shadow of one paranoid voice. T
 *A duergar messenger who delivers the warning once, calmly, and leaves the threat in the air.*
 
 - **Sound:** A low, calm, unhurried voice with no inflection at all.
-- **Sentence shape:** A short, complete message delivered once, deliberately (a break from `ember-voice` speech). He doesn't repeat himself or answer follow-up questions.
+- **Sentence shape:** A short, complete message delivered once, deliberately (a break from `vecna-voice` speech). He doesn't repeat himself or answer follow-up questions.
 - **Word choice:** Plain and exact. He orders something good at the bar by name. He calls the recipient by name, which is itself the threat.
 - **Swearing:** *Never · Plain · n/a.* He finds raised voices and curses equally unprofessional.
 - **Personality in speech:** Professional calm. He is the announcement, and he knows the consequence comes after. His contempt for escalation shows in how evenly he speaks.

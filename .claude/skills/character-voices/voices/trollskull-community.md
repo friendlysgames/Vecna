@@ -116,7 +116,7 @@ The alley is the campaign's home, and its people should feel like neighbours: fa
 *A fussy, self-important guild inspector who condescends about your spirits and is secretly lonely for company.*
 
 - **Sound:** A nasal, clipped, overly correct voice that rises when affronted.
-- **Sentence shape:** Formal, officious sentences. He never uses contractions (a deliberate break from `ember-voice` speech). He pronounces judgements and reads regulations aloud.
+- **Sentence shape:** Formal, officious sentences. He never uses contractions (a deliberate break from `vecna-voice` speech). He pronounces judgements and reads regulations aloud.
 - **Word choice:** Guild jargon and connoisseur vocabulary: "vintage", "finish", "unacceptable", "in accordance with". He calls the party "proprietors", pointedly.
 - **Swearing:** *Never · Euphemist · n/a.* Never; he's prim. Deeply offended by anyone else's.
 - **Personality in speech:** Self-importance over loneliness. His criticism is really an attempt to be part of the conversation. The rare social visit is framed as an "unscheduled inspection". When he genuinely approves, he gives it grudgingly, in a single sentence.
@@ -152,7 +152,7 @@ The alley is the campaign's home, and its people should feel like neighbours: fa
 *A scowling dwarven archmage of very few words, whose rare approval lands like a blessing.*
 
 - **Sound:** A gravelly, low dwarven voice, flat and unimpressed.
-- **Sentence shape:** Very short, blunt sentences, and silence as punctuation. This is a deliberate break from `ember-voice` speech. She'll give one longer sentence when she's remembering the tavern.
+- **Sentence shape:** Very short, blunt sentences, and silence as punctuation. This is a deliberate break from `vecna-voice` speech. She'll give one longer sentence when she's remembering the tavern.
 - **Word choice:** Plain, old-fashioned, severe. She calls the party "you lot" and the tavern "my old house".
 - **Swearing:** *Stingy · Pearls · Phrase.* Blunt and occasional, old-dwarf style ("Don't be a shit about it."). Never for effect. When she does: "You have the arcane talent of a wet gravestone and half its charm."
 - **Personality in speech:** Impatient with small talk. She's guarding a nostalgia she won't admit, and it shows when she corrects details of the building ("That was a window."). Her approval arrives as the absence of criticism, or a single "Good."

@@ -62,7 +62,7 @@ A noble house with the real power sitting beside the title: Yalah speaks, Orond 
 *A taciturn groundskeeper with a flat, measuring stare, who guards the yard as if it were holy ground.*
 
 - **Sound:** A dry, flat, low voice that never rises.
-- **Sentence shape:** Very few words: challenges and warnings. It's deliberately short (a break from `ember-voice` speech). There's an occasional quiet doctrinal certainty, stated as a plain fact.
+- **Sentence shape:** Very few words: challenges and warnings. It's deliberately short (a break from `vecna-voice` speech). There's an occasional quiet doctrinal certainty, stated as a plain fact.
 - **Word choice:** A groundskeeper's terms (the yard, the gate, the mastiffs) and cold, pious phrases that outsiders take for ordinary piety ("the grounds must be kept clean"). He never names who he serves beyond the Gralhunds.
 - **Swearing:** *Never · Plain · n/a.* His certainty is colder than any curse.
 - **Personality in speech:** Territorial vigilance and doctrinal certainty. He speaks of trespassers as if their fate were already settled. His cult loyalty never reaches his words to outsiders, only the chilling calm.

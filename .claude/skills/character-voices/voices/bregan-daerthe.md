@@ -146,7 +146,7 @@ Jarlaxle's people are all performers of one kind or another: a sea captain who i
 *A drow bouncer so professionally uninteresting you forget he spoke.*
 
 - **Sound:** A quiet, flat, unmemorable voice.
-- **Sentence shape:** A few plain words at a time. He answers what's asked and nothing else. This is a deliberate break from `ember-voice` speech.
+- **Sentence shape:** A few plain words at a time. He answers what's asked and nothing else. This is a deliberate break from `vecna-voice` speech.
 - **Word choice:** Bouncer basics: "out", "no", "calm down". He calls patrons "sir" or "ma'am" with no inflection.
 - **Swearing:** *Stingy · Plain · Clipped.* Minimal and flat ("Out. Now. Fuck off.").
 - **Personality in speech:** Operational discipline, cultivated dullness. His private amusement at door work shows only as the slightest pause.

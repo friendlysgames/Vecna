@@ -1,26 +1,27 @@
 ---
-name: ember-adventure-style
+name: vecna-adventure-style
 description: >
-  Ember-derived voice and sentence-level style for ADVENTURE TEXT in the Waterdeep campaign: event
-  files, quest overviews, keyed rooms, area overviews, read-aloud, NPC dialogue in scenes, combat
-  tactics, skill-gated information, branching, rewards, and player-facing Overview/Summary text.
+  Voice and sentence-level style for ADVENTURE TEXT in the Vecna: Eve of Ruin remix (Ember-derived
+  technique plus Vecna dread and pacing): event files, chapter overviews, keyed rooms, area
+  overviews, read-aloud, NPC dialogue in scenes, combat tactics, skill-gated information, secrets,
+  branching, rewards, and player-facing Overview/Summary text.
   Load alongside dnd-adventure-text (which keeps authority over check/damage/condition notation,
   traps, treasure, and doors) whenever drafting or revising any scene-level content. Structure comes
   from adventure-reloaded; this skill governs how the sentences inside that structure are written.
 ---
 
-# Ember Adventure Style
+# Vecna Adventure Style
 
-This skill captures how the Ember campaign writes adventure prose, adapted to this project's 2024 rules and zero-prep rules. It is a **voice layer**. It runs in parallel with two other skills and does not replace either:
+This skill captures how the Ember campaign writes adventure prose (kept as the structural and voice reference), adapted to this project's 2024 rules, zero-prep rules and Vecna tone. Ember excerpts quoted below are verbatim reference text, not Vecna canon. It is a **voice layer**. It runs in parallel with two other skills and does not replace either:
 
 | Skill | Owns |
 |---|---|
-| `adventure-reloaded` | File types, headings, GM/player zones, flags, Milestone Points, callout syntax |
+| `adventure-reloaded` | File types, headings, DM/player zones, chapter structure and levels, Event Outcomes, callout syntax |
 | `dnd-adventure-text` | Check/save/damage notation, condition and action capitalization, traps, treasure, doors, read-aloud craft basics |
-| `ember-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, readaloud/speech/GM/setting voice with verbatim Ember examples, `voicecheck.py` |
-| **`ember-adventure-style`** | Zone rules, sentence templates, NPC and dialogue choreography, tactics shape, branching language, reward staging, recap voice |
+| `vecna-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, readaloud/speech/GM/setting voice with verbatim Ember examples, `voicecheck.py` |
+| **`vecna-adventure-style`** | Zone rules, sentence templates, NPC and dialogue choreography, tactics shape, branching language, reward staging, recap voice |
 
-**Precedence when they disagree:** notation → `dnd-adventure-text`. Structure → `adventure-reloaded`. How sentences sound (rhythm, length, tells) → `ember-voice`. Adventure formulas and zone conventions → this skill. **Load `ember-voice` first.** Project rules in CLAUDE.md (zero-prep, no dice rolls, members-only debriefs) override all three.
+**Precedence when they disagree:** notation → `dnd-adventure-text`. Structure → `adventure-reloaded`. How sentences sound (rhythm, length, tells) → `vecna-voice`. Adventure formulas and zone conventions → this skill. **Load `vecna-voice` first.** Project rules in CLAUDE.md (zero-prep, no dice rolls, members-only debriefs) override all three.
 
 ---
 
@@ -100,7 +101,7 @@ Nuance goes in a bullet list directly under the check, each bullet labelled with
 Any character who presses Krafton for details and makes a successful DC 14 Charisma (Persuasion) check convinces him to share that he *"may have misspoken, in order to avoid overly worrying anyone."*
 
 - **Character complimented House Lilifeld's reputation:** The character has Advantage on this check.
-- **Character is a member of the Lords' Alliance:** The character automatically succeeds on this check.
+- **Character is a member of the Cobalt Soul:** The character automatically succeeds on this check. *(Illustrative faction condition.)*
 - **Result of 20 or higher:** The character also recognizes that Krafton is undermining Rala's credibility.
 ```
 
@@ -140,7 +141,7 @@ First prose mention of a named NPC in an event:
 
 > *Introduced to Captain Tyra Saulter (Lawful Good, Arcturian Human, she/her), a proud woman in ornate armor, who leads Krafton's guard and handles security for the caravan.*
 
-Waterdeep adaptation: `Captain Staxa (Lawful Neutral, Chondathan Human, she/her)`. Use the NPC's Notable Figures page for alignment, species, and pronouns. Never guess them. A Human takes a Faerûn ethnicity from the sources (Illuskan, Chondathan, Tethyrian, Turami and so on), never a city such as Waterdeep. Later mentions use the name alone.
+Format for this campaign: `Name (Alignment, Ancestry, pronouns)`. Take alignment, ancestry and pronouns from the NPC's page under `campaign/npcs/`, or from the source dossier (`sources/adventure-veor.json`, Appendix B) for the NPCs it covers. The remix NPC profiles file (`Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt`) has no such fields, so for an NPC with no page and no dossier entry, **ask**; never guess them. Where a Human's ethnicity matters, take it from the NPC's home world in the sources, never a city. Later mentions use the name alone.
 
 ### Descriptor before dialogue
 
@@ -186,7 +187,7 @@ Rules:
 
 `dnd-adventure-text` governs read-aloud craft. Ember adds:
 
-- **Voice and length follow `ember-voice` Section 4.** Ember's readalouds have a median of 70 words; most run 50–100, set pieces run many paragraphs (up to about 680 words), and mid-scene hand-offs run one or two sentences. Sentences average about 21 words.
+- **Voice and length follow `vecna-voice` Section 4.** Ember's readalouds have a median of 70 words; most run 50–100, set pieces run many paragraphs (up to about 680 words), and mid-scene hand-offs run one or two sentences. Sentences average about 21 words.
 - **Opener.** Ground the scene first. A participial arrival clause is fine (*"Gathered around a natural watering hole, you spot a sprawling caravan …"*). Stock "You see" / "You find yourself" openings are not.
 - **Wide shot, then the person.** Paragraph one gives the place and the crowd. Paragraph two narrows to the one NPC who matters, already doing something.
 - **Smell is Ember's second sense.** Visual first, then smell or sound. Touch and taste only when they carry danger.
@@ -267,5 +268,19 @@ Avoid:
 5. Give every combatant the three-beat tactics block (Section 8).
 6. Stage every reward twice (Section 9).
 7. Check the Summary is "we," past tense, 1–3 sentences.
-8. Run `python3 .claude/skills/ember-voice/scripts/voicecheck.py <file>` and fix every TELL. Bring the sentence averages within range.
-9. Run the CLAUDE.md prose pipeline (`deslop-text` + `no-ai-slop` → `humanize-prose`), with `ember-voice` overriding their rhythm advice. Quoted dialogue is exempt from W-codes, so Ember's ellipses, broken-off dashes, and bold stress inside quotations stay.
+8. Run `python3 .claude/skills/vecna-voice/scripts/voicecheck.py <file>` and fix every TELL. Bring the sentence averages within range.
+9. Run the prose pipeline (`deslop-text` → `humanize-prose`; the `no-ai-slop` pass is inlined in the `prose-polisher` agent, open item O1), with `vecna-voice` overriding their rhythm advice. Quoted dialogue is exempt from W-codes, so Ember's ellipses, broken-off dashes, and bold stress inside quotations stay.
+
+---
+
+## 11. Vecna Adventure Notes
+
+Rules specific to this campaign. They add to the sections above and invent no new mechanics.
+
+- **One chapter, one level.** Each chapter takes the party up one level (10 to 20) and centres on one general or threat. Write the chapter's closing event so that its Next Steps say the level the party reaches and how Vecna's Link points onward. Table: `vecna-voice/references/vecna-facts.md`.
+- **Secrets are gated like any other discoverable fact.** Each chapter highlights specific secrets, learned through social interaction, investigation or showing empathy. Gate each with the usual "Any character who …" sentence, then add the DM line: tell the player, "You have learned a powerful secret." Name the secret flatly (`vecna-voice` 2b). The spend and keep rules are in the facts sheet; do not restate them per chapter.
+- **The Link is narrated as a sensation.** Write Link beats in plain second person (a pull, a dream, a physical feeling that grows near the target). Do not add rules.
+- **Dread by content.** Apply `vecna-voice` 2b. The scarier the thing, the plainer the sentence.
+- **Check Non-Deadly Resolutions** (Introduction, Running the Adventure) before writing a fight that the party could end another way.
+- **Levels 10 to 20.** Encounters are tier 3 and tier 4. Route all balancing through `cr2-encounter-builder` and boss work through `boss-design`. Never write encounter numbers from memory.
+- **Chapter 11 and Chapter 9** have no written mechanics yet. If a draft needs one, stop and ask.
