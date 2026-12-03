@@ -36,9 +36,9 @@ Taken from `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (34 profiles a
 | 8 | Windfall, Tiamat | |
 | 9 | none | No profiles exist for Chapter 9 |
 | 10 | Vaeve and Naxa, Camlash | No profile for Kas himself in his true role |
-| 11 | Vecna the Archlich | Roleplaying notes are in the Introduction (Roleplaying Vecna) |
+| 11 | Vecna the Archlich | Roleplaying notes are in the DM Guide (Roleplaying Vecna, on the Vecna page) |
 
-Names in the Introduction's Flaws and Bonds tables (Valendar, Gazaia) have no profile either.
+Names in the DM Guide's Character Flaws and Character Bonds tables (Valendar, Gazaia) have no profile either.
 
 When an NPC's page under `campaign/npcs/` and their voice profile disagree on a fact, the page wins. Fix the profile. Before a page exists, the NPC profiles file wins.
 
@@ -66,7 +66,7 @@ Every profile uses this shape. Keep each field to one to three lines.
 
 ## Rules for writing and using voices
 
-1. **Start from the profile.** The voice turns the NPC profile's Resonance, Emotions, Motivations, Inspirations, Persona and Morale into speech. The profiles file has no speech guidance and no sample lines, so every voice is new work. Never add a fact, a relationship or a secret that the profile doesn't have. For Vecna himself, also use the Introduction's Roleplaying Vecna notes.
+1. **Start from the profile.** The voice turns the NPC profile's Resonance, Emotions, Motivations, Inspirations, Persona and Morale into speech. The profiles file has no speech guidance and no sample lines, so every voice is new work. Never add a fact, a relationship or a secret that the profile doesn't have. For Vecna himself, also use the DM Guide's Roleplaying Vecna notes.
 2. **Distinct on four axes.** No two characters in the same scene should match on all of these:
    - sentence length
    - register (street, trade, court, scholarly, military, pious)

@@ -1,6 +1,6 @@
 # Vecna Facts Sheet
 
-The one place skills and agents look for campaign facts instead of hard-coding them. Every line comes from `CLAUDE.md`, `campaign/1._Introduction.md`, `campaign/Chapter_by_chapter_remix_1.txt`, `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` or `sources/SOURCE_GUIDE.md`. If a fact is not here, it is not established. Do not fill gaps from memory.
+The one place skills and agents look for campaign facts instead of hard-coding them. Every line comes from `CLAUDE.md`, `campaign/guides/` (DM Guide, Players' Guide), `campaign/setting/` (multiverse, organizations), `campaign/Chapter_by_chapter_remix_1.txt`, `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` or `sources/SOURCE_GUIDE.md`. If a fact is not here, it is not established. Do not fill gaps from memory.
 
 **Authority order when sources disagree:** user rulings, then finished files under `campaign/`, then the outline (`Chapter_by_chapter_remix_1.txt`), then `sources/adventure-veor.json`. The source breaks ties only for facts it states. For remix-only elements there is nothing to check, so the user decides.
 
@@ -9,26 +9,26 @@ The one place skills and agents look for campaign facts instead of hard-coding t
 ## Edition and terms
 
 - 2024 D&D 5th Edition only. Heroic Inspiration, not 2014 Inspiration. Never default to 2014 rules.
-- **DM, never GM** (user ruling). `1._Introduction.md` and CLAUDE.md both say DM. This reverses the Waterdeep rule. Exempt: the block type name `gamemaster`, the legacy `> **[GM]**` zone tokens the converter still recognises, and quotations from the SRD or the source.
+- **DM, never GM** (user ruling). The DM Guide and CLAUDE.md both say DM. This reverses the Waterdeep rule. Exempt: the block type name `gamemaster`, the legacy `> **[GM]**` zone tokens the converter still recognises, and quotations from the SRD or the source.
 - Characters are levels 10 to 20, one level per chapter, milestone advancement. No XP, no Milestone Points.
 
 ## Chapters
 
-| Ch. | Level | Title (outline) | Intro title if different | Setting | General or threat |
+| Ch. | Level | Title (remix) | Setting | General or threat |
 |---|---|---|---|---|---|
 | 1 | 10 | Return from Neverdeath Graveyard | | Neverwinter, Shadowfell (Evernight) | Jerot Galgin and the Vecnan cult |
 | 2 | 11 | The Wizards Three | | Sigil, Underdark (Web's Edge) | Ker-arach, the spiderdragon (Resonance Weaver) |
 | 3 | 12 | The Lambent Zenith's Last Voyage | | Astral Sea | Cosmic Horror (Divine Corruptor) |
-| 4 | 13 | The Ruined Colossus | The Curator's Gambit | Exandria (Ank'harel) | Curator of Whispers (Secret Thief). Ally: J'mon Sa Ord |
-| 5 | 14 | Death House (The House on Gryphon Hill) | The House on Gryphon Hill | Mordent | Creature Strahd (Soul Harvester). Ally: Alchemist Strahd |
-| 6 | 15 | Night of Blue Fire (Dargaard Keep) | The Sorrow of Dargaard Keep | Krynn | Lord Soth (Sorrow Collector). Ally: Eleos |
+| 4 | 13 | The Curator's Gambit | Exandria (Ank'harel) | Curator of Whispers (Secret Thief). Ally: J'mon Sa Ord |
+| 5 | 14 | The House on Gryphon Hill | Mordent | Creature Strahd (Soul Harvester). Ally: Alchemist Strahd |
+| 6 | 15 | The Sorrow of Dargaard Keep | Krynn | Lord Soth (Sorrow Collector). Ally: Eleos |
 | 7 | 16 | Tomb of Wayward Souls | | Oerth | Rerak, the False Lich (Secret Keeper) |
 | 8 | 17 | The Dragon Queen's Pride | | Avernus | Windfall, Champion of Tiamat (Forge Master) |
 | 9 | 18 | The Betrayer Revealed | | Sigil | Kas's betrayal |
 | 10 | 19 | The War of Pandesmos | | Pandemonium | Kas, at the Cave of Shattered Reflection |
-| 11 | 20 | Eve of Ruin (Sigil) | The Spire of Secrets | Sigil Penumbra | Vecna the Archlich |
+| 11 | 20 | The Spire of Secrets | Sigil Penumbra | Vecna the Archlich |
 
-Role titles are from the Introduction's General Hunt section. The Chapter 5 outline title and the intro title differ in form as well as wording; both are recorded.
+Chapter titles are the remix titles from the DM Guide's Adventure Summary, and role titles come from the General Hunt section of the Introduction's text, now on DM Guide page 11. The outline's The Ruined Colossus (4), Death House (5), Night of Blue Fire (6) and Eve of Ruin (11) are the source adventure's own chapter names, tagged "(Remixed to ...)". The outline `.txt` is left as is.
 
 ## Premise
 
@@ -37,13 +37,13 @@ Role titles are from the Introduction's General Hunt section. The Chapter 5 outl
 - The **General Hunt** replaces the source's Rod of Seven Parts hunt. Rod-piece rules do not carry over.
 - Patrons are the **Wizards Three** in Sigil: Alustriel Silverhand, Tasha, and Kas posing as Mordenkainen (wearing the *Crown of Lies*). Kas is revealed in Chapter 9.
 - Vecna's epithets: the Whispered One, Lord of Secrets.
-- Tone (Introduction, Setting Expectations): high fantasy heroics with cosmic and gothic horror, urgency and encroaching dread, grim and sometimes deeply unsettling. Themes: sacrifice, temptation, the nature of evil as a subtle, corrupting influence born of ambition, pride and despair.
+- Tone (DM Guide, session-zero page): high fantasy heroics with cosmic and gothic horror, urgency and encroaching dread, grim and sometimes deeply unsettling. Themes: sacrifice, temptation, the nature of evil as a subtle, corrupting influence born of ambition, pride and despair.
 
 ## Vecna's Link
 
 - Gained at the end of Chapter 1. Acts as an in-world compass toward the next closest or most vulnerable general, narrated as a shared feeling, recurring dream or physical sensation.
 - After the first general is located by the Wizards Three, it guides the party onward. It lets them bypass the generals' protections.
-- The Introduction calls it "the central narrative and mechanical device of the campaign" and gives it two functions: **guidance** (a compass toward the next closest or most vulnerable general) and **bypassing protections** (it lets the party locate and target generals whom powerful magic would otherwise hide). It writes no further rules, no numbers and no checks. Do not invent any.
+- The DM Guide (Vecna's Link page) calls it "the central narrative and mechanical device of the campaign" and gives it two functions: **guidance** (a compass toward the next closest or most vulnerable general) and **bypassing protections** (it lets the party locate and target generals whom powerful magic would otherwise hide). It writes no further rules, no numbers and no checks. Do not invent any.
 
 ## The Power of Secrets
 
@@ -61,7 +61,7 @@ Role titles are from the Introduction's General Hunt section. The Chapter 5 outl
 | 9 to 12 | **Ritual Disruption.** Once, as a group action, Vecna makes a DC 20 Constitution save or is stunned until the end of his next turn. |
 | 13+ | **Foundational Flaw.** Once, as a group action, Vecna becomes vulnerable to all damage types until the end of his next turn. |
 
-## Factions (Introduction, Chapter 0.2)
+## Factions (`campaign/setting/organizations/`)
 
 The Wizards Three. Vecnan Cults (Cult of the Whispered One). The Cobalt Soul (Exandria). The Ulmist Inquisition. The Blue Fire Wardens. Lord Soth's Legion. Forces of Tiamat. In Chapter 10: Kas's Ambush Force and Vecna's Last Guard.
 
@@ -89,11 +89,10 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 
 ## Open gaps (do not resolve silently)
 
-- Chapter titles differ between outline and intro for chapters 4, 6 and 11. (CLAUDE.md Known Gaps.)
+- Vecna's Grasp: a dungeon that ends Chapter 10; the Sigil Penumbra is Chapter 11 (user ruling). Outline line 55 ("now the Sigil Penumbra") and the Chapter 10 summary (no mention of the Grasp) disagree.
 - No NPC profiles for Chapter 9. The Strahd profiles are "in the previous document", which is not in the repo. No Kas profile for Chapter 10.
 - The intro's Flaws and Bonds tables name Valendar and Gazaia, who have no profile.
-- The outline heads Chapter 9 "(Pandemonium)" but says its events begin in the Sigil sanctum; the Introduction and CLAUDE.md place it in Sigil. Chapter 5's outline title is "Death House (Remixed to The House on Gryphon Hill)"; the Introduction title is "The House on Gryphon Hill".
-- Wording left in the Introduction, for the user to rule on: Secret 12 uses the source term "Vecna's Grasp" where the remix says Sigil Penumbra; Heroic Inspiration is written as "a point of Heroic Inspiration" in three places (lines 447, 454, 469) though the 2024 rule is a yes/no state; chapters 0.1 and 0.3 share the heading "Beginning the Campaign".
+- The outline heads Chapter 9 "(Pandemonium)" but says its events begin in the Sigil sanctum; the Introduction and CLAUDE.md place it in Sigil.
 - Lolth's role in Chapter 10 is undecided (the source has her forces opposing Kas; the outline uses Vecna's Last Guard).
 - Chapter 11's manifested-secret structure and the Link and Sigil Penumbra mechanics have no written rules.
 

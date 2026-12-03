@@ -55,7 +55,7 @@ Never let the voices bleed. DM advice does not slip into lore narration, and lor
 | "Some say … Others hold …" | Two competing folk accounts |
 | "Scholars debate whether …" / "Sages of Candlekeep dispute …" | An open academic question |
 
-**Myths are told straight; the doubt goes at the end.** A myth or legend entry narrates its story without in-text hedging. Its reliability disclaimer lives in the closing `## Overview`: *"Modern scholars dispute many of the place names and peoples involved, as they no longer exist and may have been fictitious additions to the legends."*
+**Myths are told straight; the doubt goes at the end.** A myth or legend entry narrates its story without in-text hedging. Its reliability disclaimer lives in a closing line (Ember puts it in the `## Overview`): *"Modern scholars dispute many of the place names and peoples involved, as they no longer exist and may have been fictitious additions to the legends."*
 
 **Deep past is flagged once.** For the oldest eras (pre-Netheril, the Crown Wars), one sentence at the top of the section sets the reliability level. The prose then proceeds without repeating it.
 
@@ -85,9 +85,9 @@ After the first sentence, `ttrpg-sourcebook-style` governs participial and conce
 
 ---
 
-## 4. Entry Shape: Overview Last
+## 4. Entry Shape
 
-Ember's most consistent rule: **the body builds toward a dense `## Overview` paragraph at the end of the page.** The Overview restates the whole subject in 3–6 sentences, like a back-cover blurb. It is the mandatory minimum: a stub page is an Overview and nothing else. (This matches the NPC and Organization page shapes in `adventure-reloaded`.)
+Ember closes lore pages with a dense `## Overview` paragraph. **This campaign does not require one** (user ruling: no player-safe overviews). A page may end on its last body section or its DM Notes. If an Overview is ever added, it restates the subject in 3–6 sentences, like a back-cover blurb, and holds no secrets.
 
 General order for any lore entry:
 
@@ -98,7 +98,7 @@ General order for any lore entry:
 5. **Historian aside** (Section 5), after the first one or two paragraphs.
 6. **H2/H3 subsections**, general to specific.
 7. **DM Notes** (Section 6), after the player-safe narrative.
-8. **`## Overview`**, always last in lore; last before the Read Aloud in gazetteer entries (Section 9).
+8. **`## Overview`**: optional, not required. If present, it is last in lore, and last before the Read Aloud in gazetteer entries (Section 9).
 
 **Faction tenets** are bullets with **bold defined-term lead-ins**, each followed by 2–3 full sentences:
 > - **The Burden of Truth:** The Sanguinaries differ from the Sages in one crucial way: they believe the Heart of Ember is dying. This conviction is the cornerstone of their faith …
@@ -182,7 +182,7 @@ Ward, district, and settlement entries follow a fixed shape:
    > *Daughter of Sevali Waterborne, Felisa was forced out of the family distillery and into food service to teach her a valuable lesson in humility. She has not learned it — nor how to properly pour an ale.*
    Serious NPCs close on their want or their secret tension instead: *"They've turned a blind eye to the misdeeds of their child, unwilling to believe that they've turned to a life of crime."*
 7. **Life in [Place]**: an opening paragraph on who lives here and the current tension, then H3s drawn from **Culture, Defense, Politics, Economy, Lore**, using only those that apply. The governing metaphor (Section 3) carries through them.
-8. **`## Overview`**
+8. **`## Overview`** (optional, not required)
 9. **Read Aloud**, always the final element. It is the most lyrical prose on the page: sensory first (smell or sound, then sight), resolving slowly into the shape of the place, ending on a small sign of life.
    > *The smell of fresh-tilled soil heralds the appearance of a knotted grove of stumpy, interlocked trees … Only gradually does this mass of greenery resolve into the shape of a village … Small heads poke out from behind leaves and flowers, as if in greeting.*
 
@@ -232,10 +232,10 @@ Ember never does these. Do not invent them:
 1. Identify the audience (lore / DM / player) and pick the voice from Section 1.
 2. Confirm the page shape from `adventure-reloaded`. For lore and gazetteer entries, lay out the order from Section 4 or Section 9.
 3. Write the identity first sentence (Section 3). Then draft with `ttrpg-sourcebook-style` sentence craft.
-4. Mark uncertainty claim by claim, and move myth doubt into the Overview.
+4. Mark uncertainty claim by claim, and move myth doubt into the closing line of the page.
 5. Place any historian aside, keeping it free of secrets. Put hidden truth in DM Notes or a Secret.
 6. For DM guidance, pair every recommendation with its reason, and label any Rules Override.
-7. Write the `## Overview` last, and check it could stand alone as the whole page.
+7. Check the page ends cleanly on its last body section or DM Notes. No `## Overview` is required; if one exists, write it last and check it could stand alone.
 8. Run `python3 .claude/skills/vecna-voice/scripts/voicecheck.py <file>` and fix every TELL.
 9. Run the prose pipeline (`deslop-text` → `humanize-prose`, as the `prose-polisher` agent runs it). The historian aside and quoted speech count as character voice for the dialogue exemption.
 
@@ -245,7 +245,7 @@ Ember never does these. Do not invent them:
 
 Rules specific to this campaign. They add to the sections above and invent no canon.
 
-- **The multiverse primer** (Introduction 0.2) is written place by place under *The Prime Material Plane* (Faerûn, Exandria, Krynn, Oerth), *The Outer Planes*, and *Transitive Planes*. Each place gets a short entry that opens on its name and category (Section 3), then what it means for the campaign.
+- **The multiverse primer** (`campaign/setting/multiverse/`) is written place by place under *The Prime Material Plane* (Faerûn, Exandria, Krynn, Oerth), *The Outer Planes*, and *Transitive Planes*. Each place gets a short entry that opens on its name and category (Section 3), then what it means for the campaign.
 - **Horror stays in the content.** The PG-register rule (Section 2) stands: narration does not reach for shock language or gore. The campaign's unsettling content is declared up front in Session 0 (Triggers and Accommodations), not escalated in lore prose.
 - **Secrets handling.** DM-only truths go in a DM Notes block at the strength Section 6 calls for. Before Chapter 9, nothing in player-facing text identifies "Mordenkainen" as Kas. After Chapter 9 the reveal is a fact, not a hint.
 - **Vecna and the generals.** Write them as controlled, scholarly and cold (`vecna-voice` 2b). A page about Vecna states his goals plainly (the Ritual of Remaking, Kas's torment, the erasure of other divinity) and lets the DM text carry the menace.

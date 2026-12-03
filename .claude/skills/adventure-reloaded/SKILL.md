@@ -25,7 +25,6 @@ The campaign is organized around **chapters**, one per level, 10 to 20.
 
 ```
 campaign/
-  1._Introduction.md             Chapters 0.1 to 0.3: Session 0, multiverse primer, Running the Adventure, Secrets
   chapters/
     01-return-from-neverdeath-graveyard/     (each chapter = one chapter journal folder)
       overview.md                (Chapter Overview page)
@@ -35,16 +34,21 @@ campaign/
       design-notes.md            (Design Notes page)
     02-the-wizards-three/
     ...
-    11-eve-of-ruin/
+    11-the-spire-of-secrets/
   locations/                     (separate from chapter journals)
     slug/                        (each location = a location journal folder)
       area-overview.md
       a01-room-name.md ...
   npcs/                          (one NPC page per named character)
-  guides/                        (players-guide, dm-guide, secrets tracker)
+  guides/
+    dm-guide/                    (17 pages: Session 0, flaws, bonds, secrets, history, Vecna, adventure summary, Link, Power of Secrets)
+    players-guide/               (8 pages, spoiler-free)
+  setting/
+    multiverse/                  (13 pages: one per plane, world or realm)
+    organizations/               (8 pages: NN-faction.md, one per faction)
 ```
 
-All folder and slug names are **illustrative until the content exists**. Folders are created only when content is written. Chapter slugs come from the chapter table in the facts sheet; where the outline and intro titles differ (chapters 4, 6, 11), use the outline title for the slug and **do not resolve the conflict** (open gap).
+All folder and slug names are **illustrative until the content exists**. Folders are created only when content is written. Chapter slugs come from the chapter table in the facts sheet; use the remix titles from the Introduction (The Curator's Gambit, The House on Gryphon Hill, The Sorrow of Dargaard Keep and The Spire of Secrets for chapters 4, 5, 6 and 11). The outline's names for those chapters are the source adventure's own, so they are not slugs.
 
 **Folder = one Foundry Journal Entry.** File = one Page within that journal. Chapter journals and location journals are separate entries: a location folder never lives inside a chapter folder.
 
@@ -111,7 +115,7 @@ Other rules:
 
 ### 1. Chapter Overview (`overview.md`)
 
-The landing page for the chapter journal. Opens with a `[!gamemaster]` block, followed by DM-facing backstory prose and sections, then a player-safe `## Overview` at the bottom.
+The landing page for the chapter journal. Opens with a `[!gamemaster]` block, followed by DM-facing backstory prose and sections. It has no player-safe `## Overview` (user ruling).
 
 ```markdown
 # Chapter [N]: [Title]
@@ -128,10 +132,10 @@ The landing page for the chapter journal. Opens with a `[!gamemaster]` block, fo
 > [The general or threat, its role in the Ritual of Remaking, and any ally]
 >
 > #### Vecna's Link
-> [Where the Link pulls the party in this chapter and how it is narrated. The Introduction gives it two functions, guidance and bypassing protections, and no further rules; do not add any.]
+> [Where the Link pulls the party in this chapter and how it is narrated. The DM Guide gives it two functions, guidance and bypassing protections, and no further rules; do not add any.]
 >
 > #### Power of Secrets
-> [The secrets this chapter highlights and where each is learned. Spend and keep rules live in the Introduction; do not restate them.]
+> [The secrets this chapter highlights and where each is learned. Spend and keep rules live in the DM Guide; do not restate them.]
 
 [DM backstory paragraphs. Present tense for ongoing situation; past tense for how it came to be.]
 
@@ -140,9 +144,6 @@ The landing page for the chapter journal. Opens with a `[!gamemaster]` block, fo
 
 ## Dangers & Enemies
 [Adversary roster summary: key factions and named opponents active in this chapter]
-
-## Overview
-[2–4 sentences, player-safe. The chapter's premise and shape, not its resolution.]
 ```
 
 **Level line.** One level per chapter, 10 to 20, milestone advancement. Take levels from the facts sheet table. There are no Milestone Points and no XP.
@@ -388,23 +389,19 @@ One file per named NPC. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_
 
 [Persona, Morale, Relationships paragraphs, VERBATIM from the profile]
 
-## Overview
-
-[NEW: 1–2 sentences, player-safe. What the party would know or observe on first meeting.
-No secrets, no hidden allegiances, no stat info.]
 ```
 
 **Verbatim rule:** Copy profile text character-for-character. Do not retarget, tidy or "fix" it. Flag anything that looks wrong and ask.
 
-**Overview spoiler rule:** Write the Overview as what a player would know from the character's PUBLIC face on first meeting. For anyone with a cover identity or hidden nature (Kas as "Mordenkainen" until Chapter 9 is the clearest case), describe ONLY the cover. Never mention a villain's real plan, a secret the party can learn, a general's weakness, or who secretly works for whom. When in doubt, say less.
+**No Overview.** An NPC page does not end in a player-safe Overview (user ruling). Any player-facing line about a character with a cover identity (Kas as "Mordenkainen" until Chapter 9) describes ONLY the cover.
 
 **Gaps.** There are no profiles for Chapter 9, no Strahd profiles in the repo, and no Kas profile for Chapter 10. Do not write an NPC page without a profile or an explicit user brief. Record the gap and stop.
 
 **Featured in:** Bold names, comma-separated, chapters first in order, then locations. If none, write "Background figure; no scripted appearance."
 
-### 8. Faction Page (`campaign/guides/factions/NN-faction.md`, provisional)
+### 8. Faction Page (`campaign/setting/organizations/NN-faction.md`, provisional)
 
-**Provisional skeleton.** No Vecna faction page exists yet, and the Introduction holds the only faction text (Wizards Three, Vecnan Cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, Forces of Tiamat). Confirm the shape with the user before writing the first one.
+**Provisional skeleton.** Faction pages in `campaign/setting/organizations/` follow this skeleton (Wizards Three, Vecnan Cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, Forces of Tiamat). The user confirms the shape on the first page written.
 
 ```markdown
 # [Faction Name]
@@ -416,13 +413,10 @@ No secrets, no hidden allegiances, no stat info.]
 > - **Featured in:** [bold chapter names]
 
 ## Aims and Methods
-[From the Introduction. Verbatim where it is already written.]
+[Verbatim from the Introduction's faction text where it is already written.]
 
 ## DM Notes
 [DM-only truths and secrets, at the strength `vecna-setting-style` Section 6 calls for.]
-
-## Overview
-[NEW: 2–3 sentences, player-safe. Who they are and what they appear to want.]
 ```
 
 ---
@@ -451,9 +445,9 @@ When a chapter is only partly run, the DM advances the party at the chapter's cl
 
 ## Introduction, Guides and NPC Compendium
 
-- **Introduction** (`campaign/1._Introduction.md`): finished content. It covers Session 0 (setting expectations, triggers and accommodations, character flaws, bonds and secrets), the multiverse primer, factions, history, Vecna's roleplaying notes, the adventure summary, Running the Adventure (the General Hunt, Vecna's Link, the Power of Secrets, Non-Deadly Resolutions). It is plain Markdown without callouts, and it is not yet converted to the block model. Do not convert it unless asked.
+- **Introduction (split, finished).** The former single Introduction file is now four journals: `campaign/guides/dm-guide/` (17 pages: Session 0, triggers, flaws, bonds and secrets, history, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions), `campaign/guides/players-guide/` (8 spoiler-free pages), `campaign/setting/multiverse/` (13 pages, one per plane or world) and `campaign/setting/organizations/` (8 faction pages). The Introduction's chapter titles are the remix titles. Pages carry their own names; the old 0.1 to 0.3 labels are retired.
 - **NPC pages** (`campaign/npcs/`): see File Type 7.
-- **Guides** (`campaign/guides/`): a Players' Guide and a DM Guide are planned in the Ember layout. Do not draft them without an agreed outline.
+- **Guides** (`campaign/guides/`): the Players' Guide and DM Guide exist (see above). Do not add pages without an agreed outline.
 
 ---
 
