@@ -1,56 +1,50 @@
 ---
 name: update-campaign-viewer
 description: >
-  Rebuild the Campaign Viewer HTML Artifact from the current campaign markdown files. Use when the user says "update the viewer", "rebuild the campaign viewer", "refresh the artifact", or "update campaign artifact". Reads all .md files under campaign/ (excluding structure/), generates a JSON data blob, injects it into the viewer template, and publishes or updates the Artifact.
+  Rebuild the Campaign Viewer HTML from the current campaign markdown files. Use when the user says "update the viewer", "rebuild the campaign viewer", "refresh the artifact", or "update campaign artifact". Runs scripts/build-viewer.py, which reads every .md file under campaign/ (excluding structure/), converts blocks to HTML, injects the data into the viewer template and writes docs/index.html. Optionally publishes the result as an Artifact.
 ---
 
 # Update Campaign Viewer
 
-Rebuilds the Campaign Viewer — a single-file HTML Artifact that browses the campaign's markdown documents like a Foundry journal — from the current state of `campaign/`. Three steps every time: turn the markdown into a JSON data blob, inject it into the viewer template, publish (or update) the Artifact. This skill only reads files under `campaign/`; it never edits, reformats, or reorganizes them.
+Rebuilds the Campaign Viewer, a single-page HTML browser for the campaign's finished markdown documents, from the current state of `campaign/`. The build is one command. This skill only reads files under `campaign/`; it never edits, reformats, or reorganizes them.
 
-## Step 1: Generate Campaign Data
+## What the viewer shows
 
-Confirm the current session's scratchpad directory (given in the environment info at session start) exists before running anything — create it if it doesn't, e.g. `New-Item -ItemType Directory -Force -Path "<scratchpad-dir>"`.
+**Finished campaign content only.** The viewer shows every `.md` file under `campaign/` (skipping `campaign/structure/`). Today that is just `campaign/1._Introduction.md`. Planning documents (the chapter outline and the NPC profiles) are `.txt` and are ignored. If a planning document is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
-Run this PowerShell script from the project root, using the PowerShell tool (not Bash). It walks `campaign/` for every `.md` file, skips anything under `campaign/structure/` — those are superseded structure documents, already replaced by quest journals, location journals, guides, and setting files, not active campaign content — and for each remaining file records its path relative to `campaign/`, its raw UTF-8 content, and its title (the first `# Heading` line, or `null` if the file has none):
+**Never include the source.** `sources/adventure-veor.json` is a private reference copy of a published adventure (see `sources/SOURCE_GUIDE.md`). The viewer reads only `campaign/`, so the source does not reach it. Do not change the script to read `sources/`, and do not paste source text into a campaign page that will be published.
 
-```powershell
-$root = "$PWD\campaign"
-$pages = @{}
-Get-ChildItem -Path $root -Filter "*.md" -Recurse | Where-Object { $_.FullName -notlike "*\structure\*" } | ForEach-Object {
-    $rel = $_.FullName.Substring($root.Length + 1).Replace('\', '/')
-    $raw = [System.IO.File]::ReadAllText($_.FullName, [System.Text.Encoding]::UTF8)
-    $title = $null
-    if ($raw -match '(?m)^# (.+)') { $title = $Matches[1] }
-    $pages[$rel] = @{ title = $title; content = $raw }
-}
-$json = @{ pages = $pages } | ConvertTo-Json -Depth 5 -Compress
-[System.IO.File]::WriteAllText("$env:TEMP\claude\campaign-data.json", $json, [System.Text.Encoding]::UTF8)
+## Step 1: Build
+
+From the repository root:
+
+```
+python3 scripts/build-viewer.py
 ```
 
-The script's last line writes to `$env:TEMP\claude\campaign-data.json` as a base path. The scratchpad directory is session-specific and usually nests deeper than that (e.g. `$env:TEMP\claude\<project>\<session-id>\scratchpad`), so before running, edit that final line to write to `<the current session's scratchpad directory>\campaign-data.json` instead — don't leave the output sitting one level too high.
+It prints to stderr the pages collected, blocks converted, JSON size, and bytes written to `docs/index.html`. If it exits with "placeholder not found", the template at `.claude/skills/update-campaign-viewer/references/viewer-template.html` no longer contains the exact text `/*CAMPAIGN_DATA*/null`. Restore that placeholder; nothing else in the template should change.
 
-The result is a single JSON object shaped `{ "pages": { "<relative path>": { "title": "...", "content": "..." }, ... } }`.
+The script loads `md2html.py` from the `foundry-journal` skill, so the viewer and the Foundry conversion render blocks identically.
 
-## Step 2: Build the HTML
+`docs/index.html` is **generated and gitignored**. Never hand-edit it and never commit it.
 
-1. Read the viewer template: `.claude/skills/update-campaign-viewer/references/viewer-template.html`.
-2. Read the generated data file: `campaign-data.json` in the scratchpad directory.
-3. Substitute the JSON into the template: find the line `const CAMPAIGN_DATA = /*CAMPAIGN_DATA*/null;` and replace `/*CAMPAIGN_DATA*/null` with the JSON content from step 2, so the line becomes `const CAMPAIGN_DATA = {"pages": {...}};`. This is a plain string substitution — the template contains that exact placeholder text, verbatim, for this purpose, and nothing else in the template changes. The JSON can be large; reproduce it exactly rather than retyping it, so no page content is corrupted in the swap.
-4. Write the result to the scratchpad directory as `campaign-viewer.html`.
+## Step 2: Check
 
-## Step 3: Publish the Artifact
+Open `docs/index.html` in a browser (in a cloud session, a short Playwright script that loads the file and screenshots it works) and confirm the page list matches `campaign/` and the Introduction renders. The page uses `docs/ember.css` and `docs/assets/` beside it. These still carry the Ember look; changing them to fit this campaign is a separate, later task.
 
-1. Check for an existing Campaign Viewer artifact: call `Artifact` with `action: "list"` and scan the returned titles for one containing "Campaign Compendium". If one exists, note its `url`, then call `Artifact` with `action: "read"` on that `url` — the Artifact tool refuses to update an artifact this session hasn't read or published yet, so this read must happen before the publish below.
-2. Publish `campaign-viewer.html` from the scratchpad:
-   - **First time** (no existing artifact found): `Artifact` with `file_path` set to the scratchpad HTML, `icon: "book"`, `description: "Foundry-style browser for the Waterdeep campaign documents"`.
-   - **Updating** (existing artifact found): the same `file_path`, plus `url` set to the existing artifact's URL, so the publish updates it in place instead of creating a duplicate.
-3. Open the artifact (`action: "open"` with its `url`) after publishing so the user can see the result.
+## Step 3: GitHub Pages (automatic)
 
-Nothing under `campaign/` is touched by any of this — the output is the artifact alone.
+`.github/workflows/deploy-pages.yml` rebuilds the viewer and deploys `docs/` to GitHub Pages on every push to `main` or `master` that touches `campaign/**`, `docs/**`, the viewer template or the build script. Pages must be set to the "GitHub Actions" source in the repository settings before the first deploy works. There is nothing to do here by hand.
 
-> **Ember styling note:** The template links `ember.css`, which loads fonts and callout frame images from `assets/` by relative URL. The GitHub Pages build (`scripts/build-viewer.py`) relies on `docs/ember.css` and `docs/assets/` sitting beside `docs/index.html`. A single-file Artifact publish will not resolve those relative URLs, so it would need `ember.css` and `assets/` published alongside it (via the Artifact `files` map) or it falls back to the plain inline styling.
+## Step 4 (optional): Publish as an Artifact
+
+Only when the user asks for an Artifact. The viewer needs `ember.css` and `assets/`, which a single-file publish will not resolve, so publish them alongside the page through the Artifact tool's `files` map. Without them the viewer falls back to plain inline styling.
+
+1. Copy or point at `docs/index.html` as the page.
+2. Check for an existing Vecna campaign viewer: call `Artifact` with `action: "list"` and scan the titles. If one exists, `read` it first (the tool refuses to update an artifact this session has not read or published), then publish to its `url`. Otherwise publish new.
+3. Use `icon: "book"` and a Vecna description such as "Browser for the Vecna: Eve of Ruin campaign documents."
+4. Publishing is outward-facing. Confirm with the user before the first publish, and remember the private-source rule above.
 
 ## Reference files
 
-- `references/viewer-template.html` — the HTML/CSS/JS viewer shell; contains a data placeholder that Step 2 replaces with campaign content. Rarely needs modification.
+- `references/viewer-template.html`: the HTML/CSS/JS viewer shell. It contains the data placeholder the build replaces. Rarely needs modification.

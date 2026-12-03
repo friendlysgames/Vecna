@@ -20,7 +20,7 @@ Every callout sidebar is an `fvtt advice` block:
 | `design` | `icons/sundries/books/book-notes-ragged-green.webp` | Designer intent and quick design notes | Foundry core icon |
 | `combat` | `icons/skills/melee/maneuver-greatsword-yellow.webp` | Balancing combat encounters and trap mechanics | Foundry core icon; matches `md2html.py`'s `ICONS` table, the source of truth for this conversion |
 
-**Reserved — not used in this campaign yet.** These three types are carried forward from a prior project's automation content (macro hooks, campaign-event triggers, playlist cues). Nothing in this campaign currently authors automation, so none of these should appear in Waterdeep source `.md` files today — they're documented here only so the icon table stays complete if that changes later.
+**Reserved — not used in this campaign yet.** These three types are carried forward from earlier project tooling's automation content (macro hooks, campaign-event triggers, playlist cues). Nothing in this campaign currently authors automation, so none of these should appear in campaign source `.md` files today — they're documented here only so the icon table stays complete if that changes later.
 
 | Type | Icon path | Purpose |
 |---|---|---|

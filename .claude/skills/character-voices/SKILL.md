@@ -1,41 +1,46 @@
 ---
 name: character-voices
 description: >
-  How every named character in the Waterdeep campaign speaks: a voice profile for each of the 123
-  Notable Figures (124 profiles: Jarlaxle and his Zardoz Zord cover are separate) (sound, sentence shape, word choice, how personality shows in speech, quirks,
-  signature phrases, what they never say, sample lines), one doc per faction group. Load it
-  whenever writing or revising NPC dialogue, qna answers, readaloud speech, or social blocks, and
-  whenever a GM needs to perform a character at the table. Works with vecna-voice, which sets the
-  narration around the speech.
+  How named characters in the Vecna: Eve of Ruin remix speak: a voice profile per NPC (sound,
+  sentence shape, word choice, how personality shows in speech, quirks, signature phrases, what they
+  never say, sample lines). The framework and roster are in place; NO voice profiles are drafted
+  yet. Profiles are drafted chapter by chapter, with the user's approval. Load it whenever writing
+  or revising NPC dialogue, qna answers, readaloud speech, or social blocks, and whenever a DM needs
+  to perform a character at the table. Works with vecna-voice, which sets the narration around the
+  speech.
 ---
 
 # Character Voices
 
-`vecna-voice` sets the narrator's voice: plain, friendly and easy to read. Colour belongs to the characters, and this skill holds that colour. Every Notable Figure has a profile here that says how they sound, so that Mirt, Davil and Jarlaxle never sound like the same person reading different lines.
+`vecna-voice` sets the narrator's voice: plain and easy to read. Colour belongs to the characters, and this skill holds that colour. Each NPC gets a profile that says how they sound, so that two characters never sound like the same person reading different lines.
 
-## Where the profiles live
+> **Status: framework only.** The Waterdeep voice docs were deleted when this campaign was converted. No Vecna voice has been written. **Never improvise a voice profile or present one as canon.** To get a voice, draft a profile for one chapter's NPCs from their NPC profile, show it to the user, and save it only once approved.
 
-One doc per Notable Figures group, in `voices/`. Profiles are in the same order as the group's folder under `campaign/setting/notable-figures/`.
+## Where profiles will live
 
-| Doc | Characters |
-|---|---|
-| `voices/trollskull-community.md` | Tally, Embric, Avi, Fala, Vincent Trench, Rishaal, Kraddoc, Broxley, Ulkoria, Emmek, Lif, Nat, Jenks, Squiddly |
-| `voices/independents-allies.md` | Volo, Renaer, Durnan, Floon, Meloon, Dalakhar, Valetta, the Black Tears (Elra, Osco, Torlyn, Eiruk, Harug, Parlek), Hlam, Hadra, Esloon, Sir Ambrose, Lady Gondafrey, Aurinax, Kalain, Myl |
-| `voices/independents-adversaries.md` | Dagult Neverember, the Black Viper, Kelso Fiddlewick, Filthy Meg |
-| `voices/city-officials.md` | Laeral Silverhand, Barnibus Blastwind, Saeth Cromley, Jelenn Urmbrusk |
-| `voices/harpers.md` | Mirt, Remi, Threestrings, Bonnie, Corene, Variel, Corvin Vayle, Nessa Vayle, Maxeene |
-| `voices/lords-alliance.md` | Jalester Silvermane |
-| `voices/emerald-enclave.md` | Melannor Fellbranch, Jeryth Phaulkon |
-| `voices/order-of-the-gauntlet.md` | Savra Belabranta, Sister Valdra |
-| `voices/force-grey.md` | Vajra Safahr |
-| `voices/doom-raiders.md` | Davil, Yagra, Istrid, Skeemo, Tashlyn, Ziraj, Senna Vael |
-| `voices/bregan-daerthe.md` | Zardoz Zord and Jarlaxle (two profiles), Soluun, Fel'rekt, Krebbyg, Zelifarn, Fenerus, Malkolm, Quilm, Ryvarra, Margo, Khafeyta, Vessa |
-| `voices/xanathars-guild.md` | The Xanathar, Ahmaergo, Nar'l, Nihiloor, Noska, Ott, Thorvin, Keln, Grinda, Korgstrod, Gorath, Grevik, Tobrin |
-| `voices/manshoons-zhentarim.md` | Manshoon, Floxin, Vevette, Sidra, Agorn, Avareen, Zorbog, Amath, Vira, Manafret, Kaevja, Havia, Mookie, Yorn |
-| `voices/cassalanters.md` | Victoro, Ammalia, Willifort, Osvaldo, the twins, Tissina, Nana Rosse, Jandar, Seffia, Arn, Rella, Ivrala, Caladorn |
-| `voices/gralhunds.md` | Yalah, Orond, Hrabbaz, Hurv, Chirada |
+One doc per chapter in `voices/`, named `chNN-slug.md`, in the order of the roster below. `voices/README.md` records which docs exist. Today none do.
 
-When a character's Notable Figures page and their profile here disagree on a fact, the Notable Figures page wins. Fix the profile.
+## Roster
+
+Taken from `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (34 profiles at last count). **Voice: none drafted** for every row.
+
+| Ch. | NPCs in the profiles file | Notes |
+|---|---|---|
+| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Sangora, Newmy | |
+| 2 | Alustriel, Tasha, Kas (as Mordenkainen), Malaina van Talstiv, Ker-arach, Gertrude | Kas needs a cover voice (rule 6) |
+| 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror | |
+| 4 | Curator of Whispers, J'mon Sa Ord | |
+| 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Azalin | Creature Strahd and Alchemist Strahd have **no profile in the repo** ("in the previous document") |
+| 6 | Lord Soth, Eleos | |
+| 7 | Rerak, Laysa Matulin, Marian Xavere | |
+| 8 | Windfall, Tiamat | |
+| 9 | none | No profiles exist for Chapter 9 |
+| 10 | Vaeve and Naxa, Camlash | No profile for Kas himself in his true role |
+| 11 | Vecna the Archlich | Roleplaying notes are in the Introduction (Roleplaying Vecna) |
+
+Names in the Introduction's Flaws and Bonds tables (Valendar, Gazaia) have no profile either.
+
+When an NPC's page under `campaign/npcs/` and their voice profile disagree on a fact, the page wins. Fix the profile. Before a page exists, the NPC profiles file wins.
 
 ## The template
 
@@ -61,7 +66,7 @@ Every profile uses this shape. Keep each field to one to three lines.
 
 ## Rules for writing and using voices
 
-1. **Start from the page.** The profile turns the Notable Figures page's Resonance, Emotions, Motivations, Inspirations, Persona and Morale into speech. Never add a fact, a relationship or a secret that the page doesn't have.
+1. **Start from the profile.** The voice turns the NPC profile's Resonance, Emotions, Motivations, Inspirations, Persona and Morale into speech. The profiles file has no speech guidance and no sample lines, so every voice is new work. Never add a fact, a relationship or a secret that the profile doesn't have. For Vecna himself, also use the Introduction's Roleplaying Vecna notes.
 2. **Distinct on four axes.** No two characters in the same scene should match on all of these:
    - sentence length
    - register (street, trade, court, scholarly, military, pious)
@@ -70,17 +75,17 @@ Every profile uses this shape. Keep each field to one to three lines.
 
    Read a line with the name removed. If it could belong to three other characters, the voice is not done.
 3. **Signature phrases are habits, not slogans.** A signature phrase is something a person really says again and again: a greeting, an oath, a pet name, a filler, a way of closing a deal. It is never a poster-worthy aphorism. `vecna-voice` bans those, and a catchphrase that sounds like one is still an AI tell. Use a signature phrase at most once or twice per event, so it stays theirs and does not become a gag.
-4. **Quirks are light.** A quirk shows up once in a speech, not in every sentence. Accents and dialects are suggested with word choice and rhythm, never with phonetic spelling ("Oi'll be 'avin' that").
+4. **Quirks are light.** A quirk shows up once in a speech, not in every sentence. Accents and dialects are suggested with word choice and rhythm, never with phonetic spelling.
 5. **Personality comes through what they choose to say.** A greedy character steers toward money, a frightened one hedges and over-explains, and a proud one corrects small details. Adjectives in the tag line can't do this job; the words have to.
-6. **Secrets stay secret.** A voice never leaks what the character hides. The Cassalanters sound devout, generous and well bred, and nothing in their speech hints at infernalism (CLAUDE.md: suspicion only, never knowledge). Jarlaxle has a separate profile for his Zardoz Zord persona, and as Zardoz he never sounds like Jarlaxle. A hidden identity gets its own cover voice and a note on what slips when the cover strains.
-7. **Voices evolve with phases.** Where a Notable Figures page has phases or states (Davil before and after his arrest, the Xanathar's moods, the villains' escalation), the profile says how the voice changes in each.
-8. **Speech still follows `vecna-voice`** for rhythm (speech averages about 14 words a sentence, with contractions, hesitations and ordinary talk), except where a profile deliberately goes against it. A terse soldier talks in short sentences; a pompous noble never contracts. Those deliberate breaks are written into the profile.
+6. **Secrets stay secret.** A voice never leaks what the character hides. Kas posing as "Mordenkainen" needs a **cover voice**: until Chapter 9 nothing in it hints at Kas, and the profile notes what slips when the cover strains (decide that with the user when the profile is drafted). After Chapter 9 he speaks in his own voice. A character's secret goes in the DM text, not in their speech.
+7. **Voices change when the character does.** Where a character has phases or states (the patrons before and after the Chapter 9 reveal, a general at the start of a fight and when pressed), the profile says how the voice changes. Creature Strahd and Alchemist Strahd are two characters and need two profiles.
+8. **Speech still follows `vecna-voice`** for rhythm (speech averages about 14 words a sentence, with contractions, hesitations and ordinary talk), except where a profile deliberately goes against it. A terse soldier talks in short sentences; a pompous noble never contracts. Vecna himself is calm, cold and scholarly, lectures like a teacher to children, and does not shout. Those deliberate breaks are written into the profile.
 9. **Existing lines are canon.** Quoted lines already in the campaign stay as written. A profile is built to fit them.
-10. **Sample lines show a voice. They are not facts.** The details inside a sample line (a shipment, a song, a street) are there to demonstrate how the character talks. Never lift them into quest content as facts; write new lines from the event's own facts.
+10. **Sample lines show a voice. They are not facts.** The details inside a sample line (a shipment, a song, a street) are there to demonstrate how the character talks. Never lift them into chapter content as facts; write new lines from the event's own facts.
 
 ## Profanity
 
-**The players are all adults. Characters swear as much and as hard as they would in life.** User: "Never be scared to actually use profanity. Say fuck, shit, pussy, cunt, whatever the character needs to say."
+**The players are all adults. Characters swear as much and as hard as they would in life.** *(Inherited from the Waterdeep project, where the user said: "Never be scared to actually use profanity. Say fuck, shit, pussy, cunt, whatever the character needs to say." Confirm the policy still applies to the Vecna tone and to the Session 0 lines and veils before drafting any profile.)*
 
 - Swearing is character voice. A dock thug, a mercenary or a furious smith says "fuck" and "shit" without euphemism. Never soften it to "curses under his breath" or "a string of oaths", and never fall back on fantasy stand-ins ("by the gods' blasted…") when the character would actually swear.
 - Each profile's **Swearing** field rates the character on three scales, then describes the habit.

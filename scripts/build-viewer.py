@@ -30,7 +30,7 @@ def build():
     sidebar_count = 0
 
     for dirpath, dirnames, filenames in os.walk(CAMPAIGN_DIR):
-        # Skip structure/ subtree (superseded by quest journals)
+        # Skip structure/ subtree (superseded planning documents)
         if "structure" in dirpath.split(os.sep):
             continue
         dirnames[:] = [d for d in sorted(dirnames) if d != "structure"]
