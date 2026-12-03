@@ -6,11 +6,11 @@
 > - **Key members:** **Alustriel Silverhand**, **Tasha**, and **Kas** (posing as Mordenkainen).
 > - **Featured in:** **The Wizards Three** (Chapter 2) and **The Betrayer Revealed** (Chapter 9).
 
-This is the council of archmages that directs the party's mission.
+The Wizards Three is a council of archmages that directs the party's mission. Its three members hold the party's trust.
 
 - **Alustriel Silverhand:** A legendary wizard and one of the Seven Sisters of Faerûn, Chosen of the goddess of magic. She is the compassionate and moral heart of the group, dedicated to preserving life and goodness.
-- **Tasha:** The infamous Witch Queen, author of the *Demonomicon*, and daughter of Baba Yaga. She is pragmatic, cynical, and ruthless, providing a necessary edge of cunning and forbidden knowledge to the alliance.
-- **Mordenkainen:** the powerful and famously balanced archmage from Oerth.
+- **Tasha:** The infamous Witch Queen, author of the *Demonomicon*, and daughter of Baba Yaga. She is pragmatic, cynical, and ruthless, and she gives the alliance a necessary edge of cunning and forbidden knowledge.
+- **Mordenkainen:** The powerful and famously balanced archmage from Oerth.
 
 > [!gamemaster]**DM Notes**
 >
