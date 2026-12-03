@@ -67,8 +67,7 @@ The Hands of Ord enforce the laws of Ank'Harel, which rest on the Code of Ord. J
 > [!gamemaster]**DM Notes**
 >
 > - **J'mon's true form:** J'mon Sa Ord is Devo'ssa, an ancient brass dragon and the city's guardian. Devo'ssa fought Thordak in the battle for the city.
-> - **The Curator of Whispers:** A general of Vecna works in the city. The NPC profile makes the Curator a rakshasa that passes as a collector or scholar in high society. Published Exandria has nothing on it, so it's remix only.
-> - **Canon over the reference:** The Chapter 4 reference stressed Marquet's desert heat and used Marquesian as a stand-in for Common. This page follows canon on both, and canon puts the Ord Bastion in the Sand-Herald District.
+> - **The Curator of Whispers:** A general of Vecna works in the city. The Curator is a rakshasa who passes as a collector or scholar in high society.
 
 > [!readaloud]
 > You step out of the doorway into dry heat that settles on your shoulders at once. Sandstone buildings with pointed roofs and painted murals crowd the red cobblestone street, and strips of colored cloth hang between them, stirring in a faint breeze. Above the rooftops, a palace of blue towers trimmed in turquoise catches the sun. A canal of green water glints between two houses. From somewhere close comes the noise of a bazaar, with merchants calling and carts rattling over stone, while the smell of spiced meat drifts down the street.
