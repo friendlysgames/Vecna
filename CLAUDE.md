@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and has not been adapted to this campaign yet. Rules below marked *provisional* are defaults to confirm or replace.
+> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and is being converted to Vecna (voice skills renamed `vecna-*`, chapter-based structure, agents retargeted). Rules below marked *provisional* are defaults to confirm or replace. Campaign facts that skills and agents cite live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 ---
 
@@ -49,11 +49,22 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/1._Introduction.md` | Chapters 0.1 to 0.3: Session 0, character flaws, bonds and secrets, the multiverse primer, factions, history timeline, Vecna's roleplaying notes, adventure summary, Vecna's Link, the Power of Secrets. |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
-| `.claude/skills/` | 16 skills, imported from Waterdeep. See below. |
-| `.claude/agents/` | 7 agents, imported from Waterdeep. See below. |
+| `.claude/skills/` | 16 skills, being converted from Waterdeep. See below. |
+| `.claude/agents/` | 7 agents, being converted from Waterdeep. See below. |
 | `scripts/build-viewer.py`, `docs/`, `.github/workflows/deploy-pages.yml` | The campaign viewer and its GitHub Pages deploy. See below. |
 
-There is no `sources/` folder yet, so no source guide exists. Do not invent one. When source material is added, document it here.
+| `sources/SOURCE_GUIDE.md` | Our own map of the source adventure. **Read it before writing or changing any chapter, encounter, NPC or location.** |
+| `sources/adventure-veor.json` | Private reference copy of the published adventure (5etools JSON). Private use only: do not quote it at length in campaign files or publish it, and keep this repository private while it is here. It has no stat blocks. |
+| `scripts/source_section.py` | Reads one section of the source as plain text. `python3 scripts/source_section.py "<section>"`. |
+
+### Target layout for new content (created only when content is written)
+
+```
+campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-notes.md   (one Foundry Journal Entry per chapter)
+campaign/locations/slug/     area-overview.md and keyed rooms
+campaign/npcs/               NPC pages
+campaign/guides/             players-guide, gm-guide, secrets tracker
+```
 
 ---
 
