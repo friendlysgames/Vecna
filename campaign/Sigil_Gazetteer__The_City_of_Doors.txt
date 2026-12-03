@@ -1,0 +1,610 @@
+<p>Sigil, the City of Doors, is a torus-shaped metropolis that floats above the impossibly tall Spire at the center of the Outlands. From any point within the city, one can look up and see the city's far side curving overhead—buildings, streets, and entire districts hanging impossibly in the air. No gods may enter Sigil, for it is the domain of the enigmatic Lady of Pain, whose will is absolute and whose motives remain inscrutable.</p>
+<p>The city serves as the nexus of the multiverse, connected to every plane of existence through countless portals. Some portals are permanent fixtures—archways, doorways, or even manholes that lead to specific destinations. Others are temporary, appearing and vanishing according to schedules known only to those who study such things. Still others require specific keys—objects, phrases, or even thoughts—to activate.</p>
+<p>This gazetteer provides details on key locations within Sigil that the characters might visit during their downtime between hunting Vecna's generals. The city is vast and ever-changing, and this represents only a fraction of what adventurers might discover in the Cage.</p>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/magic/symbols/question-stone-yellow.webp">
+    </figure>
+    <article>
+        <h4>Running Sigil</h4>
+        <p>Sigil is a city of infinite possibilities and constant danger. When the party returns to Alustriel's sanctum between chapters, use these locations to:</p>
+        <ul>
+            <li><strong>Provide Resources:</strong> Allow characters to purchase rare magic items, gather intelligence, or seek specialized training</li>
+            <li><strong>Create Atmosphere:</strong> Emphasize the cosmopolitan, alien nature of the multiverse's nexus</li>
+            <li><strong>Offer Side Quests:</strong> Present optional encounters that can earn the party allies, treasure, or valuable information</li>
+            <li><strong>Build Relationships:</strong> Let characters form connections with Sigil's denizens, creating a network of contacts</li>
+        </ul>
+        <p>Remember that Sigil operates under unique magical restrictions (see "Magic in the Sanctum" in Chapter 2). Teleportation works within the city but not in or out. Summoning spells draw from within Sigil's boundaries. And the Lady of Pain's shadow falls across all who would challenge her absolute authority.</p>
+    </article>
+</div>
+<h2>Districts of Sigil</h2>
+<p>Sigil is traditionally divided into six major districts, though the boundaries between them are often fluid and subject to debate among the city's residents. Each district has its own character, dangers, and opportunities.</p>
+<h3>The Lady's Ward</h3>
+<p>The wealthiest and most orderly part of Sigil, the Lady's Ward is home to the city's elite—powerful faction leaders, wealthy merchants, and influential planar travelers. Grand manors and well-maintained temples stand alongside exclusive shops and the Hall of Speakers, where Sigil's closest approximation of government convenes.</p>
+<p>The Lady's Ward takes its name not from the Lady of Pain (who claims no ward as her own) but from the numerous statues and monuments dedicated to powerful female figures from across the multiverse. Despite its grandeur, the ward is not without its shadows—political intrigue, subtle assassinations, and high-stakes gambling are common here.</p>
+<h3>The Lower Ward</h3>
+<p>The industrial heart of Sigil, the Lower Ward is a place of forges, foundries, and workshops. The air here is thick with smoke and the ring of hammers on anvils. Portals to the Elemental Plane of Fire power many of the district's manufactories, making it perpetually warm and smoky.</p>
+<p>The Foundry, a massive complex run by the Godsmen faction (now known as the Believers of the Source), dominates much of the Lower Ward. Here, belief in reincarnation and spiritual evolution drives the production of everything from simple tools to complex mechanical wonders.</p>
+<h3>The Hive</h3>
+<p>The most dangerous and impoverished section of Sigil, the Hive is a maze of cramped buildings, dead-end alleys, and forgotten portals. Law holds little sway here, and survival often depends on one's ability to navigate both the physical dangers of the district and its complex web of criminal organizations.</p>
+<p>Despite—or perhaps because of—its reputation, the Hive is also a place where secrets can be bought and sold, where those fleeing justice can disappear, and where the desperate can find unlikely opportunities. The Mortuary, where Sigil's dead are processed, stands at the district's edge, a grim reminder of mortality in a city of immortals.</p>
+<h3>The Clerk's Ward</h3>
+<p>The bureaucratic center of Sigil, the Clerk's Ward houses the Hall of Records, countless legal offices, and the headquarters of several factions obsessed with law and order. Every contract signed in Sigil, every deed recorded, every legal dispute resolved—all of it passes through the Clerk's Ward at some point.</p>
+<p>The district is orderly to the point of obsession, with streets laid out in precise grids and buildings numbered according to arcane classification systems. Finding anything here requires either knowing the proper filing codes or hiring a guide familiar with the ward's labyrinthine record-keeping.</p>
+<h3>The Market Ward</h3>
+<p>The commercial heart of Sigil, the Market Ward is where goods from across the multiverse are bought, sold, and traded. The Great Bazaar, an open-air marketplace that sprawls across several blocks, operates continuously, with merchants rotating in and out as their planar schedules demand.</p>
+<p>Here, one can find anything from mundane supplies to exotic spell components, from weapons forged in the Nine Hells to silks woven by eladrins in the Feywild. The ward is neutral ground, protected by ancient custom and the unspoken understanding that disrupting trade is bad for everyone's business.</p>
+<h3>The Guildhall Ward</h3>
+<p>Home to Sigil's various guilds, trade organizations, and faction headquarters, the Guildhall Ward is where the city's political and economic power brokers make their deals. The ward features numerous meeting halls, administrative buildings, and the private clubs where Sigil's elite conduct their most sensitive business.</p>
+<p>The Guildhall Ward is also home to many of Sigil's better inns and taverns, as well as discrete establishments where planar travelers can arrange unusual services—from hiring bodyguards to consulting with extraplanar entities.</p>
+<h2>Key Locations</h2>
+<h3>The Great Gymnasium</h3>
+<p><strong>District:</strong> Lady's Ward<br><strong>Services:</strong> Training in exotic weapons and fighting styles, sparring matches, magical combat instruction</p>
+<div class="narrative">
+    <p>The Great Gymnasium occupies a sprawling complex of interconnected buildings in the Lady's Ward. Through open archways, you can see warriors of every conceivable species and origin engaged in training—a githyanki practicing with a silver sword, a group of modrons moving through synchronized combat drills, a planetar demonstrating celestial blade techniques to a group of awestruck students. The sound of clashing weapons mingles with the chants of instructors and the heavy breathing of exhausted trainees. In one courtyard, a red dragon wyrmling breathes controlled flames at a target while a tiefling instructor shouts corrections. In another, a pair of monks spar with such speed that their movements blur. A bronze plaque near the entrance reads: "All Are Welcome Who Seek to Perfect the Art of Battle. Leave Your Feuds at the Door."</p>
+</div>
+<p>The Great Gymnasium is run by <strong>Karan Teris</strong>, a neutral human <strong>warrior veteran</strong> who lost her left arm to a demon lord's weapon but replaced it with a mechanical prosthesis of her own design. Karan is a stern but fair instructor who believes that martial skill transcends alignment, species, or planar origin.</p>
+<p><strong>Services and Costs:</strong></p>
+<ul>
+    <li><strong>Basic Training (1 day, 25 gp):</strong> Spend a day training in a specific weapon or combat style. You gain proficiency with one weapon of your choice for 24 hours.</li>
+    <li><strong>Advanced Training (7 days, 500 gp):</strong> Intensive training that grants you proficiency with one weapon permanently (if you don't already have it) or allows you to learn one Weapon Mastery property for a weapon you're already proficient with.</li>
+    <li><strong>Magical Combat Instruction (3 days, 250 gp):</strong> Training in fighting while casting spells. You gain advantage on Constitution saving throws to maintain Concentration for 24 hours after completing the training.</li>
+    <li><strong>Sparring Match (50 gp entry fee):</strong> Test yourself against other warriors in non-lethal combat. Winners receive prize money based on the number of consecutive victories.</li>
+</ul>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/sundries/books/book-open-turquoise.webp">
+    </figure>
+    <article>
+        <h4>Training Montage</h4>
+        <p>When a character undergoes training at the Great Gymnasium, consider playing out a few key moments rather than simply hand-waving the time passage. Present the training as a series of skill challenges:</p>
+        <ul>
+            <li>A Strength (Athletics) check to push through physical exhaustion</li>
+            <li>A Dexterity (Acrobatics) check to master a complex maneuver</li>
+            <li>A Wisdom (Insight) check to understand the philosophical aspects of combat</li>
+        </ul>
+        <p>Success on two out of three checks could grant an additional minor benefit, such as Heroic Inspiration or a +1 bonus to attack rolls with the trained weapon for the next combat encounter.</p>
+    </article>
+</div>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Karan Teris - Master of Arms</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> A tough but encouraging mentor figure. Characters should feel that she genuinely wants them to improve, but won't tolerate laziness or excuses.</li>
+            <li><strong>Emotions:</strong> Serious, focused, occasionally allowing herself a rare smile when a student demonstrates true improvement.</li>
+            <li><strong>Motivations:</strong> To preserve and pass on martial knowledge from across the multiverse. To prove that physical disability doesn't limit one's potential.</li>
+            <li><strong>Inspirations:</strong> Master Shifu (Kung Fu Panda), Master Piandao (Avatar: The Last Airbender)</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To students, she is the demanding instructor who pushes them to their limits. To fellow instructors, she is a perfectionist who constantly refines her teaching methods. Deep down, she carries guilt about the companions she lost to the demon lord who took her arm.</li>
+            <li><strong>Morale:</strong> Karan avoids direct combat these days, but if the Gymnasium is attacked, she defends her students ferociously, demonstrating that mechanical limbs can be just as deadly as flesh and blood.</li>
+            <li><strong>Relationships:</strong> Respected by Sigil's martial community. Has a complicated history with several faction leaders who trained under her years ago.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Quest Hook: The Stolen Technique</strong></p>
+<p>Karan approaches the characters with a problem. One of her advanced students, a githyanki named Zar'reth, recently learned a powerful combat technique—a secret sword form passed down through Karan's family for generations. Zar'reth has disappeared, and Karan suspects she's sold the knowledge to one of Sigil's criminal organizations.</p>
+<p>If the characters track down Zar'reth (who is hiding in The Hive), they discover she didn't betray Karan's trust—she was kidnapped by a group of mercenaries working for a mysterious patron who wants to weaponize the technique for mass production. The characters must decide whether to rescue Zar'reth, confront the mysterious patron, or simply recover the stolen knowledge.</p>
+<p><strong>Reward:</strong> Karan offers each character one week of free advanced training (500 gp value) or a <em>Manual of Quickness of Action</em> she's been saving.</p>
+<h3>Tivvum's Antiquities</h3>
+<p><strong>District:</strong> Market Ward<br><strong>Services:</strong> Buying and selling magic items, identification services, planar curiosities</p>
+<div class="narrative">
+    <p>The shop's exterior is modest—a simple wooden door marked with a sign showing a golden eye examining a gem. But when you step inside, the space seems impossibly large, stretching back far beyond what the building's exterior would suggest. Shelves, display cases, and glass cabinets fill every available space, each containing wonders from across the multiverse. A sword that hums with barely contained lightning rests beside a music box that plays songs from the Feywild. A set of adamantine armor stands next to a crystalline orb that shows swirling nebulae within its depths. The air smells of old parchment, exotic incense, and something faintly metallic. Behind the main counter sits a githzerai woman with silver hair and violet eyes, carefully examining a strange mechanical device through a jeweler's loupe. She looks up as you enter, her expression shifting from intense concentration to polite welcome. "Greetings, travelers. I am Tivvum. Welcome to my humble shop. Please, browse at your leisure—but do be careful with the items on the third shelf from the left. Some of them are still... temperamental."</p>
+</div>
+<p><strong>Tivvum of the Scattered Mind</strong> is a neutral githzerai <strong>mage</strong> and one of Sigil's most respected dealers in magical antiquities. She is approximately 200 years old (middle-aged for a githzerai) and has spent the last century building her reputation as someone who can both authenticate and price any magical item, no matter how obscure its origin.</p>
+<p>Tivvum is soft-spoken and patient, with a dry sense of humor that often catches customers off-guard. She treats her customers fairly, regardless of their species, alignment, or planar origin—her only requirement is that they treat her inventory with respect.</p>
+<p><strong>Inventory:</strong></p>
+<p>Tivvum's shop contains a rotating selection of magic items. Roll on the following tables or choose items appropriate to your party's needs:</p>
+<p><strong>Common/Uncommon Items (Always Available):</strong></p>
+<ul>
+    <li>Various <em>Potions of Healing</em> (all rarities, standard prices)</li>
+    <li><em>Spell Scrolls</em> (levels 1-3, 50-200 gp depending on level)</li>
+    <li><em>Bags of Holding</em>, <em>Immovable Rods</em>, <em>Cloaks of Protection</em></li>
+    <li>Common adventuring gear enhanced with minor enchantments</li>
+</ul>
+<p><strong>Rare Items (1d4 available at any time):</strong> Roll on the Rare Magic Items table in the <em>Dungeon Master's Guide</em> or choose from:</p>
+<ul>
+    <li><em>+2 Weapons</em> (various types, 5,000 gp each)</li>
+    <li><em>Amulet of Health</em> (8,000 gp)</li>
+    <li><em>Cloak of Displacement</em> (10,000 gp)</li>
+    <li><em>Ring of Spell Storing</em> (12,000 gp)</li>
+    <li><em>Wand of Fireballs</em> (15,000 gp)</li>
+</ul>
+<p><strong>Very Rare Items (1d2 available at any time):</strong> Roll on the Very Rare Magic Items table or choose from:</p>
+<ul>
+    <li><em>+3 Weapons</em> (various types, 50,000 gp each)</li>
+    <li><em>Manual of Bodily Health</em> (60,000 gp)</li>
+    <li><em>Ring of Regeneration</em> (65,000 gp)</li>
+    <li><em>Staff of Power</em> (95,000 gp)</li>
+</ul>
+<p><strong>Special Inventory:</strong></p>
+<p>Tivvum always has a few unique items that she's acquired from her travels or unusual sources. These items might have interesting histories or unusual properties:</p>
+<ul>
+    <li><strong>Tears of Celestia (500 gp each):</strong> Crystallized tears from a fallen angel. Can be used as a material component for any spell that restores hit points, adding an extra 2d6 healing to the spell's effect.</li>
+    <li><strong>Shadowfell Compass (2,500 gp):</strong> An ornate compass that always points toward the nearest portal to the Shadowfell. The needle glows faintly in darkness.</li>
+    <li><strong>Bottled Echo (1,000 gp):</strong> A small crystal bottle containing what appears to be frozen sound. When opened, it releases a 30-second recording of something witnessed in Sigil's past. Each bottle is unique—you might hear an ancient contract being signed, a lover's farewell, or a villain's confession.</li>
+    <li><strong>Modron Memory Cube (3,000 gp):</strong> A perfect geometric cube made of an unknown metal. If held while sleeping, the wielder dreams of pure mathematical equations and wakes with Heroic Inspiration and advantage on Intelligence checks for 8 hours.</li>
+</ul>
+<p><strong>Services:</strong></p>
+<ul>
+    <li><strong>Identification (25 gp per item):</strong> Tivvum can cast <em>Identify</em> to determine an item's properties. She can also provide historical context about where an item originated and who might have created it (no charge for this information if you're having her identify the item anyway).</li>
+    <li><strong>Buying Items:</strong> Tivvum pays 50% of an item's market value for magic items in good condition. She pays 75% for items that are particularly rare or unusual.</li>
+    <li><strong>Special Orders (1 week minimum, 10% markup):</strong> If Tivvum doesn't currently have an item in stock, she can attempt to locate it through her network of contacts across Sigil and beyond. Success isn't guaranteed, but her contacts are extensive.</li>
+    <li><strong>Repairs (varies):</strong> Tivvum can repair damaged magic items, restoring them to full functionality. Cost depends on the item's rarity and the extent of the damage (generally 10-25% of the item's market value).</li>
+</ul>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Tivvum of the Scattered Mind</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> A calm, knowledgeable expert who treats customers with professional courtesy. She should feel like someone who genuinely loves her work and finds joy in connecting people with the right magical items.</li>
+            <li><strong>Emotions:</strong> Serene, patient, occasionally amused. Shows excitement only when discussing particularly interesting or unusual items.</li>
+            <li><strong>Motivations:</strong> To preserve magical knowledge and history. To maintain her reputation as Sigil's most trustworthy magic item dealer. To eventually compile a complete catalog of every magic item in existence.</li>
+            <li><strong>Inspirations:</strong> Ollivander (Harry Potter), rare bookstore owner archetypes</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To customers, she is the consummate professional—knowledgeable, fair, and trustworthy. To fellow collectors, she is a fierce competitor who will go to great lengths to acquire truly unique items. Deep down, she is haunted by a single item she failed to acquire years ago—a ring that supposedly contained a fragment of Limbo itself.</li>
+            <li><strong>Morale:</strong> Tivvum avoids violence and has several defensive contingencies built into her shop (illusions, alarm spells, a hidden panic button connected to the Harmonium). If cornered, she can defend herself with impressive magical prowess but would rather negotiate or flee.</li>
+            <li><strong>Relationships:</strong> Maintains professional relationships with faction leaders and influential planar travelers. Has a friendly rivalry with other magic item dealers. Deeply respects Alustriel Silverhand, having provided her with several rare components over the years.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Quest Hook: The Authenticated Fake</strong></p>
+<p>A wealthy collector has accused Tivvum of selling him a forgery—a supposed <em>Wand of Orcus</em> that turned out to be a mundane stick with an illusion cast on it. Tivvum is devastated; her reputation depends on her ability to authenticate items accurately. She's certain she sold a genuine artifact (albeit a weak one) and suspects the collector is running a scam to damage her business.</p>
+<p>If the characters investigate, they discover that the collector's accusations are true—but Tivvum was the victim, not the perpetrator. Someone in her supply chain replaced the real wand with a fake before it reached her shop. The trail leads to a network of skilled forgers operating in The Hive who specialize in creating perfect replicas of cursed or evil artifacts.</p>
+<p><strong>Reward:</strong> If the characters clear Tivvum's name, she offers them a 25% discount on all purchases for the rest of the campaign and provides them with a <em>Ring of Mind Shielding</em> (no charge) as a thank-you gift.</p>
+<h3>The Ubiquitous Wayfarer</h3>
+<p><strong>District:</strong> Guildhall Ward<br><strong>Services:</strong> High-end inn, restaurant, bar, meeting rooms for hire</p>
+<div class="narrative">
+    <p>The Ubiquitous Wayfarer stands four stories tall, its exterior constructed of dark wood and polished brass. Through its tall windows, you can see well-dressed patrons dining on exotic fare, their conversations accompanied by soft music from a string quartet playing in the corner. A doorman—a well-groomed bariaur in an elegant vest—nods respectfully as you approach. "Welcome to the Ubiquitous Wayfarer. Will you be dining with us this evening, or are you seeking accommodations?" Inside, the atmosphere is refined but not stuffy. The staff are professional and discreet, the decor is tasteful without being ostentatious, and the clientele represent the cream of Sigil's planar travelers—faction leaders, successful merchants, and adventurers who've made their fortunes.</p>
+</div>
+<p>The Ubiquitous Wayfarer is the inn of choice for wealthy and influential visitors to Sigil. It's expensive, but it's also guaranteed to be safe, comfortable, and discrete. The inn's owner, <strong>Bennis Wanderfeet</strong>, is a neutral halfling who uses the <strong>noble</strong> stat block with the following modifications: he has expertise in Insight and Persuasion, and he speaks Celestial, Infernal, and Abyssal in addition to Common.</p>
+<p>Bennis is a consummate host who treats all guests with perfect courtesy, regardless of their alignment or planar origin. He's seen everything over his fifty years running the Wayfarer, and very little surprises him anymore. His staff is fiercely loyal and well-trained to handle the unique challenges of serving a planar clientele.</p>
+<p><strong>Accommodations:</strong></p>
+<ul>
+    <li><strong>Standard Room (10 gp/night):</strong> A clean, comfortable room with a bed, wash basin, small desk, and lockable trunk. Includes breakfast in the common room.</li>
+    <li><strong>Luxury Suite (50 gp/night):</strong> A spacious suite with a sitting area, private bath (with magically heated water), a writing desk stocked with quality parchment and ink, and a window overlooking Sigil's streets. Includes all meals and access to the private lounge.</li>
+    <li><strong>Penthouse Suite (250 gp/night):</strong> The Wayfarer's finest accommodation, occupying the entire fourth floor. Includes multiple bedrooms, a dining room that can seat eight, a fully stocked bar, and Bennis's personal guarantee of absolute privacy. Several high-profile faction summits have been held in this suite.</li>
+</ul>
+<p><strong>Dining:</strong></p>
+<p>The Wayfarer's restaurant is open to non-guests, though reservations are recommended during peak hours. The menu features cuisine from across the multiverse:</p>
+<ul>
+    <li><strong>Breakfast (2 gp):</strong> Fresh bread, butter, jam, eggs, bacon, sausage, fruit, and coffee or tea</li>
+    <li><strong>Lunch (5 gp):</strong> A multi-course meal featuring seasonal ingredients and chef's specials</li>
+    <li><strong>Dinner (10 gp):</strong> An elaborate dining experience with appetizers, soup, main course, dessert, and wine pairings</li>
+    <li><strong>Special Orders:</strong> The chef can prepare nearly any dish from any plane if given 24 hours' notice and provided with rare ingredients (cost varies)</li>
+</ul>
+<p><strong>Special Services:</strong></p>
+<ul>
+    <li><strong>Meeting Room Rental (25 gp/hour):</strong> Private rooms for business meetings, equipped with warded doors, <em>Silence</em> spells on request, and discrete waitstaff</li>
+    <li><strong>Message Service (5 gp):</strong> The Wayfarer can arrange delivery of messages anywhere in Sigil, guaranteed within 4 hours</li>
+    <li><strong>Valets:</strong> For an additional 5 gp/day, guests can hire a personal valet to run errands, deliver messages, or handle mundane tasks</li>
+    <li><strong>Security:</strong> The Wayfarer employs a small but competent security force (five <strong>guard captains</strong>) who ensure that guests aren't disturbed by unwanted visitors</li>
+</ul>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Bennis Wanderfeet - Proprietor</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> The perfect host—charming, attentive, and utterly professional. Characters should feel that they're being taken care of by someone who genuinely cares about their comfort and safety.</li>
+            <li><strong>Emotions:</strong> Warm, welcoming, occasionally wry. Never flustered, even in crisis.</li>
+            <li><strong>Motivations:</strong> To maintain the Wayfarer's reputation as Sigil's finest inn. To provide a safe, neutral space where beings from across the multiverse can meet in peace. To retire someday and write his memoirs (which would be quite the bestseller).</li>
+            <li><strong>Inspirations:</strong> Jeeves (P.G. Wodehouse), Alfred Pennyworth (Batman)</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To guests, he is the consummate professional who anticipates their needs before they voice them. To his staff, he is a fair but demanding employer who insists on excellence. Deep down, he is incredibly lonely—he's built his entire life around serving others and has no real personal connections.</li>
+            <li><strong>Morale:</strong> Bennis avoids confrontation at all costs, using diplomacy, bribery, or his security staff to handle problems. However, if the Wayfarer or his staff are directly threatened, he reveals unexpected competence in self-defense (he was an adventurer in his youth).</li>
+            <li><strong>Relationships:</strong> Maintains cordial relationships with all major factions and Sigil's power brokers. Has a secret arrangement with several information brokers to trade gossip overheard at the Wayfarer in exchange for advance warning of potential threats.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Regular Patrons:</strong></p>
+<p>The Wayfarer attracts influential guests. Characters dining here or staying overnight might encounter:</p>
+<ul>
+    <li><strong>Rhys the Factor</strong>, a chaotic good eladrin <strong>mage</strong> who leads a faction dedicated to preserving art and beauty from across the multiverse. She's always interested in tales of exotic locations.</li>
+    <li><strong>Crusted Korth</strong>, a lawful evil ogre mage <strong>archmage</strong> who serves as an ambassador from a powerful archdevil. He's surprisingly eloquent and enjoys philosophical debates over brandy.</li>
+    <li><strong>Lady Thorissa of the Blades</strong>, a neutral good githyanki <strong>knight</strong> who commands a mercenary company. She's often recruiting competent warriors for well-paying jobs.</li>
+</ul>
+<p><strong>Quest Hook: The Vanishing Guest</strong></p>
+<p>Bennis discretely approaches the characters with a problem. One of his long-term guests—a mysterious cloaked figure who's been staying in a luxury suite for three weeks—has vanished. The guest's room shows no signs of struggle, but their belongings remain, and the room's magical wards were never triggered.</p>
+<p>More troubling: Bennis found a small, geometric metallic object (a modron component) hidden under the bed. He's worried the guest might have been a disguised modron on some kind of reconnaissance mission, and if something happened to them in his inn, it could bring unwanted attention from Mechanus.</p>
+<p>If the characters investigate, they discover the "guest" was indeed a rogue modron that had achieved sentience and was trying to understand the concept of "vacation." It didn't vanish—it simply walked out disguised as a cleaning person, thinking its stay was over. The modron is now wandering Sigil, trying to figure out what to do next.</p>
+<p><strong>Reward:</strong> Bennis offers the characters one week of free luxury suite accommodations (350 gp value) and becomes a valuable ally, occasionally feeding them information about significant planar figures passing through Sigil.</p>
+<h3>Chirper's Spirits & Sundries</h3>
+<p><strong>District:</strong> Market Ward<br><strong>Services:</strong> Tavern, general supplies, information brokering</p>
+<div class="narrative">
+    <p>Chirper's is a boisterous establishment that never seems to close, filled with the sounds of laughter, argument, and the occasional breaking bottle. The interior is cramped and dimly lit, with mismatched furniture and a bar that's seen better centuries. Behind the bar stands the tavern's namesake—Chirper, a kenku with glossy black feathers and an impressive collection of voices stored in his remarkable memory. As you approach, he greets you with what sounds like your own voice saying, "Welcome! What'll it be?" before shifting to a child's voice, "We've got ale, wine, whiskey," then an old woman's voice, "and if you're hungry, the soup's not poison today!" The other patrons barely notice his mimicry. This is Chirper's, where everyone's welcome as long as they can pay their tab and don't start fights they can't finish.</p>
+</div>
+<p><strong>Chirper</strong> is a neutral good kenku <strong>spy</strong> who has run this tavern in the Market Ward for over twenty years. He's a collector of voices, phrases, and sounds, which he uses to communicate in his own unique way. Despite his sometimes unsettling manner of speech (you might hear your own words repeated back to you in your own voice), Chirper is warm-hearted and genuinely enjoys helping people.</p>
+<p>The tavern serves as a meeting place for adventurers, information brokers, and anyone looking for work or news. Chirper's exceptional memory and network of contacts throughout Sigil make him one of the best sources of information in the city—if you can afford his prices and don't mind your conversations being recorded in his mental archive.</p>
+<p><strong>Menu:</strong></p>
+<ul>
+    <li><strong>Ale or Wine (5 copper pieces):</strong> Standard quality, locally sourced</li>
+    <li><strong>Imported Spirits (5 silver pieces):</strong> Better quality alcohol from across the planes</li>
+    <li><strong>The Special (1 gold piece):</strong> Chirper's mystery drink—he never makes it the same way twice, but it's always strong</li>
+    <li><strong>Soup & Bread (1 silver piece):</strong> Usually made from whatever ingredients were available that day. Sometimes good, sometimes terrible, but it fills you up.</li>
+    <li><strong>Hot Meal (5 silver pieces):</strong> Actual cooked food (meat, vegetables, bread) served in generous portions</li>
+</ul>
+<p><strong>Information Services:</strong></p>
+<p>Chirper trades in information like other establishments trade in goods. He never lies (he simply repeats what he's heard), but he also doesn't filter or verify information unless specifically paid to do so.</p>
+<ul>
+    <li><strong>Rumor Mill (Free):</strong> Ask Chirper "What's the word?" and he'll share 1d4 recent rumors circulating through Sigil. Roll on the Sigil Rumors table below or make up your own.</li>
+    <li><strong>Specific Information (5-50 gp):</strong> Ask about a specific person, place, faction, or event. Chirper will tell you everything he knows or has overheard. Cost depends on how sensitive or rare the information is.</li>
+    <li><strong>Network Access (100 gp):</strong> Chirper puts the word out to his network that you're looking for something specific. Within 24 hours, someone with relevant information will contact you at Chirper's.</li>
+    <li><strong>Message Relay (1 gp):</strong> Chirper can get a message to anyone in Sigil within 6 hours, guaranteed.</li>
+</ul>
+<h5>Sigil Rumors</h5>
+<table>
+    <thead>
+        <tr>
+            <th id="d8" style="text-align:center">d8</th>
+            <th id="rumor">Rumor</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="text-align:center">1</td>
+            <td>"The Lady of Pain was seen walking through The Hive last night. Three bloods who didn't get out of her way fast enough got mazed. Nobody knows why she was there." (True—the Lady's movements are unpredictable and best avoided.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">2</td>
+            <td>"There's a new portal that opened up in the Lower Ward. Leads straight to the City of Brass on the Plane of Fire. The Believers are trying to figure out what key activates it." (True—the portal requires a piece of brass shaped like a genie's lamp.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">3</td>
+            <td>"One of the Dustmen's higher-ups went barmy and started claiming that death isn't the True Death at all—that there's something beyond even that. They put her in the dead-book, but some folks are wondering if she was onto something." (Unknown—you decide.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">4</td>
+            <td>"The Mercykillers are cracking down on smuggling operations in the Market Ward. Word is they've got a new captain who's trying to make a name for herself." (True—the characters might encounter her if they engage in any questionable activities.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">5</td>
+            <td>"Somebody stole one of the Fraternity of Order's most important legal texts—the original copy of the Pact Primeval. They're offering a huge reward for its return, no questions asked." (True—a quest hook if the characters are interested in treasure hunting.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">6</td>
+            <td>"The Xaositects set off some kind of magical explosion in the Hive last week. Knocked down a whole block of buildings. Nobody was hurt, but now there's this weird gravity anomaly where the explosion happened—everything floats about three feet off the ground." (True—the anomaly is temporary but bizarre.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">7</td>
+            <td>"There's a tout in The Hive who claims she can get you to anywhere in the multiverse for the right price. Folks say she's connected to the Planewalker's Guild somehow." (False—she's a con artist, but a very good one.)</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">8</td>
+            <td>"The Athar say they've found proof that the gods aren't real gods at all—just powerful beings pretending to be divine. They're planning some kind of big announcement." (True—this could tie into a larger plot about challenging divine authority.)</td>
+        </tr>
+    </tbody>
+</table>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Chirper - Information Broker</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> An unsettling but ultimately friendly figure. Characters should feel that Chirper's mimicry is strange but not threatening, and that he genuinely wants to help them—for the right price.</li>
+            <li><strong>Emotions:</strong> Curious, helpful, occasionally mischievous. His borrowed voices make it hard to read his true emotional state.</li>
+            <li><strong>Motivations:</strong> To collect as many voices, sounds, and pieces of information as possible. To maintain his position as one of Sigil's most reliable information brokers. To someday find or create a voice that's truly his own.</li>
+            <li><strong>Inspirations:</strong> Odo (Star Trek: Deep Space Nine) for his search for identity, various bartender archetypes</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To customers, he is the friendly neighborhood information broker who remembers everything and everyone. To other kenku, he is something of an inspiration—proof that their curse doesn't define them. Deep down, he yearns for originality and struggles with the knowledge that everything he says, everything he is, is borrowed from someone else.</li>
+            <li><strong>Morale:</strong> Chirper avoids combat and has several escape routes built into his tavern. If cornered, he uses his spy skills to blend into crowds or hide, preferring to run rather than fight. He has a *Ring of Invisibility* hidden behind the bar for emergencies.</li>
+            <li><strong>Relationships:</strong> Has contacts in every faction and most of Sigil's criminal organizations. Maintains strict neutrality and never takes sides in conflicts. Has a soft spot for other kenku and often gives them discounts.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Quest Hook: The Stolen Voice</strong></p>
+<p>Chirper is distraught. Someone broke into his tavern at night and used magic to steal several of his most precious voices from his memory—including the voice of his long-dead friend, a paladin who saved his life years ago. Without that voice, he's lost a piece of himself.</p>
+<p>The thief is a rival information broker who wants to use Chirper's stored voices to impersonate important figures and extract secrets. If the characters track down the thief (a chaotic evil tiefling <strong>assassin</strong> hiding in The Hive), they discover she's using a strange magical device—a <em>Memory Crystal</em>—to store and replay the stolen voices.</p>
+<p><strong>Reward:</strong> If the characters recover Chirper's voices, he becomes a permanent ally, providing them with free information for the rest of the campaign. He also gives them the <em>Memory Crystal</em> as payment (a unique magic item that can store up to ten 1-minute audio recordings and replay them at will).</p>
+<h3>The Fortune's Wheel</h3>
+<p><strong>District:</strong> Lady's Ward<br><strong>Services:</strong> Upscale gambling hall, restaurant, entertainment</p>
+<div class="narrative">
+    <p>The Fortune's Wheel is impossible to miss—a massive circular building that actually rotates slowly, its exterior decorated with constantly shifting, illusory images of coins, cards, and dice. Music and laughter spill from the open doors, and well-dressed patrons stream in and out at all hours. Inside, the main hall is a riot of sound and color. Gaming tables fill the floor—dice games, card games, strange contests involving colored stones and complex rules. A roulette wheel the size of a wagon spins continuously at the room's center, manned by a bored-looking imp in dealer's livery. Around the edges of the room, elevated booths offer more privacy for high-stakes games. A restaurant serves exotic fare to patrons who don't want to leave the tables. And somewhere above, on the building's second floor, are the private rooms where the truly wealthy play for stakes that would bankrupt kingdoms.</p>
+</div>
+<p>The Fortune's Wheel is Sigil's most famous gambling establishment, run by <strong>Shemeshka the Marauder</strong>, a neutral evil arcanaloth <strong>crime lord</strong> (use the <strong>arcanaloth</strong> stat block from the <em>Monster Manual</em> with maximum hit points). Shemeshka is one of the most powerful and influential beings in Sigil, controlling vast information networks and criminal enterprises across the city and beyond.</p>
+<p>The Fortune's Wheel operates entirely above-board (at least on the surface). Games are fair, debts are collected legally, and cheaters are simply banned rather than killed. Shemeshka prefers to operate through legitimate channels when possible—it's better for business.</p>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/sundries/books/book-red-exclamation.webp">
+    </figure>
+    <article>
+        <h4>Shemeshka's Power</h4>
+        <p>Shemeshka the Marauder is not an NPC the characters should fight. She's a major power broker in Sigil with resources, connections, and personal power far exceeding what the party can handle at this point in the campaign.</p>
+        <p>If the characters make an enemy of Shemeshka, she doesn't attack them directly—she makes their lives in Sigil increasingly difficult through subtle means: information about them "accidentally" leaks to their enemies, merchants refuse to serve them, portals they need become mysteriously locked, and bounty hunters start showing interest in their activities.</p>
+        <p>Conversely, earning Shemeshka's favor (or at least her neutrality) can provide significant benefits: access to rare information, introductions to powerful contacts, and the knowledge that one of Sigil's most dangerous beings isn't actively working against them.</p>
+    </article>
+</div>
+<p><strong>Gaming:</strong></p>
+<p>The Fortune's Wheel offers dozens of games of chance and skill. Characters can gamble here using the following simplified rules:</p>
+<ol>
+    <li><strong>Choose Your Stakes:</strong> Determine how much you want to wager (minimum 10 gp, maximum 10,000 gp for regular tables; private rooms have no limits).</li>
+    <li><strong>Choose Your Game:</strong> Are you playing a game of pure chance (like roulette) or a game involving skill (like cards)?</li>
+    <li>
+        <p><strong>Make Your Check:</strong></p>
+        <ul>
+            <li><strong>Pure Chance:</strong> Roll a d20. On a 12 or higher, you win double your stake. On 11 or lower, you lose your stake.</li>
+            <li><strong>Skill Game:</strong> Make an Intelligence, Wisdom, or Charisma check (player's choice, representing different approaches to the game). The DC is 15. On a success, you win double your stake. On a failure, you lose your stake. You can add your Proficiency Bonus if you're proficient in games (Gaming Set proficiency).</li>
+        </ul>
+    </li>
+    <li><strong>Push Your Luck:</strong> If you win, you can choose to "let it ride" and gamble your winnings on another round, doubling your potential reward but risking everything you've won so far.</li>
+</ol>
+<p>Characters caught cheating are permanently banned from the Fortune's Wheel and may face additional consequences depending on how blatant the cheating was.</p>
+<p><strong>Private Games:</strong></p>
+<p>Characters with significant wealth (or a reputation) might be invited to the private rooms on the second floor, where the real high-rollers play. Stakes here start at 1,000 gp and can reach tens of thousands. The games are more complex, and the other players are often powerful planar beings gambling for more than just money—information, favors, and sometimes souls change hands here.</p>
+<p><strong>Restaurant:</strong></p>
+<p>The Fortune's Wheel's restaurant serves excellent food from across the multiverse at prices slightly below those of the Ubiquitous Wayfarer (lunch 3 gp, dinner 7 gp). Many patrons eat here between gaming sessions, unwilling to leave the premises.</p>
+<p><strong>Meeting Shemeshka:</strong></p>
+<p>Shemeshka occasionally walks the floor of the Fortune's Wheel, observing the games and speaking with interesting patrons. Characters who gamble significant sums (particularly if they win) or who have a reputation as accomplished adventurers might draw her attention.</p>
+<div class="narrative">
+    <p>A figure approaches your table—a fox-like humanoid with golden fur and amber eyes, dressed in expensive silks. Her movements are graceful, predatory, and she radiates an aura of confidence and barely contained power. "Good evening," she says, her voice smooth and cultured. "I am Shemeshka. Welcome to my establishment. I hope you're finding the Fortune's Wheel to your satisfaction? Please, order whatever you like—it's on the house. Consider it my way of welcoming such... interesting visitors to Sigil." She pulls out a chair and sits without being invited, studying you with eyes that seem to see far more than you're comfortable with.</p>
+</div>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Shemeshka the Marauder</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> A sophisticated predator. Characters should feel simultaneously impressed by her charm and intelligence and deeply uncomfortable with the power she represents. She should feel dangerous even when being friendly.</li>
+            <li><strong>Emotions:</strong> Confident, amused, occasionally intrigued. Never shows fear, uncertainty, or weakness.</li>
+            <li><strong>Motivations:</strong> To maintain and expand her power in Sigil. To collect information on everyone and everything. To eventually achieve enough influence to rival even the Lady of Pain (a goal she keeps deeply secret).</li>
+            <li><strong>Inspirations:</strong> Cersei Lannister (Game of Thrones), Kingpin (Marvel Comics), any sophisticated crime boss</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To patrons of the Fortune's Wheel, she is the gracious host who ensures everyone has a good time (as long as they pay their debts). To business associates, she is a ruthless negotiator who always gets what she wants. To her enemies, she is a nightmare of subtle vengeance who destroys lives without ever getting her hands dirty. Deep down, she is obsessed with power and status, driven by ancient hurts and ambitions that few understand.</li>
+            <li><strong>Morale:</strong> Shemeshka never fights directly if she can avoid it. She has bodyguards, contingencies, and escape routes for every situation. If somehow cornered and forced to fight, she uses her full arcanaloth abilities with deadly efficiency, but considers it a personal failure to have let things get that far.</li>
+            <li><strong>Relationships:</strong> Has complex relationships with every major faction in Sigil. Maintains a network of spies, informants, and agents across the multiverse. Has a particular hatred for the arcanaloths of the Tower Arcane, seeing them as rivals for power.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Quest Hook: The Debt Collector</strong></p>
+<p>Shemeshka approaches the characters with an unusual request. One of her regular patrons, a wealthy merchant from the Outlands, has disappeared owing her a substantial gambling debt—50,000 gp. Normally, Shemeshka would send her regular collectors, but this particular merchant has fled to a location her people can't easily reach: a remote monastery in the mountains of Arcadia, dedicated to perfect law and order.</p>
+<p>Shemeshka wants the characters to travel to Arcadia (she'll provide a portal key), locate the merchant, and convince him to either pay his debt or sign a contract agreeing to work it off over time. She emphasizes that she wants this handled peacefully—violence against the merchant would reflect poorly on the Fortune's Wheel's reputation.</p>
+<p>The catch: When the characters find the merchant (a lawful neutral human named Torven Goldwright), they discover he fled to Arcadia because he learned Shemeshka was using enchanted dice to cheat him out of his fortune. He has evidence—a set of the dice he managed to steal before fleeing. Now the characters must decide: return the merchant to face Shemeshka's justice, help him seek legal redress through Sigil's courts, or find another solution entirely.</p>
+<p><strong>Reward:</strong> If the characters handle this to Shemeshka's satisfaction (even if they side with the merchant, as long as they resolve the situation peacefully and don't make her look bad), she provides them with a valuable piece of information about Vecna's activities or the location of one of his generals. She may also offer them future work or become a (dangerous) ally.</p>
+<h3>Alluvius Ruskin's Scriptorium</h3>
+<p><strong>District:</strong> Clerk's Ward<br><strong>Services:</strong> Book copying, translation, document authentication, rare texts</p>
+<div class="narrative">
+    <p>The Scriptorium is a tall, narrow building wedged between two much larger structures in the Clerk's Ward. Its windows glow with the warm light of countless candles and magical lamps, and through them you can see row upon row of desks where clerks and scribes work diligently, copying and illuminating manuscripts. The interior smells of parchment, ink, and candle wax. Every available surface is covered with books, scrolls, and loose pages. A winding staircase leads to upper floors packed even more densely with texts. Behind a cluttered desk near the entrance sits an elderly human man with ink-stained fingers, examining a manuscript through a magnifying glass. He looks up as you enter, pushing his spectacles higher on his nose. "Welcome to Ruskin's Scriptorium. If it's written down somewhere in the multiverse, I can find it, copy it, or translate it. What do you need?"</p>
+</div>
+<p><strong>Alluvius Ruskin</strong> is a neutral good human <strong>mage</strong> (with maximum hit points and proficiency in Arcana and History) who has dedicated his life to preserving and sharing knowledge. He's in his seventies, with a shock of white hair and a perpetually distracted expression that vanishes when discussing books.</p>
+<p>Ruskin's Scriptorium employs a staff of twenty scribes, translators, and illuminators, making it one of the most comprehensive text services in Sigil. If a book exists, Ruskin can probably find it. If it's in a language no one speaks anymore, he can translate it. If it's falling apart, he can restore it.</p>
+<p><strong>Services:</strong></p>
+<ul>
+    <li><strong>Book Copying (1 gp per page):</strong> Ruskin's scribes can create perfect copies of any non-magical text. Magical texts require special handling (see below). Turnaround time is typically 1 day per 50 pages.</li>
+    <li><strong>Translation (5 gp per page):</strong> If you have a text in an unknown language, Ruskin can translate it. He employs specialists in dozens of languages, including many dead or exotic tongues. More obscure languages might cost extra or take longer.</li>
+    <li><strong>Document Authentication (25 gp):</strong> Ruskin can examine a document and determine if it's genuine or a forgery, including estimating its age and origin.</li>
+    <li><strong>Book Restoration (varies):</strong> Damaged books can be repaired and restored. Cost depends on the extent of damage but typically starts at 50 gp for minor repairs.</li>
+    <li><strong>Research Services (50-500 gp):</strong> If you need information on a specific topic, Ruskin can research it using his extensive library and contacts. Simple questions (50 gp) can be answered within a day. Complex research projects (500 gp) might take a week or more.</li>
+    <li><strong>Magical Text Copying (100 gp per spell level):</strong> Copying spellbooks or other magical texts requires special materials and expertise. Ruskin can create perfect copies of spellbooks, preserving all magical properties.</li>
+</ul>
+<p><strong>Library Access:</strong></p>
+<p>Ruskin's personal library fills the upper three floors of the Scriptorium. It contains thousands of volumes on topics ranging from planar cosmology to ancient history, from magical theory to practical cooking. For 5 gp per day, characters can access the library to conduct their own research.</p>
+<p>If a character spends at least 4 hours researching a specific topic in Ruskin's library, they can make an Intelligence (History, Arcana, or Religion) check. On a result of 15 or higher, they find relevant information (you provide a clue, hint, or answer to their question). On a 20 or higher, they find exceptionally detailed or useful information.</p>
+<p><strong>Rare Texts for Sale:</strong></p>
+<p>Ruskin occasionally acquires rare or unique texts that he's willing to sell to interested collectors:</p>
+<ul>
+    <li><strong>Histories of the Blood War</strong> (500 gp): A comprehensive account of the eternal war between devils and demons, useful for understanding the politics of the Lower Planes</li>
+    <li><strong>Planar Traveler's Guide to Sigil</strong> (250 gp): A guidebook to the City of Doors, including maps, portal locations, and advice on dealing with various factions (grants advantage on Intelligence checks related to Sigil for 30 days after purchase)</li>
+    <li><strong>The Celestial Codex</strong> (1,000 gp): A compilation of treaties, laws, and customs of the Upper Planes, useful for those dealing with celestials</li>
+    <li><strong>On the Nature of the Lady</strong> (5,000 gp): A scholarly (and highly dangerous) treatise on the Lady of Pain, her origins, and her power. Ruskin warns potential buyers that simply owning this book might draw unwanted attention.</li>
+</ul>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Alluvius Ruskin - Master Scribe</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> A kindly scholar who genuinely loves books and knowledge. Characters should feel that they're speaking with someone who values learning above all else and will go to great lengths to help them find information.</li>
+            <li><strong>Emotions:</strong> Scholarly, patient, occasionally excited when discussing rare texts or interesting research projects. Shows mild dismay when people mishandle books.</li>
+            <li><strong>Motivations:</strong> To preserve and share knowledge. To ensure that important texts aren't lost to time. To eventually complete his life's work—a comprehensive encyclopedia of the multiverse.</li>
+            <li><strong>Inspirations:</strong> Maester Aemon (Game of Thrones), any kindly librarian archetype</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To customers, he is the helpful scholar who always has time to answer questions. To his staff, he is a generous employer who treats them as colleagues rather than servants. To fellow bibliophiles, he is a respected expert whose opinion carries weight. Deep down, he fears that his life's work will be left incomplete when he dies.</li>
+            <li><strong>Morale:</strong> Ruskin is elderly and not a combatant. If threatened, he surrenders immediately to protect his books and staff. However, he has several defensive wards on the Scriptorium to prevent theft or vandalism, and he's on good terms with the Fraternity of Order (who would respond quickly to a call for help).</li>
+            <li><strong>Relationships:</strong> Respected by all major factions. Has trading relationships with libraries and scriptoriums across the multiverse. Particularly close with members of the Fraternity of Order and the Society of Sensation.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Quest Hook: The Forbidden Translation</strong></p>
+<p>Ruskin is approached by a mysterious client who wants him to translate a very old, very dangerous text—the <em>Codex of the Infinite Planes</em>, which supposedly contains knowledge that could unmake reality itself. The client is offering an enormous sum (50,000 gp), but Ruskin is deeply uncomfortable with the request.</p>
+<p>He asks the characters to investigate the client and determine their true intentions. If the client is planning to use the translated text for evil purposes, Ruskin wants to refuse the job—but he's worried about retribution. If the client has legitimate scholarly reasons, Ruskin will proceed with the translation (with appropriate precautions).</p>
+<p>The characters discover that the client is actually a disguised ultroloth working for an archdevil, hoping to use the knowledge in the Codex to gain advantage in the Blood War. The ultroloth doesn't take rejection well and might become a recurring enemy if the characters thwart its plans.</p>
+<p><strong>Reward:</strong> If the characters protect Ruskin and prevent the translation from falling into the wrong hands, he grants them unlimited free access to his library for the rest of the campaign and provides them with a <em>Tome of Clear Thought</em> he's been saving for a worthy recipient.</p>
+<h3>The Bottle & Jug</h3>
+<p><strong>District:</strong> The Hive<br><strong>Services:</strong> Cheap drinks, gambling, black market connections</p>
+<div class="narrative">
+    <p>The Bottle & Jug looks like it might collapse at any moment—a ramshackle building with boarded-up windows and a door that hangs slightly askew on its hinges. The sign above the entrance shows a cracked bottle and a broken jug, painted in fading colors. Inside, the atmosphere is thick with smoke, sweat, and the smell of cheap ale. The patrons are a rough crowd—scarred warriors, suspicious-looking merchants, and figures whose faces are carefully hidden by hoods or masks. Conversations stop when you enter, and dozens of eyes turn to assess whether you're a threat, a mark, or just another soul trying to get by in The Hive. Behind a bar made from scavenged wood stands an enormous half-orc, polishing a glass with a rag that's probably dirtier than the glass itself. He grunts in your direction. "You here to drink or cause trouble? Either way, coin first."</p>
+</div>
+<p>The Bottle & Jug is run by <strong>Grusk Ironjaw</strong>, a neutral evil half-orc <strong>berserker</strong> (with maximum hit points) who serves as both bartender and bouncer. Grusk has connections throughout The Hive's criminal underworld and can arrange meetings with various unsavory characters—for a price.</p>
+<p>Unlike the more upscale establishments in other districts, the Bottle & Jug makes no pretense of being respectable. It's a dive bar for desperate people, a place where you go when you can't afford better or don't want to be found.</p>
+<p><strong>Menu:</strong></p>
+<ul>
+    <li><strong>Swill (1 copper piece):</strong> Barely drinkable ale that tastes like it might have been filtered through a boot. It gets you drunk, which is all most patrons care about.</li>
+    <li><strong>Rotgut (1 silver piece):</strong> Stronger spirits that burn going down. You probably don't want to know what's in it.</li>
+    <li><strong>Mystery Stew (2 silver pieces):</strong> A bowl of questionable stew served with stale bread. It's technically food.</li>
+</ul>
+<p><strong>Black Market Services:</strong></p>
+<p>Grusk can arrange meetings with various criminals, smugglers, and information brokers operating in The Hive. These services aren't advertised—you have to know to ask, and Grusk sizes up potential clients before deciding whether to help them.</p>
+<ul>
+    <li><strong>Fence (10% fee):</strong> Grusk knows people who can sell stolen goods, no questions asked. He takes 10% of the sale price as his cut.</li>
+    <li><strong>Smuggler Contacts (50 gp):</strong> Need something moved illegally? Grusk can arrange an introduction to smugglers who can transport goods or people across Sigil without attracting official attention.</li>
+    <li><strong>Forger (varies):</strong> Need false papers, forged documents, or a fake identity? Grusk knows the best forgers in The Hive. Costs range from 100 gp for simple documents to 1,000+ gp for complex forgeries that can fool magical detection.</li>
+    <li><strong>Assassin Guild Contact (500 gp):</strong> For serious wetwork, Grusk can arrange a meeting with representatives of The Hive's assassin's guild. This is just an introduction—actually hiring an assassin costs much more.</li>
+</ul>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/sundries/books/book-red-exclamation.webp">
+    </figure>
+    <article>
+        <h4>Criminal Activities</h4>
+        <p>The Bottle & Jug facilitates illegal activities. Characters who use Grusk's services should understand that they're entering morally gray territory and might face consequences if caught.</p>
+        <p>That said, The Hive operates under different rules than the rest of Sigil. The law is more suggestion than reality here, and the factions generally leave The Hive's residents alone as long as major crimes (murder, large-scale theft, etc.) don't spill over into other districts.</p>
+        <p>Using the Bottle & Jug's services won't automatically make the party criminals, but it might complicate their relationships with lawful factions like the Harmonium or the Mercykillers.</p>
+    </article>
+</div>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/equipment/head/hood-cloth-blue-white.webp">
+    </figure>
+    <article>
+        <h4>Grusk Ironjaw</h4>
+        <p><strong>Roleplaying Information</strong></p>
+        <ul>
+            <li><strong>Resonance:</strong> A dangerous but predictable criminal. Characters should understand that Grusk operates by clear rules—pay what you owe, don't cause trouble in his bar, and don't betray him. Follow those rules and he's a useful ally. Break them and he's a deadly enemy.</li>
+            <li><strong>Emotions:</strong> Gruff, businesslike, occasionally amused by the parade of desperate souls who pass through his establishment.</li>
+            <li><strong>Motivations:</strong> To maintain his position as one of The Hive's most reliable black market contacts. To make enough money to eventually retire somewhere safer. To avoid drawing the attention of the law or powerful factions.</li>
+            <li><strong>Inspirations:</strong> Any number of "tough bartender in a bad neighborhood" archetypes</li>
+        </ul>
+        <p><strong>Character Information</strong></p>
+        <ul>
+            <li><strong>Persona:</strong> To patrons, he is the intimidating bartender who keeps order through threat of violence. To business associates, he is a reliable middleman who delivers what he promises. To friends (a very small circle), he is surprisingly loyal and even occasionally kind. Deep down, he's tired of The Hive and dreams of leaving Sigil entirely.</li>
+            <li><strong>Morale:</strong> Grusk fights if his bar is threatened or if someone tries to rob him, and he's extremely dangerous in close combat. However, he's smart enough to know when he's outmatched and will surrender or flee rather than die pointlessly.</li>
+            <li><strong>Relationships:</strong> Has connections to most of The Hive's criminal organizations. Avoids attracting attention from the factions. Has a complicated relationship with the Mercykillers—they know what he does, but he occasionally provides them with information on bigger criminals.</li>
+        </ul>
+    </article>
+</div>
+<p><strong>Quest Hook: The Missing Fence</strong></p>
+<p>One of Grusk's regular contacts—a fence named Marleth who specializes in stolen magic items—has disappeared. Marleth owes Grusk a substantial sum of money (5,000 gp), and worse, she knows enough about Grusk's operations to cause serious problems if she's been arrested or is planning to turn informant.</p>
+<p>Grusk hires the characters to find Marleth and determine what happened to her. He emphasizes that he wants her back alive if possible—not out of compassion, but because dead people can't pay their debts.</p>
+<p>The truth: Marleth wasn't arrested. She discovered that one of the "magic items" she recently fenced was actually a fragment of a dead god's essence, and cultists of that dead god (chaotic evil clerics and fanatics) have kidnapped her to learn where she found it. The characters must rescue her from a hideout in The Hive before the cultists extract the information and kill her.</p>
+<p><strong>Reward:</strong> Grusk pays 2,000 gp for Marleth's safe return. He also becomes a permanent contact, providing the characters with access to The Hive's black market networks whenever they need it.</p>
+<h2>Faction Headquarters</h2>
+<p>Sigil's factions are powerful organizations, each with its own philosophy and goals. Characters who ally with a faction (or make enemies of one) can access faction-specific benefits or face faction-specific consequences. Below are brief descriptions of key faction headquarters that characters might visit.</p>
+<h3>The Harmonium Barracks (Lady's Ward)</h3>
+<p>The Harmonium believes in law, order, and unity through force if necessary. Their barracks is a fortress-like structure where they train new recruits and coordinate peacekeeping efforts across Sigil.</p>
+<p><strong>Services:</strong> The Harmonium will hire adventurers for bounty hunting or peacekeeping missions. They pay fair wages and expect strict adherence to the law.</p>
+<p><strong>Notable NPC:</strong> <strong>Factol Sarin</strong>, lawful good human paladin, leads the Harmonium in Sigil. She's stern but fair, believing genuinely that order benefits everyone.</p>
+<h3>The Hall of Speakers (Lady's Ward)</h3>
+<p>The Hall of Speakers is where Sigil's closest approximation of government meets. Representatives from various factions gather here to debate policy, resolve disputes, and occasionally vote on city-wide issues (though the Lady of Pain's authority supersedes any decision they make).</p>
+<p><strong>Services:</strong> Characters seeking legal resolution to disputes or official recognition for their deeds can petition at the Hall.</p>
+<p><strong>Notable NPC:</strong> <strong>Speaker Meridith Chase</strong>, lawful neutral human <strong>noble</strong>, serves as one of the Hall's most influential speakers. She's politically savvy and always looking for leverage.</p>
+<h3>The Mortuary (The Hive)</h3>
+<p>The Dustmen faction processes Sigil's dead here, believing that all life is merely a prelude to True Death. The Mortuary is a grim, sprawling complex filled with corpses, zombies doing menial labor, and Dustmen going about their duties with eerie calm.</p>
+<p><strong>Services:</strong> The Dustmen can cast <em>Speak with Dead</em> or <em>Raise Dead</em> for the right price (though they consider resurrection to be delaying the inevitable). They also sell information—the dead sometimes know useful secrets.</p>
+<p><strong>Notable NPC:</strong> <strong>Factol Skall</strong>, neutral <strong>lich</strong>, leads the Dustmen. He's ancient, patient, and utterly convinced that True Death awaits everyone.</p>
+<h2>Important NPCs</h2>
+<h3>A'kin the Friendly Fiend</h3>
+<p><strong>Location:</strong> Various (A'kin moves around Sigil frequently)<br><strong>Services:</strong> Information brokering, planar travel assistance, deals with devils</p>
+<div class="narrative">
+    <p>You round a corner in the Market Ward and nearly collide with a well-dressed figure—a yugoloth with crimson skin, small horns, and an impeccably tailored suit. He steps back smoothly, tipping his hat with one clawed hand. "Ah! My apologies, friend. I wasn't watching where I was going. A'kin's the name—A'kin the Friendly Fiend, though that last bit's just what others call me. I prefer to think of myself as a helpful sort. You look like you might be new to Sigil. If you need anything—information, introductions, assistance navigating this beautiful chaos we call home—I'm your blood." His smile is wide and warm, but there's something calculated in his eyes, an assessment taking place even as he extends his hand for a shake.</p>
+</div>
+<p><strong>A'kin the Friendly Fiend</strong> is a neutral evil <strong>arcanaloth</strong> who operates as one of Sigil's most prominent information brokers and fixers. Unlike many of his kind, A'kin genuinely enjoys mortal company and finds their short lives and intense emotions fascinating. He's always willing to make a deal, though he never loses in his transactions.</p>
+<p>A'kin can provide the characters with:</p>
+<ul>
+    <li>Information on nearly any topic (price varies by importance)</li>
+    <li>Introductions to powerful or dangerous individuals</li>
+    <li>Assistance arranging planar travel</li>
+    <li>Magical items (at a 25% markup from Tivvum's prices)</li>
+    <li>Contracts with extraplanar entities</li>
+</ul>
+<div class="fvtt advice">
+    <figure class="icon">
+        <img class="round" src="icons/sundries/books/book-red-exclamation.webp">
+    </figure>
+    <article>
+        <h4>Dealing with A'kin</h4>
+        <p>A'kin never lies directly, but he's a master of misdirection, half-truths, and contracts with hidden clauses. Any agreement with A'kin should be examined carefully—he always benefits more than it initially appears.</p>
+        <p>That said, A'kin honors his deals absolutely. Once he's made an agreement, he fulfills it to the letter (though not necessarily the spirit). His reputation depends on his reliability.</p>
+        <p>If characters cultivate A'kin as an ally, he can be extraordinarily useful—his network of contacts spans the multiverse. But they should never forget what he is: a fiend who views them as entertaining investments, not friends.</p>
+    </article>
+</div>
+<h3>Fall-from-Grace</h3>
+<p><strong>Location:</strong> The Civic Festhall (The Hive)<br><strong>Services:</strong> Information, sanctuary, healing</p>
+<div class="narrative">
+    <p>The Civic Festhall stands out even in The Hive—a surprisingly well-maintained building with elegant architecture and warm lights glowing in every window. Music drifts from inside, along with the sounds of conversation and laughter. You're greeted at the door by a striking woman with small horns and bat-like wings folded against her back—clearly a succubus, but there's something different about her demeanor. She smiles warmly, and it reaches her eyes. "Welcome to the Civic Festhall. I am Fall-from-Grace. Here, we offer shelter, conversation, and companionship to any who need it—regardless of their circumstances. Please, come in. You look weary from your travels."</p>
+</div>
+<p><strong>Fall-from-Grace</strong> is a lawful neutral <strong>succubus</strong> and a unique individual—a fiend who has rejected her evil nature and now runs the Civic Festhall as a sanctuary and meeting place in The Hive. She's a priestess of pain and pleasure, but her philosophy is built on consent, healing, and helping others find meaning in their experiences.</p>
+<p>The Civic Festhall offers:</p>
+<ul>
+    <li><strong>Safe Haven (Free):</strong> Anyone can find temporary shelter here, no questions asked</li>
+    <li><strong>Healing Services (Standard prices):</strong> Fall-from-Grace and her staff can cast healing spells</li>
+    <li><strong>Counseling & Wisdom (Donation-based):</strong> Fall-from-Grace is an excellent listener and advisor</li>
+    <li><strong>Information (Varies):</strong> The Festhall attracts all types, and Fall-from-Grace hears many secrets</li>
+</ul>
+<p>Fall-from-Grace is one of the most interesting NPCs in Sigil—a genuinely good person who happens to be a demon. She can become a powerful ally and moral compass for the party if they treat her with respect.</p>
+<hr>
+<h2>Random Encounters in Sigil</h2>
+<p>When characters are traveling through Sigil, you can roll on this table to generate random encounters that bring the city to life:</p>
+<table>
+    <thead>
+        <tr>
+            <th id="d12" style="text-align:center">d12</th>
+            <th id="encounter">Encounter</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="text-align:center">1</td>
+            <td>A dabus (one of the Lady of Pain's servants) floats past, repairing a damaged building with casual magic. It communicates through hovering rebus images if approached.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">2</td>
+            <td>A street preacher (zealous follower of the Athar) loudly denounces the gods as frauds, gathering a small crowd of interested listeners and angry theists.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">3</td>
+            <td>A portal suddenly activates in a nearby wall, disgorging 1d4 confused modrons who immediately begin trying to impose order on the street by measuring everything.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">4</td>
+            <td>A pickpocket (use <strong>spy</strong> statistics) attempts to steal from one of the characters. DC 18 Wisdom (Perception) check to notice.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">5</td>
+            <td>A street vendor is selling "genuine" artifacts from famous planes at suspiciously low prices. They're all obvious fakes, but the vendor swears they're real.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">6</td>
+            <td>Two factions (roll randomly: Harmonium, Mercykillers, Dustmen, Xaositects) are having a heated argument about philosophy that's threatening to turn violent.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">7</td>
+            <td>A githyanki war band marches past, carrying plunder from a successful raid on the Astral Plane. They eye the characters but don't start trouble unless provoked.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">8</td>
+            <td>A lost tourist (from a Prime Material world) desperately asks for directions to "the Great Bazaar" and has no idea what Sigil actually is.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">9</td>
+            <td>A group of children (various species) are playing a game involving jumping through portals and seeing who can return first. One hasn't come back yet and the others are starting to worry.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">10</td>
+            <td>A cranium rat swarm skitters past, its collective intelligence clearly focused on some urgent mission. If followed, it leads to a dead body with a mysterious message carved into the wall above it.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">11</td>
+            <td>The Lady of Pain glides past, hovering above the street. Everyone immediately clears out of her path and averts their eyes. Characters who stare too long must succeed on a DC 15 Wisdom saving throw or be paralyzed with fear for 1 minute.</td>
+        </tr>
+        <tr>
+            <td style="text-align:center">12</td>
+            <td>A portal activation mishap causes a small explosion, scattering bizarre items from another plane across the street (roll on a random treasure table for amusing results).</td>
+        </tr>
+    </tbody>
+</table>
