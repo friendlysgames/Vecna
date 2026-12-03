@@ -2,13 +2,14 @@
 
 Usage (from anywhere):
     SCRATCH=<scratchpad> python3 -I scripts/research/bundle.py <slug> \
-        --wiki "Title One;Title Two" --alias "Alias One;Alias Two" [--wikis forgottenrealms,criticalrole] [-i] [--max-hits 300]
+        --wiki "Title One;Title Two" --alias "Alias One;Alias Two" [--wikis forgottenrealms,criticalrole] [--linked 20] [-i] [--max-hits 300]
 
 Writes $SCRATCH/research/<slug>/ with:
     wiki.txt            each page named by --wiki, from every indexed wiki that has it (redirects
                         followed; the header names the wiki), then up to 20 linked pages from the
                         first wiki that had one, if they mention an alias at least 3 times
-                        (first 5,000 chars). --wikis limits which wikis are searched
+                        (first 5,000 chars; --linked N sets how many, 0 for none).
+                        --wikis limits which wikis are searched
     campaign-hits.txt   every line of the campaign files that matches an alias, as file:line
     source-hits.txt     the same for sources/adventure-veor.json
     reference-hits.txt  the same for the whole-campaign reference, as ref/NN.txt:line
@@ -48,6 +49,7 @@ aliases = [a.strip() for a in (arg('--alias', '') or '').split(';') if a.strip()
 if not aliases:
     sys.exit('Give at least one --alias.')
 max_hits = int(arg('--max-hits', '300'))
+max_linked = int(arg('--linked', '20'))
 flags = re.I if '-i' in sys.argv else 0
 rx = re.compile('|'.join(r'(?<![\w])' + re.escape(a) + r'(?![\w])' for a in aliases), flags)
 
@@ -149,7 +151,7 @@ with open(f'{OUT}/wiki.txt', 'w', encoding='utf8') as f:
             f.write(f'NOT FOUND in any wiki ({", ".join(dbs) or "none indexed"}): {t}\n\n')
     extra = 0
     for t in links(main):
-        if extra >= 20 or main_wiki is None:
+        if extra >= max_linked or main_wiki is None:
             break
         if re.match(r'^\d+ DR$|^\d{1,4} DR\b', t):
             continue
