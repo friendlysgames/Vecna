@@ -32,7 +32,7 @@ Level 14. The next general is located in the Domain of Dread known as **Mordent*
 
 ## Chapter 6: The Sorrow of Dargaard Keep
 
-Level 15. The party travels to the war-torn world of **Krynn** (Dragonlance). Their target is the legendary death knight **Lord Soth**, the "Sorrow Collector," who operates from his cursed fortress of Dargaard Keep. With the help of a rare Irda monk named Eleos, the heroes launch a direct assault on the keep to destroy Soth's Soul Siphon. This massive necromantic device channels the psychic echoes of the millions who died in the Cataclysm from the ruins of Tarsis.
+Level 15. The party travels to the war-torn world of **Krynn** (Dragonlance). Their target is the legendary death knight **Lord Soth**, the "Sorrow Collector," who operates from his cursed fortress of Dargaard Keep. With the help of a rare Irda monk named Eleos, the heroes launch a direct assault on the keep to destroy Soth's Soul Siphon. This massive necromantic device channels the psychic echoes of the millions who died in the Cataclysm.
 
 ## Chapter 7: Tomb of Wayward Souls
 

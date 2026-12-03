@@ -114,9 +114,17 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Mordent's one Darklord is Lord Wilfred Godefroy.** Strahd's halves and Azalin are prisoners in his domain, not Darklords. A Darklord is the being a domain's demiplane is tailored to.
 - **The Apparatus.** Strahd and the lich Azalin built it together to escape Mordent, and it split them both. Strahd became the good Alchemist and the evil Creature. Azalin, as his lore says, became Firan and Darcalus Rex. Both halves of Azalin got out of Mordent, and Strahd did not, so Azalin is not in Mordent in Chapter 5. The NPC profile for Azalin ("temporarily leashed by the Creature Strahd", who "will betray" the party) no longer fits and needs rewriting.
 
+## Krynn, Dargaard Keep and Eleos (user rulings)
+
+- **Tarsis is not used.** The outline says the Soul Siphon is aimed at "the nearby ruins of Tarsis". In canon Tarsis is a port city in southern Ansalon, far from Dargaard Keep. The Soul Siphon draws on the grief of Krynn's dead and the spirits trapped in the keep. The outline `.txt` is left as is.
+- **Dargaard Keep is in Nightlund**, the province once called Knightlund, renamed and cut from Solamnia after the Cataclysm, north of Lemish and Throt. The keep stands in the northern Dargaard Mountains. The sky over Nightlund is ash-gray cloud that never breaks.
+- **Soth.** Lord Loren Soth, the Knight of the Black Rose, was a great Knight of Solamnia who could have prevented the Cataclysm. Isolde's curse: he lives one life for every life lost. He and his thirteen knights perished in flames and rose as undead bound to the keep. He rides a greater death dragon, Pyre, and he rejected Takhisis for Vecna. Three banshees (the elf maidens who came with Isolde) haunt the keep, not thirteen. No wraiths. Isolde is an elf and an acolyte of Mishakal who never became a full priestess.
+- **Takhisis, the Queen of Darkness, is the Tiamat of other worlds** (the 5e Dragonlance book says so; it fits the shared-gods ruling). No source says Paladine is Bahamut, so do not say it. Mishakal is the goddess of healing.
+- **Eleos is the user's own creation** (no source mentions him): an Irda monk of the Way of Mercy, a follower of Mishakal, and the party's ally in Chapter 6. He was a player character in the user's earlier *Dragonlance: Shadow of the Dragon Queen* campaign for the same group, and that player runs him again in this campaign. Say nothing about that on a campaign page.
+
 ## Ritual components and devices
 
-Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
+Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (channels the grief of Krynn's dead; not aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
 
 ## NPC roster by chapter (from the NPC profiles file; 34 profiles)
 
