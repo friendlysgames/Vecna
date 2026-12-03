@@ -1,6 +1,6 @@
 # Setting Expectations
 
-This adventure takes your character from 10th level to 20th level, and the stakes are the whole multiverse. Before you build a character, it helps to know what kind of journey you are starting. Your DM will talk through these points with you in Session 0.
+This campaign takes your character from 10th level to 20th level, and the stakes are the whole multiverse. We want you to know what kind of journey you are starting before you build a character. Your DM will talk through these points with you in Session 0.
 
 ## Tone
 
@@ -8,7 +8,7 @@ The campaign blends high fantasy heroics with cosmic and gothic horror. Your cha
 
 ## Theme
 
-The central themes are sacrifice, temptation and the nature of evil. Your character will be asked what they are willing to give up to save the multiverse, and will meet powerful temptations along the way. Evil appears as a monster to fight, and it also appears as a subtle, corrupting influence that grows out of ambition, pride and despair.
+The central themes are sacrifice, temptation and the nature of evil. Your character will be asked what they are willing to give up to save the multiverse, and will meet powerful temptations along the way. Evil appears as a monster to fight. It also appears as a subtle, corrupting influence that grows out of ambition, pride and despair.
 
 ## Engagement
 
@@ -24,7 +24,7 @@ Combat is a major part of the campaign, and roleplaying matters just as much. Yo
 
 ## Rewards
 
-Gold and magic items are part of what you earn, and the larger rewards are renown and the satisfaction of saving the multiverse. Your character will become a legend, and your deeds will be remembered across the planes. Magic items are powerful and unique, and they are often tied to the generals you defeat. You gain a level after each major victory against one of Vecna's lieutenants.
+Gold and magic items are part of what you earn. The larger rewards are renown and the satisfaction of saving the multiverse. Your character will become a legend, and your deeds will be remembered across the planes. Magic items are powerful and unique, and they are often tied to the generals you defeat. You gain a level after each major victory against one of Vecna's lieutenants.
 
 ## Narrative
 
