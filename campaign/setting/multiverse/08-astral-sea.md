@@ -31,7 +31,7 @@ Color pools float in the silver as flat, rippling sheets of color, each a gatewa
 
 ## Dead Gods
 
-When a stronger being slays a god, or a god is left without worshippers, the petrified body drifts in the silver. Githyanki, mind flayers and others build outposts and cities on and inside these colossal stone figures, which barely resemble the gods they were. Aoskar, the dead god of portals, has a temple in the Lower Ward of **Sigil, the City of Doors**, that the Athar rebuilt. Some claim the decaying husk inside is what remains of him.
+When a stronger being slays a god, or a god is left without worshippers, the petrified body drifts in the silver. Githyanki, mind flayers and others build outposts and cities on and inside these colossal stone figures, which barely resemble the gods they were. Aoskar, the dead god of portals, tried to take Sigil from the Lady of Pain, and she slew him and cast his body into the silver. The Athar rebuilt his ruined temple in the Lower Ward of **Sigil, the City of Doors**, and a portal there opens onto a decaying husk that some claim is what remains of him.
 
 ## Wildspace
 
