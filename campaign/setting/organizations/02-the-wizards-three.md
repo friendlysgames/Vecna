@@ -1,5 +1,11 @@
 # The Wizards Three
 
+> [!gamemaster]**DM's Summary**
+>
+> - **Role:** Patron. The council directs the party's mission from its sanctum in Sigil, and its third member, "Mordenkainen," is secretly Kas. It acts in Chapter 2 and returns in Chapter 9, when Kas reveals himself and attacks Alustriel and Tasha.
+> - **Key members:** **Alustriel Silverhand**, **Tasha**, and **Kas** (posing as Mordenkainen).
+> - **Featured in:** **The Wizards Three** (Chapter 2) and **The Betrayer Revealed** (Chapter 9).
+
 This is the council of archmages that directs the party's mission.
 
 - **Alustriel Silverhand:** A legendary wizard and one of the Seven Sisters of Faerûn, Chosen of the goddess of magic. She is the compassionate and moral heart of the group, dedicated to preserving life and goodness.

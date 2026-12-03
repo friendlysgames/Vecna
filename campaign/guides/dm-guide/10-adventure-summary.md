@@ -1,5 +1,9 @@
 # Adventure Summary
 
+> [!gamemaster]**Significant Spoilers**
+>
+> This page contains significant spoilers for this campaign. We recommend reading it so that you understand the primary villains and their motivations. Some Dungeon Masters, however, may prefer not to have this full knowledge, so proceed only if you wish to have all the available information up-front instead of learning things as you play.
+
 This chapter provides a high-level overview of the campaign's narrative arc. It is designed to give you, the Dungeon Master, a clear roadmap of the adventure, from its inciting incident in Neverwinter to the final, reality-shattering confrontation with Vecna.
 
 The campaign is structured as a multiversal hunt for Vecna's most powerful generals. The characters begin at 10th level and should gain a level at the conclusion of each chapter, culminating in the final battle at 20th level.

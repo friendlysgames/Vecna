@@ -61,7 +61,7 @@ Introduction sub-sections: Existence in Peril (30), Vecna's History (51), **Kas'
 
 **The remix is a General Hunt.** The rod is gone. Each chapter instead removes one of Vecna's lieutenants, each tied to a part of the Ritual of Remaking, and Vecna's Link acts as the guide. When adapting a chapter, treat "the rod piece is here" in the source as "a general's operation is here". The rod-piece rules (tuning, pointing to the next piece, how Kas uses it in Chapter 9) do not carry over and have to be redesigned.
 
-What is unchanged: the opening in Neverwinter and Evernight, the Wizards Three in Sigil, Kas's secret identity and betrayal, the Power of Secrets, the level-per-chapter progression, Pandemonium, and Vecna's Grasp in Sigil.
+What is unchanged: the opening in Neverwinter and Evernight, the Wizards Three in Sigil, Kas's secret identity and betrayal, the Power of Secrets, the level-per-chapter progression, Pandemonium, and Vecna's Grasp (in the source, a cave network in Pandesmos, Pandemonium; user ruling: it survives in the remix as the dungeon that ends Chapter 10).
 
 ---
 
@@ -157,7 +157,7 @@ Reunion in Sigil (36731), **Vecna's Grasp** with its unrealities (36762), three 
 | Soul Anchors | **No** | Remix only |
 | Vaeve and Naxa, Camlash, Miska | Yes | Chapter 10 |
 | Van Richten's Academy | **No** | Remix only |
-| Sigil Penumbra | **No** | Remix only (source uses Vecna's Grasp) |
+| Sigil Penumbra | **No** | Remix only (source uses Vecna's Grasp). User ruling: Vecna's Grasp survives as a dungeon that ends Chapter 10; the Sigil Penumbra is Chapter 11's dungeon. Outline line 55 ("now the Sigil Penumbra") disagrees. |
 
 ---
 
