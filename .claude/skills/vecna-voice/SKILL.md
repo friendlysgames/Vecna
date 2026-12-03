@@ -202,7 +202,7 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 - **Keep facts in character.** An NPC who deflects does it in their own words ("You'll be paid. We can sort out the details when the work is done."), never with a clever line.
 
 ### qna answers
-The question is a terse fragment ("Your trade?", "About the Harpers?"). The answer is an optional physical beat, then the NPC's words, usually 2–5 sentences. Tags describe something visible:
+The question is a terse fragment ("Your trade?", "About the Link?"). The answer is an optional physical beat, then the NPC's words, usually 2–5 sentences. Tags describe something visible:
 
 > A look of bittersweet remembrance crosses the old raconteur's face for a brief moment as he continues.
 

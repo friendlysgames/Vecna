@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and is being converted to Vecna (voice skills renamed `vecna-*`, chapter-based structure, agents retargeted). Rules below marked *provisional* are defaults to confirm or replace. Campaign facts that skills and agents cite live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
+> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and has been converted to Vecna (voice skills renamed `vecna-*`, chapter-based structure, agents retargeted). Inherited Waterdeep conventions that still need your confirmation are listed under Skills. Rules below marked *provisional* are defaults to confirm or replace. Campaign facts that skills and agents cite live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 ---
 
@@ -49,8 +49,8 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/1._Introduction.md` | Chapters 0.1 to 0.3: Session 0, character flaws, bonds and secrets, the multiverse primer, factions, history timeline, Vecna's roleplaying notes, adventure summary, Vecna's Link, the Power of Secrets. |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
-| `.claude/skills/` | 16 skills, being converted from Waterdeep. See below. |
-| `.claude/agents/` | 7 agents, being converted from Waterdeep. See below. |
+| `.claude/skills/` | 16 skills, converted from Waterdeep. See below. |
+| `.claude/agents/` | 7 agents, converted from Waterdeep. See below. |
 | `scripts/build-viewer.py`, `docs/`, `.github/workflows/deploy-pages.yml` | The campaign viewer and its GitHub Pages deploy. See below. |
 
 | `sources/SOURCE_GUIDE.md` | Our own map of the source adventure. **Read it before writing or changing any chapter, encounter, NPC or location.** |
@@ -80,28 +80,28 @@ Resolve these before treating the files as final. Do not silently pick a side.
 
 ## Skills
 
-All skill files live in `.claude/skills/`. Load a skill before doing its task; never work from memory for these. **They were written for the Waterdeep campaign.** Names, factions, sample text and some rules inside them refer to Waterdeep, and `character-voices/voices/` holds Waterdeep NPC profiles. Treat that content as placeholder until it is replaced.
+All skill files live in `.claude/skills/`. Load a skill before doing its task; never work from memory for these. They were imported from the Waterdeep campaign and have been converted to Vecna. What remains of Waterdeep is marked as inherited (for example the zero-prep rule and the profanity policy in `character-voices`) and needs your confirmation before it is treated as a Vecna rule. Campaign facts live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 | Skill | Use for |
 |---|---|
-| `adventure-reloaded` | Ember-style modular format: quest journals, event pages, keyed rooms, callouts, Milestone Points. Load first for any campaign content task. |
+| `adventure-reloaded` | Ember-style modular format: chapter journals (one level per chapter), event pages, keyed rooms, NPC pages, callouts. Load first for any campaign content task. |
 | `dnd-adventure-text` | Adventure prose: encounter areas, read-aloud, checks, traps, treasure. |
 | `ttrpg-sourcebook-style` | Lore, factions, locations and NPC prose. |
-| `ember-voice`, `ember-adventure-style`, `ember-setting-style` | The Ember writing voice. `ember-voice` has a `voicecheck.py` checker. |
-| `character-voices` | NPC speech profiles. Needs Vecna content. |
+| `vecna-voice`, `vecna-adventure-style`, `vecna-setting-style` | The writing voice: the plain Ember narrator plus the Vecna tone layer. `vecna-voice` has a `voicecheck.py` checker (baseline still Ember's, provisional) and the facts sheet. |
+| `character-voices` | NPC speech profiles. Framework and roster only; no voices are drafted yet. Never improvise one. |
 | `foundry-journal` | Foundry callout markup and the `md2html.py` and `assemble.py` conversion scripts. |
 | `boss-design` | Any named villain, general, lieutenant or multi-phase fight. Always use over `dnd-monster-designer`. |
 | `dnd-monster-designer`, `dnd-monster-converter` | Standard 2024 stat blocks. |
 | `dnd-adventure-converter` | 2014 to 2024 conversion. |
 | `cr2-encounter-builder` | All encounter balancing (CR 2.0). Never the DMG XP system. |
 | `humanize-prose`, `deslop-text` | Prose polish passes. |
-| `update-campaign-viewer` | Rebuilding the viewer. Written for Windows PowerShell and an Artifact publish; see the viewer section. |
+| `update-campaign-viewer` | Rebuilding the viewer with `python3 scripts/build-viewer.py`; optional Artifact publish. See the viewer section. |
 
-`no-ai-slop`, referenced by the Waterdeep rules, was a global skill there and is not in this repo.
+**Open item (`no-ai-slop`).** The Waterdeep prose pipeline named a global `no-ai-slop` skill that is not in this repo. The `prose-polisher` agent inlines its checks, and the skills now point there. Decide whether to keep that or write a repo-local skill.
 
 ## Agents
 
-Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encounter-builder`, `prose-drafter`, `prose-polisher`, `journal-converter`, `rules-lookup`. Their prompts name Waterdeep files, factions and rules and need adapting before they are reliable here. `source-researcher` and `consistency-checker` return exact quotes with file and line; reject reports that only paraphrase.
+Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encounter-builder`, `prose-drafter`, `prose-polisher`, `journal-converter`, `rules-lookup`. They have been retargeted to this repo: the source adventure, the chapter layout and the Vecna rules. `source-researcher` and `consistency-checker` return exact quotes with file and line; reject reports that only paraphrase. `journal-converter` runs only when you ask for a conversion. The agents' own `model:` lines now apply, because the stale sonnet-4-6 pin in `.claude/settings.json` was removed.
 
 ---
 

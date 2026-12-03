@@ -114,13 +114,13 @@ Ember's signature device is the in-world historian's **signed first-person aside
 > *I've often spoken with Alar about her own creation … She believes she was formed before the Weave even took shape, speaking of those void-black memories with a terrifying glint in her golden eyes.*
 > *~Laeora*
 
-**In this campaign the historian is Volothamp Geddarm**, the author of *Volo's Guide to Monsters*, who appears in the Yawning Portal at the campaign's opening. His asides are vain, well-traveled, name-dropping, and not always reliable. That suits a campaign about secrets. **Write every aside, and anything else Volo writes, in his written voice**: see "Volo's written voice" in `character-voices` (`voices/independents-allies.md`), modeled on his own *Volo's Guide to Cormyr*. In short: he addresses the reader, undercuts himself in a parenthesis, gives specific advice, prices or ratings, marks hearsay as hearsay, and learned it by getting into trouble.
+**In this campaign there is no in-world historian.** The Vecna Introduction has no signed narrator, and none is defined for the remix. The rules below describe the Ember technique so it can be adopted if the user rules for it. If one is adopted, the historian's identity and written voice must be defined first (and, if a voice doc is needed, drafted and approved through `character-voices`). Until then, write no asides.
 
 Rules:
 - **At most one aside per major entry** (deity, faction, ward, era). None on minor entries.
-- Placed **after one or two paragraphs** of third-person narration, as a blockquote signed `~Volo`.
+- Placed **after one or two paragraphs** of third-person narration, as a blockquote signed with the historian's name.
 - 2–5 sentences, first person, with a personal detail the third-person prose could not know or would not say. At most two parentheses, and no punchline closer.
-- The aside **never contains a GM secret**. Players may read it. Volo may be wrong; the GM Notes say where.
+- The aside **never contains a DM secret**. Players may read it. The historian may be wrong; the DM Notes say where.
 - The aside replaces the closing folk quote from `ttrpg-sourcebook-style` on any entry that has one. Use one in-world voice per entry, not two. Gazetteer places and minor entries keep the folk quote if they need an in-world voice.
 
 ---
@@ -164,7 +164,7 @@ Ember's GM Guide talks to the GM as a colleague.
 - **"You" and "your character,"** warmer than the GM Guide. An exclamation point is allowed at a welcome or a genuine highlight. Never more than one per page.
 - **Declare the spoiler policy once.** Ember states the player/GM split a single time on the Setting Overview page (*"Player sections contain information generally known by most inhabitants … Gamemaster sections contain more specialized information known only to select individuals"*). It is not repeated per page. Our equivalent lives in `about-this-campaign.md`.
 - **Rules as concrete gameplay statements.** Bulleted, with parallel bold lead-ins and a short clause each: *"**A substitute for a Skill Check** …"*, *"**A bonus to a Skill Check** …"*. Players are told what they can do, not given abstract mechanics.
-- **Setting content is the in-world common-knowledge tier:** what an ordinary Waterdhavian knows. No GM Notes, no Secrets, no historian aside that hints at a secret.
+- **Setting content is the in-world common-knowledge tier:** what an ordinary inhabitant of that world knows. No DM Notes, no Secrets, no historian aside that hints at a secret.
 
 ---
 
@@ -204,7 +204,7 @@ The page layout comes from `adventure-reloaded`. Ember adds:
 ## 11. Naming, Terms, and Dates
 
 - **Invented and campaign-specific terms are capitalized, not italicized:** Vecna's Link, the Power of Secrets, the General Hunt, the Ritual of Remaking, the Wizards Three, Heroic Inspiration. Capitalization is the glossary. Add a term here only when the Introduction capitalizes it.
-- **Italics** are for book titles (*Volo's Guide to Monsters*), deity epithets under a title, magic items per `dnd-adventure-text`, and single-word stress inside quoted speech.
+- **Italics** are for book titles (*Monster Manual*), deity epithets under a title, magic items per `dnd-adventure-text`, and single-word stress inside quoted speech.
 - **Compound identities** are capitalized as a unit: *Shield Dwarf, Wood Elf.* A Human's label, where one is needed, names an ethnicity from its home world's sources, never a city.
 - **Dates** follow the Introduction's History of the Multiverse: relative markers (Decades Ago, Years Ago, Months Ago, Weeks Ago, Days Ago). Use a world's own calendar only where a source gives one (Dale Reckoning for Faerûn, for example), and never mix calendars in one entry. Spell out durations and ages in prose (*nearly three hundred years*). Numerals are only for calendar years, populations, and distances.
 - **Population ranges and map references** appear only in At a Glance and GM Summary blocks, never inline.
