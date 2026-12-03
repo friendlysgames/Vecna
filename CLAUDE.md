@@ -48,12 +48,14 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/Chapter_by_chapter_remix_1.txt` | The 11-chapter outline. Treat as the master plot. |
 | `campaign/1._Introduction.md` | Chapters 0.1 to 0.3: Session 0, character flaws, bonds and secrets, the multiverse primer, factions, history timeline, Vecna's roleplaying notes, adventure summary, Vecna's Link, the Power of Secrets. |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
+| `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
+| `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
 | `.claude/skills/` | 16 skills, imported from Waterdeep. See below. |
 | `.claude/agents/` | 7 agents, imported from Waterdeep. See below. |
 | `scripts/build-viewer.py`, `docs/`, `.github/workflows/deploy-pages.yml` | The campaign viewer and its GitHub Pages deploy. See below. |
 
-There is no `sources/` folder yet, so no source guide exists. Do not invent one. When source material is added, document it here.
+`sources/` holds the published adventure JSON and `sources/SOURCE_GUIDE.md`, which maps it. Read the guide before working from the source. Remix planning drafts such as the Sigil gazetteer live in `campaign/` as `.txt`, not in `sources/`.
 
 ---
 
@@ -63,6 +65,14 @@ Resolve these before treating the files as final. Do not silently pick a side.
 
 - **Chapter titles differ between files.** Chapter 4 is "The Ruined Colossus" (outline) vs "The Curator's Gambit" (introduction). Chapter 6 is "Night of Blue Fire" vs "The Sorrow of Dargaard Keep". Chapter 11 is "Eve of Ruin" vs "The Spire of Secrets".
 - **NPC profiles are incomplete.** None exist for Chapter 9. The Chapter 5 section says the Strahd profiles are "in the previous document", which is not in the repo.
+- **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) is a draft and has not been checked against the other files.
+  - Its Planescape factions (Harmonium, Mercykillers, Dustmen, Fraternity of Order, Society of Sensation, Athar, Xaositects, Believers of the Source) do not appear in `1._Introduction.md` or the outline.
+  - Its "Running Sigil" callout cites "Magic in the Sanctum" in Chapter 2. The Chapter 2 draft (`drafts/chapter-2-the-wizards-three.md`, line 141) has those rules under the heading "Magic in Sigil". Pick one name and fix the citation.
+  - Its wards are not tied to the Chapter 11 "Sigil Penumbra" (distorted districts built from Vecna's stolen secrets). Decide whether the Penumbra reuses them.
+- **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
+  - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
+  - `sigil-side-quests.md` expands the gazetteer's other hooks. It assumes the Cobalt Soul and Alustriel as faction hand-offs.
+  - The *Chime of Exile* (Kas's banishment device) appears only in the Chapter 2 draft, not in the outline or introduction.
 - **Viewer scope (decided).** The viewer shows only finished campaign content, currently just `1._Introduction.md`. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---
