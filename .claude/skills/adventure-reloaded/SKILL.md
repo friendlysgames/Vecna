@@ -401,7 +401,7 @@ One file per named NPC. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_
 
 ### 8. Faction Page (`campaign/setting/organizations/NN-faction.md`, provisional)
 
-**Provisional skeleton.** Faction pages in `campaign/setting/organizations/` follow this skeleton (Wizards Three, Vecnan Cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, Forces of Tiamat). The user confirms the shape on the first page written.
+**Provisional skeleton.** Faction pages in `campaign/setting/organizations/` follow this skeleton (Wizards Three, Vecnan Cults, Cobalt Soul, Lord Soth's Legion, Forces of Tiamat, and the planned Academy, Lolth's Forces, Kas's Ambush Force and Vecna's Last Guard). The user confirms the shape on the first page written.
 
 ```markdown
 # [Faction Name]

@@ -4,7 +4,7 @@
 >
 > - **Role:** Adversary. The cells serve Vecna and gather secrets for his ritual. The Neverwinter cell opens the campaign in Chapter 1.
 > - **Key members:** **Jerot Galgin**, leader of the Neverwinter cell.
-> - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1). Other chapters: not stated in the Introduction.
+> - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1). Other chapters: none yet.
 
 The Vecnan cults, known collectively as the **Cult of the Whispered One**, are disparate, secretive cells scattered across the multiverse. They are not a monolithic organization. They are a collection of power-hungry mages, disenfranchised scholars, and nihilists who worship Vecna as the god of secrets. The cells serve as his eyes, ears, and hands, and they perform the vile rituals needed to gather power for his ascension.
 
