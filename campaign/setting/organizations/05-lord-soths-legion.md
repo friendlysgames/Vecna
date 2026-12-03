@@ -6,7 +6,7 @@
 > - **Key members:** **Lord Soth**, **Caradoc** and **Wersten Kern**.
 > - **Featured in:** **The Sorrow of Dargaard Keep** (Chapter 6, level 15).
 
-Lord Soth's Legion is the band of undead bound to Soth and Dargaard Keep. It has thirteen skeletal knights, three banshees, a ghost and a death dragon.
+Lord Soth's Legion is the band of undead bound to Soth and Dargaard Keep. It has thirteen skeletal knights, three banshees, a ghost and a greater death dragon.
 
 ## Aims and Methods
 
@@ -20,7 +20,7 @@ The thirteen skeletal knights were Soth's own in life and now ride nightmares. E
 
 ## Members
 
-**Lord Soth** (lawful evil, he/him), known in full as Lord Loren Soth and as the Knight of the Black Rose, is a death knight. Silent and brooding, he is the absolute master of the legion. Yet beneath that, he is a soul trapped in a prison of his own making. Before his fall he was a great Knight of Solamnia who could have prevented the Cataclysm. Isolde, an elf and an acolyte of Mishakal, the goddess of healing, cursed him to live one life for every life lost in the Cataclysm.
+**Lord Soth** (lawful evil, he/him), known in full as Lord Loren Soth and as the Knight of the Black Rose, is a death knight. Silent and brooding, he is the legion's absolute master and, beneath that, a soul trapped in a prison of his own making. Before his fall he was a great Knight of Solamnia who could have prevented the Cataclysm. Isolde, an elf and an acolyte of Mishakal, the goddess of healing, cursed him to live one life for every life lost in the Cataclysm.
 
 **Caradoc** was Soth's seneschal and is the legion's ghost.
 
@@ -29,4 +29,4 @@ The thirteen skeletal knights were Soth's own in life and now ride nightmares. E
 > [!gamemaster]**DM Notes**
 >
 > - **A general of Vecna:** Soth rejected Takhisis, the Queen of Darkness and the Tiamat of other worlds, in favor of Vecna and serves as one of his generals, the Sorrow Collector. Vecna chose him for his sorrow, and the legion serves Vecna through him. See **The General Hunt**.
-> - **The Soul Siphon:** Soth built the Soul Siphon inside Dargaard Keep, and the legion defends it. The device draws on the grief of Krynn's dead and on the spirits trapped there. During its construction, the legion's undead searched Ansalon for its parts. See **Dargaard Keep and Nightlund** for the keep and the device.
+> - **The Soul Siphon:** Soth built the Soul Siphon inside Dargaard Keep from parts gathered across Ansalon, and the legion defends it. The device draws on the grief of Krynn's dead and on the spirits trapped there. See **Dargaard Keep and Nightlund** for the keep and the device.

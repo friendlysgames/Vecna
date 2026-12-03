@@ -44,7 +44,7 @@ A reclusive, inherently magical people, the Irda rarely use weapons in combat. E
 
 ## In the Hunt
 
-The party comes to Krynn in **The Sorrow of Dargaard Keep** to find and end Lord Soth. **The General Hunt** and **Vecna's Link** explain why the hunt leads here. The Link draws them to Nightlund, where Soth rules Dargaard Keep and the undead who serve him. **Dargaard Keep and Nightlund** covers the keep, and **Lord Soth's Legion** describes his army.
+The party comes to Krynn in **The Sorrow of Dargaard Keep** to find and end Lord Soth. **The General Hunt** and **Vecna's Link** explain why the hunt leads here. The Link draws them to Nightlund, where Soth rules Dargaard Keep and the undead who serve him. **Dargaard Keep and Nightlund** covers the keep, and **Lord Soth's Legion** describes the garrison.
 
 > [!gamemaster]**DM Notes**
 >
