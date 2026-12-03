@@ -150,6 +150,6 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 ## Git
 
 - Develop on the branch the session names. Commit with a message that says why the change was made.
-- Always open a pull request into the default branch after pushing, including for a first draft (user ruling). Open a second pull request after the prose polish and consistency passes. A session handoff always ends with one. No need to wait to be asked.
+- Open a pull request into the default branch every time an agent finishes working, whatever it produced: a first draft, a polish pass, a consistency fix (user ruling). Commit and push the agent's finished files, open the PR, then merge it. Do not batch several agents into one PR. No need to wait to be asked.
 - Every pull request Claude opens is merged by Claude straight away (merge commit, into the default branch). The user authorized this. It covers only PRs Claude opened, never anyone else's.
 - Do not commit generated output (`docs/index.html`).
