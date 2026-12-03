@@ -18,7 +18,7 @@ This skill captures how the Ember campaign writes adventure prose (kept as the s
 |---|---|
 | `adventure-reloaded` | File types, headings, DM/player zones, chapter structure and levels, Event Outcomes, callout syntax |
 | `dnd-adventure-text` | Check/save/damage notation, condition and action capitalization, traps, treasure, doors, read-aloud craft basics |
-| `vecna-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, readaloud/speech/GM/setting voice with verbatim Ember examples, `voicecheck.py` |
+| `vecna-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, readaloud/speech/DM/setting voice with verbatim Ember examples, `voicecheck.py` |
 | **`vecna-adventure-style`** | Zone rules, sentence templates, NPC and dialogue choreography, tactics shape, branching language, reward staging, recap voice |
 
 **Precedence when they disagree:** notation → `dnd-adventure-text`. Structure → `adventure-reloaded`. How sentences sound (rhythm, length, tells) → `vecna-voice`. Adventure formulas and zone conventions → this skill. **Load `vecna-voice` first.** Project rules in CLAUDE.md (zero-prep, no dice rolls, members-only debriefs) override all three.
@@ -31,11 +31,11 @@ Ember keeps three voices strictly apart. Never blend them in one paragraph.
 
 | Zone | Speaks to | Person | Tense | Register |
 |---|---|---|---|---|
-| GM prose (everything above `## Overview`) | The GM | "you" = the GM; "the party" / "the characters" / "any character who" | Present | Warm, competent, lightly elevated |
+| DM prose (everything above `## Overview`) | The DM | "you" = the DM; "the party" / "the characters" / "any character who" | Present | Warm, competent, lightly elevated |
 | Read-aloud | The players | "you" = the characters | Present | Sensory, brief, ends on a hand-off |
 | `## Summary` | The party's own journal | "we" | Past | Plain, a little informal |
 
-**GM prose.** When the text addresses the GM directly, it says "you": *"As the Gamemaster, you should ensure that Krafton's Caravan moves from here to Rortwark."* It never says "the GM should consider." The party is always third person, "the party" or "the characters." "You" never means the players anywhere in GM prose.
+**DM prose.** When the text addresses the DM directly, it says "you": *"As the Gamemaster, you should ensure that Krafton's Caravan moves from here to Rortwark."* It never says "the DM should consider." The party is always third person, "the party" or "the characters." "You" never means the players anywhere in DM prose.
 
 **Read-aloud.** This is the only place "you" means the characters.
 
@@ -52,7 +52,7 @@ It may end on the open thread in present tense ("We must head to … if we wish 
 
 - **Warm and confident.** State what happens. "Krafton immediately offers shade and refreshments," not "Krafton might offer."
 - **Lightly elevated diction** in narration: *beseech, entreat, beckon, discern, ingratiate, retinue, retainer.* One elevated word per sentence at most. Never archaic.
-- **Contractions are normal.** Ember uses them in GM prose (about 14 per 1,000 words) and readaloud narration (about 7), and constantly in speech (about 36).
+- **Contractions are normal.** Ember uses them in DM prose (about 14 per 1,000 words) and readaloud narration (about 7), and constantly in speech (about 36).
 - **Humor lives in the characters, never the narrator.** The document is never jokey. Krafton is funny; the text about Krafton is not.
 - **No meta-commentary.** No "this may be difficult for low-level parties," no apology, no balance talk in scene prose. Design reasoning goes in `design-notes.md`.
 - **Failure is neutral and sympathetic.** Failure has a consequence, stated plainly, and the text never scolds: *"If the party fails to rescue Humbolt, he sinks up to his neck before Krafton's other staff manage to pull him out."*
@@ -61,7 +61,7 @@ It may end on the open thread in present tense ("We must head to … if we wish 
 
 ## 3. Paragraph Openers
 
-GM paragraphs open on **who is present or what is happening**, then deliver the mechanic. Never open a paragraph on a check.
+DM paragraphs open on **who is present or what is happening**, then deliver the mechanic. Never open a paragraph on a check.
 
 > ✅ *Once the party reaches Cindarin Temple and spots their ally Sin Marmot, they have a few scant moments to …*
 > ❌ *A DC 14 Wisdom (Perception) check lets the party spot Sin Marmot.*
@@ -105,7 +105,7 @@ Any character who presses Krafton for details and makes a successful DC 14 Chari
 - **Result of 20 or higher:** The character also recognizes that Krafton is undermining Rala's credibility.
 ```
 
-Fixed vocabulary, in this order: **automatic success → Advantage → Disadvantage → higher-result bonus.** Ember's "critical success" rung becomes **"Result of [DC+5] or higher"** in this project (2024 ability checks have no critical success). Keep conditions concrete and checkable at the table. No "at the GM's discretion" rung.
+Fixed vocabulary, in this order: **automatic success → Advantage → Disadvantage → higher-result bonus.** Ember's "critical success" rung becomes **"Result of [DC+5] or higher"** in this project (2024 ability checks have no critical success). Keep conditions concrete and checkable at the table. No "at the DM's discretion" rung.
 
 ### Check phrasing never used
 
@@ -145,12 +145,12 @@ Format for this campaign: `Name (Alignment, Ancestry, pronouns)`. Take alignment
 
 ### Descriptor before dialogue
 
-Before any NPC speaks in a scene, one GM sentence gives their **attitude plus the reason for it**:
+Before any NPC speaks in a scene, one DM sentence gives their **attitude plus the reason for it**:
 
 > *Krafton immediately offers shade and refreshments, eager to make a good impression on the party, given the reputation they have recently made for themselves.*
 > *Lyla is hesitant to speak with the party for too long, lest it draw too much attention.*
 
-Then say how to get more out of them. The **social lever** is stated as a sentence the GM can act on: *"Krafton is even friendlier to anyone who compliments House Lilifeld's reputation for fine food and good wine."*
+Then say how to get more out of them. The **social lever** is stated as a sentence the DM can act on: *"Krafton is even friendlier to anyone who compliments House Lilifeld's reputation for fine food and good wine."*
 
 ### Topics list
 
@@ -163,7 +163,7 @@ Follow with *"Specific dialogue for Krafton on these topics is presented below."
 
 ### Q&A blocks
 
-Optional lore and backstory live in `[!qna]` blocks (see `foundry-journal`) with the question as the block title: **About the caravan?**, **About House Lilifeld?**, **About Rala?** A run of `[!qna]` blocks follows the `[!social]` block for the NPC. Plot-critical facts stay in GM prose or the topics list. Q&A is the skippable layer.
+Optional lore and backstory live in `[!qna]` blocks (see `foundry-journal`) with the question as the block title: **About the caravan?**, **About House Lilifeld?**, **About Rala?** A run of `[!qna]` blocks follows the `[!social]` block for the NPC. Plot-critical facts stay in DM prose or the topics list. Q&A is the skippable layer.
 
 ### Dialogue choreography
 
@@ -175,7 +175,7 @@ Ember interleaves speech and **one physical beat**. The beat sits between lines,
 
 Rules:
 - **One signature gesture per NPC, reused.** Krafton's is "a sly smile … and a playful wink." Pick one per NPC and repeat it across events. It is shorthand the players learn to recognize.
-- **Bold marks vocal stress inside dialogue, rarely.** *"How **delightfully** controversial."* Ember does it in about 1 speech in 66. Use it at most once per event, where the NPC truly leans on a word. Never bold for GM emphasis inside dialogue.
+- **Bold marks vocal stress inside dialogue, rarely.** *"How **delightfully** controversial."* Ember does it in about 1 speech in 66. Use it at most once per event, where the NPC truly leans on a word. Never bold for DM emphasis inside dialogue.
 - **Spaced ellipses mark pauses and trailing off** in speech: *"There's more you should know … we could really use your help."* Use sparingly, one or two per speech.
 - **Broken-off words** use an em-dash: *"head of House Lil— oh, I recognize you!"*
 - Speeches break into short paragraphs at each shift of thought. A long speech is split by a narration beat, not a wall of quotation.
@@ -193,8 +193,8 @@ Rules:
 - **Smell is Ember's second sense.** Visual first, then smell or sound. Touch and taste only when they carry danger.
 - **Dialogue belongs inside read-aloud.** NPCs speak within the `[!readaloud]` block, as nested `> >` quotations, interleaved with narration beats. Read-aloud is often a mini-script.
 - **Close in motion.** End on what someone does or says next, often an NPC gesture or question aimed at the characters, never on a punchline or ominous one-liner: *"Once he spots your approach, his eyes twinkle with delight, and he gestures you over."* / *"So, what do you think?"*
-- **Plant one unexplained detail.** Mention the anomaly without comment: *"no placard or sign reveals this curious mausoleum's name or ownership."* The GM text explains it; the read-aloud does not.
-- **Short mid-scene reads** break a long conversation: a single line of dialogue or a two-sentence beat, introduced by a GM lead-in (*"Before the party leaves, Krafton closes the conversation with the following offer:"*).
+- **Plant one unexplained detail.** Mention the anomaly without comment: *"no placard or sign reveals this curious mausoleum's name or ownership."* The DM text explains it; the read-aloud does not.
+- **Short mid-scene reads** break a long conversation: a single line of dialogue or a two-sentence beat, introduced by a DM lead-in (*"Before the party leaves, Krafton closes the conversation with the following offer:"*).
 
 ---
 
@@ -206,7 +206,7 @@ Every named combatant or monster group gets the same three-beat shape under an H
 2. **Priorities**, a ranked bullet list introduced by *"During combat, the [creatures]:"*. Each bullet is verb-first and concrete (who they target, when they reposition, what triggers a special ability).
 3. **Exit condition**, one sentence naming the exact trigger: *"The Globlins flee into the tar pit once the Mudlord is defeated or when reduced to half their number."* Or *"Krafton's guards fight to the death."*
 
-State victory conditions under their own label. Never assume the GM infers when a fight ends.
+State victory conditions under their own label. Never assume the DM infers when a fight ends.
 
 **Dramatic Moments.** Ember paces scripted color into combat with a short list of one-time narrative beats. In this project they are **ordered, not rolled** (no dice tables): *"At the start of each round after the first, narrate the next unused Dramatic Moment in order."* Each moment is one or two sentences of read-aloud plus any mechanical effect.
 
@@ -216,7 +216,7 @@ State victory conditions under their own label. Never assume the GM infers when 
 
 - **Numbers always ride on physical action.** Never "take 7 fire damage." Write *"The tar surges around the character's legs, dealing 7 (2d6) fire damage, and they must succeed on a DC 13 Strength saving throw or be Restrained."*
 - **Stat block names are proper nouns.** Bold on first mention per `dnd-adventure-text`. Do not re-explain what a stat block or spell already does.
-- **Rewards are staged twice: in-fiction first, mechanical second.** The NPC hands it over in narration or read-aloud, and then one flat GM sentence confirms it:
+- **Rewards are staged twice: in-fiction first, mechanical second.** The NPC hands it over in narration or read-aloud, and then one flat DM sentence confirms it:
   > *Krafton removes a bottle of wine, decorated with a braided rope and a wax seal bearing the crest of House Lilifeld. … He gifts the party a sealed bottle of Lilifeld Reserve (worth 50 GP), an expensive and much sought-after trade good.*
 - **Conditional rewards** name the judgment in the NPC's head: *"if he judges a party member capable of properly appreciating it, he provides some for the party to take with them."* Then say what makes him judge that (the check or the action), per zero-prep.
 
@@ -241,7 +241,7 @@ Use these as Ember does:
 
 | Phrase | Use |
 |---|---|
-| "Read or paraphrase the following:" | GM lead-in to a mid-scene read-aloud |
+| "Read or paraphrase the following:" | DM lead-in to a mid-scene read-aloud |
 | "Any character who … and makes a successful …" | All skill-gated information |
 | "is happy to discuss the following topics:" / "will readily discuss:" | Topics-list lead-in |
 | "Specific dialogue for [NPC] on these topics is presented below." | Bridge to Q&A blocks |
@@ -251,7 +251,7 @@ Use these as Ember does:
 | "if and only if asked" | Gated personal detail in a topics list |
 
 Avoid:
-- "The GM should" or "the DM may wish to" (address the GM as "you," or just state the fact)
+- "The DM should" or "the DM may wish to" (address the DM as "you," or just state the fact)
 - "PCs" in prose ("the characters," "the party")
 - "Players" when meaning characters
 - Hedged outcomes ("might," "could possibly") in a branch result
@@ -269,7 +269,7 @@ Avoid:
 6. Stage every reward twice (Section 9).
 7. Check the Summary is "we," past tense, 1–3 sentences.
 8. Run `python3 .claude/skills/vecna-voice/scripts/voicecheck.py <file>` and fix every TELL. Bring the sentence averages within range.
-9. Run the prose pipeline (`deslop-text` → `humanize-prose`; the `no-ai-slop` pass is inlined in the `prose-polisher` agent, open item O1), with `vecna-voice` overriding their rhythm advice. Quoted dialogue is exempt from W-codes, so Ember's ellipses, broken-off dashes, and bold stress inside quotations stay.
+9. Run the prose pipeline (`deslop-text` → `humanize-prose`, as the `prose-polisher` agent runs it), with `vecna-voice` overriding their rhythm advice. Quoted dialogue is exempt from W-codes, so Ember's ellipses, broken-off dashes, and bold stress inside quotations stay.
 
 ---
 

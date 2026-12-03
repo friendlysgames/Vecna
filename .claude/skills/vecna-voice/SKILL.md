@@ -39,7 +39,7 @@ Measured across Ember's quests, standalone events and area walkthroughs:
 | Exploration / hazard | 21 | — | — | 1.3–1.8 |
 
 - Readaloud block length: **median 70 words**, middle half 48–105, one in ten over 156, set pieces up to ~680.
-- Contractions are normal everywhere: narration 7 per 1k words, GM text 14, speech 36.
+- Contractions are normal everywhere: narration 7 per 1k words, DM text 14, speech 36.
 - Bold stress inside speech is rare: 36 of 2,387 speeches.
 
 Earlier AI-flavoured drafts (on the Waterdeep project) measured 13–14 words per sentence in narration, 7–10 in speech, up to 10 em-dashes per 1k words, and a quarter of all narration sentences at 7 words or fewer.
@@ -53,7 +53,7 @@ python3 .claude/skills/vecna-voice/scripts/voicecheck.py path/to/file.md
 It prints each text type against the baseline and lists every tell by line. A draft is not done while it prints a `TELL` line, while em-dashes run over 4 per 1k words, or while it misses these ranges:
 - **Narration:** an average of 17–21 words, with no more than 20% of sentences at 30 words or more.
 - **Speech:** an average of 11–15 words.
-- **GM text:** an average of 15–20 words, with no more than 15% at 30 words or more.
+- **DM text:** an average of 15–20 words, with no more than 15% at 30 words or more.
 
 These are ranges, not floors. Going long is as much a failure as going choppy.
 
@@ -65,10 +65,10 @@ These are ranges, not floors. Going long is as much a failure as going choppy.
 2. **Write whole sentences that read easily.** In readaloud, join clauses with *and, as, while, before*. Never chain more than two clauses or stack participles and relative clauses into one sentence. Mix lengths: no fragment stacks, and no run of long sentences either.
 3. **Let paragraphs zoom.** Wide shot first (the place, the crowd, the activity), then the person or thing that matters, then the speech or the detail that invites the party to act.
 4. **Don't end on a punchline.** The last sentence of a paragraph is ordinary. It tells the next thing that happens or what someone does, and never delivers a verdict, a twist or an epigram.
-5. **The characters are colourful; the narrator is not.** Wit, bluster, menace and charm belong to NPCs in their own speech. The narrator stays friendly and plain. Wry humour is fine in setting prose and GM asides, and it is gentle.
+5. **The characters are colourful; the narrator is not.** Wit, bluster, menace and charm belong to NPCs in their own speech. The narrator stays friendly and plain. Wry humour is fine in setting prose and DM asides, and it is gentle.
 6. **NPCs talk like people.** Full sentences, contractions, hesitations ("Honestly,", "Well,", "I do hope…"), small talk, explanations, questions back. Nobody speaks in aphorisms or sound bites.
 7. **Tag speech with an action before it.** "Agraband gestures toward the strange slab of rock and says:", "She gestures to the sky above." Tags are physical and observable. Never adverb summaries ("thoughtfully"), and never an explanation of how to read the line.
-8. **State GM facts flatly, completely and plainly.** Give one fact or one instruction per sentence. Name the secret, the person, the plan and the threshold. Put checks, clocks and branches in bullets (trigger, roll, success, failure). "The onlooker mentioned above is Serethus, leader of the Mutagists…" No teasing, no "it could be interesting if".
+8. **State DM facts flatly, completely and plainly.** Give one fact or one instruction per sentence. Name the secret, the person, the plan and the threshold. Put checks, clocks and branches in bullets (trigger, roll, success, failure). "The onlooker mentioned above is Serethus, leader of the Mutagists…" No teasing, no "it could be interesting if".
 9. **Hedge only real uncertainty.** "Seems", "appears to", "as if" and "it is said" mark what the characters cannot know, such as another person's thoughts or disputed history. They are never there for atmosphere.
 10. **Say it once.** Explain what the DM needs, then stop. Don't restate context, explain why the design works (that belongs in the design notes), or let a character make the same point twice. A readaloud runs as long as the moment needs and no longer. Clipped fragments are an AI habit. So is elaborate over-explanation.
 
@@ -79,11 +79,11 @@ These are ranges, not floors. Going long is as much a failure as going choppy.
 | Text | Target | How |
 |---|---|---|
 | **Readaloud** | 17–21 words, a natural flow | Concrete detail in order: place, people, motion. No stacked adjectives, simile chains or "as if" flourishes. End in motion. |
-| **GM text** (gamemaster, exploration, hazard, Summary, outcomes, design notes) | 15–20 words, plain and procedural | One instruction or fact per sentence. Lead with the action. Use bullets for procedures and for any sentence with two "if"s. No throat-clearing. |
+| **DM text** (gamemaster, exploration, hazard, Summary, outcomes, design notes) | 15–20 words, plain and procedural | One instruction or fact per sentence. Lead with the action. Use bullets for procedures and for any sentence with two "if"s. No throat-clearing. |
 | **Speech** | 11–15 words | Keep the character's profile: a showy character stays showy in their own lines. Make each point once. Cut a speech past four sentences to what the players need. |
-| **Social block descriptions** | Same as GM text | Describe the person in two to four sentences. The voice lives in the quoted lines. |
+| **Social block descriptions** | Same as DM text | Describe the person in two to four sentences. The voice lives in the quoted lines. |
 
-**Theatrics belong to characters, not to the text.** A theatrical NPC never makes the narration or the GM text around them elaborate.
+**Theatrics belong to characters, not to the text.** A theatrical NPC never makes the narration or the DM text around them elaborate.
 
 ---
 
@@ -180,7 +180,7 @@ End in motion: someone packs up, turns back to their work, or waves the party on
 > Lyla sighs heavily as she begins to pack up her gear for the road.
 
 ### Conditional readalouds
-Introduce each one in GM prose with "If X, read or paraphrase the following:" or "read the following aloud:" (Ember uses both constantly). Write each branch in full, and don't merge branches into one hedged box.
+Introduce each one in DM prose with "If X, read or paraphrase the following:" or "read the following aloud:" (Ember uses both constantly). Write each branch in full, and don't merge branches into one hedged box.
 
 ### Length
 Match the moment. A door is two sentences; an arrival is a paragraph or two; a campfire legend or a festival can run many paragraphs. Most readalouds fall between 50 and 100 words.
@@ -210,11 +210,11 @@ The question is a terse fragment ("Your trade?", "About the Link?"). The answer 
 
 ---
 
-## 6. GM-Facing Adventure Prose
+## 6. DM-Facing Adventure Prose
 
-The GM text is a colleague briefing another colleague: present tense, declarative, complete, contractions allowed. Sentences run about 21 words.
+The DM text is a colleague briefing another colleague: present tense, declarative, complete, contractions allowed. Sentences run about 21 words.
 
-**Gamemaster's Summary** opens by classifying the event in one sentence:
+**DM's Summary** opens by classifying the event in one sentence:
 
 > This Combat Event occurs when the town of Helkas is suddenly attacked by afflicted drakes and a band of raiders during the Dusktide Festival.
 
@@ -271,7 +271,7 @@ The sentences are longer here, 25–35 words, and the tone is serious non-fictio
 - Each paragraph has 3–6 sentences and develops one consequence.
 - Named people act; adjectives come through their actions.
 - Present tense for standing truths, past tense for events.
-- Player text hedges disputed facts ("Scholars remain bitterly divided…"). The GM note states the truth, or admits that no one knows it.
+- Player text hedges disputed facts ("Scholars remain bitterly divided…"). The DM note states the truth, or admits that no one knows it.
 
 **Myths** are told as plain summaries, not in archaic performance:
 
@@ -305,7 +305,7 @@ To correct a legend, state the claim, then the truth: "It's said that…. This i
 
 > Ember is not part of some vast multiverse; it is the only plane or dimension in existence.
 
-**GM Guide** is direct rules prose ("Each event has a number of properties and characteristics that determine its behavior."), says "we recommend", admits candidly where a system is rough, and pivots with "Unfortunately," "In fact," or "Still,". It explains villains as plans, not odes:
+**DM Guide** is direct rules prose ("Each event has a number of properties and characteristics that determine its behavior."), says "we recommend", admits candidly where a system is rough, and pivots with "Unfortunately," "In fact," or "Still,". It explains villains as plans, not odes:
 
 > Vinarith does not come across as a villain; in fact, he could be roleplayed as an earnest and hardworking man.
 

@@ -40,7 +40,7 @@ Find monster stats by Grepping `data_dir` for the name and Reading the lines. An
 
 If `context_file` is given (a chapter, event or location file), read it first so the fight fits where it happens, who is in it, and what follows a win, a loss or a retreat. Check every named NPC has a page under `campaign/npcs/`, or in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` while pages do not exist yet.
 
-2024 rules and terms only, and "GM" never "DM". Re-add the totals once before you report, since a slip in one sum carries into the verdict.
+2024 rules and terms only, and "DM" never "DM". Re-add the totals once before you report, since a slip in one sum carries into the verdict.
 
 ## What to return
 

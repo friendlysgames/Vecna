@@ -47,7 +47,7 @@ Check every NPC name, role, general title, faction label, location and chapter n
 - Remove structuring-draft scaffolding (`> Structuring draft…` banners, `**Purpose/Content/Tone:**` spec bullets, `## Source References`) unless the brief says to keep it. Keep `## Cross-References`.
 - Use the Ember blocks per `adventure-reloaded` and `foundry-journal` for all chapter and location content: `[!readaloud]` for narration spoken to players, `[!gamemaster]` for all DM-only content, `[!social]` + `[!qna]` for NPC encounters, `[!exploration]` for checks and discoveries, `[!hazard]` for combat and danger. The text inside `[!readaloud]` is spoken to the players (perceivable only, present tense, things already happening, length fits the moment) in the voice `vecna-voice` sets out: plain flowing sentences of about 21 words, NPCs in their own words, no punchlines. Never put DM notes, summaries, or backstory inside a `[!readaloud]`.
 - Secrets and the Link: write them as `adventure-reloaded` and `vecna-adventure-style` section 11 say. Do not restate or change the Secrets rules, and give Vecna's Link no rules beyond the two functions the Introduction states (guidance and bypassing protections).
-- Zero-prep (inherited from the Waterdeep project; confirm): no "the DM decides" placeholders and no dice for DM-side outcomes. Player-facing character-creation tables may keep their dice.
+- Zero-prep (confirmed rule): no "the DM decides" placeholders and no dice for DM-side outcomes. Player-facing character-creation tables may keep their dice.
 - The source adventure is a private reference copy. Never paste source text into a campaign file.
 - Keep every concrete fact the brief says to preserve. Do not invent new facts that other pages would then contradict.
 

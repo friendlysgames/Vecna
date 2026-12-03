@@ -28,7 +28,7 @@
 
 - `folder`: Leave as `""` — user assigns in Foundry
 - `name`: The journal entry title
-- `ownership: { "default": 0 }` means players can observe the journal exists (but pages are GM-only by default)
+- `ownership: { "default": 0 }` means players can observe the journal exists (but pages are DM-only by default)
 
 ---
 
@@ -118,7 +118,7 @@ Within a category, pages use incrementing multiples of 100000:
 
 ### Page ownership
 
-`"ownership": { "default": -1 }` means the page is GM-only (not visible to players unless explicitly shared).
+`"ownership": { "default": -1 }` means the page is DM-only (not visible to players unless explicitly shared).
 
 ### text.content
 

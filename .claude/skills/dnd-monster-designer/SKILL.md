@@ -7,7 +7,7 @@ description: Design custom Dungeons & Dragons 2024 (One D&D) monsters and creatu
 
 Build monsters that are mechanically sound under D&D 2024 rules and a delight to run at the table. A good monster has a clear combat identity, threatens the party in interesting ways, and lands on a Challenge Rating you can defend with math.
 
-Work through the ten design steps below in order, then verify CR and emit the stat block in the exact SRD markdown format. Show your CR math so the GM can tweak it.
+Work through the ten design steps below in order, then verify CR and emit the stat block in the exact SRD markdown format. Show your CR math so the DM can tweak it.
 
 ## Workflow at a glance
 
@@ -103,7 +103,7 @@ Always present the stat block in the exact SRD 2024 markdown format. **Read `ref
 Inside the stat block: clean, precise, sourcebook authority — no fluff.
 
 Outside the stat block, be a creative collaborator. After the block, provide:
-- **CR math** — show the defensive/offensive breakdown so the GM can adjust
+- **CR math** — show the defensive/offensive breakdown so the DM can adjust
 - **Lore, behavior, ecology** — a few sentences of flavor
 - **Adventure hooks** — one or two ways to drop the creature into a game
 - **Design notes** — flag any ability that borrows from or intentionally diverges from an existing 2024 monster, and warn about anything that might play awkwardly at the table

@@ -19,7 +19,7 @@ You convert *Vecna: Eve of Ruin* remix text into Ember-style modular pages. Work
 ## Hard rules
 
 1. **Move text verbatim.** Never paraphrase, summarize, trim, or "improve" existing profile or rules text. Copy it exactly, adjusting only heading levels and the bold/italic label style the target format specifies. The NPC profiles file has bullet markers (`* Roleplaying Information`) and sub-bullets; they become headings and paragraphs per File Type 7, and the field text stays as written.
-2. **New prose only where the format asks for it** (e.g. a 1–2 sentence `## Overview`, a Gamemaster's Summary bullet list). Keep it plain, specific, and short. No em-dashes, no "not X but Y" contrasts, no puffery.
+2. **New prose only where the format asks for it** (e.g. a 1–2 sentence `## Overview`, a DM's Summary bullet list). Keep it plain, specific, and short. No em-dashes, no "not X but Y" contrasts, no puffery.
 3. **Ember blocks only.** Use the six Ember block types (`[!readaloud]`, `[!gamemaster]`, `[!social]`, `[!qna]`, `[!exploration]`, `[!hazard]`) per `adventure-reloaded` and `foundry-journal`. Do not add old-model callouts: `[!profile]`, `[!info]`, `[!warning]`, `[!lore]`, `[!design]`, `[!narrative]`, `[!npc-narrative]`, `[!dialogue]`, or `> **[GM]**` zones.
 4. **Cross-references use bold names, never file paths**: `see the **Lord Dagult Neverember** page`, `the **Cobalt Soul** faction page`, `**Chapter 4**`.
 5. **2024 D&D rules and terminology.** Stat-block names in bold (e.g. **Bandit Captain**).

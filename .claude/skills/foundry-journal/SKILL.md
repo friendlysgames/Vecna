@@ -34,9 +34,9 @@ Each block is a blockquote whose first line is `> [!type]`, optionally followed 
 
 | Shorthand | Title | What it holds |
 |---|---|---|
-| `> [!readaloud]` | no title | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech as nested `> >` quotes inside the block. Length fits the moment: a door is two sentences, a dramatic set piece earns many paragraphs. Never GM notes, a summary, or backstory. |
-| `> [!gamemaster]**Title**` | required | Every GM-only note. At the top of an event: the **Gamemaster's Summary** with H4 subsections. Inline in scenes: active ally notes, hidden identities, timing warnings. At the end: **Event Outcomes**, **Next Steps**, and **Milestone**. Further `#### Sub` headings inside the block become additional H4s. |
-| `> [!social]**The Charming Caravanner**` | an epithet | An NPC encounter. GM-facing. An optional first body line `Name (Alignment, Ancestry, pronouns) :: one-line summary` renders as Ember's NPC header. Then: personality and behaviour; topics the NPC will discuss; Insight and other checks. |
+| `> [!readaloud]` | no title | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech as nested `> >` quotes inside the block. Length fits the moment: a door is two sentences, a dramatic set piece earns many paragraphs. Never DM notes, a summary, or backstory. |
+| `> [!gamemaster]**Title**` | required | Every DM-only note. At the top of an event: the **DM's Summary** with H4 subsections. Inline in scenes: active ally notes, hidden identities, timing warnings. At the end: **Event Outcomes**, **Next Steps**, and **Milestone**. Further `#### Sub` headings inside the block become additional H4s. |
+| `> [!social]**The Charming Caravanner**` | an epithet | An NPC encounter. DM-facing. An optional first body line `Name (Alignment, Ancestry, pronouns) :: one-line summary` renders as Ember's NPC header. Then: personality and behaviour; topics the NPC will discuss; Insight and other checks. |
 | `> [!qna]**Your trade?**` | the terse question | One topic the players raise. The answer is read to the players: an optional narration beat, then the NPC's quoted words. A run of `[!qna]` blocks follows a `[!social]` block. |
 | `> [!exploration]**Title**` | block title | Checks and what they reveal: "Any character who makes a successful DC N Skill check knows…". List items starting `- **Auto:**` / `- **Critical:**` / `- **Advantage:**` / `- **Disadvantage:**` render as complex-check lines. Found items; perceived text as a nested `> >` quote. |
 | `> [!hazard]**Title**` | block title | Combat and danger: creature organisation, per-creature Tactics, ally tactics, Dramatic Moments, traps, ambush rules, area effects. |
@@ -60,11 +60,11 @@ Event Outcomes appear inside a closing `[!gamemaster]` block and replace binary 
 > - **Example Outcome** — mark when … Read by **Another Event** in this chapter. *(Illustrative; use real outcome names once events exist.)*
 ```
 
-An outcome's name is written once, in bold, and every later reference uses the identical name so cross-references match. A later event reads an outcome in its GM text: "If the party marked **Example Outcome**…".
+An outcome's name is written once, in bold, and every later reference uses the identical name so cross-references match. A later event reads an outcome in its DM text: "If the party marked **Example Outcome**…".
 
 ### Conditional read-aloud
 
-A conditional readaloud is introduced in the surrounding GM prose: "If X, read or paraphrase the following:", then the `[!readaloud]` block follows immediately.
+A conditional readaloud is introduced in the surrounding DM prose: "If X, read or paraphrase the following:", then the `[!readaloud]` block follows immediately.
 
 ---
 

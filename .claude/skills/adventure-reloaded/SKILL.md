@@ -15,7 +15,7 @@ description: >
 
 This skill governs how the *Vecna: Eve of Ruin* remix is structured and written. The Ember export (`01 - Ember.zip`) is the structural reference. Campaign facts (chapter table, Secrets rules, NPC roster, open gaps) live in `.claude/skills/vecna-voice/references/vecna-facts.md`; never restate them from memory.
 
-> **Inherited conventions to confirm.** Three rules below come from the Waterdeep project and are not in this repo's CLAUDE.md: the **zero-prep rule** (outcomes, positions and rewards are decided in the text, never left to a GM-side die roll), the **dense boxed-text rule** (a `[!readaloud]` for every beat the players experience), and the **block names** that say "gamemaster". The Vecna intro and CLAUDE.md say **DM**. The block type stays `gamemaster` because the converter keys on it. Ask the user before changing any of these.
+> **Confirmed conventions.** Three rules below came from the Waterdeep project and are confirmed for this campaign: the **zero-prep rule** (outcomes, positions and rewards are decided in the text, never left to a DM-side die roll), the **dense boxed-text rule** (a `[!readaloud]` for every beat the players experience), and the **superset rule** (everything in a Players' Guide page appears in its DM counterpart; secrets exist only in the DM version). The term is **DM**, never GM. The block type is still named `gamemaster` and its summary title is "DM's Summary", because the converter keys on the type name and the title is authored text.
 
 ---
 
@@ -74,9 +74,9 @@ Six block types cover all content in this campaign. No others are used — not `
 
 | Block | Colour | What it holds |
 |---|---|---|
-| `readaloud` | parchment | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech sits as nested `> >` blockquotes inside the block. A conditional readaloud is introduced in GM prose: "If X, read or paraphrase the following:". Length fits the moment — two sentences for a door, many paragraphs for a campfire legend. Never GM notes, summary, or backstory. |
-| `gamemaster` | dark | Every GM-only note. At the top of each event: the **Gamemaster's Summary** ("This [Social/Exploration/Combat] Event occurs when… In this Event, the party can/must:" + bullets), with extra H4 subsections as needed (e.g. `#### Combat Phases`, `#### Matters of Punctuality`). Inline in scenes: Active Ally, Applying Pressure, hidden identity, Music, and so on. At the end: **Event Outcomes** (if any) and **Next Steps**. A chapter's closing event adds a `#### Level Up` H4 inside **Next Steps**. |
-| `social` | blue | An NPC encounter. The title is an epithet: "The Charming Caravanner", "Conversation with Emelyn". Optional first body line: `Name (Alignment, Ancestry, pronouns) :: one-line summary` — renders as Ember's NPC header. Then: personality and behaviour; "Conversation topics X is willing to discuss include:" + a bulleted list; Insight and other checks and what they reveal. GM-facing. |
+| `readaloud` | parchment | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech sits as nested `> >` blockquotes inside the block. A conditional readaloud is introduced in DM prose: "If X, read or paraphrase the following:". Length fits the moment — two sentences for a door, many paragraphs for a campfire legend. Never DM notes, summary, or backstory. |
+| `gamemaster` | dark | Every DM-only note. At the top of each event: the **DM's Summary** ("This [Social/Exploration/Combat] Event occurs when… In this Event, the party can/must:" + bullets), with extra H4 subsections as needed (e.g. `#### Combat Phases`, `#### Matters of Punctuality`). Inline in scenes: Active Ally, Applying Pressure, hidden identity, Music, and so on. At the end: **Event Outcomes** (if any) and **Next Steps**. A chapter's closing event adds a `#### Level Up` H4 inside **Next Steps**. |
+| `social` | blue | An NPC encounter. The title is an epithet: "The Charming Caravanner", "Conversation with Emelyn". Optional first body line: `Name (Alignment, Ancestry, pronouns) :: one-line summary` — renders as Ember's NPC header. Then: personality and behaviour; "Conversation topics X is willing to discuss include:" + a bulleted list; Insight and other checks and what they reveal. DM-facing. |
 | `qna` | purple | One topic the players raise. The question is terse: "Your trade?", "About Helkas?". The answer is read to the players: an optional narration beat, then the NPC's quoted words in a nested `> >` blockquote. A run of `[!qna]` blocks follows a `[!social]` block. |
 | `exploration` | green | Titled. Checks and what they reveal: "Any character who makes a successful DC N Skill check knows…". Complex-check list items use `- **Auto:**`, `- **Critical:**`, `- **Advantage:**`, `- **Disadvantage:**` markers. Found items; perceived text as a nested `> >` blockquote. |
 | `hazard` | red | Combat and danger: creature organisation, per-creature Tactics ("At the start of combat… Over the course of combat… prioritize… The battle ends when…"), ally tactics, Dramatic Moments, traps, ambush rules, area effects. |
@@ -156,7 +156,7 @@ One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-
 ```markdown
 # [Event Name]
 
-> [!gamemaster]**Gamemaster's Summary**
+> [!gamemaster]**DM's Summary**
 >
 > This [Exploration/Combat/Social] Event occurs when [trigger condition]. In this Event, the party can:
 >
@@ -308,7 +308,7 @@ One file per keyed area entry. File naming: lowercase, zero-padded area code, hy
 > Second person, present tense. 2–4 sentences of what the PCs perceive on entry. NPC
 > greeting as a nested > > blockquote if one is present.]
 
-[One GM sentence of context — what is happening, who is here, what changes.]
+[One DM sentence of context — what is happening, who is here, what changes.]
 
 > [!social]**[Epithet]**
 >
@@ -369,7 +369,7 @@ One file per named NPC. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_
 ```markdown
 # [NPC Name]
 
-> [!gamemaster]**Gamemaster's Summary**
+> [!gamemaster]**DM's Summary**
 >
 > - **Role:** [general / ally / patron / other, with the chapter]
 > - **Affiliation:** [group; for a cover identity state both, e.g. "Wizards Three (secretly Kas)", DM-only]
@@ -409,7 +409,7 @@ No secrets, no hidden allegiances, no stat info.]
 ```markdown
 # [Faction Name]
 
-> [!gamemaster]**Gamemaster's Summary**
+> [!gamemaster]**DM's Summary**
 >
 > - **Role:** [patron / ally / adversary, with the chapters it appears in]
 > - **Key members:** [bold names; link to NPC pages]
@@ -501,8 +501,8 @@ Design notes are a justification addressed to the DM of *why* a change was made 
 
 ### What Not to Put in Design Notes
 
-- Lore explanation — belongs in GM prose or a `[!gamemaster]` block in the relevant event
-- Tactical GM advice — belongs in a `[!gamemaster]` block inline in the event
+- Lore explanation — belongs in DM prose or a `[!gamemaster]` block in the relevant event
+- Tactical DM advice — belongs in a `[!gamemaster]` block inline in the event
 - Read-aloud text — never in design notes
 - Summaries of what happens — the chapter overview does that
 
@@ -512,19 +512,19 @@ Design notes are a justification addressed to the DM of *why* a change was made 
 
 ## Scene Writing Voice
 
-Adventure text addresses the GM in second person. Present tense for static descriptions. Past tense only in backstory and chapter overview summaries.
+Adventure text addresses the DM in second person. Present tense for static descriptions. Past tense only in backstory and chapter overview summaries.
 
 Events describe what is happening when the PCs arrive — NPCs are mid-action. The world does not pause.
 
 Every event file is written from scratch. No citations and no pasted source text: `sources/adventure-veor.json` is a private reference copy (see `sources/SOURCE_GUIDE.md`).
 
-**Readaloud text** is written to be spoken to the players. Write only what the characters perceive — no GM knowledge, summary, or backstory. Present tense, second person ("you"). Length fits the moment: a door is two sentences, a set-piece can run many paragraphs. End in motion, on what someone does or says next, never on a punchline. **How the sentences sound is set by `vecna-voice`; load it before writing any prose.** NPC speech inside a readaloud block is written as nested `> >` blockquotes within the block. Every passage the GM reads aloud is a `> [!readaloud]` block; conditional variants are introduced in surrounding GM prose ("If X, read or paraphrase the following:") and are still `> [!readaloud]` blocks.
+**Readaloud text** is written to be spoken to the players. Write only what the characters perceive — no DM knowledge, summary, or backstory. Present tense, second person ("you"). Length fits the moment: a door is two sentences, a set-piece can run many paragraphs. End in motion, on what someone does or says next, never on a punchline. **How the sentences sound is set by `vecna-voice`; load it before writing any prose.** NPC speech inside a readaloud block is written as nested `> >` blockquotes within the block. Every passage the DM reads aloud is a `> [!readaloud]` block; conditional variants are introduced in surrounding DM prose ("If X, read or paraphrase the following:") and are still `> [!readaloud]` blocks.
 
 **NPC encounters** use `> [!social]` blocks, placed at the point of first contact or any time the party re-engages an NPC in a scene. The run of `> [!qna]` blocks that follows covers topics the players are likely to raise — write each answer as read-aloud: an optional narration beat, then the NPC's quoted words.
 
-**Readaloud and dialogue density** (inherited from the Waterdeep project; confirm). Match Ember's density. The user asked there for "a higher number of boxed text, verbatim dialogue and narrative sections."
-- **Every beat the players experience gets a `[!readaloud]`:** arrivals, NPC entrances, reveals, the turn of a fight, discoveries, aftermath and departures. GM prose between blocks is one or two sentences of framing.
-- **NPCs speak in their own words.** Wherever GM text would *describe* what an NPC says ("[Name] explains the faction"), write the speech verbatim inside a readaloud or qna answer.
+**Readaloud and dialogue density** (confirmed). Match Ember's density. The user's ruling: "a higher number of boxed text, verbatim dialogue and narrative sections."
+- **Every beat the players experience gets a `[!readaloud]`:** arrivals, NPC entrances, reveals, the turn of a fight, discoveries, aftermath and departures. DM prose between blocks is one or two sentences of framing.
+- **NPCs speak in their own words.** Wherever DM text would *describe* what an NPC says ("[Name] explains the faction"), write the speech verbatim inside a readaloud or qna answer.
 - **Every `[!social]` block is followed by a run of `[!qna]` blocks**, one for each topic the NPC discusses and each question the players will obviously ask.
 - **Every branch outcome gets its own conditional readaloud:** accept or decline, success or failure, capture or escape.
 - **Findings are shown in voice.** An exploration check that reveals something ends with a nested `> >` quote of what the character perceives.
@@ -538,7 +538,7 @@ Every event file is written from scratch. No citations and no pasted source text
 
 Answers use only facts in the campaign files. Where a fact isn't stated, the contact deflects in character rather than inventing one. Before Chapter 9, no briefing leaks that "Mordenkainen" is Kas.
 
-**Checks** go in `> [!exploration]` or `> [!hazard]` blocks. Never resolve a GM-side outcome with a die roll — zero-prep means the outcome is decided in the text.
+**Checks** go in `> [!exploration]` or `> [!hazard]` blocks. Never resolve a DM-side outcome with a die roll — zero-prep means the outcome is decided in the text.
 
 ---
 

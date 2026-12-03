@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and has been converted to Vecna (voice skills renamed `vecna-*`, chapter-based structure, agents retargeted). Inherited Waterdeep conventions that still need your confirmation are listed under Skills. Rules below marked *provisional* are defaults to confirm or replace. Campaign facts that skills and agents cite live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
+> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and has been converted to Vecna (voice skills renamed `vecna-*`, chapter-based structure, agents retargeted). Rules below marked *provisional* are defaults to confirm or replace. Campaign facts that skills and agents cite live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 ---
 
@@ -80,7 +80,7 @@ Resolve these before treating the files as final. Do not silently pick a side.
 
 ## Skills
 
-All skill files live in `.claude/skills/`. Load a skill before doing its task; never work from memory for these. They were imported from the Waterdeep campaign and have been converted to Vecna. What remains of Waterdeep is marked as inherited (for example the zero-prep rule and the profanity policy in `character-voices`) and needs your confirmation before it is treated as a Vecna rule. Campaign facts live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
+All skill files live in `.claude/skills/`. Load a skill before doing its task; never work from memory for these. They were imported from the Waterdeep campaign and have been converted to Vecna. The conventions carried over from Waterdeep (zero-prep, dense boxed text, the profanity policy in `character-voices`, the superset rule) are confirmed Vecna rules; see Standing Rules. Campaign facts live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 | Skill | Use for |
 |---|---|
@@ -96,8 +96,6 @@ All skill files live in `.claude/skills/`. Load a skill before doing its task; n
 | `cr2-encounter-builder` | All encounter balancing (CR 2.0). Never the DMG XP system. |
 | `humanize-prose`, `deslop-text` | Prose polish passes. |
 | `update-campaign-viewer` | Rebuilding the viewer with `python3 scripts/build-viewer.py`; optional Artifact publish. See the viewer section. |
-
-**Open item (`no-ai-slop`).** The Waterdeep prose pipeline named a global `no-ai-slop` skill that is not in this repo. The `prose-polisher` agent inlines its checks, and the skills now point there. Decide whether to keep that or write a repo-local skill.
 
 ## Agents
 
@@ -120,6 +118,11 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **Boss and encounter work** goes through `boss-design` and `cr2-encounter-builder`.
 - **Plan before drafting.** Agree an outline for a chapter or section before writing its prose.
 - **Wait to be asked.** Finish the current task, then stop. Do not start the next chapter or section unprompted.
+- **Terminology: DM, never GM.** Exempt: the `gamemaster` block type, legacy `[GM]` zone tokens, and quotations from the SRD or the source.
+- **Zero-prep.** Outcomes, positions and rewards are decided in the text, never left to a DM-side die roll or a "the DM decides" placeholder. Player-facing character-creation tables may keep their dice.
+- **Dense boxed text.** Give every beat the players experience its own `[!readaloud]` block, and write NPC speech out verbatim.
+- **Superset rule.** Everything in a Players' Guide page appears in its DM counterpart. Secrets exist only in the DM version.
+- **Profanity.** Characters swear as they would in life, inside quotation marks; the narrator does not. A line or veil agreed at Session 0 overrides this for that table.
 - **Output:** campaign documents are `.md` source files. Convert `.txt` sources to `.md` only when asked.
 
 ## Git

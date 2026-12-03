@@ -48,7 +48,7 @@ Every profile uses this shape. Keep each field to one to three lines.
 
 ```markdown
 ### Name
-*One sentence: the voice as a GM would perform it.*
+*One sentence: the voice as a DM would perform it.*
 
 - **Sound:** accent, pitch, pace, volume, and what the voice does when they relax.
 - **Sentence shape:** how long, how complete, how they build a thought (clipped orders, rambling asides, questions answered with questions).
@@ -85,7 +85,7 @@ Every profile uses this shape. Keep each field to one to three lines.
 
 ## Profanity
 
-**The players are all adults. Characters swear as much and as hard as they would in life.** *(Inherited from the Waterdeep project, where the user said: "Never be scared to actually use profanity. Say fuck, shit, pussy, cunt, whatever the character needs to say." Confirm the policy still applies to the Vecna tone and to the Session 0 lines and veils before drafting any profile.)*
+**The players are all adults. Characters swear as much and as hard as they would in life.** *(User ruling, confirmed for this campaign: "Never be scared to actually use profanity. Say fuck, shit, pussy, cunt, whatever the character needs to say." Where a table has set a line or a veil at Session 0, that overrides this for that table.)*
 
 - Swearing is character voice. A dock thug, a mercenary or a furious smith says "fuck" and "shit" without euphemism. Never soften it to "curses under his breath" or "a string of oaths", and never fall back on fantasy stand-ins ("by the gods' blasted…") when the character would actually swear.
 - Each profile's **Swearing** field rates the character on three scales, then describes the habit.

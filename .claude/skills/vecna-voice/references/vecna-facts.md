@@ -9,7 +9,7 @@ The one place skills and agents look for campaign facts instead of hard-coding t
 ## Edition and terms
 
 - 2024 D&D 5th Edition only. Heroic Inspiration, not 2014 Inspiration. Never default to 2014 rules.
-- **DM, not GM.** `1._Introduction.md` uses "DM" (3 uses of the word, 0 uses of "GM") and CLAUDE.md calls the user the DM. This reverses the Waterdeep rule. *Open item O3: the user has not ruled yet. Treat DM as the working term and confirm.*
+- **DM, never GM** (user ruling). `1._Introduction.md` and CLAUDE.md both say DM. This reverses the Waterdeep rule. Exempt: the block type name `gamemaster`, the legacy `> **[GM]**` zone tokens the converter still recognises, and quotations from the SRD or the source.
 - Characters are levels 10 to 20, one level per chapter, milestone advancement. No XP, no Milestone Points.
 
 ## Chapters
@@ -96,7 +96,6 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 - Wording left in the Introduction, for the user to rule on: Secret 12 uses the source term "Vecna's Grasp" where the remix says Sigil Penumbra; Heroic Inspiration is written as "a point of Heroic Inspiration" in three places (lines 447, 454, 469) though the 2024 rule is a yes/no state; chapters 0.1 and 0.3 share the heading "Beginning the Campaign".
 - Lolth's role in Chapter 10 is undecided (the source has her forces opposing Kas; the outline uses Vecna's Last Guard).
 - Chapter 11's manifested-secret structure and the Link and Sigil Penumbra mechanics have no written rules.
-- "DM" vs "GM" (open item O3).
 
 ## Remix-only elements (not in `sources/adventure-veor.json`)
 
@@ -106,8 +105,8 @@ Van Richten's Academy. Curator of Whispers, J'mon Sa Ord, Cobalt Soul, Ank'harel
 
 Built from the real corpus, not carried over from Waterdeep. Starting list, to extend as drafts appear:
 
+- "GM" in prose (the term is DM; see Edition and terms for the exemptions).
 - "XP" (no XP in this campaign) and bare "Inspiration" where Heroic Inspiration is meant.
 - Further 2014 terms: add them here only once they are found in the corpus or ruled on.
 - Waterdeep leftovers: any name or term from the Waterdeep campaign (Waterdeep, Dragon Heist, Trollskull, Xanathar, Zhentarim and so on).
 - Wrong spellings: "Wizard's Three" (the title is "Wizards Three"), "Mordenkainen's" as a pre-Chapter-9 reveal.
-- Status of "DM": see the term note above.
