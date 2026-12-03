@@ -2,7 +2,7 @@
 
 Welcome to your remix of *Vecna: Eve of Ruin*. In this campaign you hunt the most powerful generals serving Vecna, the Whispered One, who is working to remake the multiverse through the Ritual of Remaking. Each general is responsible for a critical component of that ritual. Every general you defeat weakens Vecna and sets the ritual back, which buys the multiverse more time. We hope you enjoy the hunt!
 
-The campaign has no artifact hunt. You go after the generals themselves, gathering intelligence on each one and, as the story goes on, choosing which one to pursue next.
+The campaign has no artifact hunt. You go after the generals themselves, gathering intelligence on each one and deciding how to stop each one.
 
 ## Who You Play
 

@@ -12,7 +12,7 @@ The central themes are sacrifice, temptation and the nature of evil. Your charac
 
 ## Engagement
 
-You lead the charge against Vecna's forces, and events don't simply happen to you. You will hunt down powerful enemies, gather intelligence, and decide which general to target next. Create a character who takes the initiative and has a reason to keep going.
+You lead the charge against Vecna's forces, and events don't simply happen to you. You will hunt down powerful enemies, gather intelligence, and decide how to take each general down. Create a character who takes the initiative and has a reason to keep going.
 
 ## Tactics and Difficulty
 
@@ -24,7 +24,7 @@ Combat is a major part of the campaign, and roleplaying matters just as much. Yo
 
 ## Rewards
 
-Gold and magic items are part of what you earn. The larger rewards are renown and the satisfaction of saving the multiverse. Your character will become a legend, and your deeds will be remembered across the planes. Magic items are powerful and unique, and they are often tied to the generals you defeat. You gain a level after each major victory against one of Vecna's lieutenants.
+Gold and magic items are part of what you earn. The larger rewards are renown and the satisfaction of saving the multiverse. Your character will become a legend, and your deeds will be remembered across the planes. Magic items are powerful and unique, and they are often tied to the generals you defeat. You gain a level after each major victory against one of Vecna's generals.
 
 ## Narrative
 
