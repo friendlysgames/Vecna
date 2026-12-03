@@ -30,7 +30,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | 1 | 10 | Return from Neverdeath Graveyard | Neverwinter, Shadowfell | Jerot Galgin and the Vecnan cult |
 | 2 | 11 | The Wizards Three | Sigil, Underdark | Ker-arach, the spiderdragon |
 | 3 | 12 | The Lambent Zenith's Last Voyage | Astral Sea | Cosmic Horror |
-| 4 | 13 | The Curator's Gambit | Exandria (Ank'harel) | Curator of Whispers (ally: J'mon Sa Ord) |
+| 4 | 13 | The Curator's Gambit | Exandria (Ank'Harel) | Curator of Whispers (ally: J'mon Sa Ord) |
 | 5 | 14 | The House on Gryphon Hill | Mordent | Creature Strahd (ally: Alchemist Strahd) |
 | 6 | 15 | The Sorrow of Dargaard Keep | Krynn | Lord Soth (ally: Eleos) |
 | 7 | 16 | Tomb of Wayward Souls | Oerth | Rerak, the False Lich |

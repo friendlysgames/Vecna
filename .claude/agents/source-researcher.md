@@ -38,7 +38,7 @@ If `topic` is missing, ask for it. With no `focus`, cover everything you find.
 
 Search aliases and variant spellings as well as the name, and search at least three wordings before you report anything as absent.
 
-**Remix-only elements.** The source guide lists what exists only in the remix (Van Richten's Academy, the Curator of Whispers, J'mon Sa Ord, the Cobalt Soul, Ank'harel, Creature and Alchemist Strahd, the Weathermays, Azalin, Eleos, Tarsis, the Soul Siphon, the Tome of Lost Time, Soul Anchors, the Sigil Penumbra). If the topic is on that list, say "remix only, per `sources/SOURCE_GUIDE.md`", quote what the campaign files say, and do one confirming search of the source rather than a long hunt. Do not present a source element as the remix's answer: the rod-of-seven-parts hunt does not carry over.
+**Remix-only elements.** The source guide lists what exists only in the remix (Van Richten's Academy, the Curator of Whispers, J'mon Sa Ord, the Cobalt Soul, Ank'Harel, Creature and Alchemist Strahd, the Weathermays, Azalin, Eleos, Tarsis, the Soul Siphon, the Tome of Lost Time, Soul Anchors, the Sigil Penumbra). If the topic is on that list, say "remix only, per `sources/SOURCE_GUIDE.md`", quote what the campaign files say, and do one confirming search of the source rather than a long hunt. Do not present a source element as the remix's answer: the rod-of-seven-parts hunt does not carry over.
 
 ## What to return
 

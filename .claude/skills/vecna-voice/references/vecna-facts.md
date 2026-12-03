@@ -19,7 +19,7 @@ The one place skills and agents look for campaign facts instead of hard-coding t
 | 1 | 10 | Return from Neverdeath Graveyard | | Neverwinter, Shadowfell (Evernight) | Jerot Galgin and the Vecnan cult |
 | 2 | 11 | The Wizards Three | | Sigil, Underdark (Web's Edge) | Ker-arach, the spiderdragon (Resonance Weaver) |
 | 3 | 12 | The Lambent Zenith's Last Voyage | | Astral Sea | Cosmic Horror (Divine Corruptor) |
-| 4 | 13 | The Curator's Gambit | Exandria (Ank'harel) | Curator of Whispers (Secret Thief). Ally: J'mon Sa Ord |
+| 4 | 13 | The Curator's Gambit | Exandria (Ank'Harel) | Curator of Whispers (Secret Thief). Ally: J'mon Sa Ord |
 | 5 | 14 | The House on Gryphon Hill | Mordent | Creature Strahd (Soul Harvester). Ally: Alchemist Strahd |
 | 6 | 15 | The Sorrow of Dargaard Keep | Krynn | Lord Soth (Sorrow Collector). Ally: Eleos |
 | 7 | 16 | Tomb of Wayward Souls | | Oerth | Rerak, the False Lich (Secret Keeper) |
@@ -93,6 +93,14 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Kas's epithet is "the Betrayer"** (DM 08, DM 09, the bible). The Chapter 2 draft's "the Destroyer" is superseded.
 - **Alustriel's Silverymoon tenure has no stated length.** The files disagree (decades, over a century, centuries). Say only that she was High Mage of Silverymoon.
 
+## Exandria (user rulings)
+
+- **Spelling is "Ank'Harel"** (published canon and the reference). The outline and NPC profile `.txt` files still say "Ank'harel" and are left as is.
+- **Exandria's Vecna is the campaign's Vecna.** Exandria calls him the Whispered One, a Betrayer God of necromancy and secrets (published canon: *Explorer's Guide to Wildemount*). The player-safe text says only that. His Exandrian history goes in DM Notes only, flagged as published canon the remix may overrule: he was an archmage in the Age of Arcanum, his body was destroyed, and the Vox Machina story has him banished and sealed beyond the Divine Gate.
+- **The Cobalt Soul cast comes from the Chapter 4 reference:** High Curator Jamil A'alithiya (chaotic good, he/him, ancestry unwritten) runs the Marquesian branch; the Curator of Whispers is a former member expelled for stealing forbidden knowledge; the party are made honorary members. Chapter 4 may be rewritten, so setting pages take the names and history, not the scenes.
+- **Gods and epithets.** The Exandrian epithet file matches published names: Changebringer (Avandra), Platinum Dragon (Bahamut), Arch Heart (Corellon), Lawbearer (Erathis), Knowing Mentor (Ioun), Stormlord (Kord), Wildmother (Melora), All-Hammer (Moradin), Dawnfather (Pelor), Everlight (Raei), Matron of Ravens (the Raven Queen), Moonweaver (Sehanine); Betrayer Gods Lord of the Hells (Asmodeus), Strife Emperor (Bane), Ruiner (Gruumsh), Spider Queen (Lolth), Chained Oblivion (Tharizdun), Scaled Tyrant (Tiamat), Crawling King (Torog), Whispered One (Vecna), Cloaked Serpent (Zehir). "Matron of Ravens" is the file's title for the Raven Queen and is not on the 5etools mirror. Raei has no same-name deity in another pantheon.
+- **Left unwritten** (needs the user): J'mon Sa Ord's alignment, the Curator's name, what "the Seat" is, the text of the Code of Ord, the reference's "Sigil District" in Ank'Harel, and "Vestiges of Divergence".
+
 ## Ritual components and devices
 
 Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
@@ -126,7 +134,7 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 
 ## Remix-only elements (not in `sources/adventure-veor.json`)
 
-Van Richten's Academy. Curator of Whispers, J'mon Sa Ord, Cobalt Soul, Ank'harel. Creature Strahd, Alchemist Strahd, the Weathermays, Azalin, the Apparatus. Eleos, Tarsis, Soul Siphon. Tome of Lost Time. Soul Anchors. Sigil Penumbra. Detail is in `sources/SOURCE_GUIDE.md`.
+Van Richten's Academy. Curator of Whispers, J'mon Sa Ord, Cobalt Soul, Ank'Harel. Creature Strahd, Alchemist Strahd, the Weathermays, Azalin, the Apparatus. Eleos, Tarsis, Soul Siphon. Tome of Lost Time. Soul Anchors. Sigil Penumbra. Detail is in `sources/SOURCE_GUIDE.md`.
 
 ## Banned and watched wording
 

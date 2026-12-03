@@ -24,7 +24,7 @@ Level 12. Vecna's Link guides the party to their next target in the **Astral Sea
 
 ## Chapter 4: The Curator's Gambit
 
-Level 13. The trail leads to the sun-scorched continent of Marquet on the world of **Exandria**. In the metropolis of **Ank'harel**, the party must engage in urban intrigue and form an alliance with the city's enigmatic guardian, **J'mon Sa Ord**. Together they uncover the plot of Vecna's third general, the **Curator of Whispers**, a Rakshasa spymaster and "Secret Thief" who is attempting to steal a foundational secret from the archives of the Cobalt Soul.
+Level 13. The trail leads to the sun-scorched continent of Marquet on the world of **Exandria**. In the metropolis of **Ank'Harel**, the party must engage in urban intrigue and form an alliance with the city's enigmatic guardian, **J'mon Sa Ord**. Together they uncover the plot of Vecna's third general, the **Curator of Whispers**, a Rakshasa spymaster and "Secret Thief" who is attempting to steal a foundational secret from the archives of the Cobalt Soul.
 
 ## Chapter 5: The House on Gryphon Hill
 

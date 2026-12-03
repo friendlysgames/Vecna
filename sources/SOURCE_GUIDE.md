@@ -92,7 +92,7 @@ The Astral Sea (8260, 8311), the wreck of the *Lambent Zenith* (8360), and the h
 ### Chapter 4 (`data[4]`, line 11999)
 **Eberron, not Exandria.** The Mournland, Mount Ironrot (12132), finding a docent (12776), and the colossal construct **Landro** (12881) with the Lord of Blades' strike squad.
 - **Consult** for the structure of an exploration-heavy construct dungeon.
-- **Remix:** relocated to Exandria (Marquet, Ank'harel) with the Cobalt Soul, J'mon Sa Ord, and the Curator of Whispers. **All of those are remix only.** Nothing in the source supports the Curator's infiltration plot, so it needs original design. Landro's layout may be reusable if it moves into the Cobalt Soul vaults.
+- **Remix:** relocated to Exandria (Marquet, Ank'Harel) with the Cobalt Soul, J'mon Sa Ord, and the Curator of Whispers. **All of those are remix only.** Nothing in the source supports the Curator's infiltration plot, so it needs original design. Landro's layout may be reusable if it moves into the Cobalt Soul vaults.
 
 ### Chapter 5 (`data[5]`, line 16777)
 **Barovia, not Mordent.** Death House with its haunting mechanics (17053, 19660), Sarusanda's company, the Ulmist Inquisition, and a final meeting with Strahd (19946).
@@ -147,7 +147,7 @@ Reunion in Sigil (36731), **Vecna's Grasp** with its unrealities (36762), three 
 | Kas as "Mordenkainen", Crown of Lies | Yes | Introduction (86), Chapter 2 (4645), Appendix B |
 | Ker-arach | Yes | Chapter 2 (Web's Edge, W12), Appendix A |
 | Cosmic Horror | Yes | Chapter 3, Appendix A |
-| Curator of Whispers, J'mon Sa Ord, Cobalt Soul, Ank'harel | **No** | Remix only |
+| Curator of Whispers, J'mon Sa Ord, Cobalt Soul, Ank'Harel | **No** | Remix only |
 | Creature Strahd, Alchemist Strahd, Weathermays, Azalin, Apparatus | **No** | Remix only (source has a single Strahd) |
 | Lord Soth | Yes | Chapter 6, Appendix B (40730) |
 | Eleos, Tarsis, Soul Siphon | **No** | Remix only |
@@ -181,7 +181,7 @@ The user's earlier write-up of the whole remix as a Foundry JournalEntry export:
 | 2 | Sigil Gazetteer: The City of Doors | Same text as `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` (99%) | Six wards, locations, faction headquarters |
 | 3 | Chapter 3: The Lambent Zenith's Last Voyage | Close to the draft (84%); the ending is revised, with more on Merrith Shadowblade ("Talking to Merrith Shadowblade", "Accessing the General", "Returning to Sigil") | The Astral Sea, the Lambent Zenith |
 | 4 | Sigil Side Quests | A longer version of `drafts/sigil-side-quests.md` (about 10,800 words against 7,400; the same six quests, each split into more parts) | Sigil's districts and denizens |
-| 5 | Chapter 4: The Curator's Gambit | Remixed, original to the remix | Ank'harel, J'mon Sa Ord, the Cobalt Soul, the Curator, a "Secret of Making" per general |
+| 5 | Chapter 4: The Curator's Gambit | Remixed, original to the remix | Ank'Harel, J'mon Sa Ord, the Cobalt Soul, the Curator, a "Secret of Making" per general |
 | 6 | Chapter 5: Old Shadows Surface | Remixed, due for a heavy rewrite | Domains of Dread, the Mists, the Dark Powers, Mordent, Heather House, the House on Gryphon Hill, the Weathermays, Azalin, the Alchemist, the Creature, the Apparatus, Van Richten's Academy at Argynvostholt, the Vistani |
 | 7 | Chapter 6: Shadow of the Black Rose | Remixed, due for a heavy rewrite | Dargaard Keep in Nightlund, Soth's history, the Soul Siphon, Eleos. **Tarsis never appears.** |
 | 8 | Chapter 7: Tomb of Wayward Souls | Remixed with small changes; a few leftover rod phrases | The Isle of Serpents, the Tomb of Wayward Souls, Rerak |
