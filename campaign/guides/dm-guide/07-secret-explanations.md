@@ -8,7 +8,7 @@ This page gives the details behind the three secrets the party's characters hold
 
 ## 1. The Survivor's Debt (Daelilah)
 
-Kas unknowingly saved Daelilah. The vampire lord was scouting potential pawns and tested her mettle. This creates a complex dynamic when Kas is revealed as the manipulative "Mordenkainen."
+Kas, in disguise, saved Daelilah, and she does not know it was him. The vampire lord was scouting potential pawns and tested her mettle. This creates a complex dynamic when Kas is revealed as the manipulative "Mordenkainen."
 
 - **Developments (Chapter 9):** During his betrayal, Kas can reveal his role as Daelilah's savior and attempt to sway her to his side. "I saw potential in you when you were nothing but a frightened student. I saved you. Now, help me save the multiverse from a true tyrant." This forces a difficult moral choice on Daelilah.
 
