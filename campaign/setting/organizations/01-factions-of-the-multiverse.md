@@ -1,6 +1,6 @@
 # Factions of the Multiverse
 
-The factions of the multiverse are the powerful organizations and groups that shape the characters' quest. The characters will interact with some, fight against others, and receive aid from a few.
+The factions of the multiverse are the powerful organizations, groups and alliances that shape the characters' quest. The characters will interact with some, fight against others, and receive aid from a few.
 
 - **The Wizards Three:** An alliance of three archmages that directs the party's mission.
 - **Vecnan Cults:** Secretive cells scattered across the multiverse that serve Vecna as the god of secrets.

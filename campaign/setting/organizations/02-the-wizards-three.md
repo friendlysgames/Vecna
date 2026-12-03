@@ -18,7 +18,7 @@ Alustriel has kept a sanctum in Sigil secret for centuries. Built around a porta
 
 ## Members
 
-**Alustriel Silverhand** (chaotic good, human, she/her) is one of the Seven Sisters of Faerûn, an immortal Chosen of Mystra, the goddess of magic, and once High Mage of Silverymoon. She is the moral compass of the group, wise and compassionate as well as powerful. She prefers to act as a commander and guide, empowering others instead of solving every problem herself. Her wife is Malaina van Talstiv, a retired adventurer and former assassin. Alustriel trusts Tasha as a powerful if mercurial ally.
+**Alustriel Silverhand** (chaotic good, human, she/her) is one of the Seven Sisters of Faerûn, an immortal Chosen of Mystra, the goddess of magic, and once High Mage of Silverymoon. She is the moral compass of the group, wise and compassionate as well as powerful. She prefers to guide and empower others instead of solving every problem herself. Her wife is Malaina van Talstiv, a retired adventurer and former assassin. Alustriel trusts Tasha as a powerful if mercurial ally.
 
 **Tasha** (chaotic neutral, she/her) is a renowned demonologist and the adopted daughter of Baba Yaga. Pragmatic and acerbic, she is aloof and sarcastic in public but blunt with the few she counts as equals. A world ruled by Vecna would bore her and leave no room for her ambitions. She wants to test her own power against a worthy opponent. When the group needs a morally gray but effective solution, she suggests it.
 
