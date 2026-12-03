@@ -17,4 +17,4 @@ You can **spend** the secret and release its power into the cosmos. Once per cha
 
 A spent secret can't be used again.
 
-You can also **keep** the secret. You give up the immediate benefit, but you feel that the more secrets you hold, the greater your advantage will be when you finally face the source of your strange connection. Your party decides together, so talk it over before you choose.
+You can also **keep** the secret. You give up the immediate benefit, but you feel that the more secrets you hold, the greater your advantage will be when you finally face the source of your strange connection. Your party decides together.
