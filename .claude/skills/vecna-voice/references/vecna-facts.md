@@ -112,7 +112,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Barovia is no longer a Domain of Dread.** It has been reintegrated into the Forgotten Realms; Van Richten's Academy stands in it. Say "was the domain of Strahd", never "is".
 - **Vecna's Link is gained partway through Chapter 1, before the party reaches Evernight, which is also in Chapter 1.** Not at the end of the chapter, and not in Evernight.
 - **Mordent's one Darklord is Lord Wilfred Godefroy.** Strahd's halves and Azalin are prisoners in his domain, not Darklords. A Darklord is the being a domain's demiplane is tailored to.
-- **The Apparatus.** Strahd and the lich Azalin built it together to escape Mordent, and it split them both. Strahd became the good Alchemist and the evil Creature. Azalin, as his lore says, became Firan and Darcalus Rex. Azalin got out of Mordent and Strahd did not. The NPC profile line that has Azalin "leashed" by the Creature in Chapter 5 no longer fits this and awaits the user's Chapter 5 decision.
+- **The Apparatus.** Strahd and the lich Azalin built it together to escape Mordent, and it split them both. Strahd became the good Alchemist and the evil Creature. Azalin, as his lore says, became Firan and Darcalus Rex. Both halves of Azalin got out of Mordent, and Strahd did not, so Azalin is not in Mordent in Chapter 5. The NPC profile for Azalin ("temporarily leashed by the Creature Strahd", who "will betray" the party) no longer fits and needs rewriting.
 
 ## Ritual components and devices
 
