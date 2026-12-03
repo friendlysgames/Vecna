@@ -1,30 +1,34 @@
 ---
-name: ember-voice
+name: vecna-voice
 description: >
-  The Ember writing voice for ALL prose in the Waterdeep campaign: readaloud, NPC dialogue, qna
-  answers, GM notes, social/exploration/hazard blocks, quest overviews, Overview and Summary text,
-  lore, myths, organizations, Notable Figures, gazetteer entries, and the Players' and GM Guides.
-  Measured on the Ember export, with verbatim examples, a catalogue of the AI tells that make our
-  drafts sound machine-written, and a checker script. Load it before writing or revising any
-  campaign prose, and before running any polish pass. Where another skill's style advice
-  conflicts with this one (punchy boxed text, tricolons, short landing sentences), this skill wins.
+  The writing voice for ALL prose in the Vecna: Eve of Ruin remix: readaloud, NPC dialogue, qna
+  answers, DM notes, social/exploration/hazard blocks, chapter overviews, Overview and Summary
+  text, lore, the multiverse primer, factions, NPC pages, and the Players' and DM Guides. Built on
+  the plain Ember narrator (measured on the Ember export) with a Vecna tone layer (cosmic and
+  gothic horror, restraint, secrets as currency), verbatim examples, a catalogue of the AI tells
+  that make drafts sound machine-written, and a checker script. Also holds references/vecna-facts.md,
+  the campaign fact sheet. Load it before writing or revising any campaign prose, and before
+  running any polish pass. Where another skill's style advice conflicts with this one (punchy boxed
+  text, tricolons, short landing sentences), this skill wins.
 ---
 
-# Ember Voice
+# Vecna Voice
 
 The user reads our boxed text and says it is "obviously written by AI, so obvious it hurts." This skill exists to fix that. Structure lives in `adventure-reloaded` and `foundry-journal`. This skill is about **how the sentences sound**.
 
-Ember's voice in one line: **a friendly, well-read narrator who says plainly what is there, in full sentences that read easily, and lets the characters in the story be the colourful ones.**
+The narrator's voice in one line: **a well-read narrator who says plainly what is there, in full sentences that read easily, and lets the characters in the story be the colourful ones.** The plain narrator is the Ember narrator, kept as the structural and voice reference. Vecna's gothic and cosmic horror comes from what is shown and what the party can learn, never from ornate narration (section 2b).
 
-> **Clarity first (user, Session 39).** BD drafts written to this skill's old "flowing" and "generous" rules came out "very flowy and elaborate to the point of being complicated and hard to understand." The user ruled that the voice now splits by text type (section 2a). Readaloud keeps a natural, trimmed flow. GM text is plain and procedural. Speech follows the character but makes its point once. Where any rule below seems to call for more words, clarity wins.
+> **Clarity first (user ruling, confirmed for Vecna).** Drafts written to an earlier "flowing" and "generous" version of this skill came out "very flowy and elaborate to the point of being complicated and hard to understand." The ruling was that the voice splits by text type (section 2a). Readaloud keeps a natural, trimmed flow. DM text is plain and procedural. Speech follows the character but makes its point once. Where any rule below seems to call for more words, clarity wins.
 
-AI prose tries to be striking in every sentence. Ember almost never tries to be striking. It describes, it explains, it lets NPCs chatter, and the drama comes from what happens, not from the sentence rhythm.
+AI prose tries to be striking in every sentence. The Ember narrator almost never does. It describes, it explains, it lets NPCs chatter, and the drama comes from what happens, not from the sentence rhythm.
 
 ---
 
-## 1. The Numbers
+## 1. The Numbers (provisional baseline)
 
-Measured across Ember's quests, standalone events and area walkthroughs (about 470,000 words):
+> **Provisional.** These figures were measured on Ember (about 470,000 words of a Level 3 fantasy adventure), not on Vecna text. They are the working baseline until one finished Vecna chapter exists, then they should be re-measured (open item O2). The checker script carries the same numbers.
+
+Measured across Ember's quests, standalone events and area walkthroughs:
 
 | Text | Avg sentence | Sentences ≤7 words | Sentences ≥30 words | Em-dashes per 1k words |
 |---|---|---|---|---|
@@ -35,21 +39,21 @@ Measured across Ember's quests, standalone events and area walkthroughs (about 4
 | Exploration / hazard | 21 | — | — | 1.3–1.8 |
 
 - Readaloud block length: **median 70 words**, middle half 48–105, one in ten over 156, set pieces up to ~680.
-- Contractions are normal everywhere: narration 7 per 1k words, GM text 14, speech 36.
+- Contractions are normal everywhere: narration 7 per 1k words, DM text 14, speech 36.
 - Bold stress inside speech is rare: 36 of 2,387 speeches.
 
-Our AI-flavoured drafts measured 13–14 words per sentence in narration, 7–10 in speech, up to 10 em-dashes per 1k words, and a quarter of all narration sentences at 7 words or fewer.
+Earlier AI-flavoured drafts (on the Waterdeep project) measured 13–14 words per sentence in narration, 7–10 in speech, up to 10 em-dashes per 1k words, and a quarter of all narration sentences at 7 words or fewer.
 
 **Check every draft with the script:**
 
 ```
-python3 .claude/skills/ember-voice/scripts/voicecheck.py path/to/file.md
+python3 .claude/skills/vecna-voice/scripts/voicecheck.py path/to/file.md
 ```
 
 It prints each text type against the baseline and lists every tell by line. A draft is not done while it prints a `TELL` line, while em-dashes run over 4 per 1k words, or while it misses these ranges:
 - **Narration:** an average of 17–21 words, with no more than 20% of sentences at 30 words or more.
 - **Speech:** an average of 11–15 words.
-- **GM text:** an average of 15–20 words, with no more than 15% at 30 words or more.
+- **DM text:** an average of 15–20 words, with no more than 15% at 30 words or more.
 
 These are ranges, not floors. Going long is as much a failure as going choppy.
 
@@ -61,54 +65,67 @@ These are ranges, not floors. Going long is as much a failure as going choppy.
 2. **Write whole sentences that read easily.** In readaloud, join clauses with *and, as, while, before*. Never chain more than two clauses or stack participles and relative clauses into one sentence. Mix lengths: no fragment stacks, and no run of long sentences either.
 3. **Let paragraphs zoom.** Wide shot first (the place, the crowd, the activity), then the person or thing that matters, then the speech or the detail that invites the party to act.
 4. **Don't end on a punchline.** The last sentence of a paragraph is ordinary. It tells the next thing that happens or what someone does, and never delivers a verdict, a twist or an epigram.
-5. **The characters are colourful; the narrator is not.** Wit, bluster, menace and charm belong to NPCs in their own speech. The narrator stays friendly and plain. Wry humour is fine in setting prose and GM asides, and it is gentle.
+5. **The characters are colourful; the narrator is not.** Wit, bluster, menace and charm belong to NPCs in their own speech. The narrator stays friendly and plain. Wry humour is fine in setting prose and DM asides, and it is gentle.
 6. **NPCs talk like people.** Full sentences, contractions, hesitations ("Honestly,", "Well,", "I do hope…"), small talk, explanations, questions back. Nobody speaks in aphorisms or sound bites.
 7. **Tag speech with an action before it.** "Agraband gestures toward the strange slab of rock and says:", "She gestures to the sky above." Tags are physical and observable. Never adverb summaries ("thoughtfully"), and never an explanation of how to read the line.
-8. **State GM facts flatly, completely and plainly.** Give one fact or one instruction per sentence. Name the secret, the person, the plan and the threshold. Put checks, clocks and branches in bullets (trigger, roll, success, failure). "The onlooker mentioned above is Serethus, leader of the Mutagists…" No teasing, no "it could be interesting if".
+8. **State DM facts flatly, completely and plainly.** Give one fact or one instruction per sentence. Name the secret, the person, the plan and the threshold. Put checks, clocks and branches in bullets (trigger, roll, success, failure). "The onlooker mentioned above is Serethus, leader of the Mutagists…" No teasing, no "it could be interesting if".
 9. **Hedge only real uncertainty.** "Seems", "appears to", "as if" and "it is said" mark what the characters cannot know, such as another person's thoughts or disputed history. They are never there for atmosphere.
-10. **Say it once.** Ember explains what the GM needs, then stops. Don't restate context, explain why the design works (that belongs in the design notes), or let a character make the same point twice. A readaloud runs as long as the moment needs and no longer. Clipped fragments are an AI habit. So is elaborate over-explanation.
+10. **Say it once.** Explain what the DM needs, then stop. Don't restate context, explain why the design works (that belongs in the design notes), or let a character make the same point twice. A readaloud runs as long as the moment needs and no longer. Clipped fragments are an AI habit. So is elaborate over-explanation.
 
 ---
 
-## 2a. By Text Type (user ruling, Session 39)
+## 2a. By Text Type (user ruling, confirmed)
 
 | Text | Target | How |
 |---|---|---|
 | **Readaloud** | 17–21 words, a natural flow | Concrete detail in order: place, people, motion. No stacked adjectives, simile chains or "as if" flourishes. End in motion. |
-| **GM text** (gamemaster, exploration, hazard, Summary, outcomes, design notes) | 15–20 words, plain and procedural | One instruction or fact per sentence. Lead with the action. Use bullets for procedures and for any sentence with two "if"s. No throat-clearing. |
-| **Speech** | 11–15 words | Keep the character's profile: showy characters (Zardoz, Krebbyg) stay showy in their own lines. Make each point once. Cut a speech past four sentences to what the players need. |
-| **Social block descriptions** | Same as GM text | Describe the person in two to four sentences. The voice lives in the quoted lines. |
+| **DM text** (gamemaster, exploration, hazard, Summary, outcomes, design notes) | 15–20 words, plain and procedural | One instruction or fact per sentence. Lead with the action. Use bullets for procedures and for any sentence with two "if"s. No throat-clearing. |
+| **Speech** | 11–15 words | Keep the character's profile: a showy character stays showy in their own lines. Make each point once. Cut a speech past four sentences to what the players need. |
+| **Social block descriptions** | Same as DM text | Describe the person in two to four sentences. The voice lives in the quoted lines. |
 
-**Theatrics belong to characters, not to the text.** A theatrical NPC never makes the narration or the GM text around them elaborate.
+**Theatrics belong to characters, not to the text.** A theatrical NPC never makes the narration or the DM text around them elaborate.
+
+---
+
+## 2b. Vecna Tone
+
+The campaign is high fantasy heroics with cosmic and gothic horror: urgency, encroaching dread, and content that is grim and sometimes deeply unsettling (Introduction, Setting Expectations). Themes are sacrifice, temptation, and evil as a subtle, corrupting influence born of ambition, pride and despair. This layer sits on top of the plain narrator. It does not replace it.
+
+1. **Dread comes from content, not adjectives.** Show what is wrong: a ward that has been unpicked from the inside, a prisoner who knows your name. Do not tell the table the room feels ominous.
+2. **Restraint scales the horror.** The more disturbing the thing, the plainer the sentence. A flat description of what the party sees lands harder than an elaborate one.
+3. **Secrets are currency.** When the party can learn a secret, say so in the DM text in the exact words of the mechanic ("You have learned a powerful secret.") and name the secret flatly. See `references/vecna-facts.md`.
+4. **Vecna and his generals are controlled, not theatrical.** Vecna is calm, cold and scholarly, lectures like a teacher to children, does not shout and barely moves. His menace is in what he knows about you, offered as an offhand remark. Generals follow their own profile. The narrator never raises its voice to match.
+5. **The Link is a sensation.** Narrate Vecna's Link as a shared feeling, a recurring dream or a physical pull that grows near the target. No new rules.
+6. **Do not spoil the betrayer.** Before Chapter 9 nothing in player-facing text, and no tell in the narration, marks "Mordenkainen" as Kas. DM text may name him as the DM-only truth.
 
 ---
 
 ## 3. The AI Tells
 
-These patterns make a draft read as machine-written. Each has an Ember-style fix. `voicecheck.py` catches the starred ones.
+These patterns make a draft read as machine-written. Each has a plain-narrator fix. `voicecheck.py` catches the starred ones.
 
-| Tell | AI example (from our own drafts) | Ember fix |
+| Tell | AI example (from earlier drafts) | Plain fix |
 |---|---|---|
 | ★ Mic-drop closing line | "He presses it into the nearest open palm. That is the whole ceremony." | "He presses it into the nearest open hand and closes your fingers around it." |
 | ★ "Not X, (but/more) Y" | "he raises his hands — not in surrender exactly, more in recognition of arithmetic" | "He looks down at the drop, then back at you, and after a moment he raises his hands." |
-| ★ "Quietly" as a non-committal crutch | "he quietly extracted their agents" / "patrols have been quietly reduced" / "the argument he has quietly been making for years" | Say what actually happened: "he pulled their agents out of Waterdeep before anyone noticed". **Literal quiet is fine and encouraged:** moving quietly, speaking quietly, a door closing quietly, "A few old wheel barrows rot quietly". The tell is only the vague hedge on actions that make no sound. The checker skips a "quietly" next to a sound or movement word. |
+| ★ "Quietly" as a non-committal crutch | "he quietly extracted their agents" / "patrols have been quietly reduced" / "the argument he has quietly been making for years" | Say what actually happened: "he pulled their agents out of the city before anyone noticed". **Literal quiet is fine and encouraged:** moving quietly, speaking quietly, a door closing quietly, "A few old wheel barrows rot quietly". The tell is only the vague hedge on actions that make no sound. The checker skips a "quietly" next to a sound or movement word. |
 | ★ "Here's the kicker" / "here's the thing" / "what most people miss" | "And here's what most people miss:" | State the fact. Nobody at the table talks like this. |
-| ★ Profound-but-empty abstractions | "the weight of what he has done", "a testament to", "palpable tension", "unspoken understanding", "quiet confidence" | Name the concrete thing: what he did, what the tension looks like, what they both know. Ember's adjectives are physical and checkable ("sun-bleached", "six-wheeled", "frosted"). |
-| ★ Synonym triplets | "careful, patient, and deliberate" / "calm, cold, calculating" | One precise word, or two things that differ. Ember lists in threes all the time, but its three items are different things ("music, singing, and the laughter of children"). A list is fine; three near-synonyms stacked for rhythm is the tell. |
-| ★ Triplets and chants | "Three alleys, three nights, three victims — and the same choice each time." | "All three alleys are off the same stretch of Ship Street, within a few blocks of the Muleskull Tavern, and each victim was alone and out well after midnight." |
+| ★ Profound-but-empty abstractions | "the weight of what he has done", "a testament to", "palpable tension", "unspoken understanding", "quiet confidence" | Name the concrete thing: what he did, what the tension looks like, what they both know. The Ember narrator's adjectives are physical and checkable ("sun-bleached", "six-wheeled", "frosted"). |
+| ★ Synonym triplets | "careful, patient, and deliberate" / "calm, cold, calculating" | One precise word, or two things that differ. Ember lists in threes all the time (verbatim reference text), but its three items are different things ("music, singing, and the laughter of children"). A list is fine; three near-synonyms stacked for rhythm is the tell. |
+| ★ Triplets and chants | "Three roads, three nights, three victims — and the same choice each time." | "All three bodies were found on the same stretch of road, within a few miles of the old tower, and each victim was alone and out well after dark." |
 | ★ Noir subtext | "something warm in it, and something more careful underneath" | "He looks at you across the table with easy warmth." |
 | ★ Telling the reader how to read a beat | "He says this in a tone that politely declines to be pressed further." / "He is embarrassed that this is all he has." | Show the act: "He turns the charm bracelet over once and leaves it at that." |
 | ★ Aphorisms in speech | "There's always a next one." / "A person who hasn't eaten makes poor decisions and worse company." | "There will be another one. You understand that, yes?" |
 | Fragment stacks | "Consistent. Disciplined. Same corridor, same hour." | "Careful and patient, and working the same stretch of water at the same hour every time." |
 | "Already" for inevitability | "already pouring", "already waiting", "already in his hand" | Describe the action as it happens. |
 | "As if" portent | "as if the decision had been made before he arrived" | Cut it. Keep "as if" for a real guess at someone's intent: "As if noticing your gaze, the figure turns their shoulder and disappears." |
-| Em-dash pivots | "A figure drops from above Ship Street — a drow" | "A figure drops from above Ship Street, a drow, landing without a sound." |
+| Em-dash pivots | "A figure drops from the rafters — a tiefling" | "A figure drops from the rafters, a tiefling, landing without a sound." |
 | Colon reveals | "The note holds one word: *settled*." | "A card on the counter says *settled*." |
-| Knowing narrator | "the fraction of a degree that passes for his full attention" | "Mirt tilts his head toward whoever spoke." |
+| Knowing narrator | "the fraction of a degree that passes for his full attention" | "The old soldier tilts his head toward whoever spoke." |
 | Ominous one-line paragraphs | "He could be anywhere." / "No one mentions by whom." | Fold into the paragraph as ordinary information. |
 | Every sentence the same short length | a paragraph of 8-word sentences | Two or three long sentences and one short. |
 
-Ember itself uses "Suddenly", "Just then", "seems", "appears to" and the occasional "as if". These are not tells when they carry real uncertainty or a real surprise.
+The Ember narrator itself uses "Suddenly", "Just then", "seems", "appears to" and the occasional "as if". These are not tells when they carry real uncertainty or a real surprise.
 
 ---
 
@@ -163,7 +180,7 @@ End in motion: someone packs up, turns back to their work, or waves the party on
 > Lyla sighs heavily as she begins to pack up her gear for the road.
 
 ### Conditional readalouds
-Introduce each one in GM prose with "If X, read or paraphrase the following:" or "read the following aloud:" (Ember uses both constantly). Write each branch in full, and don't merge branches into one hedged box.
+Introduce each one in DM prose with "If X, read or paraphrase the following:" or "read the following aloud:" (Ember uses both constantly). Write each branch in full, and don't merge branches into one hedged box.
 
 ### Length
 Match the moment. A door is two sentences; an arrival is a paragraph or two; a campfire legend or a festival can run many paragraphs. Most readalouds fall between 50 and 100 words.
@@ -185,7 +202,7 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 - **Keep facts in character.** An NPC who deflects does it in their own words ("You'll be paid. We can sort out the details when the work is done."), never with a clever line.
 
 ### qna answers
-The question is a terse fragment ("Your trade?", "About the Harpers?"). The answer is an optional physical beat, then the NPC's words, usually 2–5 sentences. Tags describe something visible:
+The question is a terse fragment ("Your trade?", "About the Link?"). The answer is an optional physical beat, then the NPC's words, usually 2–5 sentences. Tags describe something visible:
 
 > A look of bittersweet remembrance crosses the old raconteur's face for a brief moment as he continues.
 
@@ -193,11 +210,11 @@ The question is a terse fragment ("Your trade?", "About the Harpers?"). The answ
 
 ---
 
-## 6. GM-Facing Adventure Prose
+## 6. DM-Facing Adventure Prose
 
-The GM text is a colleague briefing another colleague: present tense, declarative, complete, contractions allowed. Sentences run about 21 words.
+The DM text is a colleague briefing another colleague: present tense, declarative, complete, contractions allowed. Sentences run about 21 words.
 
-**Gamemaster's Summary** opens by classifying the event in one sentence:
+**DM's Summary** opens by classifying the event in one sentence:
 
 > This Combat Event occurs when the town of Helkas is suddenly attacked by afflicted drakes and a band of raiders during the Dusktide Festival.
 
@@ -254,7 +271,7 @@ The sentences are longer here, 25–35 words, and the tone is serious non-fictio
 - Each paragraph has 3–6 sentences and develops one consequence.
 - Named people act; adjectives come through their actions.
 - Present tense for standing truths, past tense for events.
-- Player text hedges disputed facts ("Scholars remain bitterly divided…"). The GM note states the truth, or admits that no one knows it.
+- Player text hedges disputed facts ("Scholars remain bitterly divided…"). The DM note states the truth, or admits that no one knows it.
 
 **Myths** are told as plain summaries, not in archaic performance:
 
@@ -288,37 +305,39 @@ To correct a legend, state the claim, then the truth: "It's said that…. This i
 
 > Ember is not part of some vast multiverse; it is the only plane or dimension in existence.
 
-**GM Guide** is direct rules prose ("Each event has a number of properties and characteristics that determine its behavior."), says "we recommend", admits candidly where a system is rough, and pivots with "Unfortunately," "In fact," or "Still,". It explains villains as plans, not odes:
+**DM Guide** is direct rules prose ("Each event has a number of properties and characteristics that determine its behavior."), says "we recommend", admits candidly where a system is rough, and pivots with "Unfortunately," "In fact," or "Still,". It explains villains as plans, not odes:
 
 > Vinarith does not come across as a villain; in fact, he could be roleplayed as an earnest and hardworking man.
 
 ---
 
-## 8. Waterdeep Before and After
+## 8. Vecna Before and After
+
+> **Illustrative only.** These pairs were written to show the rules in action. They invent no canon. Chapter facts come from `references/vecna-facts.md`. Replace them with pairs taken from approved Vecna text once it exists.
 
 **Readaloud**
 
 AI draft:
-> The tailor on Delzorin Street opens before you knock. The fittings take perhaps twenty minutes; the garments are already cut, already waiting. A card on the counter reads: *settled*. No one mentions by whom.
+> The Link stirs behind your eyes, a quiet certainty. Already it is pulling south. You do not need to be told what waits there.
 
-Ember voice:
-> The tailor on Delzorin Street has the door open before you reach it, and a pair of assistants are waiting with pins and chalk. The fittings take about twenty minutes, and the garments fit well enough that they must have been cut from a description of you. When you ask about the bill, the tailor slides a card across the counter with *settled* written on it and doesn't say who paid.
+Vecna voice:
+> The Link tugs at the back of your skull, the way a hand pulls at a sleeve, and the feeling gets stronger when you turn to face south. It eases when you turn away. Whatever it wants you to find is in that direction.
 
 **NPC speech**
 
 AI draft:
-> "Consistent. Disciplined. Same corridor, same hour, isolated targets — that's preparation, not opportunity."
+> "Seven generals. Seven pieces. One ritual — and every piece you remove is a thread he must replace."
 
-Ember voice:
-> "Whoever this is, they're careful. They've worked the same stretch of Ship Street at the same hour every night, and they've waited each time for someone walking home alone. That takes planning, and it takes patience. It's why I'd rather not leave it to the Watch."
+Vecna voice:
+> "Each of the generals is holding part of the ritual together. If you take them out one at a time, Vecna has to find something to replace each one, and that costs him time. That's what we're trying to buy."
 
-**GM prose**
+**DM prose**
 
 AI draft:
-> He is precise about the facts and warm about the party — not sycophantically, but with the ease of someone who has sized people up for a living.
+> Alustriel is warm — not naively, but with the weariness of someone who has buried too many friends.
 
-Ember voice:
-> Davil is precise about the facts and warm toward the party, with the easy manner of someone who sizes people up for a living and likes what he sees.
+Vecna voice:
+> Alustriel is warm toward the party and frank about the risks, with the weariness of someone who has outlived a lot of allies.
 
 ---
 
@@ -331,12 +350,12 @@ Ember voice:
 
   Those skills still catch real AI patterns. Their rhythm advice pulls toward the voice the user rejected.
 - `dnd-adventure-text` keeps authority over check, damage and condition notation.
-- `ember-adventure-style` and `ember-setting-style` keep authority over zone rules, formulas and entry shapes.
+- `vecna-adventure-style` and `vecna-setting-style` keep authority over zone rules, formulas and entry shapes.
 - Quoted dialogue is character voice. Ellipses, interruptions and contractions stay.
 
 ## 10. Process
 
-1. Before drafting, read two or three Ember passages of the same type (Section 4–7 excerpts, or the export at `01 - Ember.zip`).
+1. Before drafting, read two or three passages of the same type (the Section 4–7 excerpts are verbatim from the Ember export, which is also at `01 - Ember.zip`; extract it to the scratchpad first).
 2. Draft generously, following the ten rules.
 3. Run `voicecheck.py`. Fix every `TELL`. Bring sentence averages and em-dash rates within range. **Don't game the numbers:** stringing clauses together with "and… and… and" to raise the average produces run-ons Ember never writes. A long Ember sentence carries one scene or thought with its details; if a joined sentence changes subject halfway, split it.
 4. Read each paragraph's last sentence. If it sounds like the end of a chapter, rewrite it as the middle of one.

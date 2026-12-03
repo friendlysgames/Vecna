@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Convert Waterdeep campaign Markdown (Ember-style quest journals, location
-journals, guides, setting pages) into Foundry JournalEntryPage HTML.
+"""Convert campaign Markdown (Ember-style chapter journals, location
+journals, guides, NPC pages) into Foundry JournalEntryPage HTML.
 
 Usage:
     python3 md2html.py <file-or-folder> <out.json>

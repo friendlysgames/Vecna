@@ -1,61 +1,56 @@
 ---
 name: adventure-reloaded
 description: >
-  Governs the structure, voice, and design philosophy for writing the Waterdeep Campaign Remix.
-  Defines the Ember-style modular document format: Quest Journals (one per quest) and Location
-  Journals (one per location cluster), each containing discrete pages (overview, event files,
-  keyed rooms, design notes). Documents Ember's six block types (readaloud, gamemaster, social,
-  qna, exploration, hazard) and their shorthand markdown syntax, the Milestone Points progression
-  system, and the cross-document callout syntax. Load before drafting any quest journal, event
-  file, location journal, keyed room, NPC profile, or design notes page.
+  Governs the structure, voice, and design philosophy for writing the Vecna: Eve of Ruin remix
+  (the General Hunt). Defines the Ember-style modular document format: chapter journals (one per
+  chapter, levels 10 to 20) and location journals (one per location cluster), each containing
+  discrete pages (overview, event files, keyed rooms, design notes). Documents Ember's six block
+  types (readaloud, gamemaster, social, qna, exploration, hazard) and their shorthand markdown
+  syntax, the chapter-to-level structure, where Vecna's Link and the Power of Secrets appear on a
+  page, and the cross-document callout syntax. Load before drafting any chapter overview, event
+  file, location journal, keyed room, NPC page, or design notes page.
 ---
 
-# Adventure Reloaded — Campaign Writing Guide
+# Adventure Reloaded: Campaign Writing Guide
 
-This skill governs how the Waterdeep Campaign Remix is structured and written.
+This skill governs how the *Vecna: Eve of Ruin* remix is structured and written. The Ember export (`01 - Ember.zip`) is the structural reference. Campaign facts (chapter table, Secrets rules, NPC roster, open gaps) live in `.claude/skills/vecna-voice/references/vecna-facts.md`; never restate them from memory.
+
+> **Confirmed conventions.** Three rules below came from the Waterdeep project and are confirmed for this campaign: the **zero-prep rule** (outcomes, positions and rewards are decided in the text, never left to a DM-side die roll), the **dense boxed-text rule** (a `[!readaloud]` for every beat the players experience), and the **superset rule** (everything in a Players' Guide page appears in its DM counterpart; secrets exist only in the DM version). The term is **DM**, never GM. The block type is still named `gamemaster` and its summary title is "DM's Summary", because the converter keys on the type name and the title is authored text.
 
 ---
 
 ## Document Architecture
 
-The campaign is organized around **narratives**, not locations.
+The campaign is organized around **chapters**, one per level, 10 to 20.
 
 ```
-Campaign
-├── Chapter 1 — Beginning the Campaign  (session zero, character creation)
-├── Setting Compendium                  (reference material: lore, NPCs, factions, organizations)
-├── Chapter 3 — Running the Campaign    (adventure summary, structural rules, pacing)
-├── Act I
-│   ├── Finding Floon                   (each quest = one Quest Journal folder)
-│   │   ├── overview.md                 (Quest Overview page)
-│   │   ├── flowchart.md                (event sequence page)
-│   │   ├── ev-01-yawning-portal.md     (Event pages, flat — no subfolder)
-│   │   ├── ev-02-dock-ward.md
-│   │   ├── ev-03-zhentarim-warehouse.md
-│   │   ├── ev-04-xanathar-sewer.md
-│   │   └── design-notes.md             (Design Notes page)
-│   └── [Quest Name]
-│       └── ...
-└── Act II
-    └── ...
-
-Locations (separate from quest journals):
-├── zhentarim-warehouse/                (each location = a Location Journal folder)
-│   ├── area-overview.md
-│   ├── z01-main-room.md
-│   └── ... z12
-└── xanathars-lair/
-    ├── area-overview.md
-    └── x01 ... x35
+campaign/
+  1._Introduction.md             Chapters 0.1 to 0.3: Session 0, multiverse primer, Running the Adventure, Secrets
+  chapters/
+    01-return-from-neverdeath-graveyard/     (each chapter = one chapter journal folder)
+      overview.md                (Chapter Overview page)
+      flowchart.md               (event sequence page)
+      ev-01-slug.md              (event pages, flat, no subfolder)
+      ev-02-slug.md
+      design-notes.md            (Design Notes page)
+    02-the-wizards-three/
+    ...
+    11-eve-of-ruin/
+  locations/                     (separate from chapter journals)
+    slug/                        (each location = a location journal folder)
+      area-overview.md
+      a01-room-name.md ...
+  npcs/                          (one NPC page per named character)
+  guides/                        (players-guide, dm-guide, secrets tracker)
 ```
 
-**Folder = one Foundry Journal Entry.** File = one Page within that journal. Quest journals and location journals are separate entries — a location folder never lives inside a quest folder.
+All folder and slug names are **illustrative until the content exists**. Folders are created only when content is written. Chapter slugs come from the chapter table in the facts sheet; where the outline and intro titles differ (chapters 4, 6, 11), use the outline title for the slug and **do not resolve the conflict** (open gap).
 
-**Acts** bundle quests with similar stakes or settings.
+**Folder = one Foundry Journal Entry.** File = one Page within that journal. Chapter journals and location journals are separate entries: a location folder never lives inside a chapter folder.
 
-**Quests** are complete narrative units with a dramatic question and a clear goal.
+**Chapters** are complete narrative units built around one general or threat, ending when the party has removed it and Vecna's Link points onward. Chapter 1 is the opening in Neverwinter, chapter 9 is Kas's betrayal, and chapter 11 is the finale.
 
-**Events** are discrete moments within a quest — a confrontation, a discovery, a choice, a combat phase.
+**Events** are discrete moments within a chapter: a confrontation, a discovery, a choice, a combat phase.
 
 ---
 
@@ -63,24 +58,25 @@ Locations (separate from quest journals):
 
 Each markdown folder maps to one Foundry Journal Entry (one item in the sidebar). Each `.md` file within that folder becomes one Page within that journal.
 
-- **Quest Journal** (`campaign/quests/act-i/finding-floon/`) — contains the overview, flowchart, all event pages, and design notes for one quest. Files are flat siblings — no events/ subfolder.
-- **Location Journal** (`campaign/locations/zhentarim-warehouse/`) — contains the area overview and all keyed room pages for one location cluster. Separate from the quest that primarily uses it.
+- **Chapter journal** (`campaign/chapters/NN-slug/`): contains the overview, flowchart, all event pages, and design notes for one chapter. Files are flat siblings, with no events/ subfolder.
+- **Location journal** (`campaign/locations/slug/`): contains the area overview and all keyed room pages for one location cluster. Separate from the chapter that primarily uses it.
 
 Content in these pages is structured using Ember's six **block types**. Each block is a blockquote in markdown, rendered by the converter (`md2html.py`) as a coloured `<section class="block …">` element. See the **Block Types** and **Shorthand Syntax** sections below.
 
-Permission gating in Foundry is at the **page level**. `[!gamemaster]` blocks are the visual marker for GM-only content within a page; page-level permissions in Foundry control what players actually see.
+Permission gating in Foundry is at the **page level**. `[!gamemaster]` blocks are the visual marker for DM-only content within a page; page-level permissions in Foundry control what players actually see.
+
+**Viewer scope.** The campaign viewer shows only finished `.md` files under `campaign/`. Planning documents stay `.txt` or outside `campaign/`.
 
 ---
-
 ## Block Types
 
 Six block types cover all content in this campaign. No others are used — not `[!narrative]`, `[!npc-narrative]`, `[!dialogue]`, `[!profile]`, `[!design]`, `[!lore]`, `[!info]`, `[!warning]`, `[!combat]`, or `> **[GM]**` zones.
 
 | Block | Colour | What it holds |
 |---|---|---|
-| `readaloud` | parchment | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech sits as nested `> >` blockquotes inside the block. A conditional readaloud is introduced in GM prose: "If X, read or paraphrase the following:". Length fits the moment — two sentences for a door, many paragraphs for a campfire legend. Never GM notes, summary, or backstory. |
-| `gamemaster` | dark | Every GM-only note. At the top of each event: the **Gamemaster's Summary** ("This [Social/Exploration/Combat] Event occurs when… In this Event, the party can/must:" + bullets), with extra H4 subsections as needed (e.g. `#### Combat Phases`, `#### Matters of Punctuality`). Inline in scenes: Active Ally, Applying Pressure, hidden identity, Music, and so on. At the end: **Event Outcomes** (if any), **Next Steps**, **Milestone** (as an H4 inside **Next Steps**). |
-| `social` | blue | An NPC encounter. The title is an epithet: "The Charming Caravanner", "Conversation with Emelyn". Optional first body line: `Name (Alignment, Ancestry, pronouns) :: one-line summary` — renders as Ember's NPC header. Then: personality and behaviour; "Conversation topics X is willing to discuss include:" + a bulleted list; Insight and other checks and what they reveal. GM-facing. |
+| `readaloud` | parchment | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech sits as nested `> >` blockquotes inside the block. A conditional readaloud is introduced in DM prose: "If X, read or paraphrase the following:". Length fits the moment — two sentences for a door, many paragraphs for a campfire legend. Never DM notes, summary, or backstory. |
+| `gamemaster` | dark | Every DM-only note. At the top of each event: the **DM's Summary** ("This [Social/Exploration/Combat] Event occurs when… In this Event, the party can/must:" + bullets), with extra H4 subsections as needed (e.g. `#### Combat Phases`, `#### Matters of Punctuality`). Inline in scenes: Active Ally, Applying Pressure, hidden identity, Music, and so on. At the end: **Event Outcomes** (if any) and **Next Steps**. A chapter's closing event adds a `#### Level Up` H4 inside **Next Steps**. |
+| `social` | blue | An NPC encounter. The title is an epithet: "The Charming Caravanner", "Conversation with Emelyn". Optional first body line: `Name (Alignment, Ancestry, pronouns) :: one-line summary` — renders as Ember's NPC header. Then: personality and behaviour; "Conversation topics X is willing to discuss include:" + a bulleted list; Insight and other checks and what they reveal. DM-facing. |
 | `qna` | purple | One topic the players raise. The question is terse: "Your trade?", "About Helkas?". The answer is read to the players: an optional narration beat, then the NPC's quoted words in a nested `> >` blockquote. A run of `[!qna]` blocks follows a `[!social]` block. |
 | `exploration` | green | Titled. Checks and what they reveal: "Any character who makes a successful DC N Skill check knows…". Complex-check list items use `- **Auto:**`, `- **Critical:**`, `- **Advantage:**`, `- **Disadvantage:**` markers. Found items; perceived text as a nested `> >` blockquote. |
 | `hazard` | red | Combat and danger: creature organisation, per-creature Tactics ("At the start of combat… Over the course of combat… prioritize… The battle ends when…"), ally tactics, Dramatic Moments, traps, ambush rules, area effects. |
@@ -107,66 +103,76 @@ Other rules:
 - Blocks sit at top level, never nested inside another block.
 - Leave a blank line between blocks and between a block and surrounding prose.
 - There are no other block types. The old types still render as a fallback in the converter, but new and converted text never uses them.
-- Design rationale goes on the quest's `design-notes.md` page, not in an event.
+- Design rationale goes on the chapter's `design-notes.md` page, not in an event.
 
 ---
 
 ## File Type Specifications
 
-### 1. Quest Overview (`overview.md`)
+### 1. Chapter Overview (`overview.md`)
 
-The landing page for the quest journal. Opens with a `[!gamemaster]` block, followed by GM-facing backstory prose and sections, then a player-safe `## Overview` at the bottom.
+The landing page for the chapter journal. Opens with a `[!gamemaster]` block, followed by DM-facing backstory prose and sections, then a player-safe `## Overview` at the bottom.
 
 ```markdown
-# [Quest Name]: [Descriptive Title]
+# Chapter [N]: [Title]
 
 > [!gamemaster]
 >
 > #### Requirements
-> [Entry conditions; what quests or outcomes must precede this one]
+> [Entry conditions: which chapter precedes this one and how Vecna's Link points here]
 >
-> #### Difficulty
-> *An adventure for X–Y level characters.*
+> #### Level
+> *Chapter N is played at Level X. The party reaches Level X+1 at the chapter's close.* (Chapter 11 is the finale; no further level.)
 >
-> #### Milestone Progression
-> [Total Milestone Points this quest awards; which events bear a milestone]
+> #### General or Threat
+> [The general or threat, its role in the Ritual of Remaking, and any ally]
+>
+> #### Vecna's Link
+> [Where the Link pulls the party in this chapter and how it is narrated. The Introduction gives it two functions, guidance and bypassing protections, and no further rules; do not add any.]
+>
+> #### Power of Secrets
+> [The secrets this chapter highlights and where each is learned. Spend and keep rules live in the Introduction; do not restate them.]
 
-[GM backstory paragraphs. Present tense for ongoing situation; past tense for how it came to be.]
+[DM backstory paragraphs. Present tense for ongoing situation; past tense for how it came to be.]
 
 ## Involved Characters
-- **[NPC Name]** ([faction]) — [one-line role in this quest]
+- **[NPC Name]** ([faction]) — [one-line role in this chapter]
 
 ## Dangers & Enemies
-[Adversary roster summary — key factions and named opponents active in this quest]
+[Adversary roster summary: key factions and named opponents active in this chapter]
 
 ## Overview
-[2–4 sentences, player-safe. The quest's premise and shape, not its resolution.]
+[2–4 sentences, player-safe. The chapter's premise and shape, not its resolution.]
 ```
+
+**Level line.** One level per chapter, 10 to 20, milestone advancement. Take levels from the facts sheet table. There are no Milestone Points and no XP.
+
+**Chapter 9 and chapter 11.** Chapter 9 (Kas's betrayal) and chapter 11 (Sigil Penumbra) have little written mechanics. Where a heading would need a rule that does not exist, write "Not yet designed" and stop. Do not invent rules.
 
 ### 2. Event File (`ev-NN-event-name.md`)
 
-One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-yawning-portal.md`.
+One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-arrival-in-sigil.md` (illustrative).
 
 ```markdown
 # [Event Name]
 
-> [!gamemaster]**Gamemaster's Summary**
+> [!gamemaster]**DM's Summary**
 >
 > This [Exploration/Combat/Social] Event occurs when [trigger condition]. In this Event, the party can:
 >
-> - [Bullet: what can happen — 3–6 items]
+> - [Bullet: what can happen, 3–6 items]
 >
 > [Optional H4 subsections: #### Combat Phases, #### Matters of Punctuality, etc.]
 
 ### [Scene Name]
 
-[1–3 sentences of GM framing — present tense, what is happening when the scene begins.]
+[1–3 sentences of DM framing: present tense, what is happening when the scene begins.]
 
 > [!readaloud]
 > [Opening narration. Second person, present tense, only what the characters perceive.
 > NPC speech as nested > > blockquotes. Length fits the moment; end on something unresolved.]
 
-[Follow-up GM prose, if needed. Keep it short — the content lives in the blocks.]
+[Follow-up DM prose, if needed. Keep it short; the content lives in the blocks.]
 
 > [!social]**[Epithet]**
 >
@@ -205,41 +211,43 @@ One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-
 
 ### Concluding the Event
 
-[1–3 sentences of GM prose wrapping up the scene.]
+[1–3 sentences of DM prose wrapping up the scene.]
 
 > [!gamemaster]**Event Outcomes**
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **[Outcome Name]** — mark when [condition]. Read by **[Later Event]** [and Mission N].
+> - **[Outcome Name]** — mark when [condition]. Read by **[Later Event]**.
 
 > [!gamemaster]**Next Steps**
 >
 > [Named callout to the following event. Conditional: "If X occurred, proceed to the
 > **[Event Name]** Event. If Y, proceed to **[Event Name]**."]
 >
-> #### Milestone: [Event Name]
+> #### Level Up
 >
-> Completing this Event awards 1 Milestone Point. [Optional: level note.]
+> *(Closing event of the chapter only.)* The party reaches Level [N]. Vecna's Link now points toward [the next chapter's destination, narrated as a sensation].
 
 ## Overview
 
-[One sentence — the player-facing summary of what this event is about. "At a Glance" text.]
+[One sentence: the player-facing summary of what this event is about. "At a Glance" text.]
 
 ## Summary
 
-[Quest log entry. 1–4 sentences, first-person plural ("We traveled…", "We met…"). What the party remembers.]
+[Journal entry. 1–4 sentences, first-person plural ("We traveled…", "We met…"). What the party remembers.]
 ```
 
+**Secrets in events.** When the party can learn a secret, give the discovery its usual gate ("Any character who …") and add the DM line: tell the player, "You have learned a powerful secret." Name the secret flatly. Record it so the chapter's Power of Secrets heading lists it.
+
 **Scene heading hierarchy:**
-- `###` H3 = major narrative phase or branching condition (`### Drake Assault`, `### If the PCs Arrive at Night`)
-- `####` H4 = named subsection inside a `[!gamemaster]` block (`#### Combat Phases`, `#### Active Ally`, `#### Applying Pressure`, `#### Milestone: …`)
-- `> [!readaloud]` = narration block (every passage the GM reads aloud, including conditional variants introduced in GM prose)
+- `###` H3 = major narrative phase or branching condition (`### Opening Assault`, `### If the PCs Arrive at Night`)
+- `####` H4 = named subsection inside a `[!gamemaster]` block (`#### Combat Phases`, `#### Active Ally`, `#### Applying Pressure`, `#### Level Up`)
+- `> [!readaloud]` = narration block (every passage the DM reads aloud, including conditional variants introduced in DM prose)
 - `> [!social]` + run of `> [!qna]` = NPC encounter and its topics
 - `> [!exploration]` = check-based discovery
 - `> [!hazard]` = combat, trap, or danger
 
-**Event Outcomes** replace the old binary attunement flags. An outcome name like "Davil Arrested" or "BD Contact Severed" is a named result the GM marks during play. Later events check it with: "If the party marked **BD Contact Severed**…". Keep exact names consistent across all files that reference the same outcome.
+**Event Outcomes** are named results the DM marks during play (for example, an ally surviving or a general escaping). Later events check them with: "If the party marked **[Outcome Name]**…". Keep exact names consistent across all files that reference the same outcome. *(Generic mechanic inherited from Ember; use it only where a later event actually reads the outcome.)*
 
 **No `## Read Aloud` section.** The `[!readaloud]` blocks sit in the scene body at the moment they happen. The `## Overview` section's player-facing text is the "At a Glance" summary visible in the Codex. The `## Summary` section is the Journal Summary recorded on completion.
 
@@ -290,7 +298,7 @@ During the **[Event Name]** Event, the following enemies are present:
 
 ### 4. Keyed Room (`[code]-[room-name].md`)
 
-One file per keyed area entry. File naming: lowercase, zero-padded area code, hyphenated room name. Examples: `z01-main-room.md`, `g16-master-bedroom.md`, `x23-nihiloors-lair.md`.
+One file per keyed area entry. File naming: lowercase, zero-padded area code, hyphenated room name. Examples: `a01-entry-hall.md`, `a16-master-bedroom.md` (illustrative).
 
 ```markdown
 # [Area Code] — [Room Name]
@@ -300,7 +308,7 @@ One file per keyed area entry. File naming: lowercase, zero-padded area code, hy
 > Second person, present tense. 2–4 sentences of what the PCs perceive on entry. NPC
 > greeting as a nested > > blockquote if one is present.]
 
-[One GM sentence of context — what is happening, who is here, what changes.]
+[One DM sentence of context — what is happening, who is here, what changes.]
 
 > [!social]**[Epithet]**
 >
@@ -328,23 +336,25 @@ One file per keyed area entry. File naming: lowercase, zero-padded area code, hy
 
 ### 5. Design Notes (`design-notes.md`)
 
-Last page in every Quest Journal. Contains all design rationale for the quest.
+Last page in every chapter journal. Contains all design rationale for the chapter, including what changed from the source adventure and why.
 
 ```markdown
-# Design Notes: [Quest Name]
+# Design Notes: [Chapter Name]
 
 ## [Thematic Category]
 
-***[Element Name].*** [Design note prose — what was wrong, what replaced it,
+***[Element Name].*** [Design note prose: what was wrong, what replaced it,
 what it accomplishes, what future payoffs it plants.]
 ```
 
+**Remix vs source.** Name the source element in plain words and cite where to find it in `sources/SOURCE_GUIDE.md`. Never paste source text (private-use rule). Rod-of-Seven-Parts mechanics do not carry over; say so where a source beat depended on the rod.
+
 ### 6. Flowchart (`flowchart.md`)
 
-Second page in the Quest Journal (after overview). Text diagram of the event sequence and its branches. Placeholder for now; becomes a Mermaid diagram in the HTML Artifact pass.
+Second page in the chapter journal (after overview). Text diagram of the event sequence and its branches. Placeholder for now; becomes a Mermaid diagram in the HTML Artifact pass.
 
 ```markdown
-# [Quest Name] — Event Flowchart
+# [Chapter Name] — Event Flowchart
 
 Start → **Event 01 — [Name]** → branches:
   A: [condition] → **Event 02 — [Name]**
@@ -352,32 +362,31 @@ Start → **Event 01 — [Name]** → branches:
          └── → **Event 04 — [Name]** (shared exit)
 ```
 
-### 7. NPC Page (`campaign/setting/notable-figures/[group]/NN-name.md`)
+### 7. NPC Page (`campaign/npcs/[chapter-or-group]/NN-name.md`)
 
-One file per named NPC in the Notable Figures setting compendium. File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes.
+One file per named NPC. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (34 profiles). File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes.
 
 ```markdown
 # [NPC Name]
 
-> [!gamemaster]**Gamemaster's Summary**
+> [!gamemaster]**DM's Summary**
 >
-> - *[species occupation, alignment — from source subtitle]*. Stat block: **[stat block]**.
-> - **Affiliation:** [group name; for secret affiliations state both, e.g. "Xanathar's Guild (secretly Harpers)"]
-> - **Featured in:** [bold quest/location names, comma-separated in campaign order]
+> - **Role:** [general / ally / patron / other, with the chapter]
+> - **Affiliation:** [group; for a cover identity state both, e.g. "Wizards Three (secretly Kas)", DM-only]
+> - **Featured in:** [bold chapter and location names, comma-separated in chapter order]
+> - **Stat block:** [bold stat block name, or "not yet written"]
 
 ## Roleplaying Information
 
-[Resonance, Emotions, Motivations, Inspirations paragraphs — VERBATIM from source]
+[Resonance, Emotions, Motivations, Inspirations paragraphs, VERBATIM from the profile]
 
 ### Voice
 
-[The figure's profile from the character-voices skill: tagline, Sound, Sentence shape, Word choice, Swearing, Personality in speech, Quirks, Signature phrases, Never, Sample lines]
-
-(Pass 6 pages also carry a name tag, `## Background`, `## Personality` and `## Connections` before the Overview; see `docs/plans/setting-compendium-pass6-brief.md`.)
+[Only once a voice profile has been drafted and approved in `character-voices`. Otherwise omit this heading.]
 
 ## Character Information
 
-[Persona, Morale, Relationships paragraphs — VERBATIM from source]
+[Persona, Morale, Relationships paragraphs, VERBATIM from the profile]
 
 ## Overview
 
@@ -385,158 +394,66 @@ One file per named NPC in the Notable Figures setting compendium. File naming: z
 No secrets, no hidden allegiances, no stat info.]
 ```
 
-**Verbatim rule:** Copy profile text character-for-character. The only permitted edits inside moved text are retargeting stale references ("Appendix A/C/D/E/F" → bold-name pointers; "Arc X" labels → bold quest names).
+**Verbatim rule:** Copy profile text character-for-character. Do not retarget, tidy or "fix" it. Flag anything that looks wrong and ask.
 
-**Overview spoiler rule:** Write the Overview as what a player would know from the character's PUBLIC face on first meeting. For anyone with a cover identity, disguise, secret allegiance, or hidden nature (e.g. Jarlaxle as Zardoz Zord, Aurinax as a dwarf, Nar'l as Xanathar's advisor, Cassalanters as philanthropists, doppelgangers, possessed people, cultists), describe ONLY the cover. Never mention the Stone of Golorr, the Eyes, the vault, a villain's real plan, or who secretly works for whom. When in doubt, say less.
+**Overview spoiler rule:** Write the Overview as what a player would know from the character's PUBLIC face on first meeting. For anyone with a cover identity or hidden nature (Kas as "Mordenkainen" until Chapter 9 is the clearest case), describe ONLY the cover. Never mention a villain's real plan, a secret the party can learn, a general's weakness, or who secretly works for whom. When in doubt, say less.
 
-**Featured in:** Bold names, comma-separated, quests first in campaign order (Finding Floon, Trollskull Alley, Fireball!, Gralhund Villa, Faction Outposts, Xanathar's Lair, Cassalanter Villa, Sea Maidens Faire, Kolat Towers, Vault of Dragons), then missions, then locations. If none found, write "Background figure; no scripted appearance."
+**Gaps.** There are no profiles for Chapter 9, no Strahd profiles in the repo, and no Kas profile for Chapter 10. Do not write an NPC page without a profile or an explicit user brief. Record the gap and stop.
 
-### 8. Organization Page (`campaign/setting/organizations/NN-faction.md`)
+**Featured in:** Bold names, comma-separated, chapters first in order, then locations. If none, write "Background figure; no scripted appearance."
 
-One file per faction. GM zone comes first; player-facing sections come last. File naming: zero-padded `NN-` prefix, lowercase hyphenated faction slug.
+### 8. Faction Page (`campaign/guides/factions/NN-faction.md`, provisional)
+
+**Provisional skeleton.** No Vecna faction page exists yet, and the Introduction holds the only faction text (Wizards Three, Vecnan Cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, Forces of Tiamat). Confirm the shape with the user before writing the first one.
 
 ```markdown
 # [Faction Name]
 
-> [!gamemaster]**Gamemaster's Summary**
+> [!gamemaster]**DM's Summary**
 >
-> - **Campaign role:** [one line — player faction / villain faction / both]
-> - **Contacts:** [bold names] — from source preamble
-> - **Mission delivery:** [from source preamble] (player factions only)
-> - **Featured in:** [bold quest names only — never "Arc X" labels]
+> - **Role:** [patron / ally / adversary, with the chapters it appears in]
+> - **Key members:** [bold names; link to NPC pages]
+> - **Featured in:** [bold chapter names]
 
-## Operations
-[Player factions: faction description paragraphs, verbatim. Villains: "Personality and Agenda"
-verbatim, plus any extra sections such as "The Soul Pact" as ### subsections.]
+## Aims and Methods
+[From the Introduction. Verbatim where it is already written.]
 
-## Key Members
-[One bullet per NPC: `- **[Name]** — [role, one line]. See the **[Name]** page in Notable Figures.`
-For villain factions, merge operational sentences verbatim into the bullet.]
-
-## Grand Game Stance
-### Grand Game Agenda
-[Verbatim agenda paragraph from source]
-### Stance
-[Verbatim stance text including shares-proactively / asks-for lists]
-← player factions only
-
-## Quest Hooks                  ← player factions (source table; "Arc X" labels replaced with quest names)
-## First Meeting                ← player factions (2–4 sentence summary: who, where, the offer; then a
-                                   link to the faction's `00-first-meeting` event in Faction Events)
-
-## Response Teams               ← villain factions (source, verbatim)
-## Outposts                     ← villain factions (source; each outpost a ### heading, verbatim)
-## Escalation                   ← villain factions (this faction's escalation row rendered as a
-                                   4-row table Tier | Behavior using the four tiers
-                                   Unaware/Suspicious/Alert/Lockdown, plus faction-specific notes)
-## Revelation List              ← villain factions (source section for this faction, verbatim)
-
-## Renown & Ranks               ← player factions (source "Earning Renown" list, then Ranks & Benefits
-                                   table, verbatim)
-## Missions                     ← player factions (source mission table verbatim; each mission name bold
-                                   as a pointer to its quest journal; add: "Full mission write-ups are
-                                   in the **Faction Events** quest journals.")
+## DM Notes
+[DM-only truths and secrets, at the strength `vecna-setting-style` Section 6 calls for.]
 
 ## Overview
-[NEW: 2–3 sentences, player-safe summary of who the faction is and what it wants. For player
-factions, the source "Grand Game agenda" paragraph goes here verbatim as a second paragraph
-if it is player-safe.]
+[NEW: 2–3 sentences, player-safe. Who they are and what they appear to want.]
 ```
-
-Bregan D'aerthe gets both player-faction and villain-faction sections.
 
 ---
 
 ## Cross-Document Callout Syntax
 
-Events, rooms, and overviews call out to each other by **bold name** — never file paths. Foundry will eventually resolve these to journal page links.
+Events, rooms, and overviews call out to each other by **bold name**, never file paths. Foundry will eventually resolve these to journal page links. Names in brackets below are placeholders.
 
 | Direction | Syntax |
 |---|---|
-| Event → next event | `If the party found Renaer, proceed to the **Xanathar Sewer Hideout** Event.` |
-| Event → keyed room | `For the full area, see **Z1 — Main Room** in the **Zhentarim Warehouse** journal.` |
-| Event → Area Overview | `Refer to the **Gralhund Villa Area Overview** for adversary rosters and map features.` |
-| Keyed room → event | `During the **Zhentarim Raid** Event, a squad sweeps this room on Beat 4. Refer to the **Zhentarim Raid** Event for the timeline.` |
-| Quest → quest | `This outcome leads into **Gralhund Villa**. See the **Gralhund Villa Overview** for entry conditions.` |
+| Event → next event | `If the party found the hidden entrance, proceed to the **[Event Name]** Event.` |
+| Event → keyed room | `For the full area, see **A1 — [Room Name]** in the **[Location Name]** journal.` |
+| Event → Area Overview | `Refer to the **[Location Name] Area Overview** for adversary rosters and map features.` |
+| Keyed room → event | `During the **[Event Name]** Event, a squad sweeps this room on Beat 4. Refer to the **[Event Name]** Event for the timeline.` |
+| Chapter → chapter | `This outcome leads into **Chapter [N]**. See the **Chapter [N] Overview** for entry conditions.` |
 
 ---
 
-## Milestone Points System
+## Chapter Progression
 
-The campaign uses Ember's Milestone Points system. No XP is tracked. Advancement is based on completing specific Events.
+The campaign uses milestone advancement: **one level per chapter, 10 to 20**. No XP and no Milestone Points are tracked. There is no per-event award. The table lives in `.claude/skills/vecna-voice/references/vecna-facts.md` (Chapters). Each chapter overview states its level in `#### Level`, and the chapter's closing event states the level-up in `#### Level Up` inside **Next Steps**.
 
-**How it works:**
-- Each milestone-bearing Event awards **1 Milestone Point** to the entire party (including absent players)
-- When cumulative points reach the threshold for the next level, the whole party levels up instantly — no Long Rest required
-- Level-up recovers HP, spell slots, and Short/Long Rest features; it does NOT recharge item uses or allow spell swaps
-
-**Point values:**
-- **Main Quest** — ~2 Milestone Points total across its milestone events (Trollskull Alley 3, Faction Outposts 1, and each lair heist 4 are the exceptions; see the ladder below)
-- **Side Quest** — 1 Milestone Point on completion of its terminal event
-- **Faction Mission** — no Milestone Points. Faction missions in this campaign are supplementary content; their rewards are gold, renown, tangible items, and cross-quest intel. The main quest ladder (Finding Floon through Vault of Dragons) covers the full 1→8 progression without faction missions.
-
-**Campaign ladder** (reaches the progression table's thresholds exactly):
-
-| Quest | Points | Cumulative | Level |
-|---|:---:|:---:|:---:|
-| Finding Floon | 2 | 2 | 2 |
-| Trollskull Alley | 3 | 5 | 3 |
-| Fireball! | 2 | 7 | 3 |
-| Gralhund Villa | 2 | 9 | 4 |
-| Faction Outposts | 1 | 10 | 4 |
-| Lair heists (each, any order) | 4 | 14 / 18 / 22 / 26 | 5 / 6 / 6 / 7 |
-| Vault of Dragons | 2 | 24 or 28 | 7 (3 heists) or 8 (4 heists) |
-
-**Progression table:**
-
-| Character Level | Points Required | Cumulative Points |
-|:---:|:---:|:---:|
-| 1 | — | — |
-| 2 | 2 | 2 |
-| 3 | 3 | 5 |
-| 4 | 4 | 9 |
-| 5 | 4 | 13 |
-| 6 | 5 | 18 |
-| 7 | 5 | 23 |
-| 8 | 6 | 28 |
-
-**In event files**, the milestone is an H4 inside the `[!gamemaster]**Next Steps**` block at the end of `### Concluding the Event`:
-
-```markdown
-> [!gamemaster]**Next Steps**
->
-> [Named callout to following events.]
->
-> #### Milestone: [Event Name]
->
-> Completing this Event awards 1 Milestone Point. [Optional: "This is likely to advance
-> the party to Level X if they have completed [prior quest]."]
-```
-
-**When decomposing existing quest files:** Do not convert XP values. Re-designate which events are milestone events based on narrative weight — major discoveries, heist completions, confrontation resolutions. The existing XP structure is retired.
+When a chapter is only partly run, the DM advances the party at the chapter's close; do not write partial-level rules. Level-up mechanics (what a level-up recovers) are not written for this campaign yet. Ask before adding any.
 
 ---
 
-## Setting Compendium
+## Introduction, Guides and NPC Compendium
 
-The Setting Compendium replaces the former Chapter 2 appendices. It is a GM reference, not an adventure. Structure:
-
-- **Notable Figures** (`campaign/setting/notable-figures/`) — 123 NPC pages organized into 15 group folders. One NPC Page per named character (see File Type Spec 7). Groups: trollskull-community, independents-allies, independents-adversaries, city-officials, harpers, lords-alliance, emerald-enclave, order-of-the-gauntlet, force-grey, doom-raiders, bregan-daerthe, xanathars-guild, manshoons-zhentarim, cassalanters, gralhunds.
-- **Organizations** (`campaign/setting/organizations/`) — 10 faction pages (01-harpers through 10-cassalanters). Each page merges player-faction and villain-faction content: operations, key members, Grand Game stance, quest hooks, response teams, outposts, escalation, renown, and missions (see File Type Spec 8).
-- **Lore and History** (`campaign/setting/geography/`, `governance-and-guilds/`, `lore/`, `history/`, `the-grand-game/`, and the wards in `campaign/gazetteer/waterdeep/`) — city overview, governance, guilds, the dragonward, the Stone and the vault; 8-era narrative history; in-world Grand Game frame.
-- **Villain Files** (`campaign/setting/villains/`) — full character documents for Xanathar, Manshoon, the Cassalanters, and Jarlaxle: personality phases, relationships, goals.
-- **Trollskull Manor Guide** (`campaign/guides/trollskull-manor/`) — 9 pages covering operating costs, staff and hiring, fame, revenue, the tenday schedule, tavern events, notable patrons, and response teams at the manor. The Ember "Stronghold" analog.
-
----
-
-## Chapter 3 — Running the Campaign
-
-Contains:
-
-- **Adventure Summary**: structured list of acts with level ranges, prose paragraph per act, and milestone table keyed to quest completions.
-- **Structural Rules**: recurring mechanics — faction spy behavior, villain response, encounter tables, bespoke rules.
-- **[Villain]'s Relationship to the PCs**: how antagonist attitude evolves, when and why they escalate.
-- **Design Notes: Running the Campaign**: macro-level design notes explaining every major structural decision.
+- **Introduction** (`campaign/1._Introduction.md`): finished content. It covers Session 0 (setting expectations, triggers and accommodations, character flaws, bonds and secrets), the multiverse primer, factions, history, Vecna's roleplaying notes, the adventure summary, Running the Adventure (the General Hunt, Vecna's Link, the Power of Secrets, Non-Deadly Resolutions). It is plain Markdown without callouts, and it is not yet converted to the block model. Do not convert it unless asked.
+- **NPC pages** (`campaign/npcs/`): see File Type 7.
+- **Guides** (`campaign/guides/`): a Players' Guide and a DM Guide are planned in the Ember layout. Do not draft them without an agreed outline.
 
 ---
 
@@ -545,31 +462,29 @@ Contains:
 For a named NPC who appears within an event or keyed room, their roleplaying profile goes in a `[!social]` block at the point where the party first encounters them. Use the epithet as the block title. The first line of the block body is the NPC header: `Name (Alignment, Ancestry, pronouns) :: one-line summary`.
 
 ```markdown
-> [!social]**The Grudging Fence**
+> [!social]**[Epithet]**
 >
-> Davil Starsong (Neutral, Half-Elf, he/him) :: a cheerful Zhentarim fixer who wants the party to owe him a favour.
+> [NPC Name] ([Alignment], [Ancestry], [pronouns]) :: [one-line summary]
 >
-> Davil is all warmth and easy smiles until someone tests his patience. He runs this meeting
-> like a job interview, not a negotiation.
+> [Personality and behaviour, drawn from the NPC's Persona and Motivations.]
 >
-> Conversation topics Davil is willing to discuss include:
-> - What the Zhentarim want from the party
-> - The recent fireball on Trollskull Alley (deflects any blame)
-> - What he can offer in exchange for loyalty
+> Conversation topics [Name] is willing to discuss include:
+> - [Topic]
+> - [Topic the NPC deflects]
 >
-> Any character who succeeds on a DC 13 Insight check senses that Davil is withholding
-> something about the fireball — he knows more than he is saying.
+> Any character who succeeds on a DC N Insight check senses that [Name] is withholding
+> [something specific, decided in the text].
 ```
 
-**Resonance** is the most important dimension — it tells the GM what the players should feel toward the NPC. State it in the one-line summary or the opening sentence of the personality section. **Persona** always has three parts: public face / private face / inner truth.
+**Resonance** is the most important dimension; it tells the DM what the players should feel toward the NPC (it is the first field in every Vecna profile). State it in the one-line summary or the opening sentence of the personality section. **Persona** in the Vecna profiles follows the pattern "To the world… To those they trust… Deep down…" (public face, trusted face, inner truth).
 
-For standalone NPC pages in Notable Figures, use File Type Spec 7 instead.
+For standalone NPC pages, use File Type Spec 7 instead.
 
 ---
 
 ## Design Notes Philosophy
 
-Design notes are a justification addressed to the DM of *why* a change was made and what it accomplishes. They appear in the `design-notes.md` page of each quest journal.
+Design notes are a justification addressed to the DM of *why* a change was made and what it accomplishes. They appear in the `design-notes.md` page of each chapter journal.
 
 ### The Three Questions Every Design Note Answers
 
@@ -586,45 +501,47 @@ Design notes are a justification addressed to the DM of *why* a change was made 
 
 ### What Not to Put in Design Notes
 
-- Lore explanation — belongs in GM prose or a `[!gamemaster]` block in the relevant event
-- Tactical GM advice — belongs in a `[!gamemaster]` block inline in the event
+- Lore explanation — belongs in DM prose or a `[!gamemaster]` block in the relevant event
+- Tactical DM advice — belongs in a `[!gamemaster]` block inline in the event
 - Read-aloud text — never in design notes
-- Summaries of what happens — the quest overview does that
+- Summaries of what happens — the chapter overview does that
+
+---
 
 ---
 
 ## Scene Writing Voice
 
-Adventure text addresses the GM in second person. Present tense for static descriptions. Past tense only in backstory and quest overview summaries.
+Adventure text addresses the DM in second person. Present tense for static descriptions. Past tense only in backstory and chapter overview summaries.
 
 Events describe what is happening when the PCs arrive — NPCs are mid-action. The world does not pause.
 
-Every event file is written from scratch. No citations or references to original source books.
+Every event file is written from scratch. No citations and no pasted source text: `sources/adventure-veor.json` is a private reference copy (see `sources/SOURCE_GUIDE.md`).
 
-**Readaloud text** is written to be spoken to the players. Write only what the characters perceive — no GM knowledge, summary, or backstory. Present tense, second person ("you"). Length fits the moment: a door is two sentences, a set-piece can run many paragraphs. End in motion, on what someone does or says next, never on a punchline. **How the sentences sound is set by `ember-voice`; load it before writing any prose.** NPC speech inside a readaloud block is written as nested `> >` blockquotes within the block. Every passage the GM reads aloud is a `> [!readaloud]` block; conditional variants are introduced in surrounding GM prose ("If X, read or paraphrase the following:") and are still `> [!readaloud]` blocks.
+**Readaloud text** is written to be spoken to the players. Write only what the characters perceive — no DM knowledge, summary, or backstory. Present tense, second person ("you"). Length fits the moment: a door is two sentences, a set-piece can run many paragraphs. End in motion, on what someone does or says next, never on a punchline. **How the sentences sound is set by `vecna-voice`; load it before writing any prose.** NPC speech inside a readaloud block is written as nested `> >` blockquotes within the block. Every passage the DM reads aloud is a `> [!readaloud]` block; conditional variants are introduced in surrounding DM prose ("If X, read or paraphrase the following:") and are still `> [!readaloud]` blocks.
 
 **NPC encounters** use `> [!social]` blocks, placed at the point of first contact or any time the party re-engages an NPC in a scene. The run of `> [!qna]` blocks that follows covers topics the players are likely to raise — write each answer as read-aloud: an optional narration beat, then the NPC's quoted words.
 
-**Readaloud and dialogue density.** Match Ember's density. The user asked for "a higher number of boxed text, verbatim dialogue and narrative sections."
-- **Every beat the players experience gets a `[!readaloud]`:** arrivals, NPC entrances, reveals, the turn of a fight, discoveries, aftermath and departures. GM prose between blocks is one or two sentences of framing.
-- **NPCs speak in their own words.** Wherever GM text would *describe* what an NPC says ("Mirt explains the Harpers"), write the speech verbatim inside a readaloud or qna answer.
+**Readaloud and dialogue density** (confirmed). Match Ember's density. The user's ruling: "a higher number of boxed text, verbatim dialogue and narrative sections."
+- **Every beat the players experience gets a `[!readaloud]`:** arrivals, NPC entrances, reveals, the turn of a fight, discoveries, aftermath and departures. DM prose between blocks is one or two sentences of framing.
+- **NPCs speak in their own words.** Wherever DM text would *describe* what an NPC says ("[Name] explains the faction"), write the speech verbatim inside a readaloud or qna answer.
 - **Every `[!social]` block is followed by a run of `[!qna]` blocks**, one for each topic the NPC discusses and each question the players will obviously ask.
 - **Every branch outcome gets its own conditional readaloud:** accept or decline, success or failure, capture or escape.
 - **Findings are shown in voice.** An exploration check that reveals something ends with a nested `> >` quote of what the character perceives.
 
-**Missions open with the brief.** The first scene of a faction mission's first event is `### The Brief`: the faction contact gives the party the job in person, where the mission overview says they deliver it. The scene has:
-- a line of GM framing
-- a `[!readaloud]` of the meeting, with the brief as the contact's verbatim speech (what happened, what's needed, why the party, what's in it for them)
+**Briefings.** Where a chapter opens with a briefing from the Wizards Three or another contact, write it as its own scene (`### The Briefing`):
+- a line of DM framing
+- a `[!readaloud]` of the meeting, with the brief as the contact's verbatim speech (what is known about the general, why the party, what is at stake)
 - a `[!social]` block for the contact
-- `[!qna]` blocks for the obvious questions (who, why us, what do you know, where do we start, the pay)
+- `[!qna]` blocks for the obvious questions (who, why us, what do you know, where do we start)
 - a pointer into the next scene
 
-Answers use only facts in the mission files. Where a fact isn't stated (a pay figure), the contact deflects in character rather than inventing one. The user: "Each mission will need to have a scene with getting the actual mission brief as well."
+Answers use only facts in the campaign files. Where a fact isn't stated, the contact deflects in character rather than inventing one. Before Chapter 9, no briefing leaks that "Mordenkainen" is Kas.
 
-**Checks** go in `> [!exploration]` or `> [!hazard]` blocks. Never resolve a GM-side outcome with a die roll — zero-prep means the outcome is decided in the text.
+**Checks** go in `> [!exploration]` or `> [!hazard]` blocks. Never resolve a DM-side outcome with a die roll — zero-prep means the outcome is decided in the text.
 
 ---
 
 ## The Remix is a Whole
 
-The remix is an integrated tapestry. A minor detail in Finding Floon may be a load-bearing support for Cassalanter Villa. Design notes must surface these connections. When designing any event or location, always ask: does this element appear again? When? Does removing it break anything downstream? If a future payoff exists, plant it in the design note for the event that introduces it.
+The remix is an integrated tapestry. A detail in Chapter 2 may be a load-bearing support for Chapter 9: Kas's manipulation of the party is staged early so that his betrayal lands later. Design notes must surface these connections. When designing any event or location, always ask: does this element appear again? When? Does removing it break anything downstream? If a future payoff exists, plant it in the design note for the event that introduces it. The same goes for secrets: a secret learned in one chapter may only matter when the party keeps it for Chapter 11.

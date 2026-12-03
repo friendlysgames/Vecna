@@ -1,26 +1,27 @@
 ---
-name: ember-adventure-style
+name: vecna-adventure-style
 description: >
-  Ember-derived voice and sentence-level style for ADVENTURE TEXT in the Waterdeep campaign: event
-  files, quest overviews, keyed rooms, area overviews, read-aloud, NPC dialogue in scenes, combat
-  tactics, skill-gated information, branching, rewards, and player-facing Overview/Summary text.
+  Voice and sentence-level style for ADVENTURE TEXT in the Vecna: Eve of Ruin remix (Ember-derived
+  technique plus Vecna dread and pacing): event files, chapter overviews, keyed rooms, area
+  overviews, read-aloud, NPC dialogue in scenes, combat tactics, skill-gated information, secrets,
+  branching, rewards, and player-facing Overview/Summary text.
   Load alongside dnd-adventure-text (which keeps authority over check/damage/condition notation,
   traps, treasure, and doors) whenever drafting or revising any scene-level content. Structure comes
   from adventure-reloaded; this skill governs how the sentences inside that structure are written.
 ---
 
-# Ember Adventure Style
+# Vecna Adventure Style
 
-This skill captures how the Ember campaign writes adventure prose, adapted to this project's 2024 rules and zero-prep rules. It is a **voice layer**. It runs in parallel with two other skills and does not replace either:
+This skill captures how the Ember campaign writes adventure prose (kept as the structural and voice reference), adapted to this project's 2024 rules, zero-prep rules and Vecna tone. Ember excerpts quoted below are verbatim reference text, not Vecna canon. It is a **voice layer**. It runs in parallel with two other skills and does not replace either:
 
 | Skill | Owns |
 |---|---|
-| `adventure-reloaded` | File types, headings, GM/player zones, flags, Milestone Points, callout syntax |
+| `adventure-reloaded` | File types, headings, DM/player zones, chapter structure and levels, Event Outcomes, callout syntax |
 | `dnd-adventure-text` | Check/save/damage notation, condition and action capitalization, traps, treasure, doors, read-aloud craft basics |
-| `ember-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, readaloud/speech/GM/setting voice with verbatim Ember examples, `voicecheck.py` |
-| **`ember-adventure-style`** | Zone rules, sentence templates, NPC and dialogue choreography, tactics shape, branching language, reward staging, recap voice |
+| `vecna-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, readaloud/speech/DM/setting voice with verbatim Ember examples, `voicecheck.py` |
+| **`vecna-adventure-style`** | Zone rules, sentence templates, NPC and dialogue choreography, tactics shape, branching language, reward staging, recap voice |
 
-**Precedence when they disagree:** notation → `dnd-adventure-text`. Structure → `adventure-reloaded`. How sentences sound (rhythm, length, tells) → `ember-voice`. Adventure formulas and zone conventions → this skill. **Load `ember-voice` first.** Project rules in CLAUDE.md (zero-prep, no dice rolls, members-only debriefs) override all three.
+**Precedence when they disagree:** notation → `dnd-adventure-text`. Structure → `adventure-reloaded`. How sentences sound (rhythm, length, tells) → `vecna-voice`. Adventure formulas and zone conventions → this skill. **Load `vecna-voice` first.** Project rules in CLAUDE.md (zero-prep, no dice rolls, members-only debriefs) override all three.
 
 ---
 
@@ -30,11 +31,11 @@ Ember keeps three voices strictly apart. Never blend them in one paragraph.
 
 | Zone | Speaks to | Person | Tense | Register |
 |---|---|---|---|---|
-| GM prose (everything above `## Overview`) | The GM | "you" = the GM; "the party" / "the characters" / "any character who" | Present | Warm, competent, lightly elevated |
+| DM prose (everything above `## Overview`) | The DM | "you" = the DM; "the party" / "the characters" / "any character who" | Present | Warm, competent, lightly elevated |
 | Read-aloud | The players | "you" = the characters | Present | Sensory, brief, ends on a hand-off |
 | `## Summary` | The party's own journal | "we" | Past | Plain, a little informal |
 
-**GM prose.** When the text addresses the GM directly, it says "you": *"As the Gamemaster, you should ensure that Krafton's Caravan moves from here to Rortwark."* It never says "the GM should consider." The party is always third person, "the party" or "the characters." "You" never means the players anywhere in GM prose.
+**DM prose.** When the text addresses the DM directly, it says "you": *"As the Gamemaster, you should ensure that Krafton's Caravan moves from here to Rortwark."* It never says "the DM should consider." The party is always third person, "the party" or "the characters." "You" never means the players anywhere in DM prose.
 
 **Read-aloud.** This is the only place "you" means the characters.
 
@@ -51,7 +52,7 @@ It may end on the open thread in present tense ("We must head to … if we wish 
 
 - **Warm and confident.** State what happens. "Krafton immediately offers shade and refreshments," not "Krafton might offer."
 - **Lightly elevated diction** in narration: *beseech, entreat, beckon, discern, ingratiate, retinue, retainer.* One elevated word per sentence at most. Never archaic.
-- **Contractions are normal.** Ember uses them in GM prose (about 14 per 1,000 words) and readaloud narration (about 7), and constantly in speech (about 36).
+- **Contractions are normal.** Ember uses them in DM prose (about 14 per 1,000 words) and readaloud narration (about 7), and constantly in speech (about 36).
 - **Humor lives in the characters, never the narrator.** The document is never jokey. Krafton is funny; the text about Krafton is not.
 - **No meta-commentary.** No "this may be difficult for low-level parties," no apology, no balance talk in scene prose. Design reasoning goes in `design-notes.md`.
 - **Failure is neutral and sympathetic.** Failure has a consequence, stated plainly, and the text never scolds: *"If the party fails to rescue Humbolt, he sinks up to his neck before Krafton's other staff manage to pull him out."*
@@ -60,7 +61,7 @@ It may end on the open thread in present tense ("We must head to … if we wish 
 
 ## 3. Paragraph Openers
 
-GM paragraphs open on **who is present or what is happening**, then deliver the mechanic. Never open a paragraph on a check.
+DM paragraphs open on **who is present or what is happening**, then deliver the mechanic. Never open a paragraph on a check.
 
 > ✅ *Once the party reaches Cindarin Temple and spots their ally Sin Marmot, they have a few scant moments to …*
 > ❌ *A DC 14 Wisdom (Perception) check lets the party spot Sin Marmot.*
@@ -100,11 +101,11 @@ Nuance goes in a bullet list directly under the check, each bullet labelled with
 Any character who presses Krafton for details and makes a successful DC 14 Charisma (Persuasion) check convinces him to share that he *"may have misspoken, in order to avoid overly worrying anyone."*
 
 - **Character complimented House Lilifeld's reputation:** The character has Advantage on this check.
-- **Character is a member of the Lords' Alliance:** The character automatically succeeds on this check.
+- **Character is a member of the Cobalt Soul:** The character automatically succeeds on this check. *(Illustrative faction condition.)*
 - **Result of 20 or higher:** The character also recognizes that Krafton is undermining Rala's credibility.
 ```
 
-Fixed vocabulary, in this order: **automatic success → Advantage → Disadvantage → higher-result bonus.** Ember's "critical success" rung becomes **"Result of [DC+5] or higher"** in this project (2024 ability checks have no critical success). Keep conditions concrete and checkable at the table. No "at the GM's discretion" rung.
+Fixed vocabulary, in this order: **automatic success → Advantage → Disadvantage → higher-result bonus.** Ember's "critical success" rung becomes **"Result of [DC+5] or higher"** in this project (2024 ability checks have no critical success). Keep conditions concrete and checkable at the table. No "at the DM's discretion" rung.
 
 ### Check phrasing never used
 
@@ -140,16 +141,16 @@ First prose mention of a named NPC in an event:
 
 > *Introduced to Captain Tyra Saulter (Lawful Good, Arcturian Human, she/her), a proud woman in ornate armor, who leads Krafton's guard and handles security for the caravan.*
 
-Waterdeep adaptation: `Captain Staxa (Lawful Neutral, Chondathan Human, she/her)`. Use the NPC's Notable Figures page for alignment, species, and pronouns. Never guess them. A Human takes a Faerûn ethnicity from the sources (Illuskan, Chondathan, Tethyrian, Turami and so on), never a city such as Waterdeep. Later mentions use the name alone.
+Format for this campaign: `Name (Alignment, Ancestry, pronouns)`. Take alignment, ancestry and pronouns from the NPC's page under `campaign/npcs/`, or from the source dossier (`sources/adventure-veor.json`, Appendix B) for the NPCs it covers. The remix NPC profiles file (`Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt`) has no such fields, so for an NPC with no page and no dossier entry, **ask**; never guess them. Where a Human's ethnicity matters, take it from the NPC's home world in the sources, never a city. Later mentions use the name alone.
 
 ### Descriptor before dialogue
 
-Before any NPC speaks in a scene, one GM sentence gives their **attitude plus the reason for it**:
+Before any NPC speaks in a scene, one DM sentence gives their **attitude plus the reason for it**:
 
 > *Krafton immediately offers shade and refreshments, eager to make a good impression on the party, given the reputation they have recently made for themselves.*
 > *Lyla is hesitant to speak with the party for too long, lest it draw too much attention.*
 
-Then say how to get more out of them. The **social lever** is stated as a sentence the GM can act on: *"Krafton is even friendlier to anyone who compliments House Lilifeld's reputation for fine food and good wine."*
+Then say how to get more out of them. The **social lever** is stated as a sentence the DM can act on: *"Krafton is even friendlier to anyone who compliments House Lilifeld's reputation for fine food and good wine."*
 
 ### Topics list
 
@@ -162,7 +163,7 @@ Follow with *"Specific dialogue for Krafton on these topics is presented below."
 
 ### Q&A blocks
 
-Optional lore and backstory live in `[!qna]` blocks (see `foundry-journal`) with the question as the block title: **About the caravan?**, **About House Lilifeld?**, **About Rala?** A run of `[!qna]` blocks follows the `[!social]` block for the NPC. Plot-critical facts stay in GM prose or the topics list. Q&A is the skippable layer.
+Optional lore and backstory live in `[!qna]` blocks (see `foundry-journal`) with the question as the block title: **About the caravan?**, **About House Lilifeld?**, **About Rala?** A run of `[!qna]` blocks follows the `[!social]` block for the NPC. Plot-critical facts stay in DM prose or the topics list. Q&A is the skippable layer.
 
 ### Dialogue choreography
 
@@ -174,7 +175,7 @@ Ember interleaves speech and **one physical beat**. The beat sits between lines,
 
 Rules:
 - **One signature gesture per NPC, reused.** Krafton's is "a sly smile … and a playful wink." Pick one per NPC and repeat it across events. It is shorthand the players learn to recognize.
-- **Bold marks vocal stress inside dialogue, rarely.** *"How **delightfully** controversial."* Ember does it in about 1 speech in 66. Use it at most once per event, where the NPC truly leans on a word. Never bold for GM emphasis inside dialogue.
+- **Bold marks vocal stress inside dialogue, rarely.** *"How **delightfully** controversial."* Ember does it in about 1 speech in 66. Use it at most once per event, where the NPC truly leans on a word. Never bold for DM emphasis inside dialogue.
 - **Spaced ellipses mark pauses and trailing off** in speech: *"There's more you should know … we could really use your help."* Use sparingly, one or two per speech.
 - **Broken-off words** use an em-dash: *"head of House Lil— oh, I recognize you!"*
 - Speeches break into short paragraphs at each shift of thought. A long speech is split by a narration beat, not a wall of quotation.
@@ -186,14 +187,14 @@ Rules:
 
 `dnd-adventure-text` governs read-aloud craft. Ember adds:
 
-- **Voice and length follow `ember-voice` Section 4.** Ember's readalouds have a median of 70 words; most run 50–100, set pieces run many paragraphs (up to about 680 words), and mid-scene hand-offs run one or two sentences. Sentences average about 21 words.
+- **Voice and length follow `vecna-voice` Section 4.** Ember's readalouds have a median of 70 words; most run 50–100, set pieces run many paragraphs (up to about 680 words), and mid-scene hand-offs run one or two sentences. Sentences average about 21 words.
 - **Opener.** Ground the scene first. A participial arrival clause is fine (*"Gathered around a natural watering hole, you spot a sprawling caravan …"*). Stock "You see" / "You find yourself" openings are not.
 - **Wide shot, then the person.** Paragraph one gives the place and the crowd. Paragraph two narrows to the one NPC who matters, already doing something.
 - **Smell is Ember's second sense.** Visual first, then smell or sound. Touch and taste only when they carry danger.
 - **Dialogue belongs inside read-aloud.** NPCs speak within the `[!readaloud]` block, as nested `> >` quotations, interleaved with narration beats. Read-aloud is often a mini-script.
 - **Close in motion.** End on what someone does or says next, often an NPC gesture or question aimed at the characters, never on a punchline or ominous one-liner: *"Once he spots your approach, his eyes twinkle with delight, and he gestures you over."* / *"So, what do you think?"*
-- **Plant one unexplained detail.** Mention the anomaly without comment: *"no placard or sign reveals this curious mausoleum's name or ownership."* The GM text explains it; the read-aloud does not.
-- **Short mid-scene reads** break a long conversation: a single line of dialogue or a two-sentence beat, introduced by a GM lead-in (*"Before the party leaves, Krafton closes the conversation with the following offer:"*).
+- **Plant one unexplained detail.** Mention the anomaly without comment: *"no placard or sign reveals this curious mausoleum's name or ownership."* The DM text explains it; the read-aloud does not.
+- **Short mid-scene reads** break a long conversation: a single line of dialogue or a two-sentence beat, introduced by a DM lead-in (*"Before the party leaves, Krafton closes the conversation with the following offer:"*).
 
 ---
 
@@ -205,7 +206,7 @@ Every named combatant or monster group gets the same three-beat shape under an H
 2. **Priorities**, a ranked bullet list introduced by *"During combat, the [creatures]:"*. Each bullet is verb-first and concrete (who they target, when they reposition, what triggers a special ability).
 3. **Exit condition**, one sentence naming the exact trigger: *"The Globlins flee into the tar pit once the Mudlord is defeated or when reduced to half their number."* Or *"Krafton's guards fight to the death."*
 
-State victory conditions under their own label. Never assume the GM infers when a fight ends.
+State victory conditions under their own label. Never assume the DM infers when a fight ends.
 
 **Dramatic Moments.** Ember paces scripted color into combat with a short list of one-time narrative beats. In this project they are **ordered, not rolled** (no dice tables): *"At the start of each round after the first, narrate the next unused Dramatic Moment in order."* Each moment is one or two sentences of read-aloud plus any mechanical effect.
 
@@ -215,7 +216,7 @@ State victory conditions under their own label. Never assume the GM infers when 
 
 - **Numbers always ride on physical action.** Never "take 7 fire damage." Write *"The tar surges around the character's legs, dealing 7 (2d6) fire damage, and they must succeed on a DC 13 Strength saving throw or be Restrained."*
 - **Stat block names are proper nouns.** Bold on first mention per `dnd-adventure-text`. Do not re-explain what a stat block or spell already does.
-- **Rewards are staged twice: in-fiction first, mechanical second.** The NPC hands it over in narration or read-aloud, and then one flat GM sentence confirms it:
+- **Rewards are staged twice: in-fiction first, mechanical second.** The NPC hands it over in narration or read-aloud, and then one flat DM sentence confirms it:
   > *Krafton removes a bottle of wine, decorated with a braided rope and a wax seal bearing the crest of House Lilifeld. … He gifts the party a sealed bottle of Lilifeld Reserve (worth 50 GP), an expensive and much sought-after trade good.*
 - **Conditional rewards** name the judgment in the NPC's head: *"if he judges a party member capable of properly appreciating it, he provides some for the party to take with them."* Then say what makes him judge that (the check or the action), per zero-prep.
 
@@ -240,7 +241,7 @@ Use these as Ember does:
 
 | Phrase | Use |
 |---|---|
-| "Read or paraphrase the following:" | GM lead-in to a mid-scene read-aloud |
+| "Read or paraphrase the following:" | DM lead-in to a mid-scene read-aloud |
 | "Any character who … and makes a successful …" | All skill-gated information |
 | "is happy to discuss the following topics:" / "will readily discuss:" | Topics-list lead-in |
 | "Specific dialogue for [NPC] on these topics is presented below." | Bridge to Q&A blocks |
@@ -250,7 +251,7 @@ Use these as Ember does:
 | "if and only if asked" | Gated personal detail in a topics list |
 
 Avoid:
-- "The GM should" or "the DM may wish to" (address the GM as "you," or just state the fact)
+- "The DM should" or "the DM may wish to" (address the DM as "you," or just state the fact)
 - "PCs" in prose ("the characters," "the party")
 - "Players" when meaning characters
 - Hedged outcomes ("might," "could possibly") in a branch result
@@ -267,5 +268,19 @@ Avoid:
 5. Give every combatant the three-beat tactics block (Section 8).
 6. Stage every reward twice (Section 9).
 7. Check the Summary is "we," past tense, 1–3 sentences.
-8. Run `python3 .claude/skills/ember-voice/scripts/voicecheck.py <file>` and fix every TELL. Bring the sentence averages within range.
-9. Run the CLAUDE.md prose pipeline (`deslop-text` + `no-ai-slop` → `humanize-prose`), with `ember-voice` overriding their rhythm advice. Quoted dialogue is exempt from W-codes, so Ember's ellipses, broken-off dashes, and bold stress inside quotations stay.
+8. Run `python3 .claude/skills/vecna-voice/scripts/voicecheck.py <file>` and fix every TELL. Bring the sentence averages within range.
+9. Run the prose pipeline (`deslop-text` → `humanize-prose`, as the `prose-polisher` agent runs it), with `vecna-voice` overriding their rhythm advice. Quoted dialogue is exempt from W-codes, so Ember's ellipses, broken-off dashes, and bold stress inside quotations stay.
+
+---
+
+## 11. Vecna Adventure Notes
+
+Rules specific to this campaign. They add to the sections above and invent no new mechanics.
+
+- **One chapter, one level.** Each chapter takes the party up one level (10 to 20) and centres on one general or threat. Write the chapter's closing event so that its Next Steps say the level the party reaches and how Vecna's Link points onward. Table: `vecna-voice/references/vecna-facts.md`.
+- **Secrets are gated like any other discoverable fact.** Each chapter highlights specific secrets, learned through social interaction, investigation or showing empathy. Gate each with the usual "Any character who …" sentence, then add the DM line: tell the player, "You have learned a powerful secret." Name the secret flatly (`vecna-voice` 2b). The spend and keep rules are in the facts sheet; do not restate them per chapter.
+- **The Link is narrated as a sensation.** Write Link beats in plain second person (a pull, a dream, a physical feeling that grows near the target). Do not add rules.
+- **Dread by content.** Apply `vecna-voice` 2b. The scarier the thing, the plainer the sentence.
+- **Check Non-Deadly Resolutions** (Introduction, Running the Adventure) before writing a fight that the party could end another way.
+- **Levels 10 to 20.** Encounters are tier 3 and tier 4. Route all balancing through `cr2-encounter-builder` and boss work through `boss-design`. Never write encounter numbers from memory.
+- **Chapter 11 and Chapter 9** have no written mechanics yet. If a draft needs one, stop and ask.

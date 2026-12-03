@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and has not been adapted to this campaign yet. Rules below marked *provisional* are defaults to confirm or replace.
+> **Status: basic first draft.** The tooling in `.claude/` was imported from the Waterdeep campaign repo and has been converted to Vecna (voice skills renamed `vecna-*`, chapter-based structure, agents retargeted). Rules below marked *provisional* are defaults to confirm or replace. Campaign facts that skills and agents cite live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 ---
 
@@ -51,9 +51,21 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
-| `.claude/skills/` | 16 skills, imported from Waterdeep. See below. |
-| `.claude/agents/` | 7 agents, imported from Waterdeep. See below. |
+| `.claude/skills/` | 16 skills, converted from Waterdeep. See below. |
+| `.claude/agents/` | 7 agents, converted from Waterdeep. See below. |
 | `scripts/build-viewer.py`, `docs/`, `.github/workflows/deploy-pages.yml` | The campaign viewer and its GitHub Pages deploy. See below. |
+| `sources/SOURCE_GUIDE.md` | Our own map of the source adventure. **Read it before writing or changing any chapter, encounter, NPC or location.** |
+| `sources/adventure-veor.json` | Private reference copy of the published adventure (5etools JSON). Private use only: do not quote it at length in campaign files or publish it, and keep this repository private while it is here. It has no stat blocks. |
+| `scripts/source_section.py` | Reads one section of the source as plain text. `python3 scripts/source_section.py "<section>"`. |
+
+### Target layout for new content (created only when content is written)
+
+```
+campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-notes.md   (one Foundry Journal Entry per chapter)
+campaign/locations/slug/     area-overview.md and keyed rooms
+campaign/npcs/               NPC pages
+campaign/guides/             players-guide, dm-guide, secrets tracker
+```
 
 `sources/` holds the published adventure JSON and `sources/SOURCE_GUIDE.md`, which maps it. Read the guide before working from the source. Remix planning drafts such as the Sigil gazetteer live in `campaign/` as `.txt`, not in `sources/`.
 
@@ -79,28 +91,26 @@ Resolve these before treating the files as final. Do not silently pick a side.
 
 ## Skills
 
-All skill files live in `.claude/skills/`. Load a skill before doing its task; never work from memory for these. **They were written for the Waterdeep campaign.** Names, factions, sample text and some rules inside them refer to Waterdeep, and `character-voices/voices/` holds Waterdeep NPC profiles. Treat that content as placeholder until it is replaced.
+All skill files live in `.claude/skills/`. Load a skill before doing its task; never work from memory for these. They were imported from the Waterdeep campaign and have been converted to Vecna. The conventions carried over from Waterdeep (zero-prep, dense boxed text, the profanity policy in `character-voices`, the superset rule) are confirmed Vecna rules; see Standing Rules. Campaign facts live in `.claude/skills/vecna-voice/references/vecna-facts.md`.
 
 | Skill | Use for |
 |---|---|
-| `adventure-reloaded` | Ember-style modular format: quest journals, event pages, keyed rooms, callouts, Milestone Points. Load first for any campaign content task. |
+| `adventure-reloaded` | Ember-style modular format: chapter journals (one level per chapter), event pages, keyed rooms, NPC pages, callouts. Load first for any campaign content task. |
 | `dnd-adventure-text` | Adventure prose: encounter areas, read-aloud, checks, traps, treasure. |
 | `ttrpg-sourcebook-style` | Lore, factions, locations and NPC prose. |
-| `ember-voice`, `ember-adventure-style`, `ember-setting-style` | The Ember writing voice. `ember-voice` has a `voicecheck.py` checker. |
-| `character-voices` | NPC speech profiles. Needs Vecna content. |
+| `vecna-voice`, `vecna-adventure-style`, `vecna-setting-style` | The writing voice: the plain Ember narrator plus the Vecna tone layer. `vecna-voice` has a `voicecheck.py` checker (baseline still Ember's, provisional) and the facts sheet. |
+| `character-voices` | NPC speech profiles. Framework and roster only; no voices are drafted yet. Never improvise one. |
 | `foundry-journal` | Foundry callout markup and the `md2html.py` and `assemble.py` conversion scripts. |
 | `boss-design` | Any named villain, general, lieutenant or multi-phase fight. Always use over `dnd-monster-designer`. |
 | `dnd-monster-designer`, `dnd-monster-converter` | Standard 2024 stat blocks. |
 | `dnd-adventure-converter` | 2014 to 2024 conversion. |
 | `cr2-encounter-builder` | All encounter balancing (CR 2.0). Never the DMG XP system. |
 | `humanize-prose`, `deslop-text` | Prose polish passes. |
-| `update-campaign-viewer` | Rebuilding the viewer. Written for Windows PowerShell and an Artifact publish; see the viewer section. |
-
-`no-ai-slop`, referenced by the Waterdeep rules, was a global skill there and is not in this repo.
+| `update-campaign-viewer` | Rebuilding the viewer with `python3 scripts/build-viewer.py`; optional Artifact publish. See the viewer section. |
 
 ## Agents
 
-Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encounter-builder`, `prose-drafter`, `prose-polisher`, `journal-converter`, `rules-lookup`. Their prompts name Waterdeep files, factions and rules and need adapting before they are reliable here. `source-researcher` and `consistency-checker` return exact quotes with file and line; reject reports that only paraphrase.
+Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encounter-builder`, `prose-drafter`, `prose-polisher`, `journal-converter`, `rules-lookup`. They have been retargeted to this repo: the source adventure, the chapter layout and the Vecna rules. `source-researcher` and `consistency-checker` return exact quotes with file and line; reject reports that only paraphrase. `journal-converter` runs only when you ask for a conversion. The agents' own `model:` lines now apply, because the stale sonnet-4-6 pin in `.claude/settings.json` was removed.
 
 ---
 
@@ -119,6 +129,11 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **Boss and encounter work** goes through `boss-design` and `cr2-encounter-builder`.
 - **Plan before drafting.** Agree an outline for a chapter or section before writing its prose.
 - **Wait to be asked.** Finish the current task, then stop. Do not start the next chapter or section unprompted.
+- **Terminology: DM, never GM.** Exempt: the `gamemaster` block type, legacy `[GM]` zone tokens, and quotations from the SRD or the source.
+- **Zero-prep.** Outcomes, positions and rewards are decided in the text, never left to a DM-side die roll or a "the DM decides" placeholder. Player-facing character-creation tables may keep their dice.
+- **Dense boxed text.** Give every beat the players experience its own `[!readaloud]` block, and write NPC speech out verbatim.
+- **Superset rule.** Everything in a Players' Guide page appears in its DM counterpart. Secrets exist only in the DM version.
+- **Profanity.** Characters swear as they would in life, inside quotation marks; the narrator does not. A line or veil agreed at Session 0 overrides this for that table.
 - **Output:** campaign documents are `.md` source files. Convert `.txt` sources to `.md` only when asked.
 
 ## Git

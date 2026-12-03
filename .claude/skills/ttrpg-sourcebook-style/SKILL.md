@@ -25,7 +25,7 @@ Information is stacked within sentences rather than broken apart. Subordinate cl
 - *"The city still has an ambition that its might can no longer support, which only serves to fuel the flames of grim, and ultimately futile, determination."*
 
 **Short sentences are occasional pauses, not landing blows.**
-A short sentence can mark a turn in events ("However, the war has largely drifted into the realm of myth."), but it carries information, and it never delivers a dramatic verdict. For this campaign, `ember-voice` sets the rhythm: about 5% of sentences at 7 words or fewer. "Then the plague came."-style punches are the pattern the user rejected as AI prose.
+A short sentence can mark a turn in events ("However, the war has largely drifted into the realm of myth."), but it carries information, and it never delivers a dramatic verdict. For this campaign, `vecna-voice` sets the rhythm: about 5% of sentences at 7 words or fewer. "Then the plague came."-style punches are the pattern the user rejected as AI prose.
 
 **Appositives and em-dash asides add texture mid-sentence.**
 Rather than a new sentence, extra information is tucked in as an aside:
@@ -52,7 +52,7 @@ Even when describing something once great, its current degraded state is woven i
 Paragraphs frequently balance an opposing pressure: the road is dangerous, *but* merchants still use it. The army is depleted, *but* its reputation intimidates. This "and yet" rhythm recurs constantly and gives the world a sense of lived friction.
 
 **Lists follow the content, not a rhythm.**
-Enumerate as many items as the content has. Don't force a tricolon or build lists for escalation, because chanted triplets are an AI tell (see `ember-voice`). A natural list reads like this:
+Enumerate as many items as the content has. Don't force a tricolon or build lists for escalation, because chanted triplets are an AI tell (see `vecna-voice`). A natural list reads like this:
 
 - *"they marched, negotiated, and conquered"*
 - *"tools, machinery, and above all, weapons"*
@@ -62,11 +62,11 @@ Enumerate as many items as the content has. Don't force a tricolon or build list
 
 ## Header Hierarchy and Structure
 
-Sourcebooks use headers to organize information into scannable layers — a GM should be able to open a page and immediately orient themselves. Structure content using three levels:
+Sourcebooks use headers to organize information into scannable layers — a DM should be able to open a page and immediately orient themselves. Structure content using three levels:
 
 **H2 — Major categories.** The broadest divisions of a topic: `## Geography`, `## History`, `## Culture`, `## Notable Individuals`, `## Quest Hooks`. These define what *kind* of information follows.
 
-**H3 — Named subdivisions.** Specific regions, eras, institutions, or groups within a major category: `### The Northern Reaches`, `### The Founding Age`, `### The Merchant Guilds`. These are the units a GM actually navigates to.
+**H3 — Named subdivisions.** Specific regions, eras, institutions, or groups within a major category: `### The Northern Reaches`, `### The Founding Age`, `### The Merchant Guilds`. These are the units a DM actually navigates to.
 
 **H4 — Individual entries.** Named persons, specific locations, singular events: `#### Commander Aldric Vorne`, `#### The Sunken Quarter`, `#### The Night of Ash`. These are the smallest discrete units — referenced by name, looked up by need.
 
@@ -80,7 +80,7 @@ Sourcebooks use headers to organize information into scannable layers — a GM s
 
 ## Paragraph and Section Rhythm
 
-**Paragraphs run 3–6 sentences.** Each develops one subject or consequence. Avoid one-sentence paragraphs used for emphasis; Ember almost never uses them (see `ember-voice`).
+**Paragraphs run 3–6 sentences.** Each develops one subject or consequence. Avoid one-sentence paragraphs used for emphasis; the campaign voice almost never uses them (see `vecna-voice`).
 
 **Sections follow a general → specific → consequence arc.**
 Open by establishing the overall condition of a place or faction. Zoom into specific geography, events, or individuals. Close on the present-tense implication — the unresolved tension, the current threat, the mood right now.
@@ -99,7 +99,7 @@ These quotes are brief (1–3 sentences), conversational, and slightly sardonic.
 
 ## Clarity Over Atmosphere
 
-Sourcebook prose is a functional document first. A GM may read it mid-session, under pressure, looking for a specific fact. Atmosphere serves the information — it never buries it.
+Sourcebook prose is a functional document first. A DM may read it mid-session, under pressure, looking for a specific fact. Atmosphere serves the information — it never buries it.
 
 **Lead with the fact, follow with the texture.** The reader needs to know what something *is* before they can appreciate how it feels. Establish the concrete reality first, then layer in tone.
 
@@ -108,7 +108,7 @@ Sourcebook prose is a functional document first. A GM may read it mid-session, u
 
 **Flowery language earns its place.** Reserve elevated or metaphor-heavy prose for moments of genuine weight — a culture's defining contradiction, a location's singular strangeness, the emotional core of a history. Applying it uniformly dulls it to nothing.
 
-**Sentences should pass the read-aloud test.** If a GM would stumble reading a sentence at the table, it is too long or too tangled. Subordinate clauses are fine; four of them chained together are not.
+**Sentences should pass the read-aloud test.** If a DM would stumble reading a sentence at the table, it is too long or too tangled. Subordinate clauses are fine; four of them chained together are not.
 
 **Practical details are not beneath the prose.** Trade goods, travel times, who holds power, what people eat, how much things cost — these are the details that make a setting usable. State them plainly when they appear. A sentence like *"The road takes three days in good weather and five in bad"* does more work than a paragraph of atmospheric description of the same road.
 
@@ -128,9 +128,9 @@ Sourcebook prose is a functional document first. A GM may read it mid-session, u
 ## Process
 
 1. Identify the content type: place, person, faction, history, quest hook.
-2. Establish the central tension or contradiction — what makes this interesting to a GM or player.
+2. Establish the central tension or contradiction — what makes this interesting to a DM or player.
 3. Draft with participial or prepositional sentence openers as the default.
 4. Attach consequence to every fact.
-5. Check the rhythm against `ember-voice`: long, accumulative sentences, with no punchy landing lines or one-sentence verdicts.
+5. Check the rhythm against `vecna-voice`: long, accumulative sentences, with no punchy landing lines or one-sentence verdicts.
 6. Close sections with an in-world quote if appropriate.
 7. Return only the prose — no preamble or commentary unless the user asks.

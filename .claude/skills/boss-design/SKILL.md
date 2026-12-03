@@ -132,7 +132,7 @@ then verify Defensive CR and Offensive CR and average them. Boss-specific adjust
 - Solving the Defining Trait should visibly flip the math: the Weakness must produce a felt
   DPR or durability drop, not just a narrative beat.
 - State CR, XP, and the key math (expected HP/AC/attack bonus/DC/DPR per phase) outside the
-  stat block so the GM can tweak.
+  stat block so the DM can tweak.
 
 ### 6. Apply the encounter philosophy
 From framework.md: **spread damage** — never stack more than one damaging feature on the

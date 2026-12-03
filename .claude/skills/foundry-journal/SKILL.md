@@ -1,22 +1,22 @@
 ---
 name: foundry-journal
 description: >
-  Governs FoundryVTT markup and conversion for the Waterdeep Dragon Heist / Mad Mage remix campaign — the Ember block model (readaloud, gamemaster, social, qna, exploration, hazard), and the Ember-style modular markdown (Quest Journals, Location Journals, guides, setting pages) that becomes Foundry JournalEntry/JournalEntryPage documents. Governs the block types used in ALL campaign .md files, not just the JSON-conversion step. Load before writing any block or callout, and before converting a quest journal, location journal, guide, or setting folder to Foundry JSON.
+  Governs FoundryVTT markup and conversion for the Vecna: Eve of Ruin remix campaign — the Ember block model (readaloud, gamemaster, social, qna, exploration, hazard), and the Ember-style modular markdown (chapter journals, location journals, guides, NPC pages) that becomes Foundry JournalEntry/JournalEntryPage documents. Governs the block types used in ALL campaign .md files, not just the JSON-conversion step. Load before writing any block or callout, and before converting a chapter journal, location journal, guide, or NPC folder to Foundry JSON.
 ---
 
 # FoundryVTT Journal Skill
 
-Read `CLAUDE.md` at the repo root first. `adventure-reloaded` owns the *page architecture* of this campaign — what a Quest Journal, Location Journal, or Setting page is, the Milestone Points system, quest-opener and NPC-profile voice, and the full block taxonomy. This skill owns two narrower things instead: the **Ember block model** authors write inline in campaign `.md` (six block types usable in *any* campaign markdown, not just content destined for Foundry), and the **conversion** of a finished Ember-style folder into Foundry JournalEntry/JournalEntryPage JSON.
+Read `CLAUDE.md` at the repo root first. `adventure-reloaded` owns the *page architecture* of this campaign — what a chapter journal, location journal, or NPC page is, the chapter-to-level structure, chapter-opener and NPC-profile voice, and the full block taxonomy. This skill owns two narrower things instead: the **Ember block model** authors write inline in campaign `.md` (six block types usable in *any* campaign markdown, not just content destined for Foundry), and the **conversion** of a finished Ember-style folder into Foundry JournalEntry/JournalEntryPage JSON.
 
 ---
 
 ## Target shape
 
-A **Quest Journal** folder (e.g. `campaign/quests/act-i/finding-floon/`), a **Location Journal** folder (e.g. `campaign/locations/gralhund-villa/`), a guide folder (e.g. `campaign/guides/gm-guide/`), or a setting folder (e.g. `campaign/setting/organizations/`) becomes one Foundry `JournalEntry`. Each `.md` file inside it becomes one `JournalEntryPage`, named from that file's H1. Page order within the entry is whatever a `page_specs` list in `assemble.py`'s config says — for a quest journal that's overview first, then event files in sequence, then `flowchart.md`; `design-notes.md` is left off the list entirely (dropped at conversion, see below).
+A **chapter journal** folder (e.g. `campaign/chapters/02-the-wizards-three/`), a **location journal** folder (e.g. `campaign/locations/<location-slug>/`), a guide folder (e.g. `campaign/guides/dm-guide/`), or an NPC folder (e.g. `campaign/npcs/`) (all names illustrative until the content exists) becomes one Foundry `JournalEntry`. Each `.md` file inside it becomes one `JournalEntryPage`, named from that file's H1. Page order within the entry is whatever a `page_specs` list in `assemble.py`'s config says — for a chapter journal that's overview first, then event files in sequence, then `flowchart.md`; `design-notes.md` is left off the list entirely (dropped at conversion, see below).
 
 **The generated JSON needs `_key` fields.** `references/json-structure.md` describes the document shape but the field is easy to skim past — see the callout at the top of that file. Without it, `foundryvtt-cli` silently produces an empty pack. `assemble.py` already sets it correctly; only worry about this if hand-writing JSON.
 
-**Categories are the exception, not the default.** Leave `categories: []` and every page's `category: null` unless an entry is genuinely long enough to need grouped navigation (many pages, not three or four short ones). A Quest Journal (overview + a handful of events + a flowchart) never needs categories — plain flat pages are simpler to read and maintain. Use in-page `<h2>`/`<h3>`/`<h4>` headings to organize sub-topics *within* a page instead.
+**Categories are the exception, not the default.** Leave `categories: []` and every page's `category: null` unless an entry is genuinely long enough to need grouped navigation (many pages, not three or four short ones). A chapter journal (overview + a handful of events + a flowchart) never needs categories — plain flat pages are simpler to read and maintain. Use in-page `<h2>`/`<h3>`/`<h4>` headings to organize sub-topics *within* a page instead.
 
 **`title.level`** isn't just an in-page heading size — Foundry's own journal sidebar page list indents a page under the nearest preceding lower-level page, giving real parent/child nesting in the nav UI. Use `level: 2` for a page that's conceptually a sub-page of the one immediately before it (e.g. a keyed-room sub-area under its parent area). Default is `level: 1`.
 
@@ -34,9 +34,9 @@ Each block is a blockquote whose first line is `> [!type]`, optionally followed 
 
 | Shorthand | Title | What it holds |
 |---|---|---|
-| `> [!readaloud]` | no title | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech as nested `> >` quotes inside the block. Length fits the moment: a door is two sentences, a dramatic set piece earns many paragraphs. Never GM notes, a summary, or backstory. |
-| `> [!gamemaster]**Title**` | required | Every GM-only note. At the top of an event: the **Gamemaster's Summary** with H4 subsections. Inline in scenes: active ally notes, hidden identities, timing warnings. At the end: **Event Outcomes**, **Next Steps**, and **Milestone**. Further `#### Sub` headings inside the block become additional H4s. |
-| `> [!social]**The Charming Caravanner**` | an epithet | An NPC encounter. GM-facing. An optional first body line `Name (Alignment, Ancestry, pronouns) :: one-line summary` renders as Ember's NPC header. Then: personality and behaviour; topics the NPC will discuss; Insight and other checks. |
+| `> [!readaloud]` | no title | Narration spoken to the players. Second person ("you"), present tense, only what the characters perceive. NPC speech as nested `> >` quotes inside the block. Length fits the moment: a door is two sentences, a dramatic set piece earns many paragraphs. Never DM notes, a summary, or backstory. |
+| `> [!gamemaster]**Title**` | required | Every DM-only note. At the top of an event: the **DM's Summary** with H4 subsections. Inline in scenes: active ally notes, hidden identities, timing warnings. At the end: **Event Outcomes**, **Next Steps**, and **Milestone**. Further `#### Sub` headings inside the block become additional H4s. |
+| `> [!social]**The Charming Caravanner**` | an epithet | An NPC encounter. DM-facing. An optional first body line `Name (Alignment, Ancestry, pronouns) :: one-line summary` renders as Ember's NPC header. Then: personality and behaviour; topics the NPC will discuss; Insight and other checks. |
 | `> [!qna]**Your trade?**` | the terse question | One topic the players raise. The answer is read to the players: an optional narration beat, then the NPC's quoted words. A run of `[!qna]` blocks follows a `[!social]` block. |
 | `> [!exploration]**Title**` | block title | Checks and what they reveal: "Any character who makes a successful DC N Skill check knows…". List items starting `- **Auto:**` / `- **Critical:**` / `- **Advantage:**` / `- **Disadvantage:**` render as complex-check lines. Found items; perceived text as a nested `> >` quote. |
 | `> [!hazard]**Title**` | block title | Combat and danger: creature organisation, per-creature Tactics, ally tactics, Dramatic Moments, traps, ambush rules, area effects. |
@@ -47,7 +47,7 @@ Each block is a blockquote whose first line is `> [!type]`, optionally followed 
 - Leave a blank line between blocks and between a block and surrounding prose.
 - There are no other block types.
 - The old types still render as a fallback, but new and converted text never uses them: `[!narrative]` `[!npc-narrative]` `[!dialogue]` `[!profile]` `[!design]` `[!lore]` `[!info]` `[!warning]` `[!combat]`, and `> **[GM]**` zones.
-- Design rationale goes on the quest's `design-notes.md` page, not in an event.
+- Design rationale goes on the chapter's `design-notes.md` page, not in an event.
 
 ### Event Outcomes
 
@@ -57,14 +57,14 @@ Event Outcomes appear inside a closing `[!gamemaster]` block and replace binary 
 > [!gamemaster]**Event Outcomes**
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Davil Arrested** — mark when … Read by **Davil's Return** and Doom Raiders Mission 3.
+> - **Example Outcome** — mark when … Read by **Another Event** in this chapter. *(Illustrative; use real outcome names once events exist.)*
 ```
 
-Outcome names keep the exact names of the old flags (e.g. "Yagra Courteous", "BD Contact Severed"), so cross-references still match. A later event reads an outcome in its GM text: "If the party marked **BD Contact Severed**…".
+An outcome's name is written once, in bold, and every later reference uses the identical name so cross-references match. A later event reads an outcome in its DM text: "If the party marked **Example Outcome**…".
 
 ### Conditional read-aloud
 
-A conditional readaloud is introduced in the surrounding GM prose: "If X, read or paraphrase the following:", then the `[!readaloud]` block follows immediately.
+A conditional readaloud is introduced in the surrounding DM prose: "If X, read or paraphrase the following:", then the `[!readaloud]` block follows immediately.
 
 ---
 
@@ -84,9 +84,9 @@ A conditional readaloud is introduced in the surrounding GM prose: "If X, read o
 
 ## Conversion rules
 
-- **Relative `.md` links → `@UUID[...]`.** A markdown link between campaign files (`[Berna](../../../setting/notable-figures/.../berna.md)`) becomes a bare-form `@UUID[JournalEntry.<id>]{Display Text}` (or the `.JournalEntryPage.<id>` form for a specific page) once the target has been converted and its ID is known — via the two-pass name→UUID lookup table described under Target shape. `md2html.py` does not do this resolution itself; it's a post-conversion pass over the page HTML.
-- **Blocks → `<section class="block …">`**, per the Ember block model section above. `design-notes.md` **pages** are dropped entirely when converting a quest journal to Foundry JSON — they stay in the repo and in the campaign viewer, they just never get folded into the JournalEntry's `pages` list. (When writing the `assemble.py` config's `pages` list, don't include a `design-notes.md` entry.)
-- **Enrichers are applied only at the JSON-conversion step, never in the `.md` source.** Source markdown stays in plain `dnd-adventure-text` notation ("a DC 15 Wisdom (Perception) check," "2d6 fire damage") — that's what `dnd-adventure-text` and `ember-adventure-style` govern, and it's what the campaign viewer renders as plain prose. When converting a page's HTML for Foundry, replace genuine mechanical instructions with dnd5e's inline enrichers (per https://github.com/foundryvtt/dnd5e/wiki/Enrichers — fetch it if exact syntax is unclear, don't guess from memory):
+- **Relative `.md` links → `@UUID[...]`.** A markdown link between campaign files (`[Name](../../npcs/<folder>/<npc>.md)`, path illustrative) becomes a bare-form `@UUID[JournalEntry.<id>]{Display Text}` (or the `.JournalEntryPage.<id>` form for a specific page) once the target has been converted and its ID is known — via the two-pass name→UUID lookup table described under Target shape. `md2html.py` does not do this resolution itself; it's a post-conversion pass over the page HTML.
+- **Blocks → `<section class="block …">`**, per the Ember block model section above. `design-notes.md` **pages** are dropped entirely when converting a chapter journal to Foundry JSON — they stay in the repo and in the campaign viewer, they just never get folded into the JournalEntry's `pages` list. (When writing the `assemble.py` config's `pages` list, don't include a `design-notes.md` entry.)
+- **Enrichers are applied only at the JSON-conversion step, never in the `.md` source.** Source markdown stays in plain `dnd-adventure-text` notation ("a DC 15 Wisdom (Perception) check," "2d6 fire damage") — that's what `dnd-adventure-text` and `vecna-adventure-style` govern, and it's what the campaign viewer renders as plain prose. When converting a page's HTML for Foundry, replace genuine mechanical instructions with dnd5e's inline enrichers (per https://github.com/foundryvtt/dnd5e/wiki/Enrichers — fetch it if exact syntax is unclear, don't guess from memory):
   - Ability/skill/tool check with a DC: `[[/check ability dc]]`, e.g. `[[/check wis 15]]` or `[[/check acrobatics 15]]` for "a DC 15 Wisdom (Perception) check" / "a DC 15 Acrobatics check".
   - **Passive check** (a static threshold, no roll — e.g. "a passive Perception of 15 or higher" gating whether something is noticed automatically): add the bare `passive` flag instead of writing the number in prose, e.g. `[[/skill perception 15 passive]]`. Don't reach for the active-check form just because a DC-shaped number is present — check whether the source describes something a character *rolls* (active) or a threshold they *already meet or don't* (passive) before picking the enricher.
   - Saving throw with a DC: `[[/save ability dc]]`, e.g. `[[/save dex 15]]` for "a DC 15 Dexterity saving throw".
@@ -94,7 +94,7 @@ A conditional readaloud is introduced in the surrounding GM prose: "If X, read o
   - Healing: `[[/heal formula]]`, e.g. `[[/heal 2d4 + 2]]` for "regains 2d4 + 2 hit points".
   - A named condition used as a formal game term (capitalized per the rules-edition note below — Prone, Paralyzed, Blinded, etc.): `&Reference[name]`, e.g. `&Reference[prone]` — makes it a clickable rules-reference link instead of inert bold/capitalized text.
   - Don't enricher-ify narrative color that merely mentions a number without instructing a roll (e.g. a milestone-table row like "reduced to 5 Hit Points or fewer" describing a story trigger, not a check to make) — only convert genuine "make this roll" or "look up this rule" instructions. When in doubt whether a mention is mechanical instruction or narrative color, leave it as prose rather than force an enricher onto it.
-  - **Not yet applied: Award enrichers** (https://github.com/foundryvtt/dnd5e/wiki/Awards) — `[[/award ...]]` renders a clickable button handing rewards straight to the party, and could fit this campaign's Milestone Points and per-mission gold/renown rewards. Deliberately deferred; do it as its own pass if it's ever adopted, not bundled into an unrelated conversion.
+  - **Not yet applied: Award enrichers** (https://github.com/foundryvtt/dnd5e/wiki/Awards) — `[[/award ...]]` renders a clickable button handing rewards straight to the party, and could fit this campaign's per-chapter level-up and treasure rewards. Deliberately deferred; do it as its own pass if it's ever adopted, not bundled into an unrelated conversion.
 - **Statblocks are never in journals.** Don't transcribe a monster/NPC's game statistics (AC/HP/abilities/actions/etc.) into journal page content, even as reference-only inert HTML — that belongs in an Actor document in a future Bestiary compendium (not yet drafted per `CLAUDE.md`), not journal text. Keep only the surrounding narrative/mechanical-concept prose that isn't the statblock itself. Don't invent statblock-specific CSS for journals.
 - **External website links are stripped to plain text — never hyperlinked.** Whether the source uses `[text](url)` markdown or a raw `<a href>` tag, the converted output keeps only the display text. `md2html.py` does this automatically for markdown-link syntax; a raw `<a href>` written directly in HTML outside a block/`<div>` element will NOT be caught (raw HTML outside those elements isn't otherwise touched) — don't hand-author one and expect it to be stripped.
 - **Images referenced from campaign content** must be copied into the eventual module's own `assets/` folder (not referenced in place), sorted into a subfolder by asset type (e.g. `assets/npcs/`, `assets/maps/`, `assets/items/`), and their paths rewritten to `modules/<module-name>/assets/<type>/<file>.webp`. Add a new typed subfolder if a conversion needs an image that doesn't fit the existing ones.
@@ -102,7 +102,7 @@ A conditional readaloud is introduced in the surrounding GM prose: "If X, read o
 - **Small reference images (portraits, item icons) float, they don't span the page.** For a run of similar small images down a long page, use `<img class="relic-portrait float-right" ...>` or `float-left`, alternating sides on each successive image the way a pull-quote alternates — not stacked full-width `<p><img></p>` blocks. Put `class="clear-both"` on the heading that starts the next entry so floats don't bleed into it.
 - **Don't carry over foreign CSS classes.** Map content to what it actually *is*, in this project's own class vocabulary — read-aloud text renders as `<section class="block readaloud">` no matter what class name a source document (a PDF conversion, an Ember-format reference file) happened to use. Never transcribe a source `class` attribute verbatim from outside this project.
 
-A future WDH-quote convention — verbatim passages quoted from the original *Dragon Heist* text, styled and sourced like a citation block — could reuse `sources/adventure-wdh.json` as its source of truth, the way the original book's own text was used for citation-quotes in a prior project. Not yet adopted here; don't invent citation markup speculatively.
+A source-quote convention (verbatim passages from the published adventure, styled as a citation block) is **not adopted**. `sources/adventure-veor.json` is a private reference copy: quoting it at length in campaign files, or letting it reach a published artifact such as the Pages viewer, is forbidden (see `sources/SOURCE_GUIDE.md`). Do not invent citation markup.
 
 ---
 

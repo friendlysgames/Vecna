@@ -1,12 +1,12 @@
 ---
 name: dnd-adventure-text
 description: >
-  Use this skill whenever writing, editing, or converting TTRPG adventure content — including encounter areas, NPC descriptions, read-aloud text, skill checks, combat blocks, treasure entries, and GM notes. Trigger for any task that produces adventure text: writing dungeon rooms, converting notes into room entries, rewriting encounter text, drafting NPC dialogue for GM use, or adding skill check callouts to adventure prose. Also trigger when the user asks to "write it like a published adventure", "format this as a D&D encounter", or "make this sound like official adventure text". This skill governs prose voice, check notation, condition capitalization, action economy language, and encounter structure. For the HTML class names, sidebar types, callout blocks, narrative divs, and Foundry page/category structure, defer entirely to the foundry-journal skill.
+  Use this skill whenever writing, editing, or converting TTRPG adventure content — including encounter areas, NPC descriptions, read-aloud text, skill checks, combat blocks, treasure entries, and DM notes. Trigger for any task that produces adventure text: writing dungeon rooms, converting notes into room entries, rewriting encounter text, drafting NPC dialogue for DM use, or adding skill check callouts to adventure prose. Also trigger when the user asks to "write it like a published adventure", "format this as a D&D encounter", or "make this sound like official adventure text". This skill governs prose voice, check notation, condition capitalization, action economy language, and encounter structure. For the HTML class names, sidebar types, callout blocks, narrative divs, and Foundry page/category structure, defer entirely to the foundry-journal skill.
 ---
 
 # D&D Adventure Text Style Guide
 
-This skill governs how adventure content is **written and structured** — the prose voice, the grammar of skill checks, the shape of an encounter entry, and the taxonomy of GM-facing information. It is source-system agnostic and applies equally whether the final output is a Foundry journal, a plain markdown file, or a Word document.
+This skill governs how adventure content is **written and structured** — the prose voice, the grammar of skill checks, the shape of an encounter entry, and the taxonomy of DM-facing information. It is source-system agnostic and applies equally whether the final output is a Foundry journal, a plain markdown file, or a Word document.
 
 For **visual formatting** (HTML classes, sidebar callout types, `[!info]` / `[!combat]` blocks, narrative divs, dialogue blocks, NPC portrait blocks, Foundry page structure), see the `foundry-journal` skill. This skill tells you *what to say*. That skill tells you *how to wrap it*.
 
@@ -14,7 +14,7 @@ For **visual formatting** (HTML classes, sidebar callout types, `[!info]` / `[!c
 
 ## Voice and Register
 
-Adventure text addresses the GM directly in second person: "you", "the party", "the characters." It is a colleague briefing a colleague: plain, complete and friendly, never cinematic. Sentence-level voice for every kind of adventure text follows `ember-voice`.
+Adventure text addresses the DM directly in second person: "you", "the party", "the characters." It is a colleague briefing a colleague: plain, complete and friendly, never cinematic. Sentence-level voice for every kind of adventure text follows `vecna-voice`.
 
 **Do:** "The goblins spot the party and draw their weapons."
 **Don't:** "If the goblins see the player characters, they will draw their weapons and prepare to fight."
@@ -22,7 +22,7 @@ Adventure text addresses the GM directly in second person: "you", "the party", "
 - Present tense for descriptions of static spaces and persistent facts.
 - Past tense only for backstory, history, or what has already happened in-world before the party arrived.
 - No padding. Say it once, precisely.
-- Contractions are normal everywhere, as in Ember: most common in NPC speech, common in GM prose, occasional in read-aloud narration.
+- Contractions are normal everywhere, as in published adventures: most common in NPC speech, common in DM prose, occasional in read-aloud narration.
 
 ---
 
@@ -30,7 +30,7 @@ Adventure text addresses the GM directly in second person: "you", "the party", "
 
 Each encounter area or event follows this order. Not every entry needs every section — include only what applies.
 
-1. **Setup paragraph** — who or what is here, their current state, and any relevant environmental detail not in the read-aloud. GM-only.
+1. **Setup paragraph** — who or what is here, their current state, and any relevant environmental detail not in the read-aloud. DM-only.
 2. **Read-aloud** — what the players experience on arrival. See formatting below.
 3. **Creature behavior** — how creatures react, what triggers combat, what triggers flight or surrender.
 4. **Interaction opportunities** — skill checks, social options, puzzle elements.
@@ -38,13 +38,13 @@ Each encounter area or event follows this order. Not every entry needs every sec
 6. **Treasure** — items, coins, valuables.
 7. **Development** — consequences, connections to other areas, what changes if X happens.
 
-Not all of these need explicit headers. Short entries fold multiple sections into tight prose. Only add headers when a section is long enough to risk losing the GM.
+Not all of these need explicit headers. Short entries fold multiple sections into tight prose. Only add headers when a section is long enough to risk losing the DM.
 
 ---
 
 ## Read-Aloud Text
 
-Read-aloud text is what the GM reads or paraphrases to the players. It describes only what the characters can perceive — no hidden information, no stat block names.
+Read-aloud text is what the DM reads or paraphrases to the players. It describes only what the characters can perceive — no hidden information, no stat block names.
 
 Use the `[!readaloud]` block (see `foundry-journal`):
 
@@ -53,11 +53,11 @@ Use the `[!readaloud]` block (see `foundry-journal`):
 > The door opens onto a vaulted chamber. Shelves of crumbling books line every wall, and the air smells of old paper and something sharper — burning.
 ```
 
-A conditional readaloud is introduced in the surrounding GM prose: "If X, read or paraphrase the following:", then the block follows immediately.
+A conditional readaloud is introduced in the surrounding DM prose: "If X, read or paraphrase the following:", then the block follows immediately.
 
 ### Voice
 
-**The voice of all read-aloud text is set by `ember-voice`.** Read it before writing any read-aloud; its rules, numbers and examples override anything here. In short:
+**The voice of all read-aloud text is set by `vecna-voice`.** Read it before writing any read-aloud; its rules, numbers and examples override anything here. In short:
 - Plain, generous, literal description in flowing sentences of about 21 words.
 - The wide shot first, then the person or thing that matters, then their speech or the detail that invites the party to act.
 - NPCs speak in their own chatty words, introduced by a physical action tag.
@@ -173,8 +173,8 @@ State the creature's starting attitude and what changes it:
 ### Surrender and flight
 Describe the trigger condition precisely: "If Glaxby is defeated or three of the four Goblin Warriors fall, the survivors flee the library." Don't use vague language like "if they're losing."
 
-### NPC dialogue (GM-facing)
-Short lines of NPC speech that appear in GM text (not read-aloud) use quotation marks and are presented inline or as a quoted block. These are suggestions, not scripts:
+### NPC dialogue (DM-facing)
+Short lines of NPC speech that appear in DM text (not read-aloud) use quotation marks and are presented inline or as a quoted block. These are suggestions, not scripts:
 
 > "This ain't no place for visitors — turn around and don't come back."
 
@@ -201,7 +201,7 @@ Format example:
 
 ## Development Notes
 
-Use a `***Development.***` subheader for consequences, state changes, and cross-references that the GM needs to track.
+Use a `***Development.***` subheader for consequences, state changes, and cross-references that the DM needs to track.
 
 ```
 ***Development.*** If two of the hobgoblins are defeated, the third attempts to flee through the secret door to area 8 and alert the goblins there.
@@ -255,12 +255,12 @@ If a portcullis or barrier has an unusual resolution method, note that too: "The
 
 ## Block Usage
 
-This skill does not define block HTML or syntax. Use the `foundry-journal` skill for that. However, the *purpose* of different Ember blocks maps to adventure text sections as follows:
+This skill does not define block HTML or syntax. Use the `foundry-journal` skill for that. However, the *purpose* of the campaign's blocks maps to adventure text sections as follows:
 
-| Adventure content | Ember block |
+| Adventure content | Campaign block |
 |---|---|
 | Narration read aloud to players | `[!readaloud]` |
-| GM-only event context, summaries, outcomes, next steps | `[!gamemaster]` |
+| DM-only event context, summaries, outcomes, next steps | `[!gamemaster]` |
 | NPC encounter, personality, roleplaying guidance | `[!social]` |
 | One player topic and NPC answer | `[!qna]` |
 | Skill checks, discoveries, found items | `[!exploration]` |
@@ -275,4 +275,4 @@ This skill does not define block HTML or syntax. Use the `foundry-journal` skill
 - **Don't use "players" when you mean "characters."** The players are at the table. The characters are in the dungeon.
 - **Don't give passive checks as "if the players roll a passive check."** State the threshold: "Characters with a Passive Perception score of 13 or higher notice the trip wire."
 - **Don't write damage as "Xd6 damage."** Always include the average: "7 (2d6) slashing damage."
-- **Don't duplicate content without reason.** If the read-aloud says the room is dark, the GM text doesn't need to say so again — unless the darkness is mechanically significant. If it's magical darkness, the GM needs to know that even though the players only experienced the effect. Repeat something in the GM text only when the underlying cause matters for running the encounter.
+- **Don't duplicate content without reason.** If the read-aloud says the room is dark, the DM text doesn't need to say so again — unless the darkness is mechanically significant. If it's magical darkness, the DM needs to know that even though the players only experienced the effect. Repeat something in the DM text only when the underlying cause matters for running the encounter.
