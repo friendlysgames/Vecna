@@ -1,6 +1,6 @@
 # Character Secrets
 
-To tie the characters directly to the multiversal plot, consider offering each player one of the following secrets. These secrets are designed to become relevant at specific points in the campaign, creating powerful, personal story moments. They are written from the character's perspective to avoid spoilers.
+We suggest you offer each player one of the following secrets, because they tie the characters directly to the multiversal plot. Each secret becomes relevant at a specific point in the campaign and creates a personal story moment. We wrote them from the character's perspective to avoid spoilers.
 
 | d12 | Secret |
 | :---- | :---- |
