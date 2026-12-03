@@ -9,10 +9,6 @@ At the end of Chapter 1 your party gains **Vecna's Link**, a connection to Vecna
 
 The Link connects you to Vecna, the god of secrets, so the secrets you learn along the way can be spent or kept. When your party learns a major secret, your DM will tell you, "You have learned a powerful secret." You feel the secret through the Link, and you decide together whether to spend it or keep it.
 
-- **Spend it.** You release the secret's power into the cosmos. Once per chapter, your party can spend one secret you have learned and choose one of these effects.
-  - **Heroic Surge.** A wave of shared determination gives each of you Heroic Inspiration.
-  - **Moment of Clarity.** The secret's energy reveals a hidden truth, such as a hint about a puzzle you face or an enemy in front of you.
-  - **Reality Rebuke.** The secret's weight briefly unravels an enemy's defenses, which makes that enemy more vulnerable.
-- **Keep it.** You give up the immediate benefit, but you feel that the more secrets you hold, the greater your advantage will be when you finally face the source of your strange connection.
+The Power of Secrets page explains what each secret can do, whether you spend it or keep it.
 
 A spent secret can't be used again.
