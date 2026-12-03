@@ -66,7 +66,6 @@ The portal from the Wizards Three's sanctum opens near Havock's body, and Vecna'
 > [!gamemaster]**DM Notes**
 >
 > - **The Cosmic Horror:** A general of Vecna, also called the Divine Corruptor, this aberration lives on Havock as a parasite. **History of the Multiverse** tells how it got there.
-> - **Havock:** His pantheon is left unnamed, since the gods are shared across worlds under local names.
 > - **Chapter 3:** The portal's distance and duration, the wreck's crew and every encounter are set in **The Lambent Zenith's Last Voyage**.
 
 > [!readaloud]

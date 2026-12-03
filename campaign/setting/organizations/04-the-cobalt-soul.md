@@ -31,6 +31,5 @@ The order's satellite archive in Ank'Harel is the Marquesian archive, inside the
 > [!gamemaster]**DM Notes**
 >
 > - **The foundational secret:** The tome *The First Dichotomy* lies in the private underground vault below the Ank'Harel archive, behind a locked door that few can open. It is the original text of a "secret of making," one of about a dozen primordial truths about how the multiverse was built. The order protects this one, and the Curator of Whispers wants it for Vecna.
-> - **The Curator of Whispers:** The Curator was once a member of the order, which expelled it for stealing forbidden knowledge. It is a rakshasa and is now one of Vecna's generals. This history is the remix's own, and Exandrian canon has no such figure. **History of the Multiverse** tells how the Curator began to infiltrate the order.
-> - **Party reward:** The order makes the party honorary members, and they may use its archives in other cities. This reward comes from the Chapter 4 notes and may change in a rewrite of that chapter.
-> - **Canon note:** This page follows the Critical Role wiki and *Explorer's Guide to Wildemount*. The Chapter 4 notes say Jamil reports to the order's leadership in Wildemount, which is less specific than canon. In canon the order has two equal High Curators, one in Rexxentrum in Wildemount and one in Vasselheim on Issylra.
+> - **The Curator of Whispers:** The Curator was once a member of the order, which expelled it for stealing forbidden knowledge. It is a rakshasa and is now one of Vecna's generals. **History of the Multiverse** tells how the Curator began to infiltrate the order.
+> - **Party reward:** The order makes the party honorary members, and they may use its archives in other cities.
