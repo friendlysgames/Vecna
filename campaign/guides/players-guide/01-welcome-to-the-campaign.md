@@ -1,8 +1,8 @@
 # Welcome to the Campaign
 
-Welcome to your remix of *Vecna: Eve of Ruin*. In this campaign you will hunt the most powerful generals serving Vecna, the Whispered One, who is working to remake the multiverse through the Ritual of Remaking. The generals hold that ritual together. Each one you defeat weakens Vecna and sets the ritual back, which buys the multiverse time.
+Welcome to your remix of *Vecna: Eve of Ruin*. In this campaign you hunt the most powerful generals serving Vecna, the Whispered One, who is working to remake the multiverse through the Ritual of Remaking. Each general is responsible for a critical component of that ritual. Every general you defeat weakens Vecna and sets the ritual back, which buys the multiverse more time. We hope you enjoy the hunt!
 
-The campaign has no artifact hunt. You choose the targets, gather what you need to find them, and go after them across the planes.
+The campaign has no artifact hunt. You go after the generals themselves, gathering intelligence on each one and, as the story goes on, choosing which one to pursue next.
 
 ## Who You Play
 
@@ -14,7 +14,7 @@ The campaign takes your character from 10th level to 20th level. You gain one le
 
 The campaign opens in Neverwinter. There a Vecnan ritual gives your party **Vecna's Link**, a connection to the god of secrets that guides you to each of his generals. The Link is a large part of what makes you the right people for this task, and its own page describes how it works.
 
-From there the story moves to Sigil, the City of Doors. Three archmages, Alustriel Silverhand, Tasha, and Mordenkainen, support your mission from a sanctum in the city. They are your patrons. The sanctum is your home base, a safe place to rest, research and plan your next move.
+From there the story moves to Sigil. Three archmages, Alustriel Silverhand, Tasha, and Mordenkainen, support your mission from a sanctum in the city. They are your patrons. The sanctum is your home base, a safe place to rest, research and plan your next move.
 
 ## How to Use This Guide
 

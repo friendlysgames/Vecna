@@ -4,9 +4,9 @@
 >
 > This page contains significant spoilers for this campaign, and its NPC/Theme Connection column reveals Kas's role. We recommend reading it so that you understand the primary villains and their motivations. Some Dungeon Masters, however, may prefer not to have this full knowledge, so proceed only if you wish to have all the available information up-front instead of learning things as you play.
 
-With expectations set, the next step in Session 0 is to guide your players through creating their 10th-level heroes. These characters are already accomplished individuals, and their past deeds, personal philosophies, and hidden secrets can serve as powerful narrative drivers in the campaign to come. As graduates of the prestigious Van Richten's Academy of Monster Hunters, they share a unique background that has prepared them for the horrors ahead, but may have also left them with scars.
+With expectations set, the next step in Session 0 is to guide your players through creating their 10th-level heroes. These characters are already accomplished individuals, and their past deeds, personal philosophies, and hidden secrets can drive the narrative of the campaign to come. As graduates of the prestigious Van Richten's Academy of Monster Hunters, they share a background that has prepared them for the horrors ahead, but it may also have left them with scars.
 
-The following tables offer suggestions for character flaws and bonds. These are designed to be broad, allowing for easy adaptation to any character concept. More importantly, they are crafted to create resonance, empathy, or conflict with the major NPCs and themes of the "General Hunt" campaign. A character's flaw should be a significant internal obstacle they can strive to overcome, while their bond should be a guiding principle that informs their actions.
+The following tables offer suggestions for character flaws and bonds. We designed them to be broad so that they adapt easily to any character concept, and we crafted them to create resonance, empathy, or conflict with the major NPCs and themes of the General Hunt campaign. A character's flaw should be a significant internal obstacle they can strive to overcome, and their bond should be a guiding principle that informs their actions.
 
 | d20 | Flaw | NPC/Theme Connection |
 | :---- | :---- | :---- |

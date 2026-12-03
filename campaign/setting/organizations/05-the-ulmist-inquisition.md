@@ -6,4 +6,6 @@
 > - **Key members:** None named in the Introduction.
 > - **Featured in:** Not stated in the Introduction.
 
-An ancient order dedicated to rooting out supernatural evil across the planes. The Inquisition was instrumental in the first defeat of Strahd von Zarovich in Barovia. With their namesake now gone, the order has expanded its mission. Graduates of Van Richten's Academy are often recruited into their ranks, and the Inquisition sees the threat of Vecna as the ultimate test of their purpose.
+The Ulmist Inquisition is an ancient order dedicated to rooting out supernatural evil across the planes. It was instrumental in the first defeat of Strahd von Zarovich in Barovia. With its namesake now gone, the order has expanded its mission. It often recruits graduates of Van Richten's Academy into its ranks.
+
+The Inquisition sees the threat of Vecna as the ultimate test of its purpose.

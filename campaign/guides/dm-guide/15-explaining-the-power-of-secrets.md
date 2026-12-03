@@ -1,6 +1,6 @@
 # Explaining the Power of Secrets to Players
 
-The first time the party learns one of the campaign's major secrets (likely in Chapter 1 with Indrina, Sarcelle, or Umberto), it's the perfect moment to introduce this unique mechanic. After you confirm that they have learned the secret, read the following aloud to the players:
+The first time the party learns one of the campaign's major secrets, likely in Chapter 1 with Indrina, Sarcelle, or Umberto, is the perfect moment to introduce this unique mechanic. We recommend you introduce it then. Confirm that the party has learned the secret, and then read the following aloud to the players:
 
 > [!readaloud]
 > As this new, profound knowledge settles into your mind, you feel a strange resonance with the metaphysical link you share with Vecna. It's as if the secret has a tangible weight, a power all its own. You understand instinctively that your connection to the god of secrets allows you to manipulate this weight.
