@@ -10,7 +10,7 @@
 > - **Rule, psychic wind:** A storm of thought forces a DC 15 Intelligence saving throw.
 > - **Rule, silver cord:** A githyanki silver sword can cut a projected traveler's cord and kill them.
 
-The Astral Sea is the campaign's name for the Astral Plane, a realm of thought and dream that links the Material Plane to the Outer Planes. It is also called the Silver Void.
+The Astral Sea, also called the Astral Plane and the Silver Void, is a realm of thought and dream that links the Material Plane to the Outer Planes.
 
 **At a Glance**
 

@@ -31,7 +31,7 @@ Lord Loren Soth, the Knight of the Black Rose, ranked among the greatest Knights
 
 ## The Garrison
 
-Soth's undead hold the keep, and **Lord Soth's Legion** describes the rest of his force.
+Soth's undead hold the keep, and **Lord Soth's Legion** describes the whole garrison.
 
 - **The skeletal knights:** The thirteen who died with Soth rose again to serve him.
 - **Wersten Kern:** Once captain of Soth's guard, he now stands watch as one of the skeletal knights.
@@ -41,7 +41,7 @@ Soth's undead hold the keep, and **Lord Soth's Legion** describes the rest of hi
 
 ## Characters of Interest
 
-**Lord Soth** (lawful evil, he/him). The Knight of the Black Rose is a silent, brooding presence, and his undead legions treat him as their absolute master. Sorrow, cold rage and apathy move him, with a flicker of old knightly pride when worthy foes stand against him. He's a general of Vecna and will use all his power against anyone who invades his keep.
+**Lord Soth** (lawful evil, he/him). The Knight of the Black Rose is a silent, brooding presence, and the undead of the keep treat him as their absolute master. Sorrow, cold rage and apathy move him, with a flicker of old knightly pride when worthy foes stand against him. He's a general of Vecna and will use all his power against anyone who invades his keep.
 
 **Eleos** (Irda, he/him). An Irda monk of the Way of Mercy and a follower of Mishakal, the goddess of healing, Eleos is calm and gentle. He's a stealthy scout who uses shapeshifting to infiltrate and gather intelligence, and he avoids combat except as a last resort. Eleos grieves for the souls of the Cataclysm's victims and allies with the party to stop their desecration and bring peace to a land scarred by evil.
 
