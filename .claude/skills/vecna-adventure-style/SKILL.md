@@ -281,6 +281,6 @@ Rules specific to this campaign. They add to the sections above and invent no ne
 - **Secrets are gated like any other discoverable fact.** Each chapter highlights specific secrets, learned through social interaction, investigation or showing empathy. Gate each with the usual "Any character who …" sentence, then add the DM line: tell the player, "You have learned a powerful secret." Name the secret flatly (`vecna-voice` 2b). The spend and keep rules are in the facts sheet; do not restate them per chapter.
 - **The Link is narrated as a sensation.** Write Link beats in plain second person (a pull, a dream, a physical feeling that grows near the target). Do not add rules.
 - **Dread by content.** Apply `vecna-voice` 2b. The scarier the thing, the plainer the sentence.
-- **Check Non-Deadly Resolutions** (Introduction, Running the Adventure) before writing a fight that the party could end another way.
+- **Check Non-Deadly Resolutions** (DM Guide, Non-Deadly Resolutions page) before writing a fight that the party could end another way.
 - **Levels 10 to 20.** Encounters are tier 3 and tier 4. Route all balancing through `cr2-encounter-builder` and boss work through `boss-design`. Never write encounter numbers from memory.
 - **Chapter 11 and Chapter 9** have no written mechanics yet. If a draft needs one, stop and ask.

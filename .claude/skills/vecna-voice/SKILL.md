@@ -89,7 +89,7 @@ These are ranges, not floors. Going long is as much a failure as going choppy.
 
 ## 2b. Vecna Tone
 
-The campaign is high fantasy heroics with cosmic and gothic horror: urgency, encroaching dread, and content that is grim and sometimes deeply unsettling (Introduction, Setting Expectations). Themes are sacrifice, temptation, and evil as a subtle, corrupting influence born of ambition, pride and despair. This layer sits on top of the plain narrator. It does not replace it.
+The campaign is high fantasy heroics with cosmic and gothic horror: urgency, encroaching dread, and content that is grim and sometimes deeply unsettling (DM Guide, Setting Expectations). Themes are sacrifice, temptation, and evil as a subtle, corrupting influence born of ambition, pride and despair. This layer sits on top of the plain narrator. It does not replace it.
 
 1. **Dread comes from content, not adjectives.** Show what is wrong: a ward that has been unpicked from the inside, a prisoner who knows your name. Do not tell the table the room feels ominous.
 2. **Restraint scales the horror.** The more disturbing the thing, the plainer the sentence. A flat description of what the party sees lands harder than an elaborate one.

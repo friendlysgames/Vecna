@@ -25,19 +25,19 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 - **Patrons:** The Wizards Three in Sigil: Alustriel Silverhand, Tasha, and **Kas posing as Mordenkainen** (revealed in Chapter 9).
 - **Central mechanic:** *The Power of Secrets.* Secrets learned in play can be spent for a one-time effect, or kept for a cumulative bonus against Vecna in Chapter 11.
 
-| Ch. | Level | Title (per outline) | Setting | General or threat |
+| Ch. | Level | Title (remix, per Introduction) | Setting | General or threat |
 |---|---|---|---|---|
 | 1 | 10 | Return from Neverdeath Graveyard | Neverwinter, Shadowfell | Jerot Galgin and the Vecnan cult |
 | 2 | 11 | The Wizards Three | Sigil, Underdark | Ker-arach, the spiderdragon |
 | 3 | 12 | The Lambent Zenith's Last Voyage | Astral Sea | Cosmic Horror |
-| 4 | 13 | The Ruined Colossus | Exandria (Ank'harel) | Curator of Whispers (ally: J'mon Sa Ord) |
-| 5 | 14 | Death House (The House on Gryphon Hill) | Mordent | Creature Strahd (ally: Alchemist Strahd) |
-| 6 | 15 | Night of Blue Fire (Dargaard Keep) | Krynn | Lord Soth (ally: Eleos) |
+| 4 | 13 | The Curator's Gambit | Exandria (Ank'harel) | Curator of Whispers (ally: J'mon Sa Ord) |
+| 5 | 14 | The House on Gryphon Hill | Mordent | Creature Strahd (ally: Alchemist Strahd) |
+| 6 | 15 | The Sorrow of Dargaard Keep | Krynn | Lord Soth (ally: Eleos) |
 | 7 | 16 | Tomb of Wayward Souls | Oerth | Rerak, the False Lich |
 | 8 | 17 | The Dragon Queen's Pride | Avernus | Windfall, Champion of Tiamat |
 | 9 | 18 | The Betrayer Revealed | Sigil | Kas's betrayal |
 | 10 | 19 | The War of Pandesmos | Pandemonium | Kas, at the Cave of Shattered Reflection |
-| 11 | 20 | Eve of Ruin (Sigil) | Sigil Penumbra | Vecna the Archlich |
+| 11 | 20 | The Spire of Secrets | Sigil Penumbra | Vecna the Archlich |
 
 ---
 
@@ -46,7 +46,10 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | Path | Contents |
 |---|---|
 | `campaign/Chapter_by_chapter_remix_1.txt` | The 11-chapter outline. Treat as the master plot. |
-| `campaign/1._Introduction.md` | Chapters 0.1 to 0.3: Session 0, character flaws, bonds and secrets, the multiverse primer, factions, history timeline, Vecna's roleplaying notes, adventure summary, Vecna's Link, the Power of Secrets. |
+| `campaign/guides/dm-guide/` | 17 pages: Session 0, triggers, character flaws, bonds and secrets (full tables), secret explanations, history of the multiverse, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions. |
+| `campaign/guides/players-guide/` | 8 pages: welcome, setting expectations, flaws, bonds, secrets, Vecna's Link, the Power of Secrets, milestone progression. Spoiler-free. |
+| `campaign/setting/multiverse/` | 13 pages: lore of the multiverse and one page per plane, world or realm. |
+| `campaign/setting/organizations/` | 8 pages: factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, forces of Tiamat. |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
@@ -64,7 +67,8 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-notes.md   (one Foundry Journal Entry per chapter)
 campaign/locations/slug/     area-overview.md and keyed rooms
 campaign/npcs/               NPC pages
-campaign/guides/             players-guide, dm-guide, secrets tracker
+campaign/guides/             players-guide/, dm-guide/, secrets tracker
+campaign/setting/            multiverse/, organizations/   (lore and faction pages)
 ```
 
 `sources/` holds the published adventure JSON and `sources/SOURCE_GUIDE.md`, which maps it. Read the guide before working from the source. Remix planning drafts such as the Sigil gazetteer live in `campaign/` as `.txt`, not in `sources/`.
@@ -75,17 +79,18 @@ campaign/guides/             players-guide, dm-guide, secrets tracker
 
 Resolve these before treating the files as final. Do not silently pick a side.
 
-- **Chapter titles differ between files.** Chapter 4 is "The Ruined Colossus" (outline) vs "The Curator's Gambit" (introduction). Chapter 6 is "Night of Blue Fire" vs "The Sorrow of Dargaard Keep". Chapter 11 is "Eve of Ruin" vs "The Spire of Secrets".
+- **Chapter titles (resolved).** The Introduction's titles are the remix titles: The Curator's Gambit (4), The House on Gryphon Hill (5), The Sorrow of Dargaard Keep (6), The Spire of Secrets (11). The outline's The Ruined Colossus, Death House, Night of Blue Fire and Eve of Ruin are the source adventure's own chapter names, tagged "(Remixed to ...)". The outline `.txt` is left as is.
+- **Vecna's Grasp.** It is a dungeon that ends Chapter 10 (user ruling); the Sigil Penumbra is Chapter 11. Outline line 55 says the Grasp is now the Sigil Penumbra, and the Chapter 10 summary does not mention it. Unresolved in the outline.
 - **NPC profiles are incomplete.** None exist for Chapter 9. The Chapter 5 section says the Strahd profiles are "in the previous document", which is not in the repo.
 - **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) is a draft and has not been checked against the other files.
-  - Its Planescape factions (Harmonium, Mercykillers, Dustmen, Fraternity of Order, Society of Sensation, Athar, Xaositects, Believers of the Source) do not appear in `1._Introduction.md` or the outline.
+  - Its Planescape factions (Harmonium, Mercykillers, Dustmen, Fraternity of Order, Society of Sensation, Athar, Xaositects, Believers of the Source) do not appear in the guides, the setting pages or the outline.
   - Its "Running Sigil" callout cites "Magic in the Sanctum" in Chapter 2. The Chapter 2 draft (`drafts/chapter-2-the-wizards-three.md`, line 141) has those rules under the heading "Magic in Sigil". Pick one name and fix the citation.
   - Its wards are not tied to the Chapter 11 "Sigil Penumbra" (distorted districts built from Vecna's stolen secrets). Decide whether the Penumbra reuses them.
 - **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
   - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
   - `sigil-side-quests.md` expands the gazetteer's other hooks. It assumes the Cobalt Soul and Alustriel as faction hand-offs.
   - The *Chime of Exile* (Kas's banishment device) appears only in the Chapter 2 draft, not in the outline or introduction.
-- **Viewer scope (decided).** The viewer shows only finished campaign content, currently just `1._Introduction.md`. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
+- **Viewer scope (decided).** The viewer shows only finished campaign content, the guides and setting journals. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---
 
@@ -130,6 +135,7 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **Plan before drafting.** Agree an outline for a chapter or section before writing its prose.
 - **Wait to be asked.** Finish the current task, then stop. Do not start the next chapter or section unprompted.
 - **Terminology: DM, never GM.** Exempt: the `gamemaster` block type, legacy `[GM]` zone tokens, and quotations from the SRD or the source.
+- **Delegate.** Do not do the work in the main session; use the specialised agents in `.claude/agents/` (source-researcher, journal-converter, prose-drafter, prose-polisher, consistency-checker, encounter-builder, rules-lookup).
 - **Zero-prep.** Outcomes, positions and rewards are decided in the text, never left to a DM-side die roll or a "the DM decides" placeholder. Player-facing character-creation tables may keep their dice.
 - **Dense boxed text.** Give every beat the players experience its own `[!readaloud]` block, and write NPC speech out verbatim.
 - **Superset rule.** Everything in a Players' Guide page appears in its DM counterpart. Secrets exist only in the DM version.

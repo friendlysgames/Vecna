@@ -10,7 +10,7 @@ Rebuilds the Campaign Viewer, a single-page HTML browser for the campaign's fini
 
 ## What the viewer shows
 
-**Finished campaign content only.** The viewer shows every `.md` file under `campaign/` (skipping `campaign/structure/`). Today that is just `campaign/1._Introduction.md`. Planning documents (the chapter outline and the NPC profiles) are `.txt` and are ignored. If a planning document is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
+**Finished campaign content only.** The viewer shows every `.md` file under `campaign/` (skipping `campaign/structure/`). Planning documents (the chapter outline and the NPC profiles) are `.txt` and are ignored. If a planning document is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 **Never include the source.** `sources/adventure-veor.json` is a private reference copy of a published adventure (see `sources/SOURCE_GUIDE.md`). The viewer reads only `campaign/`, so the source does not reach it. Do not change the script to read `sources/`, and do not paste source text into a campaign page that will be published.
 
