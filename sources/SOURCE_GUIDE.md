@@ -96,13 +96,13 @@ The Astral Sea (8260, 8311), the wreck of the *Lambent Zenith* (8360), and the h
 
 ### Chapter 5 (`data[5]`, line 16777)
 **Barovia, not Mordent.** Death House with its haunting mechanics (17053, 19660), Sarusanda's company, the Ulmist Inquisition, and a final meeting with Strahd (19946).
-- Sarusanda, an Ulmist inquisitor, is the main NPC (secret at ~16824: her father joined the priests of Osybus). The Ulmist Inquisition is also a faction in the remix introduction, so this is a ready bridge.
+- Sarusanda, an Ulmist inquisitor, is the main NPC (secret at ~16824: her father joined the priests of Osybus). **The Ulmist Inquisition was cut from the remix** (user ruling), so there is no faction bridge.
 - **Consult** for the house layout, hauntings, and how Strahd's presence is handled.
 - **Remix:** moved to Mordent and the House on Gryphon Hill, with the Alchemist and Creature Strahd, the Weathermays, Azalin and the Apparatus. **None of those names appear in the source** (**remix only**). Source Strahd is a single villain, so the split-soul premise is new.
 
 ### Chapter 6 (`data[6]`, line 20015)
 Krynn: the Peylon Tree (20146), Bittergrass Fen (22930), the Blue Fire Wardens (22958), and **Three Moons Vault** (23144, the longest section in the adventure). Teremini Nightsedge is tied to the vault and talks to Lord Soth through a scrying sphere (~27888); her vault entry is at 22948. Soth is in the dossier (40730), and Dargaard Keep itself is mentioned only in passing.
-- **Consult** for the Wardens, the vault layout, and Soth's background.
+- **Consult** for the Wardens, the vault layout, and Soth's background. **The Blue Fire Wardens were cut from the remix** (user ruling): use the source for facts only.
 - **Remix:** the setpiece moves to Dargaard Keep itself with a Soul Siphon aimed at Tarsis and the Irda monk Eleos. **Eleos, Tarsis and the Soul Siphon are remix only.** The source's resistance leader and werewolf allies may be adapted for Eleos's role.
 
 ### Chapter 7 (`data[7]`, line 29350)
@@ -167,3 +167,33 @@ Reunion in Sigil (36731), **Vecna's Grasp** with its unrealities (36762), three 
 - **Before touching a general:** read its source write-up and its Appendix B entry if it has one.
 - **When two of our files disagree:** the source breaks ties only for facts the source states. For remix-only elements there is nothing to check, so the user decides.
 - **Before quoting a rule or stat block:** look it up with `rules-lookup`. This file does not contain stat blocks.
+
+---
+
+## The whole-campaign reference (`sources/whole-campaign-reference.json`)
+
+The user's earlier write-up of the whole remix as a Foundry JournalEntry export: 13 pages, about 209,000 words. Private, like the source JSON. Read it with `python3 -I`: `pages[i].name` and `pages[i].text.content` (HTML). Take names, places, history, institutions and cast from it. Do not take encounters, area keys or structure: Chapters 5, 6 and 10 are due for rewrites, and the user says the rest may change.
+
+| `pages[i]` | Page | Status against the repo | Setting facts to mine |
+|---|---|---|---|
+| 0 | Chapter 1: Return from Neverdeath Graveyard | A longer, different version than `drafts/chapter-1-...md` (about 25,000 words against 11,000; same skeleton, adds Character Advancement and Power of Secrets sections) | Neverwinter, Dagult Neverember, the Neverdeath and Dolindar catacombs, the Neverwinter cell, Escher Belasco |
+| 1 | Chapter 2: The Wizards Three | Same text as `drafts/chapter-2-the-wizards-three.md` (98% word-run overlap) | Sigil, the Wizards Three, Lolth, the Chime of Exile |
+| 2 | Sigil Gazetteer: The City of Doors | Same text as `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` (99%) | Six wards, locations, faction headquarters |
+| 3 | Chapter 3: The Lambent Zenith's Last Voyage | Close to the draft (84%); the ending is revised, with more on Merrith Shadowblade ("Talking to Merrith Shadowblade", "Accessing the General", "Returning to Sigil") | The Astral Sea, the Lambent Zenith |
+| 4 | Sigil Side Quests | A longer version of `drafts/sigil-side-quests.md` (about 10,800 words against 7,400; the same six quests, each split into more parts) | Sigil's districts and denizens |
+| 5 | Chapter 4: The Curator's Gambit | Remixed, original to the remix | Ank'harel, J'mon Sa Ord, the Cobalt Soul, the Curator, a "Secret of Making" per general |
+| 6 | Chapter 5: Old Shadows Surface | Remixed, due for a heavy rewrite | Domains of Dread, the Mists, the Dark Powers, Mordent, Heather House, the House on Gryphon Hill, the Weathermays, Azalin, the Alchemist, the Creature, the Apparatus, Van Richten's Academy at Argynvostholt, the Vistani |
+| 7 | Chapter 6: Shadow of the Black Rose | Remixed, due for a heavy rewrite | Dargaard Keep in Nightlund, Soth's history, the Soul Siphon, Eleos. **Tarsis never appears.** |
+| 8 | Chapter 7: Tomb of Wayward Souls | Remixed with small changes; a few leftover rod phrases | The Isle of Serpents, the Tomb of Wayward Souls, Rerak |
+| 9 | Chapter 8: The Dragon Queen's Pride | Remixed | Avernus, the Red Belvedere, Soul Anchors, Windfall, "Secrets and Lore" |
+| 10 | Chapter 9: The Betrayer Revealed | Remixed | The Howling Dark, Kas's betrayal |
+| 11 | Chapter 10: The War of Pandesmos | Half remixed; due for a rewrite. No Lolth, Camlash, Miska, Carapace Ridge or Hurricane Tower | Pandemonium, the war, Vecna's Grasp (Part 3) |
+| 12 | Chapter 11: Eve of Ruin | Remixed | The Penumbra, a parasitic demiplane overlaid on Sigil with three districts and three Secret Anchors; the Spire's apex |
+
+**Chapter titles.** The reference names Chapter 5 "Old Shadows Surface", Chapter 6 "Shadow of the Black Rose" and Chapter 11 "Eve of Ruin". The Introduction's titles (The House on Gryphon Hill, The Sorrow of Dargaard Keep, The Spire of Secrets) are the remix titles in this repo. Setting pages cite the Introduction's titles.
+
+**Generals' numbering.** Chapter 6 says five generals have been struck down, Chapter 7 calls Rerak the sixth, and Chapter 8 calls Windfall the seventh and final. The numbering is inconsistent; the user has not ruled.
+
+## The Deities of Exandria file (`sources/deities-of-exandria.txt`)
+
+Epithets and provinces only, no names or lore beyond that. Matching an epithet to a multiverse deity is our job, verified with `rules-lookup`. The gods are shared across worlds under local names (user ruling, recorded in `vecna-facts.md`). Never paste the file.

@@ -77,7 +77,13 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
 
 ## Factions (`campaign/setting/organizations/`)
 
-The Wizards Three. Vecnan Cults (Cult of the Whispered One). The Cobalt Soul (Exandria). The Ulmist Inquisition. The Blue Fire Wardens. Lord Soth's Legion. Forces of Tiamat. In Chapter 10: Kas's Ambush Force and Vecna's Last Guard.
+The Wizards Three. Vecnan Cults (Cult of the Whispered One). The Cobalt Soul (Exandria). Lord Soth's Legion. Forces of Tiamat. Van Richten's Academy of Monster Hunters. Lolth's Forces. In Chapter 10: Kas's Ambush Force and Vecna's Last Guard.
+
+The Ulmist Inquisition and the Blue Fire Wardens were cut from the remix (user ruling). They appear in the source adventure only, and neither appears in the whole-campaign reference. Do not add them back.
+
+## The gods are shared across worlds (user ruling)
+
+Exandria's gods are the multiverse's gods under local names. One god, many names: a Faerûnian deity and an Exandrian deity with matching portfolios are the same being. Verify each epithet-to-name match against published canon (`rules-lookup`) before a page states it. `sources/deities-of-exandria.txt` gives epithets only, so never paste it.
 
 ## Ritual components and devices
 

@@ -49,7 +49,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/guides/dm-guide/` | DM Guide: Session 0, triggers, character flaws, bonds and secrets (flaws and bonds in full tables, secrets trimmed to the party's chosen three), secret explanations, history of the multiverse, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions. |
 | `campaign/guides/players-guide/` | 8 pages: welcome, setting expectations, flaws, bonds, secrets, Vecna's Link, the Power of Secrets, milestone progression. Spoiler-free. |
 | `campaign/setting/multiverse/` | 13 pages: lore of the multiverse and one page per plane, world or realm. |
-| `campaign/setting/organizations/` | 8 pages: factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, forces of Tiamat. |
+| `campaign/setting/organizations/` | 6 pages: factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Lord Soth's Legion, forces of Tiamat. The Ulmist Inquisition and the Blue Fire Wardens were cut (user ruling). Four more faction pages are planned (Academy, Lolth's Forces, Kas's Ambush Force, Vecna's Last Guard). |
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
@@ -60,6 +60,8 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `sources/SOURCE_GUIDE.md` | Our own map of the source adventure. **Read it before writing or changing any chapter, encounter, NPC or location.** |
 | `sources/campaign-bible.md` | The party profile: the four PCs, their secrets and arcs. DM-only, contains Kas spoilers, private. |
 | `sources/adventure-veor.json` | Private reference copy of the published adventure (5etools JSON). Private use only: do not quote it at length in campaign files or publish it, and keep this repository private while it is here. It has no stat blocks. |
+| `sources/whole-campaign-reference.json` | Private reference: the user's earlier whole-campaign write-up as a Foundry JournalEntry export (13 pages: Chapters 1 to 11, the Sigil Gazetteer, the Sigil side quests). Several chapters are due for rewrites, so use it for lore (names, places, history, institutions), not for structure or encounters. Read it with `python3 -I`, never paste from it. Its chapter titles differ from the Introduction's; see `sources/SOURCE_GUIDE.md`. |
+| `sources/deities-of-exandria.txt` | Private reference: epithets and provinces of Exandria's gods. Our own prose names deities; never paste the file. The gods are shared across worlds under local names (see `vecna-facts.md`). |
 | `scripts/source_section.py` | Reads one section of the source as plain text. `python3 scripts/source_section.py "<section>"`. |
 
 ### Target layout for new content (created only when content is written)
@@ -142,6 +144,7 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **Dense boxed text.** Give every beat the players experience its own `[!readaloud]` block, and write NPC speech out verbatim.
 - **Superset rule.** Everything in a Players' Guide page appears in its DM counterpart. Secrets exist only in the DM version.
 - **Profanity.** Characters swear as they would in life, inside quotation marks; the narrator does not. A line or veil agreed at Session 0 overrides this for that table.
+- **Start every session from the latest handoff only.** Read the most recent `session N handoff.md` (the highest N) and none of the earlier ones.
 - **Output:** campaign documents are `.md` source files. Convert `.txt` sources to `.md` only when asked.
 
 ## Git
