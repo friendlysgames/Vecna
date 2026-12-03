@@ -2,17 +2,19 @@
 
 Usage (from anywhere):
     SCRATCH=<scratchpad> python3 -I scripts/research/bundle.py <slug> \
-        --wiki "Title One;Title Two" --alias "Alias One;Alias Two" [-i] [--max-hits 300]
+        --wiki "Title One;Title Two" --alias "Alias One;Alias Two" [--wikis forgottenrealms,criticalrole] [-i] [--max-hits 300]
 
 Writes $SCRATCH/research/<slug>/ with:
-    wiki.txt            the wiki pages named by --wiki (redirects followed), then up to 20
-                        linked pages that mention an alias at least 3 times (first 5,000 chars)
+    wiki.txt            each page named by --wiki, from every indexed wiki that has it (redirects
+                        followed; the header names the wiki), then up to 20 linked pages from the
+                        first wiki that had one, if they mention an alias at least 3 times
+                        (first 5,000 chars). --wikis limits which wikis are searched
     campaign-hits.txt   every line of the campaign files that matches an alias, as file:line
     source-hits.txt     the same for sources/adventure-veor.json
     reference-hits.txt  the same for the whole-campaign reference, as ref/NN.txt:line
     summary.txt         what was found and what was not
 
-Needs the offline wiki index (scripts/fandom-dump/README.md). The reference is extracted to
+Needs at least one offline wiki index in $SCRATCH/fandom-dump/<wiki>.sqlite (scripts/fandom-dump/README.md). The reference is extracted to
 plain text once, into $SCRATCH/ref/NN.txt (page NN of sources/whole-campaign-reference.json).
 SCRATCH defaults to /tmp/vecna-scratch. Bundles are research input: they hold wiki text
 (CC BY-SA) and private-source lines, so keep them in the scratchpad and never commit them.
@@ -49,18 +51,19 @@ max_hits = int(arg('--max-hits', '300'))
 flags = re.I if '-i' in sys.argv else 0
 rx = re.compile('|'.join(r'(?<![\w])' + re.escape(a) + r'(?![\w])' for a in aliases), flags)
 
-dbpath = S + '/fandom-dump/frwiki.sqlite'
-db = sqlite3.connect(dbpath) if os.path.exists(dbpath) else None
+wikis_arg = arg('--wikis')
+dbdir = S + '/fandom-dump'
+names = [w.strip() for w in wikis_arg.split(',')] if wikis_arg else sorted(os.path.basename(p_)[:-7] for p_ in glob.glob(dbdir + '/*.sqlite'))
+dbs = {n: sqlite3.connect(f'{dbdir}/{n}.sqlite') for n in names if os.path.exists(f'{dbdir}/{n}.sqlite')}
 
 
-def getwiki(t, seen=0):
-    if db is None:
-        return None, None
-    r = db.execute("select title,redirect,text from pages where title=? and ns=0", (t,)).fetchone()
+def getwiki(name, t, seen=0):
+    """Return (title, text) for page t in wiki `name`, following redirects, or (None, None)."""
+    r = dbs[name].execute("select title,redirect,text from pages where title=? and ns=0", (t,)).fetchone()
     if not r:
         return None, None
     if r[1] and seen < 3:
-        return getwiki(r[1], seen + 1)
+        return getwiki(name, r[1], seen + 1)
     return r[0], r[2]
 
 
@@ -122,34 +125,39 @@ def hits(files, name):
 OUT = f'{S}/research/{slug}'
 os.makedirs(OUT, exist_ok=True)
 
-# wiki.txt
+# wiki.txt: every named page from every indexed wiki, then linked pages from the first wiki that had one
 found = []
 with open(f'{OUT}/wiki.txt', 'w', encoding='utf8') as f:
-    if db is None:
-        f.write(f'NO WIKI INDEX at {dbpath}. Build it first (scripts/fandom-dump/README.md).\n')
+    if not dbs:
+        f.write(f'NO WIKI INDEX in {dbdir}. Build one first (scripts/fandom-dump/README.md).\n')
     main = None
+    main_wiki = None
     for t in wtitles:
-        title, text = getwiki(t)
-        if not text:
-            f.write(f'NOT FOUND: {t}\n\n')
-            continue
-        if title in found:
-            continue
-        found.append(title)
-        f.write(f'=== WIKI PAGE: {title}\n\n{text}\n\n')
-        if main is None:
-            main = text
+        hit = False
+        for name in dbs:
+            title, text = getwiki(name, t)
+            if not text:
+                continue
+            hit = True
+            if (name, title) in found:
+                continue
+            found.append((name, title))
+            f.write(f'=== WIKI PAGE [{name}]: {title}\n\n{text}\n\n')
+            if main is None:
+                main, main_wiki = text, name
+        if not hit:
+            f.write(f'NOT FOUND in any wiki ({", ".join(dbs) or "none indexed"}): {t}\n\n')
     extra = 0
     for t in links(main):
-        if extra >= 20 or t in found:
-            continue
+        if extra >= 20 or main_wiki is None:
+            break
         if re.match(r'^\d+ DR$|^\d{1,4} DR\b', t):
             continue
-        title, text = getwiki(t)
-        if text and len(rx.findall(text)) >= 3 and len(text) > 600:
-            found.append(title)
+        title, text = getwiki(main_wiki, t)
+        if text and (main_wiki, title) not in found and len(rx.findall(text)) >= 3 and len(text) > 600:
+            found.append((main_wiki, title))
             extra += 1
-            f.write(f'=== LINKED WIKI PAGE (first 5000 chars): {title}\n\n{text[:5000]}\n\n')
+            f.write(f'=== LINKED WIKI PAGE [{main_wiki}] (first 5000 chars): {title}\n\n{text[:5000]}\n\n')
 
 # campaign, source and reference hits
 patterns = ['campaign/**/*.md', 'campaign/*.txt', 'drafts/*.md', 'sources/campaign-bible.md', 'sources/SOURCE_GUIDE.md']
