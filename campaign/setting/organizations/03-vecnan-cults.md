@@ -12,4 +12,4 @@ The Vecnan cults, known collectively as the **Cult of the Whispered One**, are d
 
 **Jerot Galgin** leads the Neverwinter cell, the first of these groups the party faces.
 
-The cells answer to no single voice, and each one gathers secrets for Vecna on its own.
+They are not a monolithic organization, and each cell gathers secrets for Vecna.

@@ -12,4 +12,4 @@ The forces of Tiamat are the legions of devils, dragons, and cultists who serve 
 
 **Tiamat** is the five-headed Queen of Evil Dragons. **Windfall** is her champion.
 
-Tiamat's alliance with Vecna is temporary and business-like, and both sides know it.
+Vecna's pact with Tiamat is purely transactional.

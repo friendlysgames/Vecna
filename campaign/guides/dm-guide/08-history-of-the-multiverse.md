@@ -42,7 +42,7 @@ Alustriel's investigation revealed the terrifying scope of the threat, though sh
 
 ## Days Ago: The Eve of Ruin
 
-Vecna's plan entered its final stages. The power flowing from his generals' operations reached a crescendo, which made the threat imminent and palpable.
+Vecna's plan entered its final stages. The power flowing from his generals' operations reached its peak, and the threat was imminent.
 
 - **Psychic Resonance:** In the Underdark, **Ker-arach's** psychic web achieved full resonance. It began to channel a torrent of harvested fear and pain from cults across the planes toward the final ritual site, which caused waves of nightmares and unease on nearby worlds.
 - **The Neverwinter Cult:** The Vecnan cult cell in Neverwinter was ordered to secure high-value targets for a final, massive infusion of energy. These individuals held secrets of power, fate, and history that were particularly potent. This is the plot to kidnap the nobles that the characters will soon investigate.
