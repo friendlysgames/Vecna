@@ -7,7 +7,7 @@ At the end of Chapter 1 your party gains **Vecna's Link**, a connection to Vecna
 
 ## The Link and Secrets
 
-Because the Link ties you to the god of secrets, the secrets you learn along the way carry real weight. When your party learns a major secret, your DM will tell you, "You have learned a powerful secret." You feel the secret resonate with the Link, as if it has a power of its own, and you have a choice to make.
+The Link connects you to Vecna, the god of secrets, so the secrets you learn along the way can be spent or kept. When your party learns a major secret, your DM will tell you, "You have learned a powerful secret." You feel the secret resonate with the Link, as if it has a power of its own, and you have a choice to make.
 
 You can **spend** the secret and release its power into the cosmos. Once per chapter, your party can spend one secret you have learned to choose one of these effects.
 
