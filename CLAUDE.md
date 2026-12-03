@@ -46,7 +46,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | Path | Contents |
 |---|---|
 | `campaign/Chapter_by_chapter_remix_1.txt` | The 11-chapter outline. Treat as the master plot. |
-| `campaign/guides/dm-guide/` | 17 pages: Session 0, triggers, character flaws, bonds and secrets (full tables), secret explanations, history of the multiverse, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions. |
+| `campaign/guides/dm-guide/` | DM Guide: Session 0, triggers, character flaws, bonds and secrets (flaws and bonds in full tables, secrets trimmed to the party's chosen three), secret explanations, history of the multiverse, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions. |
 | `campaign/guides/players-guide/` | 8 pages: welcome, setting expectations, flaws, bonds, secrets, Vecna's Link, the Power of Secrets, milestone progression. Spoiler-free. |
 | `campaign/setting/multiverse/` | 13 pages: lore of the multiverse and one page per plane, world or realm. |
 | `campaign/setting/organizations/` | 8 pages: factions overview, the Wizards Three, Vecnan cults, Cobalt Soul, Ulmist Inquisition, Blue Fire Wardens, Lord Soth's Legion, forces of Tiamat. |
@@ -58,6 +58,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `.claude/agents/` | 7 agents, converted from Waterdeep. See below. |
 | `scripts/build-viewer.py`, `docs/`, `.github/workflows/deploy-pages.yml` | The campaign viewer and its GitHub Pages deploy. See below. |
 | `sources/SOURCE_GUIDE.md` | Our own map of the source adventure. **Read it before writing or changing any chapter, encounter, NPC or location.** |
+| `sources/campaign-bible.md` | The party profile: the four PCs, their secrets and arcs. DM-only, contains Kas spoilers, private. |
 | `sources/adventure-veor.json` | Private reference copy of the published adventure (5etools JSON). Private use only: do not quote it at length in campaign files or publish it, and keep this repository private while it is here. It has no stat blocks. |
 | `scripts/source_section.py` | Reads one section of the source as plain text. `python3 scripts/source_section.py "<section>"`. |
 
@@ -81,6 +82,7 @@ Resolve these before treating the files as final. Do not silently pick a side.
 
 - **Chapter titles (resolved).** The Introduction's titles are the remix titles: The Curator's Gambit (4), The House on Gryphon Hill (5), The Sorrow of Dargaard Keep (6), The Spire of Secrets (11). The outline's The Ruined Colossus, Death House, Night of Blue Fire and Eve of Ruin are the source adventure's own chapter names, tagged "(Remixed to ...)". The outline `.txt` is left as is.
 - **Vecna's Grasp.** It is a dungeon that ends Chapter 10 (user ruling); the Sigil Penumbra is Chapter 11. Outline line 55 says the Grasp is now the Sigil Penumbra, and the Chapter 10 summary does not mention it. Unresolved in the outline.
+- **Secrets trimmed to the party.** The Players' Guide secrets page, DM 06 and DM 07 were trimmed to the party's three chosen character secrets (1 The Survivor's Debt, 3 The Infernal Contract, 4 The Forbidden Text). The d12 rows 2 and 5 to 12 were removed and are restorable from git history. Unspent character secrets count toward the Chapter 11 table silently (see DM 14).
 - **NPC profiles are incomplete.** None exist for Chapter 9. The Chapter 5 section says the Strahd profiles are "in the previous document", which is not in the repo.
 - **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) is a draft and has not been checked against the other files.
   - Its Planescape factions (Harmonium, Mercykillers, Dustmen, Fraternity of Order, Society of Sensation, Athar, Xaositects, Believers of the Source) do not appear in the guides, the setting pages or the outline.
