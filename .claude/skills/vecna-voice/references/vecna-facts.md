@@ -103,6 +103,10 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Gods and epithets.** The Exandrian epithets match published names, and the wiki's Prime Deities and Betrayer Gods pages list all 21: Changebringer (Avandra), Platinum Dragon (Bahamut), Arch Heart (Corellon), Lawbearer (Erathis), Knowing Mentor (Ioun), Stormlord (Kord), Wildmother (Melora), All-Hammer (Moradin), Dawnfather (Pelor), Everlight (Raei), Matron of Ravens (the Raven Queen), Moonweaver (Sehanine); Betrayer Gods Lord of the Hells (Asmodeus), Strife Emperor (Bane), Ruiner (Gruumsh), Spider Queen (Lolth), Chained Oblivion (Tharizdun), Scaled Tyrant (Tiamat), Crawling King (Torog), Whispered One (Vecna), Cloaked Serpent (Zehir). Raei has no same-name deity in another pantheon.
 - **Left unwritten** (needs the user): the Curator's name, what "the Seat" is, and the text of the Code of Ord. "Vestiges of Divergence" are canon: ancient artifacts from the Calamity.
 
+## Van Richten's Academy (user statement)
+
+- **Van Richten's Academy of Monster Hunters is the user's own homebrew.** No published book, mirror or wiki mentions it, so an empty search is expected and is not a gap. Take everything about it from the campaign files (DM 18, the NPC profiles, the outline) and the Chapter 5 and Chapter 1 reference. Published canon applies only to the real people and places around it: Rudolph Van Richten, Barovia, Argynvostholt, the Domains of Dread. Do not flag the Academy, its Dean, Archivist or Headmistress, or its Wild Cards as unbacked.
+
 ## Ritual components and devices
 
 Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
