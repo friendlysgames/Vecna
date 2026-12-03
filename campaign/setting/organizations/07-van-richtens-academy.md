@@ -10,15 +10,15 @@ Van Richten's Academy of Monster Hunters, called the Academy for short, is a sch
 
 ## Aims and Methods
 
-The school was founded after Strahd von Zarovich, the vampire who ruled Barovia, fell about twenty-six years ago, and the Wild Cards who destroyed him now run it. Students there study the supernatural so that they can defend others against it. Its graduates go out into the world as monster hunters, and rulers call on them when a threat of that kind strikes. Lord Dagult Neverember, the Lord Protector of Neverwinter, is one of those rulers. The Academy also keeps an archive, and its Archivist looks after it.
+The school was founded after Strahd von Zarovich, the vampire who ruled Barovia, fell about twenty-six years ago, and the Wild Cards who defeated him now run it. Students there study the supernatural so that they can defend others against it. Its graduates go out into the world as monster hunters, and rulers call on them when a threat of that kind strikes. Lord Dagult Neverember, the Lord Protector of Neverwinter, is one of those rulers. The Academy also keeps an archive, and its Archivist looks after it.
 
 ## The Fortress
 
-Argynvostholt was a fortress before it became a school. Barovia is the land where the Wild Cards destroyed Strahd, so the Academy stands on the ground of their victory. A portal can be opened from Sigil to the Academy, and anyone who steps through arrives on the school's grounds.
+Argynvostholt was a fortress before it became a school. Barovia is the land where the Wild Cards defeated Strahd, so the Academy stands on the ground of their victory. A portal can be opened from Sigil to the Academy, and anyone who steps through arrives on the school's grounds.
 
 ## Staff
 
-**Hyalma Stonepond** is the Dean and Archivist. Scholarly but kind, Hyalma is one of the original heroes who destroyed Strahd.
+**Hyalma Stonepond** is the Dean and Archivist. Scholarly but kind, Hyalma is one of the original heroes who defeated Strahd.
 
 The Headmistress, **Dae Goltorah**, is an original Wild Card, sharp-witted and strategic.
 
@@ -28,7 +28,7 @@ The Headmistress, **Dae Goltorah**, is an original Wild Card, sharp-witted and s
 
 ## The Wild Cards
 
-The Wild Cards are the five heroes who destroyed Strahd, and in the years since they have raised a new generation of defenders. Amanya, Ireena, Ismark, Dae and Hyalma are all at the Academy today. They are proud of the party and worried about the danger it faces. Within reason, they give the party healing and supplies, as well as advice and the use of the school's resources. If asked, they will also share stories of their own adventures. They know that Vecna threatens the multiverse and that the party's mission matters, though they don't know every detail of it.
+The Wild Cards are the five heroes who defeated Strahd, and in the years since they have raised a new generation of defenders. Amanya, Ireena, Ismark, Dae and Hyalma are all at the Academy today. They are proud of the party and worried about the danger it faces. Within reason, they give the party healing and supplies, as well as advice and the use of the school's resources. If asked, they will also share stories of their own adventures. They know that Vecna threatens the multiverse and that the party's mission matters, though they don't know every detail of it.
 
 > [!gamemaster]**DM Notes**
 >
