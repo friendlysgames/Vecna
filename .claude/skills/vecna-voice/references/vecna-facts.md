@@ -85,6 +85,13 @@ The Ulmist Inquisition and the Blue Fire Wardens were cut from the remix (user r
 
 Exandria's gods are the multiverse's gods under local names. One god, many names: a Faerûnian deity and an Exandrian deity with matching portfolios are the same being. Verify each epithet-to-name match against published canon (`rules-lookup`) before a page states it. `sources/deities-of-exandria.txt` gives epithets only, so never paste it.
 
+## The Wizards Three (user rulings)
+
+- **They are not a proper faction.** They banded together. They have no formal name beyond "Wizards Three", no emblem, no membership, no hierarchy and no ties to other factions. Do not invent any. Write them as an alliance of three archmages, not an order or an institution.
+- **Tasha is both.** The Witch Queen of Prismeer answered Alustriel's call and sent a version of herself from when she was just Tasha. The Tasha in the sanctum is that younger version. Do not call the party's Tasha "the Witch Queen", and do not give her the Witch Queen's deeds (for example, authorship of the *Demonomicon*) without a backing file.
+- **Kas's epithet is "the Betrayer"** (DM 08, DM 09, the bible). The Chapter 2 draft's "the Destroyer" is superseded.
+- **Alustriel's Silverymoon tenure has no stated length.** The files disagree (decades, over a century, centuries). Say only that she was High Mage of Silverymoon.
+
 ## Ritual components and devices
 
 Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
