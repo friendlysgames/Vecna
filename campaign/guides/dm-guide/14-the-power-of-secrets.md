@@ -1,6 +1,6 @@
 # The Power of Secrets
 
-In a campaign centered on the god of secrets, knowledge itself is a tangible resource. Throughout their adventures, the characters learn powerful, often personal, secrets about the NPCs they encounter. These are more than plot points, because the characters can spend them as a currency.
+In a campaign centered on the god of secrets, knowledge itself is a tangible resource. Throughout their adventures, the characters learn powerful, often personal, secrets about the NPCs they encounter. These are more than plot points, because the characters can spend them as a currency. Through Vecna's Link, they can spend a secret or keep it.
 
 - **Learning Secrets:** Each chapter highlights specific, valuable secrets the characters can learn. These are often revealed through successful social interaction, investigation, or by showing empathy to an NPC in distress. When a character learns one of these secrets, we recommend you explicitly tell the player, "You have learned a powerful secret." Keep a running list of the secrets the party has learned.
 - **Spending Secrets:** Once per chapter, the party can choose to "spend" a secret they have learned to gain a significant, one-time advantage. To do this, a character simply states that they are releasing the secret's metaphysical weight into the cosmos. This could manifest as a moment of shared, divine insight or a burst of heroic fortune. When the party spends a secret, they choose **one** of the following effects:
