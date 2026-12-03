@@ -1,0 +1,36 @@
+### Prime Deities
+
+The Prime Deities are the leaders and luminary creators that battled the Primordial Titans and instigated the *Founding*, forging the mortal races of Exandria. They hold sway over powers that represent a spectrum of sunlight, truth, moonlight, benevolent concealment, protection, love, death, and all other facets of freedom and life in the world. While these gods may disagree and squabble, they are united in an alliance dedicated to ensuring the survival of their creations.
+
+##### Prime Deities
+| Deity                | Alignment       | Province                      |
+|----------------------|-----------------|-------------------------------|
+| **Changebringer**    | Chaotic good    | Change, freedom, luck         |
+| **Platinum Dragon**  | Lawful good     | Honor, justice                |
+| **Arch Heart**       | Chaotic good    | Art, beauty, *elves*          |
+| **Lawbearer**        | Lawful neutral  | Civilization, law, peace      |
+| **Knowing Mentor**   | Neutral         | Knowledge, learning, teaching |
+| **Stormlord**        | Chaotic neutral | Battle, competition, storms   |
+| **Wildmother**       | Neutral         | Seas, wilderness              |
+| **All-Hammer**       | Lawful good     | Craft, creation               |
+| **Dawnfather**       | Neutral good    | Healing, sun                  |
+| **Everlight**        | Neutral good    | Atonement, compassion         |
+| **Matron of Ravens** | Lawful neutral  | Death, fate, winter           |
+| **Moonweaver**       | Chaotic good    | Illusion, moonlight, night    |
+
+### Betrayer Gods
+
+The *Betrayer Gods* are the deities who strayed from the ideals of the *Founding* and embraced the destructive chaos of the Primordials. The *Betrayer Gods* rarely work together, for they see one another as threats to their own goals. This very weakness allowed the *Prime Deities* to defeat and banish them, ending the *Calamity*.
+
+##### Betrayer Gods
+| Deity                 | Alignment    | Province                    |
+|-----------------------|--------------|-----------------------------|
+| **Lord of the Hells** | Lawful evil  | God of devils and the Hells |
+| **Strife Emperor**    | Lawful evil  | Conquest, tyranny           |
+| **The Ruiner**        | Chaotic evil | Slaughter, warfare          |
+| **Spider Queen**      | Chaotic evil | Deceit, spiders             |
+| **Chained Oblivion**  | Chaotic evil | Darkness, destruction       |
+| **Scaled Tyrant**     | Lawful evil  | Dragon god of evil          |
+| **Crawling King**     | Neutral evil | Enslavement, torture        |
+| **Whispered One**     | Neutral evil | Necromancy, secrets         |
+| **Cloaked Serpent**   | Chaotic evil | Assassins, poison, snakes   |
