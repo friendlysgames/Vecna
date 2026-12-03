@@ -14,6 +14,16 @@ python3 -I scripts/fandom-dump/get_dump.py <wiki> <scratchpad>/fandom-dump
 
 That downloads the dump, indexes it into `<scratchpad>/fandom-dump/<wiki>.sqlite` and deletes the compressed dump and the XML (`--keep` keeps them). It installs `py7zr` into `<scratchpad>/tools` if it is missing. A wiki with no dump, or one stored in S3 Deep Archive, stops with a clear message.
 
+### When there is no downloadable dump
+
+Fandom's Cloudflare challenge blocks ordinary page fetches, but `api.php` still answers. `api_dump.py` reads the current wikitext straight from the API, 50 pages per request with a 1.5 second delay, and writes the same `<wiki>.sqlite`:
+
+```bash
+python3 -I scripts/fandom-dump/api_dump.py https://criticalrole.fandom.com/api.php <scratchpad>/fandom-dump/criticalrole.sqlite
+```
+
+A 10,000-page wiki takes about 7 minutes. Only current revisions of the main namespace are fetched (`--namespaces 0,14` adds more); there are no images and no history. WikiTeam3 (`pip install wikiteam3`, then `python3 -m wikiteam3.dumpgenerator --api <url> --xml --curonly --xmlapiexport --namespaces 0`) also works against this API, but it fetches one page per request, about 25 pages a minute, so the same wiki would take 6 to 7 hours.
+
 ## Wikis checked for this campaign
 
 | Wiki | Covers | Pages | Status |
@@ -25,7 +35,7 @@ That downloads the dump, indexes it into `<scratchpad>/fandom-dump/<wiki>.sqlite
 | `planescape` | Sigil and the planes | 2,978 | indexed, dump dated 23 Sep 2026 |
 | `spelljammer` | Wildspace and the Astral Sea (no "Astral Plane" page) | 4,516 | indexed, dump dated 23 Sep 2026 |
 | `eberron` | Eberron | not indexed | dump exists (Oct 2025); the campaign does not use it |
-| `criticalrole` | Exandria | n/a | **not available**: the dump is in S3 Deep Archive storage and refuses downloads |
+| `criticalrole` | Exandria | about 9,700 in the main namespace | indexed through the API with `api_dump.py`, because its dump is in S3 Deep Archive storage and refuses downloads |
 | `dungeonsanddragons` | the main D&D wiki | n/a | HTTP 403, no dump |
 
 Coverage varies a lot. A wiki can lack the page you want even when it covers the setting, and the Forgotten Realms Wiki has no pages for Exandria, Wildemount, Marquet, Ank'Harel or the Cobalt Soul. Exandria canon comes from the 5etools mirror (*Explorer's Guide to Wildemount*) through `rules-lookup`. Before trusting that a wiki has nothing on a topic, search its text as well as its titles.
