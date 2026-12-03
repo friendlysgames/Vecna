@@ -12,7 +12,7 @@ The characters begin at 10th level and gain a level at the conclusion of each ch
 
 ## Chapter 1: Return from Neverdeath Graveyard
 
-Level 10. The adventure begins in the city of **Neverwinter** on the world of Toril (Forgotten Realms). While investigating the disappearance of several nobles, the characters stumble upon a cult of Vecna. They disrupt the cult's dark ritual and are briefly shunted to the Shadowfell. There they are imbued with **Vecna's Link**, a unique metaphysical connection to the lich-god that marks them as the only heroes capable of thwarting his grand design.
+Level 10. The adventure begins in the city of **Neverwinter** on the world of Toril (Forgotten Realms). While investigating the disappearance of several nobles, the characters stumble upon a cult of Vecna. They disrupt the cult's dark ritual and, before they are briefly shunted to the Shadowfell, are imbued with **Vecna's Link**, a unique metaphysical connection to the lich-god that marks them as the only heroes capable of thwarting his grand design.
 
 ## Chapter 2: The Wizards Three
 

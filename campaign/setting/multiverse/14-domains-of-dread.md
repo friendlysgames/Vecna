@@ -23,7 +23,7 @@ Thick walls of Mist hide each domain from the rest of the Shadowfell and make it
 
 ## The Dark Powers
 
-The Dark Powers are unfathomable forces that keep themselves hidden, and nobody can say what they are or what they want. Inside the domains they bend reality to their purposes, including life and death. Over the ages and across many worlds they have gathered the most wicked beings into demiplanes wrapped in Mist, tailoring each demiplane to the being it holds. A being they confine in this way becomes a Darklord.
+The Dark Powers are unfathomable forces that keep themselves hidden, and nobody can say what they are or what they want. Inside the domains they bend reality to their purposes, including life and death. Over the ages and across many worlds they have gathered the most wicked beings into demiplanes wrapped in Mist, tailoring each demiplane to the being it holds. That being becomes the domain's Darklord.
 
 ## Darklords
 
@@ -35,7 +35,7 @@ A traveling people, the Vistani cross the Mists freely and move from domain to d
 
 ## Domains Known
 
-**Barovia** was the domain of Strahd von Zarovich, the first vampire, whose seat was Castle Ravenloft. A band of heroes called the Wild Cards ended his rule about twenty-six years ago.
+**Barovia** was the domain of Strahd von Zarovich, the first vampire, whose seat was Castle Ravenloft. A band of heroes called the Wild Cards ended his rule about twenty-six years ago, and Barovia has since rejoined the Forgotten Realms.
 
 **Mordent** is the realm of ghost stories and hauntings, where death begins a haunted afterlife and the dead linger as restless spirits. Its Darklord is Lord Wilfred Godefroy, and Mordentshire is the center of trade. **Mordent and Gryphon Hill** describes the domain in full.
 

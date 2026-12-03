@@ -33,4 +33,4 @@ The Wild Cards are the five heroes who defeated Strahd, and in the years since t
 > [!gamemaster]**DM Notes**
 >
 > - **The party:** Anya, Daelilah and Rudolph are the children of Wild Cards, so any visit to the Academy is personal for them. **The Party** covers each family and what it means for the hunt.
-> - **Strahd:** The Wild Cards' victory did not end Strahd. The Dark Powers trapped what remained of him in Mordent, together with the lich Azalin. There the Apparatus split him into the good Alchemist and the evil Creature. **Mordent and Gryphon Hill** tells what became of the two.
+> - **Strahd:** The Wild Cards' victory did not end Strahd. The Dark Powers trapped what remained of him in Mordent, where the Apparatus split him into the good Alchemist and the evil Creature. **Mordent and Gryphon Hill** tells what became of the two.

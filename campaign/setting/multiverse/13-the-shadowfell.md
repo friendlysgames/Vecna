@@ -32,7 +32,7 @@ A melancholy hangs over the whole plane, afflicting any visitor who isn't native
 
 ## Evernight
 
-Evernight is the dismal echo of Neverwinter, a city of undead and of those who deal with them, where a caste of intelligent ghouls holds sway. It keeps Neverwinter's layout, but lava runs where the river should be, and the ash fog it throws off chokes the streets. Its undead prey on each other and on any living traveler who wanders in, yet the city stands at a crossroads of the plane and is its center of trade. When the party disrupts a Vecnan cult's ritual during **Return from Neverdeath Graveyard**, the ritual shunts them into Evernight.
+Evernight is the dismal echo of Neverwinter, a city of undead and of those who deal with them, where a caste of intelligent ghouls holds sway. It keeps Neverwinter's layout, but lava runs where the river should be, and the ash fog it throws off chokes the streets. Its undead prey on each other and on any living traveler who wanders in, yet the city stands at a crossroads of the plane and is its center of trade. When the party disrupts a Vecnan cult's ritual during **Return from Neverdeath Graveyard**, the ritual shunts them into Evernight. They already carry **Vecna's Link**.
 
 ## The Raven Queen and the Shadar-kai
 
