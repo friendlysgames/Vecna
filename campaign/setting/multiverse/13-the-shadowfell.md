@@ -32,7 +32,7 @@ A melancholy hangs over the whole plane, afflicting any visitor who isn't native
 
 ## Evernight
 
-Evernight is the dismal echo of Neverwinter, a city of undead and of those who deal with them, where a caste of intelligent ghouls holds sway. It keeps Neverwinter's layout, but lava runs where the river should be, and the ash fog it throws off chokes the streets. Its undead prey on each other and on any living traveler who wanders in, yet the city stands at a crossroads of the plane and is its center of trade. When the party disrupts a Vecnan cult's ritual during **Return from Neverdeath Graveyard**, the ritual shunts them into Evernight, where they receive **Vecna's Link**.
+Evernight is the dismal echo of Neverwinter, a city of undead and of those who deal with them, where a caste of intelligent ghouls holds sway. It keeps Neverwinter's layout, but lava runs where the river should be, and the ash fog it throws off chokes the streets. Its undead prey on each other and on any living traveler who wanders in, yet the city stands at a crossroads of the plane and is its center of trade. When the party disrupts a Vecnan cult's ritual during **Return from Neverdeath Graveyard**, the ritual shunts them into Evernight.
 
 ## The Raven Queen and the Shadar-kai
 
@@ -44,12 +44,11 @@ Bound in mist, the Domains of Dread drift through the Shadowfell as islands, eac
 
 ## In the Hunt
 
-The party first reaches the Shadowfell by accident, when a Vecnan ritual in **Return from Neverdeath Graveyard** throws them into Evernight. The Link they gain there stays with them for the rest of the campaign. In **The House on Gryphon Hill** the Link draws them back to the plane, to Mordent and the next general. **The General Hunt** explains how the party takes Vecna's generals down one at a time.
+The party first reaches the Shadowfell by accident, when a Vecnan ritual in **Return from Neverdeath Graveyard** throws them into Evernight. In **The House on Gryphon Hill**, **Vecna's Link** draws them back to the plane, to Mordent and the next general. **The General Hunt** explains how the party takes Vecna's generals down one at a time.
 
 > [!gamemaster]**DM Notes**
 >
-> - **The Link begins in Evernight:** **Vecna's Link** first comes to the party there. See **Vecna's Link** for what it does.
-> - **What the mark means:** The Link marks the party as a living key, a blind spot in Vecna's defenses that he doesn't know about.
+> - **What the mark means:** The Link marks the party as a living key, a blind spot in Vecna's defenses that he doesn't know about. **Vecna's Link** covers what it does.
 
 > [!readaloud]
 > The light of the ritual flares white, and the floor drops out from under you. You fall for a heartbeat before cold ground strikes your boots and the light goes out. Along streets laid out like Neverwinter's, gray buildings with dark windows and crumbling stone lean over you on every side. A thin fog drifts between them and smells of ash. Above the rooftops, the sky is a black vault with no stars. The still air is damp, and from somewhere far off comes the sound of a scream.
