@@ -41,11 +41,12 @@ campaign/
       a01-room-name.md ...
   npcs/                          (one NPC page per named character)
   guides/
-    dm-guide/                    (17 pages: Session 0, flaws, bonds, secrets, history, Vecna, adventure summary, Link, Power of Secrets)
-    players-guide/               (8 pages, spoiler-free)
+    dm-guide/                    (Session 0, triggers, flaws, bonds, secrets, history, Vecna, adventure summary, the General Hunt, Link, Wizards Three, Power of Secrets, pacing, the party)
+    players-guide/               (spoiler-free)
   setting/
-    multiverse/                  (13 pages: one per plane, world or realm)
-    organizations/               (8 pages: NN-faction.md, one per faction)
+    multiverse/                  (one per plane, world or realm)
+    organizations/               (NN-faction.md, one per faction or alliance)
+    places/                      (NN-place.md, one per place the party visits; created when written)
 ```
 
 All folder and slug names are **illustrative until the content exists**. Folders are created only when content is written. Chapter slugs come from the chapter table in the facts sheet; use the remix titles from the Introduction (The Curator's Gambit, The House on Gryphon Hill, The Sorrow of Dargaard Keep and The Spire of Secrets for chapters 4, 5, 6 and 11). The outline's names for those chapters are the source adventure's own, so they are not slugs.
@@ -399,25 +400,75 @@ One file per named NPC. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_
 
 **Featured in:** Bold names, comma-separated, chapters first in order, then locations. If none, write "Background figure; no scripted appearance."
 
-### 8. Faction Page (`campaign/setting/organizations/NN-faction.md`, provisional)
+### 8. Faction Page (`campaign/setting/organizations/NN-faction.md`)
 
-**Provisional skeleton.** Faction pages in `campaign/setting/organizations/` follow this skeleton (Wizards Three, Vecnan Cults, Cobalt Soul, Lord Soth's Legion, Forces of Tiamat, and the planned Academy, Lolth's Forces, Kas's Ambush Force and Vecna's Last Guard). The user confirms the shape on the first page written.
+**Confirmed shape** (user, on the Wizards Three pilot). Faction pages in `campaign/setting/organizations/` follow this skeleton. An informal group (the Wizards Three are an alliance, not a faction) uses only the sections it has facts for. Never invent an emblem, rank, membership, founding date or tie to another faction.
 
 ```markdown
-# [Faction Name]
+# [Group Name]
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** [patron / ally / adversary, with the chapters it appears in]
-> - **Key members:** [bold names; link to NPC pages]
-> - **Featured in:** [bold chapter names]
+> - **Role:** [patron / ally / adversary, in one or two sentences]
+> - **Key members:** [bold names]
+> - **Featured in:** [bold chapter titles, with the chapter number]
+
+[Identity sentence: what the group is. Say so plainly if it is an informal band and not an organization.]
 
 ## Aims and Methods
-[Verbatim from the Introduction's faction text where it is already written.]
+[What it wants and how it works, in the voice of `vecna-setting-style`. Point to the DM Guide pages that already cover the group by bold name; do not restate them.]
 
-## DM Notes
-[DM-only truths and secrets, at the strength `vecna-setting-style` Section 6 calls for.]
+## [Base or Operations]
+[Where it works from and what it does. Name the section for the thing, for example "The Sanctum".]
+
+## Members
+**Name** (alignment, ancestry, pronouns) [Two to four sentences from the NPC profile. Give only what a file writes; leave out alignment or ancestry when none is written. Never infer.]
+
+> [!gamemaster]**DM Notes**
+>
+> - [DM-only truths and secrets, at the strength `vecna-setting-style` Section 6 calls for.]
 ```
+
+No read-aloud on a faction page. Outside the two gamemaster callouts the page is player-safe: describe only the cover persona "Mordenkainen". Kas appears only inside those callouts.
+
+### 9. Plane, World or Place Page (`campaign/setting/multiverse/NN-name.md` and `campaign/setting/places/NN-name.md`)
+
+**Confirmed shape** (user, on the Astral Sea pilot). Lore only: names, places, history, institutions, cast and the rules of the place. No encounters, area keys or dice tables, because the chapter that uses the place owns those and may be rewritten. Write published canon in your own words and never paste it. Cross-refer by bold page name, not file path.
+
+```markdown
+# [Name]
+
+> [!gamemaster]**DM's Summary**
+>
+> - **Role:** [what it is in the hunt]
+> - **Featured in:** [bold chapter title (Chapter N, level L)]
+> - **How reached:** [portal, ship, spell]
+> - **Rule, [topic]:** [one short bullet per rule in play]
+
+[Identity sentence: what it is and where it sits.]
+
+**At a Glance**
+
+- **Type:** [fragments only; include only the fields that apply]
+
+## [H2s, general to specific]
+[Prose.]
+
+## Landmarks
+**Name** (type). [One or two sentences.]
+
+## In the Hunt
+[Why the party goes; point to **The General Hunt** and **Vecna's Link**.]
+
+> [!gamemaster]**DM Notes**
+>
+> - [DM-only truths; a Secret or Timeline only where earned.]
+
+> [!readaloud]
+> [Arrival, 80 to 100 words, second person, present tense, for a place the party enters. No names of NPCs or monsters.]
+```
+
+Aim for 700 to 1,100 words where files, the source or published canon back the page, and 300 to 500 where they do not. Anything unbacked goes on a "needs your input" list in the reply, never into the page.
 
 ---
 
@@ -445,7 +496,7 @@ When a chapter is only partly run, the DM advances the party at the chapter's cl
 
 ## Introduction, Guides and NPC Compendium
 
-- **Introduction (split, finished).** The former single Introduction file is now four journals: `campaign/guides/dm-guide/` (17 pages: Session 0, triggers, flaws, bonds and secrets, history, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions), `campaign/guides/players-guide/` (8 spoiler-free pages), `campaign/setting/multiverse/` (13 pages, one per plane or world) and `campaign/setting/organizations/` (8 faction pages). The Introduction's chapter titles are the remix titles. Pages carry their own names; the old 0.1 to 0.3 labels are retired.
+- **Introduction (split, finished).** The former single Introduction file is now four journals: `campaign/guides/dm-guide/` (Session 0, triggers, flaws, bonds and secrets, history, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions, the party), `campaign/guides/players-guide/` (spoiler-free), `campaign/setting/multiverse/` (one per plane or world) and `campaign/setting/organizations/` (one per faction or alliance). The Introduction's chapter titles are the remix titles. Pages carry their own names; the old 0.1 to 0.3 labels are retired.
 - **NPC pages** (`campaign/npcs/`): see File Type 7.
 - **Guides** (`campaign/guides/`): the Players' Guide and DM Guide exist (see above). Do not add pages without an agreed outline.
 
