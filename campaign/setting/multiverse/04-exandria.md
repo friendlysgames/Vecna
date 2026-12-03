@@ -7,7 +7,7 @@
 > - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, which opens in Ank'Harel in Marquet.
 > - **Rule, gods:** The Divine Gate keeps the gods out of the world, and divine magic works as it does anywhere.
 
-Exandria is a world on one of the multiverse's Material Planes and the published setting of the Critical Role campaigns.
+Exandria is a world on one of the multiverse's Material Planes, still scarred by the war its gods fought across it.
 
 **At a Glance**
 
