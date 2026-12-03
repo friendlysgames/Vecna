@@ -92,7 +92,7 @@ If any of these readings is wrong, the user can correct it; each was a short ins
 - **Clarity first:** where any voice rule seems to call for more words, clarity wins. Voice splits by text type (`vecna-voice` 2a).
 - **No fabrication; plan before drafting; wait to be asked; ask before resolving conflicts.** *(CLAUDE.md)*
 - **Private source:** `sources/adventure-veor.json` is a private reference copy. Quote only what carries a fact; never write its text into `campaign/` or `docs/`; never use it as a conversion source.
-- **Pull requests:** open one only when asked, with one standing exception: a session handoff always ends with a pull request. Claude merges every pull request it opened, straight away, as a merge commit into the default branch. It covers only PRs Claude opened. *(User, recorded in CLAUDE.md by session 1; confirmed this session: "Handoffs are always merged.")*
+- **Pull requests:** open one into the default branch whenever finished work on the session branch is pushed, without waiting to be asked (a session handoff always ends with one); never for work in progress. *(Widened at the user's instruction "Change the rule then"; originally only handoffs.)* Claude merges every pull request it opened, straight away, as a merge commit into the default branch. It covers only PRs Claude opened. *(User, recorded in CLAUDE.md by session 1; confirmed this session: "Handoffs are always merged.")*
 - **Do not commit** `docs/index.html` (generated, gitignored).
 
 ---
@@ -130,7 +130,7 @@ If any of these readings is wrong, the user can correct it; each was a short ins
 - **Quotes inside the style skills come from Ember** (verbatim reference text such as Krafton and Helkas). They are not Vecna canon. The Ember zip is `01 - Ember.zip`.
 - **`GM` still appears** in `dnd-adventure-converter` (intentional), in `md2html.py` and `viewer-template.html` (legacy `[GM]` tokens), and the block type stays `gamemaster`. Do not "fix" those.
 - **Grep false positives:** "sharper" matches "harper" in `dnd-adventure-text` and `boss-design`; "matches" matches "Ches". Neither is a Waterdeep leftover.
-- **`settings.json` and merging.** This session first removed `mcp__github__merge_pull_request` from the allow list, then restored it at the user's instruction ("Restore it"), because CLAUDE.md has Claude merge its own pull requests. The model pins stay removed. The restore is committed on the feature branch only, because opening a pull request for it falls outside the handoff exception.
+- **`settings.json` and merging.** This session first removed `mcp__github__merge_pull_request` from the allow list, then restored it at the user's instruction ("Restore it"), because CLAUDE.md has Claude merge its own pull requests. The model pins stay removed. The restore and the widened PR rule were merged in a follow-up pull request.
 - **Default branch is `claude/new-session-vrhhwr`**, not `main`. The Pages workflow triggers on `main` or `master`, so it will not fire on this repo until that is settled.
 
 ---

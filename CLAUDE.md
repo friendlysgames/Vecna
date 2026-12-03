@@ -139,6 +139,6 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 ## Git
 
 - Develop on the branch the session names. Commit with a message that says why the change was made.
-- Do not open a pull request unless the user asks, with one standing exception: a session handoff always ends with a pull request.
+- Open a pull request into the default branch whenever a piece of work on the session branch is finished and pushed (a session handoff always ends with one). No need to wait to be asked. Do not open one for work in progress.
 - Every pull request Claude opens is merged by Claude straight away (merge commit, into the default branch). The user authorized this. It covers only PRs Claude opened, never anyone else's.
 - Do not commit generated output (`docs/index.html`).
