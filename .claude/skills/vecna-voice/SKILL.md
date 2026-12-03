@@ -18,7 +18,7 @@ The user reads our boxed text and says it is "obviously written by AI, so obviou
 
 The narrator's voice in one line: **a well-read narrator who says plainly what is there, in full sentences that read easily, and lets the characters in the story be the colourful ones.** The plain narrator is the Ember narrator, kept as the structural and voice reference. Vecna's gothic and cosmic horror comes from what is shown and what the party can learn, never from ornate narration (section 2b).
 
-> **Clarity first (inherited user ruling).** Drafts written to an earlier "flowing" and "generous" version of this skill came out "very flowy and elaborate to the point of being complicated and hard to understand." The ruling was that the voice splits by text type (section 2a). Readaloud keeps a natural, trimmed flow. DM text is plain and procedural. Speech follows the character but makes its point once. Where any rule below seems to call for more words, clarity wins. *This ruling was made on the Waterdeep project. Confirm it still holds for Vecna.*
+> **Clarity first (user ruling, confirmed for Vecna).** Drafts written to an earlier "flowing" and "generous" version of this skill came out "very flowy and elaborate to the point of being complicated and hard to understand." The ruling was that the voice splits by text type (section 2a). Readaloud keeps a natural, trimmed flow. DM text is plain and procedural. Speech follows the character but makes its point once. Where any rule below seems to call for more words, clarity wins.
 
 AI prose tries to be striking in every sentence. The Ember narrator almost never does. It describes, it explains, it lets NPCs chatter, and the drama comes from what happens, not from the sentence rhythm.
 
@@ -74,7 +74,7 @@ These are ranges, not floors. Going long is as much a failure as going choppy.
 
 ---
 
-## 2a. By Text Type (inherited user ruling)
+## 2a. By Text Type (user ruling, confirmed)
 
 | Text | Target | How |
 |---|---|---|
