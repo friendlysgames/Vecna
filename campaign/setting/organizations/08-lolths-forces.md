@@ -2,31 +2,31 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** Adversary. The cultists and demons who serve Lolth in the Underdark beneath the Sword Coast. Their hidden sanctum, Web's Edge, holds Ker-arach.
+> - **Role:** Adversary. The cultists and demons who serve Lolth in the Underdark beneath the Sword Coast keep a hidden sanctum, Web's Edge, that holds Ker-arach.
 > - **Key members:** **Lolth**, **Ylellith** and **Ker-arach**.
 > - **Featured in:** **The Wizards Three** (Chapter 2, level 11).
 
-Lolth's Forces are the cultists and demons who serve the Demon Queen of Spiders from their hidden sanctum of Web's Edge in the Underdark beneath the Sword Coast.
+Lolth's Forces are the cultists and demons who follow the Demon Queen of Spiders, working from their sanctum of Web's Edge in the Underdark beneath the Sword Coast.
 
 ## Aims and Methods
 
-Lolth, the Spider Queen, is worshiped primarily by the drow and by others who prize deception, ambition and ruthless power. Her cultists treat treachery as an act of worship, and the most ruthless and fanatical among them rise highest in her favor. Working in secret across the Underdark, their agents assassinate priests of the surface gods, infiltrate drow noble houses that worship other gods, sabotage peace talks and spread chaos wherever they can. If cornered, they fight to the death.
+Lolth, the Spider Queen, draws her worshipers mostly from the drow and from others who prize deception, ambition and power. Her cultists treat treachery as an act of worship, and the most ruthless and fanatical rise highest in her favor. Their agents work in secret across the Underdark, where they assassinate priests of the surface gods and infiltrate drow noble houses that follow other gods. They sabotage peace talks and spread chaos wherever they can, and they fight to the death if cornered.
 
 ## Web's Edge
 
-Web's Edge is a hidden meeting place for Lolth's most dangerous covert operatives, deep in the Underdark and somewhere between Neverwinter and the ruins of Hellgate Keep. Its exact location is magically concealed, and only the highest-ranking agents and clergy know it exists. Operatives from across the Underdark gather there to share intelligence and take orders from Lolth's priestesses, and new recruits are trained in infiltration, assassination and sabotage. Cultists and the creatures in Lolth's service guard the place.
+Web's Edge is a meeting place for Lolth's most dangerous covert operatives, deep in the Underdark and somewhere between Neverwinter and the ruins of Hellgate Keep. Magic conceals its exact location, and only the highest-ranking agents and clergy know it exists. Operatives from across the Underdark gather there to share intelligence and take orders from the Spider Queen's priestesses. New recruits learn sabotage as well as infiltration and assassination. Cultists and the creatures in Lolth's service guard the place.
 
-The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a temple where Lolth's most devoted agents commune with her through its web. They venerate the creature as a sign of her favor. Ylellith, a yochlol, is among the Spider Queen's servants there.
+The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a temple where Lolth's most devoted agents commune with her through its web. They venerate Ker-arach as a sign of her favor. Ylellith, a yochlol, is among the Spider Queen's servants there.
 
 ## Members
 
 **Lolth** (she/her) is the Demon Queen of Spiders and the Spider Queen, who rules the Demonweb Pits, a layer of the Abyss. Her schemes reach whole civilizations on many worlds, and she grows stronger by deceiving friend and foe alike.
 
-**Ylellith** (yochlol, she/her) is one of Lolth's most powerful demonic servants. She represents Lolth at Web's Edge, where she also handles Ker-arach and keeps the spiderdragon from devouring cultists who are still useful.
+**Ylellith** (yochlol, she/her) is one of Lolth's most powerful demonic servants. She represents Lolth at Web's Edge, where she also handles Ker-arach and keeps it from devouring cultists who are still useful.
 
-**Ker-arach** (spiderdragon, it/its) is a monstrous creature with no persona beyond that of a beast. It doesn't communicate or negotiate, and it fights to the death to protect itself and its lair. The cultists of Web's Edge serve and protect it.
+**Ker-arach** (spiderdragon, it/its) is a monstrous creature with no persona beyond that of a beast. It doesn't communicate or negotiate, and it fights to the death to defend itself and its lair. The cultists of Web's Edge serve and protect it.
 
 > [!gamemaster]**DM Notes**
 >
-> - **Two masters:** Ker-arach is a general of Vecna, the Resonance Weaver. Its psychic web carries the secrets stolen across the Underdark to Vecna's ritual, and Ker-arach has bent the work of Web's Edge to that end for months. The cultists believe they serve only Lolth and don't know. See **The General Hunt** and **History of the Multiverse**.
+> - **Two masters:** Ker-arach is a general of Vecna, the Resonance Weaver. Its psychic web carries the secrets stolen across the Underdark to Vecna's ritual, and Ker-arach has bent the work of Web's Edge to that end for months. The cultists believe they serve only Lolth and know nothing of this. See **The General Hunt** and **History of the Multiverse**.
 > - **One god, many names:** Lolth is the Spider Queen of **Exandria**, where she is one of the Betrayer Gods. See **Exandria**.
