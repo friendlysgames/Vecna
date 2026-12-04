@@ -5,13 +5,13 @@
 > - **Role:** The cosmos the party crosses while it hunts Vecna's generals.
 > - **Featured in:** All eleven chapters, from level 10 to level 20.
 
-The Dungeons & Dragons cosmos is a vast collection of interconnected realities. The party's hunt for Vecna's generals crosses it from Neverwinter to Sigil.
+The Dungeons & Dragons cosmos is a collection of linked realities. The hunt for Vecna's generals carries the party through it, from Neverwinter to Sigil.
 
 ## The Cosmos
 
-The Material Plane holds the worlds, among them Faerûn, Exandria, Krynn and Oerth. Two parallel dimensions overlap it as its echoes, the Feywild and the Shadowfell. The Astral and Ethereal Planes provide passage between the other planes. The Astral Plane, a realm of thought and dream, links the Material Plane to the Outer Planes, and the Ethereal Plane connects it to the Inner Planes, which are the elements. **The Prime Material Plane** and **Transitive Planes** describe these planes.
+The Material Plane holds the worlds, among them Faerûn, Exandria, Krynn and Oerth. The Feywild and the Shadowfell are parallel dimensions that overlap it as echoes. The Astral Plane, a realm of thought and dream, links the Material Plane to the Outer Planes, and the Ethereal Plane connects it to the Inner Planes, which are the elements. **The Prime Material Plane** and **Transitive Planes** cover them.
 
-The seventeen Outer Planes are the planes of belief and ideology, where the dead find their final rest and immortals make their homes. They include the Nine Hells and Pandemonium, and the Outlands lie at their center, with portals that lead to the others. The Spire rises at the center of the Outlands, and Sigil, a city rather than a plane, floats above it. **The Outer Planes** and **Sigil, the City of Doors** describe them.
+The seventeen Outer Planes are the realms of belief and ideology, where the dead find their final rest and immortals make their homes. They include the Nine Hells and Pandemonium. The Outlands lie at their center, with portals that lead to the others. The Spire rises in the middle of the Outlands, and Sigil, a city rather than a plane, floats above it. **The Outer Planes** and **Sigil, the City of Doors** describe them.
 
 ## Where the Hunt Goes
 
@@ -31,16 +31,16 @@ The seventeen Outer Planes are the planes of belief and ideology, where the dead
 
 ## Travel
 
-- **Sigil's portals:** The city holds the portals that link the multiverse, and they are its only way in or out. The Lady of Pain controls every one.
-- **The sanctum portal:** Alustriel built the Wizards Three's sanctum around a portal she altered to connect with many places, and the party uses it to reach the Astral Sea, Exandria, Krynn, Oerth and Avernus.
-- **Color pools:** In **The Astral Sea**, flat sheets of color float in the silver, each a gateway to a single plane, and finding the right one takes hours.
+- **Sigil's portals:** The city's portals link the multiverse and are the only way in or out. The Lady of Pain controls every one.
+- **The sanctum portal:** Alustriel built the Wizards Three's sanctum around a portal she altered to connect with many places. The party uses it to reach the Astral Sea, Exandria, Krynn, Oerth and Avernus.
+- **Color pools:** Each flat sheet of color floating in the silver of **The Astral Sea** is a gateway to a single plane, but finding the right one takes hours.
 - **Crevices of Dusk:** These gaps between the Material Plane and **The Shadowfell** join **Neverwinter** to **Evernight**.
-- **The Mists:** Walls of Mist hide each of the **Domains of Dread**, and only the Vistani and those with the Mist Walker Dark Gift cross them freely.
+- **The Mists:** Only the Vistani and those with the Mist Walker Dark Gift pass freely through the Walls of Mist that hide each of the **Domains of Dread**.
 
 ## The Gods
 
-Exandria's gods are the multiverse's gods under local names. The Whispered One is Vecna, the Spider Queen is Lolth, and the Scaled Tyrant is Tiamat, whom Krynn knows as Takhisis. A god outside Exandria's pantheon, such as Celestian on Oerth, is simply that god. **Exandria** lists the rest.
+Exandria's gods are the multiverse's gods under local names; the Whispered One is Vecna and the Spider Queen is Lolth. The Scaled Tyrant is Tiamat, whom Krynn knows as Takhisis. A god outside Exandria's pantheon, such as Celestian on Oerth, is simply that god. **Exandria** lists the rest.
 
 > [!gamemaster]**DM Notes**
 >
-> - **The secrets of making:** The Cobalt Soul's lore speaks of about a dozen primordial truths about how the multiverse was built. In **The Curator's Gambit** (Chapter 4), the Curator of Whispers hunts the one the order guards, for Vecna. See **Exandria** and **The Cobalt Soul**.
+> - **The secrets of making:** The Cobalt Soul's lore speaks of roughly a dozen primordial truths about how the multiverse was built. In **The Curator's Gambit** (Chapter 4), the Curator of Whispers hunts the one the order guards on Vecna's behalf. See **Exandria** and **The Cobalt Soul**.

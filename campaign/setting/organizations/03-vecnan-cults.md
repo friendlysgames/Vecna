@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** Adversary. The cells serve Vecna as the god of secrets and harvest secrets for his ritual.
+> - **Role:** Adversary. The cells serve Vecna as the god of secrets and harvest them for his ritual.
 > - **Key members:** **Jerot Galgin**, leader of the Neverwinter cell.
 > - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1, level 10). Their harvests feed Ker-arach's web in **The Wizards Three** (Chapter 2, level 11).
 
