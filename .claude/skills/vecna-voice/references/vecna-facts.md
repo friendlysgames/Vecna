@@ -157,7 +157,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **The campaign year is 1517 DR.** The published adventure is set around 1492 DR, and this campaign moves it forward about a quarter century (Chapter 1 and Chapter 2 of the reference both state 1517 DR). The Wild Cards ended Strahd's rule twenty-six years ago, in 1491 DR. **Mount Hotenow erupted sixty-six years ago, in 1451 DR**, nearly destroying Neverwinter; that is the "forty years" of the published adventure, because it was forty years before 1491. Check the campaign year before writing any "years ago" figure. Dagult Neverember is Lord Protector.
 - **Alustriel** was High Mage of Silverymoon; pages say only that (no length, no ruler).
 - **The party arrives in Evernight's graveyard,** in an open coffin in a grave pit, through a Crevice of Dusk that joins matching places. The Shadowfell page's "streets under a black sky" arrival is wrong. Evernight is a forlorn Shadowfell metropolis where the sun never shines, ash-laden fog rises from lava and the dead outnumber the living. The Link is gained before the party reaches Evernight. The setting pages point to **Vecna's Link** and do not restate its mechanics.
-- **The Corpse Market broker is Escher Belasco** (DM 18: Morana's father, met in Chapter 1). The NPC profile's Sangora is retired; Escher has no profile yet.
+- **The Corpse Market broker is Escher Belasco** (DM 18: Morana's father, met in Chapter 1). The NPC profiles file has an Escher Belasco profile in Chapter 1 (vampire spawn, he/him, theatrical and bitter, Morana's father); the old Sangora profile is retired.
 - **The cult's symbol is a staring eye gripped in a withered left hand.** The cult's rank titles (Thought of Vecna, and the reference's Teeth of Vecna) are DM-only; other cells are unnamed; the Web's Edge cultists are Lolth's, not Vecna's.
 - **The 2024 cosmology** (Batch G hubs; a default taken from the 2024 books, not a user ruling): the Material Plane holds the worlds, and a page may speak of a world "on a Material Plane" or "on one of the multiverse's Material Planes", both of which are right (the user confirmed the plural reading). Do not write "there is only one Material Plane". The Astral Plane links the Material Plane and the Outer Planes and does not separate worlds; every world sits in a Wildspace system that floats in the Astral Plane; the Feywild and the Shadowfell are the Material Plane's two echoes; the Astral and Ethereal Planes provide passage. Sigil floats above the Spire at the center of the Outlands.
 - **The factions hub** lists the seven factions that have pages, with the Wizards Three as an alliance rather than a faction; Kas's Ambush Force and Vecna's Last Guard are not named until Chapter 10 is ruled on.
@@ -170,7 +170,7 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
 
 | Ch. | NPCs |
 |---|---|
-| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Sangora, Newmy |
+| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Escher Belasco, Newmy |
 | 2 | Alustriel, Tasha, Kas (as Mordenkainen), Malaina van Talstiv, Ker-arach, Gertrude |
 | 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror |
 | 4 | Curator of Whispers, J'mon Sa Ord |
