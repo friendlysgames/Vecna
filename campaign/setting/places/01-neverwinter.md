@@ -43,7 +43,7 @@ Four prominent residents have been kidnapped in recent days, and the city watch 
 
 ## In the Hunt
 
-While searching for the missing nobles, the party stumbles on a cult of Vecna and disrupts its ritual. That ritual gives the party **Vecna's Link**, a connection to the lich-god that guides them to each of his generals, and then shunts them through a Crevice of Dusk into **Evernight**. **Vecnan Cults** covers the cult, and **The General Hunt** explains the campaign that follows.
+While searching for the missing nobles, the party stumbles on a cult of Vecna and disrupts its ritual. That ritual gives the party **Vecna's Link**, a connection to Vecna that guides them to each of his generals, and then shunts them through a Crevice of Dusk into **Evernight**. **Vecnan Cults** covers the cult, and **The General Hunt** explains the campaign that follows.
 
 > [!gamemaster]**DM Notes**
 >

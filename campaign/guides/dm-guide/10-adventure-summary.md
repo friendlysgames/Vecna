@@ -12,7 +12,7 @@ The characters begin at 10th level and gain a level at the conclusion of each ch
 
 ## Chapter 1: Return from Neverdeath Graveyard
 
-Level 10. The adventure begins in the city of **Neverwinter** on the world of Toril. While investigating the disappearance of several nobles, the characters stumble upon a cult of Vecna. They disrupt the cult's dark ritual and, before they are briefly shunted to the Shadowfell, are imbued with **Vecna's Link**, a unique metaphysical connection to the lich-god that marks them as the only heroes capable of thwarting his grand design.
+Level 10. The adventure begins in the city of **Neverwinter** on the world of Toril. While investigating the disappearance of several nobles, the characters stumble upon a cult of Vecna. They disrupt the cult's dark ritual and, before they are briefly shunted to the Shadowfell, are imbued with **Vecna's Link**, a unique metaphysical connection to Vecna that marks them as the only heroes capable of thwarting his grand design.
 
 ## Chapter 2: The Wizards Three
 
@@ -44,7 +44,7 @@ Level 17. The next general is found in **Avernus**, the first layer of the Nine 
 
 ## Chapter 9: The Betrayer Revealed
 
-Level 18. With Vecna's network shattered, the party returns to Sigil, and **Kas** makes his move. He reveals his true identity as a vampire lord, attacks Alustriel and Tasha, and declares his intent to claim Vecna's power for himself. He escapes through a portal to **Pandemonium** to make a direct strike on the weakened lich-god, rather than to free an ally. The party must give chase.
+Level 18. With Vecna's network shattered, the party returns to Sigil, and **Kas** makes his move. He reveals his true identity as a vampire lord, attacks Alustriel and Tasha, and declares his intent to claim Vecna's power for himself. He escapes through a portal to **Pandemonium** to make a direct strike on the weakened lich, rather than to free an ally. The party must give chase.
 
 ## Chapter 10: The War of Pandesmos
 
