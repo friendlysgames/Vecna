@@ -4,7 +4,7 @@ The transitive planes provide passage between other planes of existence. The two
 
 ## The Astral Plane
 
-The Astral Plane is an endless silver realm of thought and dream that links **The Prime Material Plane** to **The Outer Planes**. A traveler moves by thinking where to go. Time means little there, and nobody ages, hungers or thirsts. Every world of the Material Plane sits inside a Wildspace system, one of the vast, airless stretches of void that drift within the silver. Githyanki raiders, spelljamming ships and the petrified bodies of dead gods share the expanse with floating pools of color that open onto other planes. Travelers also call it the Astral Sea, and **The Astral Sea** describes it in full. The party reaches it by a portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, then crosses it in **The Lambent Zenith's Last Voyage** (Chapter 3, level 12).
+The Astral Plane is an endless silver expanse of thought and dream that links **The Prime Material Plane** to **The Outer Planes**. A traveler moves by thinking where to go. Time means little there, and nobody ages, hungers or thirsts. Every world of the Material Plane sits inside a Wildspace system, one of the vast, airless stretches of void that drift within the silver. Githyanki raiders, spelljamming ships and the petrified bodies of dead gods share the expanse with floating pools of color that open onto other planes. Travelers also call it the Astral Sea, and **The Astral Sea** describes it in full. The party reaches it by a portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, then crosses it in **The Lambent Zenith's Last Voyage** (Chapter 3, level 12).
 
 ## The Ethereal Plane
 
