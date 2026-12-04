@@ -40,7 +40,7 @@ Pandemonium has four layers, and Pandesmos is the first.
 
 ## In the Hunt
 
-**Vecna's Link** draws the party to Pandemonium late in the hunt, once the generals have fallen. **The General Hunt** and **Vecna's Link** explain how the Link guides the party and what it lets them bypass. The way in runs through **Sigil, the City of Doors**, where a portal in the Wizards Three's sanctum opens onto the plane.
+**Vecna's Link** draws the party to Pandemonium late in the hunt, once the generals have fallen. **The General Hunt** and **Vecna's Link** explain how it guides the party and what it lets them bypass. The way in runs through **Sigil, the City of Doors**, where a portal in the Wizards Three's sanctum opens onto the plane.
 
 > [!gamemaster]**DM Notes**
 >
@@ -48,4 +48,4 @@ Pandemonium has four layers, and Pandesmos is the first.
 > - **The ritual site:** Vecna weaves the Ritual of Remaking somewhere beneath Pandemonium. **The War of Pandesmos** names the places the party reaches there.
 
 > [!readaloud]
-> You step out of the portal into a tunnel of black rock, and the cold reaches you at once. A wind howls along the passage and snuffs out every flame it finds, and any word you shout dies within a few feet. Loose grit skitters along the floor, and your breath is torn away as soon as it leaves your mouth. A dim glow shows where the walls run ahead and open into a vast cavern, and the howling grows louder as you look toward it.
+> You step out of the portal into a tunnel of black rock, and the cold reaches you at once. Wind howls along the passage and snuffs out any ordinary flame it finds. Any word you shout dies within a few paces. Loose grit skitters along the floor as the gusts tear your breath away the moment it leaves your mouth. Ahead, a dim glow shows where the walls run on and open into a vast cavern, and the noise grows louder in that direction.
