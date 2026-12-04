@@ -9,7 +9,7 @@
 > - **Rule, distance:** The plane warps the senses, so no one can gauge distance, and it defies mapping.
 > - **Rule, time:** There are no real days or nights. Track time in hours.
 
-Avernus is the first layer of the Nine Hells and the front line of the Blood War, a hellscape ruled by Archduke Zariel.
+Avernus is the first layer of the Nine Hells and the front line of the Blood War, a hellscape that Archduke Zariel rules.
 
 **At a Glance**
 
@@ -41,7 +41,7 @@ Tiamat, the five-headed Queen of Evil Dragons, rules a domain of her own in Aver
 
 ## Bargains and Soul Coins
 
-Devils deal in souls through contracts, in which the devil grants a mortal some measure of power and takes a price in return. Devils' currency is the soul coin, which holds a trapped soul. Each coin buys favors and bribes the unwilling, and it also rewards the faithful. The Red Belvedere, a casino in Avernus, has its own currency, talons, and exchanges soul coins for them. **The Red Belvedere** describes it.
+Devils deal in souls through contracts, in which the devil grants a mortal some measure of power and takes a price in return. Devils' currency is the soul coin, which holds a trapped soul. Each coin buys favors and bribes the unwilling, and it also rewards the faithful. The Red Belvedere, a casino in Avernus, has its own currency, talons, which it gives in exchange for soul coins. **The Red Belvedere** describes it.
 
 ## In the Hunt
 
@@ -49,7 +49,7 @@ The party comes to Avernus in **The Dragon Queen's Pride** to find Windfall, a g
 
 > [!gamemaster]**DM Notes**
 >
-> - **The pact in Avernus:** Vecna and Tiamat struck a deal here. In exchange for a place of prominence in the new multiverse, Tiamat assigned her champion Windfall to oversee the forging of the Soul Anchors beneath **The Red Belvedere**. The arrangement is business-like and temporary. Vecna doesn't mean to keep his promise in a form Tiamat would find agreeable.
+> - **The pact in Avernus:** Vecna and Tiamat struck a deal here. In exchange for a place of prominence in the new multiverse, Tiamat assigned her champion Windfall to oversee the forging of the Soul Anchors beneath **The Red Belvedere**. The deal is business-like and temporary. Vecna doesn't mean to keep his promise in a form Tiamat would find agreeable.
 > - **One god, many names:** Tiamat is the same goddess **Exandria** calls the Scaled Tyrant and **Krynn** calls Takhisis.
 
 > [!readaloud]
