@@ -139,6 +139,18 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Windfall** is she/her (the NPC profile was changed to match), a tiefling, Champion of Tiamat, the "Forge Master", a general of Vecna.
 - **Tiamat's forces** are a legion of followers: abishai, dragons and cultists. Her alliance with Vecna is temporary and business-like, with no stated terms; she may act from annoyance at the disruption rather than loyalty.
 
+## Sigil, Pandemonium and Lolth's Forces (user rulings, Batch F)
+
+- **Sigil sits above the Spire at the center of the Outlands** (not "the Outer Planes"). The rule the Chapter 2 draft calls "Magic in Sigil" keeps that name; the Gazetteer's "Magic in the Sanctum" citation is wrong. Permanent teleportation circles exist in Sigil and new ones cannot be made; if the Lady of Pain permits, one brings a traveler in by plane shift but never out.
+- **The Lady's Ward** is named for the statues and monuments of powerful women, not for the Lady of Pain, who claims no ward.
+- **No Planescape factions on the Sigil page.** The Gazetteer keeps them all.
+- **Vecna and the no-gods rule:** no god may enter Sigil, and Vecna can enter because he is not a god yet (weakened to pre-god status while he weaves the Ritual of Remaking).
+- **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. Chapter 11 is not written yet; no setting page names the Chime or the ending.
+- **No Sigil Penumbra page.** The user dropped it from the setting guide ("Why are we including the penumbra in the setting guide???"). If Chapter 11 is rewritten, its districts are the reference's three (the Lower, Clerk's and Guildhall wards).
+- **Pandemonium:** four layers (Pandesmos, Cocytus, Phlegethon, Agathion); Pandesmos is the first layer. The Chapter 9 portal's mechanism and arrival point are left unstated. Chapter 10's places stay held (Carapace Ridge, the Ruinous Citadel, the Cave of Shattered Reflection, the Ruinous Sea and the rest).
+- **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna and her part in Chapter 10 are undecided. Lolth is the Spider Queen of Exandria.
+- **Ker-arach** is "it" and "its" in the campaign files.
+
 ## Ritual components and devices
 
 Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (channels the grief of Krynn's dead; not aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
