@@ -133,7 +133,7 @@ The landing page for the chapter journal. Opens with a `[!gamemaster]` block, fo
 > [The general or threat, its role in the Ritual of Remaking, and any ally]
 >
 > #### Vecna's Link
-> [Where the Link pulls the party in this chapter and how it is narrated. The DM Guide gives it two functions, guidance and bypassing protections, and no further rules; do not add any.]
+> [Where the Link pulls the party in this chapter and how it is narrated. The DM Guide gives it two functions, guidance and bypassing protections. Its mechanics, the blessing (Advantage on Wisdom (Insight) checks and *See Invisibility* once per Long Rest), come from the Chapter 1 draft; use them as written and add no others.]
 >
 > #### Power of Secrets
 > [The secrets this chapter highlights and where each is learned. Spend and keep rules live in the DM Guide; do not restate them.]
