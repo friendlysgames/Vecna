@@ -20,7 +20,7 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 
 ## Members
 
-**Lolth** (she/her) is the Demon Queen of Spiders and the Spider Queen, who rules the Demonweb Pits, a layer of the Abyss. Her schemes reach whole civilizations on many worlds, and she grows stronger by deceiving friend and foe alike.
+**Lolth** (chaotic evil, she/her) is the Demon Queen of Spiders and the Spider Queen, who rules the Demonweb Pits, a layer of the Abyss. Her schemes reach whole civilizations on many worlds, and she grows stronger by deceiving friend and foe alike.
 
 **Ylellith** (yochlol, she/her) is one of Lolth's most powerful demonic servants. She represents Lolth at Web's Edge, where she also handles Ker-arach and keeps it from devouring cultists who are still useful.
 

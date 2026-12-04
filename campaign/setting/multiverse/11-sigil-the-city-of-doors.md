@@ -7,8 +7,9 @@
 > - **How reached:** Only by portal. The one in the Wizards Three's sanctum links the city to the places the party travels to.
 > - **Rule, planar travel:** Effects that allow interplanar travel, such as *Astral Projection*, *Gate* and *Plane Shift*, fail if used to enter or leave Sigil. The city has permanent teleportation circles, and no one can make new ones. If the Lady of Pain permits, a circle can bring someone in by *Plane Shift* but never out.
 > - **Rule, teleportation:** Attempts to teleport into or out of Sigil fail, but teleportation within the city works normally.
-> - **Rule, summoning:** Spells and effects that summon creatures or objects from other planes fail unless the target is already in Sigil.
-> - **Rule, banishment:** An effect that banishes a target from Sigil treats Sigil as the target's home plane.
+> - **Rule, summoning:** Spells, magic items and effects that summon creatures or objects from other planes fail unless the target is already in Sigil. A spell that summons a specific individual from outside the city, such as *Drawmij's Instant Summons*, fails entirely.
+> - **Rule, banishment:** An effect that banishes a target from Sigil treats Sigil as the target's home plane. A creature banished from Sigil disappears into a harmless demiplane and returns when the effect ends.
+> - **Rule, extradimensional spaces:** Extradimensional spaces, demiplanes and pocket dimensions, such as those a *Bag of Holding* or the *Rope Trick* spell creates, function normally within Sigil but follow the same magical restrictions as the city.
 
 Sigil, the City of Doors, is a ring-shaped metropolis that floats above the Spire at the center of the Outlands. It holds the portals that link the multiverse.
 
@@ -65,7 +66,7 @@ The party reaches Sigil in **The Wizards Three** (Chapter 2) and returns to the 
 
 > [!gamemaster]**DM Notes**
 >
-> - **The no-gods rule and Vecna:** No god may enter Sigil, but Vecna can still enter the city in Chapter 11 because he is not a god yet. Weaving the Ritual of Remaking weakens him to pre-god status.
+> - **The no-gods rule and Vecna:** No god may enter Sigil, but Vecna can still enter the city in Chapter 11. Weaving the Ritual of Remaking has weakened him to pre-god status, so for now he is not a god.
 > - **The sanctum's portal:** Either the Lady of Pain and her agents haven't noticed the portal's strange properties, or she allows it to work for her own reasons.
 > - **Kas:** In **The Betrayer Revealed** (Chapter 9), the betrayal happens in the sanctum. "Mordenkainen" reveals himself as Kas the Betrayer, attacks Alustriel and Tasha, and escapes through a portal to **Pandemonium**.
 
