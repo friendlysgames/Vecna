@@ -9,9 +9,9 @@ The Dungeons & Dragons cosmos is a vast collection of interconnected realities. 
 
 ## The Cosmos
 
-The Material Plane holds the worlds, among them Faerûn, Exandria, Krynn and Oerth. Two parallel dimensions overlap it as its echoes, the Feywild and the Shadowfell. The Astral and Ethereal Planes provide passage between the planes. The Astral Plane, a realm of thought and dream, links the Material Plane to the Outer Planes, and the Ethereal Plane connects it to the Inner Planes, which are the elements. **The Prime Material Plane** and **Transitive Planes** describe these planes.
+The Material Plane holds the worlds, among them Faerûn, Exandria, Krynn and Oerth. Two parallel dimensions overlap it as its echoes, the Feywild and the Shadowfell. The Astral and Ethereal Planes provide passage between the other planes. The Astral Plane, a realm of thought and dream, links the Material Plane to the Outer Planes, and the Ethereal Plane connects it to the Inner Planes, which are the elements. **The Prime Material Plane** and **Transitive Planes** describe these planes.
 
-Beyond them lie the seventeen Outer Planes, where beliefs take shape and the dead spend their afterlives. They are the homes of immortals, and they include the Outlands, the Nine Hells and Pandemonium. The Outlands sit at their center, with portals that lead to the others. The Spire rises from the middle of the Outlands, and Sigil floats above it, a city rather than a plane. **The Outer Planes** and **Sigil, the City of Doors** describe them.
+The seventeen Outer Planes are the planes of belief and ideology, where the dead find their final rest and immortals make their homes. They include the Nine Hells and Pandemonium, and the Outlands lie at their center, with portals that lead to the others. The Spire rises at the center of the Outlands, and Sigil, a city rather than a plane, floats above it. **The Outer Planes** and **Sigil, the City of Doors** describe them.
 
 ## Where the Hunt Goes
 
@@ -39,8 +39,8 @@ Beyond them lie the seventeen Outer Planes, where beliefs take shape and the dea
 
 ## The Gods
 
-Exandria's gods are the multiverse's gods under local names. The Whispered One is Vecna, the Spider Queen is Lolth, and the Scaled Tyrant is Tiamat, whom Krynn knows as Takhisis. A god outside Exandria's pantheon, such as Celestian on Oerth, is simply that god. **Exandria** pairs each epithet with the name other worlds use.
+Exandria's gods are the multiverse's gods under local names. The Whispered One is Vecna, the Spider Queen is Lolth, and the Scaled Tyrant is Tiamat, whom Krynn knows as Takhisis. A god outside Exandria's pantheon, such as Celestian on Oerth, is simply that god. **Exandria** lists the rest.
 
 > [!gamemaster]**DM Notes**
 >
-> - **The secrets of making:** The Cobalt Soul's lore speaks of about a dozen primordial truths about how the multiverse was built. In **The Curator's Gambit** (Chapter 4), the Curator of Whispers hunts the one the order guards, for Vecna. **Exandria** and **The Cobalt Soul** have the details.
+> - **The secrets of making:** The Cobalt Soul's lore speaks of about a dozen primordial truths about how the multiverse was built. In **The Curator's Gambit** (Chapter 4), the Curator of Whispers hunts the one the order guards, for Vecna. See **Exandria** and **The Cobalt Soul**.
