@@ -7,4 +7,4 @@ The **Vecna's Link**, which the characters gain partway through Chapter 1, befor
 
 ## The Link and Secrets
 
-The Link is also the mechanical side of the campaign. The characters are connected to Vecna, the god of secrets, and that connection lets them feel the weight of the powerful secrets they learn and choose whether to spend or keep them. The rules are on the Power of Secrets page.
+The Link is also the mechanical side of the campaign. The characters are connected to Vecna, and that connection lets them feel the weight of the powerful secrets they learn and choose whether to spend or keep them. The rules are on the Power of Secrets page.

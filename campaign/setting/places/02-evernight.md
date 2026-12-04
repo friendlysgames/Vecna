@@ -44,7 +44,7 @@ The Crevice of Dusk that carries the party into Evernight closes at once, so the
 
 ## In the Hunt
 
-The party reaches Evernight by accident in **Return from Neverdeath Graveyard**, when the ritual they disrupt in **Neverwinter** throws them through a Crevice of Dusk. The visit is brief, and the party goes home knowing that Vecna's cultists gather secrets for him. They carry **Vecna's Link**, a connection to the lich-god that will guide them to each of his generals. **The Shadowfell** describes the plane around the city, and **The General Hunt** explains what it asks of the party.
+The party reaches Evernight by accident in **Return from Neverdeath Graveyard**, when the ritual they disrupt in **Neverwinter** throws them through a Crevice of Dusk. The visit is brief, and the party goes home knowing that Vecna's cultists gather secrets for him. They carry **Vecna's Link**, a connection to Vecna that will guide them to each of his generals. **The Shadowfell** describes the plane around the city, and **The General Hunt** explains what it asks of the party.
 
 > [!gamemaster]**DM Notes**
 >
