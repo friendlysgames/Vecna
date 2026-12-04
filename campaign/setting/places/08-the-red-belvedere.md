@@ -22,7 +22,7 @@ The Red Belvedere is a diabolical casino in **Avernus**, dedicated to Tiamat. He
 
 ## The Casino
 
-The Red Belvedere is neutral ground in the middle of the Blood War, and its motto is that fortune favors the bold. A stone sign at the entrance to the rotunda says so in many languages. Anyone who pays and follows the house rules is welcome, from devils and demons to mortals. The casino is dedicated to Tiamat, but its guests don't have to worship her. Devils in fine clothing, tieflings in jeweled silks and a few mortal planar travelers drift through the lobby beneath a great dragon statue. A desk there exchanges coin for talons, the house currency.
+The Red Belvedere is neutral ground in the middle of the Blood War, and its motto is that fortune favors the bold. A stone sign at the entrance to the rotunda says so in several languages. Anyone who pays and follows the house rules is welcome, from devils and demons to mortals. The casino is dedicated to Tiamat, but its guests don't have to worship her. Devils in fine clothing, tieflings in jeweled silks and a few mortal planar travelers drift through the lobby beneath a great dragon statue. A desk there exchanges coin for talons, the house currency.
 
 The house rules are strict, because the Red Belvedere's reputation for neutrality depends on them. Patrons may not attack one another on the casino floor, so grudges wait until the guests are outside. Silent pit fiends watch over the gaming rooms and take no notice of anyone until a fight breaks out or a cheater is caught. Cheaters forfeit their winnings and get thrown out, and the fiends kill anyone who starts a fight. The games are fair, and the house takes its profit from the odds.
 
