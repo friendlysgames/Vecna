@@ -1,6 +1,6 @@
 # The Prime Material Plane
 
-The Prime Material Plane, or the Material Plane for short, is the plane most mortals call home, a vibrant reality of magic and life that holds countless worlds.
+The Prime Material Plane, or the Material Plane for short, is the plane most mortals call home, and it holds countless worlds.
 
 ## Worlds and Wildspace
 
