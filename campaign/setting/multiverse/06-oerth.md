@@ -10,7 +10,7 @@ Oerth is a world of the Material Plane, the home of the Circle of Eight and the 
 
 **At a Glance**
 
-- **Type:** World of the Material Plane.
+- **Type:** World on a Material Plane.
 - **Continents:** Four, one of them Oerik (its eastern part is the Flanaess).
 - **Known for:** Deadly dungeons and legendary treasures.
 - **Gods:** Celestian, god of stars, wanderers and planar travel.

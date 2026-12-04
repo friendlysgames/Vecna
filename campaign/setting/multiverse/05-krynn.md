@@ -11,7 +11,7 @@ Krynn is a world of the multiverse whose land is still scarred by the Cataclysm,
 
 **At a Glance**
 
-- **Type:** World of the Material Plane.
+- **Type:** World on a Material Plane.
 - **Continent:** Ansalon.
 - **Scar:** The Cataclysm.
 - **Moons:** Solinari, Lunitari and Nuitari.
