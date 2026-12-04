@@ -85,6 +85,8 @@ The Ulmist Inquisition and the Blue Fire Wardens were cut from the remix (user r
 
 Exandria's gods are the multiverse's gods under local names. One god, many names: a Faerûnian deity and an Exandrian deity with matching portfolios are the same being. Verify each epithet-to-name match against published canon (`rules-lookup`) before a page states it. `sources/deities-of-exandria.txt` gives epithets only, so never paste it.
 
+**Only Exandria's gods are shared** (user ruling, Batch E): "Not all gods are shared. The gods from Exandria are shared." A god outside the Exandrian pantheon (Celestian on Oerth, for example) is simply that god. A page does not claim he is the same being as any Exandrian or Faerûnian god. Tiamat is one of Exandria's gods (the Scaled Tyrant), so Takhisis = Tiamat stands.
+
 ## The Wizards Three (user rulings)
 
 - **They are not a proper faction.** They banded together. They have no formal name beyond "Wizards Three", no emblem, no membership, no hierarchy and no ties to other factions. Do not invent any. Write them as an alliance of three archmages, not an order, a guild or an institution. Both "alliance" and "council" are right (user ruling), so leave either word where a page already uses it, including the outline and DM 10.
@@ -122,6 +124,20 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Takhisis, the Queen of Darkness, is the Tiamat of other worlds** (the 5e Dragonlance book says so; it fits the shared-gods ruling). No source says Paladine is Bahamut, so do not say it. Mishakal is the goddess of healing.
 - **Lord Soth's Legion is the keep's garrison** (accepted at the Batch D gate): thirteen skeletal knights, three banshees, the ghost Caradoc, Wersten Kern (one of the knights) and the greater death dragon Pyre, bound to Dargaard Keep with no aim beyond holding it. Pages call it a garrison, never an army or "legions". Soth himself may leave the keep for a time. Who gathered the Soul Siphon's parts is not settled: DM 08 line 23 says Soth's "undead legions scoured the continent", the Legion page says only that the parts came from across Ansalon. Open for the user.
 - **Eleos is the user's own creation** (no source mentions him): an Irda monk of the Way of Mercy, a follower of Mishakal, and the party's ally in Chapter 6. He was a player character in the user's earlier *Dragonlance: Shadow of the Dragon Queen* campaign for the same group, and that player runs him again in this campaign. Say nothing about that on a campaign page.
+
+## Oerth, the Isle of Serpents, Avernus and the Red Belvedere (user rulings, Batch E)
+
+- **Acererak is the general in Chapter 7.** "Acererak is the true 'general', but he doesn't really care about Vecna, which is why he left the tome with Rerak." Rerak is Acererak's false lich (an empowered simulacrum) and guards the Tome of Lost Time on the Isle of Serpents. DM 10 and the outline call Rerak the general; DM 08 line 24 says Vecna repurposed a leased tomb. All three are unchanged and open for the user. Pages never number the generals ("a general of Vecna").
+- **No Secret of Making in Chapter 7.** The Tome of Lost Time is the only object. The First Dichotomy stays in Ank'Harel (Cobalt Soul page).
+- **The Tome of Lost Time** holds the key to rewriting history; Vecna's failsafe would make his victory retroactive and absolute should the ritual succeed (the outline's wording).
+- **The Isle of Serpents** is one island in the Asperdi-Duxchan Chain on Oerth. No region, ruler, owner or realm is named. Tropical and humid, rocky coast with sea caves, jungle interior, venomous snakes, about 15 miles by 8, about 200 natives in coastal villages (peaceful but wary of outsiders). The party's portal opens on a cliff over a lagoon. Acererak devastated the island centuries ago and built the Tomb of Wayward Souls there.
+- **Acererak** is an archlich, a mortal mage from Oerth ("some say" a pupil of Vecna). Published 5e canon wins: no demilich or cambion. In the campaign files Acererak takes "their" (DM 09 line 23): check the pronoun rule before writing one.
+- **Celestian** is the god of stars, wanderers and planar travel worshipped on Oerth (Talo and Vogren serve him). No equivalent claimed.
+- **Vecna's history is told in versions.** DM 08, DM 09, the Domains of Dread page, the Exandria page and the source tell Vecna's and Kas's history differently. They are different versions of the same myth; the truth is **History of the Multiverse** (DM 08). The Oerth page does not retell it.
+- **Avernus** is the first layer of the Nine Hells; the title on the page is "Avernus". **Archduke Zariel** rules it (the title is gender-neutral for every archduke of the Nine; she/her where a pronoun is needed). Tiamat holds her own domain there. The party reaches Avernus by a portal from the Wizards Three's sanctum in Sigil.
+- **The Red Belvedere** is Windfall's casino, rededicated to Tiamat, with a tunnel to her lair. Five themed rooms and their pit masters are Chapter 8's: pages say only that there are five rooms run by pit masters. The currency is talons; a talon curse is the chapter's: pages give no curse rule. The Soul Anchors and the Master Soul Anchor are forged in the Ruby Sanctum beneath the casino.
+- **Windfall** is she/her (the NPC profile says he, lines 307 and 308: open for the user), a tiefling, Champion of Tiamat, the "Forge Master", a general of Vecna.
+- **Tiamat's forces** are a legion of followers: abishai, dragons and cultists. Her alliance with Vecna is temporary and business-like, with no stated terms; she may act from annoyance at the disruption rather than loyalty.
 
 ## Ritual components and devices
 
