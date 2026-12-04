@@ -12,7 +12,7 @@ The characters begin at 10th level and gain a level at the conclusion of each ch
 
 ## Chapter 1: Return from Neverdeath Graveyard
 
-Level 10. The adventure begins in the city of **Neverwinter** on the world of Toril (Forgotten Realms). While investigating the disappearance of several nobles, the characters stumble upon a cult of Vecna. They disrupt the cult's dark ritual and, before they are briefly shunted to the Shadowfell, are imbued with **Vecna's Link**, a unique metaphysical connection to the lich-god that marks them as the only heroes capable of thwarting his grand design.
+Level 10. The adventure begins in the city of **Neverwinter** on the world of Toril. While investigating the disappearance of several nobles, the characters stumble upon a cult of Vecna. They disrupt the cult's dark ritual and, before they are briefly shunted to the Shadowfell, are imbued with **Vecna's Link**, a unique metaphysical connection to the lich-god that marks them as the only heroes capable of thwarting his grand design.
 
 ## Chapter 2: The Wizards Three
 
@@ -20,27 +20,27 @@ Level 11. The magical backlash from the ritual in Neverwinter attracts the atten
 
 ## Chapter 3: The Lambent Zenith's Last Voyage
 
-Level 12. Vecna's Link guides the party to their next target in the **Astral Sea**. The hunt leads them to the colossal corpse of a dead god, Havock. There they must navigate the wreckage of a crashed spelljamming ship, the *Lambent Zenith*, to find a way into the god's heart. They must destroy Vecna's second general, a **Cosmic Horror** that is corrupting the god's latent divine energy into a font of necrotic power.
+Level 12. Vecna's Link guides the party to their next target in the **Astral Sea**. The hunt leads them to the colossal corpse of a dead god, Havock. There they must navigate the wreckage of a crashed spelljamming ship, the *Lambent Zenith*, to find a way into the god's heart. They must destroy one of Vecna's generals, a **Cosmic Horror** that is corrupting the god's latent divine energy into a font of necrotic power.
 
 ## Chapter 4: The Curator's Gambit
 
-Level 13. The trail leads to the sun-scorched continent of Marquet on the world of **Exandria**. In the metropolis of **Ank'Harel**, the party must engage in urban intrigue and form an alliance with the city's enigmatic guardian, **J'mon Sa Ord**. Together they uncover the plot of Vecna's third general, the **Curator of Whispers**, a Rakshasa spymaster and "Secret Thief" who is attempting to steal a foundational secret from the archives of the Cobalt Soul.
+Level 13. The trail leads to Marquet, a continent of deserts and mountains on the world of **Exandria**. In the metropolis of **Ank'Harel**, the party must engage in urban intrigue and form an alliance with the city's enigmatic guardian, **J'mon Sa Ord**. Together they uncover the plot of a general of Vecna, the **Curator of Whispers**, a Rakshasa spymaster and "Secret Thief" who is attempting to steal a foundational secret from the archives of the Cobalt Soul.
 
 ## Chapter 5: The House on Gryphon Hill
 
-Level 14. The next general is located in the Domain of Dread known as **Mordent**. In this gothic horror setting, the party must aid the good **Alchemist Strahd von Zarovich** against his evil, separated half, the **Creature Strahd**. The Creature is a vampire "Soul Harvester" and Vecna's fourth general. He is using the Alchemist's own infernal machine, the Apparatus, to perform a horrific "transpossession" on the local populace, harvesting their spiritual agony to fuel Vecna's ritual.
+Level 14. The next general is located in the Domain of Dread known as **Mordent**. In this gothic horror setting, the party must aid the good **Alchemist Strahd von Zarovich** against his evil, separated half, the **Creature Strahd**. The Creature is a vampire "Soul Harvester" and one of Vecna's generals. He is using the Alchemist's own infernal machine, the Apparatus, to perform a horrific "transpossession" on the local populace, harvesting their spiritual agony to fuel Vecna's ritual.
 
 ## Chapter 6: The Sorrow of Dargaard Keep
 
-Level 15. The party travels to the war-torn world of **Krynn** (Dragonlance). Their target is the legendary death knight **Lord Soth**, the "Sorrow Collector," who operates from his cursed fortress of Dargaard Keep. With the help of a rare Irda monk named Eleos, the heroes launch a direct assault on the keep to destroy Soth's Soul Siphon. This massive necromantic device channels the psychic echoes of the millions who died in the Cataclysm.
+Level 15. The party travels to the war-torn world of **Krynn**. Their target is the legendary death knight **Lord Soth**, the "Sorrow Collector," who operates from his cursed fortress of Dargaard Keep. With the help of a rare Irda monk named Eleos, the heroes launch a direct assault on the keep to destroy Soth's Soul Siphon. This massive necromantic device channels the psychic echoes of the millions who died in the Cataclysm.
 
 ## Chapter 7: Tomb of Wayward Souls
 
-Level 16. The hunt takes the party to the Isle of Serpents on **Oerth**. Here they must survive the deadly traps and puzzles of the Tomb of Wayward Souls, a dungeon constructed by the infamous archlich Acererak. The tomb's guardian is an empowered simulacrum named **Rerak**, who serves as Vecna's sixth general. This "Secret Keeper" is tasked with protecting the **Tome of Lost Time**, an artifact Vecna needs to make his victory retroactive and absolute should the ritual succeed.
+Level 16. The hunt takes the party to the Isle of Serpents on **Oerth**. Here they must survive the deadly traps and puzzles of the Tomb of Wayward Souls, a dungeon constructed by the infamous archlich **Acererak**, Vecna's general for this chapter. Acererak cares little for Vecna's cause and left the **Tome of Lost Time** with **Rerak**, an empowered simulacrum bound to guard it. This "Secret Keeper" protects Vecna's failsafe, which holds the key to rewriting history and would make his victory retroactive and absolute should the ritual succeed.
 
 ## Chapter 8: The Dragon Queen's Pride
 
-Level 17. The penultimate general is found in **Avernus**, the first layer of the Nine Hells. The party must infiltrate the Red Belvedere, a diabolical casino dedicated to **Tiamat**, and confront her champion and Vecna's seventh general, **Windfall**, the "Forge Master." The objective is to destroy the Master Soul Anchor being forged in the infernal fires beneath the casino. This device is meant to tether Vecna's new reality to the Nine Hells.
+Level 17. The next general is found in **Avernus**, the first layer of the Nine Hells. The party must infiltrate the Red Belvedere, a diabolical casino dedicated to **Tiamat**, and confront her champion and a general of Vecna, **Windfall**, the "Forge Master." The objective is to destroy the Master Soul Anchor being forged in the infernal fires beneath the casino. This device is meant to tether Vecna's new reality to the Nine Hells.
 
 ## Chapter 9: The Betrayer Revealed
 

@@ -28,12 +28,12 @@ The next target is located within the gothic horror domain of Mordent. This chap
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
 The party travels to Krynn, the world of Dragonlance. The mission takes them not to a remote outpost, but to the infamous seat of a legendary evil: Dargaard Keep.
  * The General: Lord Soth, the death knight.
- * Role: The "Sorrow Collector." Lord Soth is using the immense necrotic power of his cursed keep to create a Soul Siphon. This device is aimed at the nearby ruins of Tarsis, drawing upon the lingering psychic echoes of the millions who died in the Cataclysm to fuel Vecna's ritual.
- * Ally: Eleos, a rare Irda monk. A follower of the goddess of compassion, Mishakal, Eleos is determined to stop the desecration of those lost souls and has used his shapeshifting abilities to scout the fortress.
- * Objective: With Eleos's intelligence, the party must launch a direct assault on Dargaard Keep, fighting through Soth's undead legions to destroy the Soul Siphon and defeat the death knight general.
+ * Role: The "Sorrow Collector." Lord Soth is using the immense necrotic power of his cursed keep to create a Soul Siphon. This device draws upon the grief of Krynn's dead, the spirits trapped in the keep and the lingering psychic echoes of the millions who died in the Cataclysm to fuel Vecna's ritual.
+ * Ally: Eleos, a rare Irda monk. A follower of the goddess of healing, Mishakal, Eleos is determined to stop the desecration of those lost souls and has used his shapeshifting abilities to scout the fortress.
+ * Objective: With Eleos's intelligence, the party must launch a direct assault on Dargaard Keep, fighting through Soth's undead garrison to destroy the Soul Siphon and defeat the death knight general.
 Chapter 7: Tomb of Wayward Souls (Oerth)
 The hunt takes the party to the Isle of Serpents on Oerth, and to a tomb constructed by a legendary and sadistic architect of death.
- * The General: Rerak, the False Lich. An empowered simulacrum of Acererak, Rerak and its tomb have been contracted into Vecna's service.
+ * The General: Acererak, the archlich, who cares little for Vecna's cause. His tomb and Rerak, the False Lich, an empowered simulacrum of Acererak, have been contracted into Vecna's service, and Acererak left the Tome of Lost Time in Rerak's keeping.
  * Role: The "Secret Keeper." Rerak's sole purpose is to guard Vecna's ultimate failsafe: the Tome of Lost Time. This artifact holds the key to rewriting history, which Vecna will use to make his victory retroactive and absolute should the ritual succeed.
  * Objective: Survive the deadly traps of the Tomb of Wayward Souls, confront Rerak, and destroy the Tome of Lost Time to ensure Vecna's new reality can be undone if he is defeated.
 Chapter 8: The Dragon Queen's Pride (Avernus)

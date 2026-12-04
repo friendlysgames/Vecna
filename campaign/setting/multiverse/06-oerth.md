@@ -30,7 +30,7 @@ Vecna began humbly on Oerth, serving an order of wizards as a bootblack and scri
 
 ## Acererak
 
-Hundreds of years ago Acererak was a mortal mage from Oerth who pursued power and immortality. The pursuit made the mage an archlich feared across many worlds. Some say Acererak was a pupil of Vecna and learned the secrets of undeath from that master. Also called the Devourer, the archlich travels the planes in search of artifacts and seals the best of them in tombs, where each prize tempts treasure hunters into the traps. Acererak feeds on the souls of those who die inside, and those souls sustain the travels. The Tomb of Horrors is the most famous of these tombs, and others stand on Oerth, in Faerûn and beyond. The archlich seeks neither godhood nor worship, though a following has gathered anyway.
+Hundreds of years ago Acererak was a mortal mage from Oerth who pursued power and immortality. The pursuit made him an archlich feared across many worlds. Some say he was a pupil of Vecna and learned the secrets of undeath from that master. Also called the Devourer, he travels the planes in search of artifacts and seals the best of them in tombs, where each prize tempts treasure hunters into the traps. He feeds on the souls of those who die inside, and those souls sustain his travels. The Tomb of Horrors is the most famous of these tombs, and others stand on Oerth, in Faerûn and beyond. He seeks neither godhood nor worship, though a following has gathered anyway.
 
 ## In the Hunt
 

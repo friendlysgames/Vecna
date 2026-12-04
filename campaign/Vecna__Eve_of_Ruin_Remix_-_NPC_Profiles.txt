@@ -252,9 +252,9 @@ Lord Soth (General)
    * Motivations. To fulfill his duty to Vecna, perhaps as a way to find meaning or release from his curse. To wallow in his own misery and drag others down with him. To defend his cursed keep from all intruders.
    * Inspirations. The Lich King (World of Warcraft), Darth Vader (Star Wars). A tragic, fallen knight of immense power.
 * Character Information
-   * Persona. He is a silent, brooding figure of dread, the Black Rose Knight. To his undead legions, he is their absolute master. Deep down, he is a soul trapped in an eternal prison of his own making, forever reliving his betrayal and loss.
+   * Persona. He is a silent, brooding figure of dread, the Black Rose Knight. To his undead garrison, he is their absolute master. Deep down, he is a soul trapped in an eternal prison of his own making, forever reliving his betrayal and loss.
    * Morale. He is a death knight and knows no fear. He will commit his full power to destroying any who invade his sanctum, seeing them as nothing more than an annoyance to be extinguished. He will fight to the bitter end.
-   * Relationships. A general of Vecna. Master of Dargaard Keep and its undead legions.
+   * Relationships. A general of Vecna. Master of Dargaard Keep and its undead garrison.
 Eleos (Ally)
 * Roleplaying Information
    * Resonance. A light in the darkness. He should be a source of calm, compassion, and hope in the grim setting of Krynn at war. He is not a warrior, but his courage and unique abilities make him an invaluable guide.
@@ -266,7 +266,7 @@ Eleos (Ally)
    * Morale. He avoids combat, using his shapeshifting abilities to scout and infiltrate. He will defend himself if necessary but sees violence as a last resort. His courage is in his conviction.
    * Relationships. A follower of Mishakal. He forms an alliance with the PCs to achieve his sacred mission.
 Chapter 7: Tomb of Wayward Souls
-Rerak, the False Lich (General)
+Rerak, the False Lich (Guardian of the Tome)
 * Roleplaying Information
    * Resonance. The tragic, self-aware monster. The players should feel that this is a villain who can be reasoned with. He is a powerful threat, but his resentment for his creator is a weakness that can be exploited.
    * Emotions. Resentment, boredom, intellectual curiosity, a flicker of hope for freedom.
@@ -275,7 +275,7 @@ Rerak, the False Lich (General)
 * Character Information
    * Persona. He initially appears as another of Acererak's soulless, deadly guardians. To those who engage him intellectually, he reveals his sentience and his profound bitterness. Deep down, he is a lonely being who longs for a purpose of his own choosing.
    * Morale. He will defend the tomb with all his power as per his programming. However, he can be persuaded to stand down if the party offers him a path to freedom from Acererak's control. He does not wish to be destroyed.
-   * Relationships. A simulacrum and unwilling servant of Acererak. A contracted general of Vecna.
+   * Relationships. A simulacrum and unwilling servant of Acererak, who is Vecna's general for this chapter. Contracted into Vecna's service along with the tomb.
 Laysa Matulin
 * Roleplaying Information
    * Resonance. The passionate adventurer-historian. The players should see her as a driven and competent leader with a deeply personal connection to the adventure's location. She connects the party to the local lore.
@@ -299,14 +299,14 @@ Marian Xavere
 Chapter 8: The Dragon Queen's Pride
 Windfall, Champion of Tiamat (General)
 * Roleplaying Information
-   * Resonance. The flamboyant showman villain. The players shouldn't just fight him; they should feel like they're trying to upstage him in his own casino. He is deadly, but his style and flair are his primary characteristics.
-   * Emotions. Ostentatious pride, charismatic charm, artistic flair, explosive rage when his performance is ruined.
-   * Motivations. To serve and glorify Tiamat. To manage the most successful and decadent establishment in all the Hells. To complete his Soul Anchor project for Vecna, seeing it as another grand performance.
+   * Resonance. The flamboyant showman villain. The players shouldn't just fight her; they should feel like they're trying to upstage her in her own casino. She is deadly, but her style and flair are her primary characteristics.
+   * Emotions. Ostentatious pride, charismatic charm, artistic flair, explosive rage when her performance is ruined.
+   * Motivations. To serve and glorify Tiamat. To manage the most successful and decadent establishment in all the Hells. To complete her Soul Anchor project for Vecna, seeing it as another grand performance.
    * Inspirations. The Joker (as a showman), Handsome Jack (Borderlands 2) for his massive ego and charm that masks utter ruthlessness.
 * Character Information
-   * Persona. He is the ultimate host, a being of immense charm and charisma. To his patrons, he is the heart of the party. Deep down, he is a being of absolute devotion to his goddess, and all his actions are a form of worship.
-   * Morale. He prefers to let his pit masters and security handle trouble. He sees direct combat as messy and bad for business. If confronted in his sanctum, however, he will fight with dazzling and deadly skill, treating the battle as his grand finale.
-   * Relationships. A champion and devotee of Tiamat. A contracted general of Vecna. The proprietor of the Red Belvedere and master of the pit bosses.
+   * Persona. She is the ultimate host, a being of immense charm and charisma. To her patrons, she is the heart of the party. Deep down, she is a being of absolute devotion to her goddess, and all her actions are a form of worship.
+   * Morale. She prefers to let her pit masters and security handle trouble. She sees direct combat as messy and bad for business. If confronted in her sanctum, however, she will fight with dazzling and deadly skill, treating the battle as her grand finale.
+   * Relationships. A champion and devotee of Tiamat. A contracted general of Vecna. The proprietor of the Red Belvedere and master of the pit masters.
 Tiamat
 * Roleplaying Information
    * Resonance. A literal force of nature. Her appearance should be an earth-shattering moment. The players should feel utterly insignificant in her presence. She is not a villain to be fought, but a cosmic power to be negotiated with or survived.
