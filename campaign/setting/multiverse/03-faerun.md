@@ -13,13 +13,13 @@ Faerûn is the great central continent of Toril, a world of the Material Plane.
 - **Type:** Continent.
 - **World:** Toril, on the Material Plane.
 - **Region:** The Sword Coast, along the western edge.
-- **Cities:** Neverwinter, Waterdeep, Baldur's Gate and Silverymoon.
+- **Cities:** **Neverwinter**, Waterdeep, Baldur's Gate and Silverymoon.
 - **Beneath:** The Underdark.
 - **Gods:** Mystra, goddess of magic, and Lolth, Demon Queen of Spiders.
 
 ## Toril and Faerûn
 
-Toril is the world of the Forgotten Realms, one of many that share the Material Plane. Human lands dominate Faerûn, with older dwarven kingdoms and hidden elven enclaves between them. The continent's western edge is the Sword Coast, and the Underdark runs far beneath its roads and cities.
+Toril is one of the many worlds of the Material Plane. Human lands dominate Faerûn, with older dwarven kingdoms and hidden elven enclaves between them. The continent's western edge is the Sword Coast, and the Underdark runs far beneath its roads and cities.
 
 ## The Sword Coast
 
@@ -41,5 +41,5 @@ The campaign opens in Neverwinter. In **Return from Neverdeath Graveyard** (Chap
 
 > [!gamemaster]**DM Notes**
 >
-> - **Barovia and the Academy:** Van Richten's Academy stands in Barovia, which was the domain of Strahd von Zarovich and is no longer a Domain of Dread. It has rejoined the Forgotten Realms. **Domains of Dread** covers Barovia, and **Van Richten's Academy** covers the school.
+> - **Barovia and the Academy:** Van Richten's Academy stands in Barovia, which was the domain of Strahd von Zarovich and is no longer a Domain of Dread. It has rejoined Toril. **Domains of Dread** covers Barovia, and **Van Richten's Academy** covers the school.
 > - **Gods in play:** Lolth is the Spider Queen of **Exandria**, where she is one of the Betrayer Gods.

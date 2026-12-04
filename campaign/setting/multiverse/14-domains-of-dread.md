@@ -35,7 +35,7 @@ A traveling people, the Vistani cross the Mists freely and move from domain to d
 
 ## Domains Known
 
-**Barovia** was the domain of Strahd von Zarovich, the first vampire, whose seat was Castle Ravenloft. A band of heroes called the Wild Cards ended his rule about twenty-six years ago, and Barovia has since rejoined the Forgotten Realms.
+**Barovia** was the domain of Strahd von Zarovich, the first vampire, whose seat was Castle Ravenloft. A band of heroes called the Wild Cards ended his rule about twenty-six years ago, and Barovia has since rejoined Toril, the world of **Faerûn**.
 
 **Mordent** is the realm of ghost stories and hauntings, where death begins a haunted afterlife and the dead linger as restless spirits. Its Darklord is Lord Wilfred Godefroy, and Mordentshire is the center of trade. **Mordent and Gryphon Hill** describes the domain in full.
 

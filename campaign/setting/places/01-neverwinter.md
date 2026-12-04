@@ -35,7 +35,7 @@ Four prominent residents have been kidnapped in recent days, and the city watch 
 
 ## Characters of Interest
 
-**Lord Dagult Neverember** (he/him). The Lord Protector presents himself to the world as a competent and heroic ruler, charming and confident in public. Among those he trusts, he is a shrewd political operator. His goals are to keep and expand his power over Neverwinter and to solve problems with as little political fallout as possible. He avoids direct conflict and prefers to hand problems to capable people like the party, whom he regards as valuable assets.
+**Lord Dagult Neverember** (he/him). The Lord Protector presents himself to the world as a competent, heroic ruler who is charming in public. Among those he trusts, he is a shrewd political operator. His goals are to keep and expand his power over Neverwinter and to solve problems with as little political fallout as possible. He avoids direct conflict and prefers to hand problems to capable people like the party, whom he regards as valuable assets.
 
 **Eldon Keyward** (he/him). A slightly flustered, bookish scholar, Eldon knows a great deal about the planes and is a victim of the Vecnan cult. He is no fighter and defers to the party in any conflict, but he keeps his wits and can explain the danger they face. Eldon wants to escape his captors and the Shadowfell, and he quickly comes to trust and rely on the people who help him.
 
