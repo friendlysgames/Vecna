@@ -151,6 +151,17 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna and her part in Chapter 10 are undecided. Lolth is the Spider Queen of Exandria.
 - **Ker-arach** is "it" and "its" in the campaign files.
 
+## Faerûn, Neverwinter, Evernight, the Underdark, the Vecnan cults and the hubs (user rulings, Batch G)
+
+- **Waterdeep may be named** as a Realms city (Jerot Galgin's cover story is a trip to Waterdeep; the 2024 DMG lists it among the Sword Coast's cities). The ban on "Waterdeep" is about the Waterdeep campaign's content.
+- **Mount Hotenow erupted about forty years ago** ("about 40 when the Wild Cards went into Barovia"), nearly destroying Neverwinter. Dagult Neverember is Lord Protector. The pages give no year.
+- **Alustriel** was High Mage of Silverymoon; pages say only that (no length, no ruler).
+- **The party arrives in Evernight's graveyard,** in an open coffin in a grave pit, through a Crevice of Dusk that joins matching places. The Shadowfell page's "streets under a black sky" arrival is wrong. Evernight is a forlorn Shadowfell metropolis where the sun never shines, ash-laden fog rises from lava and the dead outnumber the living. The Link is gained before the party reaches Evernight and carries no rules on any page.
+- **The Corpse Market broker is Escher Belasco** (DM 18: Morana's father, met in Chapter 1). The NPC profile's Sangora is retired; Escher has no profile yet.
+- **The cult's symbol is a staring eye gripped in a withered left hand.** The cult's rank titles (Thought of Vecna, and the reference's Teeth of Vecna) are DM-only; other cells are unnamed; the Web's Edge cultists are Lolth's, not Vecna's.
+- **The 2024 cosmology** (Batch G hubs): there is one Material Plane; the Astral Plane links the Material Plane and the Outer Planes and does not separate worlds; every world sits in a Wildspace system that floats in the Astral Plane; the Feywild and the Shadowfell are the Material Plane's two echoes; the Astral and Ethereal Planes provide passage. Sigil floats above the Spire at the center of the Outlands.
+- **The factions hub** lists the seven factions that have pages, with the Wizards Three as an alliance rather than a faction; Kas's Ambush Force and Vecna's Last Guard are not named until Chapter 10 is ruled on.
+
 ## Ritual components and devices
 
 Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (channels the grief of Krynn's dead; not aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
