@@ -2,6 +2,45 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This campaign will take the heroes on a journey across a multitude of worlds and planes of existence. This chapter serves as a primer for you, the Dungeon Master, providing general lore about the key locations and factions the party will encounter. This information is for your reference and can be shared with players as their characters learn it through research, experience, or conversation.
+> - **Role:** The cosmos the party crosses while it hunts Vecna's generals.
+> - **Featured in:** All eleven chapters, from level 10 to level 20.
 
-The Dungeons & Dragons cosmos is a vast collection of interconnected realities, broadly categorized into different types of planes, each with its own physical laws and inhabitants.
+The Dungeons & Dragons cosmos is a vast collection of interconnected realities. The party's hunt for Vecna's generals crosses it from Neverwinter to Sigil.
+
+## The Cosmos
+
+The Material Plane holds the worlds, among them Faerûn, Exandria, Krynn and Oerth. Two parallel dimensions overlap it as its echoes, the Feywild and the Shadowfell. The Astral and Ethereal Planes provide passage between the planes. The Astral Plane, a realm of thought and dream, links the Material Plane to the Outer Planes, and the Ethereal Plane connects it to the Inner Planes, which are the elements. **The Prime Material Plane** and **Transitive Planes** describe these planes.
+
+Beyond them lie the seventeen Outer Planes, where beliefs take shape and the dead spend their afterlives. They are the homes of immortals, and they include the Outlands, the Nine Hells and Pandemonium. The Outlands sit at their center, with portals that lead to the others. The Spire rises from the middle of the Outlands, and Sigil floats above it, a city rather than a plane. **The Outer Planes** and **Sigil, the City of Doors** describe them.
+
+## Where the Hunt Goes
+
+| Chapter | Level | Title | Where | Pages |
+|---|---|---|---|---|
+| 1 | 10 | Return from Neverdeath Graveyard | Neverwinter in Faerûn, then Evernight in the Shadowfell | **Faerûn**, **Neverwinter**, **Evernight**, **The Shadowfell**, **Vecnan Cults** |
+| 2 | 11 | The Wizards Three | Sigil, then the Underdark beneath Faerûn | **Sigil, the City of Doors**, **The Wizards Three**, **The Underdark and Web's Edge**, **Lolth's Forces** |
+| 3 | 12 | The Lambent Zenith's Last Voyage | The Astral Sea | **The Astral Sea** |
+| 4 | 13 | The Curator's Gambit | Exandria | **Exandria**, **Ank'Harel and Marquet**, **The Cobalt Soul** |
+| 5 | 14 | The House on Gryphon Hill | Mordent, a Domain of Dread in the Shadowfell | **Mordent and Gryphon Hill**, **Domains of Dread**, **The Shadowfell** |
+| 6 | 15 | The Sorrow of Dargaard Keep | Krynn | **Krynn**, **Dargaard Keep and Nightlund**, **Lord Soth's Legion** |
+| 7 | 16 | Tomb of Wayward Souls | Oerth | **Oerth**, **The Isle of Serpents** |
+| 8 | 17 | The Dragon Queen's Pride | Avernus, the first layer of the Nine Hells | **Avernus**, **The Red Belvedere**, **Forces of Tiamat** |
+| 9 | 18 | See **Adventure Summary** | Sigil | **Sigil, the City of Doors**, **The Wizards Three** |
+| 10 | 19 | The War of Pandesmos | Pandemonium | **Pandemonium** |
+| 11 | 20 | The Spire of Secrets | Sigil | **Sigil, the City of Doors** |
+
+## Travel
+
+- **Sigil's portals:** The city holds the portals that link the multiverse, and they are its only way in or out. The Lady of Pain controls every one.
+- **The sanctum portal:** Alustriel built the Wizards Three's sanctum around a portal she altered to connect with many places, and the party uses it to reach the Astral Sea, Exandria, Krynn, Oerth and Avernus.
+- **Color pools:** In **The Astral Sea**, flat sheets of color float in the silver, each a gateway to a single plane, and finding the right one takes hours.
+- **Crevices of Dusk:** These gaps between the Material Plane and **The Shadowfell** join **Neverwinter** to **Evernight**.
+- **The Mists:** Walls of Mist hide each of the **Domains of Dread**, and only the Vistani and those with the Mist Walker Dark Gift cross them freely.
+
+## The Gods
+
+Exandria's gods are the multiverse's gods under local names. The Whispered One is Vecna, the Spider Queen is Lolth, and the Scaled Tyrant is Tiamat, whom Krynn knows as Takhisis. A god outside Exandria's pantheon, such as Celestian on Oerth, is simply that god. **Exandria** pairs each epithet with the name other worlds use.
+
+> [!gamemaster]**DM Notes**
+>
+> - **The secrets of making:** The Cobalt Soul's lore speaks of about a dozen primordial truths about how the multiverse was built. In **The Curator's Gambit** (Chapter 4), the Curator of Whispers hunts the one the order guards, for Vecna. **Exandria** and **The Cobalt Soul** have the details.
