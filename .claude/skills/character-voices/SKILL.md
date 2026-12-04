@@ -26,7 +26,7 @@ Taken from `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (34 profiles a
 
 | Ch. | NPCs in the profiles file | Notes |
 |---|---|---|
-| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Sangora, Newmy | |
+| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Escher Belasco, Newmy | |
 | 2 | Alustriel, Tasha, Kas (as Mordenkainen), Malaina van Talstiv, Ker-arach, Gertrude | Kas needs a cover voice (rule 6) |
 | 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror | |
 | 4 | Curator of Whispers, J'mon Sa Ord | |

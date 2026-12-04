@@ -59,16 +59,16 @@ Jerot Galgin
    * Persona. To his underlings, he is the "Thought of Vecna," an unquestionable authority. To his enemies, he is a focused and ruthless necromancer. Deep down, he is a man who found purpose and power in a dark faith, escaping the mediocrity of his aristocratic life.
    * Morale. He is a confident spellcaster who relies on his minions to handle physical threats while he fights from a distance. He fears exposure more than death and will fight to the end to protect his secrets.
    * Relationships. He is the leader of the Neverwinter Vecnan cult cell.
-Sangora
+Escher Belasco
 * Roleplaying Information
-   * Resonance. The mysterious, morally ambiguous information broker. The players should feel a mix of caution and curiosity, understanding that her help comes at a price but is likely reliable.
-   * Emotions. Amused detachment, curiosity, predatory patience.
-   * Motivations. To gather information and secrets, which are more valuable than blood. To maintain her comfortable, influential position in Evernight. To be entertained by the dealings of mortals.
-   * Inspirations. The G-Man (Half-Life) for his enigmatic nature, crossed with the proprietor of a gothic antique shop.
+   * Resonance. The theatrical, bitter broker of the Corpse Market. The players should enjoy his flourish and distrust his motives, and Morana's player should feel he is no mere stranger.
+   * Emotions. Publicly: Amused, sarcastic, theatrical. Privately: Bitter, self-pitying, melancholy, starved for interesting company.
+   * Motivations. To profit from what he knows, selling it to anyone who can meet his price. To learn what became of the Wild Cards, and to both help and spite their legacy.
+   * Inspirations. Lestat de Lioncourt (Interview with the Vampire) for the vampire who performs his grievances, crossed with Varys (Game of Thrones) for the courteous broker who always names a price.
 * Character Information
-   * Persona. Outwardly, she is a charming and gossipy merchant. In trusted circles (a very small group), she is a shrewd and calculating power player. Deep down, she is ancient and weary, viewing the struggles of others as a passing theater.
-   * Morale. She avoids physical conflict entirely, relying on her influence, minions, and wit. She will trade information to solve problems but will never put herself at risk.
-   * Relationships. She has a vast network of contacts and spies in Evernight. She views the PCs as interesting new players on the board.
+   * Persona. Outwardly, he is a graceful, sardonic showman who delivers every line with flourish and quotes poetry, as a bard by training would. When talk turns to price, the mask slips to show cold calculation, and he explains his past only when pressed. Deep down, he is grateful to the Wild Cards for freeing him and has never forgiven them for leaving him a vampire spawn.
+   * Morale. He stays on the Corpse Market's neutral ground, where old pacts forbid violence, and does not look for a fight. If pushed, he falls back on sarcasm and bargaining.
+   * Relationships. He is the father of Morana Belasco, who grew up in the Shadowfell under his authority and was treated more as a possession than a daughter; how she meets him is her player's to decide. He was one of Strahd's consorts, held in Castle Ravenloft for decades until the Wild Cards, parents of several of the party, freed him.
 Newmy
 * Roleplaying Information
    * Resonance. Pathos and unexpected help. The players should feel sorry for this lonely, duty-bound ghost. She is a non-threatening, slightly sad, and helpful presence in a place of death and gloom.
