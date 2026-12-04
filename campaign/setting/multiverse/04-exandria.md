@@ -7,11 +7,11 @@
 > - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, which opens in Ank'Harel in Marquet.
 > - **Rule, gods:** The Divine Gate keeps the gods out of the world, and divine magic works as it does anywhere.
 
-Exandria is a world of the Material Plane, still scarred by the war its gods fought across it.
+Exandria is a world on one of the multiverse's Material Planes, still scarred by the war its gods fought across it.
 
 **At a Glance**
 
-- **Type:** World of the Material Plane.
+- **Type:** World on a Material Plane.
 - **Ages:** The Founding, the Age of Arcanum, the Era of Reclamation.
 - **Continents:** Tal'Dorei, Issylra, Marquet, Wildemount and the island chain of the Shattered Teeth.
 - **Moons:** Catha and Ruidus.
