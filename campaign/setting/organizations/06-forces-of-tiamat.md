@@ -10,7 +10,7 @@ The forces of Tiamat are a legion of abishai, dragons, cultists and other follow
 
 ## Aims and Methods
 
-Greed, cruelty and devotion to a tyrannical goddess drive the legion. Tiamat hoards wealth and power and wants her will done across the planes. Her champions act as extensions of her avarice and wrath. Tiamat makes deals with powerful beings when it suits her, but she always gains more than she gives. Chromatic dragons and evil humanoids of many kinds follow her. Clerics serve her on many worlds, and mortals who covet the same wealth and power pledge their lives to her.
+Greed, cruelty and devotion to a tyrannical goddess drive the legion. Tiamat hoards wealth and power, wants her will done across the planes, and has champions who act as extensions of her avarice and wrath. She makes deals with powerful beings when it suits her, but she always gains more than she gives. Chromatic dragons and evil humanoids of many kinds follow her. Clerics serve her on many worlds, and mortals who covet the same wealth and power pledge their lives to her.
 
 ## Avernus
 
@@ -22,7 +22,7 @@ The abishai are draconic devils, mortals who won Tiamat's favor before death and
 
 **Tiamat** (lawful evil, she/her) is the five-headed Dragon Queen, a god of evil. Her five heads may bicker, but they're one being. She is a force of nature that characters negotiate with or survive, and she has no patience for the squabbles of lesser beings when they disrupt her operations.
 
-**Windfall** (tiefling, she/her) is the Champion of Tiamat, the Forge Master and the proprietor of the Red Belvedere, where she commands the pit masters who run its five rooms. A flamboyant showman, she's charming and takes great pride in her artistry. She erupts in rage when someone ruins a performance. She treats everything she does, from running the casino to overseeing the Soul Anchors forged beneath it, as worship of her goddess. She leaves trouble to her pit masters and security, because she thinks combat is messy and bad for business.
+**Windfall** (tiefling, she/her) is the Champion of Tiamat, the Forge Master and the proprietor of the Red Belvedere, where she commands the pit masters who run its five rooms. A flamboyant showman, she's charming and takes great pride in her artistry. She erupts in rage when someone ruins a performance. From running the casino to overseeing the Soul Anchors forged beneath it, she treats everything she does as worship of her goddess. Because she thinks combat is messy and bad for business, she leaves trouble to her pit masters and security.
 
 > [!gamemaster]**DM Notes**
 >
