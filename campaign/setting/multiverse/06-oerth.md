@@ -6,7 +6,7 @@
 > - **Featured in:** **Tomb of Wayward Souls** (Chapter 7, level 16).
 > - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**. The Wizards Three need about six hours to attune a portal to a specific place on Oerth.
 
-Oerth is the world of Greyhawk, the home of the Circle of Eight, and the place where Vecna rose to godhood.
+Oerth is a world of the Material Plane, the home of the Circle of Eight and the place where Vecna rose to godhood.
 
 **At a Glance**
 

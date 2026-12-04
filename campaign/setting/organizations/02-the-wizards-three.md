@@ -10,7 +10,7 @@ The Wizards Three are an alliance of three archmages, Alustriel Silverhand, Tash
 
 ## Aims and Methods
 
-The alliance exists to protect the multiverse from Vecna's Ritual of Remaking. The party's hunt for his generals is the wizards' plan. They locate the first general themselves, and after that **Vecna's Link** guides the party onward. What the wizards offer is an extensive library and a deep knowledge of the places the party visits. They may know nothing about a general, but they often know the place the party is heading for, and they brief the party on it. The wizards leave the party to decide how to act, as **The General Hunt** describes. **History of the Multiverse** tells how the alliance formed and describes the spell it cast against Vecna.
+The alliance exists to protect the multiverse from Vecna's Ritual of Remaking. The party's hunt for his generals is the wizards' plan. They locate the first general themselves, and after that **Vecna's Link** guides the party onward. What the wizards offer is an extensive library and a deep knowledge of the places the party visits. They may know nothing about a general, but they may know the place the party is heading for, and they brief the party on it. The wizards leave the party to decide how to act, as **The General Hunt** describes. **History of the Multiverse** tells how the alliance formed and describes the spell it cast against Vecna.
 
 ## The Sanctum
 

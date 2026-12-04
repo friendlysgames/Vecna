@@ -4,7 +4,7 @@
 >
 > - **Role:** The diabolical casino where the party hunts Windfall, a general of Vecna, and the Master Soul Anchor.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8, level 17).
-> - **How reached:** The casino stands in **Avernus**, a treacherous trek of about thirty miles from where the portal from the Wizards Three's sanctum in **Sigil, the City of Doors** opens. Combatants from the Blood War crowd the ground in between.
+> - **How reached:** The casino stands in **Avernus**, a long, treacherous trek from where the portal from the Wizards Three's sanctum in **Sigil, the City of Doors** opens. Combatants from the Blood War crowd the ground in between.
 > - **Rule, house rules:** The casino is neutral ground. Devils, demons and mortals are welcome if they pay and follow the house rules. Nobody may use violence on the casino floor, and the pit fiends destroy anyone who does.
 > - **Rule, currency:** The house currency is the talon, worth 10 gp. A desk in the lobby exchanges talons for coin.
 

@@ -457,6 +457,9 @@ No read-aloud on a faction page. Outside the two gamemaster callouts the page is
 ## Landmarks
 **Name** (type). [One or two sentences.]
 
+## Characters of Interest
+**Name** (alignment, ancestry, pronouns). [One or two sentences from the NPC profile; only the fields a file writes.]
+
 ## In the Hunt
 [Why the party goes; point to **The General Hunt** and **Vecna's Link**.]
 
