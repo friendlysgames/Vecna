@@ -40,7 +40,7 @@ Pandemonium has four layers, and Pandesmos is the first.
 
 ## In the Hunt
 
-**Vecna's Link** draws the party to Pandemonium late in the hunt, once the generals have fallen. **The General Hunt** and **Vecna's Link** explain how it guides the party and what it lets them bypass. The way in runs through **Sigil, the City of Doors**, where a portal in the Wizards Three's sanctum opens onto the plane.
+The party comes to Pandemonium late in the hunt, once the generals have fallen. **The General Hunt** and **Vecna's Link** explain how the hunt and the Link guide the party and what the Link lets them bypass. The way in runs through **Sigil, the City of Doors**, where a portal in the Wizards Three's sanctum opens onto the plane.
 
 > [!gamemaster]**DM Notes**
 >

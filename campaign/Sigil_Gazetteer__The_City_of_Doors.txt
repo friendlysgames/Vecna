@@ -14,7 +14,7 @@
             <li><strong>Offer Side Quests:</strong> Present optional encounters that can earn the party allies, treasure, or valuable information</li>
             <li><strong>Build Relationships:</strong> Let characters form connections with Sigil's denizens, creating a network of contacts</li>
         </ul>
-        <p>Remember that Sigil operates under unique magical restrictions (see "Magic in the Sanctum" in Chapter 2). Teleportation works within the city but not in or out. Summoning spells draw from within Sigil's boundaries. And the Lady of Pain's shadow falls across all who would challenge her absolute authority.</p>
+        <p>Remember that Sigil operates under unique magical restrictions (see "Magic in Sigil" in Chapter 2). Teleportation works within the city but not in or out. Summoning spells draw from within Sigil's boundaries. And the Lady of Pain's shadow falls across all who would challenge her absolute authority.</p>
     </article>
 </div>
 <h2>Districts of Sigil</h2>
