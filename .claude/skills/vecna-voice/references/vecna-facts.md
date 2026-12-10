@@ -188,6 +188,7 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
   - **Escher Belasco** is a human vampire spawn (the Chapter 1 draft's "elf" is wrong).
   - **Eldon Keyward** is both a bookish scholar of the planes and an elf priest of Deneir, the god of writing and knowledge (published adventure: he cannot cast spells while in the cage).
   - **The real Mordenkainen** is alive, traveling the multiverse, unaware that Kas took his identity (published adventure).
+  - **Kas's look as "Mordenkainen"** (user ruling, session 5): he is bald and always looks late 40s to 50 at most, never in his sixties. The Chapter 2 draft's "apparent sixties, neatly trimmed gray beard" is superseded. Kas's homeland is on Oerth (stated on his NPC entry; Keoland stays off the pages).
   - **Tasha suspects nothing.** Alustriel and Tasha both believe "Mordenkainen" is the real archmage. **Malaina is the only one who is wary of him**, and the first to notice something is wrong; Anya begins to suspect later.
   - **The Chapter 2 spell is the *Wish*** (the draft's version). The outline's "scrying ritual" on line 7 and DM 08's wording about severing Vecna's connection no longer match; neither is edited yet.
   - **Ylellith does not know about Vecna.** Her one line is "Enemies! Enemies in the sacred hall!" and the Web's Edge cultists know nothing of Vecna's use of the web.
