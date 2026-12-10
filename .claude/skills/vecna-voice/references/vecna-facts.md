@@ -176,30 +176,44 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 
 Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon (channels the grief of Krynn's dead; not aimed at Tarsis). Tome of Lost Time. Soul Anchors and the Master Soul Anchor (forged beneath the Red Belvedere). *Crown of Lies*.
 
-## NPC roster by chapter (from the NPC profiles file; 34 profiles)
+## NPC profiles, entries and voices (user rulings, session 5)
+
+- **Audience:** every document except the Players' Guide is DM-only (*"the documents are for the DM only except for the players guide"*). NPC entries state secrets plainly (Kas, Devo'ssa) with no cover-only writing and no player-safe Overview. Existing setting pages keep their `[!gamemaster]` callouts unless the user asks for a change.
+- **Location:** NPC entries live in `campaign/setting/npcs/NN-name.md`, one per NPC, in chapter order. Layout is File Type 7 in `adventure-reloaded`, modelled on Ember's Notable Figures (Drevin Markus, Itakurius, Auria Fisher).
+- **Roster rule:** an NPC gets a profile and an entry only with a speaking role. A named character with no lines gets none (*"A mook that is named but has no lines has no page"*). A character a player plays is not an NPC: **Eleos** is removed. The **Wild Cards** are not profiled. **Azalin** is cut (backstory only). **Camlash** is dropped (in no source). **Acererak** has no entry (never appears, no lines; Rerak's entry covers him).
+- **Powers:** only those the party meets get an entry: Tiamat, and J'mon Sa Ord, whose true name is Devo'ssa, an ancient brass dragon. Lolth, Ylellith, the Lady of Pain and Zariel stay on the faction and plane pages.
+- **Chapter 10:** the NPCs come from the Chapter 10 draft in `sources/whole-campaign-reference.json`: Vaeve and Naxa (drow twin sisters after the Cloak of Arachnida, each with a quote line), Lord Malignus (death knight) and Lyraelle (elven archmage), both fanatic Vecna loyalists. Kas's demon commander is unnamed and gets no entry.
+- **Chapters 4, 5 and 6:** rewritten from scratch, structure unchanged, casts unchanged (minus the Wild Cards). Their profiles are written fresh from the setting pages, this sheet and the outline, not from the old profile text or the reference.
+- **Voices:** drafted per chapter in `.claude/skills/character-voices/voices/chNN-slug.md`, approved by the user, then carried into the entry's Voice section.
+
+## NPC roster by chapter (session 5 target)
+
+Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is in the profiles file and `voices/README.md`.
 
 | Ch. | NPCs |
 |---|---|
-| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Escher Belasco, Newmy |
-| 2 | Alustriel, Tasha, Kas (as Mordenkainen), Malaina van Talstiv, Ker-arach, Gertrude |
-| 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror |
-| 4 | Curator of Whispers, J'mon Sa Ord |
-| 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Azalin |
-| 6 | Lord Soth, Eleos |
-| 7 | Rerak, Laysa Matulin, Marian Xavere |
-| 8 | Windfall, Tiamat |
-| 9 | none |
-| 10 | Vaeve and Naxa, Camlash |
-| 11 | Vecna the Archlich |
+| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Shanzezim, Escher Belasco, Newmy |
+| 2 | Alustriel, Tasha, Kas (as "Mordenkainen"), Malaina van Talstiv, Ker-arach, Gertrude, Ylellith, Maaltok, Sril Brayspoke |
+| 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror, Kycera Duskstride, Tivvum |
+| 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Jamil A'alithiya, Ayira Maydak (all fresh) |
+| 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Creature Strahd, Alchemist Strahd (Vasili von Holtz), Sofya Kovachi (all fresh) |
+| 6 | Lord Soth, Caradoc, Leedara (all fresh) |
+| 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak |
+| 8 | Windfall, Tiamat, Nykaia, the five pit masters, Oganath |
+| 9 | Kas (revealed), Velgar Vera |
+| 10 | Kas (gatekeeper), Vaeve, Naxa, Lord Malignus, Lyraelle |
+| 11 | Vecna the Archlich, the real Mordenkainen, Dabus, Sphinx of Lore |
+| Sigil | The gazetteer and side-quest cast, last batch, after the gazetteer is checked |
 
 NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivations, Inspirations); Character Information (Persona, Morale, Relationships).
 
 ## Open gaps (do not resolve silently)
 
-- No NPC profiles for Chapter 9. The Strahd profiles are "in the previous document", which is not in the repo. No Kas profile for Chapter 10.
+- The original Strahd profiles ("in the previous document") are lost and are not recovered; both Strahds are written fresh in session 5. Kas's Chapter 9 and Chapter 10 roles are folded into his single profile. Velgar Vera (Chapter 9) has no profile yet.
+- What became of the real Mordenkainen is not written anywhere (his Chapter 11 reference block is "The True Archmage"). His entry waits for a ruling.
 - The intro's Flaws and Bonds tables name Valendar and Gazaia, who have no profile.
 - The outline heads Chapter 9 "(Pandemonium)" but says its events begin in the Sigil sanctum; the Introduction and CLAUDE.md place it in Sigil.
-- The Chapter 10 NPC profiles for Camlash, Vaeve and Naxa still assume the source's war (Lolth's general against Kas's forces); the pages use the outline's armies and name none of them.
+- The Chapter 10 cast (Vaeve, Naxa, Lord Malignus, Lyraelle) is taken from the reference draft; no finished page names them, and the Last Guard page says it has no named commander. Where they sit in the two armies needs a ruling.
 - Chapter 11's manifested-secret structure and the Link and Sigil Penumbra mechanics have no written rules.
 
 ## Remix-only elements (not in `sources/adventure-veor.json`)

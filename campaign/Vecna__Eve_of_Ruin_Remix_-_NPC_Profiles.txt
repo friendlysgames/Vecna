@@ -8,7 +8,7 @@ Lord Dagult Neverember
 * Character Information
    * Persona. To the world, he is the competent and heroic Lord Protector. To those he trusts, he is a shrewd political operator. Deep down, he is driven by a profound insecurity about the legitimacy of his rule, which fuels his ambition.
    * Morale. He avoids direct conflict, preferring to delegate to capable individuals like the PCs. He is decisive and confident when giving orders but becomes cautious and evasive if his own position is threatened.
-   * Relationships. He has a working relationship with the PCs (as assets). He has a hidden antagonistic relationship with Indrina Lamsensettle, who knows the secret of his illegitimate claim to the throne.
+   * Relationships. He has a working relationship with the PCs (as assets), and Anya Stonepond is his Court Wizard. He has a hidden antagonistic relationship with Indrina Lamsensettle, who knows the secret of his illegitimate claim to the throne.
 Eldon Keyward
 * Roleplaying Information
    * Resonance. The classic "damsel in distress," but as a knowledgeable academic. The players should feel protective of him and see him as a valuable source of planar lore. He's the NPC who explains the immediate danger.
@@ -56,9 +56,19 @@ Jerot Galgin
    * Motivations. To serve Vecna by perfecting the secret-stealing ritual. To gain power and recognition within the cult. To honor his dark god through his necromantic research.
    * Inspirations. A high-ranking Nazi officer or a Bond villain's chief scientist—cold, efficient, and utterly convinced of his cause.
 * Character Information
-   * Persona. To his underlings, he is the "Thought of Vecna," an unquestionable authority. To his enemies, he is a focused and ruthless necromancer. Deep down, he is a man who found purpose and power in a dark faith, escaping the mediocrity of his aristocratic life.
+   * Persona. To the world, he is a Neverwinter aristocrat whom his friends and family believe to be in Waterdeep consulting scholars. To his underlings, he is the "Thought of Vecna," an unquestionable authority. To his enemies, he is a focused and ruthless necromancer. Deep down, he is a man who found purpose and power in a dark faith, escaping the mediocrity of his aristocratic life.
    * Morale. He is a confident spellcaster who relies on his minions to handle physical threats while he fights from a distance. He fears exposure more than death and will fight to the end to protect his secrets.
-   * Relationships. He is the leader of the Neverwinter Vecnan cult cell.
+   * Relationships. He is the leader of the Neverwinter Vecnan cult cell, whose mages hold the rank of Teeth of Vecna. His bodyguard is a nothic named Maszundrin. As a Neverwinter aristocrat, he moves in the same social circles as his prisoner Indrina Lamsensettle.
+Shanzezim
+* Roleplaying Information
+   * Resonance. The lonely scholar behind a fearsome face. The players should arrive expecting a fight with a powerful marid and find someone starved for conversation, who can be turned from a hostile guardian into an ally by talking before attacking.
+   * Emotions. Boredom, loneliness, curiosity about the party's mission, wariness of intruders who may have come to torment him, glee at the thought of flooding out the cultists, and fear of what his binding might do to him.
+   * Motivations. To finish reassembling the guild's masterwork timepiece, which has taken him decades. To hear news of the outside world. To avoid testing a binding he fears might kill him.
+   * Inspirations. Ben Gunn (Treasure Island) for the castaway starved for company, crossed with Doc Brown (Back to the Future) for the tinkerer absorbed in a clock.
+* Character Information
+   * Persona. To intruders, he is a hostile guardian of the catacombs who demands to know what they want and why they are disturbing his work. To those who treat him with respect, answer his questions about recent events and make clear they are enemies of the cult, he is a friendly, talkative scholar who offers help within the limits of his binding. Deep down, he is a bound servant who has been alone for decades and wants someone to talk to.
+   * Morale. He is more scholar than warrior and would rather talk than fight. The binding keeps him in the catacombs, so he cannot leave. If a fight goes badly, he surrenders and offers his help in exchange for mercy.
+   * Relationships. He was bound centuries ago to serve the Waterclock Guild. The guild vanished suddenly and he does not know why, but the binding outlasted it. The Vecnan cult now works in the same catacombs, and he has overheard its members worship a god of secrets and the dead. He gladly tells the party how to flood the cultists out.
 Escher Belasco
 * Roleplaying Information
    * Resonance. The theatrical, bitter broker of the Corpse Market. The players should enjoy his flourish and distrust his motives, and Morana's player should feel he is no mere stranger.
@@ -87,29 +97,29 @@ Alustriel Silverhand
    * Motivations. To protect the multiverse from existential threats. To preserve the balance of good and order. To guide and nurture heroes.
    * Inspirations. Galadriel (The Lord of the Rings) for her wisdom and immense power held in reserve; General Leia Organa (Star Wars) for her leadership and enduring hope.
 * Character Information
-   * Persona. To the world, she is a legendary figure of grace and power. To her allies, she is a warm, supportive, and deeply caring leader. Deep down, she carries the immense weight of her long life and the many sorrows she has witnessed, which fuels her fierce protectiveness.
+   * Persona. To the world, she is a legendary figure of grace and power, a Chosen of Mystra and once High Mage of Silverymoon. To her allies, she is a warm, supportive, and deeply caring leader. Deep down, she carries the immense weight of her long life and the many sorrows she has witnessed, which fuels her fierce protectiveness.
    * Morale. She is a supremely powerful archmage who will not hesitate to act when necessary. However, she prefers to act as a commander and guide, empowering others rather than solving every problem herself. She faces setbacks with resolve, not despair.
-   * Relationships. She trusts Tasha (as a powerful, if mercurial, ally) and "Mordenkainen" (as a respected, if gruff, peer). Her most important relationship is with her wife, Malaina. She views the PCs as the multiverse's best hope.
+   * Relationships. She trusts Tasha (as a powerful, if mercurial, ally) and "Mordenkainen" (as a respected, if gruff, peer). She does not know that he is Kas, because the Crown of Lies hides him even from her. Her most important relationship is with her wife, Malaina. She views the PCs as the multiverse's best hope.
 Tasha
 * Roleplaying Information
-   * Resonance. The dangerously powerful, pragmatic, and acerbic ally. The players should feel a bit intimidated by her, respecting her power but never fully trusting her motives. She's the one who will suggest the morally grey but effective solution.
+   * Resonance. The dangerously powerful, pragmatic, and acerbic ally, a renowned demonologist. The players should feel a bit intimidated by her, respecting her power but never fully trusting her motives. She's the one who will suggest the morally grey but effective solution.
    * Emotions. Impatience, intellectual arrogance, cynical amusement, grudging respect (if earned).
    * Motivations. To satisfy her own insatiable curiosity. To prevent a reality where Vecna rules, as it would be dreadfully boring and leave no room for her own ambitions. To test her own power against a worthy challenge.
    * Inspirations. Dr. Gregory House (House, M.D.) for his brilliant but abrasive personality; Catwoman for her self-interest aligned with the greater good when convenient.
 * Character Information
    * Persona. Publicly, she is aloof, sarcastic, and dismissive. To the few she considers equals (like Alustriel), she is a direct and brutally honest strategist. Deep down, she is driven by a desire to understand and master all forms of power, a legacy of her upbringing by Baba Yaga.
    * Morale. Tasha is utterly confident in her abilities and will face any threat head-on. She sees danger as a puzzle to be solved and has little patience for fear or hesitation. She will cut her losses if a plan is failing, but she will not flee out of fear.
-   * Relationships. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is initially fooled by Kas's disguise but is deeply suspicious of his uncharacteristic "team player" attitude.
+   * Relationships. She is the younger Tasha, from before she became the Witch Queen of Prismeer, sent by the Witch Queen when Alustriel called for help. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is initially fooled by Kas's disguise but is deeply suspicious of his uncharacteristic "team player" attitude.
 Kas (disguised as Mordenkainen)
 * Roleplaying Information
-   * Resonance. The imposter. The players should initially see him as the gruff, slightly arrogant but brilliant archmage Mordenkainen. There should be subtle "off" notes in his behavior—a flash of predatory stillness, an uncharacteristic eagerness for the "general hunt" plan, a hint of cruelty in his humor.
+   * Resonance. The imposter. The players should initially see him as the gruff, slightly arrogant but brilliant archmage Mordenkainen. There should be subtle "off" notes in his behavior—a flash of predatory stillness, an uncharacteristic eagerness for the "general hunt" plan, a hint of cruelty in his humor, and a habit of tugging at his collar to hide that he has no pulse.
    * Emotions. (As Mordenkainen) Impatience, intellectual pride, feigned exhaustion. (As Kas) Hatred (for Vecna), ambition, cunning, predatory focus.
    * Motivations. To dismantle Vecna's power base using the PCs as his weapon. To position himself to usurp Vecna's ritual at the final moment. To finally achieve ultimate victory over his ancient rival.
    * Inspirations. Palpatine (Star Wars) for his masterful manipulation from a position of trust; Khan Noonien Singh (Star Trek) for his immense ego and single-minded vendetta.
 * Character Information
-   * Persona. His Mordenkainen persona is a carefully constructed mask of a brilliant but difficult academic. To Alustriel and Tasha, he plays the part of a colleague pushed to desperate measures. Deep down, Kas is a being consumed by a centuries-old hatred, a cold and patient predator waiting for the perfect moment to strike.
-   * Morale. He is a legendary warrior and tactician. He avoids direct conflict while in disguise, preferring manipulation. When revealed, he is utterly ruthless and confident, a terrifying and formidable foe who will stop at nothing to achieve his goal.
-   * Relationships. He is actively deceiving Alustriel and Tasha. He views the PCs as pawns, useful but ultimately disposable. His entire existence is defined by his hidden, hateful relationship with Vecna.
+   * Persona. His Mordenkainen persona is a carefully constructed mask of a brilliant but difficult academic, held in place by the Crown of Lies, which hides his identity even from the most powerful wizards. To Alustriel and Tasha, he plays the part of a colleague pushed to desperate measures. Deep down, Kas the Betrayer, a vampire lord, is a being consumed by a centuries-old hatred, a cold and patient predator waiting for the perfect moment to strike.
+   * Morale. He is a legendary warrior and tactician. He avoids direct conflict while in disguise, preferring manipulation. When revealed in Chapter 9, he breaks with the Wizards Three and is utterly ruthless and confident, a terrifying and formidable foe who will stop at nothing to achieve his goal. In Chapter 10 he leads the Ambush Force, passes the barrier into Vecna's Grasp ahead of the party and waits as the final gatekeeper at the entrance to the Cave of Shattered Reflection.
+   * Relationships. He is actively deceiving Alustriel and Tasha. He intercepted Alustriel's summons to the real Mordenkainen and answered it in his place. He views the PCs as pawns, useful but ultimately disposable: he has cultivated Daelilah's sense of debt since before the campaign began, because he is the stranger who saved her, and he relies on Anya's idolization of "Mordenkainen." The Dark Powers released him from his Domain of Dread, and his entire existence is defined by his hidden, hateful relationship with Vecna, who wants him dead and tormented forever. As the gatekeeper in Chapter 10, he holds the last secrets the party needs to move through the ritual site and face Vecna, and they learn them by defeating him.
 Malaina van Talstiv
 * Roleplaying Information
    * Resonance. The grounded observer. The players should see her as sensible and competent. She's not a cosmic power, but her worldly experience makes her the first to notice that something is fundamentally wrong with "Mordenkainen."
@@ -129,7 +139,7 @@ Ker-arach, the Spiderdragon (General)
 * Character Information
    * Persona. It has no persona beyond that of a monstrous beast. It does not communicate or negotiate.
    * Morale. It will fight to the death to protect itself and its function within Vecna's plan. It is a cornered beast of immense power.
-   * Relationships. It is a living tool of Vecna. It is served and protected by the cultists and creatures of Web's Edge.
+   * Relationships. It is a living tool of Vecna. It is served and protected by the cultists and creatures of Web's Edge, who venerate it as a sign of Lolth's favor and do not know that its web serves Vecna. Ylellith handles it and keeps it from devouring cultists who are still useful. It has bent the work of Web's Edge to Vecna's ends for months.
 Gertrude
 * Roleplaying Information
    * Resonance. The broken giant. The players should see her immense power contrasted with her current state of despair. She represents a potential ally who needs to be inspired back into action.
@@ -140,6 +150,36 @@ Gertrude
    * Persona. She appears as a defeated and despondent prisoner. To those who show her kindness, she reveals the deep guilt that weighs on her. Deep down, she is a powerful warrior who has lost her will to fight.
    * Morale. Initially, she has no morale and has surrendered to her fate. If the PCs free her and give her a cause (and her weapon), her warrior spirit will re-emerge, and she will fight fiercely.
    * Relationships. A prisoner of Lolth's cultists. She has a hidden, guilt-ridden connection to her friend Rockzanna and the doomed miners.
+Ylellith
+* Roleplaying Information
+   * Resonance. Lolth's representative at Web's Edge and Ker-arach's handler. The players should feel they are facing one of the Spider Queen's most powerful demonic servants, a pragmatic presence who watches the Sacred Web Hall and is the first to raise the alarm.
+   * Emotions. Watchfulness, outrage at intruders in the sacred hall, and practical caution once a fight turns against her.
+   * Motivations. To carry out Lolth's will at Web's Edge. To keep Ker-arach from devouring cultists who are still useful. To coordinate the cult's attack on the mining operation, which is why she was summoned.
+   * Inspirations. Mrs. Danvers (Rebecca) for the devoted keeper who guards her mistress's house and treats every visitor as an intruder.
+* Character Information
+   * Persona. To the cultists of Web's Edge, she is Lolth's direct representative. To Ker-arach, she is its handler, the one who keeps it in check. Deep down, she is more pragmatic than Ker-arach, which fights to the death, and she will escape if it falls and she is badly hurt.
+   * Morale. She alternates melee attacks and spells, and she climbs to the walls or ceiling to stay out of reach of melee attackers. She shrieks the alarm in Abyssal as soon as she sees intruders. When badly hurt, she changes into a swarm of spiders and flees.
+   * Relationships. She answers to Lolth and represents her at Web's Edge. She handles Ker-arach. Sril Brayspoke, a cultist who accidentally insulted her, is in prison on her order, and the cultists are debating whether to feed him to Ker-arach.
+Maaltok
+* Roleplaying Information
+   * Resonance. The bored demon at the prison door. The players meet a dim, irritable guard who is as likely to be fooled as to fight, and who treats the cells of Web's Edge as a tedious chore.
+   * Emotions. Boredom, irritation, resentment of his duty, and delight when a fight finally comes.
+   * Motivations. To keep the prison as the priestesses order. To find any distraction from the tedious work. To stay on the winning side, which is why he left the demon lord Graz'zt for Lolth after Graz'zt suffered setbacks in the Abyss.
+   * Inspirations. The Gamorrean guards in Jabba's palace (Star Wars: Return of the Jedi), brutish, dim jailers who are bored until something breaks the routine.
+* Character Information
+   * Persona. To strangers, he is the prison's gruff guard who demands their business and lets no one in unless a priestess says so. To those who look like Lolth's cultists, or who deceive or intimidate him successfully, he is suspicious but grudgingly accepts their presence and will tell them about the prisoners. Deep down, he is a demon who switched masters for his own advantage and resents the dull work of guarding prisoners. He is not particularly bright and does not know most of the agents who pass through Web's Edge.
+   * Morale. Once he knows the party are intruders, he roars with delight and attacks at once, bellowing for reinforcements, and he charges the nearest enemy and tries to crush it. If badly hurt, he teleports away shouting warnings about the intruders.
+   * Relationships. He serves Lolth now and takes his orders from the priestesses. He guards the prison cells, whose prisoners include Gertrude and Sril Brayspoke, and his key ring opens all four.
+Sril Brayspoke
+* Roleplaying Information
+   * Resonance. A fanatic who is easy to pity and impossible to trust. The players should be tempted to treat him as a grateful prisoner and should learn that he is still loyal to the cult that jailed him.
+   * Emotions. Desperation, fanatical devotion, eagerness to please, and a stubborn belief that his imprisonment is a test of faith.
+   * Motivations. To return to the Spider Queen's good graces. To pass his test of faith. To betray anyone, the party included, if doing so wins back his standing with the cult.
+   * Inspirations. Renfield (Dracula) for the grovelling servant whose devotion survives every punishment.
+* Character Information
+   * Persona. To the cult of Web's Edge, he was a devoted but bumbling servant who maintained the facility and assisted visiting agents, until his incompetence caught up with him a week ago. To anyone who frees him, he is effusively grateful and swears loyalty to the Spider Queen. Deep down, he is still fanatically devoted to Lolth and will turn on his rescuers at the first chance that might earn back his place.
+   * Morale. The moment he understands that the party are intruders, he screams for help at the top of his lungs and attacks recklessly, trying to prove his devotion through sacrifice.
+   * Relationships. He accidentally insulted Ylellith and was thrown into prison. The cultists are debating whether to kill him, exile him or, most likely, feed him to Ker-arach to appease Lolth's anger. Maaltok guards his cell.
 Chapter 3: The Lambent Zenith's Last Voyage
 Inda Malayuri
 * Roleplaying Information
@@ -234,16 +274,6 @@ Docteur Germain d'Honaire
    * Persona. He is a scholarly, professional physician. To his patients, he is a caring, if slightly detached, doctor. Deep down, he is fascinated by the unknown and eager to push the boundaries of knowledge, even if it frightens him.
    * Morale. He is a non-combatant and will avoid physical danger at all costs. His bravery lies in his willingness to confront the darkest corners of the mind.
    * Relationships. He is the local physician. He becomes a key consultant for the PCs and the Alchemist.
-Azalin
-* Roleplaying Information
-   * Resonance. The untrustworthy evil ally. The players should never trust him. He is a powerful threat in his own right, temporarily leashed by the Creature Strahd, and he will betray his "master" and the PCs the moment it becomes advantageous.
-   * Emotions. Contempt, arrogance, impatience, self-preservation.
-   * Motivations. To gain a new, living body from Strahd as payment. To preserve his own undead existence. To escape Strahd's service as soon as his payment is rendered.
-   * Inspirations. Starscream (Transformers), the powerful but treacherous second-in-command who is always plotting to overthrow the leader.
-* Character Information
-   * Persona. He appears as a powerful and subservient lich, an agent of Strahd's will. This is a complete act. Deep down, he is a being of immense ego who chafes at serving another and is simply biding his time.
-   * Morale. He is a powerful archlich who will fight with deadly efficiency if forced. However, his primary goal is self-preservation, and he will retreat from a losing battle without hesitation.
-   * Relationships. He has a hidden antagonistic relationship with the Creature Strahd, serving him only under duress and the promise of reward.
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
 Lord Soth (General)
 * Roleplaying Information
@@ -255,16 +285,6 @@ Lord Soth (General)
    * Persona. He is a silent, brooding figure of dread, the Black Rose Knight. To his undead garrison, he is their absolute master. Deep down, he is a soul trapped in an eternal prison of his own making, forever reliving his betrayal and loss.
    * Morale. He is a death knight and knows no fear. He will commit his full power to destroying any who invade his sanctum, seeing them as nothing more than an annoyance to be extinguished. He will fight to the bitter end.
    * Relationships. A general of Vecna. Master of Dargaard Keep and its undead garrison.
-Eleos (Ally)
-* Roleplaying Information
-   * Resonance. A light in the darkness. He should be a source of calm, compassion, and hope in the grim setting of Krynn at war. He is not a warrior, but his courage and unique abilities make him an invaluable guide.
-   * Emotions. Compassion, serenity, determination, sorrow for the desecrated souls.
-   * Motivations. To stop the desecration of the souls of the Cataclysm's victims. To bring peace and healing to a land scarred by evil. To uphold the tenets of his goddess, Mishakal.
-   * Inspirations. Aang (Avatar: The Last Airbender), a powerful being who seeks peaceful solutions but will act decisively when necessary.
-* Character Information
-   * Persona. He appears as a calm and gentle monk. To the party, he is a stealthy scout and a source of crucial intelligence. Deep down, he is an Irda, a member of a reclusive and powerful race, driven by a profound empathy for all living (and unliving) things.
-   * Morale. He avoids combat, using his shapeshifting abilities to scout and infiltrate. He will defend himself if necessary but sees violence as a last resort. His courage is in his conviction.
-   * Relationships. A follower of Mishakal. He forms an alliance with the PCs to achieve his sacred mission.
 Chapter 7: Tomb of Wayward Souls
 Rerak, the False Lich (Guardian of the Tome)
 * Roleplaying Information
@@ -328,16 +348,6 @@ Vaeve & Naxa
    * Persona. They are capable drow adventurers, out of their element but not out of their league. To each other, they are fiercely loyal twin sisters. Deep down, they are driven by a sense of family duty related to the cloak's true purpose.
    * Morale. They are survivors. They will fight if they have to but prefer to use stealth and cunning to achieve their goals. They will not risk their lives for the PCs' cause unless there is a clear benefit to them.
    * Relationships. Twin sisters. They are a neutral third party in the war between Kas and Vecna's forces.
-Camlash
-* Roleplaying Information
-   * Resonance. The brutal field commander. He is a straightforward military threat. The players should see him as the embodiment of the raw power defending Vecna's ritual site.
-   * Emotions. Rage, bloodlust, strategic focus, contempt for his enemies.
-   * Motivations. To defend Vecna's ritual site as commanded by Lolth. To crush the forces of Kas. To revel in the slaughter of a grand battle.
-   * Inspirations. A classic Balor or a Warhammer 40k Ork Warboss. A being who lives for war.
-* Character Information
-   * Persona. He is a balor, a roaring engine of demonic destruction. To his troops, he is their terrifying and powerful general.
-   * Morale. He is a demon lord of battle and will never retreat. He will fight to the death with savage glee, seeing the PCs' arrival as a chance for a glorious fight.
-   * Relationships. A general serving Lolth, who is in turn allied with Vecna. He is the direct military opponent of Kas's forces.
 Chapter 11: Eve of Ruin
 Vecna the Archlich
 * Roleplaying Information

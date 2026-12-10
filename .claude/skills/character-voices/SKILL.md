@@ -22,25 +22,26 @@ One doc per chapter in `voices/`, named `chNN-slug.md`, in the order of the rost
 
 ## Roster
 
-Taken from `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (34 profiles at last count). **Voice: none drafted** for every row.
+Taken from the session 5 roster in `.claude/skills/vecna-voice/references/vecna-facts.md` (speaking roles only; Eleos is a player character and the Wild Cards, Azalin and Camlash are not profiled). **Voice: none drafted** for every row.
 
-| Ch. | NPCs in the profiles file | Notes |
+| Ch. | NPCs | Notes |
 |---|---|---|
-| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Escher Belasco, Newmy | |
-| 2 | Alustriel, Tasha, Kas (as Mordenkainen), Malaina van Talstiv, Ker-arach, Gertrude | Kas needs a cover voice (rule 6) |
-| 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror | |
-| 4 | Curator of Whispers, J'mon Sa Ord | |
-| 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Azalin | Creature Strahd and Alchemist Strahd have **no profile in the repo** ("in the previous document") |
-| 6 | Lord Soth, Eleos | |
-| 7 | Rerak, Laysa Matulin, Marian Xavere | |
-| 8 | Windfall, Tiamat | |
-| 9 | none | No profiles exist for Chapter 9 |
-| 10 | Vaeve and Naxa, Camlash | No profile for Kas himself in his true role |
-| 11 | Vecna the Archlich | Roleplaying notes are in the DM Guide (Roleplaying Vecna, on the Vecna page) |
+| 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Shanzezim, Escher Belasco, Newmy | Draft sample lines exist for Escher, Newmy, Neverember, Sarcelle, Indrina and Shanzezim (canon, rule 9) |
+| 2 | Alustriel, Tasha, Kas (as "Mordenkainen"), Malaina van Talstiv, Ker-arach, Gertrude, Ylellith, Maaltok, Sril Brayspoke | Kas needs a cover voice (rule 6). Ker-arach does not speak |
+| 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror, Kycera Duskstride, Tivvum | The Cosmic Horror does not speak |
+| 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Jamil A'alithiya, Ayira Maydak | Profiles fresh |
+| 5 | Byron Weathermay, Virginia Weathermay, Germain d'Honaire, Creature Strahd, Alchemist Strahd, Sofya Kovachi | Profiles fresh; the two Strahds are two characters (rule 7) |
+| 6 | Lord Soth, Caradoc, Leedara | Profiles fresh |
+| 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak | |
+| 8 | Windfall, Tiamat, Nykaia, the five pit masters, Oganath | |
+| 9 | Kas (revealed), Velgar Vera | Kas speaks in his own voice after the reveal (rule 6) |
+| 10 | Kas (gatekeeper), Vaeve, Naxa, Lord Malignus, Lyraelle | Vaeve and Naxa have quote lines in the reference |
+| 11 | Vecna the Archlich, the real Mordenkainen, Dabus, Sphinx of Lore | Vecna's notes are in DM 09 (Roleplaying Vecna); the real Mordenkainen waits for a ruling |
+| Sigil | Gazetteer and side-quest cast | Last batch, after the gazetteer is checked |
 
-Names in the DM Guide's Character Flaws and Character Bonds tables (Valendar, Gazaia) have no profile either.
+Names in the DM Guide's Character Flaws and Character Bonds tables (Valendar, Gazaia) have no lines and no profile.
 
-When an NPC's page under `campaign/npcs/` and their voice profile disagree on a fact, the page wins. Fix the profile. Before a page exists, the NPC profiles file wins.
+When an NPC's page under `campaign/setting/npcs/` and their voice profile disagree on a fact, the page wins. Fix the profile. Before a page exists, the NPC profiles file wins.
 
 ## The template
 

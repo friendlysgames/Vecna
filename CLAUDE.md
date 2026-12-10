@@ -51,7 +51,8 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/setting/multiverse/` | Lore of the multiverse and one page per plane, world or realm (14 pages). |
 | `campaign/setting/organizations/` | Factions overview and nine faction pages: the Wizards Three, Vecnan Cults, the Cobalt Soul, Lord Soth's Legion, Forces of Tiamat, Van Richten's Academy, Lolth's Forces, The Ambush Force (Kas's army, named so that no title spoils him) and Vecna's Last Guard. The Ulmist Inquisition and the Blue Fire Wardens were cut (user ruling). |
 | `campaign/setting/places/` | One lore page per place the party visits, in chapter order (10 pages: Neverwinter, Evernight, the Underdark and Web's Edge, Ank'Harel and Marquet, Mordent and Gryphon Hill, Dargaard Keep and Nightlund, the Isle of Serpents, the Red Belvedere, Pandesmos, Vecna's Grasp). There is no Sigil Penumbra page (user ruling). |
-| `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. |
+| `campaign/setting/npcs/` | One entry per NPC with a speaking role, in chapter order, each carrying the NPC's approved voice (created as written; see File Type 7 in `adventure-reloaded`). DM-only. |
+| `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. Being recalibrated to the NPCs the campaign actually has (session 5). Planning document, CRLF line endings. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
@@ -72,9 +73,8 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 ```
 campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-notes.md   (one Foundry Journal Entry per chapter)
 campaign/locations/slug/     area-overview.md and keyed rooms
-campaign/npcs/               NPC pages
 campaign/guides/             players-guide/, dm-guide/, secrets tracker
-campaign/setting/            multiverse/, organizations/, places/   (lore, faction and place pages)
+campaign/setting/            multiverse/, organizations/, places/, npcs/   (lore, faction, place and NPC pages)
 ```
 
 `sources/` holds the published adventure JSON and `sources/SOURCE_GUIDE.md`, which maps it. Read the guide before working from the source. Remix planning drafts such as the Sigil gazetteer live in `campaign/` as `.txt`, not in `sources/`.
@@ -147,6 +147,8 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **Zero-prep.** Outcomes, positions and rewards are decided in the text, never left to a DM-side die roll or a "the DM decides" placeholder. Player-facing character-creation tables may keep their dice.
 - **Dense boxed text.** Give every beat the players experience its own `[!readaloud]` block, and write NPC speech out verbatim.
 - **Superset rule.** Everything in a Players' Guide page appears in its DM counterpart. Secrets exist only in the DM version.
+- **Every document is DM-only except the Players' Guide** (user ruling, session 5: *"the documents are for the DM only except for the players guide"*). Pages outside the Players' Guide may state secrets plainly. New NPC entries do not hide Kas or Devo'ssa behind callouts, carry no player-safe Overview and describe no cover-only persona. Existing setting pages keep their callouts unless the user asks for a change.
+- **NPC roster rule** (user ruling, session 5). An NPC gets a profile and an entry only if they have a speaking role. A named character with no lines gets neither. A character a player plays (Eleos) is not an NPC.
 - **Profanity.** Characters swear as they would in life, inside quotation marks; the narrator does not. A line or veil agreed at Session 0 overrides this for that table.
 - **Start every session from the latest handoff only.** Read the most recent `session N handoff.md` (the highest N) and none of the earlier ones.
 - **Output:** campaign documents are `.md` source files. Convert `.txt` sources to `.md` only when asked.

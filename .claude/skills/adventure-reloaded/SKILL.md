@@ -39,13 +39,13 @@ campaign/
     slug/                        (each location = a location journal folder)
       area-overview.md
       a01-room-name.md ...
-  npcs/                          (one NPC page per named character)
   guides/
     dm-guide/                    (Session 0, triggers, flaws, bonds, secrets, history, Vecna, adventure summary, the General Hunt, Link, Wizards Three, Power of Secrets, pacing, the party)
     players-guide/               (spoiler-free)
   setting/
     multiverse/                  (one per plane, world or realm)
     organizations/               (NN-faction.md, one per faction or alliance)
+    npcs/                        (NN-name.md, one per NPC with a speaking role, in chapter order)
     places/                      (NN-place.md, one per place the party visits; created when written)
 ```
 
@@ -364,39 +364,48 @@ Start → **Event 01 — [Name]** → branches:
          └── → **Event 04 — [Name]** (shared exit)
 ```
 
-### 7. NPC Page (`campaign/npcs/[chapter-or-group]/NN-name.md`)
+### 7. NPC Entry (`campaign/setting/npcs/NN-name.md`)
 
-One file per named NPC. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (34 profiles). File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes.
+One file per NPC with a speaking role, numbered in chapter order. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (recalibrated in session 5) plus the approved voice doc in `.claude/skills/character-voices/voices/`. File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes. The model is Ember's Notable Figures pages (Drevin Markus, Itakurius, Auria Fisher).
+
+**Audience.** The whole entry is DM-only (user ruling: every document except the Players' Guide is DM-only). State a character's true identity and secrets plainly, in the intro and the sections below. Do not hide Kas or Devo'ssa behind a callout, do not write a cover-only persona, and do not end with a player-safe Overview.
 
 ```markdown
 # [NPC Name]
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** [general / ally / patron / other, with the chapter]
-> - **Affiliation:** [group; for a cover identity state both, e.g. "Wizards Three (secretly Kas)", DM-only]
-> - **Featured in:** [bold chapter and location names, comma-separated in chapter order]
+> - **Role:** [general / ally / patron / quest-giver / other, with the chapter]
+> - **Identity:** [alignment, ancestry, pronouns, exactly as the files write them; leave out any the files do not give]
+> - **Affiliation:** [group; for a double identity give both, e.g. "Wizards Three (secretly Kas)"]
+> - **Featured in:** [bold chapter and place names, comma-separated, chapters first in order]
 > - **Stat block:** [bold stat block name, or "not yet written"]
 
-## Roleplaying Information
+[One paragraph: who they are, what they want in this campaign, and the truth about them stated plainly.]
 
-[Resonance, Emotions, Motivations, Inspirations paragraphs, VERBATIM from the profile]
+## Personality
 
-### Voice
+[Full sentences, never keyword strings. Draws on Persona and Morale. Dry humour is allowed for minor NPCs; serious NPCs close on their want or their secret tension.]
 
-[Only once a voice profile has been drafted and approved in `character-voices`. Otherwise omit this heading.]
+## Connections
 
-## Character Information
+[Draws on Relationships. Name people and groups in bold and point to their page; never restate a page.]
 
-[Persona, Morale, Relationships paragraphs, VERBATIM from the profile]
+## Roleplaying
 
+- **Resonance.** [What the players should feel.]
+- **Emotions.** [...]
+- **Motivations.** [...]
+- **Inspirations.** [...]
+
+## Voice
+
+[The approved voice profile from `character-voices`, in its template. For a character who does not speak (Ker-arach, the Cosmic Horror) one line saying so. Omit the heading only while no voice is approved.]
 ```
 
-**Verbatim rule:** Copy profile text character-for-character. Do not retarget, tidy or "fix" it. Flag anything that looks wrong and ask.
+**Lore only.** No encounters, tactics or stat blocks; the chapter that uses the NPC owns those. Give only what a file writes; never infer a fact, relationship or secret. When the entry and the voice doc disagree on a fact, the entry wins and the voice doc is fixed.
 
-**No Overview.** An NPC page does not end in a player-safe Overview (user ruling). Any player-facing line about a character with a cover identity (Kas as "Mordenkainen" until Chapter 9) describes ONLY the cover.
-
-**Gaps.** There are no profiles for Chapter 9, no Strahd profiles in the repo, and no Kas profile for Chapter 10. Do not write an NPC page without a profile or an explicit user brief. Record the gap and stop.
+**Roster.** An NPC gets an entry only if they have a speaking role. A named character with no lines has none, and a character a player plays (Eleos) is not an NPC. Powers get an entry only when the party meets them (Tiamat, J'mon Sa Ord, whose true name is Devo'ssa). Characters without a profile wait for one; do not write an entry from nothing.
 
 **Featured in:** Bold names, comma-separated, chapters first in order, then locations. If none, write "Background figure; no scripted appearance."
 
@@ -500,7 +509,7 @@ When a chapter is only partly run, the DM advances the party at the chapter's cl
 ## Introduction, Guides and NPC Compendium
 
 - **Introduction (split, finished).** The former single Introduction file is now four journals: `campaign/guides/dm-guide/` (Session 0, triggers, flaws, bonds and secrets, history, Vecna's roleplaying notes, adventure summary, the General Hunt, Vecna's Link, the Wizards Three, the Power of Secrets, pacing, non-deadly resolutions, the party), `campaign/guides/players-guide/` (spoiler-free), `campaign/setting/multiverse/` (one per plane or world) and `campaign/setting/organizations/` (one per faction or alliance). The Introduction's chapter titles are the remix titles. Pages carry their own names; the old 0.1 to 0.3 labels are retired.
-- **NPC pages** (`campaign/npcs/`): see File Type 7.
+- **NPC entries** (`campaign/setting/npcs/`): see File Type 7.
 - **Guides** (`campaign/guides/`): the Players' Guide and DM Guide exist (see above). Do not add pages without an agreed outline.
 
 ---
