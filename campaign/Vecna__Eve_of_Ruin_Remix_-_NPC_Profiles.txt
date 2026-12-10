@@ -28,7 +28,7 @@ Indrina Lamsensettle
 * Character Information
    * Persona. Outwardly, she is a proud, high-society actor who looks down on her captors and would-be rescuers. To those she trusts (a very small circle), she is a cunning gatherer of secrets. Deep down, she is terrified of being silenced permanently.
    * Morale. She is non-combative and relies on her wits and social influence. When imprisoned, she is defiant. If freed, she will seek to use the PCs as her instruments of revenge against Neverember.
-   * Relationships. She is the secret-keeper of Lord Neverember's illegitimacy, making them hidden adversaries.
+   * Relationships. She is the secret-keeper of Lord Neverember's illegitimacy, making them hidden adversaries. She is reluctant to share that secret if the party admits they work for Neverember.
 Sarcelle Malinosh
 * Roleplaying Information
    * Resonance. The cryptic oracle. Players should see her as a source of unsettling foreshadowing. Her words should be vague but hint at the true, cosmic scale of the threat.
@@ -59,16 +59,26 @@ Jerot Galgin
    * Persona. To the world, he is a Neverwinter aristocrat whom his friends and family believe to be in Waterdeep consulting scholars. To his underlings, he is the "Thought of Vecna," an unquestionable authority. To his enemies, he is a focused and ruthless necromancer. Deep down, he is a man who found purpose and power in a dark faith, escaping the mediocrity of his aristocratic life.
    * Morale. He is a confident spellcaster who relies on his minions to handle physical threats while he fights from a distance. He fears exposure more than death and will fight to the end to protect his secrets.
    * Relationships. He is the leader of the Neverwinter Vecnan cult cell, whose mages hold the rank of Teeth of Vecna. His bodyguard is a nothic named Maszundrin. As a Neverwinter aristocrat, he moves in the same social circles as his prisoner Indrina Lamsensettle.
+Kendri Nex
+* Roleplaying Information
+   * Resonance. The proud heart of the ritual. The players should meet a tall, composed mage who is not improvising but finishing the work of her life, and who treats every interruption as an insult to it.
+   * Emotions. Pride, devotion, contempt for intruders, and single-minded focus on the ritual's climax.
+   * Motivations. To bring the ritual to its climax tonight, which she considers the culmination of her life's work. To prove herself worthy of her place as Jerot Galgin's second-in-command.
+   * Inspirations. Grand Moff Tarkin (Star Wars: A New Hope) for the proud, cold officer who trusts the operation completely and spends her own guards to protect it.
+* Character Information
+   * Persona. To the cultists, she is Jerot's second-in-command and the leader of the ritual, an authority whose orders no one questions. To intruders, she is a tall, proud woman in elaborate robes who does not stop chanting for a stranger. Deep down, she is utterly devoted to the ritual's success and has staked everything she is on it.
+   * Morale. She opens with defensive magic and then bombards clusters of enemies, and she is willing to hit her own nothics because she considers them expendable. She does not flee. The ritual ends when she falls.
+   * Relationships. She is Jerot Galgin's second-in-command in the Vecnan cult. Five nothics guard her, and six cult fanatics on the eastern gallery channel the ritual she leads. She carries the keys to the prisoner cells. Eldon Keyward hangs in the cage above her ritual.
 Shanzezim
 * Roleplaying Information
    * Resonance. The lonely scholar behind a fearsome face. The players should arrive expecting a fight with a powerful marid and find someone starved for conversation, who can be turned from a hostile guardian into an ally by talking before attacking.
    * Emotions. Boredom, loneliness, curiosity about the party's mission, wariness of intruders who may have come to torment him, glee at the thought of flooding out the cultists, and fear of what his binding might do to him.
-   * Motivations. To finish reassembling the guild's masterwork timepiece, which has taken him decades. To hear news of the outside world. To avoid testing a binding he fears might kill him.
+   * Motivations. To finish reassembling the guild's masterwork timepiece, which has taken him decades and is nearly done. The few years that remain mean little to him, because time passes differently for a marid. To hear news of the outside world. To avoid testing a binding he fears might kill him.
    * Inspirations. Ben Gunn (Treasure Island) for the castaway starved for company, crossed with Doc Brown (Back to the Future) for the tinkerer absorbed in a clock.
 * Character Information
    * Persona. To intruders, he is a hostile guardian of the catacombs who demands to know what they want and why they are disturbing his work. To those who treat him with respect, answer his questions about recent events and make clear they are enemies of the cult, he is a friendly, talkative scholar who offers help within the limits of his binding. Deep down, he is a bound servant who has been alone for decades and wants someone to talk to.
    * Morale. He is more scholar than warrior and would rather talk than fight. The binding keeps him in the catacombs, so he cannot leave. If a fight goes badly, he surrenders and offers his help in exchange for mercy.
-   * Relationships. He was bound centuries ago to serve the Waterclock Guild. The guild vanished suddenly and he does not know why, but the binding outlasted it. The Vecnan cult now works in the same catacombs, and he has overheard its members worship a god of secrets and the dead. He gladly tells the party how to flood the cultists out.
+   * Relationships. He was bound centuries ago to serve the Waterclock Guild. The guild vanished suddenly and he does not know why, but the binding outlasted it. The Vecnan cult now works in the same catacombs. Its members bully the Elementals and ignore his attempts to speak to them, and he has overheard them worship a god of secrets and the dead. He gladly tells the party how to flood the cultists out.
 Escher Belasco
 * Roleplaying Information
    * Resonance. The theatrical, bitter broker of the Corpse Market. The players should enjoy his flourish and distrust his motives, and Morana's player should feel he is no mere stranger.
@@ -147,7 +157,7 @@ Gertrude
    * Motivations. To escape her prison. To atone for her failure to warn the miners about the cultist attack. To reclaim her prized greatclub.
    * Inspirations. Eeyore (Winnie the Pooh) if he were a giant warrior. A character defined by their melancholy but capable of great things.
 * Character Information
-   * Persona. She appears as a defeated and despondent prisoner. To those who show her kindness, she reveals the deep guilt that weighs on her. Deep down, she is a powerful warrior who has lost her will to fight.
+   * Persona. She appears as a defeated and despondent prisoner who hates Lolth and is eager to escape Web's Edge. To those who show her kindness, she reveals the deep guilt that weighs on her. Deep down, she is a powerful warrior who has lost her will to fight.
    * Morale. Initially, she has no morale and has surrendered to her fate. If the PCs free her and give her a cause (and her weapon), her warrior spirit will re-emerge, and she will fight fiercely.
    * Relationships. A prisoner of Lolth's cultists. She has a hidden, guilt-ridden connection to her friend Rockzanna and the doomed miners.
 Ylellith
