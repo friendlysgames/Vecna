@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** The plane where the hunt for Vecna ends.
+> - **Role:** The plane where the hunt reaches Vecna's ritual site.
 > - **Featured in:** **The Betrayer Revealed** (Chapter 9, level 18) and **The War of Pandesmos** (Chapter 10, level 19).
 > - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**.
 > - **Rule, winds:** The winds put out nonmagical open flames. Speech is possible only by shouting, and then only to about ten feet.
@@ -45,7 +45,7 @@ The party comes to Pandemonium late in the hunt, once the generals have fallen. 
 > [!gamemaster]**DM Notes**
 >
 > - **The pursuit:** Chapter 9 ends with the party following "Mordenkainen", revealed as Kas, through a portal from the sanctum in Sigil to Pandemonium.
-> - **The ritual site:** Vecna weaves the Ritual of Remaking somewhere beneath Pandemonium. **Pandesmos** and **Vecna's Grasp** describe the places the party reaches there.
+> - **The ritual site:** Vecna's ritual site lies somewhere beneath Pandemonium, and he does not weave the Ritual of Remaking itself until Chapter 11. **Pandesmos** and **Vecna's Grasp** describe the places the party reaches there.
 
 > [!readaloud]
 > You step out of the portal into a tunnel of black rock, and the cold reaches you at once. Wind howls along the passage and snuffs out any ordinary flame it finds. Any word you shout dies within a few paces. Loose grit skitters along the floor as the gusts tear your breath away the moment it leaves your mouth. Ahead, a dim glow shows where the walls run on and open into a vast cavern, and the noise grows louder in that direction.

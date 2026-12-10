@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** The battlefield of Chapter 10 and the layer where Vecna weaves the Ritual of Remaking.
+> - **Role:** The battlefield of Chapter 10 and the layer that holds Vecna's ritual site.
 > - **Featured in:** **The War of Pandesmos** (Chapter 10, level 19).
 > - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**, as **Pandemonium** describes. The party comes out onto Carapace Ridge.
 > - **Rule, wind:** The wind puts out nonmagical open flames, and a shout carries only about ten feet.
@@ -49,7 +49,7 @@ The layer is the setting of **The War of Pandesmos** (Chapter 10, level 19). **T
 
 > [!gamemaster]**DM Notes**
 >
-> - **The ritual site:** Vecna weaves the Ritual of Remaking in the Cave of Shattered Reflection, deep beneath Pandesmos, at the inner end of **Vecna's Grasp**.
+> - **The ritual site:** Vecna's ritual site is the Cave of Shattered Reflection, deep beneath Pandesmos, at the inner end of **Vecna's Grasp**. He does not weave the Ritual of Remaking itself until Chapter 11.
 > - **The gatekeeper:** Kas leads **The Ambush Force** and is the final gatekeeper at the Cave's entrance. By defeating him, the party learns the final secrets needed to navigate the ritual site and face Vecna.
 > - **Both armies:** Neither army can pass the barrier into **Vecna's Grasp**. Kas has already passed it, and **Vecna's Link** lets the party through.
 
