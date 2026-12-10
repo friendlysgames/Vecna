@@ -8,13 +8,19 @@
 > - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1), **Neverwinter**.
 > - **Stat block:** None is given here. The chapters that use her own it.
 
-Sarcelle Malinosh is a human wild-magic sorcerer in her late twenties, an eccentric and cryptic woman who spends her days plumbing the mysteries of the Outer Planes. A disastrous attempt to explore the Far Realm stripped her of her spellcasting power, and she answers questions in odd predictions, a habit she tries to suppress and that returns under stress. Days before the Vecnan cult took her she saw the Whispered One gathering secrets across the planes, and she wants to warn someone.
+Sarcelle Malinosh is a human wild-magic sorcerer in her late twenties, an eccentric and cryptic woman who spends her days plumbing the mysteries of the Outer Planes. A disastrous attempt to explore the Far Realm stripped her of her spellcasting power, and she answers questions in odd predictions, a habit she tries to suppress and that returns under stress. Days before the Vecnan cult took her she saw the Whispered One gathering secrets across the planes, and she wants to warn someone. The cult took her because she knew about planar intersections and the spaces between realities, and the same knowledge made her an early casualty of a scheme she had only just begun to understand.
 
 ## Background
 
-Sarcelle grew up in Neverwinter's Blacklake District, where her wild magic first surged in her teens with no teacher to guide it, and she turned an early taste for strange places into a lifelong study of the Outer Planes. She is said to have paid for her research by appraising oddments and charms for those who could not tell a planar curiosity from a paperweight, which is how her modest apartment came to be cluttered with trinkets, scrying orbs and half-finished scrolls.
+Sarcelle grew up in Neverwinter's Blacklake District, where her wild magic first surged in her teens with no teacher to guide it and no relative who could say where it came from. The first surge turned a neighbor's washing into a flock of gray pigeons, and the neighbor has not spoken to her family since. Because no one could tell her why it had happened, she went looking for the answer herself. The surges felt to her like something being pulled from elsewhere, and that impression turned an early taste for strange places into a lifelong study of the Outer Planes.
 
-In the months before her kidnapping she attempted to explore the Far Realm and came back with her power stripped, and her speech has run to riddles ever since. She learned to guard herself with wards, trinkets and scrolls in place of spells, and she kept a grimoire in which the last entry, written two days before she vanished, records a terrifying vision of Vecna reaching across the planes to gather threads that looked like light and proved to be secrets. The cult took her four nights ago, breaking her wards and overpowering her with necromancy, and it asked her about planar intersections and the spaces between realities.
+She is said to have paid for her research by appraising oddments and charms for those who could not tell a planar curiosity from a paperweight, which is how her modest apartment came to be cluttered with trinkets, scrying orbs and half-finished scrolls. Her landlord, a dwarf, tolerated the smell of burned sage and the occasional flash because she always paid on the first of the month. She read whatever the House of Knowledge would lend her and traded notes with anyone who would listen, and what she lacked in formal training she made up for by writing everything down.
+
+In the months before her kidnapping she attempted to explore the Far Realm. She believed that the source of her wild magic lay somewhere beyond the ordinary planes, and she reasoned that the most direct way to find it was to go and look. The attempt went badly, and she came back with her spellcasting power stripped and her speech running to riddles, a change she attributes to the Far Realm itself and one that her old acquaintances found harder to forgive than the lost magic. Her power returns naturally with time, though she has no way to hurry it and a poor opinion of waiting.
+
+With no spells to rely on, she learned to guard herself with wards, trinkets and scrolls, and she kept a grimoire in which the last entry, written two days before she vanished, records a terrifying vision of Vecna reaching across the planes to gather threads that looked like light and proved to be secrets. She believes the Far Realm left a door standing open in her mind, and that the vision came through it. She told no one, since she was certain that nobody would believe her, and she marked a map of Neverdeath Graveyard with the place where she suspected a cult was at work.
+
+The cult took her four nights ago. It had learned that a sorcerer in the Blacklake District studied planar intersections, and it wanted what she knew about the spaces between realities, so cloaked figures broke her wards and overpowered her with necromancy. She fought more than one of them, and the scorch marks in her apartment show that she cast several defensive spells in quick succession before they finished her. She has since been held in an old crypt made into a cell, where she has heard the cultists chanting and has seen three other prisoners moved through the passages.
 
 ## Personality
 
@@ -22,25 +28,33 @@ Sarcelle is eccentric and detached, an unsettling presence whose answers to plai
 
 Among those she trusts she shows the clarity and the terror of what she saw, and she is shaken to her core by what she knows of Vecna's plan. Her chief wish is to escape, to understand her vision and to regain her stripped powers, and above all she wants somebody to believe her.
 
+She sits cross-legged wherever she can, in a nest of blankets, and stares at a point just past the shoulder of whoever is speaking, which people take for rudeness until they notice that she answers a question before it is finished. She apologizes for her predictions with real embarrassment, and she keeps a running record of the ones that came true, which is longer than she would like and shorter than she fears.
+
 ## Connections
 
-Sarcelle is a victim of the Vecnan cult, which targeted her for her connection to planar mysteries, and one of four notable Neverwinter residents it took, alongside **Indrina Lamsensettle**, **Eldon Keyward** and **Umberto Noblin**. She recognizes the epithets the cultists use for their master, the Whispered One and the Maimed Lord, as titles of Vecna, and she describes the cell's leader, **Jerot Galgin**, as a gaunt, scholarly man with an aura of death about him.
+Sarcelle is a victim of the Vecnan cult, which targeted her for her connection to planar mysteries, and one of four notable Neverwinter residents it took, alongside **Indrina Lamsensettle**, **Eldon Keyward** and **Umberto Noblin**. She has met none of them. She recognizes the epithets the cultists use for their master, the Whispered One and the Maimed Lord, as titles of Vecna, and she describes the cell's leader, **Jerot Galgin**, as a gaunt, scholarly man with an aura of death about him. His questions to her were about the places where the planes touch, and what the cult intends to do with that knowledge has not been explained to her.
 
-Her vision ties her to **Vecna** more closely than to any person she knows, and she has told no one of it, because she is certain that nobody would believe her. In the catacombs she has heard the cultists chanting as they prepare a ritual and has seen three other prisoners moved through the passages, and her vision has shown her what such rituals feed.
+Her vision ties her to **Vecna** more closely than to any person she knows, and she has told no one of it, because she is certain that nobody would believe her. In the catacombs she has heard the cultists chanting as they prepare a ritual and has seen three other prisoners moved through the passages, and her vision has shown her what such rituals feed. The cult that took her is described under **Vecnan Cults**.
+
+In Blacklake she is known as the odd woman in the third-floor apartment, and her landlord and her few neighbors are the only people who noticed she was gone. The watch took their word that she had been ransacked and not much else, and nobody in the city has connected her disappearance with the other three until the party does.
 
 > [!gamemaster]**DM Notes**
 >
-> - **Her home:** Scorch marks show that she cast several defensive spells in quick succession and fought more than one opponent. Her grimoire lies among the scattered papers. A dagger pins a map of Neverdeath Graveyard to the wall, with Hallix Mausoleum circled and "Cult activity? Investigate." in the margin.
-> - **Chapter 1, the cell:** She greets the party with "You're not them. Thank the gods, you're not them." She uses the statistics of a mage without spellcasting until her magic returns. She answers questions with cryptic predictions and tries to stop herself.
+> - **Her home:** Scorch marks show that she cast several defensive spells in quick succession and fought more than one opponent. Her landlord heard crashing and shouting, then silence, and found the door open. Her grimoire lies among the scattered papers. A dagger pins a map of Neverdeath Graveyard to the wall, with Hallix Mausoleum circled and "Cult activity? Investigate." in the margin.
+> - **Chapter 1, the cell:** She sits in an open stone coffin filled with tattered blankets, and a pouf of wild black hair shows above the rim before her face does. She greets the party with "You're not them. Thank the gods, you're not them." She uses the statistics of a mage without spellcasting until her magic returns. She answers questions with cryptic predictions and tries to stop herself.
 > - **What she knows:** The cultists took her four nights ago from her apartment. They are planning a ritual, and she has heard chanting and seen three other prisoners moved through the catacombs. They serve "the Whispered One" and "the Maimed Lord". Their leader is Jerot Galgin.
 > - **The secret:** A character who reads her closely sees that something beyond her imprisonment troubles her. She shares the vision when asked, or when the party earns her trust, and she tells it plainly: "I saw him. The Whispered One. A withered figure hovering in a void of absolute dark. Glowing wisps spiraled inward, but they weren't light. They were secrets, the hidden truths of countless beings. He wove them together like threads on a loom, and then he screamed in triumph, and the energy exploded outward. I felt reality bend." Say "You have learned a powerful secret" when she does.
-> - **Her predictions:** Keep them vague and hint at the cosmic scale of the threat, a web of stolen secrets and a ritual to remake everything. They never decide what happens next. Her vision matches the one the whole party shares of Vecna weaving stolen secrets when the cult's ritual breaks.
+> - **Her predictions:** Keep them vague and hint at the cosmic scale of the threat, a web of stolen secrets and a ritual to remake everything. They never decide what happens next. Examples are "A web is being woven, and you are standing in one of its threads" and "Someone will open a door for you, and you'll wish it had stayed shut."
+> - **Kind or hostile:** If the party is gentle and patient, she drops the riddles sooner and gives the vision in full before they leave the cell. If they mock the predictions or press her, she retreats into them and the vision comes out only after the party has freed her and she has had time to recover.
+> - **After her rescue:** Her magic returns slowly over the weeks after the party brings her home, because the loss is temporary, and she then offers the party divinations. She seeks out the party when it is safe to ask what became of the ritual, and she is the first person in Neverwinter to say "the Whispered One" without lowering her voice.
+> - **The party's secrets:** Her vision matches the one the whole party shares of Vecna weaving stolen secrets when the cult's ritual breaks, and she wants to hear it. She looks at Anya longer than at the others and says "You'll dream of it again," and she never explains the remark. She does not ask about anyone's private secrets, and she forgets them as fast as she hears them.
+> - **The tell:** She stares at a point past the listener's shoulder before she predicts, and she corrects herself with "No, that's... sorry" when a prediction escapes.
 
 ## Roleplaying
 
-- **Resonance.** The cryptic oracle. Players should see her as a source of unsettling foreshadowing. Her words should be vague but hint at the true, cosmic scale of the threat.
-- **Emotions.** Unease, detachment, and moments of intense, visionary fear.
-- **Motivations.** She wants to escape her imprisonment, to understand the terrifying vision she witnessed, and to regain her stripped magical powers.
+- **Resonance.** The cryptic oracle. Players should see her as a source of unsettling foreshadowing. Her words should be vague but hint at the true, cosmic scale of the threat, and they should make sense only afterward.
+- **Emotions.** Unease, detachment, and moments of intense, visionary fear. The fear arrives when the vision grips her, and it ends her riddles at once.
+- **Motivations.** She wants to escape her imprisonment, to understand the terrifying vision she witnessed, and to regain her stripped magical powers. Above all she wants one person to believe her.
 - **Inspirations.** A Pythian priestess or the Oracle from The Matrix, speaking in riddles that only make sense in hindsight.
 
 ## Voice
@@ -48,14 +62,16 @@ Her vision ties her to **Vecna** more closely than to any person she knows, and 
 *A hoarse, distracted woman who answers the question you will ask next and drops the riddles only when she is truly afraid.*
 
 - **Sound:** Hoarse and low, with long pauses and a drifting, dreamy pace while she predicts. When the vision grips her the voice sharpens and speeds up, and the dreaminess is gone.
-- **Sentence shape:** Predictions come as two short, flat statements of about 8 to 10 words, in the future tense, with the second half unexplained. Ordinary talk runs to about 12 to 14 words, and the vision is told in plain, vivid sentences of any length.
-- **Word choice:** Concrete images of doors, threads, weather and thresholds, and the phrase "the spaces between". She says "you'll" and "they will" more than "I think", and never explains what a prediction means.
+- **Sentence shape:** Predictions come as two short, flat statements of about 8 to 10 words, in the future tense, with the second half unexplained. Ordinary talk runs to about 12 to 14 words, and the vision is told in plain, vivid sentences of any length. The vision speech's own rhythm is short declaratives that build to one long run.
+- **Word choice:** Concrete images of doors, threads, weather and thresholds, and the phrase "the spaces between". She says "you'll" and "they will" more than "I think", and never explains what a prediction means. In the vision she uses the exact words "secrets", "threads" and "bend".
 - **Swearing:** *Triggered · Plain · Clipped.* She swears only when the vision breaks through and fear takes over. "Fuck. It's coming back. I'm sorry."
 - **Personality in speech:** Unease shows as trailing off mid-thought. Detachment shows as answering a question she has not heard yet. Fear drops the riddles. She is embarrassed by the habit, apologizes for it, and slips back into it a moment later.
 - **Quirks:** She corrects herself with "No, that's... sorry" when a prediction escapes, and she stares at a point past the listener's shoulder before she predicts.
 - **Signature phrases:** "You'll ask me that again." "That isn't what I meant to say." "Thank the gods."
 - **Never:** She never explains a riddle, never states a prediction as a certainty about a person's death, and never raises her voice except at the vision's worst.
+- **Fixed lines:** Her greeting and the vision in the DM Notes are spoken as written. The grimoire entry is written, not spoken. The predictions are samples of the voice and are used as the scene needs them.
 - **Sample lines:**
   - *Greeting:* "You're not them. Thank the gods. You'll want my name, and it won't help."
   - *Business:* "Someone will lie to you before the hour is out, and it won't be me."
   - *Under pressure:* "No, that's... sorry. I don't mean to do that. It comes out when I'm afraid."
+  - *Vision:* "Don't ask me to say it twice. The threads were warm, and they were being pulled tight."
