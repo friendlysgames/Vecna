@@ -55,3 +55,13 @@ Findings from the consistency check of the Setting Guide NPC entries (`campaign/
 | C2-14 | `12-tasha.md` line 15 | "Born on Oerth" and "the Dark" are not in any file; the published adventure backs only "adopted by Baba Yaga as Natasha". | Cut both, or add the source. | open |
 | C2-15 | `11-alustriel-silverhand.md`, 13, 17, 18 | Bold names with no page (Lolth, Graz'zt, Anya, Daelilah, Rudolph) and chapter titles bolded as pages. | Leave until the chapter and character pages exist. | noted, not fixing now |
 | C2-16 | `drafts/chapter-2-the-wizards-three.md` lines 1089, 1124, 325, 282, 309 | The draft gives Ker-arach she/her, has Ylellith know of the Whispered One, gives Kas a gray beard and sixties, gives Alustriel a Silverymoon tenure and gives Tasha the Demonomicon. All are superseded by rulings. | Fix when the chapter is rewritten. | noted, not fixing now |
+
+## Chapter 3 draft lines to correct when the chapter is rewritten
+
+| # | Where | Problem | Fix | Status |
+|---|---|---|---|---|
+| C3-1 | `drafts/chapter-3-the-lambent-zeniths-last-voyage.md` Mirelle section ("three days after his purchase") | Torvin bought the wand three days ago and Kelara found the illusion two days after the sale, so the swap cannot be three days after. | The wand is swapped on the night after the sale. | decided (user), not yet applied to the draft |
+| C3-2 | same draft, "Tower Arcane" | A cabal of arcanaloths that no other file has. | Replace with the Incanterium of the Tower Sorcerous (user ruling). | decided, not yet applied to the draft |
+| C3-3 | same draft, Tivvum's arcanaloth warning | Names arcanaloths as the suspected culprits. | Name the Incanterium instead. | decided, not yet applied to the draft |
+| C3-4 | same draft, the creature in the heart | Calls it a hertilod and uses "Cosmic Horror statistics provided below" that the draft does not contain. | It is the Cosmic Horror, with the draft's body. | decided, not yet applied to the draft |
+| C3-5 | same draft, Figaro's secret | The published adventure has no deaths; the draft has them. | The draft's version stands (user ruling). | decided |
