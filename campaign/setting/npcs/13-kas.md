@@ -26,7 +26,7 @@ Months before Alustriel sent her summons, the Dark Powers saw a chance for supre
 
 Weeks before the party was drawn into the matter, Alustriel sent summons to Mordenkainen and Tasha. Kas's spies intercepted the message meant for Mordenkainen, and Kas put on the Crown and answered it in the archmage's place. The real Mordenkainen went on travelling the multiverse, unaware that anyone had taken his name.
 
-In **Sigil, the City of Doors**, Kas joined Alustriel and Tasha as the third of **The Wizards Three**. He used the archmage's grim and pragmatic reputation as a shield, steered their research away from scrying Vecna directly, and planted the idea of the general hunt. In the days before the Vecnan ritual in Neverwinter he shaped a desperate plan, and the three agreed to combine their power in one great spell. He knew it would fail to find Vecna and would latch instead onto the ritual and, through it, onto the **Vecna's Link** the party was about to receive.
+In **Sigil, the City of Doors**, Kas joined Alustriel and Tasha as the third of **The Wizards Three**. He used the archmage's grim and pragmatic reputation as a shield, steered their research away from scrying Vecna directly, and planted the idea of the general hunt.
 
 ## Personality
 
@@ -44,7 +44,7 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2:** Kas plays the cover in full. He takes the *Chime of Exile* from one of the sanctum's cabinets, and Alustriel offers it to the party. It fails on Vecna in Chapter 11, because Vecna no longer has a home plane.
+> - **Chapter 2:** Kas plays the cover in full. When the backlash of the Neverwinter ritual reaches Sigil, he shapes the council's desperate gambit, a *Wish* of unprecedented scope. He knows it will fail to find Vecna and will latch onto the party's **Vecna's Link** instead. He takes the *Chime of Exile* from one of the sanctum's cabinets, and Alustriel offers it to the party. It fails on Vecna in Chapter 11, because Vecna no longer has a home plane.
 > - **The tells:** Spread the four tells across the party's visits to the sanctum between generals, and never stack them into one scene. They are the predatory stillness, the eagerness for the general hunt, the cruelty in his humor, and the tugging at his collar, which hides the fact that he has no pulse.
 > - **Chapter 9:** Kas drops the disguise and reveals himself as a vampire lord. He attacks Alustriel and Tasha, declares that he means to claim Vecna's power for himself, and breaks with **The Wizards Three**. He escapes through a portal to Pandemonium to strike at the weakened lich directly, not to free an ally.
 > - **Chapter 10:** Kas leads **The Ambush Force** against **Vecna's Last Guard**. He passes the barrier into **Vecna's Grasp** ahead of the party, and by the time they arrive he has struck at Vecna and defeated him. When the crystals shatter, he waits at the entrance to the Cave of Shattered Reflection as the final gatekeeper, and by defeating him the party learns the final secrets needed to navigate the ritual site and face Vecna. He still holds the Hand and the Eye of Vecna. The Torment of Kas, an unreality in Vecna's Grasp, previews the fate Vecna has planned for him, showing Kas's homeland on Oerth as a hellscape, with Kas shackled and forever unable to use his legendary sword.
