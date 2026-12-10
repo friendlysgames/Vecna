@@ -170,7 +170,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Titles:** the faction page is **The Ambush Force** so no published title names Kas; the outline's and DM 10's "Kas's Ambush Force" is the same army.
 - **Bases (from the Chapter 10 reference):** the Ruinous Citadel is the Ambush Force's forward supply depot and prison; the Ossuary Spire is the Last Guard's command post. The Ruinous Sea is the published adventure's name for the sea of chaotic energy. The Last Guard has no named commander.
 - **The three unrealities:** a hellscape version of Kas's homeland on Oerth (title Torment of Kas, secret the Sword of Kas), a conquered Neverwinter under a death-knight Neverember (Neverwinter's New King, secret the Crown of Neverwinter), and a multiverse of dead gods (Dead Gods, secret a blue feather). Titles and secrets are DM Notes only. Unrealities also appear in Chapter 11's dungeon; DM 07's Anya line about them in the final chapter is correct.
-- **Not on any page:** Lolth, Miska, Camlash, Vaeve, Naxa, Arekanz, Habbakuk, Keoland, the Hand and Eye of Vecna, Hurricane Tower, the Cliffside Redoubt, the Chime of Exile, the Penumbra.
+- **Not on any page:** Lolth, Miska, Camlash, Vaeve, Naxa, Arekanz, Habbakuk, Keoland, Hurricane Tower, the Cliffside Redoubt, the Chime of Exile, the Penumbra.
 
 ## Ritual components and devices
 
@@ -188,6 +188,8 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
   - **Escher Belasco** is a human vampire spawn (the Chapter 1 draft's "elf" is wrong).
   - **Eldon Keyward** is both a bookish scholar of the planes and an elf priest of Deneir, the god of writing and knowledge (published adventure: he cannot cast spells while in the cage).
   - **The real Mordenkainen** is alive, traveling the multiverse, unaware that Kas took his identity (published adventure).
+  - **Kas's look as "Mordenkainen"** (user ruling, session 5): he is bald and always looks late 40s to 50 at most, never in his sixties. The Chapter 2 draft's "apparent sixties, neatly trimmed gray beard" is superseded. Kas's homeland is on Oerth (stated on his NPC entry; Keoland stays off the pages).
+  - **Kas was human before he became a vampire, and he holds the Hand and the Eye of Vecna** (user rulings, session 5; the reference's Chapter 10 page has the same).
   - **Tasha suspects nothing.** Alustriel and Tasha both believe "Mordenkainen" is the real archmage. **Malaina is the only one who is wary of him**, and the first to notice something is wrong; Anya begins to suspect later.
   - **The Chapter 2 spell is the *Wish*** (the draft's version). The outline's "scrying ritual" on line 7 and DM 08's wording about severing Vecna's connection no longer match; neither is edited yet.
   - **Ylellith does not know about Vecna.** Her one line is "Enemies! Enemies in the sacred hall!" and the Web's Edge cultists know nothing of Vecna's use of the web.
