@@ -368,7 +368,9 @@ Start → **Event 01 — [Name]** → branches:
 
 One file per NPC with a speaking role, numbered in chapter order. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (recalibrated in session 5) plus the approved voice doc in `.claude/skills/character-voices/voices/`. File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes. The model is Ember's Notable Figures pages (Drevin Markus, Itakurius, Auria Fisher).
 
-**Audience.** The whole entry is DM-only (user ruling: every document except the Players' Guide is DM-only). State a character's true identity and secrets plainly, in the intro and the sections below. Do not hide Kas or Devo'ssa behind a callout, do not write a cover-only persona, and do not end with a player-safe Overview.
+**Audience.** The whole entry is DM-only (user ruling: every document except the Players' Guide is DM-only). State a character's true identity and secrets plainly. Do not hide Kas or Devo'ssa behind a callout, do not write a cover-only persona, and do not end with a player-safe Overview.
+
+**Voice of the article (user ruling, session 5, after the Kas pilot).** The lore sections (intro, Background, Personality, Connections) are written like an Ember Notable Figure: third person, an in-world scholar's encyclopedic voice, long flowing sentences (about 20 to 27 words), hedging only claim by claim ("is said to"), personality shown through deeds and reputation, connections about standing and tension, dry gentle wit allowed on minor NPCs, no bullets, no DM address, no play advice, no chapter-number narration. Everything that instructs the DM (how to play the NPC across chapters, the tells, Roleplaying, Voice) sits below the article in the DM zone.
 
 ```markdown
 # [NPC Name]
@@ -381,19 +383,23 @@ One file per NPC with a speaking role, numbered in chapter order. Source of trut
 > - **Featured in:** [bold chapter and place names, comma-separated, chapters first in order]
 > - **Stat block:** [bold stat block name, or "not yet written"]
 
-[One paragraph: who they are, what they want in this campaign, and the truth about them stated plainly.]
+[One paragraph, Ember voice: who they are, what they want, the truth about them stated plainly.]
 
 ## Background
 
-[Their history before and up to the campaign, in time order: where they came from, what shaped them, how they came to be here. Only what the files, the facts sheet or a user ruling give; the intro does not repeat it. A minor NPC with no recorded history gets one or two sentences, or the section is left out.]
+[Their history before and up to the campaign, in time order, in the lorekeeper voice. Only what the files, the facts sheet or a user ruling give; the intro does not repeat it. A minor NPC with no recorded history gets one or two sentences, or the section is left out.]
 
 ## Personality
 
-[Full sentences, never keyword strings. Draws on Persona and Morale. Dry humour is allowed for minor NPCs; serious NPCs close on their want or their secret tension.]
+[One paragraph, two at most. Deeds and reputation, never keyword strings. Draws on Persona and Morale. Serious NPCs close on their want or their secret tension.]
 
 ## Connections
 
-[Draws on Relationships. Name people and groups in bold and point to their page; never restate a page.]
+[One or two paragraphs on standing and tension, drawn from Relationships. Name people and groups in bold and point to their page; never restate a page.]
+
+> [!gamemaster]**DM Notes**
+>
+> - **[Chapter or topic]:** [How the NPC plays there: behaviour, tells, hooks, what the party learns. Bold lead-ins, one bullet per chapter or topic.]
 
 ## Roleplaying
 
