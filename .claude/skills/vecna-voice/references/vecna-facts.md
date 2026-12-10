@@ -145,7 +145,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **The Lady's Ward** is named for the statues and monuments of powerful women, not for the Lady of Pain, who claims no ward.
 - **No Planescape factions on the Sigil page.** The Gazetteer keeps them all.
 - **Vecna and the no-gods rule:** no god may enter Sigil, and Vecna can enter because he is not a god yet (weakened to pre-god status while he weaves the Ritual of Remaking).
-- **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. Chapter 11 is not written yet; no setting page names the Chime or the ending.
+- **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. The Chime stays in Chapter 2 as the draft has it (Kas retrieves it from a sanctum cabinet and Alustriel offers it to the party); the ruling stands and nothing is dropped. Chapter 11 is not written yet; no setting page names the Chime or the ending.
 - **No Sigil Penumbra page.** The user dropped it from the setting guide ("Why are we including the penumbra in the setting guide???"). If Chapter 11 is rewritten, its districts are the reference's three (the Lower, Clerk's and Guildhall wards).
 - **Pandemonium:** four layers (Pandesmos, Cocytus, Phlegethon, Agathion); Pandesmos is the first layer. The Chapter 9 portal's mechanism and arrival point are left unstated. Chapter 10's places are described on **Pandesmos** and **Vecna's Grasp** (Batch H; see "Chapter 10 (Batch H)" below).
 - **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna is undecided, and she has no part in Chapter 10 on any page (the war is not between Lolth and Miska). Lolth is the Spider Queen of Exandria.
@@ -186,6 +186,8 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
 - **Chapters 4, 5 and 6:** rewritten from scratch, structure unchanged, casts unchanged (minus the Wild Cards). Their profiles are written fresh from the setting pages, this sheet and the outline, not from the old profile text or the reference.
 - **Chapter 1 and 2 rulings (session 5):**
   - **Escher Belasco** is a human vampire spawn (the Chapter 1 draft's "elf" is wrong).
+  - **Eldon Keyward** is both a bookish scholar of the planes and an elf priest of Deneir, the god of writing and knowledge (published adventure: he cannot cast spells while in the cage).
+  - **The real Mordenkainen** is alive, traveling the multiverse, unaware that Kas took his identity (published adventure).
   - **Tasha suspects nothing.** Alustriel and Tasha both believe "Mordenkainen" is the real archmage. **Malaina is the only one who is wary of him**, and the first to notice something is wrong; Anya begins to suspect later.
   - **The Chapter 2 spell is the *Wish*** (the draft's version). The outline's "scrying ritual" on line 7 and DM 08's wording about severing Vecna's connection no longer match; neither is edited yet.
   - **Ylellith does not know about Vecna.** Her one line is "Enemies! Enemies in the sacred hall!" and the Web's Edge cultists know nothing of Vecna's use of the web.

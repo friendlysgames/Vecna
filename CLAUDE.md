@@ -95,7 +95,7 @@ Resolve these before treating the files as final. Do not silently pick a side.
 - **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
   - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
   - `sigil-side-quests.md` expands the gazetteer's other hooks. It assumes the Cobalt Soul and Alustriel as faction hand-offs.
-  - The *Chime of Exile* (Kas's banishment device) is in the Chapter 2 draft and in the published adventure's Chapter 2, where Kas, posing as Mordenkainen, retrieves it from one of the sanctum's cabinets. In the source it is Alustriel's property and can send Vecna back to Oerth. It is not in the outline or the remix guides, so whether it carries over is still open.
+  - The *Chime of Exile* (Kas's banishment device) is in the Chapter 2 draft and in the published adventure's Chapter 2, where Kas, posing as Mordenkainen, retrieves it from one of the sanctum's cabinets. In the source it is Alustriel's property and can send Vecna back to Oerth. User ruling (session 5): it stays in Chapter 2, and it fails on Vecna in Chapter 11 (see the facts sheet). The outline and the setting pages leave it out on purpose.
 - **Viewer scope (decided).** The viewer shows only finished campaign content, the guides and setting journals. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`.
 
 ---
