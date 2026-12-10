@@ -12,7 +12,7 @@ Kas the Betrayer, also called the Destroyer, was human before he became a vampir
 
 ## Background
 
-Kas was a human who rose to lead the armies of Vecna, then a despotic lich, and became his most trusted lieutenant. Vecna rewarded his service with a sword made for him alone, the legendary Sword of Kas, and over many years of service the sword is said to have whispered to him, urging him to kill his master and take his throne. By the time Kas challenged Vecna in the lich's tower, he had become a vampire. The battle brought the tower down and cost Vecna his left hand and his left eye, the two relics later sought as the Hand and the Eye of Vecna. Kas and Vecna destroyed each other, and of Kas only the Sword of Kas remained.
+Kas was a human who rose to lead the armies of Vecna, then a despotic lich, and became his most trusted lieutenant. Vecna rewarded his service with a sword made for him alone, the legendary Sword of Kas, and over many years of service the sword is said to have whispered to him, urging him to kill his master and take his throne. By the time Kas challenged Vecna in the lich's tower, he had become a vampire. The battle brought the tower down and cost Vecna his left hand and his left eye, the two relics later sought as the Hand and the Eye of Vecna. Kas and Vecna destroyed each other, and the Sword of Kas was left behind.
 
 The Dark Powers collect the most wicked beings into demiplanes wrapped in Mist, each shaped to suit its prisoner, and they took notice of the fallen vampire. The Mists closed around Kas and carried him into Tovag, a Domain of Dread made for him. He became its ruler and its prisoner alike, unable to leave unless the Dark Powers allowed it, and it was in Tovag that he took the name the Destroyer.
 
@@ -40,7 +40,7 @@ Beneath the mask Kas is a cold, patient predator driven by a centuries-old hatre
 
 Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond** is the one he relies on most, because she met Mordenkainen once as a child and has idolized him ever since, and that leaves her the most open to his influence. **Daelilah Amanyova** holds the Survivor's Debt, and Kas is the stranger who saved her, though she does not know it. He was scouting potential pawns and tested her mettle, and he has cultivated her guilt and her sense of obligation since before the party's adventures began. When he finally drops the mask he can claim to be her savior and try to win her over, telling her, "I saw potential in you when you were nothing but a frightened student. I saved you. Now, help me save the multiverse from a true tyrant."
 
-**Vecna** is the only personal bond Kas has, forged in betrayal and tempered over centuries into hatred. Vecna wants Kas dead and wants him to suffer eternally in a reality of his own design. He sees Kas as his greatest failure, a tool that broke, and he regards Kas's attempts to usurp his power with academic disdain. In the reality Vecna means to build, he has reserved a personal demiplane where Kas relives his betrayal and defeat, fully aware of Vecna's triumph. Tovag, the domain the Dark Powers released Kas from, is described under **Domains of Dread**. **Oerth** describes the world that he and the archmage whose name he wears both come from, where the archmage once led the Circle of Eight, and the army Kas raises against Vecna's servants is described under **The Ambush Force**.
+**Vecna** is the only personal bond Kas has, forged in betrayal and tempered over centuries into hatred. Vecna wants Kas dead and wants him to suffer eternally in a reality of his own design. He sees Kas as his greatest failure, a tool that broke, and he regards Kas's attempts to usurp his power with academic disdain. In the reality Vecna means to build, he has reserved a personal demiplane where Kas relives his betrayal and defeat, fully aware of Vecna's triumph. Tovag, the domain the Dark Powers released Kas from, is described under **Domains of Dread**. **Oerth** describes the archmage's world, where he once led the Circle of Eight and where Kas's own homeland lies, and the army Kas raises against Vecna's servants is described under **The Ambush Force**.
 
 > [!gamemaster]**DM Notes**
 >
@@ -66,14 +66,14 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 - **Sound:** Low, dry and a little rough, at a brisk pace. He never shouts and goes quieter when annoyed. When a plan excites him the pace picks up and the voice warms, and that is the first leak.
 - **Sentence shape:** Complete, precise sentences of about 15 words, built like a lecture: the claim, the reason, the instruction. He corrects the premise of a question before he answers it.
 - **Word choice:** Scholarly and planar. "Obviously" and "clearly" come often, and "students" is a mild slight. He says "that isn't known" and never "I don't know."
-- **Swearing:** *Stingy · Plain · Clipped.* An archmage's irritation, not a soldier's mouth. "Damn." when his plan is questioned.
+- **Swearing:** *Stingy · Plain · Clipped.* An archmage's irritation, not a soldier's mouth. A "Damn." when his plan is questioned, once in a session at most, so that it lands.
 - **Personality in speech:** Impatience cuts questions short, pride corrects small details, and weariness shows as a long breath before an explanation. He gives the sound reason first, then names the risk as a necessary one. When the cover strains, a sentence stops mid-way while he watches the speaker, "good" lands a beat too fast after news of a fallen general, a joke treats a casualty as a cost, or his hand goes to his collar.
 - **Quirks:** He tugs at his collar before answering a personal question, goes still to watch whoever is speaking, and exhales through his nose before he explains.
 - **Signature phrases:** "Obviously." "Yes, yes. Go on." "Then do it properly."
-- **Never:** He never mentions blood, hunger or his own past, never raises his voice, and never lets a slow plan stand when a fast one exists. His warmth is kept for Anya.
+- **Never:** He never mentions blood, hunger, night or his own past, never raises his voice, and never lets a slow plan stand when a fast one exists. His warmth is kept for Anya.
 - **Sample lines:**
   - *Greeting:* "Sit down. I'll go through this once and in order, so stop me only if you don't follow."
-  - *Business:* "We can't scry him directly. He'd feel it and turn on us before we're ready. So we take the generals instead, one at a time."
+  - *Business:* "We can't scry him directly. He'd feel it and turn on us before we're ready. So we take the generals instead, one at a time, and every one you remove is something he has to replace."
   - *Under pressure:* "Yes, I'm sure. I've been through the alternatives, and every one of them is slower. Tell me which step you'd change, and why."
   - *A slip:* "Another one down. Good. Good. How soon can you reach the next?"
 
@@ -93,4 +93,4 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
   - *Greeting (Chapter 9):* "Don't draw. You'll want to hear this first, and I'd rather you heard it standing."
   - *Business (to Daelilah):* "I saw potential in you when you were nothing but a frightened student. I saved you. Now, help me save the multiverse from a true tyrant."
   - *Under pressure (Chapter 10):* "You took apart his generals for me, and I thank you for it. Now stand aside. Vecna is mine."
-  - *Dismissal:* "You've been useful. I won't ask twice."
+  - *Dismissal:* "You've been useful. That is all I needed of you."
