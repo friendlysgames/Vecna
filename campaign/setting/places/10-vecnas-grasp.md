@@ -4,11 +4,11 @@
 >
 > - **Role:** The dungeon at the end of Chapter 10, a sealed cave network that guards the way to Vecna's ritual site.
 > - **Featured in:** **The War of Pandesmos** (Chapter 10, level 19).
-> - **How reached:** A crystalline entrance set into a cliff face on the battlefield. The barrier recognizes **Vecna's Link** and parts for the party, while the armies on both sides are locked out.
+> - **How reached:** A crystalline entrance set into a cliff face on the battlefield. The barrier recognizes **Vecna's Link** and parts for the party, but it keeps out the armies on both sides.
 > - **Rule, no teleporting:** The cave network is warded against teleportation and planar travel. The only way in is the physical entrance.
-> - **Rule, the crystals:** The crystals in the cavern seal the way to the Cave until all three unrealities are dismantled.
+> - **Rule, the crystals:** The crystals in the cavern seal the way to the Cave until all three unrealities are destroyed.
 
-Vecna's Grasp is a cave network of magically reinforced obsidian in **Pandesmos**, sealed by powerful magic, that stands between the battlefield and Vecna's ritual site.
+Vecna's Grasp is a sealed cave network of magically reinforced obsidian in **Pandesmos**, and it stands between the battlefield and Vecna's ritual site.
 
 **At a Glance**
 
@@ -21,19 +21,19 @@ Vecna's Grasp is a cave network of magically reinforced obsidian in **Pandesmos*
 
 ## The Entrance
 
-The way into Vecna's Grasp is a gaping mouth of crystal set into the face of a massive cliff on the battlefield. A barrier seals it, and the armies fighting around it have been locked out on both sides. The barrier recognizes **Vecna's Link**, however, and it parts for those who carry the Link, so the party passes where the armies cannot.
+The way into Vecna's Grasp is a gaping mouth of crystal set into the face of a massive cliff on the battlefield. A barrier seals it and locks out the armies fighting around it on both sides. The barrier recognizes **Vecna's Link** and parts for those who carry it, so the party passes where the armies cannot.
 
-The cave network is also warded against teleportation and planar travel, and any spell that would carry a creature into, out of or within it fails. Anyone who wants to reach the Grasp has to come through the physical entrance.
+The cave network is warded against teleportation and planar travel, and any spell that would carry a creature into, out of or within it fails. Anyone who wants to reach the Grasp has to come through the physical entrance.
 
 ## The Kaleidoscopic Cavern
 
-The entrance opens into the Kaleidoscopic Cavern, where a mass of translucent purple crystal erupts from the floor of a large obsidian chamber. Some faces of the crystal reflect distorted images of the chamber, while others flicker with scenes of Vecna visiting destruction on distant worlds. The crystal seals an enormous hole in the floor, and that hole leads down to the **Cave of Shattered Reflection**. Nothing can damage the crystal or get past it until all three unrealities are gone.
+The entrance opens into the Kaleidoscopic Cavern, where a mass of translucent purple crystal erupts from the floor of a large obsidian chamber. Some faces of the crystal reflect distorted images of the chamber, while others flicker with scenes of Vecna visiting destruction on distant worlds. The crystal seals an enormous hole in the floor that leads down to the **Cave of Shattered Reflection**. Nothing can damage the crystal or get past it until all three unrealities are destroyed.
 
 Three tunnels run off the cavern, one to each unreality, and the walls of each reflect vague scenes of what lies at its far end. Each tunnel is a transitional space between the cave network and the unreality it leads to.
 
 ## The Unrealities
 
-The three unrealities are pocket dimensions that lie outside time and space. Each is a prototype, a test run of one part of Vecna's plan to remake the multiverse, and each is dangerous to explore and, in the long run, to the multiverse itself. A manifested secret holds each one in place, an object or place that embodies the idea at its core. The party can take them in any order, and destroying all three shatters the crystals and opens the way down to the Cave.
+The three unrealities are pocket dimensions that lie outside time and space. Each is a prototype of one part of Vecna's plan to remake the multiverse, dangerous to explore and, in the long run, to the multiverse itself. A manifested secret holds each one in place, an object or place that embodies the idea at its core. The party can take them in any order, and destroying all three shatters the crystals and opens the way down to the Cave.
 
 ### A Ruined Homeland
 
@@ -49,19 +49,19 @@ The third unreality is a vision of a multiverse where Vecna has slain and consum
 
 ## The Cave of Shattered Reflection
 
-The Cave of Shattered Reflection is a mythic cavern that has existed since the earliest days of the multiverse. It can harness the life force of beings within it and reveal fundamental truths to those inside, and Vecna twists that power to fuel the Ritual of Remaking. The hole beneath the crystals leads down to it, and that opening at the inner end of the Grasp is the Cave's entrance.
+The Cave of Shattered Reflection is a mythic cavern that has existed since the earliest days of the multiverse. It can harness the life force of beings within it and reveal fundamental truths to those inside, and Vecna twists that power to fuel the Ritual of Remaking. The hole beneath the crystals, at the inner end of the Grasp, is the Cave's entrance.
 
 ## In the Hunt
 
-In **The War of Pandesmos** (Chapter 10, level 19), the party reaches Vecna's Grasp by fighting through the war that **The Ambush Force** and **Vecna's Last Guard** wage across **Pandesmos**. **Vecna's Link** is what lets the party through the entrance. **The General Hunt** covers the hunt that has brought the party this far.
+In **The War of Pandesmos** (Chapter 10, level 19), the party reaches Vecna's Grasp by fighting through the war that **The Ambush Force** and **Vecna's Last Guard** wage across **Pandesmos**. **Vecna's Link** lets the party through the entrance. **The General Hunt** covers the hunt that has brought the party this far.
 
 > [!gamemaster]**DM Notes**
 >
 > - **The gatekeeper:** Kas passed the barrier ahead of the party and stands at the Cave's entrance as the final gatekeeper. By defeating him, the party learns the final secrets needed to navigate the ritual site and face Vecna.
-> - **The first unreality:** Its title is Torment of Kas. It is Vecna's vision of Kas's homeland on Oerth as a hellscape, with Kas shackled and forever unable to use his legendary sword. The Sword of Kas is its manifested secret.
+> - **The first unreality:** Its title is Torment of Kas. It's Vecna's vision of Kas's homeland on Oerth as a hellscape, with Kas shackled and forever unable to use his legendary sword. The Sword of Kas is its manifested secret.
 > - **The second unreality:** Its title is Neverwinter's New King. Its manifested secret is the Crown of Neverwinter, which stands for rulers who are puppets enforcing Vecna's will.
 > - **The third unreality:** Its title is Dead Gods. Its manifested secret is a blue feather, which stands for Vecna being the only source of divine power.
-> - **What the unrealities show:** They are harbingers of what Vecna's ritual would make real if it succeeds.
+> - **What the unrealities show:** They're harbingers of what Vecna's ritual would make real if it succeeds.
 
 > [!readaloud]
-> You step into the crystalline maw, and the barrier parts as you reach it. The howl of the wind and the cold of the ridge fall away behind you, leaving the air inside still and dark. You stand in a large cavern of black obsidian, where a thirty-foot mass of purple crystal rises from the floor and throws back distorted pictures of the cavern. In some of its faces you catch flashes of distant worlds on fire. Three black tunnels run off from the cavern, and hazy scenes flicker along their walls.
+> You step into the crystalline maw, and the barrier parts as you reach it. The howl of the wind and the cold of the ridge fall away behind you, leaving the air inside still and dark. You stand in a large cavern of black obsidian, where a thirty-foot mass of purple crystal rises from the floor and throws back distorted pictures of the chamber. In some of its faces you catch flashes of distant worlds on fire. Three black tunnels run off the cavern, and hazy scenes flicker along their walls.
