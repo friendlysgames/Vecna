@@ -110,7 +110,7 @@ All skill files live in `.claude/skills/`. Load a skill before doing its task; n
 | `dnd-adventure-text` | Adventure prose: encounter areas, read-aloud, checks, traps, treasure. |
 | `ttrpg-sourcebook-style` | Lore, factions, locations and NPC prose. |
 | `vecna-voice`, `vecna-adventure-style`, `vecna-setting-style` | The writing voice: the plain Ember narrator plus the Vecna tone layer. `vecna-voice` has a `voicecheck.py` checker (baseline still Ember's, provisional) and the facts sheet. |
-| `character-voices` | NPC speech profiles. Framework and roster only; no voices are drafted yet. Never improvise one. |
+| `character-voices` | NPC speech profiles. Approved voices for Chapters 1 to 3 are in `voices/` (session 5); later chapters are drafted chapter by chapter with the user's approval. Never improvise one. |
 | `foundry-journal` | Foundry callout markup and the `md2html.py` and `assemble.py` conversion scripts. |
 | `boss-design` | Any named villain, general, lieutenant or multi-phase fight. Always use over `dnd-monster-designer`. |
 | `dnd-monster-designer`, `dnd-monster-converter` | Standard 2024 stat blocks. |

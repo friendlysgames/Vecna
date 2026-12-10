@@ -1,9 +1,9 @@
 # Voice profiles
 
-No voice profiles have been drafted for the Vecna campaign. The Waterdeep profiles that lived here were deleted during the conversion.
+Approved voice docs, one per chapter, named `chNN-slug.md` and written to the template in `../SKILL.md`. Each NPC section is built from the NPC's profile and fits any line the chapter drafts give them. Sample lines show a voice and are never facts. Show a new profile to the user and save it only once approved.
 
-Draft one doc per chapter, named `chNN-slug.md`, using the template in `../SKILL.md`. Show each profile to the user and save it only once approved. List the finished docs below.
-
-| Doc | Status |
-|---|---|
-| (none) | |
+| Doc | NPCs | Status |
+|---|---|---|
+| `ch01-return-from-neverdeath-graveyard.md` | Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Kendri Nex, Shanzezim, Escher Belasco, Newmy | approved (session 5) |
+| `ch02-the-wizards-three.md` | Alustriel Silverhand, Tasha, Kas (two registers), Malaina van Talstiv, Ker-arach (does not speak), Gertrude, Ylellith, Maaltok, Sril Brayspoke | approved (session 5) |
+| `ch03-the-lambent-zeniths-last-voyage.md` | Tivvum, Torvin Shadowmantle, Mirelle, Inda Malayuri, Figaro, Ilren, Kycera Duskstride, Lysan, Zastra, Daveras, Cirit, Ikasa, Redbud, the Cosmic Horror (does not speak) | approved (session 5) |
