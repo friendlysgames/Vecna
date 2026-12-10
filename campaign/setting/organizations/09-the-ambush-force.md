@@ -20,6 +20,6 @@ The Ruinous Citadel is a ruined fortress on the black-sand beach at the edge of 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Who leads it:** Kas, a vampire lord (he/him) who is also "Mordenkainen" of **The Wizards Three**, summoned the force's undead and mercenaries. He wants to dismantle Vecna's power base using the party as his weapon and to position himself to usurp the ritual at the final moment. He also wants to win at last against Vecna, his ancient rival.
-> - **The gatekeeper:** Kas is the final gatekeeper at the entrance to the Cave of Shattered Reflection. By defeating him, the party learns the final secrets needed to navigate the ritual site and face Vecna. See **Vecna's Grasp**.
-> - **The barrier:** Neither the force nor **Vecna's Last Guard** can pass the barrier into **Vecna's Grasp**. Kas has already passed it, and the party can pass it through **Vecna's Link**.
+> - **Who leads it:** Kas, a vampire lord (he/him) who is also "Mordenkainen" of **The Wizards Three**, summoned the force's undead and mercenaries. He wants to dismantle Vecna's power base, using the party as his weapon, and to position himself to usurp the ritual at the final moment. He also wants to win at last against Vecna, his ancient rival.
+> - **The gatekeeper:** Kas is the final gatekeeper at the entrance to the Cave of Shattered Reflection. By defeating him, the party learns the last secrets needed to move through the ritual site and face Vecna. See **Vecna's Grasp**.
+> - **The barrier:** Neither the force nor **Vecna's Last Guard** can cross the barrier into **Vecna's Grasp**. Kas has already passed it, and the party can pass it through **Vecna's Link**.
