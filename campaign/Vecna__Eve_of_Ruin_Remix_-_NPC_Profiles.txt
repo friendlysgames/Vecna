@@ -191,46 +191,146 @@ Sril Brayspoke
    * Morale. The moment he understands that the party are intruders, he screams for help at the top of his lungs and attacks recklessly, trying to prove his devotion through sacrifice.
    * Relationships. He accidentally insulted Ylellith and was thrown into prison. The cultists are debating whether to kill him, exile him or, most likely, feed him to Ker-arach to appease Lolth's anger. Maaltok guards his cell.
 Chapter 3: The Lambent Zenith's Last Voyage
+Tivvum
+* Roleplaying Information
+   * Resonance. The trusted expert who has been made to doubt herself. The players should meet a calm, exact and faintly amused dealer whose composure has cracked, and should like her enough to want her name cleared.
+   * Emotions. She is serene and patient when her work goes well, occasionally amused, and she shows excitement only over a truly strange object. In the crisis she feels shock, shame at being taken for a forger, and a stubborn faith in her own examination.
+   * Motivations. She wants to clear her name before her reputation is lost. She wants to preserve magical knowledge and one day compile a complete catalog of every magic item in existence.
+   * Inspirations. Garrick Ollivander (Harry Potter) for the shopkeeper who knows the history of every piece he sells. Rupert Giles (Buffy the Vampire Slayer) for the dry, exacting keeper of rare books.
+* Character Information
+   * Persona. To the world, she is the consummate professional, knowledgeable, fair and trustworthy, who treats every customer alike and asks only that her stock be handled with respect. To fellow collectors, she is a fierce competitor who will go to great lengths to win a truly unique piece. To those she trusts, she is dry, funny and generous with what she knows. Deep down, she is haunted by a ring she failed to acquire years ago, said to hold a fragment of Limbo itself, and by the fear that one mistake could undo a century of trust.
+   * Morale. She avoids violence and relies on the illusions, alarm spells and hidden alarm to the Harmonium built into her shop. If cornered she can defend herself with impressive magic, but she would rather negotiate or flee. In the crisis she freezes before she fights, one hand pressed to the counter.
+   * Relationships. She deeply respects Alustriel Silverhand, to whom she has sold rare components for years, and she keeps professional ties with faction leaders and planar travelers and a friendly rivalry with other dealers. Merrith Shadowblade, a drow procurer, has supplied her honestly for more than twenty years. Torvin Shadowmantle publicly accuses her, Mirelle's swap caused it, and the party can clear her.
+Torvin Shadowmantle
+* Roleplaying Information
+   * Resonance. The righteous accuser who is half enjoying himself. The players should meet a rich, confident collector who is partly right, partly performing, and wrong about the one thing he is certain of.
+   * Emotions. He feels real anger at being cheated and a vain satisfaction at having an audience. When he is proven wrong his embarrassment is just as real.
+   * Motivations. He wants his fifteen thousand gold pieces back and a public acknowledgment of the fraud. He wants the crowd to see how discerning and how wealthy he is.
+   * Inspirations. Squire Trelawney (Treasure Island) for the wealthy gentleman who announces his business to everyone and means well.
+* Character Information
+   * Persona. To the world, he is a confident noble of the Lady's Ward in purple and silver, who carries himself like a man used to being heard and believed. To those he trusts, he is a diligent collector who shares his finds with colleagues such as Kelara Moonwhisper and takes their opinions seriously. Deep down, he is vain about his judgment, and being fooled stings his pride more than losing the gold.
+   * Morale. He does not fight. He argues, appeals to the crowd and threatens a formal complaint to the Mercykillers. If the evidence turns against him he deflates at once and apologizes in full.
+   * Relationships. Tivvum sold him the wand and is now the target of his accusation. Kelara Moonwhisper, a wizard colleague, found the illusion. Mirelle, whom he has never met, swapped the wand inside his warded house. The Mercykillers are his intended forum and the Lady's Ward is his audience.
+Mirelle
+* Roleplaying Information
+   * Resonance. The cool craftswoman in the cold forge. The players should meet a professional who sells what people want to believe, is not afraid of them, and is afraid of exactly one thing, the patron she never saw.
+   * Emotions. She is calm, unhurried and faintly amused by clients and intruders alike. Under it is an unease she will not name, because she has felt watched since the commission.
+   * Motivations. She wants her business to run without trouble and the genuine wand to sell. She wants to live, and she will trade what she knows to do it.
+   * Inspirations. Frank Abagnale (Catch Me If You Can) for the forger who sells people what they want to believe. Fagin (Oliver Twist) for the workshop master who runs a crew of apprentices from a hidden room.
+* Character Information
+   * Persona. To the world, she is an anonymous craftswoman behind a boarded-up smithy who sells replicas of dangerous artifacts to criminals and collectors who want the look without the risk. To her clients, she is courteous, exact about prices and discreet. Deep down, she is a trained assassin who still thinks like one, who took the largest commission of her career without asking a question and now suspects it was a mistake.
+   * Morale. She would rather hide, retreat and escape through the hidden passage in her back wall than fight to the death, and she does not stand by her enforcer or her apprentices. If she is caught alive she bargains with what she knows.
+   * Relationships. Grak the Burned, her half-orc enforcer, and three apprentice forgers work under her. The patron who hired her is unknown to her. Tivvum and Torvin Shadowmantle are strangers to her, the target and the victim of a job.
 Inda Malayuri
 * Roleplaying Information
-   * Resonance. The noble, tragic captain. Players should see her as a beacon of competence and goodness amidst the chaos, a leader trying to hold everything together despite catastrophic failure.
-   * Emotions. Determination, responsibility, grief (for her lost crew), weariness.
-   * Motivations. To repair her wing and escape the wreckage. To find and save any surviving members of her crew. To protect the powerful artifact that was in her care.
+   * Resonance. The noble, tragic captain. Players should see a beacon of competence and goodness amid the wreckage, a leader who is holding together what is left of her ship and watching every stranger for signs of a raider.
+   * Emotions. Determination and responsibility, with grief for her lost crew and a weariness she keeps out of sight. Wariness gives way to plain gratitude when someone helps her.
+   * Motivations. To repair her wing, escape the wreck and find whatever crew survived. To keep the artifact in her care out of the hands of raiders.
    * Inspirations. Captain Jean-Luc Picard (Star Trek: The Next Generation), a principled and inspiring leader facing an impossible situation.
 * Character Information
-   * Persona. She appears as a calm, authoritative, and wary captain. To those who earn her trust, she is a compassionate leader burdened by loss. Deep down, she feels the immense weight of her failure to protect her ship and crew.
-   * Morale. She is a deva and a seasoned warrior, unafraid of personal danger. Her focus is on problem-solving and protecting others. She will fight fiercely to defend herself or what's left of her crew.
-   * Relationships. Captain of the Lambent Zenith crew, including Figaro. She feels a deep sense of responsibility for all of them.
+   * Persona. To the world, she is a calm, authoritative and wary captain who asks pointed questions about motive before she shares anything. To those who earn her trust, she is a compassionate leader burdened by loss. Deep down, she holds herself answerable for the crash and for every member of her crew who died in it.
+   * Morale. She is a deva and a seasoned warrior, unafraid of personal danger, and she fights fiercely to defend herself or what is left of her crew. She will not enter a deadly fight until her wing lets her maneuver, and no bribe or threat moves her.
+   * Relationships. Captain of the Lambent Zenith and commander of Figaro, Kycera Duskstride, Lysan, Zastra and Cirit, whom she believes dead or scattered. She designed the safe room's security with Kycera, and she has never been told that Figaro hid the dangers of the route from her.
 Figaro
 * Roleplaying Information
-   * Resonance. The victim of gaslighting. The players should feel a sense of unease and wrongness around him. He is an obstacle born of magical manipulation, and helping him is key to progressing.
-   * Emotions. Paranoia, fear, confusion, agitation, underlying guilt.
-   * Motivations. To protect himself from the imagined threats all around him. To keep everyone out of his room. To understand why his memories feel wrong.
+   * Resonance. The victim of gaslighting. Players should feel unease at a door they cannot open and pity for the good officer behind it, whose mind has been turned into an obstacle.
+   * Emotions. Paranoia, fear and exhaustion, with confusion about what is real. Beneath them lies a guilt that was there before the slaad arrived.
+   * Motivations. To keep everyone out of his room and safe from the threats he imagines. To understand why his memories feel wrong, and once they are mended, to expose Ilren and answer for the route.
    * Inspirations. Renfield (Dracula), a character whose mind has been broken by a powerful, manipulative evil.
 * Character Information
-   * Persona. He appears as a paranoid, hostile recluse. To those who break through his paranoia, he is a confused and frightened man. Deep down, he is struggling against the false memories implanted by Ilren, with his true, loyal self buried underneath.
-   * Morale. He uses his Cube of Force to avoid all conflict. If forced into a fight, he is erratic and defensive, surrendering if overwhelmed.
-   * Relationships. First mate to Captain Inda. He is being magically manipulated by Ilren, the disguised death slaad.
+   * Persona. To the world, he is a paranoid, hostile recluse behind a barrier of force. To those who break through his paranoia, he is a confused and frightened man, and once his memories are mended he is again the stern, fair first mate his crew remembers. Deep down, he is struggling against the false memories Ilren implanted, with his loyal self buried beneath them and a guilt about the route that he has never confessed.
+   * Morale. He uses his Cube of Force to avoid every conflict. If he is forced into a fight, he is erratic and defensive, and he surrenders when he is reduced to half his hit points, though he still will not trust the party.
+   * Relationships. First mate to Captain Inda, whom he never showed the warnings in the navigation charts. Ilren is manipulating him, Kycera Duskstride worries for him like a parent, and Cirit and Daveras both tried to reach him and failed.
 Ilren
 * Roleplaying Information
-   * Resonance. The monster in plain sight. Players should be put off by his overly boisterous and friendly demeanor, feeling that it doesn't fit the grim situation. He is the source of the camp's decay.
-   * Emotions. Feigned jolliness, hidden cruelty, sadistic amusement.
-   * Motivations. To sow chaos and suffering for its own sake. To torment and feed on the despair of the survivors. To maintain its disguise and position of power in the camp.
+   * Resonance. The monster in plain sight. Players should be put off by a boisterous manner that does not fit the grim wreck, and feel it before they can say why. It is the source of the camp's decay.
+   * Emotions. Feigned jollity, hidden cruelty and sadistic amusement. Under the cheer it is cold and suspicious.
+   * Motivations. To cause suffering for its own sake and feed on the survivors' despair. To keep its disguise and its place as the camp's leader for as long as the game lasts.
    * Inspirations. Pennywise the Clown (IT), a monster that puts on a friendly face to lure in its victims.
 * Character Information
-   * Persona. He appears as a jolly, helpful giff adventurer. This is a complete fabrication. Deep down, it is a death slaad, a being of pure chaos and malice.
-   * Morale. It avoids revealing its true nature, preferring to operate through manipulation. If exposed, it will fight with savage, chaotic glee, seeing the battle as the ultimate form of suffering to inflict.
-   * Relationships. It is actively manipulating Figaro. It views all other survivors as toys to be broken.
+   * Persona. To the camp, it is a jolly, helpful giff adventurer with heroic dreams, always ready with a hand of cards. To anyone who looks closely, the cheer covers a cold and suspicious mind. Deep down, it is a death slaad, a being of chaos and malice that relishes suffering.
+   * Morale. It does not reveal its true form unless it is attacked, and until then it prefers to work through lies and other people's mouths. Once exposed, it fights with savage, chaotic glee, does not flee or surrender, and treats the battle as one more way to cause suffering.
+   * Relationships. It is manipulating Figaro with repeated Modify Memory, it has jailed Cirit rather than kill her, and it sits at cards with Daveras. It pushes the camp's suspicion toward Kycera Duskstride and Daveras, and it views every survivor as a toy to be broken.
+Kycera Duskstride
+* Roleplaying Information
+   * Resonance. The cook who holds the camp together. The players meet a gruff, scarred second mate who feeds them before she questions them, and they should come to see her as the most dependable person on the wreck.
+   * Emotions. Protectiveness and exasperation drive her, and she hides worry for the crew behind brisk practicality. Beneath both lies a steady guilt about her pirate years that she answers with work.
+   * Motivations. To keep the survivors fed, calm and alive until someone gets them home. To keep the safe room and its wards out of untrustworthy hands, a trust she owes the captain and the redemption she found aboard.
+   * Inspirations. Uncle Iroh (Avatar: The Last Airbender) for a hard past softened into care that is shown through food, and Mrs. Patmore (Downton Abbey) for a cook who runs her kitchen and everyone in it with brusque authority.
+* Character Information
+   * Persona. To the world, she is a tall, scarred, plain-spoken orc cook who offers stew, the door or a stool and does not mind which you take. To those she trusts, she is a fiercely protective second mate who mends clothes, gives advice and fusses over the crew. Deep down, she is a reformed assassin who measures every day against what she once did, and who fears that the camp will fail the way her old victims were failed.
+   * Morale. She is a trained killer who would rather not be one. She tells a hostile party once to leave and does not call for help, and if they stay she fights quickly and in silence. Given a reason she will face the heart of Havock, though she calls it a terrible idea.
+   * Relationships. Second mate to Captain Inda, with whom she designed the safe room's wards. She is annoyed at Figaro's seclusion with the exasperation of a parent, wrongly suspects her friend Cirit, is watched by Lysan, was mistaken by Daveras for someone else, and has marked the timing of Ilren's arrival without proof.
+Lysan
+* Roleplaying Information
+   * Resonance. The sentry with a ledger for a mind. The players meet a dry, formal officer who counts them before she welcomes them, and she becomes the first member of the crew to admit that the camp feels wrong.
+   * Emotions. Wariness and unease drive her, and she covers them with deadpan understatement. Underneath lies the irritation of a person whose numbers have stopped adding up, and a guilt she has not named about whom she let take command.
+   * Motivations. To keep the camp orderly and its stores accounted for until rescue comes. To learn who is taking the missing goods and why the first mate changed, and to reach the answer by evidence and not rumor.
+   * Inspirations. Jeeves (the P.G. Wodehouse stories) for deadpan understatement and meticulous service, and Spock (Star Trek) for a loyalty to order that trusts a count before a feeling.
+* Character Information
+   * Persona. To the world, she is a stern githyanki sentry in silver armor who asks whether you are friend or foe and counts the answer. To those she trusts, she is a dry, careful bosun who confides in a low voice and sends a stranger to a friend of the ship. Deep down, she believes in order and fears that she handed the camp to the wrong leader because the chain of command asked her to.
+   * Morale. She is a disciplined knight who shouts for help the moment a stranger shows hostility and fights beside Zastra without leaving her post. She will not enter the heart of Havock, but she guards the way to it for anyone the crew has come to trust.
+   * Relationships. A bosun of the Lambent Zenith, posted aboard by the lich-queen Vlaakith in exchange for the ship's passage through githyanki waters, and Zastra's partner on the sterncastle watch. They share a sardonic humor and disagree about who is behind the trouble. She suspects Kycera, accepted Ilren as interim leader and now doubts him, thinks well of Figaro, and has assumed Captain Inda dead.
+Zastra
+* Roleplaying Information
+   * Resonance. The sardonic watchwoman who sees who walks where. The players meet a quick, teasing officer who makes light of the wreck while her eyes stay on the companionway, and they learn she is serious about being careful.
+   * Emotions. Dry amusement is her armor, and it covers wariness, impatience with what she cannot prove and a soldier's weariness. Beneath them lies unease that the crew has begun to watch one another.
+   * Motivations. To protect the camp and keep it ready for the next attack. To find the cause of the trouble by watching the people who move at night, and to see the crew through without needless sacrifice.
+   * Inspirations. Zoe Washburne (Firefly) for a veteran soldier who watches the room, trades dry barbs with her crewmates and refuses to die for nothing.
+* Character Information
+   * Persona. To the world, she is a lively githyanki sentry in silver armor who welcomes visitors to this lovely vacation spot with a joke and a hard look. To those she trusts, she is a loyal bosun who warns them plainly and does not exaggerate what she knows. Deep down, she is a soldier who fears that the stranded crew will turn on one another before anything outside can finish them.
+   * Morale. She is a disciplined knight who shouts for help the moment a stranger shows hostility and fights beside Lysan. She will not enter the heart of Havock under any circumstances, because she is a soldier and not a martyr, but she guards its entrance for those the crew trusts.
+   * Relationships. A bosun of the Lambent Zenith, posted aboard by the lich-queen Vlaakith in exchange for the ship's passage through githyanki waters, and Lysan's partner on the sterncastle watch. They share a sardonic humor and disagree about who is behind the trouble. She keeps an eye on Kycera, suspects Daveras, welcomed Ilren and finds his cheer tiring, and respects Figaro as a stern but fair first mate.
+Daveras
+* Roleplaying Information
+   * Resonance. The grieving friend behind a gruff front. The players should see a decent man who has sat alone with a loss for weeks, and who opens at the first real kindness.
+   * Emotions. Grief and guilt over the friends he believes he left to die, worn as tiredness. Under them are a dry warmth and a steady distrust of Ilren.
+   * Motivations. To find out what has changed in the camp and who is behind it. To be rid of the certainty that he abandoned Ikasa and Redbud.
+   * Inspirations. Jim Hopper (Stranger Things), a gruff man who hides his care for other people behind short answers.
+* Character Information
+   * Persona. To the camp, he is a gruff loner who plays cards and keeps to himself. To those who are kind to him, he is a plainspoken, generous ally who shares what he has noticed. Deep down, he is certain that he abandoned his best friend, and he has not forgiven himself.
+   * Morale. He avoids a fight he cannot win and does not flee one that finds him. He is steadier than he looks, and he puts himself between the camp's people and danger without being asked.
+   * Relationships. He believes Ikasa, Redbud and Palenna Tindertoe are dead. He misses Cirit at cards, suspects Ilren, worries for Figaro and has misread Kycera. Zastra and a sailor in the crew quarters suspect him in turn.
+Cirit
+* Roleplaying Information
+   * Resonance. The honest witness no one would hear. The players should find a prisoner who is plainly right, plainly furious at being locked away, and quick to name the people who can confirm each thing she says.
+   * Emotions. Urgency and a steady anger at Ilren, with frustration at having been shut up when she could have been acting. Under both is a priest's care for the shipmates who are still alive.
+   * Motivations. To expose Ilren before it kills a shipmate or turns one into another slaad, and to see Figaro restored. To keep her true form hidden until showing it can protect someone.
+   * Inspirations. Ellen Ripley (Alien) for the crew member who saw the monster aboard and was not believed. Aziraphale (Good Omens) for a celestial who has made a comfortable life among mortals in a smaller shape.
+* Character Information
+   * Persona. To the crew of the Lambent Zenith, she is the ship's priest, a small and brisk halfling who tends the shrines, sits with the sick and plays cards with Daveras. To those she trusts, she is a practical, plain-spoken shipmate who gives facts and expects the same back. Deep down, she is a couatl, a celestial messenger with more power than she has shown anyone aboard, and she is far more afraid for the survivors than for herself.
+   * Morale. She is steady and does not panic, even locked in a cell with the slaad somewhere above her. She holds her halfling shape because Ilren thinks her an ordinary spellcaster and leaves her alone for it, and she takes her true form only when doing so protects someone, which is at the entrance to the heart of Havock. She guards the entrance and keeps protective magic up for the party, and she does not enter the heart.
+   * Relationships. She is the ship's priest and Daveras's card partner, and she is on friendly terms with Kycera, who trusts her with small confessions and yet has told others to watch her. She warned Figaro about Ilren, and he did nothing. Ilren overpowered her and jailed her, and the camp has been told she went scouting.
+Ikasa
+* Roleplaying Information
+   * Resonance. The loyal companion with a heavy secret. The players should first feel his relief at being found, and then understand what he has kept from his best friend.
+   * Emotions. Eager joy and loneliness, with fear of the wreck's warped magic underneath. Guilt over Palenna turns him somber the moment she is mentioned.
+   * Motivations. To be reunited with Daveras. To find Palenna, and to tell Daveras the truth in a way that does not break him.
+   * Inspirations. Dug (Up), a talking dog whose collar gives him speech and whose whole heart is aimed at the people he loves.
+* Character Information
+   * Persona. To the world, he is an excitable, friendly blink dog who greets every stranger as a friend. To those he trusts, he is a loyal and thoughtful companion who admits what frightens him. Deep down, he fears that his silence about Palenna was a betrayal of Daveras, and he cannot tell whether it was also a kindness.
+   * Morale. He runs from danger without shame and will not blink while the wreck's magic is broken. He grows brave when he is protecting someone else.
+   * Relationships. Daveras is his best friend. Redbud, whom he calls the tree-friend, is his guardian. He is the only one who knows that Palenna Tindertoe escaped the pirates alive.
+Redbud
+* Roleplaying Information
+   * Resonance. The gentle gatekeeper. The players should meet a calm, kindly presence that blocks the way, and then learn that it is afraid for a friend.
+   * Emotions. Patient, unhurried affection, with worry for Ikasa underneath it. Mild and brief shame when its half-truth is found out.
+   * Motivations. To keep Ikasa alive until the grells are gone. To get strangers to clear the nest without telling them more than it must.
+   * Inspirations. Treebeard (The Lord of the Rings), a slow, courteous tree who is fiercely protective of the people he has taken in.
+* Character Information
+   * Persona. To strangers, it is a pleasant, immovable tree that advises them not to go below. To those who press it, it is an honest guardian that admits what it hid and asks for help. Deep down, it fears that it cannot keep Ikasa safe for much longer, and it does not dare to hope that Daveras lives.
+   * Morale. It does not fight to win. It holds its roots shut, defends itself only when struck, and never pursues anyone, since it cannot move.
+   * Relationships. It is Ikasa's guardian and Daveras's former crewmate. It does not know whether Daveras lives, and it does not know about Palenna. The grells below are its enemy, and the raiders who work the wreck are the only visitors it has had.
 Cosmic Horror (General)
 * Roleplaying Information
-   * Resonance. Body horror and cosmic dread. This isn't a villain to be reasoned with; it's a parasitic cancer on the corpse of a god. The fight should feel unnatural and deeply unsettling.
-   * Emotions. Inscrutable, alien hunger.
-   * Motivations. To consume and corrupt the latent divine energy of the dead god, Havock. To serve its function as Vecna's "Divine Corruptor."
+   * Resonance. Body horror and cosmic dread. The players should meet a parasitic cancer on the corpse of a god, not a villain to be reasoned with, and the fight should feel unnatural and deeply unsettling.
+   * Emotions. Inscrutable, alien hunger. It feels no fear, malice or triumph, only an appetite that does not end while any divine power remains.
+   * Motivations. To consume and corrupt the latent divine energy of the dead god Havock. To serve its function as Vecna's Divine Corruptor, turning that energy into necrotic power for the Ritual of Remaking.
    * Inspirations. The Thing (from John Carpenter's The Thing), The Color Out of Space (H.P. Lovecraft). An entity whose very existence is a violation of natural law.
 * Character Information
-   * Persona. It has no persona. It is a monstrous, parasitic entity.
-   * Morale. It will fight with alien tenacity to defend its host and its purpose. It knows no fear, only a drive to consume and corrupt.
-   * Relationships. It is a general of Vecna. It has a parasitic relationship with the dead god, Havock.
+   * Persona. It has no persona. To the world, it is a monstrous, skinless serpent that sleeps in the god's heart and neither speaks nor bargains. To Vecna, it is an instrument he uses and would discard at will, and it neither trusts nor is trusted. Deep down there is no hidden self, only hunger.
+   * Morale. It fights with alien tenacity to defend its host and its purpose, and it knows no fear, only the drive to consume and corrupt. Badly wounded, it grows reckless and tries to take as many enemies with it as it can.
+   * Relationships. It is a general of Vecna, who regards his generals as instruments. It lives as a parasite in the heart of the dead god Havock, and it tore into the Lambent Zenith's sealed vault and swallowed the contents. The survivors of the wreck fear it, and Captain Inda Malayuri has seen it emerge from the heart.
 Chapter 4: The Ruined Colossus (Remixed to Exandria)
 The Curator of Whispers (General)
 * Roleplaying Information

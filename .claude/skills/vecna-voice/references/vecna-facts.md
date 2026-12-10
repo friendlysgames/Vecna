@@ -211,7 +211,7 @@ Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is 
 |---|---|
 | 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Shanzezim, Escher Belasco, Newmy |
 | 2 | Alustriel, Tasha, Kas (as "Mordenkainen"), Malaina van Talstiv, Ker-arach, Gertrude, Ylellith, Maaltok, Sril Brayspoke |
-| 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror, Kycera Duskstride, Tivvum |
+| 3 | Tivvum, Torvin Shadowmantle, Mirelle, Inda Malayuri, Figaro, Ilren, Kycera Duskstride, Lysan, Zastra, Daveras, Cirit, Ikasa, Redbud, Cosmic Horror (user rulings, session 5: Lysan and Zastra, Daveras, Ikasa and Redbud, Torvin and Mirelle added; Cirit added for her brig scene) |
 | 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Jamil A'alithiya, Ayira Maydak (all fresh) |
 | 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Creature Strahd, Alchemist Strahd (Vasili von Holtz), Sofya Kovachi (all fresh) |
 | 6 | Lord Soth, Caradoc, Leedara (all fresh) |
