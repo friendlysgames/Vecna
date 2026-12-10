@@ -13,6 +13,8 @@ Each character gains the Link as a *blessing*, as the *Dungeon Master's Guide* d
 
 The Link is permanent unless powerful magic such as *Wish* removes it.
 
+Vecna stays unaware of the Link until his defeat and return at the end of Chapter 10. After that he uses it to reach Sigil.
+
 ## The Link and Secrets
 
 The Link is also the mechanical side of the campaign. The characters are connected to Vecna, and that connection lets them feel the weight of the powerful secrets they learn and choose whether to spend or keep them. The rules are on the Power of Secrets page.

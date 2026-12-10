@@ -61,6 +61,7 @@ In **The War of Pandesmos** (Chapter 10, level 19), the party reaches Vecna's Gr
 > - **The first unreality:** Its title is Torment of Kas. It's Vecna's vision of Kas's homeland on Oerth as a hellscape, with Kas shackled and forever unable to use his legendary sword. The Sword of Kas is its manifested secret.
 > - **The second unreality:** Its title is Neverwinter's New King. Its manifested secret is the Crown of Neverwinter, which stands for rulers who are puppets enforcing Vecna's will.
 > - **The third unreality:** Its title is Dead Gods. Its manifested secret is a blue feather, which stands for Vecna being the only source of divine power.
+> - **Vecna's plan:** Vecna meant to perform the Ritual of Remaking here, with what his generals supplied, and the three unrealities are his experiments for it. Kas struck at him ahead of the party and defeated him. After his defeat and return, Vecna improvises: he uses **Vecna's Link** to reach Sigil and retries his earlier attempt to become a god there, through the Spire.
 > - **What the unrealities show:** They're harbingers of what Vecna's ritual would make real if it succeeds.
 
 > [!readaloud]
