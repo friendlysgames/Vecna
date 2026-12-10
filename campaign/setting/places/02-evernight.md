@@ -49,7 +49,7 @@ The party reaches Evernight by accident in **Return from Neverdeath Graveyard**,
 > [!gamemaster]**DM Notes**
 >
 > - **The Link:** The party gains **Vecna's Link** partway through Chapter 1, before they reach Evernight. **Vecna's Link** covers what it does.
-> - **Escher:** He is the father of Morana Belasco, one of the party. She grew up in the Shadowfell under his authority, and he treated her more as a possession than as a daughter. She left and doesn't intend to go back. The party meets him during their visit in Chapter 1. **The Party** covers her history.
+> - **Escher:** He is the father of Morana Belasco, one of the party. She grew up in the Shadowfell under his authority, and he treated her more as a possession than as a daughter. She is still with him in Evernight when the party arrives in Chapter 1, and the party meets her there. Leaving him is where her adventure begins, and she doesn't intend to go back. **The Party** covers her history.
 
 > [!readaloud]
 > You lie on your back in an open coffin at the bottom of a grave pit, and the damp earth around you is bitterly cold. As flakes of ash drift down through the gray fog overhead and settle on your face, the air tastes of smoke and sulfur. Somewhere out of sight beyond the pit, a dull red glow flickers against the fog, and no sun shows anywhere above you. Loose soil trickles down the wall, ticking against the wood of the coffin.

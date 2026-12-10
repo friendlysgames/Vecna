@@ -43,12 +43,12 @@ We recommend you give Rudolph real chances to plan and lead in the early chapter
 
 ## Morana Belasco
 
-**Dhampir Bard (College of Spirits).** Morana is the daughter of Escher Belasco, one of Strahd's consorts, whom the party meets in Chapter 1 during their time in Evernight. She grew up in the Shadowfell under Escher's authority and was treated as a possession more than a daughter. She left, and she does not intend to go back.
+**Dhampir Bard (College of Spirits).** Morana is the daughter of Escher Belasco, one of Strahd's consorts, whom the party meets in Chapter 1 during their time in Evernight. She grew up in the Shadowfell under Escher's authority and was treated as a possession more than a daughter. She is still with him in Evernight when the party arrives, and she meets the party there. Leaving him is where her adventure begins, and she does not intend to go back.
 
 - **Personality:** Morana is theatrical without being loud. Her humor is dry and precise, and she delivers it with a straight face. She keeps a cool remove that reads as poise until you notice it never drops. She is not unfriendly, and the people she trusts find her fiercely warm. She chooses the distance on purpose.
 - **Relationships:** She is a companion to the whole party, and to Rudolph in particular. She joins under a thin cloud of suspicion, because her dhampir nature and Shadowfell origins give some of the others more pause than the rest, but she integrates quickly. Her tie to Escher gives every party member a thread, however thin, back toward Strahd's orbit.
 - **Secret:** Morana has none. Her pain is not buried, it is simply hers. She holds the Link with the others and feels its pull as keenly as they do, but she has nothing to spend and nothing to hide.
-- **Campaign arc:** Escher's presence in Chapter 1 is the party's first look at her history. We recommend you give her room to decide how she handles that reunion, because her history with Escher is hers to define. In Chapter 5 her connection is real but secondary to Daelilah's. The chapter is not her climax. It reminds her what she escaped and tests whether she has escaped it.
+- **Campaign arc:** Escher's presence in Chapter 1 is the party's first look at her history. We recommend you give her room to decide how she leaves him, because her history with Escher is hers to define. In Chapter 5 her connection is real but secondary to Daelilah's. The chapter is not her climax. It reminds her what she escaped and tests whether she has escaped it.
 
 The campaign files give Kas no hold on Morana and do not say how the two relate, so we have written nothing for it.
 
