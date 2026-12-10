@@ -383,6 +383,10 @@ One file per NPC with a speaking role, numbered in chapter order. Source of trut
 
 [One paragraph: who they are, what they want in this campaign, and the truth about them stated plainly.]
 
+## Background
+
+[Their history before and up to the campaign, in time order: where they came from, what shaped them, how they came to be here. Only what the files, the facts sheet or a user ruling give; the intro does not repeat it. A minor NPC with no recorded history gets one or two sentences, or the section is left out.]
+
 ## Personality
 
 [Full sentences, never keyword strings. Draws on Persona and Morale. Dry humour is allowed for minor NPCs; serious NPCs close on their want or their secret tension.]
