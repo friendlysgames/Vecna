@@ -8,13 +8,15 @@
 > - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1), **Evernight**, **The Party**.
 > - **Stat block:** **Vampire Spawn**. The chapter that uses him owns the statistics.
 
-Escher Belasco is a human vampire spawn, centuries old, who brokers information in the Corpse Market of **Evernight** and delivers every sentence as though the nearest balcony were waiting for it. He was once one of Strahd von Zarovich's consorts, and he is the father of Morana Belasco, the dhampir bard among the party. He sells what he knows to anyone who can meet his price, and he is known to prefer secrets to gold. Beneath the flourish he is a bitter and lonely man who wants to profit from his knowledge and to learn what became of the Wild Cards.
+Escher Belasco is a human vampire spawn, once a village bard of Barovia, who brokers information in the Corpse Market of **Evernight** and delivers every sentence as though the nearest balcony were waiting for it. He was once one of Strahd von Zarovich's consorts, and he is the father of Morana Belasco, the dhampir bard among the party. He sells what he knows to anyone who can meet his price, and he is known to prefer secrets to gold. Beneath the flourish he is a bitter and lonely man who wants to profit from his knowledge and to learn what became of the Wild Cards.
 
 ## Background
 
-Escher was born human, centuries ago, to a minor noble house, and he was trained as a bard in the manner of such houses, with a good voice, a quick memory and a talent for verse that was admired more than it was paid for. Strahd von Zarovich took him as a consort and made him a vampire spawn, and he was held in Castle Ravenloft for decades, a performer in a court that he could not leave. A bard at such a court hears more than anyone suspects, and Escher carried out of the castle a great many things that people had said in front of him and had forgotten.
+Escher was a young man of the village of Barovia, a bard with a good voice, a quick memory and a talent for verse, and he was the oldest friend of Doru, the priest's son, on whom he nursed a crush that he never confessed. When Doru raised a mob of two dozen hopeful young Barovians to march on Castle Ravenloft, Escher helped him gather it. At the crypt Escher was nowhere to be found, and Strahd's coffin was empty. It was Escher who had slipped away and woken Strahd, drawn by a fascination with the dark power of immortality, and the guilt for what followed has never left him.
 
-The Wild Cards freed him when they ended Strahd's rule, though they left him a vampire spawn rather than curing him. He made his way into the Shadowfell and settled in Evernight, where an undead stranger draws no comment, and he found that the Corpse Market had a place for a man who traded in what others had said. He became its information broker, and he has kept the post since, protected by the market's pacts and dressed in a silk cravat that has seen better days.
+Strahd massacred the mob and spared only two of its members. One was Doru, whom he turned into a vampire spawn and sent back to terrorize Barovia. The other was Escher, who confessed his fascination, and whom Strahd also turned and kept in the castle as a consort and cupbearer. He was the newest and least regarded of the court, a dashing figure in worn and faded finery who passed his days on a couch in the lounge, and he lived in dread that Strahd would grow bored of him and lock him in the catacombs with the other castoff consorts. Behind the wit there was a good deal of melancholy, and he tried constantly to please a master who rarely noticed him.
+
+Only months after he was turned, the Wild Cards ended Strahd's rule and freed him from it, though they left him a vampire spawn rather than curing him. With Strahd dead, Escher left Barovia in search of a way to become a vampire lord himself. He made his way into the Shadowfell and settled in Evernight, where an undead stranger draws no comment, and he found that the Corpse Market had a place for a man who traded in what others had said. He became its information broker and has kept the post since, protected by the market's pacts and dressed in a silk cravat that has seen better days. His daughter Morana, who is now in her early twenties, was born in the Shadowfell in the years that followed.
 
 ## Personality
 
@@ -39,7 +41,7 @@ The Wild Cards, whom **Van Richten's Academy** describes, hold the strongest cla
 
 - **Resonance.** The theatrical, bitter broker of the Corpse Market. The players should enjoy his flourish and distrust his motives, and Morana's player should feel he is no mere stranger.
 - **Emotions.** Publicly: Amused, sarcastic, theatrical. Privately: Bitter, self-pitying, melancholy, starved for interesting company.
-- **Motivations.** To profit from what he knows, selling it to anyone who can meet his price. To learn what became of the Wild Cards, and to both help and spite their legacy.
+- **Motivations.** To profit from what he knows, selling it to anyone who can meet his price. To learn what became of the Wild Cards, and to both help and spite their legacy. In secret, to find a way to become a vampire lord himself.
 - **Inspirations.** Lestat de Lioncourt (Interview with the Vampire) for the vampire who performs his grievances, crossed with Varys (Game of Thrones) for the courteous broker who always names a price.
 
 ## Voice
