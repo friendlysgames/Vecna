@@ -47,8 +47,8 @@ In **The House on Gryphon Hill**, the party enters Mordent through the Mists bec
 
 > [!gamemaster]**DM Notes**
 >
-> - **Tovag:** The Domain of Dread of Kas the Betrayer, a wasteland the Mists claimed him into after Vecna defeated him. He is both its ruler and its prisoner.
-> - **Kas and the Dark Powers:** Kas worked out a bargain with the Dark Powers. They whispered of Vecna's plan to him and released him from Tovag. His first act was to acquire the *Crown of Lies*. **History of the Multiverse** tells the full story.
+> - **Tovag:** The Domain of Dread of Kas the Betrayer, a wasteland the Mists claimed him into after he and Vecna destroyed each other in battle. Vecna, a lich on his path to godhood, returned, and Kas did not. He is both its ruler and its prisoner.
+> - **Kas and the Dark Powers:** Kas worked out a bargain with the Dark Powers. They whispered of Vecna's plan to him, gave him the *Crown of Lies* and released him from Tovag. **History of the Multiverse** tells the full story.
 
 > [!readaloud]
 > The road you've followed runs straight into a wall of white fog, and you walk into it. The cold reaches your face first, and then the fog closes around you, beading on your cloaks and in your hair. Your footsteps grow softer with every pace. The sounds behind you fade until you hear only your own breathing. When you look back, the road is gone and a white wall stands where it ran. Ahead the fog is a little thinner, and the ground underfoot is firm and damp, so you keep walking.
