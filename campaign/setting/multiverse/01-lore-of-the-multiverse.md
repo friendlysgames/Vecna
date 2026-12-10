@@ -26,7 +26,7 @@ The seventeen Outer Planes are the realms of belief and ideology, where the dead
 | 7 | 16 | Tomb of Wayward Souls | Oerth | **Oerth**, **The Isle of Serpents** |
 | 8 | 17 | The Dragon Queen's Pride | Avernus, the first layer of the Nine Hells | **Avernus**, **The Red Belvedere**, **Forces of Tiamat** |
 | 9 | 18 | See **Adventure Summary** | Sigil, then Pandemonium | **Sigil, the City of Doors**, **The Wizards Three**, **Pandemonium** |
-| 10 | 19 | The War of Pandesmos | Pandemonium | **Pandemonium** |
+| 10 | 19 | The War of Pandesmos | Pandemonium, on its first layer | **Pandemonium**, **Pandesmos**, **Vecna's Grasp**, **The Ambush Force**, **Vecna's Last Guard** |
 | 11 | 20 | The Spire of Secrets | Sigil | **Sigil, the City of Doors** |
 
 ## Travel

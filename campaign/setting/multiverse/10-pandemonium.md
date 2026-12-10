@@ -33,7 +33,7 @@ The winds fill every tunnel and cavern, and their howl never lets up. They quick
 
 Pandemonium has four layers, and Pandesmos is the first.
 
-- **Pandesmos:** Howling winds and blowing snow sweep its vast caverns. Dark streams run through them toward the River Styx.
+- **Pandesmos:** Howling winds and blowing snow sweep its vast caverns. Dark streams run through them toward the River Styx. **Pandesmos** describes the layer.
 - **Cocytus:** The Layer of Lamentation has narrower tunnels and louder wails.
 - **Phlegethon:** The tunnel walls of this layer absorb light, and its water shapes the rock.
 - **Agathion:** The tunnels of this layer are sealed off and largely inaccessible. They serve as vaults for ancient secrets.
@@ -45,7 +45,7 @@ The party comes to Pandemonium late in the hunt, once the generals have fallen. 
 > [!gamemaster]**DM Notes**
 >
 > - **The pursuit:** Chapter 9 ends with the party following "Mordenkainen", revealed as Kas, through a portal from the sanctum in Sigil to Pandemonium.
-> - **The ritual site:** Vecna weaves the Ritual of Remaking somewhere beneath Pandemonium. **The War of Pandesmos** names the places the party reaches there.
+> - **The ritual site:** Vecna weaves the Ritual of Remaking somewhere beneath Pandemonium. **Pandesmos** and **Vecna's Grasp** describe the places the party reaches there.
 
 > [!readaloud]
 > You step out of the portal into a tunnel of black rock, and the cold reaches you at once. Wind howls along the passage and snuffs out any ordinary flame it finds. Any word you shout dies within a few paces. Loose grit skitters along the floor as the gusts tear your breath away the moment it leaves your mouth. Ahead, a dim glow shows where the walls run on and open into a vast cavern, and the noise grows louder in that direction.
