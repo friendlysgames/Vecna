@@ -30,7 +30,7 @@ With the network in place, Vecna's generals began their specific, critical tasks
 The combined arcane efforts of Vecna's generals began to create a subtle but detectable disturbance in the magical currents of the multiverse, a dissonant hum of profound "wrongness" in the cosmic symphony.
 
 - **Alustriel's Discovery:** In her sanctum in Sigil, the archmage **Alustriel Silverhand**, a Chosen of the goddess of magic, was one of the few beings sensitive enough to perceive this disturbance. Recognizing it as a coordinated effort of immense power and malevolent intent, she began a deep investigation to find its source.
-- **Kas's Parole:** The Dark Powers, sensing an opportunity for supreme chaos, whispered of Vecna's plan to his ancient rival, **Kas the Betrayer**. They showed him visions of Vecna's ultimate triumph and stoked his centuries-old hatred into an inferno. They released the vampire lord from his Domain of Dread, and his first act was to acquire the *Crown of Lies*, an artifact capable of masking his identity from even the most powerful wizards.
+- **Kas's Parole:** The Dark Powers, sensing an opportunity for supreme chaos, whispered of Vecna's plan to his ancient rival, **Kas the Betrayer**. They showed him visions of Vecna's ultimate triumph and stoked his centuries-old hatred into an inferno. They gave him the *Crown of Lies*, an artifact capable of masking his identity from even the most powerful wizards, and released the vampire lord from his Domain of Dread.
 
 ## Weeks Ago: An Alliance and a Deception
 
