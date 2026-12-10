@@ -46,8 +46,9 @@ Vecna's plan entered its final stages. The power flowing from his generals' oper
 
 - **Psychic Resonance:** In the Underdark, **Ker-arach's** psychic web achieved full resonance. It began to channel a torrent of harvested fear and pain from cults across the planes toward the final ritual site, which caused waves of nightmares and unease on nearby worlds.
 - **The Neverwinter Cult:** The Vecnan cult cell in Neverwinter was ordered to secure high-value targets for a final, massive infusion of energy. These individuals held secrets of power, fate, and history that were particularly potent. This is the plot to kidnap the nobles that the characters will soon investigate.
-- **A Desperate Plan:** In Sigil, feeling the pressure of the imminent threat, Alustriel and Tasha agreed to a desperate gambit proposed and shaped by Kas: to combine their power in a mighty spell to sever Vecna's connection to his network. Kas knew the spell would fail to locate Vecna, but he calculated it would instead latch onto the nearest major disturbance, the ritual in Neverwinter, and through it onto the unique Vecna's Link the heroes were about to acquire.
 
 ## The Present Day
 
 The campaign begins. The characters, established heroes and graduates of Van Richten's Academy, are summoned by Lord Neverember to investigate a series of high-profile kidnappings. They are about to stumble into a conflict that will decide the fate of all reality.
+
+In Chapter 2, the backlash of the Neverwinter ritual reaches Sigil, and Alustriel and Tasha agree to a desperate gambit proposed and shaped by Kas: to combine their power in a *Wish* of unprecedented scope to sever Vecna's connection to his network. Kas knows the spell will fail to locate Vecna, but he calculates that it will instead latch onto the unique Vecna's Link the heroes have just acquired.
