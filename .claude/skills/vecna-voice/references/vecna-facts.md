@@ -77,7 +77,7 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
 
 ## Factions (`campaign/setting/organizations/`)
 
-The Wizards Three. Vecnan Cults (Cult of the Whispered One). The Cobalt Soul (Exandria). Lord Soth's Legion. Forces of Tiamat. Van Richten's Academy of Monster Hunters. Lolth's Forces. In Chapter 10: Kas's Ambush Force and Vecna's Last Guard.
+The Wizards Three. Vecnan Cults (Cult of the Whispered One). The Cobalt Soul (Exandria). Lord Soth's Legion. Forces of Tiamat. Van Richten's Academy of Monster Hunters. Lolth's Forces. In Chapter 10: the Ambush Force (page title **The Ambush Force**, led by Kas, DM Notes only) and Vecna's Last Guard.
 
 The Ulmist Inquisition and the Blue Fire Wardens were cut from the remix (user ruling). They appear in the source adventure only, and neither appears in the whole-campaign reference. Do not add them back.
 
@@ -147,8 +147,8 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Vecna and the no-gods rule:** no god may enter Sigil, and Vecna can enter because he is not a god yet (weakened to pre-god status while he weaves the Ritual of Remaking).
 - **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. Chapter 11 is not written yet; no setting page names the Chime or the ending.
 - **No Sigil Penumbra page.** The user dropped it from the setting guide ("Why are we including the penumbra in the setting guide???"). If Chapter 11 is rewritten, its districts are the reference's three (the Lower, Clerk's and Guildhall wards).
-- **Pandemonium:** four layers (Pandesmos, Cocytus, Phlegethon, Agathion); Pandesmos is the first layer. The Chapter 9 portal's mechanism and arrival point are left unstated. Chapter 10's places stay held (Carapace Ridge, the Ruinous Citadel, the Cave of Shattered Reflection, the Ruinous Sea and the rest).
-- **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna and her part in Chapter 10 are undecided. Lolth is the Spider Queen of Exandria.
+- **Pandemonium:** four layers (Pandesmos, Cocytus, Phlegethon, Agathion); Pandesmos is the first layer. The Chapter 9 portal's mechanism and arrival point are left unstated. Chapter 10's places are described on **Pandesmos** and **Vecna's Grasp** (Batch H; see "Chapter 10 (Batch H)" below).
+- **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna is undecided, and she has no part in Chapter 10 on any page (the war is not between Lolth and Miska). Lolth is the Spider Queen of Exandria.
 - **Ker-arach** is "it" and "its" in the campaign files.
 
 ## Faerûn, Neverwinter, Evernight, the Underdark, the Vecnan cults and the hubs (user rulings, Batch G)
@@ -160,7 +160,15 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **The Corpse Market broker is Escher Belasco** (DM 18: Morana's father, met in Chapter 1). The NPC profiles file has an Escher Belasco profile in Chapter 1 (vampire spawn, he/him, theatrical and bitter, Morana's father); the old Sangora profile is retired.
 - **The cult's symbol is a staring eye gripped in a withered left hand.** The cult's rank titles (Thought of Vecna, and the reference's Teeth of Vecna) are DM-only; other cells are unnamed; the Web's Edge cultists are Lolth's, not Vecna's.
 - **The 2024 cosmology** (Batch G hubs; a default taken from the 2024 books, not a user ruling): the Material Plane holds the worlds, and a page may speak of a world "on a Material Plane" or "on one of the multiverse's Material Planes", both of which are right (the user confirmed the plural reading). Do not write "there is only one Material Plane". The Astral Plane links the Material Plane and the Outer Planes and does not separate worlds; every world sits in a Wildspace system that floats in the Astral Plane; the Feywild and the Shadowfell are the Material Plane's two echoes; the Astral and Ethereal Planes provide passage. Sigil floats above the Spire at the center of the Outlands.
-- **The factions hub** lists the seven factions that have pages, with the Wizards Three as an alliance rather than a faction; Kas's Ambush Force and Vecna's Last Guard are not named until Chapter 10 is ruled on.
+- **The factions hub** lists the seven factions that have pages, with the Wizards Three as an alliance rather than a faction; after Batch H it also lists **The Ambush Force** and **Vecna's Last Guard**, nine factions in all.
+
+## Chapter 10 (Batch H)
+
+- **The chapter's shape (user-confirmed):** the party arrives on Carapace Ridge in Pandesmos and finds a war between the Ambush Force (undead and mercenaries, led by Kas) and Vecna's Last Guard (aberrations and constructs). The party fights to Vecna's Grasp, a sealed cave network whose crystalline entrance only the Link opens, dismantles its three unrealities, and reaches the Cave of Shattered Reflection's entrance, where Kas is the final gatekeeper. Defeating him gives the party the final secrets needed to navigate the ritual site and face Vecna. Kas passed the barrier ahead of the party.
+- **Titles:** the faction page is **The Ambush Force** so no published title names Kas; the outline's and DM 10's "Kas's Ambush Force" is the same army.
+- **Bases (from the Chapter 10 reference):** the Ruinous Citadel is the Ambush Force's forward supply depot and prison; the Ossuary Spire is the Last Guard's command post. The Ruinous Sea is the published adventure's name for the sea of chaotic energy. The Last Guard has no named commander.
+- **The three unrealities:** a hellscape version of Kas's homeland on Oerth (title Torment of Kas, secret the Sword of Kas), a conquered Neverwinter under a death-knight Neverember (Neverwinter's New King, secret the Crown of Neverwinter), and a multiverse of dead gods (Dead Gods, secret a blue feather). Titles and secrets are DM Notes only. Unrealities also appear in Chapter 11's dungeon; DM 07's Anya line about them in the final chapter is correct.
+- **Not on any page:** Lolth, Miska, Camlash, Vaeve, Naxa, Arekanz, Habbakuk, Keoland, the Hand and Eye of Vecna, Hurricane Tower, the Cliffside Redoubt, the Chime of Exile, the Penumbra.
 
 ## Ritual components and devices
 
@@ -186,11 +194,11 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 
 ## Open gaps (do not resolve silently)
 
-- Vecna's Grasp: a dungeon that ends Chapter 10; the Sigil Penumbra is Chapter 11 (user ruling). Outline line 55 ("now the Sigil Penumbra") and the Chapter 10 summary (no mention of the Grasp) disagree.
+- Vecna's Grasp: a dungeon that survives, holds three unrealities and ends Chapter 10 (user ruling, confirmed in Batch H); the Sigil Penumbra is Chapter 11's own dungeon. Outline line 55 ("now the Sigil Penumbra") still reads as though the Grasp became the Penumbra and should be reworded.
 - No NPC profiles for Chapter 9. The Strahd profiles are "in the previous document", which is not in the repo. No Kas profile for Chapter 10.
 - The intro's Flaws and Bonds tables name Valendar and Gazaia, who have no profile.
 - The outline heads Chapter 9 "(Pandemonium)" but says its events begin in the Sigil sanctum; the Introduction and CLAUDE.md place it in Sigil.
-- Lolth's role in Chapter 10 is undecided (the source has her forces opposing Kas; the outline uses Vecna's Last Guard).
+- The Chapter 10 NPC profiles for Camlash, Vaeve and Naxa still assume the source's war (Lolth's general against Kas's forces); the pages use the outline's armies and name none of them.
 - Chapter 11's manifested-secret structure and the Link and Sigil Penumbra mechanics have no written rules.
 
 ## Remix-only elements (not in `sources/adventure-veor.json`)

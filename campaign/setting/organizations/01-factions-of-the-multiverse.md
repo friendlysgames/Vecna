@@ -9,7 +9,9 @@ The factions of the multiverse are the organizations and alliances that shape th
 - **Forces of Tiamat** (Chapter 8): Tiamat, the five-headed Queen of Evil Dragons, holds a domain of her own in **Avernus**, and her legion consists of abishai, dragons, cultists and other followers.
 - **Van Richten's Academy** (Chapters 1 and 5): A school in Barovia trains heroes to stand against the supernatural, and the characters are its graduates. A portal from Sigil leads to the school.
 - **Lolth's Forces** (Chapter 2): The cultists and demons who follow the Demon Queen of Spiders work from their sanctum of Web's Edge. It lies in the Underdark beneath the Sword Coast, as **The Underdark and Web's Edge** describes.
+- **The Ambush Force** (Chapter 10): An army of undead and mercenaries fights on **Pandesmos** for the right to strike at Vecna's ritual site, and its base is the Ruinous Citadel.
+- **Vecna's Last Guard** (Chapter 10): This army of aberrations and constructs defends the ritual site from the Ossuary Spire on **Pandesmos**.
 
 > [!gamemaster]**DM Notes**
 >
-> - **Allies and adversaries:** **The Wizards Three** are the party's patron, and **The Cobalt Soul** and **Van Richten's Academy** are its allies. **Vecnan Cults**, **Lord Soth's Legion**, **Forces of Tiamat** and **Lolth's Forces** are its adversaries.
+> - **Allies and adversaries:** **The Wizards Three** are the party's patron, and **The Cobalt Soul** and **Van Richten's Academy** are its allies. **Vecnan Cults**, **Lord Soth's Legion**, **Forces of Tiamat**, **Lolth's Forces**, **The Ambush Force** and **Vecna's Last Guard** are its adversaries.
