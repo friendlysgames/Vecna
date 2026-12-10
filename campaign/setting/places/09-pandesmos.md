@@ -13,17 +13,17 @@ Pandesmos is the first layer of **Pandemonium**, a land of howling wind and vast
 **At a Glance**
 
 - **Type:** Layer of an outer plane.
-- **Plane:** **Pandemonium**, the first of its four layers.
+- **Plane:** **Pandemonium**, of whose four layers Pandesmos is the first.
 - **Terrain:** Vast caverns, a cliff and a black-sand beach.
 - **Weather:** Howling wind, blowing snow and fog.
 - **Light:** Dim, with no natural light.
 - **Landmarks:** Carapace Ridge, the Ruinous Sea, the Ruinous Citadel, the Ossuary Spire and **Vecna's Grasp**.
 - **Forces:** **The Ambush Force** and **Vecna's Last Guard**.
-- **Reached by:** A portal from the Wizards Three's sanctum in Sigil.
+- **Reached by:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**.
 
 ## The First Layer
 
-Pandesmos is the layer where Pandemonium's tunnels and caverns are largest, and the wind howls through them, driving snow before it without rest. Dark streams cross the caverns on their way to the River Styx. **Pandemonium** describes the winds and what they do to a visitor with no protection against them, and every rule it gives applies here.
+Pandesmos is the layer where the tunnels and caverns of **Pandemonium** are largest, and the wind howls through them, driving snow before it without rest. Dark streams cross the caverns on their way to the River Styx. **Pandemonium** describes the winds and what they do to a visitor with no protection against them, and every rule it gives applies here.
 
 ## Carapace Ridge
 
@@ -31,7 +31,7 @@ Carapace Ridge is a low dip in a cliff above a black-sand beach, with the Ruinou
 
 ## The Ruinous Sea
 
-Past the beach lies the Ruinous Sea, an enormous mass of swirling multicolored energy and the nearest thing Pandesmos has to an ocean. Its chaotic energy consumes creatures and solid ground alike. The colors shift without pause and are painful to look at, and their glow lights the clouds and the roof of the cavern. At its edges the sea washes onto the beach below the cliff and slowly wears the shore away. Wind off the sea adds to the gales that blow across the layer.
+Past the beach lies the Ruinous Sea, a mass of swirling multicolored energy that is the nearest thing Pandesmos has to an ocean. Its chaotic energy consumes creatures and solid ground alike. The colors shift without pause and are painful to look at, and their glow lights the clouds and the roof of the cavern. At its edges the sea washes onto the beach below the cliff and slowly wears the shore away. Wind off the sea adds to the gales that blow across the layer.
 
 ## The Strongholds
 

@@ -57,7 +57,7 @@ In **The War of Pandesmos** (Chapter 10, level 19), the party reaches Vecna's Gr
 
 > [!gamemaster]**DM Notes**
 >
-> - **The gatekeeper:** Kas passed the barrier ahead of the party and stands at the Cave's entrance as the final gatekeeper. By defeating him, the party learns the final secrets needed to navigate the ritual site and face Vecna.
+> - **The gatekeeper:** Kas passed the barrier ahead of the party. When the crystals shatter, he is waiting at the Cave's entrance as the final gatekeeper. By defeating him, the party learns the final secrets needed to navigate the ritual site and face Vecna.
 > - **The first unreality:** Its title is Torment of Kas. It's Vecna's vision of Kas's homeland on Oerth as a hellscape, with Kas shackled and forever unable to use his legendary sword. The Sword of Kas is its manifested secret.
 > - **The second unreality:** Its title is Neverwinter's New King. Its manifested secret is the Crown of Neverwinter, which stands for rulers who are puppets enforcing Vecna's will.
 > - **The third unreality:** Its title is Dead Gods. Its manifested secret is a blue feather, which stands for Vecna being the only source of divine power.
