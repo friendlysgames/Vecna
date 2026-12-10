@@ -23,7 +23,7 @@ Pandesmos is the first layer of **Pandemonium**, a land of howling wind and vast
 
 ## The First Layer
 
-Pandesmos is the layer where Pandemonium's tunnels and caverns are largest, and howling wind and blowing snow sweep through them without rest. Dark streams run through the caverns toward the River Styx. **Pandemonium** describes the winds and what they do to a visitor with no protection against them, and every rule it gives applies here.
+Pandesmos is the layer where Pandemonium's tunnels and caverns are largest, and the wind howls through them, driving snow before it without rest. Dark streams cross the caverns on their way to the River Styx. **Pandemonium** describes the winds and what they do to a visitor with no protection against them, and every rule it gives applies here.
 
 ## Carapace Ridge
 
@@ -31,27 +31,27 @@ Carapace Ridge is a low dip in a cliff above a black-sand beach, with the Ruinou
 
 ## The Ruinous Sea
 
-Past the beach lies the Ruinous Sea, an enormous mass of swirling multicolored energy and the nearest thing Pandesmos has to an ocean. Its chaotic energy devours creatures and land alike, so nothing sails it. The colors shift without pause and are painful to look at, and their glow lights the clouds and the roof of the cavern. At its edges the sea laps against the beach beneath the cliff and gradually erodes the shore. Winds shriek out of the sea and join the gales that scour the layer.
+Past the beach lies the Ruinous Sea, an enormous mass of swirling multicolored energy and the nearest thing Pandesmos has to an ocean. Its chaotic energy consumes creatures and solid ground alike. The colors shift without pause and are painful to look at, and their glow lights the clouds and the roof of the cavern. At its edges the sea washes onto the beach below the cliff and slowly wears the shore away. Wind off the sea adds to the gales that blow across the layer.
 
 ## The Strongholds
 
-**The Ruinous Citadel** is a ruined fortress on the black-sand beach, where **The Ambush Force** uses it as a forward supply depot and prison. The sea's chaotic energy hastens its erosion and will someday claim it entirely.
+**The Ruinous Citadel** is a ruined fortress on the black-sand beach, where **The Ambush Force** stores supplies near the front and holds its prisoners. The sea is eating away at it and will one day take the whole ruin.
 
-**The Ossuary Spire** is a tower built entirely of bone that magic has fused together, a monument to Vecna's necromancy. It stands on the eastern ridge, overlooks the battlefield and serves as the command post of **Vecna's Last Guard**.
+**The Ossuary Spire** is a tower built entirely of bone that magic has fused together. It stands on the eastern ridge, overlooks the battlefield and serves as the command post of **Vecna's Last Guard**.
 
 ## The War
 
-**The Ambush Force** is an army of undead and mercenaries, and **Vecna's Last Guard** is an army of aberrations and constructs that defends Vecna's ritual site. The wind works against both armies, muffling shouted commands and shredding the banners their troops carry. The party fights through the war zone, and the road it follows leads to **Vecna's Grasp**, a cave network sealed by powerful magic that holds three unrealities.
+**The Ambush Force** is an army of undead and mercenaries, and **Vecna's Last Guard** is an army of aberrations and constructs that defends Vecna's ritual site. The wind works against both armies, drowning out shouted orders and tearing their banners to rags. The party fights through the war zone, and the road it follows leads to **Vecna's Grasp**, a cave network sealed by powerful magic that holds three unrealities.
 
 ## In the Hunt
 
-The party reaches Pandesmos at the end of **The Betrayer Revealed**, and the layer is the setting of **The War of Pandesmos** (Chapter 10, level 19). **The General Hunt** explains the hunt that brought the party here, and **Vecna's Link** explains what lets the party pass the protections around Vecna's generals and the ritual site. **Pandemonium** describes the plane around the layer, and **Vecna's Grasp** describes the dungeon at the end of the road.
+The party reaches Pandesmos through the portal from Sigil, and the layer is the setting of **The War of Pandesmos** (Chapter 10, level 19). **The General Hunt** explains the hunt that brought the party here, and **Vecna's Link** explains what lets the party pass the protections around Vecna's generals and the ritual site. **Pandemonium** describes the plane around the layer, and **Vecna's Grasp** describes the dungeon at the end of the road.
 
 > [!gamemaster]**DM Notes**
 >
 > - **The ritual site:** Vecna weaves the Ritual of Remaking in the Cave of Shattered Reflection, deep beneath Pandesmos, at the inner end of **Vecna's Grasp**.
 > - **The gatekeeper:** Kas leads **The Ambush Force** and is the final gatekeeper at the Cave's entrance. By defeating him, the party learns the final secrets needed to navigate the ritual site and face Vecna.
-> - **Both armies:** Neither army can pass the barrier into **Vecna's Grasp**, and only the party can, through **Vecna's Link**.
+> - **Both armies:** Neither army can pass the barrier into **Vecna's Grasp**. Kas has already passed it, and the party can pass it through **Vecna's Link**.
 
 > [!readaloud]
 > You leave the tunnel of black rock and step out onto a windswept ridge above a beach of black sand. Beyond the beach, a sea of shifting colors churns, and its glow lights the underside of the clouds and the roof of the cavern. The wind drives snow across the rock, tears at your clothes and drowns out every word you try to speak. Ahead, the din of a battle rolls along the ridge, but the fog hides who is fighting and where.
