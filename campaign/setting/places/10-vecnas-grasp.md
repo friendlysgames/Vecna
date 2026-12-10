@@ -23,7 +23,7 @@ Vecna's Grasp is a sealed cave network of magically reinforced obsidian in **Pan
 
 The way into Vecna's Grasp is a gaping mouth of crystal set into the face of a massive cliff on the battlefield. A barrier seals it and locks out the armies fighting around it on both sides. The barrier recognizes **Vecna's Link** and parts for those who carry it, so the party passes where the armies cannot.
 
-The cave network is warded against teleportation and planar travel, and any spell that would carry a creature into, out of or within it fails. Anyone who wants to reach the Grasp has to come through the physical entrance.
+The cave network is warded against teleportation and planar travel, and any spell that would carry a creature into, out of or within it fails. Anyone who wants to reach the Grasp has to come through the physical entrance. Outside the entrance, a portal back to Sigil, kept open by Alustriel's magic, still shimmers.
 
 ## The Kaleidoscopic Cavern
 

@@ -86,7 +86,6 @@ campaign/setting/            multiverse/, organizations/, places/   (lore, facti
 Resolve these before treating the files as final. Do not silently pick a side.
 
 - **Chapter titles (resolved).** The Introduction's titles are the remix titles: The Curator's Gambit (4), The House on Gryphon Hill (5), The Sorrow of Dargaard Keep (6), The Spire of Secrets (11). The outline's The Ruined Colossus, Death House, Night of Blue Fire and Eve of Ruin are the source adventure's own chapter names, tagged "(Remixed to ...)". The outline `.txt` is left as is.
-- **Vecna's Grasp.** It survives as a dungeon, holds three unrealities and ends Chapter 10 (user ruling); the Sigil Penumbra is Chapter 11's own dungeon. Outline line 55 still says the Grasp is now the Sigil Penumbra and should be reworded.
 - **Secrets trimmed to the party.** The Players' Guide secrets page, DM 06 and DM 07 were trimmed to the party's three chosen character secrets (1 The Survivor's Debt, 3 The Infernal Contract, 4 The Forbidden Text). The d12 rows 2 and 5 to 12 were removed and are restorable from git history. Unspent character secrets count toward the Chapter 11 table silently (see DM 14).
 - **NPC profiles are incomplete.** None exist for Chapter 9. The Chapter 5 section says the Strahd profiles are "in the previous document", which is not in the repo.
 - **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) is a draft and has not been checked against the other files.
