@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Adversary. The cultists and demons who serve Lolth in the Underdark beneath the Sword Coast keep a hidden sanctum, Web's Edge, that holds Ker-arach.
-> - **Key members:** **Lolth**, **Ylellith** and **Ker-arach**.
+> - **Key members:** **Lolth**, **Ylellith**, **Maaltok** and **Ker-arach**.
 > - **Featured in:** **The Wizards Three** (Chapter 2, level 11).
 
 Lolth's Forces are the cultists and demons who follow the Demon Queen of Spiders, working from their sanctum of Web's Edge in the Underdark beneath the Sword Coast.
@@ -23,6 +23,8 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 **Lolth** (chaotic evil, she/her) is the Demon Queen of Spiders and the Spider Queen, who rules the Demonweb Pits, a layer of the Abyss. Her schemes reach whole civilizations on many worlds, and she grows stronger by deceiving friend and foe alike.
 
 **Ylellith** (yochlol, she/her) is one of Lolth's most powerful demonic servants. She represents Lolth at Web's Edge, where she also handles Ker-arach and keeps it from devouring cultists who are still useful.
+
+**Maaltok** (demon, he/him) guards the prison cells of Web's Edge. He once served the demon lord Graz'zt and left him for Lolth after Graz'zt suffered setbacks in the Abyss. He is dim, bored and resentful of the work, and he takes his orders from the priestesses.
 
 **Ker-arach** (spiderdragon, it/its) is a monstrous creature with no persona beyond that of a beast. It doesn't communicate or negotiate, and it fights to the death to defend itself and its lair. The cultists of Web's Edge serve and protect it.
 

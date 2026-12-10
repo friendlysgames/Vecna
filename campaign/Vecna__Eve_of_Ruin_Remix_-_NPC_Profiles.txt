@@ -16,7 +16,7 @@ Eldon Keyward
    * Motivations. To escape his captors and the Shadowfell. To understand the planar phenomena he's just experienced. To get his notebook back.
    * Inspirations. Daniel Jackson (Stargate SG-1), a brilliant academic thrown into dangerous situations far outside his comfort zone.
 * Character Information
-   * Persona. He appears as a slightly flustered, bookish scholar. To those he trusts, he is a fountain of knowledge and surprisingly resilient. Deep down, he is terrified but also intellectually stimulated by the danger.
+   * Persona. He appears as a slightly flustered, bookish scholar, an elf and a priest of Deneir, the god of writing and knowledge. To those he trusts, he is a fountain of knowledge and surprisingly resilient. Deep down, he is terrified but also intellectually stimulated by the danger.
    * Morale. He is not a fighter and will always defer to the PCs in a conflict. His courage is in his intellect and his ability to keep his wits about him to provide crucial information.
    * Relationships. He is a victim of the Vecnan cult. He quickly forms a dependent, trusting relationship with the PCs.
 Indrina Lamsensettle
@@ -28,7 +28,7 @@ Indrina Lamsensettle
 * Character Information
    * Persona. Outwardly, she is a proud, high-society actor who looks down on her captors and would-be rescuers. To those she trusts (a very small circle), she is a cunning gatherer of secrets. Deep down, she is terrified of being silenced permanently.
    * Morale. She is non-combative and relies on her wits and social influence. When imprisoned, she is defiant. If freed, she will seek to use the PCs as her instruments of revenge against Neverember.
-   * Relationships. She is the secret-keeper of Lord Neverember's illegitimacy, making them hidden adversaries.
+   * Relationships. She is the secret-keeper of Lord Neverember's illegitimacy, making them hidden adversaries. She is reluctant to share that secret if the party admits they work for Neverember.
 Sarcelle Malinosh
 * Roleplaying Information
    * Resonance. The cryptic oracle. Players should see her as a source of unsettling foreshadowing. Her words should be vague but hint at the true, cosmic scale of the threat.
@@ -59,16 +59,26 @@ Jerot Galgin
    * Persona. To the world, he is a Neverwinter aristocrat whom his friends and family believe to be in Waterdeep consulting scholars. To his underlings, he is the "Thought of Vecna," an unquestionable authority. To his enemies, he is a focused and ruthless necromancer. Deep down, he is a man who found purpose and power in a dark faith, escaping the mediocrity of his aristocratic life.
    * Morale. He is a confident spellcaster who relies on his minions to handle physical threats while he fights from a distance. He fears exposure more than death and will fight to the end to protect his secrets.
    * Relationships. He is the leader of the Neverwinter Vecnan cult cell, whose mages hold the rank of Teeth of Vecna. His bodyguard is a nothic named Maszundrin. As a Neverwinter aristocrat, he moves in the same social circles as his prisoner Indrina Lamsensettle.
+Kendri Nex
+* Roleplaying Information
+   * Resonance. The proud heart of the ritual. The players should meet a tall, composed mage who is not improvising but finishing the work of her life, and who treats every interruption as an insult to it.
+   * Emotions. Pride, devotion, contempt for intruders, and single-minded focus on the ritual's climax.
+   * Motivations. To bring the ritual to its climax tonight, which she considers the culmination of her life's work. To prove herself worthy of her place as Jerot Galgin's second-in-command.
+   * Inspirations. Grand Moff Tarkin (Star Wars: A New Hope) for the proud, cold officer who trusts the operation completely and spends her own guards to protect it.
+* Character Information
+   * Persona. To the cultists, she is Jerot's second-in-command and the leader of the ritual, an authority whose orders no one questions. To intruders, she is a tall, proud woman in elaborate robes who does not stop chanting for a stranger. Deep down, she is utterly devoted to the ritual's success and has staked everything she is on it.
+   * Morale. She opens with defensive magic and then bombards clusters of enemies, and she is willing to hit her own nothics because she considers them expendable. She does not flee. The ritual ends when she falls.
+   * Relationships. She is Jerot Galgin's second-in-command in the Vecnan cult. Five nothics guard her, and six cult fanatics on the eastern gallery channel the ritual she leads. She carries the keys to the prisoner cells. Eldon Keyward hangs in the cage above her ritual.
 Shanzezim
 * Roleplaying Information
    * Resonance. The lonely scholar behind a fearsome face. The players should arrive expecting a fight with a powerful marid and find someone starved for conversation, who can be turned from a hostile guardian into an ally by talking before attacking.
    * Emotions. Boredom, loneliness, curiosity about the party's mission, wariness of intruders who may have come to torment him, glee at the thought of flooding out the cultists, and fear of what his binding might do to him.
-   * Motivations. To finish reassembling the guild's masterwork timepiece, which has taken him decades. To hear news of the outside world. To avoid testing a binding he fears might kill him.
+   * Motivations. To finish reassembling the guild's masterwork timepiece, which has taken him decades and is nearly done. The few years that remain mean little to him, because time passes differently for a marid. To hear news of the outside world. To avoid testing a binding he fears might kill him.
    * Inspirations. Ben Gunn (Treasure Island) for the castaway starved for company, crossed with Doc Brown (Back to the Future) for the tinkerer absorbed in a clock.
 * Character Information
    * Persona. To intruders, he is a hostile guardian of the catacombs who demands to know what they want and why they are disturbing his work. To those who treat him with respect, answer his questions about recent events and make clear they are enemies of the cult, he is a friendly, talkative scholar who offers help within the limits of his binding. Deep down, he is a bound servant who has been alone for decades and wants someone to talk to.
    * Morale. He is more scholar than warrior and would rather talk than fight. The binding keeps him in the catacombs, so he cannot leave. If a fight goes badly, he surrenders and offers his help in exchange for mercy.
-   * Relationships. He was bound centuries ago to serve the Waterclock Guild. The guild vanished suddenly and he does not know why, but the binding outlasted it. The Vecnan cult now works in the same catacombs, and he has overheard its members worship a god of secrets and the dead. He gladly tells the party how to flood the cultists out.
+   * Relationships. He was bound centuries ago to serve the Waterclock Guild. The guild vanished suddenly and he does not know why, but the binding outlasted it. The Vecnan cult now works in the same catacombs. Its members bully the Elementals and ignore his attempts to speak to them, and he has overheard them worship a god of secrets and the dead. He gladly tells the party how to flood the cultists out.
 Escher Belasco
 * Roleplaying Information
    * Resonance. The theatrical, bitter broker of the Corpse Market. The players should enjoy his flourish and distrust his motives, and Morana's player should feel he is no mere stranger.
@@ -76,7 +86,7 @@ Escher Belasco
    * Motivations. To profit from what he knows, selling it to anyone who can meet his price. To learn what became of the Wild Cards, and to both help and spite their legacy.
    * Inspirations. Lestat de Lioncourt (Interview with the Vampire) for the vampire who performs his grievances, crossed with Varys (Game of Thrones) for the courteous broker who always names a price.
 * Character Information
-   * Persona. Outwardly, he is a graceful, sardonic showman who delivers every line with flourish and quotes poetry, as a bard by training would. When talk turns to price, the mask slips to show cold calculation, and he explains his past only when pressed. Deep down, he is grateful to the Wild Cards for freeing him and has never forgiven them for leaving him a vampire spawn.
+   * Persona. Outwardly, he is a human vampire spawn, a graceful, sardonic showman who delivers every line with flourish and quotes poetry, as a bard by training would. When talk turns to price, the mask slips to show cold calculation, and he explains his past only when pressed. Deep down, he is grateful to the Wild Cards for freeing him and has never forgiven them for leaving him a vampire spawn.
    * Morale. He stays on the Corpse Market's neutral ground, where old pacts forbid violence, and does not look for a fight. If pushed, he falls back on sarcasm and bargaining.
    * Relationships. He is the father of Morana Belasco, who grew up in the Shadowfell under his authority and was treated more as a possession than a daughter; how she meets him is her player's to decide. He was one of Strahd's consorts, held in Castle Ravenloft for decades until the Wild Cards, parents of several of the party, freed him.
 Newmy
@@ -109,7 +119,7 @@ Tasha
 * Character Information
    * Persona. Publicly, she is aloof, sarcastic, and dismissive. To the few she considers equals (like Alustriel), she is a direct and brutally honest strategist. Deep down, she is driven by a desire to understand and master all forms of power, a legacy of her upbringing by Baba Yaga.
    * Morale. Tasha is utterly confident in her abilities and will face any threat head-on. She sees danger as a puzzle to be solved and has little patience for fear or hesitation. She will cut her losses if a plan is failing, but she will not flee out of fear.
-   * Relationships. She is the younger Tasha, from before she became the Witch Queen of Prismeer, sent by the Witch Queen when Alustriel called for help. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is initially fooled by Kas's disguise but is deeply suspicious of his uncharacteristic "team player" attitude.
+   * Relationships. She is the younger Tasha, from before she became the Witch Queen of Prismeer, sent by the Witch Queen when Alustriel called for help. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is fooled by Kas's disguise and suspects nothing.
 Kas (disguised as Mordenkainen)
 * Roleplaying Information
    * Resonance. The imposter. The players should initially see him as the gruff, slightly arrogant but brilliant archmage Mordenkainen. There should be subtle "off" notes in his behavior—a flash of predatory stillness, an uncharacteristic eagerness for the "general hunt" plan, a hint of cruelty in his humor, and a habit of tugging at his collar to hide that he has no pulse.
@@ -147,7 +157,7 @@ Gertrude
    * Motivations. To escape her prison. To atone for her failure to warn the miners about the cultist attack. To reclaim her prized greatclub.
    * Inspirations. Eeyore (Winnie the Pooh) if he were a giant warrior. A character defined by their melancholy but capable of great things.
 * Character Information
-   * Persona. She appears as a defeated and despondent prisoner. To those who show her kindness, she reveals the deep guilt that weighs on her. Deep down, she is a powerful warrior who has lost her will to fight.
+   * Persona. She appears as a defeated and despondent prisoner who hates Lolth and is eager to escape Web's Edge. To those who show her kindness, she reveals the deep guilt that weighs on her. Deep down, she is a powerful warrior who has lost her will to fight.
    * Morale. Initially, she has no morale and has surrendered to her fate. If the PCs free her and give her a cause (and her weapon), her warrior spirit will re-emerge, and she will fight fiercely.
    * Relationships. A prisoner of Lolth's cultists. She has a hidden, guilt-ridden connection to her friend Rockzanna and the doomed miners.
 Ylellith
