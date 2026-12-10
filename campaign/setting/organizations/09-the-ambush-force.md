@@ -12,11 +12,11 @@
 
 The force exists to break through **Vecna's Last Guard** and reach the ritual site, and it presses its attack along the length of Carapace Ridge. The road to that site runs through **Vecna's Grasp**.
 
-The war is brutal, and the force fights it with the desperate fury of soldiers who know that their master's success will mean either their freedom or their damnation. Its soldiers attack any creature that is not clearly allied with the force, and in the howling wind a stranger has little chance to plead for peace.
+The war is brutal, and the force fights it with the desperate fury of soldiers who know that their master's success will mean either their freedom or their damnation. Its soldiers attack any creature that isn't clearly allied with the force.
 
 ## The Ruinous Citadel
 
-The Ruinous Citadel is a ruined fortress on the black-sand beach at the edge of the Ruinous Sea. The force uses it as a forward supply depot and a prison. The chaotic energy of the sea erodes what remains of the fortress. **Pandesmos** describes the beach, the ridge above it and the sea.
+The Ruinous Citadel is a ruined fortress on the black-sand beach at the edge of the Ruinous Sea. The force uses it as a forward supply depot and a prison, while the chaotic energy of the sea erodes what remains of the fortress. **Pandesmos** describes the beach, the ridge above it and the sea.
 
 > [!gamemaster]**DM Notes**
 >
