@@ -76,7 +76,7 @@ Escher Belasco
    * Motivations. To profit from what he knows, selling it to anyone who can meet his price. To learn what became of the Wild Cards, and to both help and spite their legacy.
    * Inspirations. Lestat de Lioncourt (Interview with the Vampire) for the vampire who performs his grievances, crossed with Varys (Game of Thrones) for the courteous broker who always names a price.
 * Character Information
-   * Persona. Outwardly, he is a graceful, sardonic showman who delivers every line with flourish and quotes poetry, as a bard by training would. When talk turns to price, the mask slips to show cold calculation, and he explains his past only when pressed. Deep down, he is grateful to the Wild Cards for freeing him and has never forgiven them for leaving him a vampire spawn.
+   * Persona. Outwardly, he is a human vampire spawn, a graceful, sardonic showman who delivers every line with flourish and quotes poetry, as a bard by training would. When talk turns to price, the mask slips to show cold calculation, and he explains his past only when pressed. Deep down, he is grateful to the Wild Cards for freeing him and has never forgiven them for leaving him a vampire spawn.
    * Morale. He stays on the Corpse Market's neutral ground, where old pacts forbid violence, and does not look for a fight. If pushed, he falls back on sarcasm and bargaining.
    * Relationships. He is the father of Morana Belasco, who grew up in the Shadowfell under his authority and was treated more as a possession than a daughter; how she meets him is her player's to decide. He was one of Strahd's consorts, held in Castle Ravenloft for decades until the Wild Cards, parents of several of the party, freed him.
 Newmy
@@ -109,7 +109,7 @@ Tasha
 * Character Information
    * Persona. Publicly, she is aloof, sarcastic, and dismissive. To the few she considers equals (like Alustriel), she is a direct and brutally honest strategist. Deep down, she is driven by a desire to understand and master all forms of power, a legacy of her upbringing by Baba Yaga.
    * Morale. Tasha is utterly confident in her abilities and will face any threat head-on. She sees danger as a puzzle to be solved and has little patience for fear or hesitation. She will cut her losses if a plan is failing, but she will not flee out of fear.
-   * Relationships. She is the younger Tasha, from before she became the Witch Queen of Prismeer, sent by the Witch Queen when Alustriel called for help. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is initially fooled by Kas's disguise but is deeply suspicious of his uncharacteristic "team player" attitude.
+   * Relationships. She is the younger Tasha, from before she became the Witch Queen of Prismeer, sent by the Witch Queen when Alustriel called for help. She has a working alliance with Alustriel, built on mutual respect for each other's power. She is fooled by Kas's disguise and suspects nothing.
 Kas (disguised as Mordenkainen)
 * Roleplaying Information
    * Resonance. The imposter. The players should initially see him as the gruff, slightly arrogant but brilliant archmage Mordenkainen. There should be subtle "off" notes in his behavior—a flash of predatory stillness, an uncharacteristic eagerness for the "general hunt" plan, a hint of cruelty in his humor, and a habit of tugging at his collar to hide that he has no pulse.

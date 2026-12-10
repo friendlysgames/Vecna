@@ -184,6 +184,13 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
 - **Powers:** only those the party meets get an entry: Tiamat, and J'mon Sa Ord, whose true name is Devo'ssa, an ancient brass dragon. Lolth, Ylellith, the Lady of Pain and Zariel stay on the faction and plane pages.
 - **Chapter 10:** the NPCs come from the Chapter 10 draft in `sources/whole-campaign-reference.json`: Vaeve and Naxa (drow twin sisters after the Cloak of Arachnida, each with a quote line), Lord Malignus (death knight) and Lyraelle (elven archmage), both fanatic Vecna loyalists. Kas's demon commander is unnamed and gets no entry.
 - **Chapters 4, 5 and 6:** rewritten from scratch, structure unchanged, casts unchanged (minus the Wild Cards). Their profiles are written fresh from the setting pages, this sheet and the outline, not from the old profile text or the reference.
+- **Chapter 1 and 2 rulings (session 5):**
+  - **Escher Belasco** is a human vampire spawn (the Chapter 1 draft's "elf" is wrong).
+  - **Tasha suspects nothing.** Alustriel and Tasha both believe "Mordenkainen" is the real archmage. **Malaina is the only one who is wary of him**, and the first to notice something is wrong; Anya begins to suspect later.
+  - **The Chapter 2 spell is the *Wish*** (the draft's version). The outline's "scrying ritual" on line 7 and DM 08's wording about severing Vecna's connection no longer match; neither is edited yet.
+  - **Ylellith does not know about Vecna.** Her one line is "Enemies! Enemies in the sacred hall!" and the Web's Edge cultists know nothing of Vecna's use of the web.
+  - **Ker-arach** keeps a profile and an entry with no lines, as a general (an exception to the roster rule).
+  - **Inspirations for Shanzezim, Ylellith, Maaltok and Sril** are approved: Ben Gunn crossed with Doc Brown; Mrs. Danvers; the Gamorrean guards in Jabba's palace; Renfield.
 - **Voices:** drafted per chapter in `.claude/skills/character-voices/voices/chNN-slug.md`, approved by the user, then carried into the entry's Voice section.
 
 ## NPC roster by chapter (session 5 target)

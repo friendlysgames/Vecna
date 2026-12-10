@@ -38,7 +38,7 @@ The Crevice of Dusk that carries the party into Evernight closes at once, so the
 
 ## Characters of Interest
 
-**Escher Belasco** (vampire spawn, he/him). Centuries old, Escher is the Corpse Market's information broker and was once one of Strahd's consorts. He was held in Castle Ravenloft for decades until the Wild Cards freed him.
+**Escher Belasco** (human vampire spawn, he/him). Centuries old, Escher is the Corpse Market's information broker and was once one of Strahd's consorts. He was held in Castle Ravenloft for decades until the Wild Cards freed him.
 
 **Newmy** (lawful neutral, ghost of a moon elf, she/her). Newmy was the hired custodian of the Dolindar family, and in death she still keeps their tomb clean, as her contract requires. She is a lonely, apologetic ghost who hides from any fight, since fights make messes.
 
