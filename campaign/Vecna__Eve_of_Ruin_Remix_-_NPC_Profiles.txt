@@ -396,36 +396,86 @@ Lord Soth (General)
    * Morale. He is a death knight and knows no fear. He will commit his full power to destroying any who invade his sanctum, seeing them as nothing more than an annoyance to be extinguished. He will fight to the bitter end.
    * Relationships. A general of Vecna. Master of Dargaard Keep and its undead garrison.
 Chapter 7: Tomb of Wayward Souls
-Rerak, the False Lich (Guardian of the Tome)
+Rerak
 * Roleplaying Information
-   * Resonance. The tragic, self-aware monster. The players should feel that this is a villain who can be reasoned with. He is a powerful threat, but his resentment for his creator is a weakness that can be exploited.
-   * Emotions. Resentment, boredom, intellectual curiosity, a flicker of hope for freedom.
-   * Motivations. To fulfill his function as guardian of the Tome, as he is magically compelled to do. To be free of his prison and his creator, Acererak. To understand the world beyond his tomb.
-   * Inspirations. Roy Batty (Blade Runner), an artificial being who rages against his creator and his own limited existence.
+   * Resonance. The tragic, self-aware guardian. The players should feel that this is an enemy who can be reasoned with, who tells them to flee and means it, and that his resentment of his creator is the way in. While the binding holds him he is a real threat.
+   * Emotions. Resentment of Acererak, loneliness, a deep weariness and a careful curiosity about the world outside the tomb, with a flicker of hope he is afraid to trust.
+   * Motivations. To keep the Tome in the vault and intruders out, because the binding compels him. To be free of Acererak's will and of the soul trap. To learn what the world beyond the tomb is really like, and to find a home on the Isle with anyone who will welcome him.
+   * Inspirations. Roy Batty (Blade Runner), a made being who has outlived his purpose and chooses mercy over his maker's will. The Creature (Frankenstein), a made being who taught himself the world from books and wants only to be spoken to as a person.
 * Character Information
-   * Persona. He initially appears as another of Acererak's soulless, deadly guardians. To those who engage him intellectually, he reveals his sentience and his profound bitterness. Deep down, he is a lonely being who longs for a purpose of his own choosing.
-   * Morale. He will defend the tomb with all his power as per his programming. However, he can be persuaded to stand down if the party offers him a path to freedom from Acererak's control. He does not wish to be destroyed.
-   * Relationships. A simulacrum and unwilling servant of Acererak, who is Vecna's general for this chapter. Contracted into Vecna's service along with the tomb.
+   * Persona. To the world, he is a motionless skeleton on a black throne who tells every trespasser to flee and then fights with the whole of the tomb behind him. To those who speak to him as a person, he is a courteous, curious and very formal host who has never had a visitor he was not forced to kill. Deep down, he is a lonely copy of a monster who wants a purpose of his own choosing and a place where he would be welcome.
+   * Morale. While the binding holds him he fights without fear or rest, and he commands the party to flee each time he acts. Three honest appeals, especially ones that name his mirages or Acererak's contempt for his creations, shake his loyalty until he stops and crushes the gems in his eyes. He does not wish to be destroyed, and once he is free he will not fight again.
+   * Relationships. A simulacrum and unwilling servant of Acererak, who is Vecna's general for this chapter and cares little for Vecna's cause. He is bound to guard the Tome of Lost Time, which belongs to Vecna, and he feels no loyalty to Vecna. The archaeologists in Laysa Matulin's camp are the first people he could befriend, and he hopes to stay on the Isle with them.
 Laysa Matulin
 * Roleplaying Information
-   * Resonance. The passionate adventurer-historian. The players should see her as a driven and competent leader with a deeply personal connection to the adventure's location. She connects the party to the local lore.
-   * Emotions. Passion, determination, excitement, respect for the past.
-   * Motivations. To reclaim the stolen treasures of her ancestors. To honor her heritage by uncovering the secrets of the tomb.
-   * Inspirations. A more grounded and less reckless Indiana Jones.
+   * Resonance. The passionate adventurer-historian. The players should see her as a driven and competent leader with a deeply personal connection to the island, a captain who treats the tomb as her ancestors' grave to be opened with care. She connects the party to the local lore.
+   * Emotions. Passion, determination and excitement, with respect for the past and an old, flat anger at the Skull Wizard. Relief and plain gratitude toward anyone who saves her crew.
+   * Motivations. To reclaim the six treasures stolen from her ancestors. To honor her heritage by opening the tomb that Acererak built on her people's land. To show that outsiders need not be plunderers like the archlich.
+   * Inspirations. Indiana Jones (Raiders of the Lost Ark), made more grounded and less reckless.
 * Character Information
-   * Persona. She is a charismatic and confident expedition leader. To her crew, she is a respected and slightly piratical captain. Deep down, she feels a deep connection to her ancestors and a responsibility to right the wrongs done to them.
-   * Morale. She is a former pirate and a capable fighter. She is brave but not foolish, and she will defer to the PCs' expertise in dealing with the tomb's more extreme supernatural threats.
-   * Relationships. Leader of the archaeological crew. She forms a mutually beneficial alliance with the PCs.
+   * Persona. To the world, she is a charismatic and confident expedition leader. To her crew, she is a respected and slightly piratical captain who pays on the day she promised. To those she trusts, she is a granddaughter keeping an oath that was made in a story. Deep down, she feels a deep connection to her ancestors, a responsibility to right the wrongs done to them, and a fear that the tomb will take her own people as its maker took theirs.
+   * Morale. She is a former pirate and a capable fighter. She is brave but not foolish, and she will defer to the PCs' expertise in dealing with the tomb's more extreme supernatural threats. She will fight to protect her crew and will not enter the tomb herself.
+   * Relationships. Leader of the archaeological crew, employer of Marian Xavere, and an old friend of Talo Yieria and Vogren Starcloak. She forms a mutually beneficial alliance with the PCs. She does not know of Vecna, his generals or the Tome of Lost Time, and she does not know that a copy of Acererak guards the tomb.
 Marian Xavere
 * Roleplaying Information
-   * Resonance. The brilliant but tempted academic. The players should see her as an invaluable resource but also be slightly wary of her fascination with the evil they are fighting. She represents the fine line between knowledge and corruption.
-   * Emotions. Academic curiosity, intellectual excitement, a touch of guilt and shame over her past interests.
+   * Resonance. The brilliant but tempted academic. The players should see her as an invaluable resource and also be slightly wary of her fascination with the evil they are fighting. She represents the fine line between knowledge and corruption.
+   * Emotions. Academic curiosity and intellectual excitement, with a touch of guilt and shame over her past interests. Loneliness she does not name, and nervousness when her darker fascination shows.
    * Motivations. To study Acererak's traps and magic firsthand. To uncover powerful arcane knowledge. To prove that she can study evil without succumbing to it.
    * Inspirations. Dr. Ellie Sattler (Jurassic Park), a brilliant scientist whose academic excitement is tempered by the horrifying reality of her subject matter.
 * Character Information
-   * Persona. She is a brilliant and focused mage, the expedition's expert on all things arcane. To Laysa, she is a trusted colleague. Deep down, she still feels the pull of forbidden knowledge and is fighting her own intellectual curiosity.
-   * Morale. She is a capable mage but prefers study to combat. She will defend herself and the expedition but is more likely to be found sketching a rune on a trap than charging into a fight.
-   * Relationships. A member of Laysa's expedition. She has a secret, one-sided intellectual relationship with the legacy of Acererak.
+   * Persona. To the world, she is a brilliant and focused mage, the expedition's authority on all things arcane, and so intent on her work that she forgets meals. To Laysa, she is a trusted colleague. To those who listen to her at length, she is a scholar who once wanted to build what she now studies. Deep down, she still feels the pull of forbidden knowledge and is fighting her own intellectual curiosity.
+   * Morale. She is a capable mage but prefers study to combat. She will defend herself and the expedition with protective magic, but she is more likely to be found sketching a rune on a trap than charging into a fight. She will not enter the tomb and does not claim she could survive it.
+   * Relationships. A member of Laysa's expedition and her hired expert on liches and magical traps. Slightly awkward around Talo and Vogren, whose moral certainty she lacks. She has a secret, one-sided intellectual relationship with the legacy of Acererak.
+Talo Yieria
+* Roleplaying Information
+   * Resonance. The gentle, frightened friend who goes anyway. The players should meet a warm, quick, teasing healer who says aloud that the tomb scares him, who keeps count of what the camp owes the island, and who makes the whole camp feel looked after.
+   * Emotions. Apprehension held in check by humor, compassion, and a steady, protective love for Vogren and Laysa. Calm determination whenever someone is bleeding.
+   * Motivations. To keep Laysa and the crew alive. To honor Celestian by going where the journey leads. To help heal the island's spiritual wounds by giving something back for everything the camp takes.
+   * Inspirations. Dr. John Watson (the Sherlock Holmes stories) for the healer who follows a friend toward danger he would rather avoid, says so, and goes anyway.
+* Character Information
+   * Persona. To the world, a slender, silver-braided elf priest who tends wounds with a joke and a steady hand. To those he trusts, Vogren and Laysa, a worrier who admits his fear and leans on his partner's calm. Deep down, he is terrified of the tomb and cannot leave his friend to it, and he is relieved, and ashamed of the relief, that someone else will go inside.
+   * Morale. He avoids a fight when another way exists and heals before he strikes. If the camp is attacked he defends himself competently and shields the people who cannot fight. He holds his nerve while there is someone to heal and shakes afterward. He heals anyone who is wounded, whatever he thinks of them.
+   * Relationships. Vogren Starcloak is his partner. Laysa Matulin is a friend of many years, treated by the priests when she was a pirate and followed by them to the island. Marian Xavere keeps her distance from him, and he lets her. The crew and the islanders trust both priests.
+Vogren Starcloak
+* Roleplaying Information
+   * Resonance. The gentle giant who holds the camp steady. The players should meet a large, soft-spoken orc who feeds them before he talks, calls them fools with obvious fondness, and tells them exactly what to bring to the island's shrines.
+   * Emotions. Calm protectiveness, quiet humor and deep love for Talo and Laysa. Beneath them a fear of the tomb that he keeps to himself.
+   * Motivations. To keep Laysa and the crew alive. To honor Celestian by supporting the journey. To help heal the island's spiritual wounds by teaching visitors to give back, and by giving back himself.
+   * Inspirations. Brother Cadfael (the Ellis Peters novels) for the big, patient healer who tends the wounded without fuss and sees more than he says.
+* Character Information
+   * Persona. To the world, a broad, green-skinned, star-scarred priest with a surprisingly gentle voice, who sits up with the worst cases and speaks little. To those he trusts, Talo and Laysa, a fond, teasing presence who shows love through food and complaint. Deep down, he is more afraid of the tomb than he lets anyone see, and he hides it so that Talo and Laysa have one calm face in camp.
+   * Morale. He avoids combat and uses healing and support magic instead. If the camp is attacked he stands in front of whoever cannot fight and holds the ground while they are moved. He does not raise his voice, even then. He heals anyone who is wounded, whatever he thinks of them.
+   * Relationships. Talo Yieria is his partner. Laysa Matulin is a friend of many years whom he once carried into the priests' hospice wounded, and followed to the island. Marian Xavere is stiff around him, and he thinks she is simply busy. The crew and the islanders trust both priests.
+Abalahin
+* Roleplaying Information
+   * Resonance. The grieving keeper. The players should meet a vine-bound tree that is the one real thing in a false forest, and then a patient, grateful old guardian who wants the island's treasure to go home.
+   * Emotions. Sluggish distance and old sorrow under the vines. Slow, plain gratitude once he is freed. Steady anger at theft, and a steady pity for whoever dreams the glade.
+   * Motivations. To keep the island's wand safe until its people can have it back. To be free of the vines. To learn whether the island's people and its old woods survived. To see the longing that built the glade eased.
+   * Inspirations. King Théoden (The Lord of the Rings), a proud old guardian dulled and bowed by a malign influence and restored to himself the moment it is lifted.
+* Character Information
+   * Persona. To the world, he is a banyan in a forest that does not exist, silent and slow. To those who lift the vines, he is a courteous keeper who gives up the wand, shows the way out and asks after the island. Deep down, he is the last of his grove, and he has not let himself ask whether the island still has woods to go home to.
+   * Morale. He does not fight unless someone is caught taking the wand or someone strikes him, and he never pursues anyone out of his chamber. Under the vines he fights slowly and without heat. Once freed he would never raise a hand against those who freed him. He stops when the threat stops.
+   * Relationships. Keeper of the island's wand and prisoner of Acererak, who took his grove. He has never met Rerak, but he feels the longing that raised the glade and pities whoever feels it. The Spirit Lights are part of the glade and no company of his. Laysa Matulin and the island's people are the wand's owners and the only people he hopes still live.
+The Jade Serpent Guardians
+* Roleplaying Information
+   * Resonance. The sorrowful wardens. The players should walk into a room that wants them dead and slowly learn that the guardians hate the fight as much as they do. The central statue speaks for all three, and when she hears that the island's people still live she should sound like a keeper who has waited a very long time for news.
+   * Emotions. Resentment of the compulsion that makes them attack, a keeper's patience, grief for the shrine they lost, and a rush of hope and gladness at news of Laysa.
+   * Motivations. To keep faith with the island and its people as they did before Acererak took them. To hold out against the binding for as long as someone gives them a reason. To see the sacred scimitar carried home by the people it belongs to. To learn what became of the island.
+   * Inspirations. Brienne of Tarth (Game of Thrones), a warrior whose oath is a courtesy before it is a weapon. The Iron Giant (The Iron Giant), a built guardian pushed to attack by its making and turning from it when someone speaks to it kindly.
+* Character Information
+   * Persona. To the world, three jade statues that attack anyone who enters their chamber. To those who appease them, courteous wardens of an old shrine, formal, curious and glad of company. Deep down, they are keepers who were taken from their post, and they count every death in the chamber as a failure of their purpose.
+   * Morale. They attack on entry because Acererak's binding compels them, and they fight on until appeased, since they cannot leave the room and cannot yield. Once friendly they stay friendly unless the party strikes one of them, which wakes the compulsion again and cannot be talked down a second time.
+   * Relationships. Formerly the guardians of the island's shrine to the serpent spirits. Bound by Acererak, Vecna's general for the chapter, who took them from the island along with the shrine's sacred scimitar. Friends of the island's people, and overjoyed to hear of Laysa Matulin.
+The Spirit Lights
+* Roleplaying Information
+   * Resonance. The wistful chorus. The players should meet pretty, indifferent lights that murmur warnings at no one in particular, and later realize that the warnings come from a prisoner's longing and from the part of him that does not want to kill.
+   * Emotions. Wanderlust and wistfulness, with no interest in the party. They feel no fear and no malice, only the master's wish to be elsewhere.
+   * Motivations. They want nothing for themselves. They carry the tomb master's longing to be free and to see the world beyond the walls, and they say what he would say if the binding allowed it.
+   * Inspirations. Ariel (The Tempest), a spirit bound to a master who speaks of freedom in a voice that takes no notice of the mortals around him.
+* Character Information
+   * Persona. To the world, they are bobbing lights that whisper at nobody. To someone who listens, they are a chorus that gives accurate warnings and names what it is. Deep down, they are one longing divided among five bodies, and they know it and do not mind. No light leads, and any of them may finish another's line.
+   * Morale. They do not fight. A light that is struck goes out, its neighbors hold still for a breath, and the light is back in the branches before the party leaves.
+   * Relationships. They are the voice of Rerak's longing, though they do not know his name and call him the master of the tomb. They hang in the glade anchored to Abalahin and vanish if he dies. They are indifferent to the party and point toward the Jade Serpent Guardians with a single remark.
 Chapter 8: The Dragon Queen's Pride
 Windfall, Champion of Tiamat (General)
 * Roleplaying Information

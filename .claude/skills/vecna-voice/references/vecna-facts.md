@@ -217,7 +217,7 @@ Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is 
 | 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Jamil A'alithiya, Ayira Maydak (all fresh) |
 | 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Creature Strahd, Alchemist Strahd (Vasili von Holtz), Sofya Kovachi (all fresh) |
 | 6 | Lord Soth, Caradoc, Leedara (all fresh) |
-| 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak |
+| 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak, Abalahin, The Jade Serpent Guardians, The Spirit Lights (user ruling, session 5: Abalahin, the Guardians and the Spirit Lights added; Acererak gets no entry) |
 | 8 | Windfall, Tiamat, Nykaia, the five pit masters, Oganath |
 | 9 | Kas (revealed), Velgar Vera |
 | 10 | Kas (gatekeeper), Vaeve, Naxa, Lord Malignus, Lyraelle |
