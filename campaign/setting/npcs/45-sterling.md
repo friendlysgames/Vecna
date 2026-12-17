@@ -8,7 +8,7 @@
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **Avernus**.
 > - **Stat block:** **Unicorn**. The chapter that uses him owns the statistics.
 
-Sterling is a unicorn with white fur and a gilded mane, taken from a fey wood by a demon war band and carried to Avernus in an iron cage on the back of a goristro. The demons meant him as tribute for their master's court. The erinyes crew of the Venatrix took him in an ambush, and they mean to cut off his horn and sell it as a ritual ingredient to a war leader whose favor they want. He speaks Celestial and Elvish and begs to be freed in both, and the erinyes pay him no more mind than they would a crate. He has no money, no weapon and no knowledge of the plane he has been carried into, and he wants only to be let out of the cage, to leave the Hells and to learn whether the elves of his wood survived. Through all of it he has kept his manners, and he thanks everyone who lets him speak.
+Sterling is a unicorn with white fur and a gilded mane, taken from a fey wood by a demon war band and carried to Avernus in an iron cage on the back of a goristro. The demons meant him as tribute for their master's court. The erinyes crew of the Venatrix mean to take him from the goristro, cut off his horn and sell it as a ritual ingredient to a war leader whose favor they want. He speaks Celestial and Elvish and begs to be freed in both, and the erinyes pay him no more mind than they would a crate. He has no money, no weapon and no knowledge of the plane he has been carried into, and he wants only to be let out of the cage, to leave the Hells and to learn whether the elves of his wood survived. Through all of it he has kept his manners, and he thanks everyone who lets him speak.
 
 ## Background
 
@@ -16,7 +16,7 @@ Sterling kept a wood of the fey, a place of old oaks and silver streams where el
 
 The Blood War reached the wood by an accident of geography. A demon war band that had been driven from a battlefield found a gate at the wood's edge and came through it. The elves had time to leave, and they left because Sterling stayed on the path to hold it. He was strong enough to scatter several of the demons, and they brought him down by number. Some of the demons wanted him dead for his horn, and their commander wanted him alive as a gift for his master, whose court prized rare creatures. Chained in iron, he was carried back through the gate into Avernus. He does not know whether the elves reached safety, and that troubles him most.
 
-In Avernus he rides in the palanquin of a goristro, in a cage so small that he cannot turn around, and he has seen no leaf, no clean water and no sky that held a sun. The plane has no real days, and he lost count of the hours long ago. The demons and devils he has met spoke languages he could not follow, and he has taken their meaning from their voices alone. When the erinyes struck the goristro he understood that he had only changed owners.
+In Avernus he rides in the palanquin of a goristro, in a cage so small that he cannot turn around, and he has seen no leaf, no clean water and no sky that held a sun. The plane has no real days, and he lost count of the hours long ago. The demons and devils he has met spoke languages he could not follow, and he has taken their meaning from their voices alone. When the erinyes strike the goristro he will understand that he has only changed owners.
 
 ## Personality
 
@@ -26,7 +26,7 @@ He does not lie, bargain or threaten, since he has nothing to offer and no way t
 
 ## Connections
 
-**Nykaia** owns him by right of the ambush and treats him as cargo, with a price attached, and she has not asked his name. **Mykale** talks to him more than anyone else aboard, telling him in a language he does not speak how valuable his horn is, and he has not understood a word of it. He hears only her tone, which is delighted. **Kypris** complains of his weight and does nothing else.
+**Nykaia** will own him by right of the raid and treats him as cargo, with a price attached, and she has not asked his name. **Mykale** talks to him more than anyone else once he is aboard, telling him in a language he does not speak how valuable his horn is, and he has not understood a word of it. He hears only her tone, which is delighted. **Kypris** complains of his weight and does nothing else.
 
 Whoever opens the cage is his only hope, and he knows it. Any traveler who speaks Celestial or Elvish is the first person in a long time who can understand him, and he addresses that traveler at once. The elves of his wood are the people he thinks of most, and he asks anyone who might know about them whether they have been seen. His enemies are the devils who hold the cage, and he has not worked out the difference between them and the demons who took him.
 

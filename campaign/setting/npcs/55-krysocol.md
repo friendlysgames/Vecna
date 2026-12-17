@@ -8,7 +8,7 @@
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
 
-Krysocol is a lawful evil rakshasa and a lapidary who runs Enchanting Arcana, the arcane jewelry shop in Dragon's Pride. He is sleek and self-regarding, dressed in shimmering teal robes and wearing his own work. He stands behind a counter of bejeweled accessories like a man waiting to be admired. His stock includes black jade pendants that hide a wearer from scrying, a necklace of fireballs and a ring of shooting stars, each cut and set by his own hand and priced at what a rich patron will pay rather than at what the stones are worth. Every piece he makes carries a curse that he is loath to disclose, and he sells them to anyone with the talons. He has been called the finest lapidary in the Hells, chiefly by himself.
+Krysocol is a lawful evil rakshasa and a lapidary who runs Enchanting Arcana, the arcane jewelry shop in Dragon's Pride. He is sleek and self-regarding, dressed in shimmering teal robes and wearing his own work. He stands behind a counter of bejeweled accessories like a man waiting to be admired. His stock includes black jade pendants that hide a wearer from detection and location, a necklace of fireballs and a ring of shooting stars, each cut and set by his own hand and priced at what a rich patron will pay rather than at what the stones are worth. Every piece he makes carries a curse that he is loath to disclose, and he sells them to anyone with the talons. He has been called the finest lapidary in the Hells, chiefly by himself.
 
 ## Background
 
@@ -28,7 +28,7 @@ The charm is thorough and a little too warm. He gives nothing away on price, sin
 
 **Windfall** is the landlord of his shop and the one resident of Dragon's Pride who has never asked what is in his work. She cares that her patrons are dazzled and spend talons, and a jeweler who dazzles them is useful to her. Krysocol admires her costumes, and in his own way regards her as a fellow artist, though he would not say so to her face. **Oganath** pours for him at the end of a slow day, and the bartender puts up with the monologues that come with the drinks because the jeweler tips lavishly. **Vitia** and **Vertu** run the spa beside his shop, and he sends his richest buyers to them after a purchase, so that they leave Dragon's Pride rested and in a good mood.
 
-The party are customers, and he sees them mainly as the next wearers of his work. He is most interested in the one with the finest rings, and in any character who will say aloud what a piece is worth. Krysocol has a rakshasa's habit of treating mortals as prey he can sell to, and he does not think of this as cruelty. To him it is the same trade as ever, conducted in a better setting.
+The party is a set of customers, and he sees them mainly as the next wearers of his work. He is most interested in the one with the finest rings, and in any character who will say aloud what a piece is worth. Krysocol has a rakshasa's habit of treating mortals as prey he can sell to, and he does not think of this as cruelty. To him it is the same trade as ever, conducted in a better setting.
 
 > [!gamemaster]**DM Notes**
 >

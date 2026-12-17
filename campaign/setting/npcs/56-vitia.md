@@ -28,7 +28,7 @@ Underneath the indulgence lies a purpose, for she believes that rest is a thing 
 
 **Vertu** is her partner and her opposite, and the two have bickered across the counter for longer than the spa has existed. Where Vitia sells another hour, Vertu measures the first one, and the argument between them is the oldest on the lower level. Guests are used to hearing it, and some of them time their visits to enjoy it. They run the spa as equals and share its coin evenly. Each of them would be lost without the other, and neither would say so.
 
-**Windfall** is their landlord, and she treats the spa as one more gift to her best patrons, a place where the lower level's guests are indulged between shows. **Oganath** and **Krysocol** each send customers to the spa, the bartender because he thinks a weary guest should be rested, and the jeweler because a rested buyer comes back. Vitia thinks well of the first and tolerates the second. The party are guests to her, and the easiest she has had in a while, because they are tired the moment they walk in.
+**Windfall** is their landlord, and she treats the spa as one more gift to her best patrons, a place where the lower level's guests are indulged between shows. **Oganath** and **Krysocol** each send customers to the spa, the bartender because he thinks a weary guest should be rested, and the jeweler because a rested buyer comes back. Vitia thinks well of the first and tolerates the second. The party is a set of guests to her, and the easiest she has had in a while, because its members are tired the moment they walk in.
 
 > [!gamemaster]**DM Notes**
 >

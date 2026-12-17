@@ -16,7 +16,7 @@ Red dragons covet and conquer, and Drekarvynix did both for longer than the olde
 
 Tiamat set him at the mouth of the tunnel because the passage is narrow and a guardian large enough to fill it blocks the way as no door could. She commanded him to turn away anyone whose business she would not welcome, and she gave him no further instructions, which he has taken as a charge. In the long years since, the post has become the thing he is proudest of, and he speaks of it as other dragons speak of a hoard. His orders cover the tunnel and stop at its mouth, so he does not chase intruders into Dragon's Pride, and he returns to his place the moment they are gone. He has never asked what lies beyond the tunnel's northern end.
 
-The casino above him is a recent annoyance. Before **Windfall** rebuilt **The Red Belvedere** and rededicated it to the Dragon Queen, nothing came down to his post but abishai carrying tokens, and the only noise in the stone was the lair's own. Now the music of the house above reaches him through the rock, and it irritates him more than any intruder has. He has not complained, since the casino is the Dragon Queen's, and he knows only that he lets through a visitor whose reason serves her and turns away any visitor without one.
+The casino above him is a recent annoyance. Before **Windfall** rebuilt **The Red Belvedere** and rededicated it to the Dragon Queen, the lair had no door on this side, and the only noise in the stone was the lair's own. Now the music of the house above reaches him through the rock, and it irritates him more than any intruder has. He has not complained, since the casino is the Dragon Queen's, and he knows only that he lets through a visitor whose reason serves her and turns away any visitor without one.
 
 ## Personality
 
@@ -28,7 +28,7 @@ He is also proud of his size, of his fire and of the loyalty that keeps him in a
 
 **Tiamat** is the whole of his purpose. She set him in the tunnel and he has not left it since, and he believes that she hears everything said within its walls, including the prayers he offers her each day. He serves her gladly, since in his experience she has never given him an order that he could not carry out. He has never spoken with her except to receive that one charge, and he asks for nothing more.
 
-**Windfall** is the only creature he admits without a word, because Tiamat named her champion, and he gives her a nod as she goes by. He thinks little of the casino she runs, which he regards as a rowdy house built over his goddess's front door, but he serves the Dragon Queen's champion with the same courtesy he shows the abishai who carry her tokens. Those abishai pass him without a word as well. A party is another matter, because its members are visitors who have mistaken the door, and he treats each of them with the stiff politeness he reserves for guests he will soon have to kill.
+**Windfall** is the first creature he admits without a word, because Tiamat named her champion, and he gives her a nod as she goes by. He thinks little of the casino she runs, which he regards as a rowdy house built over his goddess's front door, but he serves the Dragon Queen's champion with the same courtesy he shows the abishai who carry her tokens. Those abishai pass him without a word as well. A party is another matter, because its members are visitors who have mistaken the door, and he treats each of them with the stiff politeness he reserves for guests he will soon have to kill.
 
 > [!gamemaster]**DM Notes**
 >

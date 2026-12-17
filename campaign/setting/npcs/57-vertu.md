@@ -30,7 +30,7 @@ She is also kinder than she lets on. She has a way of resting a hand on the shou
 
 **Vitia** is her partner, and the two have quarreled across the counter for longer than the spa has existed. The quarrel is always the same, with Vitia offering one more hour and Vertu replying that the guest has had what the body needs. It is the nearest thing either has to a vow, and they keep it short enough that no guest hears more than a few lines of it. They share the coin evenly and finish each other's treatments when one of them is called away. Vertu will say, if pressed, that she could not run the spa without her.
 
-**Windfall** is their landlord, and Vertu sees her as a patron who pays on time. She respects the casino's rules, since a spa full of devils depends on them. **Oganath** is the one neighbor she regards as a colleague, since he too keeps a room in order, and the two have an understanding by which a weary customer goes to the springs and comes back to the bar. She tolerates **Krysocol**, whose buyers tip well and listen poorly. The party are guests to her, and she picks out the one who is most hurt within a few seconds.
+**Windfall** is their landlord, and Vertu sees her as a landlord who keeps the lower level full of paying guests. She respects the casino's rules, since a spa full of devils depends on them. **Oganath** is the one neighbor she regards as a colleague, since he too keeps a room in order, and the two have an understanding by which a weary customer goes to the springs and comes back to the bar. She tolerates **Krysocol**, whose buyers tip well and listen poorly. The party is a set of guests to her, and she picks out the one who is most hurt within a few seconds.
 
 > [!gamemaster]**DM Notes**
 >
