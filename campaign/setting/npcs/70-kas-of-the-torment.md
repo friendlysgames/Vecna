@@ -2,13 +2,13 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** The prisoner of the first unreality in **Vecna's Grasp**, who carries its manifested secret, the Sword of Kas.
+> - **Role:** The prisoner of the Torment of Kas unreality in **Vecna's Grasp**, who carries its manifested secret, the Sword of Kas.
 > - **Identity:** A neutral evil construct built in the likeness of **Kas**, he/him. He believes that he is the real vampire lord and that Vecna has won.
 > - **Affiliation:** None. **Vecna** holds him, and he serves no one.
 > - **Featured in:** **The War of Pandesmos** (Chapter 10), **Vecna's Grasp**, **Pandesmos**.
 > - **Stat block:** **Vampire**, which the chapter modifies. The chapter that uses him owns the statistics.
 
-Kas of the Torment is a sentient construct that Vecna built in the likeness of his old lieutenant **Kas** and chained in a ruined keep at the heart of the first unreality in **Vecna's Grasp**. The vampire lord's face, his memories of loyal service and his hatred of the Whispered One are all in the likeness, and the construct believes without doubt that he is the man himself, left here after Vecna's victory over every world. Shackled by all four limbs to an adamantine ball that no force can move, with the Sword of Kas slung across his back and no means of drawing it, he takes every visitor for one more of the servants and phantoms that Vecna sends to watch him suffer. Visitors who treat his grievance seriously find him listless and oddly courteous, and a visitor who names the place where he is imprisoned finds the one thing that Vecna could not remove from the likeness.
+Kas of the Torment is a sentient construct that Vecna built in the likeness of his old lieutenant **Kas** and chained in a ruined keep at the heart of the Torment of Kas unreality in **Vecna's Grasp**. The vampire lord's face, his memories of loyal service and his hatred of the Whispered One are all in the likeness, and the construct believes without doubt that he is the man himself, left here after Vecna's victory over every world. Shackled by all four limbs to an adamantine ball that no force can move, with the Sword of Kas slung across his back and no means of drawing it, he takes every visitor for one more of the servants and phantoms that Vecna sends to watch him suffer. Visitors who treat his grievance seriously find him listless and oddly courteous, and a visitor who names the place where he is imprisoned finds the one thing that Vecna could not remove from the likeness.
 
 ## Background
 

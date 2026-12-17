@@ -151,7 +151,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. The Chime stays in Chapter 2 as the draft has it (Kas retrieves it from a sanctum cabinet and Alustriel offers it to the party); the ruling stands and nothing is dropped. The Chime fails on Vecna in Chapter 11 (user ruling, session 5, repeated); Kas's NPC entry states it.
 - **No Sigil Penumbra page.** The user dropped it from the setting guide ("Why are we including the penumbra in the setting guide???"). If Chapter 11 is rewritten, its districts are the reference's three (the Lower, Clerk's and Guildhall wards).
 - **Pandemonium:** four layers (Pandesmos, Cocytus, Phlegethon, Agathion); Pandesmos is the first layer. The Chapter 9 portal's mechanism and arrival point are left unstated. Chapter 10's places are described on **Pandesmos** and **Vecna's Grasp** (Batch H; see "Chapter 10 (Batch H)" below).
-- **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna is undecided, and she has no part in Chapter 10 on any page (the war is not between Lolth and Miska). Lolth is the Spider Queen of Exandria.
+- **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna is undecided; under the Chapter 10 ruling her forces under Camlash take part in the war as a third army, independent of Vecna (the Lolth's Forces page still covers Chapter 2 only and is to be updated; the war is not between Lolth and Miska). Lolth is the Spider Queen of Exandria.
 - **Ker-arach** is "it" and "its" in the campaign files.
 
 ## Faerûn, Neverwinter, Evernight, the Underdark, the Vecnan cults and the hubs (user rulings, Batch G)
@@ -177,7 +177,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Titles:** the faction page is **The Ambush Force** so no published title names Kas; the outline's and DM 10's "Kas's Ambush Force" is the same army.
 - **Bases (from the Chapter 10 reference):** the Ruinous Citadel is the Ambush Force's forward supply depot and prison; the Ossuary Spire is the Last Guard's command post. The Ruinous Sea is the published adventure's name for the sea of chaotic energy. The Last Guard has no named commander.
 - **The three unrealities:** a hellscape version of Kas's homeland on Oerth (title Torment of Kas, secret the Sword of Kas), a conquered Neverwinter under a death-knight Neverember (Neverwinter's New King, secret the Crown of Neverwinter), and a multiverse of dead gods (Dead Gods, secret a blue feather). Titles and secrets are DM Notes only. Unrealities also appear in Chapter 11's dungeon; DM 07's Anya line about them in the final chapter is correct.
-- **Not on any page:** Lolth, Miska, Camlash, Vaeve, Naxa, Arekanz, Habbakuk, Keoland, Hurricane Tower, the Cliffside Redoubt, the Chime of Exile, the Penumbra.
+- **Not on any setting page** (the Chapter 10 NPC entries now name Camlash, Vaeve, Naxa, Arekanz, Habbakuk and Hurricane Tower): Miska, Keoland, the Cliffside Redoubt, the Chime of Exile, the Penumbra.
 
 ## Ritual components and devices
 

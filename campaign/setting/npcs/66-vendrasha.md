@@ -63,6 +63,6 @@ The three real driders who share the vestibule regard her as an eccentric who is
 - **Never:** She never leaves a question unanswered when it is about magic, never calls the webs anything but a structure, and never speaks ill of Althein.
 - **Sample lines:**
   - *Greeting:* "Oh, you're not one of ours. Technically, that's a problem. Which school of magic do you cast from?"
-  - *Business:* "I'd note that the tower is held by six anchors, four here and two above. They're rather good, if you've never studied webs."
+  - *Business:* "I'd note that the tower is held by six anchors, four here and two in the general's room. They're rather good, if you've never studied webs."
   - *Under pressure:* "That's the wrong answer. I'm sorry to say it, but it's the wrong answer."
   - *Of the webs:* "Do you see how the load travels through the strands? It's a very elegant design, and I'd like to have thought of it."

@@ -30,7 +30,7 @@ Its temper has one trigger. An intruder in the sea is a personal affront to the 
 
 Other chaos krakens live in the Ruinous Sea, and what they are to one another is not recorded. Vashishax keeps its own stretch of water near the beach and shows no interest in the rest of the sea.
 
-The armies on the shore are outsiders to it, and it counts **The Ambush Force** at the Ruinous Citadel, **Lolth's Forces** at the tower and **Vecna's Last Guard** at the bone spire as equally unimportant. The Citadel stands on its beach and is being eaten by its water, and the kraken sees nothing wrong with either fact. The party is, to it, one more group of outsiders. A group that stays out of the sea is a curiosity, and a group that enters it is a trespass.
+The armies on the shore are outsiders to it, and it counts **The Ambush Force** at the Ruinous Citadel, **Lolth's Forces** at the tower and **Vecna's Last Guard** at the Ossuary Spire as equally unimportant. The Citadel stands on its beach and is being eaten by its water, and the kraken sees nothing wrong with either fact. The party is, to it, one more group of outsiders. A group that stays out of the sea is a curiosity, and a group that enters it is a trespass.
 
 > [!gamemaster]**DM Notes**
 >
