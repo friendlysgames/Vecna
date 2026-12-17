@@ -3,12 +3,12 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** One of the two keepers of the Ossuary Spire in Chapter 10, who tends the working that holds the tower together for **Vecna's Last Guard**.
-> - **Identity:** A neutral elf archmage, she/her, nearly four hundred years old. She is a fanatic of the Whispered One because the Ritual of Remaking appears to promise her a life without end.
+> - **Identity:** A neutral elf archmage, she/her, more than four hundred years old. She is a fanatic of the Whispered One because the Ritual of Remaking appears to promise her a life without end.
 > - **Affiliation:** **Vecna's Last Guard**, and by faith the **Vecnan Cults**.
 > - **Featured in:** **The War of Pandesmos** (Chapter 10), **Pandesmos**, **Vecna's Last Guard**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Lyraelle is an elf archmage and one of the two keepers of the Ossuary Spire, the bone tower on the eastern ridge of **Pandesmos** from which **Vecna's Last Guard** takes its orders. She is nearly four hundred years old, a little past the middle of an elf's long life, and she joined the cult of the Whispered One because the Ritual of Remaking seemed to promise that she would never have to end. She keeps the working that holds the Spire's bones together, and she is usually found in its vestibule with her hands moving through the air, wearing robes that stay immaculate through a battle. Her eyes rest on nothing in particular, and visitors take that for distraction when it is nearer to calculation. She is courteous and patient, and those who have worked beside her say that nothing in the Spire has ever made her raise her voice.
+Lyraelle is an elf archmage and one of the two keepers of the Ossuary Spire, the bone tower on the eastern ridge of **Pandesmos** from which **Vecna's Last Guard** takes its orders. She is more than four hundred years old, a little past the middle of an elf's long life, and she joined the cult of the Whispered One because the Ritual of Remaking seemed to promise that she would never have to end. She keeps the working that holds the Spire's bones together, and she is usually found in its vestibule with her hands moving through the air, wearing robes that stay immaculate through a battle. Her eyes rest on nothing in particular, and visitors take that for distraction when it is nearer to calculation. She is courteous and patient, and those who have worked beside her say that nothing in the Spire has ever made her raise her voice.
 
 ## Background
 
@@ -26,7 +26,7 @@ Lyraelle is courteous in the unhurried manner of a woman who has never been late
 
 Beneath the calm she is fastidious to the point of discomfort. The Spire's bones, its frost and its screaming offend her sense of order, and she bears them as a price that was always in the contract. She is generous with her knowledge to any colleague who asks and merciless toward any who interrupt a working. A weave dropped half-finished costs years to rebuild, and she knows to the month how many she has left to spend. The nearest anyone has seen her come to losing her composure was the day a falling bone struck one of her anchors, and she answered with a single cold remark and went back to her work.
 
-Her fear of ending is three hundred years old and well managed. She has turned it into a method and hides it from the faithful by being exact where they are passionate. Her faith in the Ritual rests on arithmetic, and she does not allow herself to notice how little of the work she has been shown.
+Her fear of ending is a century old and well managed. She has turned it into a method and hides it from the faithful by being exact where they are passionate. Her faith in the Ritual rests on arithmetic, and she does not allow herself to notice how little of the work she has been shown.
 
 ## Connections
 
@@ -38,7 +38,7 @@ The Ritual of Remaking is her real authority. She trusts the cult's teaching onl
 
 > [!gamemaster]**DM Notes**
 >
-> - **First scene:** She stands in the vestibule with her hands moving through the air, weaving a spell, and she keeps weaving while Lord Malignus speaks. Only when he has finished does her gaze drift toward the party, without settling on anyone. She says the greeting below, and then the fight begins.
+> - **First scene:** She stands in the vestibule with her hands moving through the air, weaving a spell, and she keeps weaving while Lord Malignus speaks. Only when he has finished does her gaze drift toward the party, without settling on anyone. As he draws his greatsword she says the greeting below without turning from the working, and the fight begins.
 > - **Kind versus hostile:** She is polite and never kind, and she cannot be talked down. She answers no questions about the Ritual or the Spire and makes no offers. If a character asks how many of Vecna's generals have fallen, she answers that it does not alter the arithmetic, then resumes the working.
 > - **What she reveals:** Nothing. She holds no secret the party can learn, and no one in the Spire does. The party can read the Spire's purpose only from the way she defends it.
 > - **The Ritual's promise:** The cult's teaching that the faithful will live without end is false, because the remade multiverse has room for only Vecna's will. If a character tells her so, she answers that she checked the sums herself. She keeps weaving and does not waver, and her gaze stays on the speaker until the sentence is done.
