@@ -102,7 +102,7 @@ Built from the Kas profile in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.
 
 ### Fixed lines the voice must fit
 
-- Chapter 9, Daelilah (DM 07, line 13): "I saw potential in you when you were nothing but a frightened student. I saved you. Now, help me save the multiverse from a true tyrant." The shape is a measured statement, a flat three-word sentence, then the ask. Register B is built on that shape.
+- Chapter 9, Daelilah (DM 07, line 13): "I saw potential in you when you were nothing but a frightened girl bleeding among the dead. I saved you. Now, help me save the multiverse from a true tyrant." The shape is a measured statement, a flat three-word sentence, then the ask. Register B is built on that shape.
 - Chapter 2 draft, the plan speech: "I feared this outcome." "This is a *Chime of Exile*, capable of banishing even a deity if the circumstances are right. However, Vecna is too powerful to banish in his current state. We must weaken him first by dismantling the infrastructure that sustains his ritual." "Find Web's Edge. Eliminate Ker-arach." "You'll be the heroes of existence itself. How does that sound?" "Excellent work. The psychic network is severed, which means Vecna's ritual is already weaker than it was. We're making progress." Register A fits them: precise, qualified, step by step, with a flash of eagerness in the middle. The gruffness goes into delivery and the lines around them, never into rewording the draft's text.
 
 ### What changes between the registers
@@ -154,7 +154,7 @@ The change comes at the Chapter 9 reveal. The gruffness drops in one beat, and t
 - **Never:** He never shouts, pleads, gloats at length, explains his whole plan or admits fear. He never speaks of Vecna with respect. He never uses the cover's habits ("Obviously", "Yes, yes", fussing over planar detail).
 - **Sample lines:**
   - *Greeting (Chapter 9):* "Don't draw. You'll want to hear this first, and I'd rather you heard it standing."
-  - *Business (to Daelilah, fixed):* "I saw potential in you when you were nothing but a frightened student. I saved you. Now, help me save the multiverse from a true tyrant."
+  - *Business (to Daelilah, fixed):* "I saw potential in you when you were nothing but a frightened girl bleeding among the dead. I saved you. Now, help me save the multiverse from a true tyrant."
   - *Business (to Alustriel and Tasha):* "You have both been generous to me, and I thank you for it. Stay down, and you will live."
   - *Gatekeeper, on arrival:* "You took apart his generals for me, and I thank you for it. Now stand aside. Vecna is mine."
   - *Under pressure:* "You are standing in the doorway of the room where he waits. I won't ask twice."

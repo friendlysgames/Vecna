@@ -6,6 +6,6 @@ A character secret counts toward the final battle against Vecna for as long as i
 
 | # | Secret |
 | :---- | :---- |
-| 1 | **The Survivor's Debt.** During your final exam—a live hunt—your team was nearly wiped out by a powerful Aberration. A silent, cloaked figure intervened, dispatching the monster with impossible ease before vanishing. You feel an immense, unspoken debt. |
+| 1 | **The Survivor's Debt.** Months ago, while you were travelling alone and away from the rest of the party, before Anya's call, a creature slaughtered the mercenary band you had joined and left you dying on the ground. You woke to a cloaked figure who said, "I saved your life. A debt is owed. Expect me to collect," and then vanished. You feel an immense debt, and you do not know who the stranger was. |
 | 3 | **The Infernal Contract.** To acquire the knowledge needed to pass a particularly difficult exam on fiendish lore, you summoned a minor devil and made a deal. It gave you the answer in exchange for a future favor, saying it would call on you "when the Hells have need of you." |
 | 4 | **The Forbidden Text.** You secretly read a chapter from a forbidden tome in the Academy's restricted library. It described a theoretical "Ritual of Remaking" used to rewrite reality. You've been having nightmares about a single, baleful eye ever since. |

@@ -98,6 +98,6 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 - **Never:** He never shouts, pleads, gloats at length, explains his whole plan, or admits fear. He never speaks of Vecna with respect, and he never speaks of Narek.
 - **Sample lines:**
   - *Greeting (Chapter 9):* "Don't draw. You'll want to hear this first, and I'd rather you heard it standing."
-  - *Business (to Daelilah):* "I saw potential in you when you were nothing but a frightened student. I saved you. Now, help me save the multiverse from a true tyrant."
+  - *Business (to Daelilah):* "I saw potential in you when you were nothing but a frightened girl bleeding among the dead. I saved you. Now, help me save the multiverse from a true tyrant."
   - *Under pressure (Chapter 10):* "You took apart his generals for me, and I thank you for it. Now stand aside. Vecna is mine."
   - *Dismissal:* "You've been useful. That is all I needed of you."
