@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Trapped survivor in the lifeboat wreck on the starboard segment in Chapter 3, Daveras's best friend, and the keeper of the chapter's second secret.
-> - **Identity:** Blink dog, he/him.
+> - **Identity:** Lawful good blink dog, he/him.
 > - **Affiliation:** None. He is the companion of **Daveras** and the ward of **Redbud**.
 > - **Featured in:** **The Lambent Zenith's Last Voyage** (Chapter 3), **The Astral Sea**.
 > - **Stat block:** **Blink Dog**. The chapter that uses him owns the statistics.

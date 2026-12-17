@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Lolth's representative at Web's Edge and Ker-arach's handler in Chapter 2. She raises the alarm when the party enters the Sacred Web Hall.
-> - **Identity:** A yochlol, she/her.
+> - **Identity:** A chaotic evil yochlol, she/her.
 > - **Affiliation:** **Lolth's Forces**.
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Underdark and Web's Edge**, **Lolth's Forces**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

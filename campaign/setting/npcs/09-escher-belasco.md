@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Information broker of the Corpse Market in Chapter 1, the party's way to a stable Crevice of Dusk, and the father of Morana Belasco.
-> - **Identity:** A human vampire spawn, he/him.
+> - **Identity:** A neutral evil human vampire spawn, he/him.
 > - **Affiliation:** None. He keeps to the Corpse Market in **Evernight**, whose old pacts forbid violence.
 > - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1), **Evernight**, **The Party**.
 > - **Stat block:** **Vampire Spawn**. The chapter that uses him owns the statistics.

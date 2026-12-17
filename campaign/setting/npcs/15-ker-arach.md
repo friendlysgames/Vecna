@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The first general of the General Hunt, Vecna's Resonance Weaver, hunted at Web's Edge in Chapter 2.
-> - **Identity:** A spiderdragon, it/its.
+> - **Identity:** A chaotic evil spiderdragon, it/its.
 > - **Affiliation:** **Lolth's Forces** venerate it. In truth it is a general of **Vecna**.
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Underdark and Web's Edge**, **Lolth's Forces**, **The General Hunt**.
 > - **Stat block:** None is given here. The chapter that uses it owns it.

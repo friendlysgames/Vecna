@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Captain of the war machine Venatrix in Chapter 8. She offers the party a ride to the Red Belvedere in exchange for help with a goristro, and she decides what becomes of the unicorn Sterling.
-> - **Identity:** An erinyes devil, she/her.
+> - **Identity:** A lawful evil erinyes devil, she/her.
 > - **Affiliation:** None. She serves no archduke and sells to anyone who pays. She leads **Kypris** and **Mykale**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **Avernus**, **The Red Belvedere**.
 > - **Stat block:** **Erinyes**. The chapter that uses her owns the statistics.

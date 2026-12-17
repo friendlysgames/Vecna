@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Guide and ally in Chapter 3. She is the captain of the wrecked *Lambent Zenith*, the one survivor who knows the pass phrase for the safe room's wards, and the only one who has seen the creature in Havock's heart.
-> - **Identity:** A deva, a Celestial, she/her, captain of a spelljamming galleon.
+> - **Identity:** A lawful good deva, a Celestial, she/her, captain of a spelljamming galleon.
 > - **Affiliation:** The crew of the *Lambent Zenith*.
 > - **Featured in:** **The Lambent Zenith's Last Voyage** (Chapter 3), **The Astral Sea**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

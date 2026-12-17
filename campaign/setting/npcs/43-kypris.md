@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Engineer and driver of the war machine Venatrix in Chapter 8. She carries the party across Avernus once **Nykaia** strikes the deal.
-> - **Identity:** An erinyes devil, she/her.
+> - **Identity:** A lawful evil erinyes devil, she/her.
 > - **Affiliation:** None. She serves no archduke and follows **Nykaia**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **Avernus**.
 > - **Stat block:** **Erinyes**. The chapter that uses her owns the statistics.

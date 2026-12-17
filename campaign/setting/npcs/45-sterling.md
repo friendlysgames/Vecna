@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The captive "treasure" of Chapter 8. He is the unicorn in the iron cage on the goristro's back, and the party can free him or watch the erinyes cut off his horn.
-> - **Identity:** A unicorn, he/him.
+> - **Identity:** A lawful good unicorn, he/him.
 > - **Affiliation:** None. He is a prisoner of **Nykaia**'s crew and a native of a fey wood.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **Avernus**.
 > - **Stat block:** **Unicorn**. The chapter that uses him owns the statistics.

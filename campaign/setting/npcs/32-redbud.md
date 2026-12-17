@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Rooted guardian of the lifeboat wreck on the starboard segment in Chapter 3, a gatekeeper who asks the party to clear the grell nest before it moves its roots.
-> - **Identity:** Treant, it/its.
+> - **Identity:** Chaotic good treant, it/its.
 > - **Affiliation:** Formerly the guardian of the *Verdant Branch*, the ship of **Daveras**.
 > - **Featured in:** **The Lambent Zenith's Last Voyage** (Chapter 3), **The Astral Sea**.
 > - **Stat block:** **Treant**. The chapter that uses it owns the statistics, including its movement speed of 0 feet.

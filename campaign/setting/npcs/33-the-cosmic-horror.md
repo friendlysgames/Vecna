@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A general of Vecna, the Divine Corruptor, hunted in the Heart of Havock in Chapter 3.
-> - **Identity:** A unique Aberration of immense power, chaotic evil, it/its.
+> - **Identity:** A unique Aberration of immense power, neutral evil, it/its.
 > - **Affiliation:** **Vecna**. It serves no one else and has no followers.
 > - **Featured in:** **The Lambent Zenith's Last Voyage** (Chapter 3), **The Astral Sea**, **The General Hunt**.
 > - **Stat block:** None is given here. The chapter that uses it owns it.

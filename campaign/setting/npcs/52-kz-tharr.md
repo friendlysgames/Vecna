@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The devil on the winning streak in the Viridian Den. The party can expose him or beat him to earn **Rezran Agrodro**'s favor.
-> - **Identity:** A barbed devil, he/him, and a house player of the Viridian Den.
+> - **Identity:** A lawful evil barbed devil, he/him, and a house player of the Viridian Den.
 > - **Affiliation:** **Rezran Agrodro** and **The Red Belvedere**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**.
 > - **Stat block:** **Barbed Devil**. The chapter that uses him owns the statistics.

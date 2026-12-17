@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The general of Chapter 8. She is the host who welcomes the party in the lobby of the Red Belvedere, the proprietor who lets them try to win a pit master's favor, and the Forge Master who defends the Master Soul Anchor in the Ruby Sanctum.
-> - **Identity:** A winged tiefling, she/her, the Champion of Tiamat and a contracted general of Vecna. Patches of multicolored scales glitter on her skin, and her tailcoat shimmers in the colors of the Dragon Queen.
+> - **Identity:** A chaotic evil winged tiefling, she/her, the Champion of Tiamat and a contracted general of Vecna. Patches of multicolored scales glitter on her skin, and her tailcoat shimmers in the colors of the Dragon Queen.
 > - **Affiliation:** **Forces of Tiamat**. She holds a contract with Vecna, but her loyalty belongs to Tiamat alone.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

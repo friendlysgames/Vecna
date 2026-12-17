@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Master of the Viridian Den and one of the five pit masters of the Red Belvedere. He grants the dragon-claw mark to patrons who win 1,000 talons in his den or who rid it of a cheat.
-> - **Identity:** A green abishai, he/him, whom the patrons call "Snake Eyes".
+> - **Identity:** A lawful evil green abishai, he/him, whom the patrons call "Snake Eyes".
 > - **Affiliation:** **Windfall** and **The Red Belvedere**. A devoted follower of **Tiamat**, as the abishai of **Forces of Tiamat** all are.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** **Green Abishai**. The chapter that uses him owns the statistics.

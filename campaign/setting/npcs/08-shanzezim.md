@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Guardian of the old workshop in the catacombs beneath Neverdeath Graveyard in Chapter 1, hostile at first and an ally to any party that talks before it fights.
-> - **Identity:** A marid, he/him.
+> - **Identity:** A chaotic neutral marid, he/him.
 > - **Affiliation:** None now. He was bound to the Waterclock Guild, which has vanished.
 > - **Featured in:** **Return from Neverdeath Graveyard** (Chapter 1), **Neverwinter**, **Vecnan Cults**.
 > - **Stat block:** **Marid**. The chapter that uses him owns the statistics.

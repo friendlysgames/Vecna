@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The Secret Keeper in Chapter 7. He guards the Tome of Lost Time in the crypt vault, and the party can fight him or talk him into freeing himself.
-> - **Identity:** A false lich and empowered simulacrum of Acererak, he/him.
+> - **Identity:** A neutral evil false lich and empowered simulacrum of Acererak, he/him.
 > - **Affiliation:** Acererak, whose tomb and guardian were leased to Vecna. He owes Vecna no loyalty.
 > - **Featured in:** **Tomb of Wayward Souls** (Chapter 7), **The Isle of Serpents**, **Oerth**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Master of the Alabaster Racetrack and one of the five pit masters of the Red Belvedere. He offers the party a rigged race and grants the dragon-claw mark to those who keep their end of the deal.
-> - **Identity:** A white-furred rakshasa, he/him, who passes among the patrons as an elf in a stylish white suit.
+> - **Identity:** A lawful evil white-furred rakshasa, he/him, who passes among the patrons as an elf in a stylish white suit.
 > - **Affiliation:** **Windfall** and **The Red Belvedere**. He keeps a grudging allegiance to **Tiamat** and does not worship her.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** **Rakshasa**. The chapter that uses him owns the statistics.
