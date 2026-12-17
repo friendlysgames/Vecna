@@ -137,6 +137,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Avernus** is the first layer of the Nine Hells; the title on the page is "Avernus". **Archduke Zariel** rules it (the title is gender-neutral for every archduke of the Nine; she/her where a pronoun is needed). Tiamat holds her own domain there. The party reaches Avernus by a portal from the Wizards Three's sanctum in Sigil.
 - **The Red Belvedere** is Windfall's casino, rededicated to Tiamat, with a tunnel to her lair. Five themed rooms and their pit masters are Chapter 8's: pages say only that there are five rooms run by pit masters. The currency is talons; a talon curse is the chapter's: pages give no curse rule. The Soul Anchors and the Master Soul Anchor are forged in the Ruby Sanctum beneath the casino.
 - **Windfall** is she/her (the NPC profile was changed to match), a tiefling, Champion of Tiamat, the "Forge Master", a general of Vecna.
+- **Chapter 8 rulings** (user, session 5): **Oganath, the ice devil bartender of the Wyrmsong Cantina, holds Rudolph's Infernal Contract**; entries say only that he keeps it and names its price to Rudolph in private, and the chapter owns the terms. **Vexia** (bone devil, three-dragon ante, the route to Nyssa) and **Kz'tharr** (barbed devil, loaded dice, the Viridian Den) come from the earlier write-up and get entries. **The write-up's way of earning Rezran's favor through Kz'tharr is right**: spot the swap of weighted dice, produce the dice or reveal them with *Detect Magic*, or beat him fairly at Triple Hydra, alongside the published 1,000-talon route. Windfall is she/her and the Master Soul Anchor replaces the rod piece. No secrets are learnable in Chapter 8.
 - **Tiamat's forces** are a legion of followers: abishai, dragons and cultists. Her alliance with Vecna is temporary and business-like, with no stated terms; she may act from annoyance at the disruption rather than loyalty.
 
 ## Sigil, Pandemonium and Lolth's Forces (user rulings, Batch F)
@@ -219,7 +220,7 @@ Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is 
 | 5 | Lord Byron Weathermay, Lady Virginia Weathermay, Docteur Germain d'Honaire, Creature Strahd, Alchemist Strahd (Vasili von Holtz), Sofya Kovachi (all fresh) |
 | 6 | Lord Soth, Caradoc, Leedara (all fresh) |
 | 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak, Abalahin, The Jade Serpent Guardians, The Spirit Lights (user ruling, session 5: Abalahin, the Guardians and the Spirit Lights added; Acererak gets no entry) |
-| 8 | Windfall, Tiamat, Nykaia, the five pit masters, Oganath |
+| 8 | Windfall, Tiamat, Nykaia, Kypris, Mykale, Sterling, the five pit masters (Kaylan Renaudon, Khai Kiroth, Nyssa Otellion, Rezran Agrodro, Uvashar), Vexia, Kz'tharr, Oganath, Krysocol, Vitia, Vertu, Drekarvynix (user rulings, session 5: the extra speakers, Vexia and Kz'tharr from the earlier write-up, and Drekarvynix added) |
 | 9 | Kas (revealed), Velgar Vera |
 | 10 | Kas (gatekeeper), Vaeve, Naxa, Lord Malignus, Lyraelle |
 | 11 | Vecna the Archlich, the real Mordenkainen, Dabus, Sphinx of Lore |
