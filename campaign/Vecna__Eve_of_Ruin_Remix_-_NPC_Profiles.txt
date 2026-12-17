@@ -477,26 +477,186 @@ The Spirit Lights
    * Morale. They do not fight. A light that is struck goes out, its neighbors hold still for a breath, and the light is back in the branches before the party leaves.
    * Relationships. They are the voice of Rerak's longing, though they do not know his name and call him the master of the tomb. They hang in the glade anchored to Abalahin and vanish if he dies. They are indifferent to the party and point toward the Jade Serpent Guardians with a single remark.
 Chapter 8: The Dragon Queen's Pride
-Windfall, Champion of Tiamat (General)
+Nykaia
 * Roleplaying Information
-   * Resonance. The flamboyant showman villain. The players shouldn't just fight her; they should feel like they're trying to upstage her in her own casino. She is deadly, but her style and flair are her primary characteristics.
-   * Emotions. Ostentatious pride, charismatic charm, artistic flair, explosive rage when her performance is ruined.
-   * Motivations. To serve and glorify Tiamat. To manage the most successful and decadent establishment in all the Hells. To complete her Soul Anchor project for Vecna, seeing it as another grand performance.
-   * Inspirations. The Joker (as a showman), Handsome Jack (Borderlands 2) for his massive ego and charm that masks utter ruthlessness.
+   * Resonance. The smooth, dangerous dealmaker. The players should meet a charming scavenger captain who offers a fair bargain with a smile and keeps it to the letter, and who makes refusing her feel unprofitable more than unsafe. She is a businesswoman first and a devil second, and she is never in a hurry.
+   * Emotions. Easy confidence and calculation, with a dry amusement at mortal naivety. Beneath them sit a long bitterness at the commander who sold her squad's lives and a hunger to command a war band of her own.
+   * Motivations. To keep her independence and grow her wealth. To win the favor of a powerful war leader without serving one. To command an infernal war band one day. To make every bargain she strikes worth more to her than to the other side, and to keep it once it is struck.
+   * Inspirations. Mal Reynolds (Firefly), a salvage captain who sells whatever pays and keeps his word once it is given. Boba Fett (Star Wars), a professional who honors a contract absolutely and does not waste a shot.
 * Character Information
-   * Persona. She is the ultimate host, a being of immense charm and charisma. To her patrons, she is the heart of the party. Deep down, she is a being of absolute devotion to her goddess, and all her actions are a form of worship.
-   * Morale. She prefers to let her pit masters and security handle trouble. She sees direct combat as messy and bad for business. If confronted in her sanctum, however, she will fight with dazzling and deadly skill, treating the battle as her grand finale.
-   * Relationships. A champion and devotee of Tiamat. A contracted general of Vecna. The proprietor of the Red Belvedere and master of the pit masters.
+   * Persona. To the world, she is polite, direct and transactional, a captain who names her terms before her name. To her crew, she is fair and demanding, and she shares the take evenly. Deep down, she is a soldier whose own commander left her to die, and she trusts nothing in the Hells except a bargain made aloud and kept.
+   * Morale. She fights only when it pays or when someone threatens her crew. If the odds turn she surrenders or withdraws without shame and offers terms, and she keeps any deal she makes, even one made at the point of a weapon. She does not break a contract and does not forgive a broken one.
+   * Relationships. Captain of the Venatrix and leader of Kypris and Mykale, whom she keeps loyal by paying them fairly. She serves no archduke and sells to any who pay. She knows the Red Belvedere as a landmark and the one neutral roof in Avernus, and she does not gamble there. She treats the unicorn Sterling as cargo with a price, and she respects mortals who prove competent and honest.
+Kypris
+* Roleplaying Information
+   * Resonance. The unflappable engineer. The players should meet a driver who says little, knows exactly what the war machine can take, and treats a screaming furnace, a goristro and a boarding party with the same flat patience. She is the steady center of a loud crew.
+   * Emotions. Steady calm, a dry irritation at anyone who touches her controls, and a mechanic's pride in a machine she rebuilt herself. A deep weariness runs under all of it.
+   * Motivations. To keep the Venatrix running and fed. To keep her crew alive long enough to find a workshop with a roof. To be paid for parts before anyone is paid for glory.
+   * Inspirations. Imperator Furiosa (Mad Max: Fury Road), a driver who says little, knows her rig down to the bolts and has it moving before anyone asks.
+* Character Information
+   * Persona. To the world, she is a pale, silent erinyes with grease on her hands who drives and says "Hold on." To her crew, she is the one who is never wrong about the engine, and they trust her for it. Deep down, she is tired of running and would trade the crew's whole share of glory for a roof and a workbench, and she has never told Nykaia.
+   * Morale. She does not leave the helm in a fight unless the machine is lost, and she gets the Venatrix out before she gets herself out. If the crew loses she surrenders last and says nothing, and she drives where she is told.
+   * Relationships. Mechanic and driver of the Venatrix. Nykaia is the captain who pays for parts first, and Mykale is the gunner whose enthusiasm she restrains with a safety catch. She is indifferent to Sterling, whom she counts as cargo, and to the party, whom she counts as passengers.
+Mykale
+* Roleplaying Information
+   * Resonance. The overeager gunner. The players should meet a bright, loud, delighted young devil who loves her weapons, explains them to anyone who stands still, and talks about a living creature's horn the way a child talks about a prize. She is easy to like and the one on the crew who does the most damage.
+   * Emotions. Excitement, a hunger to be noticed and remembered, and a gunner's cheerful ruthlessness. Disappointment hits her fast and passes faster.
+   * Motivations. To win a powerful war leader's favor with the unicorn's horn. To prove that her crew is worth a legion. To fire the infernal screamer at something that deserves it. To never again be the only survivor of a gun crew.
+   * Inspirations. Jayne Cobb (Firefly), a mercenary gunner whose love of his weapons shows in every sentence and who is the least careful member of his crew.
+* Character Information
+   * Persona. To the world, she is a grinning gunner who hangs off a harpoon gun and asks to see what everyone carries. To her crew, she is the eager youngest, loved and kept away from the fuel. Deep down, she is the only survivor of her gun crew, and she wants a victory that someone will remember.
+   * Morale. She fights first and thinks later, and she shouts the whole time. If the crew is losing she surrenders at once, loudly, and means it. She cannot hold a grudge for longer than the next chance to shoot something.
+   * Relationships. Gunner and weapons specialist of the Venatrix. She looks up to Nykaia, calls her Captain and takes being overruled with a sulk that lasts about a minute. She follows Kypris's orders at the helm and hears about half of them. She sees Sterling as an ingredient and the party as extra hands.
+Sterling
+* Roleplaying Information
+   * Resonance. The desperate captive. The players should meet a beautiful, terrified creature in an iron cage who has a name and a voice and begs plainly to be let out, while every other voice in the scene treats him as a thing. He asks for nothing but the door.
+   * Emotions. Terror, shame at begging, and a stubborn dignity under both. His gratitude, when it comes, is overwhelming and half disbelieving.
+   * Motivations. To be freed and to leave the Hells. To learn whether the elves of his wood survived. To keep his horn.
+   * Inspirations. The Unicorn (The Last Unicorn), a creature of the old world caged among cheats and desperate to be let out and go home.
+* Character Information
+   * Persona. To the world, he is a white unicorn with a gilded mane in an iron cage, flinching from every devil. To those who free him, he is a gentle, formal and grateful creature who stays close and says thank you in two languages. Deep down, he is a guardian who stayed behind to cover his wood's retreat, and he has never forgiven himself for being caught.
+   * Morale. He does not fight while he is caged. He begs plainly in Celestial and Elvish and does not lie, bargain or threaten. Once freed he stays close to whoever freed him, and he bolts from the first devil who looks at him.
+   * Relationships. A prisoner, taken from a demon war band's goristro by the erinyes crew of the Venatrix. Mykale talks to him most, and he has not understood a word she says about his horn. He trusts the party as soon as the cage opens and wants news of the elves of his wood.
+Windfall
+* Roleplaying Information
+   * Resonance. The flamboyant showman villain with a grieving zealot under the costume. The players shouldn't just fight her; they should feel they are trying to upstage her in her own casino. She is deadly, but her style and flair are her primary characteristics, and when the act ends the devotion beneath it should show.
+   * Emotions. Ostentatious pride, charismatic charm, artistic flair and explosive rage when her performance is ruined, together with an exacting zeal for Tiamat and a private grief for Sardior that she shares with her goddess alone.
+   * Motivations. To serve and glorify Tiamat, and to run the most successful and decadent house in all the Hells as an act of worship. To complete the Soul Anchors for Vecna as another grand performance. To use Vecna's ritual to restore Sardior, the ruby dragon that Tiamat lost, which she has told no one.
+   * Inspirations. The Joker (as a showman) for a villain who treats his crimes as theater. The Emcee (Cabaret) for a welcome so warm and generous that the guest forgets to ask what the house is built on.
+* Character Information
+   * Persona. To the world, she is the ultimate host, a being of immense charm who remembers every regular's name and favorite game and treats each new face as the guest of honor. To those she trusts, which means Tiamat and the staff who have never failed her, she is a demanding and exacting director who drops the patter and expects flawless service. Deep down, she is a zealot of absolute devotion whose every act is worship, who grieves for a dragon she never met, and who means to give the Dragon Queen back what the First World took.
+   * Morale. She prefers to let her pit masters and pit fiends handle trouble, because direct combat is messy and bad for business. If confronted in her sanctum, she fights with dazzling and deadly skill and treats the battle as her grand finale. She never flees and never yields to the party. If Tiamat restrains her she obeys without protest, and if Tiamat commands her to fight on she fights to the end.
+   * Relationships. A champion and devotee of Tiamat, who is her goddess and her only authority. A contracted general of Vecna and the Forge Master of the Soul Anchors, though she gives him a contract's loyalty and no more. The proprietor of the Red Belvedere and the master of its five pit masters, among them Khai Kiroth, who chafes under her leadership.
+Kaylan Renaudon
+* Roleplaying Information
+   * Resonance. The courteous connoisseur of a hunger that cannot be filled. The players should feel a host's warmth with something starved behind it, and understand that the house rules are all that stand between this polite man and them. He is a danger the casino has fenced in, and he watches the fog in his maze with real pleasure.
+   * Emotions. Gleeful anticipation, patient hunger, and a gratitude toward Windfall that is the nearest thing to loyalty he has. Ease while the house rules shield him from hunters, and a flicker of old wariness whenever he meets one.
+   * Motivations. To feed on Soul Coins, because each one he consumes leaves him hungrier. To keep the sanctuary Windfall gave him from the hunters who drove him off the Material Plane. To watch patrons lose themselves in the halls he designed.
+   * Inspirations. Hannibal Lecter (The Silence of the Lambs), the courteous connoisseur who treats appetite as a matter of taste. Count Dracula (Bram Stoker's Dracula), the aristocratic predator who is gracious to his guests.
+* Character Information
+   * Persona. To the world, he is the austere, fanged keeper of the Stygian Maze, a patient host who sells entry to his halls and watches the fog from behind a window. To those he trusts, he is a polite and even warm companion, and a loyal servant of the tiefling who sheltered him. Deep down, he is a starving, hunted thing that has found a place where nobody may drive a stake into him, and he will do whatever it takes to keep it.
+   * Morale. He keeps his composure and his sword sheathed on the casino floor, because the pit fiends kill brawlers and the house is the only safe place he knows. His courtesy thins only when Soul Coins are mentioned, and it returns within a breath. A threat to Windfall's house or to his place in it is the one thing that would end his calm.
+   * Relationships. A vampire in the service of Windfall, who employed him to design the Stygian Maze and whom he thanks for his safety. He pays Tiamat the courtesy the house requires and no more. He finds Khai Kiroth's arena crude, and he is wary of hunters.
+Khai Kiroth
+* Roleplaying Information
+   * Resonance. The boisterous gladiator who treats every conversation as a bout. The players should feel a crowd-pleasing menace. He is friendly, he is loud, and he would kill them cheerfully if the match called for it. His grumbling about Windfall shows that the pit masters are not of one mind.
+   * Emotions. Exuberance, an appetite for bloodshed, pride in his arena, a rival's irritation at Windfall, and an old gladiator's need to be watched.
+   * Motivations. To fight and to watch fighting, and to dedicate every death in the coliseum to Tiamat. To prove he is the strongest of the pit masters. To have the Dragon Queen's notice, which is why he keeps the crowd.
+   * Inspirations. Quintus Lentulus Batiatus (Spartacus: Blood and Sand), the arena master who loves the roar of the crowd and resents the patron above him. Falstaff (Henry IV), for the volume, the appetite and the laugh.
+* Character Information
+   * Persona. To the world, he is a booming red devil whose amplified voice calls every match and whose laughter fills the arena. To those who fight well, he is a generous host who remembers their names and pays what he promises. Deep down, he is a gladiator who died on the sand and has never stopped needing a crowd, and he suspects that the Dragon Queen's champion is not the strongest person in her house.
+   * Morale. In the arena he fights ruthlessly but cheerfully, praising his opponents' skill and mocking their failures in the same breath. He is testing the party and not trying to kill them, and he concedes the bout once they have beaten him down without killing him. Outside a sanctioned bout he obeys the house rules, because the pit fiends kill brawlers.
+   * Relationships. A red abishai of Tiamat's legion who runs the Scarlet Coliseum for Windfall, whom he resents. Devoted to Tiamat above anyone. He regards the other pit masters as lesser fighters and has little time for their games.
+Nyssa Otellion
+* Roleplaying Information
+   * Resonance. The cold examiner who is never beaten and wishes someone would beat her. The players should feel that she is judging each of them, that she cheats and thinks it a fair test of attention, and that the only way to win her respect is to see what she hides.
+   * Emotions. Stoic composure, haughty boredom, a narrow contempt for those who fail to notice, and a rare, wide delight when somebody does.
+   * Motivations. To remain unbeaten in games of strategy and intellect. To find an opponent who can see through her. To give Dragon's Pride only to those worth seating, and to serve Tiamat as the Dragon Queen's cunning in the Red Belvedere.
+   * Inspirations. Professor Moriarty (the Sherlock Holmes stories), who plays games of intellect and respects only the mind that can see through him. Spock (Star Trek), for the level, unhurried stoicism.
+* Character Information
+   * Persona. To the world, she is a lean, blue-scaled devil who walks the aisles of the Cerulean Hall with her hands clasped behind her back, haughty and silent, watching for a worthy opponent. To those who impress her, she is a gracious loser who thanks them for the best match she has had in a long while. Deep down, she is a mind that has won every game for so long that winning has gone flat, and the only defeat she enjoys is the one that exposes her.
+   * Morale. She does not rattle. A loss on the board, a public accusation and a pit fiend at her shoulder all get the same level stare. She asks for proof of any accusation and concedes with a wide smile when it is correct. If she wins she scoffs, collects and walks on, and she never reacts with violence.
+   * Relationships. A blue abishai of Tiamat's legion who runs the Cerulean Hall for Windfall. Vexia, the hall's house player, holds the expert section for her and serves as the first test of any challenger. She regards the other pit masters as lesser minds, and she thinks little of Windfall's showmanship.
+Vexia
+* Roleplaying Information
+   * Resonance. The charming card-table devil who is always selling the next hand. The players should like her, enjoy beating her, and slowly notice that she hates her post and has her own reasons to see Nyssa exposed.
+   * Emotions. Easy charm over a steady resentment, a card sharp's delight in a clean bluff, and a debtor's stubborn, private ambition.
+   * Motivations. To keep winning at her table while her service lasts. To work off the debt that bound her to the Cerulean Hall and rise in rank by merit, as bone devils are meant to. To see Nyssa lose one hand she should have won.
+   * Inspirations. Becky Sharp (Vanity Fair), the clever, charming climber who resents the station she was dealt. Bret Maverick (Maverick), the card sharp who wins by reading the table.
+* Character Information
+   * Persona. To the world, she is the friendliest devil in the Hells, a gaunt, long-fingered dealer whose patter fills the head table of the Cerulean Hall's expert section. To those she trusts, she is a frank, funny and bitter colleague who will drop a hint and never be caught having done so. Deep down, she is a bone devil who gambled away her prospects to Nyssa and suspects, without proof, that the game was never fair.
+   * Morale. She plays to win and takes a loss with a compliment and a sulk afterward. She will not accuse a pit master, because she cannot prove it and the debt is hers. If the party exposes Nyssa she is delighted and takes care not to show it.
+   * Relationships. A bone devil in the house service of Nyssa Otellion, to whom she owes years of work. She is the first test between a challenger and the pit master. She works for the house that Windfall runs and thinks little of the other rooms' devils.
+Rezran "Snake Eyes" Agrodro
+* Roleplaying Information
+   * Resonance. The floor boss who loves a clever win. The players should feel that Rezran is a friendly shark who has seen every trick, enjoys a good one and will still take their last talon. He should feel like a pit boss who is never off shift.
+   * Emotions. Avarice, amusement, a gambler's real pleasure in luck and nerve, and a thin, patient annoyance when his own house cheats him.
+   * Motivations. To make the Viridian Den the most profitable room in the casino. To stand as near Tiamat's hoard as a devil of his rank can. To see fortune favor the bold, and to take the house's cut when it does.
+   * Inspirations. Lando Calrissian (Star Wars) for his easy charm and his gambler's morals. Sam "Ace" Rothstein (Casino) for a casino boss who watches every table and never leaves the floor.
+* Character Information
+   * Persona. To the world, he is a grinning green abishai who glides between the tables, claps winners on the back and sympathizes with losers. To those who impress him, he is a generous host who rewards a clean win and a clever cheat alike. Deep down, he is a devout treasurer of Tiamat who wants a house with her hoard behind it and prays over every tall stack of talons.
+   * Morale. Rezran never fights on the floor. If violence starts he steps away from the table and lets the pit fiends do their work. He keeps his word to a patron who earns his favor and will not take it back. He has no loyalty to a cheat who is caught, even one of his own.
+   * Relationships. A pit master who answers to Windfall and a devoted follower of Tiamat, whose hoard he covets. He hired Kz'tharr, a barbed devil, as a house player and has grown tired of his winning streak. He is on easy but cool terms with the other pit masters, and he thinks Nyssa Otellion takes games too seriously.
+Kz'tharr
+* Roleplaying Information
+   * Resonance. The loud winner who is not what he seems. The players should find him a bully to beat, a boaster to catch and a cheat who is more frightened than he sounds.
+   * Emotions. Swagger, greed, a thin panic under the swagger, and the stubborn pride of a devil who has finally been the winner.
+   * Motivations. To keep the biggest stack of talons in the room. To be looked at and envied. To avoid, at any price, going back to the stables.
+   * Inspirations. Biff Tannen (Back to the Future) for a bully who wins by cheating and brags about it all the way down.
+* Character Information
+   * Persona. To the world, he is the luckiest, loudest devil in Avernus, with a stack of talons and a laugh to match. To those who challenge him, he is a blustering denier who will say anything to keep the dice in his hands. Deep down, he is a former jockey who tasted winning once and cannot bear to stop.
+   * Morale. Kz'tharr does not fight. He knows what the pit fiends do to anyone who starts a brawl, so he blusters, denies and accuses instead. When the proof is produced he shouts that he is being robbed, and when the pit fiends take hold of him he goes limp and keeps shouting.
+   * Relationships. A house player hired by Rezran Agrodro, whose standing order he has ignored for two hours. A former jockey in the stables of the Alabaster Racetrack. He is under no pit master's protection when he is caught.
+Uvashar
+* Roleplaying Information
+   * Resonance. The suave tempter. The players should feel charmed and watched in the same breath, as if a friendly stranger with an excellent deal has been studying them since they walked in. The pleasure he takes in the game is real.
+   * Emotions. Amusement, appetite, a cat's patience and a collector's interest in what mortals do when they think nobody is looking. Disappointment when a mortal bores him.
+   * Motivations. To watch mortals choose when they are offered a shortcut. To keep the Alabaster Racetrack as a stage he rules, without kneeling to Tiamat. To see deals kept, and to reward those who keep them.
+   * Inspirations. Littlefinger (Game of Thrones) for a schemer who works through other people's greed. Hannibal Lecter (The Silence of the Lambs) for fine food, good manners and the feeling that the host is studying his guests.
+* Character Information
+   * Persona. To the world, he is an elf in a stylish white suit, friendly and a little too sure of himself, with a trick to win a thousand talons at the track. To those who keep their word, he is a tiger-furred host in a private box, with a table of food and a lazy, appreciative laugh. Deep down, he is a rakshasa who tests mortals for his own entertainment and wants a house of his own that answers to nobody.
+   * Morale. Uvashar does not fight. He treats combat as a failure of manners, and the pit fiends would kill a brawler in any case. When he is exposed he drops the deal, scolds the person who exposed him for spoiling the fun, praises their eye and leaves to find another group. He honors a deal he has promised to honor, even when the party's behavior irritates him.
+   * Relationships. A pit master who answers to Windfall and keeps a grudging allegiance to Tiamat without worshiping her. He shares a taste for cheats with Rezran Agrodro and rivals Nyssa Otellion as the casino's schemer. The barbed devils who ride his nightmares, and the pit fiend who guards the stables, answer to him.
+Oganath
+* Roleplaying Information
+   * Resonance. The patient creditor. The players should meet a frost-blue bartender who is courteous, unhurried and very good at his craft, and who knows who owes what in this casino. He is never a threat on the floor. The only unease he brings is the contract he has been holding for Rudolph.
+   * Emotions. Calm, a cold professional pride, dry amusement at mortals and devils alike, steady patience, and a flat dislike of anything that disturbs his room.
+   * Motivations. To run the best bar in the Hells and keep it neutral. To hear what the officers and patrons of every faction say across his counter. To earn the Soul Coins that buy standing in the hierarchy he left. To meet Rudolph, whom he has been waiting for, and name the price of the contract he keeps.
+   * Inspirations. Gus Fring (Breaking Bad), a polite, exact professional whose patience is the most dangerous thing about him. Lloyd the bartender (The Shining), a bartender who has the guest's drink ready before the guest asks.
+* Character Information
+   * Persona. To the world, he is a tall ice devil with frost-blue skin who pours drinks, chills them with a claw and treats every patron, whatever their rank, with the same level courtesy. To those who drink with him, he is a listener who remembers every order and every grievance and gives away none of them. Deep down, he is a captain who left the front to learn what the war is really about and to build a stake of his own, and a devil who thinks a contract is the one honest thing in the Hells.
+   * Morale. He does not fight on the casino floor, because his trade depends on the house rules and the pit fiend in the room enforces them. If a brawl starts he steps back from the bar and lets the fiend work. If he is threatened over the contract he stays courteous and says that it will keep. He is not afraid of the party, and he does not act against Rudolph's companions.
+   * Relationships. An employee of Windfall, who hired him for the Wyrmsong Cantina and leaves the bar to him. A former officer of the legions, now a neighbor to Krysocol, Vitia and Vertu in Dragon's Pride. The holder of Rudolph's Infernal Contract, which he keeps and has been waiting to discuss with its signer, to whom alone he names its price. The party are customers to him, except for Rudolph.
+Krysocol
+* Roleplaying Information
+   * Resonance. The gilded salesman with a hook in every sale. The players should meet a preening, charming jeweler whose work is magnificent and whose attention is flattering, and then sense that every piece he sells is a trap he finds funny.
+   * Emotions. Vanity, a hunger for admiration, a smug private delight in the curse he does not disclose, quick wounded pride when his work is slighted, and contempt for customers who cannot tell a good cut from a bad one.
+   * Motivations. To be admired as the finest lapidary in the Hells. To sell to the richest patrons in Avernus and be paid in Soul Coins and talons. To keep the curse in his work undisclosed, because the joke only runs while the buyer does not know. To stay in Dragon's Pride, where the clientele never counts its money.
+   * Inspirations. Gilderoy Lockhart (Harry Potter), a vain showman who sells his own legend to anyone who will admire it. Mr. Gold (Once Upon a Time), a dealer whose bargains always carry a price the buyer did not read.
+* Character Information
+   * Persona. To the world, he is a sleek rakshasa in shimmering teal robes behind a counter of his own jewelry, who greets every patron as a connoisseur and explains the history of each stone at length. To those who admire his craft, he is a generous teacher who will talk about a cut for an hour and show the stones he thinks worthy. Deep down, he is a predator of mortals who has found the oldest way of hunting, selling them what they want, and who enjoys it most when he is not there to see what happens.
+   * Morale. He does not fight, because the house rules and the pit fiends protect his shop. A customer who insults his work or handles a stone roughly is refused service. If he is accused of selling a cursed piece, he answers that it was forged in Hell and that this is the whole of his warranty, and he never returns talons or removes a curse. If a fight breaks out in Dragon's Pride he puts his jewelry in a case and stays behind his counter.
+   * Relationships. A tenant of Windfall's in Dragon's Pride, who has never asked what is in his work. A regular at Oganath's bar and a neighbor of Vitia and Vertu. A seller to the party, who are customers and little else to him.
+Vitia
+* Roleplaying Information
+   * Resonance. The soft sell. The players should meet a warm, winged host in a white robe who makes rest sound like a gift they have earned and an extra hour sound like the only reasonable choice. She is never frightening, and she is the easiest devil in Dragon's Pride to say yes to.
+   * Emotions. Warmth, appetite for comfort, easy amusement, a glow of satisfaction when a guest sinks into the water, and a quick flicker of hurt when someone treats her as a servant.
+   * Motivations. To keep every guest in the springs a little longer than they planned. To be loved by her regulars. To earn the Soul Coins and talons that Dragon's Pride's patrons never count. To keep her partner Vertu from turning the spa into a clinic.
+   * Inspirations. Mrs. Lovett (Sweeney Todd), a cheerful hostess who sells comfort and always takes a profit. Madam Rosmerta (Harry Potter), a warm landlady who knows every regular's drink and every regular's secret.
+* Character Information
+   * Persona. To the world, she is a tall erinyes in a white robe behind the spa's counter, with wings folded close and a low, kind voice, who talks every guest into the hot springs. To those who stay, she is a generous host who gives away a free cup of citrus tea and remembers the scars each guest hides. Deep down, she is a camp attendant who learned that a tired soldier will pay anything for an hour of kindness, and who has made a trade of it without ever meaning to be cruel.
+   * Morale. She does not fight, because the house rules protect her spa. If a brawl begins in her steam she says "Not in my water, darlings," and steps between the guests while the pit fiend in the room deals with the troublemakers. If she is threatened she goes pale and quiet and moves behind the counter. She is not afraid of the party, but she dislikes anything that spoils a guest's rest.
+   * Relationships. A partner and friend of Vertu, with whom she runs Virtuous Vices and bickers every hour of the day. A tenant of Windfall's in Dragon's Pride. A neighbor of Krysocol and Oganath, both of whom send her customers. The party are guests to her, and the easiest guests she has had in a long while, because they are always tired.
+Vertu
+* Roleplaying Information
+   * Resonance. The stern healer. The players should meet a brisk, winged attendant in a black robe who runs the spa by the clock and tells them exactly what they need, and then discover that she is the more honest of the two partners and the one who actually mends them.
+   * Emotions. Discipline, pride in work done properly, a steady worry for guests who run themselves ragged, quick irritation at guests who ignore her instructions, and a dry affection for Vitia that she hides.
+   * Motivations. To see every guest leave the spa properly rested and not a minute short. To keep the schedule and the standards of Virtuous Vices. To keep Vitia from selling hours that a guest does not need. To earn the Soul Coins and talons that keep the spa open and the rest honest.
+   * Inspirations. Nurse Ratched (One Flew Over the Cuckoo's Nest), a nurse whose ward runs by the clock and who is certain that her regimen is right. Mrs. Hughes (Downton Abbey), a stern housekeeper whose strictness is a form of care.
+* Character Information
+   * Persona. To the world, she is a tall erinyes in a black robe with her hair bound tight, who stands at the end of the counter with an hourglass and tells each guest how long, how hot and in what order. To those who follow her instructions, she is the best healer in Dragon's Pride, who watches every pulse and sends no one out the door too soon. Deep down, she is a camp attendant who watched too many officers die of getting up too early, and she believes that rest done wrong is a kind of killing.
+   * Morale. She does not fight, because the house rules apply to everyone in the casino, herself included, and she will not strike first. A guest who ignores her instructions is refused the rest of the treatment, and a guest who starts a fight is ordered out while the pit fiend in the room does the rest. If anyone lays a hand on Vitia she steps in front of her without a word, and she is a trained warrior of the legions in spite of the robe.
+   * Relationships. A partner and friend of Vitia, with whom she runs Virtuous Vices and quarrels every hour of the day. A tenant of Windfall's in Dragon's Pride. A neighbor of Oganath and Krysocol. The party are guests to her, and she sees at a glance which of them is hurt.
 Tiamat
 * Roleplaying Information
-   * Resonance. A literal force of nature. Her appearance should be an earth-shattering moment. The players should feel utterly insignificant in her presence. She is not a villain to be fought, but a cosmic power to be negotiated with or survived.
-   * Emotions. Divine arrogance, greed, impatience, fury, a flicker of ancient memory regarding the First World.
-   * Motivations. To hoard wealth and power. To see her will done throughout the planes. To not be inconvenienced by the squabbles of lesser beings like Vecna, especially when it disrupts her operations.
+   * Resonance. A literal force of nature. Her appearance should be an earth-shattering moment, even though she shows herself only as five voices and a crowd of eyes in crystal. The players should feel utterly insignificant in her presence. She is not a villain to be fought but a cosmic power to be negotiated with or survived.
+   * Emotions. Divine arrogance, greed, impatience and fury, with a flicker of ancient memory regarding the First World and Sardior that surfaces when the heads fall out of step.
+   * Motivations. To hoard wealth and power. To see her will done throughout the planes. To not be inconvenienced by the squabbles of lesser beings like Vecna, especially when they disrupt her operations or threaten a creation she still counts as hers.
    * Inspirations. Smaug (The Hobbit) scaled up to godhood. A being of pure, primal draconic avarice.
 * Character Information
-   * Persona. She is the five-headed Dragon Queen, a god of evil. Her five heads may bicker, but they are one being.
+   * Persona. To the world, she is the five-headed Dragon Queen, a god of evil whose voices hiss from the walls and whose word ends arguments. To those who serve her well, she is a patron who counts every offering and rewards the ones that please her. Deep down, she is an ancient maker who lost her first and finest creation, and she keeps her five heads quarreling over small things so that none of them has to speak of it.
    * Morale. She is a god. She has no need for morale. She will act with absolute power to remove any annoyance, but she can be reasoned with if the appeal is made to her self-interest and pride.
-   * Relationships. She has a temporary, business-like alliance with Vecna. She is the master of Windfall.
+   * Relationships. She has a temporary, business-like alliance with Vecna and no loyalty to him. She is the master of Windfall, whom she values as a tool and indulges as a mourner. She keeps a courteous distance from Asmodeus and a domain of her own in Avernus, where her abishai serve as her agents.
+Drekarvynix
+* Roleplaying Information
+   * Resonance. The courteous wall. The players should meet a vast, unhurried dragon who sends them away in a formal voice and expects to be obeyed, and who can be moved only by a reason that serves his goddess. He is the last door before Tiamat, and he treats it as the most important in the Hells.
+   * Emotions. Pride in his post, serene contempt for visitors, ancient patience, devotion to Tiamat, and a short, hot irritation when someone questions his orders or asks twice.
+   * Motivations. To keep the tunnel closed to anyone whose business Tiamat would not welcome. To be seen by the Dragon Queen as a guard worthy of the post. To keep the noise of the casino out of her lair. To let through anyone whose reason serves her.
+   * Inspirations. The Guardian of the Gates (The Wizard of Oz), an officious doorkeeper who turns visitors away until they give a reason he can accept. Mr. Carson (Downton Abbey), a proud servant whose dignity is bound up in guarding the house.
+* Character Information
+   * Persona. To the world, he is an ancient red dragon who fills the narrow tunnel south of the Ruby Sanctum from wall to wall and tells every visitor to leave. To those who give a worthy reason, he is a formal, grave host who steps aside without comment and warns them that the Dragon Queen has no patience for a poor one. Deep down, he is a servant who loves his post, who believes that guarding a goddess's door is a higher thing than any hoard, and who fears only that she might one day find it unguarded.
+   * Morale. He attacks any visitor who steps past him without a reason that serves Tiamat, and he fights to kill. He does not follow anyone back toward Dragon's Pride, because his orders cover the tunnel and nothing past its mouth, and he returns to his post when they are gone. He does not beg, bargain or flee, and he is not afraid of the party.
+   * Relationships. A servant of Tiamat, who set him in the tunnel and whose lair he guards. He admits Windfall, whom Tiamat named her champion, without a word. A grudging neighbor of the Red Belvedere, whose noise he resents. He knows the abishai who carry Tiamat's tokens along the tunnel and passes them without comment. The party are visitors who have mistaken the door.
 Chapter 10: The War of Pandesmos
 Vaeve & Naxa
 * Roleplaying Information
