@@ -223,7 +223,7 @@ Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is 
 | 6 | Lord Soth, Caradoc, Leedara (all fresh) |
 | 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak, Abalahin, The Jade Serpent Guardians, The Spirit Lights (user ruling, session 5: Abalahin, the Guardians and the Spirit Lights added; Acererak gets no entry) |
 | 8 | Windfall, Tiamat, Nykaia, Kypris, Mykale, Sterling, the five pit masters (Kaylan Renaudon, Khai Kiroth, Nyssa Otellion, Rezran Agrodro, Uvashar), Vexia, Kz'tharr, Oganath, Krysocol, Vitia, Vertu, Drekarvynix (user rulings, session 5: the extra speakers, Vexia and Kz'tharr from the earlier write-up, and Drekarvynix added) |
-| 9 | Kas (revealed), Velgar Vera |
+| 9 | Kas (revealed), Malaina, Alustriel and Tasha (Chapter 9 beats in their Chapter 2 entries), Velgar Vera (user ruling, session 5: Velgar is the only new entry) |
 | 10 | Kas (gatekeeper), Vaeve, Naxa, Lord Malignus, Lyraelle |
 | 11 | Vecna the Archlich, the real Mordenkainen, Dabus, Sphinx of Lore |
 | Sigil | The gazetteer and side-quest cast, last batch, after the gazetteer is checked |
