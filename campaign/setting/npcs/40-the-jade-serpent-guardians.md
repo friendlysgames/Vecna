@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The guardians of the chamber in Chapter 7 that holds the island's sacred scimitar. They attack anyone who enters and become friendly when appeased. The central statue speaks for all three.
-> - **Identity:** Three jade constructs. The central statue is a six-armed, serpent-bodied warrior, she/her. The two cobra statues are her attendants, it/its.
+> - **Identity:** Three jade constructs. The central statue is a six-armed, serpent-bodied warrior, she/her. The two cobra statues are her attendants, it/its each.
 > - **Affiliation:** Formerly the guardians of the island's shrine to the serpent spirits, now bound to Acererak's tomb.
 > - **Featured in:** **Tomb of Wayward Souls** (Chapter 7), **The Isle of Serpents**, **Oerth**.
 > - **Stat block:** None is given here. The chapter that uses them owns the statistics. The central statue is a Construct built on the marilith and each cobra a Construct built on the spirit naga.
@@ -24,13 +24,13 @@ The central statue is formal and slow, a keeper in the old sense who greets visi
 
 The two cobras are quicker and plainer, and they answer a beat after the central statue, in fewer words, like attendants who stopped needing instruction long ago. Where she speaks of the island, they speak of the rooms, naming each place by what it does to a traveler.
 
-Beneath the courtesy the guardians carry a keeper's grief. They count each death in the chamber as a breach of their purpose, and they have counted a good many. The central statue's eyes show the state of the binding, glowing white while the compulsion holds and fading to the color of lamplit jade when it eases. News that the island's people still live undoes the formality in her at once, and she asks question after question until the cobras remind her that the visitors have other places to be.
+Beneath the courtesy the guardians carry a keeper's grief. They count each death in the chamber as a breach of their purpose, and they have counted a good many. The central statue's eyes show the state of the binding, glowing white while the compulsion holds and fading to the color of lamplit jade when it eases. News that the island's people still live undoes the formality in her at once, and she asks question after question until she remembers that the visitors have other places to be.
 
 ## Connections
 
 **Laysa Matulin** is the person the guardians most want to hear of without knowing it. A descendant of the island's original people, she leads the expedition that has come to reclaim what Acererak took, and her existence tells the central statue that the shrine's people survived. The scimitar in the central statue's hand is one of the treasures Laysa seeks. **Talo Yieria** and **Vogren Starcloak** teach the rule of exchange on which the shrine's custom of offerings rests, that nothing is taken from the island without something given in return. They would recognize the statues' courtesy at once.
 
-**Acererak** is the thief who took them, and the central statue speaks of him as the bone mage and never by name. They have never seen **Rerak** and know nothing of the tomb beyond the two rooms beside their own. The **Spirit Lights** in the forest glade tell passing visitors that the jade serpents crave offerings. That remark is the only warning anyone in the tomb gives about them. **Abalahin**, the grove-guardian who stands in that glade, was carried off in the same devastation, and the central statue remembers the grove he kept.
+Acererak is the thief who took them, and the central statue speaks of him as the bone mage and never by name. They have never seen **Rerak** and know nothing of the tomb beyond the two rooms beside their own. **The Spirit Lights** in the forest glade murmur, where passing visitors can overhear, that the jade serpents crave offerings. That remark is the only warning anyone in the tomb gives about them. **Abalahin**, the grove-guardian who stands in that glade, was carried off in the same devastation, and the central statue remembers the grove he kept.
 
 > [!gamemaster]**DM Notes**
 >
@@ -78,4 +78,4 @@ Beneath the courtesy the guardians carry a keeper's grief. They count each death
 - **Never:** They never speak first, never speak of the island, and never contradict the central statue.
 - **Sample lines:**
   - *Business:* "The wind comes from both walls, and it does not stop."
-  - *The hall:* "Eight instruments, and all of them play at once."
+  - *The hall:* "Eight instruments, and all of them play at once. Then they are only instruments."
