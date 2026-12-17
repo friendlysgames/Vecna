@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> - **Role:** Master of the Alabaster Racetrack and one of the five pit masters of the Red Belvedere. He offers the party a rigged race and grants the dragon-claw mark to those who keep their end of the deal.
+> - **Role:** Master of the Alabaster Racetrack and one of the five pit masters of the Red Belvedere. He offers the party a rigged race and grants the dragon-claw mark to a party that rigs the race and keeps the secret.
 > - **Identity:** A lawful evil white-furred rakshasa, he/him, who passes among the patrons as an elf in a stylish white suit.
 > - **Affiliation:** **Windfall** and **The Red Belvedere**. He keeps a grudging allegiance to **Tiamat** and does not worship her.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
@@ -32,7 +32,7 @@ Under the charm is a patient predator who has learned that wealth and fear come 
 
 **Windfall** is his landlady, and he admires her theatrical instincts, which he finds a closer match to his own than he would say. She does not ask him to worship her goddess, and he does not ask her why the casino needs so many pit fiends. **Tiamat** receives his deference and nothing else. He regards the Dragon Queen as the owner of the street the casino stands on, and he prefers to be at a distance when she thinks about her rents.
 
-**Rezran Agrodro** shares his fondness for a cheat, though Rezran enjoys the coin and Uvashar enjoys the fear. The two have never discussed the difference. **Nyssa Otellion** is the casino's other schemer, and Uvashar, who tempts others to cheat, regards her habit of cheating herself as a failure of imagination. **Kz'tharr**, a barbed devil, rode for him for a season before taking up the dice in the Viridian Den, and Uvashar considers the change a promotion, since a jockey who gambles on his own steed is a jockey with something to watch. The barbed devils of the stables and the pit fiend that guards them answer to him and enjoy the work.
+**Rezran Agrodro** shares his fondness for a cheat, though Rezran enjoys the coin and Uvashar enjoys the fear. The two have never discussed the difference. **Nyssa Otellion** is the casino's other schemer, and Uvashar, who tempts others to cheat, regards her habit of cheating herself as a failure of imagination. **Kz'tharr**, a barbed devil, rode for him for a season before taking up the dice in the Viridian Den, and Uvashar considers the change a promotion, since a jockey who gambles his wages is a jockey with something to watch. The barbed devils of the stables and the pit fiend that guards them answer to him and enjoy the work.
 
 > [!gamemaster]**DM Notes**
 >

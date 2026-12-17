@@ -26,7 +26,7 @@ Beneath the swagger he is frightened of going back to the stables. The streak is
 
 ## Connections
 
-**Rezran Agrodro** hired him, tolerated him and now waits for him to be caught. Kz'tharr takes the tolerance for friendship and the waiting for admiration, and he believes that the pit master has never noticed anything. He is wrong on both counts, since Rezran noticed the dice within the hour and has left a house player of long standing to be caught by strangers because the house cannot be seen to accuse its own. **Uvashar** employed him as a jockey and considers his departure a promotion, since a devil who gambles on his own races is a devil who would have been entertaining to watch.
+**Rezran Agrodro** hired him, tolerated him and now waits for him to be caught. Kz'tharr takes the tolerance for friendship and the waiting for admiration, and he believes that the pit master has never noticed anything. He is wrong on both counts, since Rezran noticed the dice within the hour and has left a house player of long standing to be caught by strangers because the house cannot be seen to accuse its own. **Uvashar** employed him as a jockey and considers his departure a promotion, since a devil who gambles his wages is a devil who would have been entertaining to watch.
 
 The pit fiends who keep the room's order mean nothing to Kz'tharr until the evening ends badly, and they are the reason that he never fights. He knows what they do to a brawler and what they do to a cheat who has been caught. **Windfall** has never heard of him and would not remember his name if she had.
 
