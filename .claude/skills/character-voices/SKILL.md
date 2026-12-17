@@ -3,7 +3,7 @@ name: character-voices
 description: >
   How named characters in the Vecna: Eve of Ruin remix speak: a voice profile per NPC (sound,
   sentence shape, word choice, how personality shows in speech, quirks, signature phrases, what they
-  never say, sample lines). The framework and roster are in place; approved voices for Chapters 1 to 3 and 7 are in voices/ (session 5).
+  never say, sample lines). The framework and roster are in place; approved voices for Chapters 1 to 3, 7 and 8 are in voices/ (session 5).
   Further profiles are drafted chapter by chapter, with the user's approval. Load it whenever writing
   or revising NPC dialogue, qna answers, readaloud speech, or social blocks, and whenever a DM needs
   to perform a character at the table. Works with vecna-voice, which sets the narration around the
