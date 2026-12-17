@@ -16,7 +16,7 @@ Kas, in disguise, saved Daelilah, and she does not know it was him. The vampire 
 
 Rudolph has a pre-existing, unresolved pact with a devil. It comes due when the party is in the one place the devil can easily collect: Avernus.
 
-- **Developments (Chapter 8):** While the party is at the Red Belvedere, the devil who made the deal (or its superior) finds Rudolph. The favor is to help them rig a race, steal something from a rival, or eliminate another casino patron. This puts Rudolph in a compromising position right when the party needs to be focused on finding **Windfall**.
+- **Developments (Chapter 8):** While the party is at the Red Belvedere, Oganath, the devil who made the deal, finds Rudolph at the Wyrmsong Cantina. The favor is to help them rig a race, steal something from a rival, or eliminate another casino patron. This puts Rudolph in a compromising position right when the party needs to be focused on finding **Windfall**.
 
 ## 4. The Forbidden Text (Anya)
 
