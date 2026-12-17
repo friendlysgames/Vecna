@@ -8,7 +8,7 @@
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **Avernus**.
 > - **Stat block:** **Erinyes**. The chapter that uses her owns the statistics.
 
-Mykale is the weapons specialist of the Venatrix, the youngest erinyes of its crew and by a long way the loudest. She works the harpoon guns and the infernal screamer, a writhing torso of melting wax with a barbed crank in its back, and she talks about each of them to anyone who stands still. She was the only one of her gun crew to leave the battlefield where her legion died, and she has been hungry for a victory that someone will remember ever since. The unicorn on the goristro's back is the nearest she has come to one. She has worked out that his horn is a ritual ingredient that powerful war leaders will pay for in favor, and she is the crew's most ardent advocate for keeping it. She is easy to like, which makes her the more dangerous of the three, because she has never counted the cost of a shot.
+Mykale is the weapons specialist of the Venatrix, the youngest erinyes of its crew and by a long way the loudest. She works the harpoon guns and the infernal screamer, a writhing torso of melting wax with a barbed crank in its back, and she talks about each of them to anyone who stands still. Of her gun crew she was the only one to leave the battlefield where her legion died, and she has been hungry ever since for a victory that someone will remember. The unicorn on the goristro's back is the nearest she has come to one. By her reckoning his horn is a ritual ingredient that powerful war leaders will pay for in favor, and she is the crew's most ardent advocate for keeping it. She is easy to like, and that makes her the most dangerous of the three, since she has never counted the cost of a shot.
 
 ## Background
 
@@ -22,13 +22,13 @@ She named the infernal screamer the singer, and she reads its crank like a dial.
 
 Mykale is bright, loud and delighted by almost everything that can be pointed at something else. She explains a weapon to a stranger as another person might share a secret, with her hands moving and her voice rising, and she asks to see what each of the party carries before she asks their names. She is quick to enthusiasm and quicker to disappointment, and the second passes faster than the first. Her crew finds her tiring and cannot imagine the Venatrix without her.
 
-She does not hate anything. The unicorn is an ingredient to her, as a stag is a haunch to a hunter, and she describes his horn with the same warmth that she would a favorite gun. She is astonished when anyone asks what he wants. In a fight she shoots first and thinks later, and shouts throughout. When the crew is losing she surrenders at once, loudly and with real alarm, and means every word. Under the noise she wants to be the person at the center of a war leader's table, and her one real fear is that she will be the last of her crew a second time.
+She does not hate anything, and the unicorn is an ingredient to her, as a stag is a haunch to a hunter. She describes his horn with the same warmth that she would a favorite gun, and she is astonished when anyone asks what he wants. In a fight she shoots first and thinks later, and shouts throughout. When the crew is losing she surrenders at once, loudly and with real alarm, and means every word. Under the noise she wants to be the person at the center of a war leader's table, and her one real fear is that she will be the last of her crew a second time.
 
 ## Connections
 
 **Nykaia** is the captain she looks up to and calls Captain at every turn. Nykaia overrules her without heat, and Mykale sulks for about a minute and starts again. **Kypris** is the engineer whose orders she hears about half of and whose safety catches she regards as a personal challenge. The two have never quarreled, since Kypris has never answered back.
 
-**Sterling** is the nearest thing she has to a project, and she has talked to him more than anyone else aboard, in a language he does not speak, telling him how valuable he is. She does not mean any unkindness. She is bewildered that he trembles. The party is a pair of strong hands, and she would like to see what they carry. **Avernus** is her only home, and she likes it. The Blood War is the one thing in it she has ever wished to win.
+**Sterling** is the nearest thing she has to a project, and she has talked to him more than anyone else aboard, in a language he does not speak, telling him how valuable he is. She means no unkindness by it and is bewildered that he trembles. The party is a set of strong hands, and she would like to see what they carry. **Avernus** is her only home, and she likes it. The Blood War is the one thing in it she has ever wished to win.
 
 > [!gamemaster]**DM Notes**
 >
