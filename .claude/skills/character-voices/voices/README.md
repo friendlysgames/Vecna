@@ -7,3 +7,4 @@ Approved voice docs, one per chapter, named `chNN-slug.md` and written to the te
 | `ch01-return-from-neverdeath-graveyard.md` | Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Kendri Nex, Shanzezim, Escher Belasco, Newmy | approved (session 5) |
 | `ch02-the-wizards-three.md` | Alustriel Silverhand, Tasha, Kas (two registers), Malaina van Talstiv, Ker-arach (does not speak), Gertrude, Ylellith, Maaltok, Sril Brayspoke | approved (session 5) |
 | `ch03-the-lambent-zeniths-last-voyage.md` | Tivvum, Torvin Shadowmantle, Mirelle, Inda Malayuri, Figaro, Ilren, Kycera Duskstride, Lysan, Zastra, Daveras, Cirit, Ikasa, Redbud, the Cosmic Horror (does not speak) | approved (session 5) |
+| `ch07-tomb-of-wayward-souls.md` | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak, Abalahin, the Jade Serpent Guardians, the Spirit Lights | approved (session 5) |
