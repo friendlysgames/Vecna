@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Pit master of the Cerulean Hall in Chapter 8. She grants the mark that opens Dragon's Pride to anyone who beats her at dragonchess or sees through her cheating.
-> - **Identity:** A blue abishai, she/her.
+> - **Identity:** A lawful evil blue abishai, she/her.
 > - **Affiliation:** The staff of **The Red Belvedere**, in the service of **Windfall** and the **Forces of Tiamat**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

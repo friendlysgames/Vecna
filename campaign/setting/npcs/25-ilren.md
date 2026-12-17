@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Hidden villain of the stern camp in Chapter 3. It is the interim leader the survivors trust, the cause of their monster attacks, and the reason their first mate has locked himself away.
-> - **Identity:** A death slaad, an Aberration, it/its. The camp knows it as a giff.
+> - **Identity:** A chaotic evil death slaad, an Aberration, it/its. The camp knows it as a giff.
 > - **Affiliation:** None. It answers only to its own amusement.
 > - **Featured in:** **The Lambent Zenith's Last Voyage** (Chapter 3), **The Astral Sea**.
 > - **Stat block:** None is given here. The chapter that uses it owns it.

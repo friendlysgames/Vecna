@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Pit master of the Scarlet Coliseum in Chapter 8. He grants the mark that opens Dragon's Pride to any party that wins three bouts in his arena and then beats him in a fourth.
-> - **Identity:** A red abishai, he/him.
+> - **Identity:** A lawful evil red abishai, he/him.
 > - **Affiliation:** The staff of **The Red Belvedere**, in the service of **Windfall** and the **Forces of Tiamat**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

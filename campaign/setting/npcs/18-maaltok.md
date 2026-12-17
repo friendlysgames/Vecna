@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Guard of the prison cells at Web's Edge in Chapter 2.
-> - **Identity:** A nalfeshnee demon, he/him.
+> - **Identity:** A chaotic evil nalfeshnee demon, he/him.
 > - **Affiliation:** **Lolth's Forces**. He once served the demon lord Graz'zt.
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Underdark and Web's Edge**, **Lolth's Forces**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

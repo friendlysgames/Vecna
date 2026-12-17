@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Patron in Chapter 2 and in the sanctum between generals, betrayer in Chapter 9, and final gatekeeper at the Cave of Shattered Reflection in Chapter 10.
-> - **Identity:** A human vampire lord, he/him, known as Kas the Betrayer and also as the Destroyer. He holds the Hand and the Eye of Vecna, wears the *Crown of Lies* and plays the archmage Mordenkainen.
+> - **Identity:** A neutral evil human vampire lord, he/him, known as Kas the Betrayer and also as the Destroyer. He holds the Hand and the Eye of Vecna, wears the *Crown of Lies* and plays the archmage Mordenkainen.
 > - **Affiliation:** **The Wizards Three** (secretly Kas). From Chapter 10 he leads **The Ambush Force**.
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Betrayer Revealed** (Chapter 9), **The War of Pandesmos** (Chapter 10), **Sigil, the City of Doors**, **Pandesmos**, **Vecna's Grasp**.
 > - **Stat block:** None is given here. The chapters that use him own it.

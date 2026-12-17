@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Alustriel's wife, and the only one in the sanctum who is secretly wary of "Mordenkainen". She returns after the party's first general and is the first to notice that something is wrong.
-> - **Identity:** She/her. A retired adventurer and former assassin.
+> - **Identity:** Neutral good, she/her. A retired adventurer and former assassin.
 > - **Affiliation:** None. She shares Alustriel's sanctum but is not one of **The Wizards Three**.
 > - **Featured in:** **The Wizards Three** (Chapter 2), **Sigil, the City of Doors**.
 > - **Stat block:** None is given here. The chapters that use her own it.

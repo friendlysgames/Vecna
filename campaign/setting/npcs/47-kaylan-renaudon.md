@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Pit master of the Stygian Maze in Chapter 8. He grants the mark that opens Dragon's Pride to any party that brings him three Soul Coins.
-> - **Identity:** A vampire, he/him. He is undead and not a devil.
+> - **Identity:** A lawful evil vampire, he/him. He is undead and not a devil.
 > - **Affiliation:** The staff of **The Red Belvedere**, in the service of **Windfall**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

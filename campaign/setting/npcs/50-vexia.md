@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** House player of the Cerulean Hall in Chapter 8. She holds the head table of the expert section, and a challenger who beats her there draws the attention of **Nyssa Otellion**.
-> - **Identity:** A bone devil, she/her.
+> - **Identity:** A lawful evil bone devil, she/her.
 > - **Affiliation:** The staff of **The Red Belvedere**, in the service of **Nyssa Otellion**.
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8), **The Red Belvedere**, **Avernus**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
