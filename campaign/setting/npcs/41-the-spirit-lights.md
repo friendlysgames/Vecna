@@ -57,7 +57,7 @@ One remark points toward **The Jade Serpent Guardians** and another toward the l
 *A murmuring handful of lights that talk to each other in old, bent sentences and never to the party.*
 
 - **Sound:** Whispers that carry only to the one who stands closest, thin and breathy, overlapping, so that one light seems to finish another's line. The pace is unhurried and the volume never rises above a whisper. All five have the same voice.
-- **Sentence shape:** Short and bent, with the verb or the object first ("Steal not", "Illusions are we", "can you find"), about 11 words, and no contractions. They make statements and ask questions of no one in particular. They never ask for an answer.
+- **Sentence shape:** Short and bent, with the verb or the object first ("Steal not", "Illusions are we", "can you find"), about 11 words, and no contractions apart from the "Wouldn't" in the second remark. They make statements and ask questions of no one in particular. They never ask for an answer.
 - **Word choice:** Old and plain, the vocabulary of a book read many times: "master", "this place", "crave", "born", "wander". They call the tomb's master "the master" and themselves "we". They use no names and no jargon.
 - **Swearing:** *Never · n/a · n/a.* They have no harsh words at all.
 - **Personality in speech:** Indifference shows as lines that never turn toward the listener. Longing shows as every remark leaning toward leaving or toward somewhere else. Warning shows as an instruction with no reason given. Self-knowledge shows as a flat statement of what they are, delivered in the tone of a trap warning.
