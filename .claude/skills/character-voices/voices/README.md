@@ -11,4 +11,4 @@ Approved voice docs, one per chapter, named `chNN-slug.md` and written to the te
 | `ch08-the-dragon-queens-pride.md` | Nykaia, Kypris, Mykale, Sterling, Windfall, Kaylan Renaudon, Khai Kiroth, Nyssa Otellion, Vexia, Rezran Agrodro, Kz'tharr, Uvashar (two registers), Oganath, Krysocol, Vitia, Vertu, Tiamat (five voices), Drekarvynix | approved (session 5) |
 | `ch09-the-betrayer-revealed.md` | Velgar Vera (Kas, Alustriel, Tasha and Malaina keep their Chapter 2 voices) | approved (session 5) |
 | `ch10-the-war-of-pandesmos.md` | Vaeve, Naxa, Vashishax (does not speak), Camlash, Althein, Vendrasha, Rachazz (two registers), Lord Malignus, Lyraelle, Kas of the Torment, Neverember of the New King, Arekanz (does not speak) | approved (session 5) |
-| `ch11-the-spire-of-secrets.md` | Vecna (whisper, chorus and writing registers) | approved (session 5) |
+| `ch11-the-spire-of-secrets.md` | Mordenkainen (the real one), the Dabus (rebus, does not speak aloud), the Forgetter, the Echo of the Curator of Whispers, the Erinyes of the Pillars, the Corrupted Planetar, the Sphinx of Lore, Vecna (whisper, chorus and writing) | approved (session 5) |
