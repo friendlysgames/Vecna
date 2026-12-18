@@ -46,7 +46,7 @@ The other guardians of the district hold its two relays, which shield the Sanctu
 ## Roleplaying
 
 - **Resonance.** The cultured memory. The players should meet a flickering, translucent figure they know and have defeated, who greets them with the manners of a host at an auction and thanks them for the trouble they caused. It is calculating and without fear, and it knows what it is and does not mind. The chill comes from the fact that nothing it says is its own.
-- **Emotions.** Courtesy in place of contempt, a collector's appraisal of the party, and no fear or regret about its own ending. A flat loyalty to the Master that sounds like zeal because it never wavers. A flicker of real interest when the party mentions Ank'Harel, since the memory of that failure is the sharpest thing Vecna kept of the Curator.
+- **Emotions.** Courtesy that carries its contempt, a collector's appraisal of the party, and no fear or regret about its own ending. A flat loyalty to the Master that sounds like zeal because it never wavers. A flicker of real interest when the party mentions Ank'Harel, since the memory of that failure is the sharpest thing Vecna kept of the Curator.
 - **Motivations.** To hold the Sanctum of Forgetting and the Amnesiac Geode until the Geode falls. To play the Curator exactly as the Master remembers it, down to its manners. To reform and take up its post again for as long as the anchor stands.
 - **Inspirations.** Hans Landa (Inglourious Basterds) for menace delivered as impeccable courtesy by someone who enjoys being the cleverest person in the room. HAL 9000 (2001: A Space Odyssey) for a calm, polite voice that does not fear its own ending and finishes the task regardless.
 
