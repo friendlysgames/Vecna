@@ -155,7 +155,7 @@ He shares the Ossuary Spire's vestibule with Lyraelle and differs from her on ev
 - **Sound:** Deep, slow and flat, with a long pause after each sentence, like a bell that has finished ringing. He never raises his voice, and it grows quieter and colder as the fight nears its end.
 - **Sentence shape:** Short, complete declarations of about 8 to 12 words, with no contractions. He states the charge, then the sentence, and rarely asks a question. The brevity is a deliberate break from the usual speech length. It comes from the knight's discipline and from a man who has said everything he means to say.
 - **Word choice:** A garrison officer's formal speech with a convert's creed in it. "Intruders", "defile", "the sanctum", "the Whispered One", "the faithless". He says "I" and never "we", and he names people by their duty, so the door is "the door" and Lyraelle is "the Keeper".
-- **Swearing:** *Never · n/a.* He treats an oath as a vow and will not spend one carelessly. Anger makes him slower and more formal.
+- **Swearing:** *Never · n/a.* He does not curse. Anger makes him slower and more formal.
 - **Personality in speech:** Devotion shows as plain statements about what the god keeps. Contempt shows as a refusal to answer. Pride shows when he names the door as his. Under pressure he says less, and a reference to a debt or a closed door stops him for a breath before he goes on exactly as before.
 - **Quirks:** He turns his head first and his body after. He speaks to the whole party and names no one. The frost on the skulls near his boots spreads a little each time he speaks.
 - **Signature phrases:** "Intruders." "The door is mine." "He keeps what is told to Him." Use each once.
