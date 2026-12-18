@@ -231,7 +231,7 @@ Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is 
 | 8 | Windfall, Tiamat, Nykaia, Kypris, Mykale, Sterling, the five pit masters (Kaylan Renaudon, Khai Kiroth, Nyssa Otellion, Rezran Agrodro, Uvashar), Vexia, Kz'tharr, Oganath, Krysocol, Vitia, Vertu, Drekarvynix (user rulings, session 5: the extra speakers, Vexia and Kz'tharr from the earlier write-up, and Drekarvynix added) |
 | 9 | Kas (revealed), Malaina, Alustriel and Tasha (Chapter 9 beats in their Chapter 2 entries), Velgar Vera (user ruling, session 5: Velgar is the only new entry) |
 | 10 | Kas (gatekeeper), Vaeve, Naxa, Vashishax, Camlash, Althein, Vendrasha, Rachazz, Lord Malignus, Lyraelle, Kas of the Torment, Neverember of the New King, Arekanz (user rulings, session 5) |
-| 11 | Vecna the Archlich, the real Mordenkainen, Dabus, Sphinx of Lore |
+| 11 | Vecna the Archlich, the real Mordenkainen, the Dabus, the Forgetter, the Echo of the Curator of Whispers, the Erinyes of the Pillars, the Corrupted Planetar, the Sphinx of Lore |
 | Sigil | The gazetteer and side-quest cast, last batch, after the gazetteer is checked |
 
 NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivations, Inspirations); Character Information (Persona, Morale, Relationships).
@@ -239,7 +239,7 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 ## Open gaps (do not resolve silently)
 
 - The original Strahd profiles ("in the previous document") are lost and are not recovered; both Strahds are written fresh in session 5. Kas's Chapter 9 and Chapter 10 roles are folded into his single profile. Velgar Vera (Chapter 9) has no profile yet.
-- What became of the real Mordenkainen is not written anywhere (his Chapter 11 reference block is "The True Archmage"). His entry waits for a ruling.
+- What became of the real Mordenkainen is not written anywhere (his Chapter 11 reference block is "The True Archmage"). His entry is written (74); see the Chapter 11 rulings.
 - The intro's Flaws and Bonds tables name Valendar and Gazaia, who have no profile.
 - The outline heads Chapter 9 "(Pandemonium)" but says its events begin in the Sigil sanctum; the Introduction and CLAUDE.md place it in Sigil.
 - The Chapter 10 cast (Vaeve, Naxa, Lord Malignus, Lyraelle) is taken from the reference draft; no finished page names them, and the Last Guard page says it has no named commander. Where they sit in the two armies needs a ruling.
