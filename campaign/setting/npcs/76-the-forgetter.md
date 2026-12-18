@@ -5,14 +5,14 @@
 > - **Role:** The guardian of the Western Relay in the Gutter of Forgotten Thoughts, who whispers into the minds of intruders until they forget why they came.
 > - **Identity:** A neutral monstrosity, it/its, built in the shape of a robed spellcaster. It was once a Vecnan archivist and has no memory of it.
 > - **Affiliation:** **Vecna**, by his making and not by any loyalty.
-> - **Featured in:** **The Spire of Secrets** (Chapter 11), **Sigil**.
+> - **Featured in:** **The Spire of Secrets** (Chapter 11), **Sigil, the City of Doors**.
 > - **Stat block:** **Archmage**, reskinned as a monstrosity. The chapter that uses it owns the statistics.
 
 The Forgetter guards the Western Relay in the Gutter of Forgotten Thoughts, the district of the Sigil Penumbra that Vecna built from the secret that memory does not last. It stands at the foot of a forty-foot crystal tower in tattered gray robes, with its hood up until visitors come near. Under the hood is a smooth oval of porcelain-white skin, with two shallow hollows where eyes should be and a thin bloodless slash where a mouth should be. It does not speak aloud, having nothing to speak with. Its voice arrives in the listener's mind as a hollow whisper that seems to come from a great distance, and every visitor hears the same assurance that they will never be forgotten, followed by a promise that they will. It was somebody once and does not know who, and its task is to make intruders forget why they came.
 
 ## Background
 
-The Gutter lies over the Lower Ward of **Sigil** like a reflection laid on a pond, and it stands on the Secret of the River Styx, the truth that memory is not permanent and that all things are forgotten, gods among them. Its streets are channels of black water that murmur with forgotten names and lost ideas, and its buildings are translucent crystal built from discarded memories. Faces rise in the walls and sink again, among them a child crying, a soldier dying and a scholar losing the work of a lifetime. The water is what Vecna's copy of the secret makes of a river, a counterfeit of the true Styx that takes something from anyone who wades into it.
+The Gutter lies over the Lower Ward of **Sigil, the City of Doors** like a reflection laid on a pond, and it stands on the Secret of the River Styx, the truth that memory is not permanent and that all things are forgotten, gods among them. Its streets are channels of black water that murmur with forgotten names and lost ideas, and its buildings are translucent crystal built from discarded memories. Faces rise in the walls and sink again, among them a child crying, a soldier dying and a scholar losing the work of a lifetime. The water is what Vecna's copy of the secret makes of a river, a counterfeit of the true Styx that takes something from anyone who wades into it.
 
 The Western Relay rises forty feet out of the flooded streets and hums with psychic force. Its clear walls show vortices of birthdays, first loves and the names of dead friends, turning together without ever settling. A second tower, the Eastern Relay, stands across a wider channel and is held by a serpent made of black water. The two towers shield the Sanctum of Forgetting, where the Amnesiac Geode hangs over a still black pool.
 
@@ -26,7 +26,7 @@ The Forgetter is the calmest creature in the Penumbra, and it shows this by doin
 
 It feels no malice and nothing in it hurries. Where other guardians threaten, it reassures, and it asks questions that it does not wait to hear answered, as a nurse does with a patient who is about to sleep. Those who have come away from it report that the worst of the encounter was that they began to agree with it.
 
-When no one is near, it faces the tower with its back to the road, and anyone who has watched it from a distance says it stands as people stand at a window. It has no hope and no wish, and the only sign that anyone ever lived behind the blank face is that it waits.
+When no one is near, it faces the tower with its back to the road, and anyone who has watched it from a distance says it stands as people stand at a window. It has no hope and next to no wish, and the only sign that anyone ever lived behind the blank face is that it waits.
 
 ## Connections
 

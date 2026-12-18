@@ -56,7 +56,7 @@ The Lady of Pain is the only one the Dabus answers to. She has never been heard 
 *A tall, silent mender who says one short thing in pictures, holds it until you have seen it, and goes back to work.*
 
 - **Sound:** It makes no sound. The pictures form in the air in front of it, drawn in pale light at the height of a speaker's face, and each holds still for about as long as a short sentence takes to say before it folds away. In the streets they press into the minds of everyone who looks. In the siege they arrive in bursts, repeat and overlap, and drift toward whoever it addresses.
-- **Sentence shape:** A rebus of three to six pictures, read as one plain line of four to nine words. A reading is a command or a statement and never a question. The shortness is deliberate, since a picture carries only so much.
+- **Sentence shape:** A rebus of three to six pictures, read as one plain line of three to nine words. A reading is a command or a statement and never a question. The shortness is deliberate, since a picture carries only so much.
 - **Word choice:** Concrete things a picture can show: door, hand, wall, crack, street, eye, face. It names a person by showing the face, and the reading gives the name. It uses no contractions and never says "I". It speaks of "the Lady" and "the city", and it calls the party "you".
 - **Swearing:** *Never · n/a · n/a.* It does not speak aloud, and none of its pictures is crude.
 - **Personality in speech:** Calm shows as a picture held a moment, urgency as a picture drawn again, and fear as repetition. It never shows anger. Under pressure it says less and repeats the same command.

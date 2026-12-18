@@ -32,7 +32,7 @@ Under the doctrine is a grief that it has not looked at directly since the day i
 
 **Vecna** is the only master it has left, and it calls him the Master and sometimes simply He. He regards it as an exhibit more than a servant, the one case in which a keeper of oaths broke one, and he placed it at the Heart because the Secret of Betrayal needs no better witness. The planetar knows this and does not resent it, since serving the argument is the only purpose it has found for itself.
 
-The six **Erinyes of the Pillars** hold the approach to the Courthouse. They are fallen angels as well, and they argue the Master's law with a certainty that the planetar gave up long ago. It has no dealings with them, and it stays within the Courthouse while they fight. The Courthouse is a twisted copy of the Hall of Records in the Clerk's Ward of **Sigil**. Its chains and pillars carry the names of famous betrayers from across the multiverse, among them **Kas** the Betrayer.
+The six **The Erinyes of the Pillars** hold the approach to the Courthouse. They are said to be fallen angels as well, and they argue the Master's law with a certainty that the planetar gave up long ago. It has no dealings with them, and it stays within the Courthouse while they fight. The Courthouse is a twisted copy of the Hall of Records in the Clerk's Ward of **Sigil, the City of Doors**. Its chains and pillars carry the names of famous betrayers from across the multiverse, among them **Kas** the Betrayer.
 
 **The Sphinx of Lore** and **The Echo of the Curator of Whispers** guard the other two anchors in districts of their own, and the three never meet. Like the sphinx, the planetar was a keeper of something sacred before the Master turned the keeping to his own use.
 
