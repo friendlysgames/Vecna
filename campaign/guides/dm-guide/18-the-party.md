@@ -12,7 +12,7 @@ The campaign is written for four specific characters: Anya Stonepond, Daelilah A
 
 **Tortle Wizard (Abjurer).** Anya is Court Wizard to Lord Neverember and the daughter of Hyalma Stonepond, Dean of Van Richten's Academy and one of the original heroes who destroyed Strahd.
 
-- **Personality:** Anya is fiercely intelligent and deeply loyal to Neverwinter. She is haunted by questions she cannot stop asking. She met Mordenkainen once as a child and has idolized him ever since.
+- **Personality:** Anya is fiercely intelligent and deeply loyal to Neverwinter. She is haunted by questions she cannot stop asking. She met Mordenkainen once as a hatchling and has idolized him ever since.
 - **Relationships:** Anya is a childhood friend to Daelilah and Rudolph. Daelilah is the goddaughter of Anya's father, Hyalma.
 - **Assigned secret:** Anya holds **The Forbidden Text**. At the Academy she broke into the restricted library and read one chapter of a sealed tome, which set out the theory of the Ritual of Remaking. Hyalma later told her the texts had been recovered from the Amber Temple in Barovia. She has never told anyone, and she still dreams of a single pale eye that never blinks. The **Secret Explanations** page covers how to use it.
 - **Campaign arc:** Her forbidden knowledge is the party's clearest view of what Vecna is building and why each general matters. We recommend you let her be the one who recognizes the shape of a general's role in the ritual, and let the nightmare of the eye return as the party closes on Vecna. Both follow from what the secret is.
