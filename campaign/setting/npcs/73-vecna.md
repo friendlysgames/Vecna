@@ -90,7 +90,7 @@ The **Vecnan Cults** are his ears, cells that gather what he cannot reach, and h
 
 ### Both
 
-- **Swearing:** *Never · n/a · n/a.* Even surprise is a split in the voices and never an oath.
+- **Swearing:** *Never · n/a · n/a.* Even surprise shows as a split in the voices and never as a curse.
 - **Personality in speech:** Patience shows as pauses, curiosity as a single question, pity as a gentle correction, and contempt as exactness. He is always correct and never apologizes. Under pressure he explains more, and his sentences grow slower.
 - **Quirks:** He turns the Eye toward a speaker before he answers, and keeps the left hand closed until he speaks a secret.
 - **Signature phrases:** "Observe." "It follows." "That is nearly correct." Use each at most twice per scene.
