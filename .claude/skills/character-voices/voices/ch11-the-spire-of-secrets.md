@@ -2,10 +2,6 @@
 
 Status: approved by the user (session 5). Built from the NPC profiles in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` and, for Vecna, the roleplaying notes on DM Guide page 09. Sample lines show a voice and are never facts. Eight voices for the siege of Sigil, the Sigil Penumbra and the Spire: the real Mordenkainen, the Dabus (who never speaks aloud), the Forgetter, the Echo of the Curator of Whispers, the Erinyes of the Pillars, the Corrupted Planetar, the Sphinx of Lore, and Vecna in three registers (whisper, chorus and writing), who is first met in writing in Chapter 1 and speaks at the end of Chapter 10 and in Chapter 11. Alustriel, Tasha and Kas keep their Chapter 2 voices.
 
-Two spoken registers and a written one, and the lecturing manner runs through all three. The written register reaches the party from Chapter 1 on, in orders to his generals, margin notes in stolen secrets and text the party did not write, so that the players know his hand before they hear him. When he first rises in Kas's body at the end of Chapter 10 he speaks in a single dry, rasping whisper, short and courteous, thanking the party as a scholar thanks a well-made tool. In the Chapter 11 confrontation in Sigil his voice is a thousand whispering voices speaking as one, fuller and slower, and he lectures. He is calm, cold and precise in both, and he never shouts.
-
-He differs from the nearest voices on four axes. **Kas** is a staff officer: short flat sentences of 8 to 13 words, outcomes stated as facts, no questions, and a dismissal ("You've been useful. That is all I needed of you."). Vecna explains why, in conditionals, and when he calls the party useful he gives the reason and never the dismissal. **Rerak** is a formal, lonely host who says "you will permit me" and offers; Vecna never asks permission and never offers, he instructs. **Lyraelle** is a lecturer who calls the party "the short-lived", argues from arithmetic and sums, and loses patience at interruption; Vecna uses a teacher's "observe" and "it follows", is never contemptuous in tone, never loses patience, and is always correct.
-
 ## Mordenkainen (the real archmage)
 *A deep-voiced archmage who listens to the end, pronounces once, and is courteous to anyone who has earned it and to nobody who has not.*
 
@@ -193,6 +189,10 @@ It shares the Penumbra with two other voices that reach the mind, and it differs
 
 ## Vecna
 *A calm, exact lecturer who explains the end of the world as a correction, in one whisper or a thousand, and never raises his voice.*
+
+Two spoken registers and a written one, and the lecturing manner runs through all three. The written register reaches the party from Chapter 1 on, in orders to his generals, margin notes in stolen secrets and text the party did not write, so that the players know his hand before they hear him. When he first rises in Kas's body at the end of Chapter 10 he speaks in a single dry, rasping whisper, short and courteous, thanking the party as a scholar thanks a well-made tool. In the Chapter 11 confrontation in Sigil his voice is a thousand whispering voices speaking as one, fuller and slower, and he lectures. He is calm, cold and precise in both, and he never shouts.
+
+He differs from the nearest voices on four axes. **Kas** is a staff officer: short flat sentences of 8 to 13 words, outcomes stated as facts, no questions, and a dismissal ("You've been useful. That is all I needed of you."). Vecna explains why, in conditionals, and when he calls the party useful he gives the reason and never the dismissal. **Rerak** is a formal, lonely host who says "you will permit me" and offers; Vecna never asks permission and never offers, he instructs. **Lyraelle** is a lecturer who calls the party "the short-lived", argues from arithmetic and sums, and loses patience at interruption; Vecna uses a teacher's "observe" and "it follows", is never contemptuous in tone, never loses patience, and is always correct.
 
 ### In the whisper (the end of Chapter 10)
 
