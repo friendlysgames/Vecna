@@ -36,7 +36,7 @@ What has unsettled her is the one commission she could not read. The patron paid
 
 The Hive's other criminals know her workshop only by rumor, since she lets no client see more than the front room, and the fixers who send her work are paid to forget her name. Her reputation rests on replicas that are never traced back to her, and the wand is the first commission she fears may be.
 
-She has never met **Tivvum**, whose ruin she helped to buy, or **Torvin Shadowmantle**, whose house she entered. To her they are a target and a delivery address. The patron who paid her is an agent of the **Curator of Whispers**, a name she has never heard. The blueprint's enchantment resembles the work of the Incanterium, the faction of mages and lore seekers who consume magic and its secrets from the Tower Sorcerous in the Clerks' Ward, though she cannot place the style herself. **Sigil, the City of Doors** describes the ward in which she works.
+She has never met **Tivvum**, whose ruin she helped to buy, or **Torvin Shadowmantle**, whose house she entered. To her they are a target and a delivery address. The patron who paid her is an agent of the **Curator of Whispers**, a name she has never heard. The blueprint's enchantment resembles the work of the Incanterium, the faction of mages and lore seekers who consume magic and its secrets from the Tower Sorcerous in the Clerk's Ward, though she cannot place the style herself. **Sigil, the City of Doors** describes the ward in which she works.
 
 > [!gamemaster]**DM Notes**
 >

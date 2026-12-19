@@ -6,7 +6,7 @@
 > - **Identity:** A neutral evil half-orc berserker, he/him.
 > - **Affiliation:** None. He owns the Bottle & Jug, a tavern in the Hive of **Sigil, the City of Doors**.
 > - **Featured in:** *The Missing Fence*, at the Bottle & Jug in the Hive. He also appears in *The Stolen Voice*. **Sigil, the City of Doors**.
-> - **Stat block:** **Berserker**, at maximum hit points. The quest that uses him owns the statistics.
+> - **Stat block:** **Berserker**. The quest that uses him owns the statistics.
 
 Grusk Ironjaw is a half-orc who keeps the Bottle & Jug, a leaning tavern in the Hive of **Sigil, the City of Doors**, and who serves there as bartender, bouncer and the ward's most dependable go-between for goods and people that have no lawful owner. He is broad enough to fill the narrow passage behind his bar, with a scarred face, heavy tusks and the unhurried stillness of a man who was once a berserker and no longer has anything to prove. Patrons generally see him polishing a glass with a rag that is dirtier than the glass, and he says little beyond the price of a drink. The thieves, smugglers and forgers of the Hive know him as a man who keeps his terms to the letter and expects the same from everyone else. A fence who owes him five thousand gold pieces has stopped coming to the bar, and he is worried enough to have asked strangers to find her.
 

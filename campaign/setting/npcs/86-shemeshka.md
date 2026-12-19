@@ -6,7 +6,7 @@
 > - **Identity:** A neutral evil rakshasa, she/her, who walks her own casino in her true form, a fox-like fiend with golden fur and amber eyes.
 > - **Affiliation:** Fortune's Wheel. She is the de facto leader of the Mutual Trade Association, which regulates commerce in **Sigil, the City of Doors**.
 > - **Featured in:** *The Debt Collector*, at Fortune's Wheel in the Lady's Ward of **Sigil, the City of Doors**.
-> - **Stat block:** **Rakshasa**, at maximum hit points. The scene that uses her owns the statistics.
+> - **Stat block:** **Rakshasa**. The scene that uses her owns the statistics.
 
 Shemeshka the Marauder is a rakshasa and the owner of Fortune's Wheel, the revolving casino of the Lady's Ward in **Sigil, the City of Doors**. She is a fox-like fiend with golden fur and amber eyes, dressed in expensive silks, and she walks the floor of her own house in her true shape, since nobody in Sigil is startled by a fiend. The Wheel is the most famous gaming house in the city, and its owner is the least conspicuous of its powers, because her influence lives in debts, favors and secrets that no crowd can see. She is also the leading voice of the Mutual Trade Association, which regulates commerce across the city. Her patrons are fed, flattered and remembered. Her enemies find that merchants stop serving them, that the portals they need are locked and that their plans have reached the wrong ears.
 
