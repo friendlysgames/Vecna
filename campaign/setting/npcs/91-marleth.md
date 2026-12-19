@@ -26,7 +26,7 @@ She is fond of Grusk, as a debtor is of a creditor who has not yet called the de
 
 ## Connections
 
-**Grusk Ironjaw** is her creditor, her partner in the trade and her oldest friend in the Hive, and neither of them would use the last word. The fragment was meant to be the profit that cleared the debt in one stroke, and she took the gamble with money that was in a sense his. **Thaddeus Ironshroud** sold her the shard and died three weeks ago. She regrets him without ceremony and suspects that the fire was no accident.
+**Grusk Ironjaw** is her creditor, her partner in the trade and her oldest friend in the Hive, and neither of them would use the last word. The fragment was meant to be the profit that cleared the debt in one stroke, and she took the gamble with money that was in a sense his. Thaddeus Ironshroud sold her the shard and died three weeks ago. She regrets him without ceremony and suspects that the fire was no accident.
 
 She knows nothing of Velren's god beyond what his followers shouted while they held her, which is that they mean to gather enough fragments to raise him. **Tivvum** of the Market Ward is the dealer she respects and avoids in equal measure, since she would give a great deal to see how Tivvum would price the shard and more not to be asked how she came by it. **Sigil, the City of Doors** describes the ward around her shop.
 
