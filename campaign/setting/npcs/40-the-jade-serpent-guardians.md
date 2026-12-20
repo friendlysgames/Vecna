@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The guardians of the chamber in Chapter 7 that holds the island's sacred scimitar. They attack anyone who enters and become friendly when appeased. The central statue speaks for all three.
-> - **Identity:** Three jade constructs. The central statue is a six-armed, serpent-bodied warrior, she/her. The two cobra statues are her attendants, it/its each.
+> - **Identity:** Three neutral jade constructs. The central statue is a six-armed, serpent-bodied warrior, she/her. The two cobra statues are her attendants, it/its each.
 > - **Affiliation:** Formerly the guardians of the island's shrine to the serpent spirits, now bound to Acererak's tomb.
 > - **Featured in:** **Tomb of Wayward Souls** (Chapter 7), **The Isle of Serpents**, **Oerth**.
 > - **Stat block:** None is given here. The chapter that uses them owns the statistics. The central statue is a Construct built on the marilith and each cobra a Construct built on the spirit naga.

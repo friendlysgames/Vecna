@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A chorus of whispering illusions in the false forest of Chapter 7. They are the voice of **Rerak**'s longing and the party's first sign that the tomb's master is a prisoner.
-> - **Identity:** A group of five spirit lights, plural, illusions that speak Common and Sylvan.
+> - **Identity:** A group of five neutral spirit lights, plural, illusions that speak Common and Sylvan.
 > - **Affiliation:** The glade, a mirage raised by **Rerak** and anchored to **Abalahin**.
 > - **Featured in:** **Tomb of Wayward Souls** (Chapter 7), **The Isle of Serpents**.
 > - **Stat block:** **Will-o'-Wisp**. The chapter that uses them owns the statistics.

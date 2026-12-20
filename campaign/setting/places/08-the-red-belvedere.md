@@ -6,7 +6,7 @@
 > - **Featured in:** **The Dragon Queen's Pride** (Chapter 8, level 17).
 > - **How reached:** The casino stands in **Avernus**, a long, treacherous trek from where the portal from the Wizards Three's sanctum in **Sigil, the City of Doors** opens. Combatants from the Blood War crowd the ground in between.
 > - **Rule, house rules:** The casino is neutral ground. Devils, demons and mortals are welcome if they pay and follow the house rules. Nobody may use violence on the casino floor, and the pit fiends destroy anyone who does.
-> - **Rule, currency:** The house currency is the talon, worth 10 gp. A desk in the lobby exchanges talons for coin.
+> - **Rule, currency:** The house currency is the talon, worth 10 gp. A desk in the lobby exchanges talons for coin. It also takes Soul Coins, the infernal currency, at 300 talons each, though a pit master named **Kaylan Renaudon** pays 500 talons for one.
 
 The Red Belvedere is a diabolical casino in **Avernus**, dedicated to Tiamat. Her champion, Windfall, owns it.
 
@@ -24,7 +24,7 @@ The Red Belvedere is a diabolical casino in **Avernus**, dedicated to Tiamat. He
 
 The Red Belvedere is neutral ground in the middle of the Blood War, and its motto is that fortune favors the bold. A stone sign at the entrance to the rotunda says so in several languages. Anyone who pays and follows the house rules is welcome, from devils and demons to mortals. The casino is dedicated to Tiamat, but its guests don't have to worship her. Devils in fine clothing, tieflings in jeweled silks and a few mortal planar travelers drift through the lobby beneath a great dragon statue. A desk there exchanges coin for talons, the house currency.
 
-The house rules are strict, because the Red Belvedere's reputation for neutrality depends on them. Patrons may not attack one another on the casino floor, so grudges wait until the guests are outside. Silent pit fiends watch over the gaming rooms and take no notice of anyone until a fight breaks out or a cheater is caught. Cheaters forfeit their winnings and get thrown out, and the fiends kill anyone who starts a fight. The games are fair, and the house takes its profit from the odds.
+The house rules are strict, because the Red Belvedere's reputation for neutrality depends on them. Patrons may not attack one another on the casino floor, so grudges wait until the guests are outside. Silent pit fiends watch over the gaming rooms and take no notice of anyone until a fight breaks out or a cheater is caught. Cheaters forfeit their winnings and get thrown out, and the fiends kill anyone who starts a fight. Two things fall outside the rule against fighting and cheating. Bouts in the Scarlet Coliseum are sanctioned, so the ring is the one place in the casino where patrons may strike one another. Each pit master also runs a room by his or her own game, and a pit master's own trick at a table, such as weighted dice or a marked card, is the house's business and not cheating in the fiends' eyes. The house's profit still comes from the odds, and its ordinary tables are fair.
 
 ## The Five Rooms
 

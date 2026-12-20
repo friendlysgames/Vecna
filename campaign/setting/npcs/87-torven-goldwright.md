@@ -34,6 +34,7 @@ He is honest to the point of stubbornness and will pay what he owes. By his reck
 > - **What follows:** If the party presses him to go back, he gives in, leaves the dice with Therin for safekeeping, signs for the full sum and works it off, and does not blame the party aloud. If the party helps him sign a complaint, he stays at the sanctuary and the party carries the paper to the Fraternity of Order. If the party negotiates the compromise, he goes back to Sigil with the party, signs for 20,000 gp and has Shemeshka's written word. Afterward he offers the party goods at a fifth off and first sight of the rare items that pass through his hands.
 > - **The party's secrets:** He asks none. If **Rudolph** mentions the Infernal Contract, Torven tells him to have it read by someone who gains nothing from it, and offers no more. He has no opinion of **Anya**'s Forbidden Text or **Daelilah**'s Survivor's Debt, and he says so.
 > - **The tell:** He totals sums on the fingers of one hand while he talks, and his voice goes flat when he reaches fifty thousand. He never touches the dice a second time.
+> - **Names:** Torven Goldwright and **Torvin Shadowmantle** of the Lady's Ward are different men with near-identical first names. At the table, use the surnames for both.
 
 ## Roleplaying
 

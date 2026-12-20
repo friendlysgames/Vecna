@@ -40,6 +40,7 @@ The Mercykillers are the forum he threatens to use, and the Lady's Ward is the a
 > - **Afterward:** When the party shows him the genuine wand and Mirelle's workshop, his mood collapses, and he gives the third fixed line to Tivvum in person. He pays the party 1,000 gp, takes the genuine wand back and keeps the sale as it was made, and tells the Lady's Ward that they are fine investigators. If they never clear her, he files his complaint the next day, and Tivvum's name suffers for it.
 > - **The party's secrets:** He asks no personal questions. A character who admits to carrying a relic of the lower planes is invited to bring it to his house, and he mentions it to no one, because discretion is the one courtesy he extends to other collectors.
 > - **The tell:** He lifts the stick like a gavel when he makes a point, and he turns the rings on his fingers when he is pleased with himself. When he is unsure, his hand goes to the silver chain at his neck.
+> - **Names:** Torvin Shadowmantle and **Torven Goldwright**, the merchant in Arcadia, are different men with near-identical first names. At the table, use the surnames for both.
 
 ## Roleplaying
 
