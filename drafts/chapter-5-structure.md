@@ -39,7 +39,7 @@ Checks are written as who does what to learn what. The numbers are left to draft
 |---|---|
 | A1 | **Dates.** The diary uses relative dates, never Barovian year numbers. The split happened about a year before the party arrives. Azalin's test and escape came after Strahd's, off the page. Strahd's rule ended 26 years ago (1491 DR, campaign year 1517 DR), so the Apparatus took most of that quarter century. |
 | A2 | **Sofya's Darklord line** names Lord Wilfred Godefroy and the Dark Powers' other prisoners (a creature on the moors, a scholar who knows too much). It does not say "fractured, broken", and it does not name Strahd. |
-| A3 | **Godefroy** wants his wife and son laid to rest. The Creature holds them over him. The party can turn him by freeing Penelope and appeasing Lady Godefroy. He speaks. |
+| A3 | **Godefroy** wants his wife and daughter Penelope laid to rest. The Creature keeps them bound in the House and holds them over him (invented). The party can turn him by freeing Penelope and appeasing Lady Godefroy. He speaks. |
 | A4 | **Arlie Esterbridge** stays as a deceptive-spawn scene (your own creation). Whether he gets an entry is your call. |
 | A5 | **Vasili's rooms.** He rented the room above the smithy before the split and moved to Heather House after. |
 | A6 | **Link texts and Vecna's writing register** for Chapter 5 are empty slots (section 10), not written. |
@@ -192,7 +192,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Social and qna:** Elwin Hobson (the ironwork, delivered by night); d'Honaire (patient notes, the Rod, mesmerism); Father Joshua (the Creature and cargo at the mausoleum); Tobais (the plans, and the Godefroy story). Each `[!social]` is followed by its qna run.
 - **Exploration (who does what to learn what):** a character who asks the fishers kindly hears of strange lights near the Weathermay estate. A character who asks Elwin about unusual work and succeeds on a Persuasion check learns the order came two weeks ago and went to the mausoleum at night. A character who searches the room above the forge finds the diary and a smithy receipt. A character who asks d'Honaire about his patients and succeeds on a Persuasion check hears of grinding stone from the mausoleum. A character who calms Father Joshua and succeeds on a Persuasion or Intimidation check hears what he saw carried into the crypt. A character who studies Tobais's plans and succeeds on an Investigation check sees the walls and lower level are too extensive for a family crypt. Section 9 gives the fixed results. Each clue source is one of seven: the Wharf rumor, Elwin, d'Honaire's notes, Joshua, Tobais, the House's tracks (b12) and the fisher's testimony (Event 9). **Any two** mark **Mausoleum Located**.
 - **Hazards:** the Converted fisher (optional). He flees into the water if confronted. If cornered he fights, but at 0 Hit Points he falls Unconscious and stable, never dead (proposed).
-- **Outcomes:** Diary Recovered; Rod Recovered; Mausoleum Located.
+- **Outcomes:** Diary Recovered; Rod Recovered (or collected at the Gathering, Event 9); Mausoleum Located.
 - **Next Steps:** Event 8 and Event 9, in any order. No clock.
 - **Link:** slot L4 (all four feel the fisher's wrongness, not "the strongest Link").
 - **Overview / Summary:** "The party investigates the village's clues." / "We found Vasili's diary, a crystal rod and a pile of signs pointing at the Weathermay crypt."
@@ -213,11 +213,13 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 
 - **Scenes:** The Missing Page; What Vasili Remembers; The Ring; A Glimmer of Hope.
 - **Readaloud beats:** Vasili reading the page ("To wear my happiness like a crown"); his tears and recovered memories; Byron handing over the Ring; the soul torn from the fisher; the fisher waking and speaking.
-- **Social and qna:** Vasili, Byron, the fisher. Byron topics: Why the Ring, what does it do, who ordered the ironwork (he did not).
+- **Social and qna:** Vasili, Byron, the fisher, and d'Honaire if the Rod is still to be collected (see the Rod result below). Byron topics: Why the Ring, what does it do, who ordered the ironwork (he did not).
 - **Fixed results (proposed):** presenting the Missing Page needs no check and Byron hands over the Ring. If the party withholds it, Byron refuses until Virginia, told everything by the party, asks him to. The Ring always changes hands, and the branch decides only whether **Byron Read the Page**. Vasili does not go to the wharf: he stays at the manor.
+- **The Rod (proposed):** if **Rod Recovered** is not marked when the Gathering begins, Vasili asks d'Honaire for the Rod in person at the Gathering, d'Honaire attends at Byron's request as the village's physician, and he hands it over there. No check. Event 7's Persuasion route is a shortcut, never a gate.
 - **Exploration:** none beyond the diary comparison if the diary is held.
 - **Secrets:** S2, with a fallback in Event 11.
-- **Outcomes:** Ring Secured; Fisher Saved; Byron Read the Page; Mausoleum Located (if not already marked).
+- **Reads (proposed):** Missing Page Found (the Gathering opens on it). Diary Recovered: if marked, the party can lay the diary beside the page, and the comparison confirms the page is in Vasili's hand; nothing else follows. Rod Recovered (the Rod result above). Vasili Met With Compassion or Vasili Met With Hostility: only Vasili's tone changes, warm and leaning on the party if Compassion, formal and guarded if Hostility; the information he gives is the same.
+- **Outcomes:** Ring Secured; Fisher Saved; Byron Read the Page; Mausoleum Located and Rod Recovered (each if not already marked).
 - **Next Steps:** the Serpent's Triumph triggers when the party first leaves Heather House after Ring Secured.
 - **Link:** none planned.
 - **Overview / Summary:** "The missing page reveals the Creature's plan, and the party gets the Ring of Reversion." / "The torn page shows the Creature means to take Vasili's life. We have the Ring, and it worked."
@@ -228,6 +230,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Readaloud beats:** servants fleeing and smoke from a wing; Byron wounded on the floor; the note pinned by a spectral dagger; Byron's account.
 - **Social and qna:** Byron (and the servant who tends him). Topics: What did he look like? Where did they go? The note.
 - **Fixed results (proposed):** Byron tells everything regardless of any check. Virginia is not in the hall (open item 14), because she and Vasili have been taken. If Mausoleum Located is not marked, Byron names the family crypt. The Creature does not start the machine until the party arrives, so Short and Long Rests at Heather House are allowed.
+- **Reads (proposed):** Ring Secured (the trigger). Mausoleum Located (the crypt line above). Byron Read the Page: if marked, Byron opens by saying he read the page and believed it too late; if not, he says he did not look and should have listened to Virginia; he names the crypt either way. Fisher Saved: if marked, the freed fisher is among the servants and confirms that the Creature's wagon went up the hill; he adds nothing else.
 - **Hazards:** none.
 - **Outcomes:** none.
 - **Next Steps:** Event 11 whenever the party walks up the hill.
@@ -237,11 +240,12 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 
 - **Scenes:** The Hill of the Dead; The Open Doors; The Stage; The Creature's Welcome; Phase One.
 - **Readaloud beats:** the cemetery, the green light and the grave marker for Virginia's mother; the open doors; the Crypt with the Apparatus, Virginia chained, Vasili in the pod; the Creature's greeting and speech; Daelilah's reply branch; Godefroy's choice; one phase-ending beat.
-- **Social and qna:** the Creature (brief qna runs only if the party talks before the fight). Godefroy's haunt appears (section 9): he turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked, and otherwise fights as the Creature's lieutenant.
+- **Social and qna:** the Creature (brief qna runs only if the party talks before the fight). Godefroy's haunt appears (encounter in section 8, turn condition in section 9): he turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked, and otherwise fights as the Creature's lieutenant.
 - **Morana beat (proposed, invented):** the Creature knows her father's face and speaks to her. Her answer decides nothing mechanical.
-- **Exploration:** the batteries; Virginia's chains. Destroying batteries marks **Batteries Destroyed**. Freeing Virginia marks **Virginia Freed**.
+- **Exploration:** the batteries; Virginia's chains. Destroying any one battery marks **Batteries Destroyed** (open item 33). Freeing Virginia marks **Virginia Freed**.
 - **Hazards:** Phase One (boss-design build). The Apparatus's shield is impenetrable in this phase.
 - **Secrets:** fallback gates for S2 in the Creature's speech.
+- **Reads:** Penelope Freed and Lady Godefroy Appeased (together they decide Godefroy Turned).
 - **Outcomes:** Godefroy Turned; Batteries Destroyed; Virginia Freed.
 - **Next Steps:** Event 12 when the Creature reaches 0 Hit Points.
 - **Link:** slot L5 (the pull peaks).
@@ -252,9 +256,10 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Scenes:** The Creature's Last Form; The Rod in the Machine; The Golden Light; What the Machine Left.
 - **Readaloud beats:** the vortex of shadow; the Soul-Echo's voice; the Rod going in; the Apparatus turning gold; Vasili stepping out and meeting his other half; "It ends now."; his farewell (one variant per outcome); the explosion; the crater and the blade.
 - **Social and qna:** Vasili's farewell only.
-- **Exploration (who does what):** a character holding the Rod stands at the control panel and contests the Soul-Echo's will; allies guard that character and give the Help action. Batteries Destroyed or Godefroy Turned gives the Rod-bearer the draft's advantage. The draft's count of successes stands and is not adjusted (section 9).
+- **Exploration (who does what):** a character holding the Rod stands at the control panel and contests the Soul-Echo's will; allies guard that character and give the Help action. Two readings of Batteries Destroyed are on the table (open item 33): the draft's, where it gives the Soul-Echo disadvantage on its contested checks (recommended), or the simplified one in this plan, where it gives the Rod-bearer advantage. Godefroy Turned gives the Rod-bearer advantage (proposed). The draft's count of successes stands and is not adjusted (section 9; open item 34).
 - **Hazards:** Phase Two, the Soul-Echo (boss-design build), with its lair actions ordered, not rolled.
 - **Secrets:** S4.
+- **Reads (proposed):** Rod Recovered (always marked by now, so a character always holds the Rod). Batteries Destroyed and Godefroy Turned (the advantage above). Vasili Met With Compassion or Vasili Met With Hostility (his farewell is warm or formal, and says the same thing). Virginia Freed: if marked, he speaks his last words to her within reach; if not, he speaks them across the chamber and the golden surge snaps her chains as he goes.
 - **Outcomes:** none. The ending is fixed: Vasili dies, the Soul-Echo is destroyed, the Apparatus is destroyed, the Rod is destroyed with it (open item 8).
 - **Next Steps:** Event 13.
 - **Overview / Summary:** "The party must use the Rod of Rastinon to overload the Apparatus." / "We drove the Rod into the machine. Vasili chose to take the Creature into the light with him."
@@ -281,16 +286,16 @@ Names are written once and reused verbatim. An outcome appears only where a late
 | Vasili Met With Compassion | 6 | Daelilah (or the first speaker) answers with compassion | 9, 12, 13 |
 | Vasili Met With Hostility | 6 | Daelilah (or the first speaker) answers with hostility | 9, 12, 13 |
 | Diary Recovered | 7 | The party takes the diary from the room above the forge | 9 |
-| Rod Recovered | 7 | d'Honaire hands over the Rod | 9, 11, 12 |
-| Mausoleum Located | 7 or 9 | Any two of seven clue sources, or the fisher's testimony | 10 |
+| Rod Recovered | 7 or 9 | d'Honaire hands over the Rod, in Event 7 or, if it is not in hand by then, at the Gathering in Event 9 when Vasili asks him (proposed) | 9, 12 |
+| Mausoleum Located | 7 or 9 | Any two of the seven clue sources listed in Event 7 (the fisher's testimony, from Event 9, is one of the seven) | 10 |
 | Missing Page Found | 8 | The party opens the concealed drawer in b07 | 9 |
 | Penelope Freed | 8 | The party escorts Penelope off the grounds | 11, 13 |
 | Lady Godefroy Appeased | 8 | The party shows the banshee compassion | 11 |
-| Ring Secured | 9 | Byron hands over the Ring | 13 |
-| Byron Read the Page | 9 | The party shows him the Missing Page, or Virginia is told everything | 10, 13 |
+| Ring Secured | 9 | Byron hands over the Ring | 10 (the trigger), 13 |
+| Byron Read the Page | 9 | The party shows Byron the Missing Page. Not marked if the party withholds it and Virginia asks him instead | 10, 13 |
 | Fisher Saved | 9 | The Ring frees the fisher | 10 |
 | Godefroy Turned | 11 | Penelope Freed and Lady Godefroy Appeased are both marked | 12, 13 |
-| Batteries Destroyed | 11 | The party destroys the arcane batteries | 12 |
+| Batteries Destroyed | 11 | Any one arcane battery is destroyed (departure from the draft, open item 33) | 12 |
 | Virginia Freed | 11 | The party breaks Virginia's chains | 12, 13 |
 
 Notes:
@@ -309,12 +314,12 @@ Rule source: DM 14 (secrets are learned through social interaction, investigatio
 |---|---|---|---|---|
 | The Split Soul | A soul split by the Apparatus divides along conscience and appetite, and both halves keep every memory. | Any character who hears Vasili's account in full and succeeds on an Insight check, or whose reply marks Vasili Met With Compassion | 6 | Vasili repeats it to anyone who asks in Event 9 |
 | The Creature's Plan | The Creature means to erase Vasili and live his life, with Virginia. | Any character who reads the Missing Page itself and succeeds on an Investigation check | 9 | The Creature's speech (Event 11): any character who listens and succeeds on an Insight check |
-| What the Apparatus Is For | The Apparatus harvests the agony of swapped souls, and Vecna feeds it into the Ritual of Remaking. | Any character who studies the blueprints in b07 and succeeds on an Arcana check. Anya recognizes it automatically (The Forbidden Text, DM 18) | 8 | Tasha's debrief questions in Event 13 (keep only) |
+| What the Apparatus Is For | The Apparatus harvests the agony of swapped souls, and Vecna feeds it into the Ritual of Remaking. | Any character who studies the blueprints in b07 and succeeds on an Arcana check. Anya learns it without a check (proposed; her Forbidden Text, see section 10) | 8 | Tasha's debrief questions in Event 13 (keep only) |
 | Vasili's Choice | Vasili redeemed himself by choosing to die with the Creature. | Any character who answers Vasili before he enters the Apparatus (empathy, no check) | 12 | None |
 
 Notes:
 
-- **Spend window.** The first three can be spent within the chapter only if learned before Event 12 (the first two are available from Events 6 and 9). Vasili's Choice is learned too late to spend and is a keep.
+- **Spending** follows DM 14: one spend per chapter, with no timing gate. Note, not a rule: Vasili's Choice is learned in Event 12, one scene before the chapter's last (Event 13), so in practice it is a keep. The first two are available from Events 6 and 9.
 - **Moment of Clarity answers (proposed), decided in text:** in Event 8, the Apparatus is not in the House; in Event 11, the shield will not break until the Creature is brought low; in Event 12, the Soul-Echo cannot be killed by blows, only by the Rod.
 - **Chapter 11 pool.** Four learnable secrets raise the Keeping Secrets count. Confirm that four is wanted (open item 21).
 
@@ -389,7 +394,7 @@ About 38 areas, grouped by level. Codes start with the level letter (x outside, 
 | g03 | `g03-the-grand-stair.md` | Unstable stair | R, H |
 | g04 | `g04-the-long-hall.md` | Portraits, three ghosts | R, N, H |
 | g05 | `g05-the-reception.md` | Ghasts | R, H |
-| g06 | `g06-the-dining-hall.md` | Godefroy's portrait, peephole | R, N, K, H, S |
+| g06 | `g06-the-dining-hall.md` | Godefroy's portrait, peephole | R, N, K, H |
 | g07 | `g07-the-kitchen.md` | No encounter | R |
 | g08 | `g08-the-study.md` | Vasili's note | R, I |
 | g09 | `g09-the-library.md` | Secret door | R, K |
@@ -429,15 +434,15 @@ About 38 areas, grouped by level. Codes start with the level letter (x outside, 
 - **Levels & Elevation:** a hilltop mausoleum above Mordentshire's cemetery. The interior is much larger than the exterior, a vaulted chamber with a sunken center.
 - **Illumination:** green light from the Apparatus, otherwise Darkness.
 - **Terrain:** broken stone and debris, sarcophagi as cover, wires and cables across the floor.
-- **Inhabitants:** the Creature, Virginia (chained), Vasili (in the pod). Godefroy's haunt (section 9).
+- **Inhabitants:** the Creature, Virginia (chained), Vasili (in the pod). Godefroy's haunt (section 8; turn condition in section 9).
 - **Enemies:** the Creature (Phase One), the Soul-Echo (Phase Two), Godefroy's haunt if not turned.
-- **Named mechanics:** **The Apparatus Shield** (impenetrable in Phase One, falls to the overload in Phase Two), **Arcane Batteries**, **Virginia's Chains**, **Sarcophagus Cover**.
+- **Named mechanics:** **The Apparatus Shield** (impenetrable in Phase One, falls to the overload in Phase Two; open item 33), **Arcane Batteries**, **Virginia's Chains**, **Sarcophagus Cover**.
 
 | Code | File | Area | Flags |
 |---|---|---|---|
 | w01 | `w01-the-hill-and-the-cemetery.md` | Approach, grave marker | R |
 | w02 | `w02-the-open-doors.md` | Entrance | R |
-| w03 | `w03-the-crypt-chamber.md` | The stage, the Creature, Virginia | R, N, K, H |
+| w03 | `w03-the-crypt-chamber.md` | The stage, the Creature, Virginia; the Creature's speech carries S2's fallback gate | R, N, K, H, S |
 | w04 | `w04-the-soul-forge.md` | The Apparatus and pod | R, N, K, H, S |
 | w05 | `w05-the-crater.md` | Aftermath, the Blade | R, I |
 
@@ -449,7 +454,7 @@ About 38 areas, grouped by level. Codes start with the level letter (x outside, 
 |---|---|---|---|---|---|
 | The Alchemist's Diary | Strahd's record of the work and the split | Nobody | Under the mattress in m05 | Search the room; automatic | The Apparatus's history and the split (S1 support) |
 | The Missing Page | The Creature's last entry before the split | The Creature | Concealed drawer in b07 | Search the drawer in b07 after the lurker; any character who searches | The Creature's plan (S2) |
-| Rod of Rastinon | Crystal key to the Apparatus's control panel | d'Honaire | Display case in his study (m06) | He hands it over on the fixed rules in section 9; not a Rod of Seven Parts piece | Overloads the machine in Event 12; destroyed with it |
+| Rod of Rastinon | Crystal key to the Apparatus's control panel | d'Honaire | Display case in his study (m06) | He hands it over on the fixed rules in section 9; if it is not in hand by Event 9, Vasili asks for it in person at the Gathering and d'Honaire hands it over there (proposed). Not a Rod of Seven Parts piece | Overloads the machine in Event 12; destroyed with it |
 | Ring of Reversion | Restores a transpossessed soul | Byron | His safe (h04) | Byron hands it over (section 9) | Frees the Converted fisher; proof of the Apparatus |
 | The Apparatus | Swaps souls and harvests agony | The Creature | Weathermay Mausoleum (w04) | Not obtained | Destroyed in Event 12 |
 | Ruby brooch | A Godefroy relic that alerts the Creature | None | Master's wardrobe (u05) | Taking it | The Creature greets that character first in Event 11; the statues animate if it leaves by g01 (proposed) |
@@ -489,7 +494,7 @@ The user decides who gets an entry. Status values: **roster** (on the facts-shee
 | 13 | House Weathermay guards (two) | 4: the summons | The taller delivers the request | draft | no | none | unnamed speaker |
 | 14 | The Converted fisher | 7, 9: the wharf | Smiles with wrong eyes; wakes and tells what he heard | draft | no | none | unnamed speaker |
 | 15 | Elwin Hobson | 7: the smithy | Smith; the ironwork order | draft, module | no | ask | candidate |
-| 16 | Docteur Germain d'Honaire | 7: the sanitarium | Skeptic; patient notes; the Rod | draft, module | **yes** | ask | roster; the profile in the planning file is stale |
+| 16 | Docteur Germain d'Honaire | 7: the sanitarium; 9: the Gathering (if the Rod is still to be collected) | Skeptic; patient notes; the Rod | draft, module | **yes** | ask | roster; the profile in the planning file is stale |
 | 17 | Father Joshua | 7: the church | Terrified witness | draft, module (Joshua Talbot) | no | ask | candidate |
 | 18 | Tobais | 7: the bookshop | Plans; Godefroy's story | draft, module (Tobais Kenkiny) | no | ask | candidate |
 | 19 | Gwydion, town balladier | 4: Blackard common room | Rumor source; not used by the draft | module | no | ask | candidate (not placed) |
@@ -511,7 +516,7 @@ The user decides who gets an entry. Status values: **roster** (on the facts-shee
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 28 | Lord Wilfred Godefroy (haunt) | 8: g06 portrait; 11 | Warns the party off; says the Creature holds his family; turns or fights | new (module haunt, draft names him) | no | Wilfred Godefroy (ask, ask, he/him) | candidate |
+| 28 | Lord Wilfred Godefroy (haunt) | 8: g06 portrait; 11 | Warns the party off; says the Creature holds his family; turns or fights | new (module haunt; the draft says only "a Darklord" and "former Godefroy servants") | no | Wilfred Godefroy (ask, ask, he/him) | candidate |
 | 29 | Lady Godefroy | 8: u05 | Banshee; grief; the clue "one half wept" | draft, module | no | ask | candidate |
 | 30 | Penelope Godefroy | 8: u08 | Wants to leave; the machine below | draft, module | no | ask | candidate |
 | 31 | Three servant ghosts | 8: g04 | "Join us in eternal service" | draft | no | none | non-speaking beyond one chant |
@@ -576,19 +581,21 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 | Dominic's check-gated whisper | He gives rooms and rumors freely. The whisper about Byron needs kindness or pay plus a check; a miss means the guards say it |
 | Elwin, Joshua, Tobais, d'Honaire gates | Each source is redundant: any two of seven mark Mausoleum Located. A miss never blocks the chapter |
 | Elwin's order "from Lord Weathermay" | The order carried Byron's seal and was brought by a servant with wrong eyes (invented). Byron denies ordering anything in Event 9 |
-| d'Honaire and the Rod | He hands over the Rod if any character names it as Vasili's and succeeds on a Persuasion check, or if Vasili asks in person. Otherwise he keeps it until Vasili calls. He never offers to join |
+| d'Honaire and the Rod | He hands over the Rod if any character names it as Vasili's and succeeds on a Persuasion check, or if Vasili asks in person. If the Rod is not in hand by Event 9, Vasili asks him in person at the Gathering, he attends at Byron's request, and he hands it over there. A miss never blocks the chapter. He never offers to join |
 | Psychic echoes "at the DM's discretion" | One echo on first entry to each of four zones (ground floor, upper floor, roof and chapel, basement). No echo anywhere else |
 | Gryphon statues "stolen property determined by the DM" | They animate if a character leaves by g01 carrying the ruby brooch (u05) |
 | Vampire spawn stalking at "an opportune moment" | The dining-hall spawn attacks the first time one character is alone, or at the party's first Short Rest in the House. Arlie attacks the first time he is alone with a character or when the party sees through him |
 | Banshee "may cease hostilities" | Compassion ends her attack and gets the clue. Release needs Penelope Freed too |
+| Godefroy's turn (the draft has no lieutenant here) | He turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked. Otherwise he fights as the Creature's lieutenant. No roll decides it (proposed) |
 | Penelope's departure | If a character she possesses carries her off the grounds, she passes on, and the character gains Heroic Inspiration. Refusing or attacking her makes her flee at half Hit Points |
 | Deva's alternatives | A character who identifies the binding as a curse and casts *Remove Curse* or *Dispel Evil and Good* frees it. The Deva restores every character's Hit Dice and leaves. Otherwise it fights |
 | Mummy Lord "if the party is struggling" | He never leaves the cells. Retreat is always possible |
-| Ring refused by Byron | The page needs no check and the Ring changes hands. Withholding it brings Virginia's request. The Ring is never stolen in the plan |
+| Ring refused by Byron | The page needs no check and the Ring changes hands. Withholding it brings Virginia's request. The Ring is never stolen in the plan (departure from the draft, open item 32) |
+| Byron's stabilization (Event 10) | The draft makes him stabilize on a Medicine check or healing magic before he talks. The plan has a servant tend him, and he tells everything regardless of any check or healing (proposed; departure from the draft, open item 34) |
 | "Combat (Optional)" for the fisher | He flees from a confrontation and fights only if cornered. At 0 Hit Points he falls Unconscious and stable, never dead |
-| "More than an hour" clock | Dropped. The Creature will not start the machine until the party arrives. Rests are allowed |
+| "More than an hour" clock | Dropped. The Creature will not start the machine until the party arrives. Rests are allowed (departure from the draft, open item 34) |
 | "Softened up" Phase One | Phase Two begins when the Creature reaches 0 Hit Points. Nothing else triggers it |
-| Contested-check count and "Adjusting Difficulty" | The draft's count stands. No reduction, no push effect |
+| Contested-check count and "Adjusting Difficulty" | The draft's count stands. No reduction, no push effect (departure from the draft, open item 34) |
 | "Saving Vasili" optional branch | Dropped. Vasili steps past any grasping hand, because the choice is his, and the golden surge keeps everyone back a round |
 | "Allow her player a moment" (Daelilah, Virginia) | Daelilah's moment with Virginia always occurs at the funeral, one conditional beat per outcome |
 | "If the party chooses to visit the Academy" | Always occurs, because the portal is in the courtyard |
@@ -603,7 +610,7 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 
 - **Daelilah (central).** (a) Event 2: Amanya on how the Sunsword ended Strahd's rule. (b) Event 5 and 6: Vasili's eyes go to the Sunsword, and her reply decides his later lines. (c) Event 11: the Creature taunts her about her parents; one fixed reply per answer (defiance, silence, immediate action). (d) Event 12: Vasili's farewell looks at her. (e) Event 13: her moment with Virginia and the Academy return with Amanya. **The Survivor's Debt is not touched** in Chapter 5 (DM 18: the stranger stays unnamed until Chapter 9). The draft's cloaked figure belonged to the dropped party member and is not reused (open item 17).
 - **Morana (light).** DM 18: Chapter 5 reminds her of what she left. (a) Event 3: Sofya's memory of her father (invented, optional). (b) Event 6: Vasili recognises her name and apologizes for what the Strahd he was did to the consort's household (invented). (c) Event 11: the Creature's remark about her father's face, answered or not (invented).
-- **Anya (short hook).** Her Forbidden Text: she recognizes the harvest's role (S3) automatically. DM 18 backs "let her recognize the shape of a general's role." Event 2: Hyalma's records.
+- **Anya (short hook).** Her Forbidden Text. DM 18 suggests she be the one who recognizes a general's role in the ritual. The plan makes her learn S3 (What the Apparatus Is For) without a check, once she sees the blueprints or the harvest at work (proposed). Event 2: Hyalma's records.
 - **Rudolph (short hook).** DM 18: give him chances to plan and lead. Event 2: Ismark's lesson. Event 10: Byron and the guards turn to him when the party plans the assault. The contract is not touched.
 - **Kas.** Event 13: his tell (section 2). No outcome, because Chapter 9 does not read one.
 
@@ -626,7 +633,7 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 
 Each note answers: what was wrong, what replaced it, what it accomplishes. Written without naming any old module.
 
-1. **From a random haunted house to a sandbox with a human enemy.** The source adventure's Chapter 5 (Death House) was a linear dungeon. Replaced by two hubs and fixed outcomes. Accomplishes: player freedom, a clue structure that never blocks.
+1. **From a random haunted house to a sandbox with a human enemy.** The source adventure's Chapter 5 was a linear dungeon. Replaced by two hubs and fixed outcomes. Accomplishes: player freedom, a clue structure that never blocks.
 2. **The split-soul premise.** One villain in two bodies. Accomplishes: the Creature's plan to erase Vasili has a mirror ally. Payoff: the Rod and the sacrifice.
 3. **Vasili's sacrifice.** Replaces the draft's optional rescue. Accomplishes: a clean ending, a fixed emotional beat, a secret (Vasili's Choice).
 4. **The Soul-Echo.** Replaces the "cannot be killed" boss with an objective. Accomplishes: the Rod becomes a puzzle, not a damage race.
@@ -654,7 +661,7 @@ Start -> Event 01 The Vision and the Briefing
       -> HUB (any order, no clock)
             Event 07 Mordentshire Investigation  (marks Diary Recovered, Rod Recovered, Mausoleum Located)
             Event 08 The House on Gryphon Hill    (marks Missing Page Found, Penelope Freed, Lady Godefroy Appeased)
-      -> Event 09 The Gathering  (requires Missing Page Found; marks Ring Secured, Fisher Saved, Byron Read the Page)
+      -> Event 09 The Gathering  (requires Missing Page Found; marks Ring Secured, Fisher Saved, Byron Read the Page, and Rod Recovered if not already marked)
       -> Event 10 The Serpent's Triumph  (triggers on first exit from Heather House after Ring Secured)
       -> Event 11 The Weathermay Mausoleum  (Godefroy Turned or fights; Batteries Destroyed; Virginia Freed)
       -> Event 12 The Soul-Echo  (fixed ending)
@@ -662,7 +669,7 @@ Start -> Event 01 The Vision and the Briefing
       -> Chapter 6
 ```
 
-Notes: Events 7 and 8 can interleave with each other and with Event 9's prerequisites. Event 9 cannot start without the Missing Page. The Rod is the only item the finale needs.
+Notes: Events 7 and 8 can interleave with each other and with Event 9's prerequisites. Event 9 cannot start without the Missing Page. The Rod is the only item the finale needs, and it is always in hand by the end of Event 9 (Vasili collects it from d'Honaire at the Gathering if Event 7 did not).
 
 ---
 
@@ -677,7 +684,7 @@ Recommendations stand unless you rule otherwise. Items marked [C#] came from the
 | 3 | How the party leaves Mordent | The place page says the Mists hold anyone they take unless the Dark Powers allow | The Dark Powers allow it once the Apparatus is destroyed (proposed) |
 | 4 | Sofya "briefly a Wild Card" [C8] | The Academy page says five heroes | Sofya traveled with the Wild Cards as a guide, not as a sixth member |
 | 5 | Link "strongest" flash [C9] | The Link has no ranking; the facts sheet adds no rules | All four feel the beat (L4) |
-| 6 | Facts sheet tense for Azalin [C3] | Line 116 says "are prisoners", line 117 says Azalin is out of Mordent | Edit line 116 to "were prisoners" |
+| 6 | Facts sheet tense for Azalin [C3] | Line 116 says "Strahd's halves and Azalin are prisoners in his domain", line 117 says Azalin is out of Mordent. DM 08 says both halves of Azalin escaped and Strahd did not | Split line 116: "Strahd's halves are prisoners in his domain. Azalin's halves were too, and both escaped." Strahd's tense does not change |
 | 7 | "Two generals have fallen" [C5] | The bible calls the Creature the fourth general; the facts sheet bars numbering | Alustriel says "another general has fallen" |
 | 8 | Rod after the overload | The draft lists the Rod as kept | Destroyed with the machine |
 | 9 | Optional rescue of Vasili | Your plan says he sacrifices himself | Drop it (section 9) |
@@ -694,10 +701,15 @@ Recommendations stand unless you rule otherwise. Items marked [C#] came from the
 | 20 | Soul Searcher (module) | Not in the draft | Leave out |
 | 21 | Four secrets vs the Chapter 11 pool | DM 14 | Confirm four, or cut S3 |
 | 22 | Sofya's memory of Escher; the Creature's remark to Morana; Vasili's apology | Facts: Escher was Strahd's consort and cupbearer | Keep as optional invented beats; strike if unwanted |
-| 23 | What the Creature holds over Godefroy | No file | Invented: the Apparatus's residue binds the House's dead; the Creature promises release if his work finishes |
+| 23 | What the Creature holds over Godefroy | No file | Invented: the Creature keeps Lady Godefroy and Penelope bound in the House, as section 1 (backstory 6) and A3 say, and tells Godefroy that finishing his work will release them. Freeing Penelope and appeasing Lady Godefroy breaks that hold |
 | 24 | Whose voice speaks in the vision | None | Leave unnamed |
 | 25 | Wild Cards' ancestry and pronouns; which parent calls out in the courtyard | The draft gives some; no file does | Fill from your profiles; recommend Amanya calls out |
 | 26 | Inspirations in the profiles file vs the draft [C11] | They differ (Xavier, Van Helsing, Moiraine vs Professor X, Mina Harker) | Use the draft's lines when profiles are written |
 | 27 | Who ordered Elwin's ironwork | The draft says "Lord Weathermay", yet Byron is not the Creature's ally | Invented: the order carried Byron's seal and came by a Converted servant. Byron denies it |
 | 28 | The Mummy Lord's backstory (draft: "a former rival of Azalin's") | Azalin is absent from Mordent | He is one of Godefroy's old prisoners in the cells Godefroy built |
 | 29 | Reward and loot figures [C11] | The draft says 5,000 gp; no campaign file mentions a Mordent reward | Keep the draft's figures; they conflict with nothing |
+| 30 | Diary dates | Your draft's diary uses Barovian years 736 (the defeat entry) and 756 (the split entry), a 20-year gap. The facts sheet says Strahd fell 26 years ago (1491 to 1517 DR) and the split was about a year ago. No file maps Barovian years to the DR calendar | Use relative dates in the diary. The entries become "the year Strahd fell" and "about a year ago". Keep A1 as it stands. If you want year numbers, supply the mapping |
+| 31 | Penelope's sex | Your draft makes Penelope a girl (a child ghost, "her", "she"). This plan's earlier "wife and son" was an error | Corrected to "wife and daughter Penelope" in A3. No other change |
+| 32 | The Ring check and theft route (departure from the draft) | Your draft gates the Ring behind a Persuasion or Intimidation check (advantage with the page), with a fallback of Virginia's intercession or stealing it from the safe | This plan replaces it with a no-check handover on presenting the Missing Page, and the Ring is never stolen. Recommend keeping the replacement: the draft's own failure path ends in Virginia's guaranteed success, so the check changes nothing, and a heist scene would add a safe, a lock and no new outcome |
+| 33 | Arcane batteries (departure from the draft) | Your draft: destroying three or more batteries weakens the Apparatus's shield in Phase Two, and destroying any in Phase One gives the Soul-Echo disadvantage on its contested checks. This plan: any one destroyed battery marks Batteries Destroyed, the shield falls only to the overload, and the advantage goes to the Rod-bearer | Recommend restoring your wording: three or more destroyed weaken the shield in Phase Two, and any destroyed gives the Soul-Echo disadvantage on its contested checks. Keep Godefroy Turned giving the Rod-bearer advantage (proposed). If you prefer the simplification, the advantage goes to the Rod-bearer instead and the shield is unchanged. Event 12 states both |
+| 34 | Dropped draft mechanics needing a ruling (departure from the draft) | Your draft has (a) a Medicine check or healing to stabilize Byron before he talks, (b) a "more than an hour" clock after which Vasili is already in the Apparatus, and (c) "Adjusting Difficulty": reduce the Rod successes to two if the party struggles, and a push effect on the Rod-bearer if they breeze. This plan replaces (a) with a fixed result (section 9: Byron tells everything regardless of any check), drops (b), and drops both parts of (c) | Recommend keeping (a) and (b) dropped, since a failed check would hold back information the party needs and the clock punishes preparing. For (c), drop the reduction, because it depends on a DM judgment of how the party is doing. The push may return as an ordered effect: the Soul-Echo uses it once after the Rod-bearer's second success (proposed). Your ruling decides |
