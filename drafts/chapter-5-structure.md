@@ -111,13 +111,13 @@ Thirteen events (proposed final list). The first six are linear. Events 7 and 8 
 | 1 | `ev-01-the-vision-and-the-briefing.md` | Social | Chapter 4 closes; the Link stirs in the Sigil sanctum | none (Chapter 2 sanctum) | 14 |
 | 2 | `ev-02-homecoming.md` | Social | The party steps through the portal | none | 14 |
 | 3 | `ev-03-sofya-and-the-mists.md` | Social | Sunset at the western gate | none | 14 |
-| 4 | `ev-04-the-summons.md` | Social | The wagon leaves the Mists | mordentshire (29, 2, 2A, 2B, 2C) | 14 |
+| 4 | `ev-04-the-summons.md` | Social | The wagon leaves the Mists | mordentshire (29, 2, 1, 2B, 2C) | 14 |
 | 5 | `ev-05-heather-house.md` | Social | The party reaches the manor | heather-house (M1, M2, M3, M6) | 14 |
 | 6 | `ev-06-the-alchemists-confession.md` | Social | A servant leads the party to Vasili | heather-house (M29) | 14 |
 | 7 | `ev-07-mordentshire-investigation.md` | Exploration | Event 6 ends | mordentshire (24, 16, 26, 12, 22) | 14 |
 | 8 | `ev-08-the-house-on-gryphon-hill.md` | Exploration | The party goes to the hill | mordentshire (39), house-on-gryphon-hill (42 to 47) | 14 |
-| 9 | `ev-09-the-gathering.md` | Social | The party brings the Missing Page to Vasili | heather-house (M8), mordentshire (24, 26) | 14 |
-| 10 | `ev-10-the-serpents-triumph.md` | Social | The party first leaves Heather House after the Ring is secured | heather-house (M3) | 14 |
+| 9 | `ev-09-the-gathering.md` | Social | The party brings the Missing Page to Vasili | heather-house (M8), mordentshire (24) | 14 |
+| 10 | `ev-10-the-serpents-triumph.md` | Social | The fisher test at the Wharf is resolved, or the party first returns to the Blackard Inn after the Ring is secured, whichever comes first (proposed) | heather-house (M3) | 14 |
 | 11 | `ev-11-the-weathermay-mausoleum.md` | Combat | The party reaches the mausoleum | weathermay-mausoleum (T1, T3, T4, T6) | 14 |
 | 12 | `ev-12-the-soul-echo.md` | Combat | The Creature reaches 0 Hit Points | weathermay-mausoleum (T5) | 14 |
 | 13 | `ev-13-the-price-of-redemption.md` | Social | The Apparatus is destroyed | mordentshire (38), heather-house (M3) | 14 to 15 |
@@ -140,7 +140,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 ### Event 2: Homecoming
 
 - **Scenes:** The Courtyard; Family Reunions; Hyalma's Word.
-- **Readaloud beats:** arrival in the Academy courtyard with the restored silver dragon statue; a parent's voice calling from the steps (which parent: ask, recommend Amanya); one reunion beat per family (Daelilah with Amanya and Ireena, Rudolph with Ismark and Dae, Anya with Hyalma; equal weight, none a spotlight); Morana's welcome as a guest, because she is not an Academy graduate (proposed); the Wild Card's word to Morana (below); Hyalma sending word to Sofya.
+- **Readaloud beats:** arrival in the Academy courtyard with the restored silver dragon statue; a parent's voice calling from the steps (which parent: ask, recommend Amanya); one reunion beat per family (Daelilah with Amanya and Ireena, Rudolph with Ismark and Dae, Anya with Hyalma; equal weight, none a spotlight); Morana's welcome as a guest, because she is not an Academy graduate (proposed; open item 42); the Wild Card's word to Morana (below); Hyalma sending word to Sofya.
 - **Social and qna:** one `[!social]` per Wild Card (profiles pending). Topics: What happened to Strahd? What do you know of the Soul Harvester? Can you come? (No: the Dark Powers would not let them leave once they entered.) What can the Academy give us?
 - **Fixed results (proposed):** each family scene gives exactly one thing. Amanya tells the party how the Sunsword ended Strahd's rule, as a tool for the road, not a personal beat for its bearer. Ismark gives Rudolph the lesson that a plan needs a second exit. Hyalma gives Anya the Academy's records on the Domains of Dread. The Academy gives a full Long Rest and no goods. Morana is offered a bed and a seat at the table.
 - **Morana beat (proposed, invented):** if Morana gives her name, one Wild Card (which: ask, recommend Ireena) tells her the Wild Cards freed her father from Strahd's castle months after Strahd turned him, and could not cure him (Escher's entry). It is the party's first plain statement that her father's service to Strahd was something done to him. Morana decides what to say back. Nothing mechanical follows.
@@ -164,7 +164,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 
 - **Scenes:** The Road In; The Blackard; Two Men in Dark Blue.
 - **Readaloud beats:** the village arriving out of the fog from the road (29; the place page's arrival text is a model); Sofya making camp on the road; the Greatroom (2C) and Dominic at the innkeeper's counter (2B); the guards' request.
-- **Social and qna:** Dominic. Topics: Rooms and board (the party's rooms are the upper guest rooms, 2A); What is wrong in the village? Lord Weathermay? He is one of the Fearfully Silent (module and draft): he answers the first two freely and whispers the third to any character who is kind to him or offers pay and succeeds on a check; a miss leaves the guards to say it. The guards deliver the summons.
+- **Social and qna:** Dominic. Topics: Rooms and board (the party's rooms are the Cold Rooms, area 1, on the inn's second floor); What is wrong in the village? Lord Weathermay? He is one of the Fearfully Silent (module and draft): he answers the first two freely and whispers the third to any character who is kind to him or offers pay and succeeds on a check; a miss leaves the guards to say it. The guards deliver the summons.
 - **Fixed results (proposed):** the guards escort but never force. If the party declines, they leave a standing invitation, and Sofya arrives at the inn that evening with the same advice. The party goes the next morning. No outcome is marked either way.
 - **Hazards, Outcomes:** none.
 - **Next Steps:** Event 5.
@@ -198,7 +198,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Exploration (verification, never a fail state):** *Detect Thoughts* shows guilt, fear and fragmentary memories of being Strahd. *Zone of Truth* makes him speak honestly. Sofya confirms soul-splitting is possible. His books on psychology and science and the page on hypnotic procedure in M29 corroborate him with no magic (the module's room contents; proposed, in place of a separate laboratory, open item 11).
 - **Secrets:** S1.
 - **Outcomes:** Vasili Met With Compassion or Vasili Met With Hostility.
-- **Next Steps:** Event 7 (the party sets out) and, whenever the Missing Page is read, Event 9.
+- **Next Steps:** Events 7 and 8 in either order (the party sets out); Event 9 once the Missing Page is read.
 - **Link:** slot L3 (the Link splits in two near Vasili).
 - **Overview / Summary:** "Vasili von Holtz reveals that he is the good half of Strahd von Zarovich, owns what he did to Morana's father, and asks the party to stop the other half." / "We learned that Vasili is a piece of the monster our parents fought. He remembers Morana's father, and he is begging us to help him end the rest."
 
@@ -210,7 +210,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Exploration (who does what to learn what):** a character who asks the fishers kindly hears of strange lights near the Weathermay estate. A character who asks Elwin about unusual work and succeeds on a Persuasion check learns the order came two weeks ago and went to the mausoleum at night. A character who searches the room above the forge finds the diary and a smithy receipt. A character who asks d'Honaire about his patients and succeeds on a Persuasion check hears of grinding stone from the mausoleum. A character who calms Father Joshua and succeeds on a Persuasion or Intimidation check hears what he saw carried into the crypt. A character who studies Tobais's plans and succeeds on an Investigation check sees the walls and lower level are too extensive for a family crypt. Section 9 gives the fixed results. Each clue source is one of seven: the Wharf rumor, Elwin, d'Honaire's notes, Joshua, Tobais, the House's tracks (46L) and the fisher's testimony (Event 9). **Any two** mark **Mausoleum Located**.
 - **Hazards:** the Converted fisher (optional, 24). He flees into the water if confronted. If cornered he fights, but at 0 Hit Points he falls Unconscious and stable, never dead (proposed).
 - **Outcomes:** Diary Recovered; Rod Recovered (or collected at the Gathering, Event 9); Mausoleum Located.
-- **Next Steps:** Event 8 and Event 9, in any order. No clock.
+- **Next Steps:** Event 8, then Event 9 once the Missing Page is read (only Event 8 marks it). Event 7's sites remain open throughout. No clock.
 - **Link:** slot L4 (all four feel the fisher's wrongness, not "the strongest Link").
 - **Overview / Summary:** "The party investigates the village's clues." / "We found Vasili's diary, a crystal rod and a pile of signs pointing at the Weathermay crypt."
 
@@ -222,14 +222,14 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Godefroy qna (42F):** Who are you? What does the Creature hold over you? Where is he now? He answers the second only if the party has met Lady Godefroy or Penelope; otherwise he only orders them out.
 - **Exploration (who does what to learn what):** a character who searches the desk in 46F finds the Missing Page. A character who studies the blueprints in 46F and has Arcana learns what the Apparatus is for (S3). A character who follows the gouged tracks in 46G or 46L with Survival learns they run toward the Weathermay estate (a clue source). A character who examines the portrait in 42F notices a peephole, and one who works the flue in the fireplace finds the secret passage (42L).
 - **Hazards:** the House is a dungeon crawl. All encounters are in section 8. The Mummy Lord never pursues beyond the cells (46J) (fixed). Long Rests inside the House always fail to restore anything because of the nightmares. The party can retreat at will.
-- **Outcomes:** Missing Page Found; Penelope Freed; Lady Godefroy Appeased.
+- **Outcomes:** Missing Page Found; Penelope Freed; Lady Godefroy Appeased; Mausoleum Located (only if the tracks clue completes the second clue, per the registry in section 3).
 - **Next Steps:** Event 9 once the Missing Page is read; Event 7 sites remain open.
 - **Overview / Summary:** "The party explores the haunted manor where the Apparatus was built." / "We fought through the House on Gryphon Hill and found the torn page and a trail leading to the Weathermay estate."
 
 ### Event 9: The Gathering
 
 - **Scenes:** The Missing Page; What Vasili Remembers; The Ring; A Glimmer of Hope.
-- **Where:** the Study (M8) at Heather House; the Wharf (24) for the fisher; the Sanitarium (26) only if the Rod is still to be collected.
+- **Where:** the Study (M8) at Heather House for the Gathering, including the Rod handover if the Rod is still to be collected; the Wharf (24) for the fisher. The Sanitarium (26) is only Event 7's route to the Rod.
 - **Readaloud beats:** Vasili reading the page ("To wear my happiness like a crown"); his tears and recovered memories; Byron handing over the Ring; the soul torn from the fisher; the fisher waking and speaking.
 - **Social and qna:** Vasili, Byron, the fisher, and d'Honaire if the Rod is still to be collected (see the Rod result below). Byron topics: Why the Ring, what does it do, who ordered the ironwork (he did not).
 - **Fixed results (proposed):** presenting the Missing Page needs no check and Byron hands over the Ring. If the party withholds it, Byron refuses until Virginia, told everything by the party, asks him to. The Ring always changes hands, and the branch decides only whether **Byron Read the Page**. Vasili does not go to the wharf: he stays at the manor.
@@ -237,19 +237,21 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Exploration:** none beyond the diary comparison if the diary is held.
 - **Secrets:** S2, with a fallback in Event 11.
 - **Reads (proposed):** Missing Page Found (the Gathering opens on it). Diary Recovered: if marked, the party can lay the diary beside the page, and the comparison confirms the page is in Vasili's hand; nothing else follows. Rod Recovered (the Rod result above). Vasili Met With Compassion or Vasili Met With Hostility: only Vasili's tone changes, warm and leaning on the party if Compassion, formal and guarded if Hostility; the information he gives is the same.
-- **Outcomes:** Ring Secured; Fisher Saved; Byron Read the Page; Mausoleum Located and Rod Recovered (each if not already marked).
-- **Next Steps:** the Serpent's Triumph triggers when the party first leaves Heather House after Ring Secured.
+- **Outcomes:** Ring Secured; Fisher Saved; Byron Read the Page; Mausoleum Located (if the fisher's testimony completes the second clue) and Rod Recovered (each if not already marked).
+- **Fisher test (proposed):** the fisher test at the Wharf (24) is a fixed scene: the party carries the Ring from the Study to the Wharf, and the Ring frees the fisher, which marks Fisher Saved. Its result is read by Event 10.
+- **Next Steps (proposed fixed rule):** Event 10 triggers when the fisher test at the Wharf is resolved, or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first. Fisher Saved is therefore always decided (marked, or unmarked because the party reached the inn first) before Event 10 reads it.
 - **Link:** none planned.
 - **Overview / Summary:** "The missing page reveals the Creature's plan, and the party gets the Ring of Reversion." / "The torn page shows the Creature means to take Vasili's life. We have the Ring, and it worked."
 
 ### Event 10: The Serpent's Triumph
 
 - **Scenes:** The Hall in Ruins; The Note; What Byron Saw.
+- **Trigger (proposed):** the fisher test at the Wharf is resolved, or the party first returns to the Blackard Inn after Ring Secured, whichever comes first. Fisher Saved is decided before this event reads it.
 - **Where:** the Anteroom (M3), smoking and empty of foes (the module's room is intact; the attack is the chapter's).
 - **Readaloud beats:** servants fleeing and smoke from a wing; Byron wounded on the floor; the note pinned by a spectral dagger; Byron's account.
 - **Social and qna:** Byron (and the servant who tends him). Topics: What did he look like? Where did they go? The note.
 - **Fixed results (proposed):** Byron tells everything regardless of any check. Virginia is not in the hall (open item 14), because she and Vasili have been taken. If Mausoleum Located is not marked, Byron names the family crypt. The Creature does not start the machine until the party arrives, so Short and Long Rests at Heather House are allowed (in the guest rooms, M26).
-- **Reads (proposed):** Ring Secured (the trigger). Mausoleum Located (the crypt line above). Byron Read the Page: if marked, Byron opens by saying he read the page and believed it too late; if not, he says he did not look and should have listened to Virginia; he names the crypt either way. Fisher Saved: if marked, the freed fisher is among the servants and confirms that the Creature's wagon went up the hill; he adds nothing else.
+- **Reads (proposed):** Ring Secured (always marked by now). Mausoleum Located (the crypt line above). Byron Read the Page: if marked, Byron opens by saying he read the page and believed it too late; if not, he says he did not look and should have listened to Virginia; he names the crypt either way. Fisher Saved: if marked, the freed fisher is among the servants and confirms that the Creature's wagon went up the hill; he adds nothing else. If not marked, he is not there.
 - **Hazards:** none.
 - **Outcomes:** none.
 - **Next Steps:** Event 11 whenever the party walks up the hill.
@@ -259,11 +261,11 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 
 - **Scenes:** The Knoll of the Dead; The Open Doors; The Stage; The Creature's Welcome; Phase One.
 - **Where:** the wagon path and Entrance (T1), the Narthex (T3, the stage), the Nave (T4), with Godefroy's haunt rising from the Paupered Dead (T6). The Apparatus waits in T5, behind its shield.
-- **Readaloud beats:** the knoll, the green light and the plaque for Virginia's mother; the open doors (T1); the Narthex platform and the Creature's greeting and speech (T3); the Nave with Virginia chained to the upright bronze coffin (T4), and the glow of the Apparatus and Vasili in the pod below it, seen from the stair (T5, proposed); the Creature's greeting and speech; Morana's reply branch; Godefroy's choice; one phase-ending beat.
+- **Readaloud beats:** the knoll, the green light and the brass plaque on the east door, naming Virginia's mother, seen as the party rounds the mausoleum to the south face (T1, proposed); the open doors (T1); the Narthex platform and the Creature's greeting and speech (T3); the Nave with Virginia chained to the upright bronze coffin (T4), and the glow of the Apparatus and Vasili in the pod below it, seen from the stair (T5, proposed); Morana's reply branch; Godefroy's choice; one phase-ending beat.
 - **Social and qna:** the Creature (brief qna runs only if the party talks before the fight). Godefroy's haunt appears (encounter in section 8, turn condition in section 9): he turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked, and otherwise fights as the Creature's lieutenant.
-- **Morana beat (proposed, invented):** the Creature smells Escher's blood in her and speaks of the consort who loved him: the cupbearer who poured for him, who confessed his fascination (Escher's entry), and who is still his, a vampire spawn who never asked what became of the others. That Escher loved him, and that the Creature recognises her by it, is invented. The beat points at the dread of the catacombs (Escher's entry) and never at her mother or her birth (open item 40). Fixed reply per answer: defiance (he names her father's fear and moves on), silence (he remarks that her father went quiet too), immediate action (he answers the strike with one remark and nothing more). Her answer decides nothing mechanical.
+- **Morana beat (proposed, invented):** the Creature smells Escher's blood in her and speaks of the consort who loved him: the cupbearer who poured for him, who confessed his fascination (Escher's entry), and who never asked what became of the others. That Escher loved him, and that the Creature recognises her by it, is invented. The beat points at the dread of the catacombs (Escher's entry) and never at her mother or her birth (open item 40). Fixed reply per answer: defiance (he names her father's fear and moves on), silence (he remarks that her father went quiet too), immediate action (he answers the strike with one remark and nothing more). Her answer decides nothing mechanical.
 - **Exploration:** the batteries in the Nave (T4); Virginia's chains (T4). Destroying any one battery marks **Batteries Destroyed** (open item 33). Freeing Virginia marks **Virginia Freed**.
-- **Hazards:** Phase One (boss-design build), fought in T3 and T4. The Apparatus's shield, in T5, is impenetrable in this phase.
+- **Hazards:** Phase One (boss-design build), fought in T3 and T4. The Apparatus's shield, in T5, is impenetrable in this phase. The Creature's taunts in Phase One follow the same rule as Phase Two (Event 12): aimed at the party at large, never at Daelilah or the Sunsword.
 - **Secrets:** fallback gates for S2 in the Creature's speech (T3).
 - **Reads:** Penelope Freed and Lady Godefroy Appeased (together they decide Godefroy Turned).
 - **Outcomes:** Godefroy Turned; Batteries Destroyed; Virginia Freed.
@@ -274,13 +276,14 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 ### Event 12: The Soul-Echo
 
 - **Scenes:** The Creature's Last Form; The Rod in the Machine; The Golden Light; What the Machine Left.
-- **Where:** the Hall of the Glorious Dead (T5): the party descends the 20-foot stair to the Apparatus, and the aftermath stays in the same room.
+- **Where:** the Hall of the Glorious Dead (T5): the party descends the 20-foot stair to the Apparatus, and the aftermath stays in the same room. Virginia is chained in T4 (Event 11). If Virginia Freed is marked she is with the party in T5. If not, she stays in T4 until the golden surge snaps her chains, and she comes down the stair to T5 at the end of the scene (proposed).
 - **Readaloud beats:** the vortex of shadow; the Soul-Echo's voice; the Rod going in; the Apparatus turning gold; Vasili stepping out and meeting his other half; "It ends now."; his farewell (one variant per outcome); the explosion; the crater and the blade.
 - **Social and qna:** Vasili's farewell only.
 - **Exploration (who does what):** a character holding the Rod stands at the control panel and contests the Soul-Echo's will; allies guard that character and give the Help action. Two readings of Batteries Destroyed are on the table (open item 33): the draft's, where it gives the Soul-Echo disadvantage on its contested checks (recommended), or the simplified one in this plan, where it gives the Rod-bearer advantage. Godefroy Turned gives the Rod-bearer advantage (proposed). The draft's count of successes stands and is not adjusted (section 9; open item 34).
 - **Hazards:** Phase Two, the Soul-Echo (boss-design build), with its lair actions ordered, not rolled.
+- **Phase Two taunts (proposed):** the Soul-Echo's taunts are aimed at the party at large and at the Rod-bearer by role, never at Daelilah by name and never at the Sunsword, and none is her personal beat. One fixed line each, spoken in order at the first, second and third contested check: first, "Every voice in this house is mine, and soon yours will be too." Second, "Hold the shaft as long as you like, bearer. The glass remembers every hand that tried." Third, "You push a key into a lock that was cut for me." The words are placeholders for drafting, since the Creature has no approved voice.
 - **Secrets:** S4.
-- **Reads (proposed):** Rod Recovered (always marked by now, so a character always holds the Rod). Batteries Destroyed and Godefroy Turned (the advantage above). Vasili Met With Compassion or Vasili Met With Hostility (his farewell is warm or formal, and says the same thing). Virginia Freed: if marked, he speaks his last words to her within reach; if not, he speaks them across the chamber and the golden surge snaps her chains as he goes.
+- **Reads (proposed):** Rod Recovered (always marked by now, so a character always holds the Rod). Batteries Destroyed and Godefroy Turned (the advantage above). Vasili Met With Compassion or Vasili Met With Hostility (his farewell is warm or formal, and says the same thing). Virginia Freed: if marked, she is with the party in T5 and he speaks his last words to her within reach; if not, he speaks them up the stair to T4, where she is still chained, and the golden surge snaps her chains as he goes. She comes down the stair to T5 at the end of the scene.
 - **Vasili's last words to Morana (proposed, invented):** he turns to Morana after Virginia and gives her a message for Escher: the man who kept him is gone, and what is left of him is sorry. He asks nothing. Morana decides whether she will carry it; nothing follows from her choice. The words are spoken whether or not she answers.
 - **Outcomes:** none. The ending is fixed: Vasili dies, the Soul-Echo is destroyed, the Apparatus is destroyed, the Rod is destroyed with it (open item 8).
 - **Next Steps:** Event 13.
@@ -311,13 +314,13 @@ Names are written once and reused verbatim. An outcome appears only where a late
 | Vasili Met With Hostility | 6 | Morana (or the first speaker) answers with hostility, or nobody answers (proposed fallback) | 9, 12, 13 |
 | Diary Recovered | 7 | The party takes the diary from the room above the forge (16) | 9 |
 | Rod Recovered | 7 or 9 | d'Honaire hands over the Rod, in Event 7 or, if it is not in hand by then, at the Gathering in Event 9 when Vasili asks him (proposed) | 9, 12 |
-| Mausoleum Located | 7 or 9 | Any two of the seven clue sources listed in Event 7 (the fisher's testimony, from Event 9, is one of the seven) | 10 |
+| Mausoleum Located | 7, 8 or 9 | Any two of the seven clue sources listed in Event 7. It is marked in whichever of Events 7, 8 or 9 completes the second clue: the House's tracks (46G or 46L) come in Event 8, the fisher's testimony in Event 9 (proposed) | 10 |
 | Missing Page Found | 8 | The party opens the concealed drawer in 46F | 9 |
 | Penelope Freed | 8 | The party escorts Penelope off the grounds | 11, 13 |
 | Lady Godefroy Appeased | 8 | The party shows the banshee compassion | 11 |
-| Ring Secured | 9 | Byron hands over the Ring | 10 (the trigger), 13 |
+| Ring Secured | 9 | Byron hands over the Ring | 10 (a precondition of its trigger), 13 |
 | Byron Read the Page | 9 | The party shows Byron the Missing Page. Not marked if the party withholds it and Virginia asks him instead | 10, 13 |
-| Fisher Saved | 9 | The Ring frees the fisher | 10 |
+| Fisher Saved | 9 | The Ring frees the fisher at the Wharf (24). Always decided before Event 10, because Event 10 triggers when the fisher test is resolved or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first. If the party reaches the inn first, it stays unmarked (proposed) | 10 |
 | Godefroy Turned | 11 | Penelope Freed and Lady Godefroy Appeased are both marked | 12, 13 |
 | Batteries Destroyed | 11 | Any one arcane battery is destroyed (departure from the draft, open item 33) | 12 |
 | Virginia Freed | 11 | The party breaks Virginia's chains | 12, 13 |
@@ -376,7 +379,7 @@ Spec areas the module lacks were reassigned to the module's closest real area, e
 |---|---|---|---|
 | 29 | `29-roads-out-of-town.md` | Roads Out of Town: the party's arrival from the Mists; Sofya makes camp (proposed) | R, N |
 | 2 | `02-blackard-inn.md` | Blackard Inn: the building | R |
-| 2A | `02a-upper-guest-rooms.md` | Upper Guest Rooms: the party's rooms | R |
+| 1 | `01-cold-rooms.md` | Cold Rooms: the party's rooms on the inn's second floor | R |
 | 2B | `02b-innkeeper.md` | Innkeeper: Dominic | R, N, K |
 | 2C | `02c-the-greatroom.md` | The Greatroom: the common room; the guards deliver the summons | R, N |
 | 12 | `12-burned-church.md` | Burned Church: Father Joshua | R, N, K |
@@ -387,7 +390,7 @@ Spec areas the module lacks were reassigned to the module's closest real area, e
 | 38 | `38-heather-house-and-weathermay-mausoleum.md` | Heather House and Weathermay Mausoleum (the estate): the funeral on the cliff edge. The module names Heather House Point (a promontory) without a number, so the funeral uses this estate label (proposed) | R, N |
 | 39 | `39-gryphon-road.md` | Gryphon Road: Event 8's approach, the muddy track up to the house | R |
 
-**Unkeyed (module areas, flavor only, no outcome):** 1 Cold Rooms; 3 Mordentshire Streets; 4 Livery; 5 Garrison; 6 Shipping House; 7 The Seventh Sea; 8 Traveler's Inn; 9 Warehouse; 10 Mill Bridge; 11 Old Mill; 13 Old Salt House; 14 Salty Dog Tavern; 15 Butcher; 17 Bakery; 18 Market (18A, 18B, 18C); 19 Mayor's Home; 20 Groundskeeper; 21 Private Homes; 23 Kervil Shop; 25 Fisherman's Alley; 27 Farms (27A to 27D); 28 Ardent Bay; 30 North Road; 31 The North Moors; 32 Cliffs; 33 South Road; 34 Dark Woods; 35 Heather House Estate (woods); 36 (map only, no text); 37 Heather Road; 40 The Bog; 41 Cemetery; 48 The Guardians; 49 The Heath; the town cemetery mausoleum inside 12. Area 47 (Hidden Track) is keyed in the house journal and area 42 (Gryphon Hill) is its first entry.
+**Unkeyed (module areas, flavor only, no outcome):** 2A Upper Guest Rooms (the room that causes delirium; not used); 3 Mordentshire Streets; 4 Livery; 5 Garrison; 6 Shipping House; 7 The Seventh Sea; 8 Traveler's Inn; 9 Warehouse; 10 Mill Bridge; 11 Old Mill; 13 Old Salt House; 14 Salty Dog Tavern; 15 Butcher; 17 Bakery; 18 Market (18A, 18B, 18C); 19 Mayor's Home; 20 Groundskeeper; 21 Private Homes; 23 Kervil Shop; 25 Fisherman's Alley; 27 Farms (27A to 27D); 28 Ardent Bay; 30 North Road; 31 The North Moors; 32 Cliffs; 33 South Road; 34 Dark Woods; 35 Heather House Estate (woods); 36 (map only, no text); 37 Heather Road; 40 The Bog; 41 Cemetery; 48 The Guardians; 49 The Heath; the town cemetery mausoleum inside 12. Area 47 (Hidden Track) is keyed in the house journal and area 42 (Gryphon Hill) is its first entry.
 
 ### 5b. `heather-house`
 
@@ -425,7 +428,6 @@ Spec areas the module lacks were reassigned to the module's closest real area, e
 - **Inhabitants:** ghosts of the Godefroy household, Arlie, the Deva, and the guardians listed in section 8.
 - **Enemies:** per section 8.
 - **Named mechanics:** **Nightmares** (Long Rests restore nothing), **Psychic Echoes** (one per zone on first entry, fixed: the main floor 42, the second floor 43, the roof and chapel 44 and 45, the cellar 46), **Gryphon Guardians** (the statues animate if a character leaves by the front door, 42A, carrying the ruby brooch from the master's quarters, 43E), **The Lightning Dome** (hazard in 46G and 46H).
-- **The chapel (45) is a haven (module):** nothing attacks the party there.
 
 | Code | File | Area (module heading) and use | Flags |
 |---|---|---|---|
@@ -476,10 +478,10 @@ Spec areas the module lacks were reassigned to the module's closest real area, e
 
 **Area assignments (proposed).**
 
-- **The approach and the open doors:** T1 Entrance, with the wagon path (module: a wide worn path of heavy wagons) and the knoll. The Creature leaves the three-lock doors open.
+- **The approach and the open doors:** T1 Entrance, with the wagon path (module: a wide worn path of heavy wagons) and the knoll. The Creature leaves the three-lock doors open. The module puts brass plaques on every door except the south entrance. Lady Elise's name is on the east door's plaque (proposed), which the party sees as it rounds the mausoleum to the south face.
 - **The stage:** T3 Narthex, the platform five feet up with its three low risers and fire dish. The Creature waits there and speaks. The module's phantom portcullis trap is not used.
-- **The crypt chamber:** T4 The Nave, the circular room under the dome. The module's bronze coffin stands upright facing the south door, empty because Azalin never appears (proposed). **Virginia's chains** run to it. The **arcane batteries** stand around the Nave with cables running through the floor toward T5.
-- **The Apparatus, the pods and the control panel:** T5. Vasili is in the pod. The Rod's control panel is here. The **sarcophagi** are T5's three crypts, used as cover in Phase Two. The module's spectres, jeweled remains, Renier's Sun Blade and its -1 save penalty are not used (open item 41).
+- **The crypt chamber:** T4 The Nave, the circular room under the dome. The module's bronze coffin stands upright facing the south door, empty because Azalin never appears (proposed). **Virginia's chains** run to it, and she stays chained here through Event 11. In Event 12 she is with the party in T5 if Virginia Freed is marked; if not, the golden surge snaps her chains in T4 and she comes down the stair to T5 at the end of the scene (proposed). The **arcane batteries** stand around the Nave with cables running through the floor toward T5.
+- **The Apparatus, the pods and the control panel:** T5. Vasili is in the pod. The Rod's control panel is here. Virginia joins the party here in Event 12 (see T4). The **sarcophagi** are T5's three crypts, used as cover in Phase Two. The module's spectres, jeweled remains, Renier's Sun Blade and its -1 save penalty are not used (open item 41).
 - **The crater and the Blade:** T5 again. The aftermath stays in the same room.
 - **Godefroy's haunt:** T6 The Paupered Dead, where the module places him. He rises from it into the Nave when Phase One begins.
 
@@ -488,16 +490,16 @@ Spec areas the module lacks were reassigned to the module's closest real area, e
 - **Levels & Elevation:** a cross-shaped mausoleum on a knoll behind Heather House. T1 is the south face. T2 is the four fountains at the corners. T3 is the narthex. T4 is the nave under the dome. T5 is the north hall, reached by a staircase that runs down 20 feet to a sunken floor. T6 is the west chamber, 30 feet below, with a 10-foot unrailed ledge. T7 is the east chamber, 40 feet deep. The dome is weak: 150 pounds or more on a 10-foot area drops anyone on it 50 feet to the nave floor. The interior is much larger than the exterior (draft).
 - **Illumination:** red firelight in the narthex, green light from the Apparatus in T5, otherwise Darkness.
 - **Terrain:** broken stone and debris, pillars as cover in the nave, crypts as cover in T5, wires and cables across the floor from T5 into T4. Doors other than the south entrance carry brass plaques (north, west and east).
-- **Inhabitants:** the Creature, Virginia (chained in T4), Vasili (in the pod in T5). Godefroy's haunt (T6; section 8; turn condition in section 9).
+- **Inhabitants:** the Creature, Virginia (chained in T4 until Event 12, when she is in T5 with the party or comes down to T5 at the end of the scene), Vasili (in the pod in T5). Godefroy's haunt (T6; section 8; turn condition in section 9).
 - **Enemies:** the Creature (Phase One, in T3 and T4), the Soul-Echo (Phase Two, in T5), Godefroy's haunt if not turned.
 - **Named mechanics:** **The Apparatus Shield** (impenetrable in Phase One, falls to the overload in Phase Two; open item 33), **Arcane Batteries** (T4), **Virginia's Chains** (T4), **Crypt Cover** (the nave's pillars in Phase One, T5's crypts in Phase Two).
 
 | Code | File | Area (module heading) and use | Flags |
 |---|---|---|---|
-| T1 | `t01-entrance.md` | Entrance: wagon path, the open doors, a plaque for Virginia's mother, Lady Elise (the plaque is the draft's grave marker moved here; proposed) | R |
+| T1 | `t01-entrance.md` | Entrance: wagon path, the open doors (the south entrance carries no plaque). A brass plaque on the east door, "The Weathermay Family Vault" in the module, is where Virginia's mother, Lady Elise, is named (the plaque is the draft's grave marker moved to a plaque door; proposed) | R |
 | T3 | `t03-narthex.md` | Narthex (Entryway): the stage; the Creature's welcome and speech; S2's fallback gate | R, N, K, H, S |
-| T4 | `t04-the-nave.md` | The Nave: the crypt chamber; Phase One; Virginia's chains; the batteries | R, N, K, H |
-| T5 | `t05-hall-of-the-glorious-dead.md` | Hall of the Glorious Dead: the Apparatus, the pod, the panel, Phase Two, the crater and the Blade | R, N, K, H, S, I |
+| T4 | `t04-the-nave.md` | The Nave: the crypt chamber; Phase One; Virginia's chains (the golden surge snaps them in Event 12 if she is not freed); the batteries | R, N, K, H |
+| T5 | `t05-hall-of-the-glorious-dead.md` | Hall of the Glorious Dead: the Apparatus, the pod, the panel, Phase Two, the crater and the Blade; Virginia arrives here in Event 12 | R, N, K, H, S, I |
 | T6 | `t06-the-paupered-dead.md` | The Paupered Dead: Godefroy's haunt rises | R, N, H |
 
 **Unkeyed (module areas, flavor only, no outcome):** T2 Abandoned Fountains (four); T7 The New Graves (the module's five wraiths are not used).
@@ -526,7 +528,7 @@ Spec areas the module lacks were reassigned to the module's closest real area, e
 
 The user decides who gets an entry. Status values: **roster** (on the facts-sheet Chapter 5 roster), **candidate**, **non-speaking**, **awaiting your profile** (Wild Cards), **existing entry** (already written). Origin values: draft, module, new. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields; "ask" otherwise. Alignment follows the stat block the chapter picks (session 5 ruling), so the Noble and Vampire blocks supply it later.
 
-Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs, and are not listed. Morana is the chapter's focus: the NPCs who speak to her are rows 5 to 6 (Event 2), 10 (Event 3), 24 (Events 6 and 12), 23 (Event 13) and 37 (Event 11), and row 44 is her father, who never appears.
+Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs, and are not listed. Morana is the chapter's focus: the NPCs who speak to her are row 6 (Event 2, Ireena, recommended), 10 (Event 3), 24 (Events 6 and 12), 23 (Event 13) and 37 (Event 11), and row 44 is her father, who never appears.
 
 ### 7a. Sigil, the Academy and the road
 
@@ -555,8 +557,8 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 | 16 | Docteur Germain d'Honaire | 7: the sanitarium (26); 9: the Gathering (if the Rod is still to be collected) | Skeptic; patient notes; the Rod | draft, module | **yes** | ask | roster; the profile in the planning file is stale |
 | 17 | Father Joshua | 7: the church (12) | Terrified witness | draft, module (Joshua Talbot) | no | ask | candidate |
 | 18 | Tobais | 7: the bookshop (22) | Plans; Godefroy's story | draft, module (Tobais Kenkiny) | no | ask | candidate |
-| 19 | Gwydion, town balladier | 4: the Greatroom (2C) | Rumor source; not used by the draft | module | no | ask | candidate (not placed) |
-| 20 | Luker, Marston, Ellie (sanitarium patients) | 7: the sanitarium (26) | Ravings; not used by the draft | module | no | ask | candidate (not placed) |
+| 19 | Gwydion, town balladier | none (module area 2C, not used) | Rumor source; not used by the draft | module | no | ask | candidate (not placed) |
+| 20 | Luker, Marston, Ellie (sanitarium patients) | none (module area 26, not used) | Ravings; not used by the draft | module | no | ask | candidate (not placed) |
 | 21 | Other module townsfolk (Kirk Terrinton, Malvin Heatherby, Vogler Kervil, Solita Maravan, Sir Tabb Finhallen, the Archers and others) | none | Not placed | module | no | ask | non-speaking |
 
 ### 7c. Heather House
@@ -588,11 +590,11 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 37 | The Creature Strahd | 10, 11, 12 | The note signed "S."; the speech; speaks to Morana of the consort who loved him (invented); Phase Two taunts | draft, module, new | **yes** | Creature Strahd (ask, ask, he/him implied by DM 10) | roster |
+| 37 | The Creature Strahd | 10, 11, 12 | The note signed "S."; the speech; speaks to Morana of the consort who loved him (invented); three fixed Phase Two taunts aimed at the party at large and the Rod-bearer by role, never at Daelilah or the Sunsword (Event 12, proposed) | draft, module, new | **yes** | Creature Strahd (ask, ask, he/him implied by DM 10) | roster |
 | 38 | The Soul-Echo | 12 | The Creature's second form; same voice | draft | no | none | form of row 37 |
 | 39 | Converted villagers (the Creature's minions) | 11 | Background | draft | no | none | non-speaking |
 | 40 | Azalin | none | Absent; backstory in the diary and Vasili's account only | draft | no | none | no appearance |
-| 41 | Lady Elise Weathermay | 11: the plaque at T1 | Virginia's mother, dead | draft | no | none | non-speaking |
+| 41 | Lady Elise Weathermay | 11: the plaque on the east door (T1 approach) | Virginia's mother, dead | draft | no | none | non-speaking |
 | 42 | Vecna | none | No scene; Link slots only | n/a | no | none | non-speaking |
 | 43 | The dropped party member | none | The draft's Mists and Vasili visions are removed | draft | no | none | removed |
 
@@ -657,6 +659,7 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 | Ring refused by Byron | The page needs no check and the Ring changes hands. Withholding it brings Virginia's request. The Ring is never stolen in the plan (departure from the draft, open item 32) |
 | Byron's stabilization (Event 10) | The draft makes him stabilize on a Medicine check or healing magic before he talks. The plan has a servant tend him, and he tells everything regardless of any check or healing (proposed; departure from the draft, open item 34) |
 | "Combat (Optional)" for the fisher | He flees from a confrontation and fights only if cornered. At 0 Hit Points he falls Unconscious and stable, never dead |
+| Event 10 trigger and the fisher test | Event 10 triggers when the fisher test at the Wharf is resolved, or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first, so Fisher Saved is always decided before Event 10 reads it (proposed) |
 | "More than an hour" clock | Dropped. The Creature will not start the machine until the party arrives. Rests are allowed (departure from the draft, open item 34) |
 | "Softened up" Phase One | Phase Two begins when the Creature reaches 0 Hit Points. Nothing else triggers it |
 | Contested-check count and "Adjusting Difficulty" | The draft's count stands. No reduction, no push effect (departure from the draft, open item 34) |
@@ -674,7 +677,7 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 
 ### Party threads
 
-- **Morana (focus, user ruling).** One thread: her father Escher's service to Strahd, which DM 18 names as her tie to Strahd's world. She holds no secret and gets none, but she can learn and hold the four chapter secrets. Morana is not an Academy graduate. (a) Event 2: she is a guest at the Academy, and a Wild Card tells her they freed her father from the castle (proposed, invented). (b) Event 3: Sofya recognises the name Belasco and speaks of the cupbearer (invented). (c) Event 6: Vasili turns to her, owns what Strahd did to Escher, and her reply makes the compassion choice that marks the branch (invented, except the Escher facts from his entry). (d) Event 11: the Creature smells her father's blood in her and speaks of the consort who loved him; one fixed response per answer (invented). (e) Event 12: Vasili's last words to her are a message for Escher (invented). (f) Event 13: her moment with Virginia (invented). Escher is never present. Chapter 11 later sets her aside with "I have nothing of yours", which this chapter does not pre-empt. No beat touches her mother, how she became a dhampir, or any kinship with Strahd (open item 40).
+- **Morana (focus, user ruling).** One thread: her father Escher's service to Strahd, which DM 18 names as her tie to Strahd's world. She holds no secret and gets none, but she can learn and hold the four chapter secrets. Morana is not an Academy graduate (open item 42). (a) Event 2: she is a guest at the Academy, and a Wild Card tells her they freed her father from the castle (proposed, invented). (b) Event 3: Sofya recognises the name Belasco and speaks of the cupbearer (invented). (c) Event 6: Vasili turns to her, owns what Strahd did to Escher, and her reply makes the compassion choice that marks the branch (invented, except the Escher facts from his entry). (d) Event 11: the Creature smells her father's blood in her and speaks of the consort who loved him; one fixed response per answer (invented). (e) Event 12: Vasili's last words to her are a message for Escher (invented). (f) Event 13: her moment with Virginia (invented). Escher is never present. Chapter 11 later sets her aside with "I have nothing of yours", which this chapter does not pre-empt. No beat touches her mother, how she became a dhampir, or any kinship with Strahd (open item 40).
 - **Daelilah (supporting).** She carries the Sunsword and uses it in the fights; Vasili freezes at the sight of the Sunsword in Event 5, and Amanya tells the party how it ended Strahd's rule in Event 2. Those are tools, not personal beats. She has no personal scene, no taunts aimed at her and no emotional beat reserved for her in this chapter. **The Survivor's Debt is not touched** (DM 18: the stranger stays unnamed until Chapter 9). Her moment comes in a later chapter, in the fight with Kas (user ruling; open item 17). The draft's cloaked figure belonged to the dropped party member and is not reused.
 - **Anya (short hook).** Her Forbidden Text. DM 18 suggests she be the one who recognizes a general's role in the ritual. The plan makes her learn S3 (What the Apparatus Is For) without a check, once she sees the blueprints or the harvest at work (proposed). Event 2: Hyalma's records.
 - **Rudolph (short hook).** DM 18: give him chances to plan and lead. Event 2: Ismark's lesson. Event 10: Byron and the guards turn to him when the party plans the assault. The contract is not touched.
@@ -722,28 +725,28 @@ Text diagram first, Mermaid later.
 Start -> Event 01 The Vision and the Briefing
       -> Event 02 Homecoming
       -> Event 03 Sofya and the Mists
-      -> Event 04 The Summons  (29, 2, 2A to 2C)
+      -> Event 04 The Summons  (29, 2, 1, 2B, 2C)
       -> Event 05 Heather House  (M1, M2, M3, M6)
       -> Event 06 The Alchemist's Confession  (M29)
             branches: Vasili Met With Compassion | Vasili Met With Hostility (Morana chooses; rejoin at 07)
-      -> HUB (any order, no clock)
-            Event 07 Mordentshire Investigation  (24, 16, 26, 12, 22; marks Diary Recovered, Rod Recovered, Mausoleum Located)
-            Event 08 The House on Gryphon Hill    (39, 42 to 47; marks Missing Page Found, Penelope Freed, Lady Godefroy Appeased)
-      -> Event 09 The Gathering  (M8; requires Missing Page Found; marks Ring Secured, Fisher Saved, Byron Read the Page, and Rod Recovered if not already marked)
-      -> Event 10 The Serpent's Triumph  (M3; triggers on first exit from Heather House after Ring Secured)
+      -> HUB (Events 7 and 8 in either order, no clock; Event 9 opens only once Event 8 has marked the Missing Page)
+            Event 07 Mordentshire Investigation  (24, 16, 26, 12, 22; marks Diary Recovered, Rod Recovered, Mausoleum Located if it completes the second clue)
+            Event 08 The House on Gryphon Hill    (39, 42 to 47; marks Missing Page Found, Penelope Freed, Lady Godefroy Appeased, and Mausoleum Located if the tracks complete the second clue)
+      -> Event 09 The Gathering  (M8, and the Wharf 24 for the fisher; requires Missing Page Found; marks Ring Secured, Fisher Saved, Byron Read the Page, and Rod Recovered and Mausoleum Located if not already marked)
+      -> Event 10 The Serpent's Triumph  (M3; triggers when the fisher test at the Wharf is resolved, or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first, so Fisher Saved is always decided first)
       -> Event 11 The Weathermay Mausoleum  (T1, T3, T4, T6; Godefroy Turned or fights; Batteries Destroyed; Virginia Freed)
       -> Event 12 The Soul-Echo  (T5; fixed ending)
       -> Event 13 The Price of Redemption  (38, M3; Level Up)
       -> Chapter 6
 ```
 
-Notes: Events 7 and 8 can interleave with each other and with Event 9's prerequisites. Event 9 cannot start without the Missing Page. The Rod is the only item the finale needs, and it is always in hand by the end of Event 9 (Vasili collects it from d'Honaire at the Gathering if Event 7 did not). The only branch in the chapter is the Event 6 branch, and it changes tone only.
+Notes: Events 7 and 8 can interleave with each other, and Event 7's sites stay open after Event 9 begins. Event 9 cannot start without the Missing Page, which only Event 8 marks. The Rod is the only item the finale needs, and it is always in hand by the end of Event 9 (Vasili collects it from d'Honaire at the Gathering if Event 7 did not). The only branch in the chapter is the Event 6 branch, and it changes tone only.
 
 ---
 
 ## 13. Open items
 
-Recommendations stand unless you rule otherwise. Items marked [C#] came from the research ledger's conflicts list. Items not settled by A1 to A6 are listed here. Items 17 and 22 were rewritten for the Morana focus, and items 35 to 41 are new.
+Recommendations stand unless you rule otherwise. Items marked [C#] came from the research ledger's conflicts list. Items not settled by A1 to A6 are listed here. Items 17 and 22 were rewritten for the Morana focus, and items 35 to 42 are new.
 
 | # | Item | What the files say | Recommendation |
 |---|---|---|---|
@@ -781,10 +784,11 @@ Recommendations stand unless you rule otherwise. Items marked [C#] came from the
 | 32 | The Ring check and theft route (departure from the draft) | Your draft gates the Ring behind a Persuasion or Intimidation check (advantage with the page), with a fallback of Virginia's intercession or stealing it from the safe | This plan replaces it with a no-check handover on presenting the Missing Page, and the Ring is never stolen. Recommend keeping the replacement: the draft's own failure path ends in Virginia's guaranteed success, so the check changes nothing, and a heist scene would add a safe, a lock and no new outcome |
 | 33 | Arcane batteries (departure from the draft) | Your draft: destroying three or more batteries weakens the Apparatus's shield in Phase Two, and destroying any in Phase One gives the Soul-Echo disadvantage on its contested checks. This plan: any one destroyed battery marks Batteries Destroyed, the shield falls only to the overload, and the advantage goes to the Rod-bearer | Recommend restoring your wording: three or more destroyed weaken the shield in Phase Two, and any destroyed gives the Soul-Echo disadvantage on its contested checks. Keep Godefroy Turned giving the Rod-bearer advantage (proposed). If you prefer the simplification, the advantage goes to the Rod-bearer instead and the shield is unchanged. Event 12 states both |
 | 34 | Dropped draft mechanics needing a ruling (departure from the draft) | Your draft has (a) a Medicine check or healing to stabilize Byron before he talks, (b) a "more than an hour" clock after which Vasili is already in the Apparatus, and (c) "Adjusting Difficulty": reduce the Rod successes to two if the party struggles, and a push effect on the Rod-bearer if they breeze. This plan replaces (a) with a fixed result (section 9: Byron tells everything regardless of any check), drops (b), and drops both parts of (c) | Recommend keeping (a) and (b) dropped, since a failed check would hold back information the party needs and the clock punishes preparing. For (c), drop the reduction, because it depends on a DM judgment of how the party is doing. The push may return as an ordered effect: the Soul-Echo uses it once after the Rod-bearer's second success (proposed). Your ruling decides |
-| 35 | Duplicate headings in the module's own numbering | Two areas are headed "44" (the rooftop and the slick slate) and two are headed "44F" (the roof's smokestack and the cellar's private study, whose true number is 46F). 42N Iron Doors and the two-story iron doors in 46G Abandoned Lab both describe a two-story iron door that is locked, barred from inside and trapped, and the module does not say whether they are one door | This plan keys the rooftop as 44 and leaves the slick slate unkeyed, treats the smokestack as the roof's 44F and the study as 46F, and keeps 42N as written with the lab's doors as a separate pair. Tell me if the two iron-door areas are one door, and which duplicates you want renumbered |
+| 35 | Duplicate headings in the module's own numbering | Two areas are headed "44" (the rooftop and the slick slate) and two are headed "44F" (the roof's smokestack and the cellar's private study, whose true number is 46F). 42N Iron Doors and the two-story iron doors in 46G Abandoned Lab both describe a two-story iron door, and the module does not say whether they are one door. Only 42N is locked, barred from inside and trapped (an electrical glyph on a portcullis behind it). 46G's back wall has "two-story iron doors" with no lock or trap, and gouged tracks lead to them | This plan keys the rooftop as 44 and leaves the slick slate unkeyed, treats the smokestack as the roof's 44F and the study as 46F, and keeps 42N as written with the lab's doors as a separate pair. Tell me if the two iron-door areas are one door, and which duplicates you want renumbered |
 | 36 | The Apparatus site and the mausoleum assignments | The module lets the Apparatus sit in M27, M19, M40, T5, T6 or T7 and gives the finale no fixed room. Your draft puts it in the mausoleum | T5 Hall of the Glorious Dead, with the stage in T3, the crypt chamber in T4 and Godefroy in T6 (section 5d). Heather House's three candidates stay empty. Veto and I will move the finale |
 | 37 | Spec rooms the module lacks | The crossroads camp, the room above the forge, the ruined great hall, the laboratory, the cliff garden, the guest rooms for the party, the grave marker and the crater have no module area. No beat needed a new room | All were folded into real areas (section 5). If you would rather add any as a new area, mark it (invented) and give it a code outside the module's range |
-| 38 | Chapter 1 files disagree on whether Morana is still in Evernight (not a Chapter 5 matter) | Escher's entry says she is still with him in Evernight when the party arrives (`campaign/setting/npcs/09-escher-belasco.md:41`); the private bible says "She left." (`sources/campaign-bible.md:75`); the facts sheet records your ruling that she is still with him at the start (`.claude/skills/vecna-voice/references/vecna-facts.md:199`) | Chapter 5 assumes she has left Escher by now and refers to him as a man she left. Leave the bible line as is; it is a private file the facts sheet outranks |
+| 38 | Chapter 1 files disagree on whether Morana is still in Evernight (not a Chapter 5 matter) | Escher's entry says she is still with him in Evernight when the party arrives (`campaign/setting/npcs/09-escher-belasco.md:41`); the private bible says "She left." (`sources/campaign-bible.md:75`); the facts sheet records your ruling that she is still with him at the start (`.claude/skills/vecna-voice/references/vecna-facts.md:199`) | Chapter 5 makes no assumption. Escher is referenced and never present (row 44; Events 2, 3, 6, 11 and 12), and no line fixes whether Morana left him or still serves him. The word to her in Event 2, Vasili's confession in Event 6 and the Creature's remarks in Event 11 are about what was done to him, and read the same either way. Event 12's message for Escher ("carry it") and open item 39 are the lines that would change: if she still serves him she can deliver it, and if she has left it needs a Sending or a later scene. Decide the Chapter 1 contradiction (the facts sheet's ruling, or the bible's "She left."); until then the Chapter 5 lines stay neutral. Leave the bible line as is; it is a private file the facts sheet outranks |
 | 39 | Whether the party can reach Escher during Chapter 5 | His entry says in Chapter 5 his link to Morana is a thin thread, and that if the party tells him Strahd survives he drops the performance for one sentence (`09-escher-belasco.md:56`). No file places him in Mordent or says how the party would tell him | Keep him offstage. He is referenced, never present (row 44). If you want that sentence played, it needs a Sending or a scene in a later chapter |
 | 40 | Morana's origin and any kinship to Strahd | DM 18 and the bible give no mother, no account of how she became a dhampir, and no kinship with Strahd. Only "her father's service to Strahd" ties her to him | Write nothing. Vasili knows nothing of her, because she was born after Strahd's rule ended, and the Creature's remark points at Escher and never at her birth. If you want an origin, it needs your answer first |
 | 41 | Module occupants not carried | The draft's creatures differ from the module's (the module has a giant spider, two shades, no behir, no wraith pair, no vrocks, no deva, a banshee at M9 not 43E, a spectre trio and Renier's Sun Blade in T5, wraiths in T7). The module's Fielding guests sit in M26. Azalin lies in the T4 coffin | Section 5 follows your draft's occupants and drops the module's where they collide (the Fieldings are absent, the T4 coffin is empty, T5 and T7 hold none of the module's undead). Tell me if you want any module occupant restored |
+| 42 | Morana is not an Academy graduate | The standing premise says all characters are graduates of Van Richten's Academy (`CLAUDE.md:24`; `.claude/skills/vecna-voice/references/vecna-facts.md:35`). Only the session 4 handoff says otherwise: "Morana is not an Academy graduate; the party meets her in the Shadowfell in Chapter 1" (`session 4 handoff.md:83`). Events 2 and 13 and thread (a) treat her as a guest at the Academy | Confirm Morana as an exception to the premise. Once you approve, edit the premise lines in `CLAUDE.md` and the facts sheet to say so. Neither file is edited until then, and Chapter 5 keeps her as a guest meanwhile |
