@@ -19,10 +19,10 @@ These six side quests can be inserted during any downtime in Sigil between the p
 
 ### Hook
 
-**Quest Giver:** Karan Teris (Great Gymnasium) | **Levels:** 11-14 | **Length:** 1-2 sessions | **Focus:** Investigation, Combat, Social
+**Quest Giver:** Karan Teris, master of arms of the Great Gymnasium, the Transcendent Order's headquarters in the Guildhall Ward (its factol is Rhys) | **Levels:** 11-14 | **Length:** 1-2 sessions | **Focus:** Investigation, Combat, Social
 
 <div class="narrative">
-<p>You find Karan Teris at her usual post in the Great Gymnasium's main training hall, but something is wrong. The normally stoic master of arms paces back and forth, her mechanical hand clenching and unclenching. When she sees you, relief flashes across her face.</p>
+<p>You find Karan Teris at her usual post in the Great Gymnasium's main training hall, but something is wrong. The normally stoic master of arms paces back and forth, her brass hand opening and closing. When she sees you, relief flashes across her face.</p>
 <p>"Thank the gods you're here. I need your help, not as students but as investigators." She leads you to a private training room and closes the door. "One of my most advanced students, a githyanki named Zar'reth, has disappeared. Three days ago she completed her training in the Sevenfold Strike, a secret sword form passed down through my family for generations. Yesterday she vanished. Her room at the boarding house is empty."</p>
 <p>Karan pulls out a crumpled parchment bearing a crude drawing of a sword and a bag of coins. "This was slipped under my door last night. Someone wants me to believe she sold my family's technique. If that's true, and if it spreads..." She meets your eyes. "Find Zar'reth and learn the truth. Either way, that technique cannot be allowed to fall into the wrong hands."</p>
 </div>
@@ -41,7 +41,7 @@ The characters can follow several leads. Success gives clearer or faster informa
 
 #### Zar'reth's Boarding House (Guildhall Ward)
 
-- The landlord, a suspicious dwarf named Torgun, confirms Zar'reth left three days ago, nervous and glancing over her shoulder.
+- The landlord, a suspicious dwarf named Torgun, confirms Zar'reth left yesterday, nervous and glancing over her shoulder.
 - A successful DC 14 Intelligence (Investigation) check of her room finds a note under the floorboards: *"Warehouse 7, docks, midnight. Come alone."*
 - A successful DC 16 Wisdom (Insight) check on the note suggests it was written under duress.
 
@@ -50,7 +50,7 @@ The characters can follow several leads. Success gives clearer or faster informa
 - A successful DC 12 Charisma (Persuasion) check gets other students to recall Zar'reth mentioning "rough-looking humans" following her a week ago.
 - A successful DC 15 Intelligence (Investigation) check of the training records shows she had been drilling against multiple opponents.
 
-#### Chirper's Spirits and Sundries (Market Ward)
+#### Chirper's Spirits & Sundries (Market Ward)
 
 - Chirper shares that mercenaries have been asking about githyanki warriors in the Guildhall Ward (DC 13 Charisma (Persuasion) check, or 10 gp).
 - For 25 gp more, he describes their leader: a human woman with a scarred face and a red bandana who works out of The Hive.
@@ -137,7 +137,7 @@ Characters can break in at night to find evidence. The manor has four **Guards**
 Karan is grateful that Zar'reth is safe and the technique remains secret.
 
 <div class="narrative">
-<p>Karan takes Zar'reth's hand in both of hers, her mechanical fingers surprisingly gentle. "You did well to trust me," she says quietly. Then she turns to you. "I cannot repay this with words. Let me offer you something real."</p>
+<p>Karan takes Zar'reth's hand in both of hers, her brass fingers surprisingly gentle. "You did well to trust me," she says quietly. Then she turns to you. "I cannot repay this with words. Let me offer you something real."</p>
 </div>
 
 Karan offers each character one of the following:
@@ -146,23 +146,26 @@ Karan offers each character one of the following:
 2. **Manual of Quickness of Action** (Very Rare): Spending 48 hours over 6 days studying this book increases your Dexterity score by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.
 
 > [!info]**Additional Outcomes**
-> Zar'reth swears a life debt to the party.
-> If Lady Vexis was handled diplomatically, she may later contact the party with planar rumors or offer to buy "interesting secrets" they come across.
+> Zar'reth swears a life debt to the party. She comes when called, once per story arc, and fights beside the party as an ally for no pay.
+> If Lady Vexis was handled diplomatically, Karan says no more of her, and Lady Vexis may later contact the party with planar rumors or offer to buy "interesting secrets" they come across.
+> If the party rescued Zar'reth and left Lady Vexis free, Karan gives the reward but says plainly that the matter is not closed. Lady Vexis then sends Karan a larger offer each month, and Karan refuses every one, until the party or the Harmonium ends it. If the party killed Lady Vexis, Karan says she had hoped for a court and says nothing further, and the reward still stands.
+> If the party declines the quest, Karan does not plead. She takes two senior students, finds the tannery on the fifth night and brings Zar'reth out wounded, and she offers the party nothing afterward.
+> From then on Karan spars with the party between hunts and tells them which sell-sword companies have come to Sigil.
 
 ## Quest 2: The Vanishing Guest
 
 ### Hook
 
-**Quest Giver:** Bennis Wanderfeet (The Ubiquitous Wayfarer) | **Levels:** 11-14 | **Length:** 1 session | **Focus:** Investigation, Roleplay
+**Quest Giver:** Bennis Wanderfeet (the Ubiquitous Wayfarer in the Lower Ward; Bennis owns the floors above, and Riaen Blackhome keeps the taproom and its portals) | **Levels:** 11-14 | **Length:** 1 session | **Focus:** Investigation, Roleplay
 
 <div class="narrative">
-<p>You are enjoying a meal in the common room of the Ubiquitous Wayfarer when Bennis approaches your table. The normally unflappable halfling looks genuinely troubled. He glances around, then leans in close.</p>
+<p>You are enjoying a meal in the common room of the Ubiquitous Wayfarer when Bennis approaches your table and, once you invite him, sits and squares the knife and fork at his place. The normally unflappable halfling looks genuinely troubled. He glances around, then leans in close.</p>
 <p>"I have a delicate situation. A long-term guest, staying in one of our luxury suites for three weeks, has vanished. The room is paid through the end of the month and their belongings are untouched, but they are simply gone. The wards were never triggered." He produces a small geometric metal object about the size of a walnut, with perfectly symmetrical angles and tiny gears visible inside. "I found this under the bed. I think it's a modron component. If my guest was a modron on some reconnaissance mission and something happened to them in my inn, I'll have Mechanus asking questions. Or worse, the Lady's attention. Please find out what happened."</p>
 </div>
 
 > [!lore]**What Is Really Happening**
 > The guest is **Unit-447**, a quadrone that achieved sentience through a "critical logic error." It fled to Sigil to understand free will and chose the Wayfarer because a brochure promised relaxation.
-> Three days ago it decided its "vacation protocol" was complete and walked out disguised as a member of the cleaning staff, not understanding that mortals check out. It is now wandering Sigil, lost.
+> It checked in 21 days ago and stayed eighteen days. Three days ago it decided its "vacation protocol" was complete and walked out dressed as a housekeeper, not understanding that guests say goodbye when they check out. It is now standing in the Great Bazaar, lost.
 
 ### The Suite
 
@@ -172,7 +175,7 @@ Bennis gives the party access to the guest's room. The guest went by "Arithmos."
 - **DC 14 Wisdom (Perception) check:** Faint scratches on the windowsill show someone stood here for long periods watching the street.
 - **DC 16 Intelligence (Arcana) check on the component:** It is part of a quadrone's internal mechanism, deliberately removed, not broken.
 
-**Belongings:** a satchel with 50 each of copper, silver, and gold pieces; three identical gray robes folded into perfect squares; a box of 24 colored stones in a repeating pattern; and a journal in Modron. A translated journal contains daily "chaos pattern" observations and a final entry: *"Experiment Day 21: Have achieved understanding of concept 'relaxation.' Will now attempt 'vacation' protocol. Conclusion pending."*
+**Belongings:** a satchel with 50 each of copper, silver, and gold pieces; three identical gray robes folded into perfect squares; a box of 24 colored stones in a repeating pattern; and a journal in Modron. A scribe of the High Courts translates it for Bennis by evening. It contains daily "chaos pattern" observations and a final entry: *"Experiment Day 21: Have achieved understanding of concept 'relaxation.' Will now attempt 'vacation' protocol. Conclusion pending."*
 
 > [!info]**Tracking Unit-447**
 > **Witnesses:** The bariaur doorman, Korath, heard "Arithmos" muttering, "Vacation complete. Next: unknown. Query: what do free beings do?" A tiefling fruit seller (DC 13 Charisma (Persuasion) check) recalls a cloaked figure staring at her pyramids of fruit for ten minutes. The Harmonium has received reports of a cloaked figure standing perfectly still in public squares taking notes.
@@ -199,30 +202,30 @@ Beneath the hood is a face of polished bronze plates, a shoulder panel slightly 
 > **Moment to Play For:** If the party helps it, Unit-447 says, "Query: Is this sensation 'friendship'? Data analysis suggests affirmative. Unit-447 finds this pleasant."
 
 > [!abstract]**Possible Resolutions**
-> **Explain Sigil:** A successful DC 13 Charisma (Persuasion) check teaches Unit-447 about checking out, property, and manners. It is grateful.
-> **Return to Mechanus:** A successful DC 16 Charisma (Persuasion) check convinces it to go home and face possible correction. This is morally dubious.
-> **Find purpose:** A successful DC 14 Intelligence (History) check identifies a fitting organization (the Fraternity of Order, a tinker guild, or Ruskin's Scriptorium).
-> **Ignore it:** Tell Bennis the guest was a harmless rogue modron who has left. Bennis's concern is resolved, but Unit-447's fate is not.
+> **Explain Sigil:** A successful DC 13 Charisma (Persuasion) check teaches Unit-447 about checking out, property, and manners. It is grateful. It returns to the Wayfarer to apologize to Bennis, stays out the paid month as a proper guest, and then applies to the Fraternity of Order, whose Guvners take it on as a clerk of portals.
+> **Return to Mechanus:** A successful DC 16 Charisma (Persuasion) check convinces it to go home and face possible correction. This is morally dubious. It walks to the nearest portal to Mechanus the party can name, does not look back, and gives no gift.
+> **Find purpose:** A successful DC 14 Intelligence (History) check identifies a fitting organization (the Fraternity of Order, the Believers of the Source in the Great Foundry, or Ruskin's Scriptorium). If the party takes it to the Fraternity of Order, the Guvners accept it the same day and do not ask where it came from.
+> **Ignore it:** Bennis thanks the party without ill feeling, and no favor is owed or given. Within a week the Harmonium detains Unit-447 for loitering and the Fraternity of Order sends it home to Mechanus. Bennis never speaks of it.
 
 ### Resolution and Rewards
 
 Bennis is relieved the matter will not draw Mechanus's attention.
 
-- **One Week of Free Luxury Suite Accommodations** (350 gp value), with meals and amenities.
-- **Ally:** Bennis occasionally passes along information about significant planar figures passing through Sigil. Once per story arc he can introduce the party to an important guest.
+- **One Week of Free Luxury Suite Accommodations** (350 gp value), with meals and amenities, promised before the work begins. If the party sent Unit-447 home against its will, Bennis still gives the week and says once that he is sorry for the way it ended.
+- **Ally:** Bennis passes along information about significant planar figures passing through Sigil. Each time the party returns to Sigil after finishing a general, he makes one introduction: first to Lady Thorissa of the Blades, a githyanki knight who commands a mercenary company, then to Factol Rhys of the Transcendent Order, then, if the party asks and with a warning, to Crusted Korth, an ogre mage who speaks for an archdevil. He vouches for none of them beyond the introduction.
 
 > [!info]**Unit-447's Gratitude (Optional)**
-> If the party helped Unit-447 find a path, it offers a **modron component** (sells for 250 gp, or serves as a material component for a spell requiring geometric precision). It also grants the party Advantage on one Intelligence (Arcana) check related to planar travel or portals.
-> Unit-447 may reappear later, perhaps identifying fake magic items for Tivvum or cataloging texts for Ruskin.
+> If the party helped Unit-447 find a path, it offers a second **modron component** from its mechanism (sells for 250 gp, or serves as a material component for a spell requiring geometric precision). It recites every portal of the Market Ward it counted in three weeks, with their sides and hours, and grants the party Advantage on one Intelligence (Arcana) check related to planar travel or portals.
+> Unit-447 may reappear later, perhaps identifying fake magic items for Tivvum, cataloging portals for the Fraternity of Order, or cataloguing the stacks at Ruskin's Scriptorium if the party sent it there.
 
 ## Quest 3: The Stolen Voice
 
 ### Hook
 
-**Quest Giver:** Chirper (Chirper's Spirits and Sundries) | **Levels:** 11-14 | **Length:** 1-2 sessions | **Focus:** Investigation, Combat, Roleplay
+**Quest Giver:** Chirper (Chirper's Spirits & Sundries, Market Ward) | **Levels:** 11-14 | **Length:** 1-2 sessions | **Focus:** Investigation, Combat, Roleplay
 
 <div class="narrative">
-<p>The moment you step into Chirper's Spirits and Sundries, you know something is wrong. The usually raucous tavern is nearly silent. Chirper stands behind the bar, staring at the counter. When you approach, his voice, normally a collage of mimicked sounds, comes out flat and lifeless, one generic voice: "Can't... speak right. Someone stole my voices."</p>
+<p>The moment you step into Chirper's Spirits & Sundries, you know something is wrong. The usually raucous tavern is nearly silent. Chirper stands behind the bar, staring at the counter. When you approach, his voice, normally a collage of mimicked sounds, comes out flat and lifeless, one generic voice: "Can't... speak right. Someone stole my voices."</p>
 <p>He taps his head. "Broke in. Night. Magic. Took the precious ones. Friend's voice. Gone." He slides a parchment across the bar, written in a shaky hand. "Paladin. Saved my life. His voice was the last piece I had. Need it back."</p>
 </div>
 
@@ -236,7 +239,7 @@ Chirper can answer questions despite his impaired speech:
 
 - **When:** Two nights ago at about 3:00 a.m., after closing.
 - **How:** No sign of forced entry; the door was locked from the inside.
-- **What was taken:** Around twenty voices, including his friend Marcus Brightshield, several Sigil faction leaders and merchants, a dragon's roar, a celestial hymn, and the chime of a portal opening.
+- **What was taken:** Around twenty voices, including his friend Marcus Brightshield, several Sigil faction leaders (among them Factol Faith, who leads the Harmonium) and merchants, a dragon's roar, a celestial hymn, and the chime of a portal opening.
 
 Examining the scene:
 
@@ -248,7 +251,7 @@ Examining the scene:
 
 - **Informants in The Hive:** With contacts like Grusk, a DC 13 Charisma (Persuasion) check or a 50 gp bribe reveals rumors of "a tiefling pulling off impossible impersonations" from an abandoned warehouse near the Mortuary. Kavra has hired muscle.
 - **Magic:** *Locate Creature* fails, since the party does not know the thief. *Detect Magic* in Chirper's room reveals a conjuration echo, and a DC 16 Intelligence (Arcana) check points toward The Hive's western edge.
-- **Social investigation:** At the Fortune's Wheel, a gambler saw a hooded figure perfectly imitate Factol Sarin's voice at a card game. At The Bottle and Jug, Grusk has heard of a new player with a knack for voices.
+- **Social investigation:** At Fortune's Wheel in the Lady's Ward, a gambler saw a hooded figure perfectly imitate Factol Faith's voice at a card game. At the Bottle & Jug, Grusk has heard of a new player with a knack for voices.
 
 ### The Warehouse
 
@@ -291,26 +294,29 @@ The warehouse stands two stories tall with a partially collapsed roof, in a grim
 - **The Memory Crystal:** Chirper gives the party the crystal. "I don't need a device to remember now. But you might. Secrets are powerful things."
 
 > [!info]**Kavra's Fate (Optional)**
-> If Kavra escaped or was spared, she holds a grudge and may return to impersonate the party or frame them. If shown mercy or convinced to reform, she might offer her espionage skills in exchange for protection from her former criminal associates.
+> If Kavra escaped with a recording of the party, a hooded figure imitating them appears in the Market Ward within a week, and Chirper warns them. If the party loses at the warehouse, Kavra keeps the crystal and Chirper blames no one. If the party refuses the quest, Chirper thanks them and goes on serving in silence, and within the month a message in a faction leader's voice reaches the wrong hands.
+> If Kavra was spared and leaves the tavern trade alone, or was convinced to reform, she offers her espionage skills in exchange for protection from her former criminal associates, and Chirper does not object.
 
 ## Quest 4: The Debt Collector
 
 ### Hook
 
-**Quest Giver:** Shemeshka the Marauder (The Fortune's Wheel) | **Levels:** 12-14 | **Length:** 1-2 sessions | **Focus:** Social, Investigation, Combat
+**Quest Giver:** Shemeshka the Marauder, a rakshasa (Fortune's Wheel, Lady's Ward) | **Levels:** 12-14 | **Length:** 1-2 sessions | **Focus:** Social, Investigation, Combat
 
 <div class="narrative">
-<p>You are seated in one of the Fortune's Wheel's elevated booths, watching the roulette wheel spin below, when Shemeshka the Marauder slides into the seat across from you with the grace of a predator. Her amber eyes glitter as she gestures for a server to bring drinks.</p>
+<p>You are seated in one of the Fortune's Wheel's elevated booths, watching the roulette wheel spin below, when Shemeshka the Marauder slides into the seat across from you with the grace of a predator. She is a fox-like fiend with golden fur, dressed in expensive silks, and she wears her true shape in her own house. Her amber eyes glitter as she gestures for a server to bring drinks.</p>
 <p>"I have a patron who has taken an extended vacation without settling his accounts," she purrs. "Normally I have people for such things, but he has fled somewhere my collectors cannot easily reach." She slides a card across the table: <em>Torven Goldwright, 50,000 gp outstanding</em>. "A monastery in the mountains of Arcadia. My people would stand out. Adventurers like you could pass as pilgrims or scholars. Convince him to pay, or to sign a contract working it off. Peacefully. Violence would reflect poorly on the Fortune's Wheel."</p>
 </div>
 
 > [!info]**The Terms**
+> **Timing:** She makes no offer until the party returns to the Wheel after The Lambent Zenith's Last Voyage (Chapter 3). On that visit a server leads them to an elevated booth above the roulette wheel.
 > **Payment:** 5,000 gp if the debt is collected or a contract is signed.
 > **Portal:** A small platinum triangle serves as a portal key to Arcadia, with directions to a portal in the Clerk's Ward.
-> **Non-violence clause:** If the party causes an incident that damages the Fortune's Wheel's reputation, payment is forfeit.
+> **Non-violence clause:** If the party causes an incident that damages the Fortune's Wheel's reputation, payment is forfeit, and the party is barred from her private rooms for good.
 
 > [!lore]**What Shemeshka Does Not Say**
-> Torven fled because he discovered the house dice were enchanted. He has stolen a set as evidence. Shemeshka is partly testing the party: will they follow orders blindly, discover the truth, or negotiate a fair outcome?
+> Torven fled because he discovered the house dice were enchanted. He has stolen a set as evidence. Shemeshka is partly testing the party: will they follow orders blindly, discover the truth, or negotiate a fair outcome? Two of her collectors were turned back at the sanctuary's gate, so her advice to pass as pilgrims is part of the test.
+> Shemeshka is the de facto leader of the Mutual Trade Association, with Estavan the Seer, an ogre mage of the Fraternity of Order, and Zadara, a storm giant of the Merkhants. Her one lasting rival is the Incanterium of the Tower Sorcerous in the Clerk's Ward.
 > Whatever the party chooses, Shemeshka respects competence and creativity, and rewards peaceful resolutions that do not embarrass her.
 
 ### Journey to Arcadia
@@ -321,15 +327,15 @@ The warehouse stands two stories tall with a partially collapsed roof, in a grim
 </div>
 
 > [!combat]**Trap: Ward of Honest Intent**
-> **Trigger:** A creature approaches the monastery gate intending to deceive, coerce, or harm its monks.
-> **Effect:** The creature makes a DC 17 Charisma saving throw. On a failed save, an invisible force turns it away, moving it 30 feet down the path. It has Disadvantage on Charisma checks made against the monks for 24 hours.
-> **Countermeasures:** Characters who genuinely intend to speak peacefully pass without a save. Posing as pilgrims requires a successful DC 14 Charisma (Persuasion) check. A successful DC 18 Intelligence (Arcana) check and *Nondetection* can mask intent.
+> **Trigger:** A creature approaches the monastery gate intending to deceive, coerce, or harm its monks, including a party that poses as pilgrims or means to coerce Torven.
+> **Effect:** An invisible force turns the creature back, moving it 30 feet down the path. It has Disadvantage on Charisma checks made against the monks for 24 hours. Brother Therin walks down to meet the party there.
+> **Countermeasures:** A party that gives its true errand at the gate climbs on without a save. Posing as pilgrims does not work, and no check changes it. Either way, Therin asks his three questions at the gate before anyone enters.
 
 #### Brother Therin
 
 The monastery is run by **Brother Therin**, a lawful good human **Priest** devoted to perfect law and fairness. He explains that Torven arrived three weeks ago seeking sanctuary from "a corrupt power in Sigil," that the monastery shelters those fleeing unjust persecution, and that he has not yet judged Torven's debt.
 
-Before the party may see Torven, Therin asks three questions under a *Zone of Truth* (DC 17 Charisma saving throw; resisting means being denied access):
+At the gate, before anyone enters, Therin casts *Zone of Truth* (DC 17 Charisma saving throw) and asks three questions. A character who says yes to the first, says no to the third, or refuses to answer is denied access and may return when the answer changes. The rest of the party may enter. The second question decides nothing. It only shows Therin what the party is.
 
 1. "Do you come with the intent to harm Torven Goldwright?"
 2. "Do you serve the interests of justice, or merely of power?"
@@ -339,7 +345,7 @@ Before the party may see Torven, Therin asks three questions under a *Zone of Tr
 > **Personality:** Calm, patient, and wise, occasionally stern when principles are challenged.
 > **Goal:** Provide sanctuary to those fleeing injustice and help Torven find peace and resolution.
 > **Secret Doubt:** He struggles with whether absolute law always serves true justice.
-> **If violence erupts:** He casts *Sanctuary* on Torven and calls 4 **Acolytes**. He will not fight except in extreme self-defense.
+> **If violence erupts:** He casts *Sanctuary* on Torven and calls 4 **Acolytes**. He will not fight except in extreme self-defense. The sanctuary's gate is closed to the party afterward, and Shemeshka's payment is forfeit.
 
 ### Meeting Torven Goldwright
 
@@ -353,12 +359,12 @@ Before the party may see Torven, Therin asks three questions under a *Zone of Tr
 > A set of three obsidian dice. A DC 15 Intelligence (Arcana) check reveals a subtle enchantment that nudges probability toward the caster. A successful DC 13 Wisdom (Insight) check on Torven confirms he sincerely believes he was cheated.
 > When used in a game of chance, the owner's opponent has Disadvantage on any roll that determines the result, and the owner has Advantage on such rolls. The effect is subtle enough that detecting it requires the check above.
 
-**Torven's position:** He refuses to pay a fraudulent debt but would sign a fair contract acknowledging a legitimate portion (perhaps 20,000 gp). He will not return to Sigil without assurances of his safety, and he fears Shemeshka's powerful friends would win a court case.
+**Torven's position:** He refuses to pay a fraudulent debt but would sign a fair contract acknowledging a legitimate portion (20,000 gp). He will not return to Sigil without Shemeshka's written word that no collector will touch him, and he fears her powerful friends in the High Courts, where Estavan the Seer sits among the Fraternity of Order, would win a court case.
 
 > [!abstract]**The Party's Choices**
-> **Side with Shemeshka:** A successful DC 18 Charisma (Intimidation or Persuasion) check, or threats, brings Torven back. The party is paid but is complicit in enforcing a fraudulent debt, and Brother Therin is disappointed.
-> **Side with Torven:** Help him file a complaint with the Fraternity of Order. Shemeshka is annoyed but respects the party's integrity if they handle it diplomatically.
-> **Negotiate a compromise:** Torven pays a reduced debt of 20,000 gp and Shemeshka stops using enchanted dice. Requires successful DC 16 Charisma (Persuasion) checks with both parties.
+> **Side with Shemeshka:** A successful DC 18 Charisma (Intimidation or Persuasion) check, or threats, brings Torven back. He gives in, leaves the dice with Therin for safekeeping, signs for the full sum and works it off, and does not blame the party aloud. The party is paid but is complicit in enforcing a fraudulent debt, and Brother Therin says one flat sentence, that he is disappointed, and nothing more.
+> **Side with Torven:** Torven stays at the sanctuary and the party carries his complaint to the Fraternity of Order. Shemeshka is annoyed but respects the party's integrity if they handle it diplomatically.
+> **Negotiate a compromise:** Torven goes back to Sigil with the party and signs for a reduced debt of 20,000 gp, with Shemeshka's written word, and the enchanted dice come off the high tables. Requires successful DC 16 Charisma (Persuasion) checks with both parties.
 > **Expose the fraud:** Take the dice public. Shemeshka's reputation suffers, and she becomes a dangerous enemy.
 
 ### Confronting Shemeshka
@@ -367,30 +373,33 @@ Before the party may see Torven, Therin asks three questions under a *Zone of Tr
 <p>Shemeshka's private office above the Fortune's Wheel is opulent: silk curtains, gilded furniture, and walls lined with trophies from across the planes. She sits behind a massive desk, fingers steepled. "So you've learned my little secret. Tell me, what do you intend to do with it?" She is utterly unfazed. "The dice are a business tool. Every casino has an edge. But I am a reasonable woman. If you have a proposal, I'm listening."</p>
 </div>
 
-- **DC 16 Charisma (Persuasion) check:** She reduces the debt to 20,000 gp and discontinues the dice, at least publicly.
-- **DC 18 Charisma (Intimidation) check:** She forgives the debt entirely, noting the party has "made things interesting."
-- **DC 14 Charisma (Deception) check:** Bluffing that a faction is investigating her. She sees through obvious lies but respects a good attempt.
+- **DC 16 Charisma (Persuasion) check:** She reduces the debt to 20,000 gp and takes the dice off the high tables, and she means it, since a fraud once named is a poor edge.
+- **DC 18 Charisma (Intimidation) check:** A party that threatens to publish the dice while holding them has the whole debt forgiven, with the remark that it has "made things interesting," and is paid nothing.
+- **DC 14 Charisma (Deception) check:** Bluffing that a faction is investigating her. She sees through it at once, laughs, and treats the party as people who negotiate.
 
 ### Resolution and Rewards
 
 > [!info]**Outcomes**
-> **Fair resolution:** Shemeshka pays 5,000 gp and gives the party a valuable tip about Vecna's activities or the location of one of his generals. She may offer future morally gray work. If Torven was protected, he offers goods at a 20 percent discount and access to rare items.
-> **Exposed:** No payment. Shemeshka becomes an enemy who uses her network to make the party's life difficult: information leaks to their enemies, merchants refuse service, bounty hunters take interest. She may eventually offer a truce if the party proves useful.
+> **Pressure (Torven brought back):** Shemeshka pays 5,000 gp, thanks the party coolly and offers further work of the same kind.
+> **Complaint (Torven's side):** No payment. She lets the case die of delay in the High Courts.
+> **Fair resolution:** Shemeshka pays 5,000 gp and tells the party one thing about Vecna's activities. A rakshasa has been trading in secrets in the Market Ward for months through agents who pay in coin from Ank'Harel on Exandria, and she resents the competition. Her own agents lost its trail in that desert city. If the party has already ended the Curator there, she says the payments stopped a month ago and gives the party an open table in her private rooms in place of the tip. She may offer future morally gray work. If Torven was protected, he offers goods at a fifth off and first sight of the rare items that pass through his hands.
+> **Exposed:** No payment. Shemeshka becomes an enemy who uses her network to make the party's life difficult: merchants refuse service, portals the party needs are found locked, word of its movements reaches its enemies, and bounty hunters take interest. She offers a truce across the table the first time the party sits at the Wheel after another general falls, and the leaks stop at once.
+> **Refused:** A party that refuses the job is not punished. She shrugs, the offer lapses and Torven stays in Arcadia.
 
 ## Quest 5: The Forbidden Translation
 
 ### Hook
 
-**Quest Giver:** Alluvius Ruskin (Alluvius Ruskin's Scriptorium) | **Levels:** 12-14 | **Length:** 1-2 sessions | **Focus:** Investigation, Combat, Social
+**Quest Giver:** Alluvius Ruskin, tiefling archmage of the Incanterium (Alluvius Ruskin's Scriptorium, Clerk's Ward) | **Levels:** 12-14 | **Length:** 1-2 sessions | **Focus:** Investigation, Combat, Social
 
 <div class="narrative">
-<p>You are browsing the shelves of Alluvius Ruskin's Scriptorium when the elderly scribe approaches, his calm replaced by visible anxiety. He leads you to his private office on the third floor and produces a charred, ancient tome bound in black leather from a locked drawer. Strange symbols pulse faintly on its cover.</p>
-<p>"This is a fragment of the <em>Codex of the Infinite Planes</em>. A client wishes me to translate one chapter for fifty thousand gold pieces. They claim to be a scholar of cosmology." His hands tremble. "The Codex is said to hold truths that could unmake reality. If I refuse, the client may become hostile. If I accept, I may unleash something terrible. Investigate this client for me. If they are a legitimate scholar, I will proceed with caution. If not..." He does not finish the sentence.</p>
+<p>You are browsing the shelves of Alluvius Ruskin's Scriptorium when Ruskin, an old tiefling with violet-gray skin, worn horns and ink on every finger, approaches, her calm replaced by visible anxiety. She bolts the door, leads you to her private office on the third floor and produces a charred, ancient tome bound in black leather from a locked drawer. Strange symbols pulse faintly on its cover.</p>
+<p>"This is a fragment of the <em>Codex of the Infinite Planes</em>. A client wishes me to translate one chapter for fifty thousand gold pieces. They claim to be a scholar of cosmology." Her hands tremble. "The Codex is said to hold truths that could unmake reality. If I refuse, the client may become hostile. If I accept, I may unleash something terrible. Investigate this client for me. If they are a legitimate scholar, I will proceed with caution. If not..." She does not finish the sentence.</p>
 </div>
 
 > [!lore]**What Is Really Happening**
 > The client, "Professor Valeth Thornmoor," is **Xarash'kul**, an **Ultroloth** mercenary hired by a pit fiend named Balthuzar to acquire the chapter "On the Nature of Infinite Armies." That chapter explains how to manipulate planar boundaries to summon unlimited reinforcements, which could escalate the Blood War to multiverse-threatening levels.
-> Xarash'kul does not care about Ruskin but will eliminate him if he becomes a liability. Use the Ultroloth stat block from *Monsters of the Multiverse*.
+> Ruskin is a neutral evil wild mage of the Incanterium, whose Tower Sorcerous stands in the Clerk's Ward. She sells a key for every portal imaginable and asks no questions about what a key is for. Xarash'kul does not care about Ruskin but will kill her if she becomes a liability. Use the Ultroloth stat block from *Monsters of the Multiverse*.
 
 ### Investigating the Client
 
@@ -398,7 +407,7 @@ Ruskin knows the client appears tall and thin, in a hooded robe, with a scholarl
 
 #### The Silver Quill
 
-The proprietor, Mara Quickpen (lawful neutral halfling), confirms "Thornmoor" has rented a room for two weeks and keeps odd hours. Entering the room requires breaking in or a successful DC 15 Charisma (Persuasion) check.
+The proprietor, Mara Quickpen (lawful neutral halfling), confirms "Thornmoor" has rented a room for two weeks and keeps odd hours. Entering the room requires breaking in or a successful DC 15 Charisma (Persuasion) check. If the party warns her that the lodger may be dangerous, she shows the room at once.
 
 - **DC 13 Intelligence (Investigation) check:** The room is sterile. There are no personal items.
 - **DC 16 Wisdom (Perception) check:** Scorch marks near the window suggest teleportation.
@@ -414,44 +423,46 @@ The proprietor, Mara Quickpen (lawful neutral halfling), confirms "Thornmoor" ha
 ### Confronting Xarash'kul
 
 > [!abstract]**Ways to Confront**
-> **Ambush at the Silver Quill:** Xarash'kul arrives around 2:00 a.m. It tries to bluff its way out (DC 16 Wisdom (Insight) check to see through the lies) and attacks if exposed, teleporting away if outnumbered.
+> **Ambush at the Silver Quill:** Xarash'kul arrives around 2:00 a.m. It tries to bluff its way out (DC 16 Wisdom (Insight) check to see through the lies) and attacks if exposed, teleporting to another part of Sigil if outnumbered (the city allows no teleport out).
 > **Trap at the Scriptorium:** Ruskin stalls the client while the party springs the trap. Xarash'kul fights if cornered but negotiates if faced with overwhelming force.
-> **Negotiate:** If it cannot escape (for example inside an *Antimagic Field*), Xarash'kul offers 10,000 gp to be allowed to complete the deal. A successful DC 17 Charisma (Intimidation) check reveals Balthuzar. A better offer (20,000 gp) might make it walk away.
+> **Negotiate:** If it cannot escape (for example inside an *Antimagic Field*), Xarash'kul offers 10,000 gp to be allowed to complete the deal. A successful DC 17 Charisma (Intimidation) check reveals Balthuzar. A better offer (20,000 gp) makes it leave the job for good. If it dies, Balthuzar sends no replacement.
 
 > [!combat]**Xarash'kul**
 > **Difficulty:** Hard for four or five 12th-level characters.
 > **Creature:** 1 **Ultroloth**.
 > **Tactics:** It uses its Teleport trait and Innate Spellcasting to stay out of reach, casting *Wall of Fire* to block routes, *Fear* and *Suggestion* to disable foes, and *Darkness* to cover escape. It prioritizes spellcasters.
-> **Fleeing:** When reduced to 50 Hit Points or fewer, it teleports away.
+> **Fleeing:** When reduced to 50 Hit Points or fewer, it teleports to another part of Sigil.
 > **At the Silver Quill:** It funnels enemies into hallways and burns the exits.
 > **At the Scriptorium:** It threatens to burn the building down if cornered.
 > - 3 characters: remove its Fear casting.
-> - 6 characters: add 2 **Barbed Devils** summoned from a scroll.
+> - 6 characters: add 2 **Barbed Devils** that Balthuzar posted to guard its lodging and that are already in Sigil (a summons from another plane fails in the city).
 
 ### The Codex's Fate
 
 > [!abstract]**What to Do with the Codex**
-> **Destroy it:** Requires *Dispel Magic* at 8th level or higher, or exposure to a *Holy Flame*. Ruskin supports this but is saddened.
+> **Destroy it:** Requires *Dispel Magic* at 8th level or higher, or exposure to a *Holy Flame*. Alustriel Silverhand can supply either. Ruskin supports this but is saddened.
 > **Secure it:** Ruskin wards a vault for 1,000 gp. It remains available for controlled research.
-> **Hand it to a faction:** The Fraternity of Order, Alustriel Silverhand, or the Cobalt Soul if the party has ties there.
+> **Hand it to a faction:** The Fraternity of Order, whose High Courts would hold it under law, or Alustriel Silverhand, whom Ruskin trusts most. Ruskin names the Cobalt Soul only once the party has become its honorary members in The Curator's Gambit (Chapter 4), since its archive in Ank'Harel lies under the eye of the Curator of Whispers until then.
 > **Keep it:** Extremely dangerous. It attracts fiends, celestials, and other planar powers. A character who reads from it makes a DC 18 Wisdom saving throw, or gains 1 Exhaustion level and suffers visions of reality unraveling.
 
 ### Resolution and Rewards
 
 - **Library Access:** For the rest of the campaign, the party can use the Scriptorium free, and Intelligence checks made while researching there have Advantage.
-- **Tome of Clear Thought** (Very Rare): "I have been saving this for someone worthy. You have proven yourselves thinkers as well as warriors."
+- **Tome of Clear Thought** (Very Rare): "I have been saving this for someone worthy. You have proven yourselves thinkers as well as warriors." If the party failed to keep the fragment from Xarash'kul, Ruskin still opens the library but withholds the Tome.
+- **Keys at the price of the paper:** From the day the quest ends, Ruskin quotes the party only the price of the paper for any key. If the party sent Unit-447 to her in *The Vanishing Guest*, she hires it to catalogue the stacks.
 
 > [!info]**Xarash'kul's Retaliation (Optional)**
-> If Xarash'kul escaped, it becomes a recurring antagonist who tries to steal the Codex, hires mercenaries, or sabotages the party's efforts. This can grow into a subplot involving the Blood War and Balthuzar.
+> If Xarash'kul escaped, it tries once within the month to steal the Codex from wherever it lies, and the campaign sees no more of it.
+> If the party refuses the hook or lets the three days pass, Ruskin tells the client the chapter is beyond the Scriptorium's skill. Xarash'kul takes the fragment and leaves the platinum on her desk. The chapter is translated elsewhere within the season, and the Hive soon carries the rumor that a pit fiend named Balthuzar commands more legions than any Blood War ledger lists. Ruskin sells that party keys at full price from then on.
 
 ## Quest 6: The Missing Fence
 
 ### Hook
 
-**Quest Giver:** Grusk Ironjaw (The Bottle and Jug) | **Levels:** 11-13 | **Length:** 1 session | **Focus:** Investigation, Combat, Roleplay
+**Quest Giver:** Grusk Ironjaw (the Bottle & Jug, Hive) | **Levels:** 11-13 | **Length:** 1 session | **Focus:** Investigation, Combat, Roleplay
 
 <div class="narrative">
-<p>The Bottle and Jug is its usual grim self: low lighting, suspicious patrons, and the smell of cheap ale. Grusk Ironjaw gestures for you to follow him to the back room, and you notice a rare flicker of concern in his eyes.</p>
+<p>The Bottle & Jug is its usual grim self: low lighting, suspicious patrons, and the smell of cheap ale. Grusk Ironjaw gestures for you to follow him to the back room, and you notice a rare flicker of concern in his eyes.</p>
 <p>"One of my contacts, a fence named Marleth, has gone missing. She owes me five thousand gold and knows enough about my operations to cause serious problems if she's been arrested or is turning informant." He crosses his arms. "Find her. Alive, if possible. Dead people can't pay debts." He slides over a sketch of a middle-aged half-elf woman with dark hair and sharp eyes. "She deals in stolen magic items from a shop in the Lower Ward. She vanished four days ago."</p>
 </div>
 
@@ -477,7 +488,7 @@ Marleth's shop, Glimmering Acquisitions, is locked and shuttered (DC 15 Dexterit
 #### Tracking the Kidnappers
 
 - **Ask around:** A DC 13 Charisma (Intimidation or Persuasion) check leads a blacksmith to recall hooded figures carrying a cloak-wrapped person toward the foundry district. A street urchin (10 gp) heard chanting from a warehouse near the Foundry.
-- **Thaddeus Ironshroud:** Chirper (50 gp) reports he went out of business when his shop burned down three weeks ago. Grusk knows Ironshroud sold the fragment but not what it was. Ironshroud is dead. *Speak with Dead* reveals he found the shard in the Astral Sea.
+- **Thaddeus Ironshroud:** Chirper (50 gp) reports he went out of business when his shop burned down three weeks ago. Grusk knows Ironshroud sold the fragment but not what it was. Ironshroud is dead, and his body was found in the ruins of his shop three weeks ago. *Speak with Dead* reveals he found the shard in the Astral Sea.
 - **Magic:** *Locate Creature* works with the portrait. *Scrying* works with an item from her shop.
 
 ### The Abandoned Foundry
@@ -513,12 +524,15 @@ Marleth confirms the fragment is from a dead god but does not know which one. Sh
 <p>Grusk nods as Marleth enters the back room. "You're alive. Good. That means you can pay me." Marleth rolls her eyes and counts out five thousand gold pieces, which Grusk counts meticulously. He turns to you and slides over another pouch. "As promised. Two thousand for bringing her back." He adds grudgingly, "If you're smart, you'll destroy that god-fragment or hand it to someone who knows divine relics."</p>
 </div>
 
-- **2,000 gp** payment.
-- **Permanent Contact:** Once per story arc, Grusk can procure illegal or hard-to-find items, arrange covert meetings, or provide muscle.
+- **2,000 gp** payment, promised in the back room and paid when Grusk sees her.
+- **Permanent Contact:** Each time the party returns to Sigil between generals, Grusk finds one illegal or hard-to-find item, arranges one meeting with a criminal or fixer, or lends muscle for one job, and he charges only what the item costs. If asked for a keeper for the fragment, he names Tivvum in the Market Ward.
 - **Marleth's Gratitude:** She appraises and fences goods at 80 percent of market value instead of the usual 50 percent, and shares information on magic item markets.
 
 > [!abstract]**The Fragment's Fate**
-> **Destroy it:** *Dispel Magic* at 6th level or higher, or *Holy Flame*.
-> **Secure it:** Give it to Alustriel, Tivvum, or another trustworthy keeper.
-> **Keep it:** Powerful for necromancy but attracts cultists.
-> **Sell it:** Marleth warns against it. If the party insists, she sells it for 7,500 gp, with complications.
+> **Destroy it:** *Dispel Magic* at 6th level or higher, or *Holy Flame*. The cult can no longer trace it.
+> **Secure it:** Give it to Alustriel, Tivvum, or another trustworthy keeper. In a warded vault the cult never finds it.
+> **Keep it:** Powerful for necromancy but attracts cultists. A cell of Velren's faithful feels it within a mile and ambushes the party on its next return to Sigil.
+> **Sell it:** Marleth warns against it. If the party insists, she sells it for 7,500 gp to a trader of the Free League, and within the month the trader is dead and the shard is gone.
+
+> [!info]**If the Party Refuses or Fails**
+> If the party refuses, Grusk says "Then drink or go" and offers the work to the next crew he trusts, and Marleth is dead within the week. If the party returns with her dead, or after the cult has taken the shard, he pays nothing, pours one drink on the house, and says that debts die with the debtor. The contact is lost, and he offers no further work.
