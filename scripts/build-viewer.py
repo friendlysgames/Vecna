@@ -13,6 +13,17 @@ OUTPUT_PATH = "docs/index.html"
 PLACEHOLDER = "/*CAMPAIGN_DATA*/null"
 MD2HTML_PATH = ".claude/skills/foundry-journal/scripts/md2html.py"
 
+# Planning documents outside campaign/ that the viewer also shows, by the
+# user's request. Each entry: source file -> (viewer path, page title). The
+# viewer path puts the page in its own "Planning" journal, which the template
+# sorts after the ordered root sections.
+EXTRA_PAGES = {
+    "drafts/chapter-5-structure.md": (
+        "planning/chapter-5-structure.md",
+        "Chapter 5 structure (planning draft)",
+    ),
+}
+
 
 def _load_render_sidebars_markdown():
     # md2html.py lives in a skill folder, not an importable package -- load
@@ -54,6 +65,17 @@ def build():
             sidebar_count += before - content.count("[!")
 
             pages[rel] = {"title": title, "content": content}
+
+    for src, (rel, title) in EXTRA_PAGES.items():
+        if not os.path.exists(src):
+            print(f"WARNING: extra page {src} not found, skipped", file=sys.stderr)
+            continue
+        with open(src, "r", encoding="utf-8") as f:
+            raw = f.read()
+        before = raw.count("[!")
+        content = render_sidebars_markdown(raw)
+        sidebar_count += before - content.count("[!")
+        pages[rel] = {"title": title, "content": content}
 
     print(f"Collected {len(pages)} pages", file=sys.stderr)
     print(f"Converted {sidebar_count} sidebars to fvtt advice HTML", file=sys.stderr)
