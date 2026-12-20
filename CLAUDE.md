@@ -56,12 +56,13 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
-| `.claude/skills/` | 16 skills, converted from Waterdeep. See below. |
+| `.claude/skills/` | 18 skills: 16 converted from Waterdeep, plus `find-skills` and `pdf`. See below. |
 | `.claude/agents/` | 7 agents, converted from Waterdeep. See below. |
 | `scripts/build-viewer.py`, `docs/`, `.github/workflows/deploy-pages.yml` | The campaign viewer and its GitHub Pages deploy. See below. |
 | `sources/SOURCE_GUIDE.md` | Our own map of the source adventure. **Read it before writing or changing any chapter, encounter, NPC or location.** |
 | `sources/campaign-bible.md` | The party profile: the four PCs, their secrets and arcs. DM-only, contains Kas spoilers, private. |
-| `sources/adventure-veor.json` | Private reference copy of the published adventure (5etools JSON). Private use only: do not quote it at length in campaign files or publish it, and keep this repository private while it is here. It has no stat blocks. |
+| `sources/adventure-veor.json` | Private reference copy of the published adventure (5etools JSON). Private use only: do not quote it at length in campaign files or publish it. It is tracked in git, so it is publicly readable for as long as the repository is public (see Repository Visibility). It has no stat blocks. |
+| `sources/ravenloft-ii-house-on-gryphon-hill.pdf` | Private reference: the published AD&D module *Ravenloft II: The House on Gryphon Hill* (TSR #9181, 69 pages), the source behind Chapter 5. It has a text layer (the cover and last page are images). Read it with the `pdf` skill: `pdftotext` without `-layout` gives reading order, and `pdftoppm` renders maps and stat blocks. Private use only: never quote it at length or paste from it, and never name it on a campaign page. Tracked in git by the user's decision, so it is publicly readable while the repository is public (see Repository Visibility). |
 | `sources/whole-campaign-reference.json` | Private reference: the user's earlier whole-campaign write-up as a Foundry JournalEntry export (13 pages: Chapters 1 to 11, the Sigil Gazetteer, the Sigil side quests). Several chapters are due for rewrites, so use it for lore (names, places, history, institutions), not for structure or encounters. Read it with `python3 -I`, never paste from it. Its chapter titles differ from the Introduction's; see `sources/SOURCE_GUIDE.md`. |
 | `sources/player-stories/` | Private: the players' own accounts of their characters' secrets (Daelilah's Survivor's Debt story, Rudolph's Infernal Contract account), as the DM supplied them. The campaign files use only their facts, recorded on the facts sheet. Never quote them on a campaign page. |
 | `sources/deities-of-exandria.txt` | Private reference: epithets and provinces of Exandria's gods. Our own prose names deities; never paste the file. The gods are shared across worlds under local names (see `vecna-facts.md`). |
@@ -116,6 +117,8 @@ All skill files live in `.claude/skills/`. Load a skill before doing its task; n
 | `cr2-encounter-builder` | All encounter balancing (CR 2.0). Never the DMG XP system. |
 | `humanize-prose`, `deslop-text` | Prose polish passes. |
 | `update-campaign-viewer` | Rebuilding the viewer with `python3 scripts/build-viewer.py`; optional Artifact publish. See the viewer section. |
+| `pdf` | Reading and extracting text and tables from PDFs (`pypdf`, `pdfplumber`, `pdftotext`, OCR), including the module in `sources/`. Anthropic's `pdf` skill, Apache 2.0. |
+| `find-skills` | Searching for and installing skills with `npx skills`. Read a skill's files before installing it; the CLI's security audit is sometimes skipped. |
 
 ## Agents
 
@@ -157,3 +160,11 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - Open a pull request into the default branch every time an agent finishes working, whatever it produced: a first draft, a polish pass, a consistency fix (user ruling). Commit and push the agent's finished files, open the PR, then merge it. Do not batch several agents into one PR. No need to wait to be asked.
 - Every pull request Claude opens is merged by Claude straight away (merge commit, into the default branch). The user authorized this. It covers only PRs Claude opened, never anyone else's.
 - Do not commit generated output (`docs/index.html`).
+
+## Repository Visibility
+
+- **The repository is public while the campaign is being written** (user ruling, session 6), because the GitHub Pages viewer needs it. The user will set it to private again once the writing is done.
+- **Everything tracked is publicly readable meanwhile,** including `sources/` (the published adventure JSON, the Gryphon Hill module PDF, `campaign-bible.md` with its Kas spoilers, the players' stories). The user knows this and chose it.
+- **Add nothing to `sources/` or anywhere else unless the user has said it may go on a public repository.** For anything new that is private, third-party or a spoiler, ask first, or keep it local and out of git (the scratchpad, or `.git/info/exclude`).
+- **Making the repository private later does not recall copies.** Anything pushed while it was public can already be cloned, forked or cached, and it stays in git history. Treat private files as exposed from the first push.
+- **Reminder for the end of the writing:** set the repository to private, then check that GitHub Pages and the deploy workflow still behave as wanted, since a private repository's Pages site needs a plan that supports it.
