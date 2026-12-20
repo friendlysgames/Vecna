@@ -40,7 +40,7 @@ She views "Mordenkainen" with barely concealed disdain and tolerates him because
 
 Her respect for the party is grudging, and each of them has to earn it. She judges people by what they do under pressure and by how little they explain afterward, and she has noted which of them looks away first. Vecna knows of Tasha only as a minor cosmic power, as he knows of Alustriel, and considers her efforts insignificant.
 
-The Witch Queen of Prismeer is the woman Tasha will become, after a path that passes through the name Iggwilv, and the sending of this younger self was her act. Her reasons are not recorded, and the younger Tasha does not discuss them. Her deeds, and the books she is known for, are not yet this Tasha's. Of Baba Yaga she speaks as a person speaks of the weather, with respect and without any wish to be out in it.
+The Witch Queen of Prismeer is the woman Tasha will become, after a path that passes through the name Iggwilv, and the sending of this younger self was her act. Her reasons are not recorded, and the younger Tasha does not discuss them. The real **Mordenkainen** knows the Witch Queen as his oldest rival and a former companion, and he knows who the young woman in the sanctum will become. Her deeds, and the books she is known for, are not yet this Tasha's. Of Baba Yaga she speaks as a person speaks of the weather, with respect and without any wish to be out in it.
 
 > [!gamemaster]**DM Notes**
 >
