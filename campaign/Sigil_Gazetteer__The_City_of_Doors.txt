@@ -395,7 +395,7 @@
     <li><strong>Translation (5 gp per page):</strong> If you have a text in an unknown language, Ruskin can translate it. He employs specialists in dozens of languages, including many dead or exotic tongues. More obscure languages might cost extra or take longer.</li>
     <li><strong>Document Authentication (25 gp):</strong> Ruskin can examine a document and determine if it's genuine or a forgery, including estimating its age and origin.</li>
     <li><strong>Book Restoration (varies):</strong> Damaged books can be repaired and restored. Cost depends on the extent of damage but typically starts at 50 gp for minor repairs.</li>
-    <li><strong>Portal Keys (price set by destination):</strong> Ruskin sells a card bearing a phrase, a worked token or the name of an object to fetch for any portal she knows. She quotes the price after asking where the buyer is going, and she keeps no list of who bought what.</li>
+    <li><strong>Portal Keys (500 gp, 2,000 gp or 5,000 gp):</strong> Ruskin sells a card bearing a phrase, a worked token or the name of an object to fetch for any portal she knows. A key to a plane the buyer has visited costs 500 gp, to a plane the buyer has not, 2,000 gp, and to a plane no one in the party can name, 5,000 gp. She quotes the price after asking where the buyer is going, a ragged buyer pays double, and she keeps no list of who bought what.</li>
     <li><strong>Research Services (50-500 gp):</strong> If you need information on a specific topic, Ruskin can research it using her extensive library and contacts. Simple questions (50 gp) can be answered within a day. Complex research projects (500 gp) might take a week or more.</li>
     <li><strong>Magical Text Copying (100 gp per spell level):</strong> Copying spellbooks or other magical texts requires special materials and expertise. Ruskin can create perfect copies of spellbooks, preserving all magical properties.</li>
 </ul>
@@ -499,7 +499,7 @@
 <h3>The Harmonium Barracks (Lady's Ward)</h3>
 <p>The Harmonium believes in law, order, and unity through force if necessary. Their barracks is a fortress-like structure where they train new recruits and coordinate peacekeeping efforts across Sigil.</p>
 <p><strong>Services:</strong> The Harmonium will hire adventurers for bounty hunting or peacekeeping missions. They pay fair wages and expect strict adherence to the law.</p>
-<p><strong>Notable NPC:</strong> <strong>Factol Faith</strong> leads the Harmonium. Her husband, Factol Sarin, is dead, and she took the faction after him. She's stern but fair, believing genuinely that order benefits everyone.</p>
+<p><strong>Notable NPC:</strong> <strong>Factol Faith</strong>, a lawful neutral human, leads the Harmonium. Her husband, Factol Sarin, is dead, and she took the faction after him. She's stern but fair, believing genuinely that order benefits everyone.</p>
 <h3>The Hall of Speakers (Clerk's Ward)</h3>
 <p>The Hall of Speakers is where Sigil's closest approximation of government meets. Representatives from various factions gather here to debate policy, resolve disputes, and occasionally vote on city-wide issues (though the Lady of Pain's authority supersedes any decision they make).</p>
 <p><strong>Services:</strong> Characters seeking legal resolution to disputes or official recognition for their deeds can petition at the Hall.</p>

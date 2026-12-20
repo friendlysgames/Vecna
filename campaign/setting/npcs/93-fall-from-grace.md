@@ -36,7 +36,7 @@ The Society of Sensation runs the Festhall and counts her a priestess of its cre
 
 **Alluvius Ruskin** sells the Society keys to doors that lead to experiences worth having, and Fall-from-Grace pays for each promptly and asks nothing about what lies behind it. **Chirper** of the Market Ward keeps the opposite rule about secrets, repeating every word he hears exactly as it was said, while she repeats none, and each respects the other's discipline. **Shemeshka the Marauder** deals in what people owe and watches the Festhall with professional interest, because a fiend who gives shelter away has found a way of being owed that the broker has not yet managed to price.
 
-She receives the party as guests first, as she receives everyone. She knows Vecna only as a name that frightened travelers use and has heard nothing of the hunt or of **The Wizards Three** until the siege. **Sigil, the City of Doors** describes the ward around the Festhall.
+She receives the party as guests first, as she receives everyone. She knows Vecna only as a name that frightened travelers use. She has known **Alustriel Silverhand** for years as a friend of the sanctuary, and until the siege she had heard nothing of the hunt or of **The Wizards Three**. **Sigil, the City of Doors** describes the ward around the Festhall.
 
 > [!gamemaster]**DM Notes**
 >
