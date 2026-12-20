@@ -117,7 +117,7 @@ Thirteen events (proposed final list). The first six are linear. Events 7 and 8 
 | 7 | `ev-07-mordentshire-investigation.md` | Exploration | Event 6 ends | mordentshire (24, 16, 26, 12, 22) | 14 |
 | 8 | `ev-08-the-house-on-gryphon-hill.md` | Exploration | The party goes to the hill | mordentshire (39), house-on-gryphon-hill (42 to 47) | 14 |
 | 9 | `ev-09-the-gathering.md` | Social | The party brings the Missing Page to Vasili | heather-house (M8), mordentshire (24) | 14 |
-| 10 | `ev-10-the-serpents-triumph.md` | Social | The fisher test at the Wharf is resolved, or the party first returns to the Blackard Inn after the Ring is secured, whichever comes first (proposed) | heather-house (M3) | 14 |
+| 10 | `ev-10-the-serpents-triumph.md` | Social | After Ring Secured, the first of: the fisher test at the Wharf resolved, the party's first return to the Blackard Inn, or the first Short or Long Rest or first nightfall (fallback, proposed) | heather-house (M3) | 14 |
 | 11 | `ev-11-the-weathermay-mausoleum.md` | Combat | The party reaches the mausoleum | weathermay-mausoleum (T1, T3, T4, T6) | 14 |
 | 12 | `ev-12-the-soul-echo.md` | Combat | The Creature reaches 0 Hit Points | weathermay-mausoleum (T5) | 14 |
 | 13 | `ev-13-the-price-of-redemption.md` | Social | The Apparatus is destroyed | mordentshire (38), heather-house (M3) | 14 to 15 |
@@ -239,14 +239,14 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Reads (proposed):** Missing Page Found (the Gathering opens on it). Diary Recovered: if marked, the party can lay the diary beside the page, and the comparison confirms the page is in Vasili's hand; nothing else follows. Rod Recovered (the Rod result above). Vasili Met With Compassion or Vasili Met With Hostility: only Vasili's tone changes, warm and leaning on the party if Compassion, formal and guarded if Hostility; the information he gives is the same.
 - **Outcomes:** Ring Secured; Fisher Saved; Byron Read the Page; Mausoleum Located (if the fisher's testimony completes the second clue) and Rod Recovered (each if not already marked).
 - **Fisher test (proposed):** the fisher test at the Wharf (24) is a fixed scene: the party carries the Ring from the Study to the Wharf, and the Ring frees the fisher, which marks Fisher Saved. Its result is read by Event 10.
-- **Next Steps (proposed fixed rule):** Event 10 triggers when the fisher test at the Wharf is resolved, or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first. Fisher Saved is therefore always decided (marked, or unmarked because the party reached the inn first) before Event 10 reads it.
+- **Next Steps (proposed fixed rule):** Event 10 triggers on the first of three things after Ring Secured: the fisher test at the Wharf is resolved, the party first returns to the Blackard Inn, or (fallback) the party first takes a Short or Long Rest or night first falls, wherever the party is. If the fallback fires first, Fisher Saved stays unmarked unless already marked. Fisher Saved is therefore always decided before Event 10 reads it, and the chapter never stalls if the party stays at Heather House.
 - **Link:** none planned.
 - **Overview / Summary:** "The missing page reveals the Creature's plan, and the party gets the Ring of Reversion." / "The torn page shows the Creature means to take Vasili's life. We have the Ring, and it worked."
 
 ### Event 10: The Serpent's Triumph
 
 - **Scenes:** The Hall in Ruins; The Note; What Byron Saw.
-- **Trigger (proposed):** the fisher test at the Wharf is resolved, or the party first returns to the Blackard Inn after Ring Secured, whichever comes first. Fisher Saved is decided before this event reads it.
+- **Trigger (proposed):** after Ring Secured, whichever comes first: the fisher test at the Wharf is resolved; the party first returns to the Blackard Inn; or, as the fixed fallback, the party first takes a Short or Long Rest or night first falls. If the fallback fires first, Fisher Saved stays unmarked unless already marked. Fisher Saved is decided before this event reads it, so the event always fires.
 - **Where:** the Anteroom (M3), smoking and empty of foes (the module's room is intact; the attack is the chapter's).
 - **Readaloud beats:** servants fleeing and smoke from a wing; Byron wounded on the floor; the note pinned by a spectral dagger; Byron's account.
 - **Social and qna:** Byron (and the servant who tends him). Topics: What did he look like? Where did they go? The note.
@@ -320,7 +320,7 @@ Names are written once and reused verbatim. An outcome appears only where a late
 | Lady Godefroy Appeased | 8 | The party shows the banshee compassion | 11 |
 | Ring Secured | 9 | Byron hands over the Ring | 10 (a precondition of its trigger), 13 |
 | Byron Read the Page | 9 | The party shows Byron the Missing Page. Not marked if the party withholds it and Virginia asks him instead | 10, 13 |
-| Fisher Saved | 9 | The Ring frees the fisher at the Wharf (24). Always decided before Event 10, because Event 10 triggers when the fisher test is resolved or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first. If the party reaches the inn first, it stays unmarked (proposed) | 10 |
+| Fisher Saved | 9 | The Ring frees the fisher at the Wharf (24). Always decided before Event 10, because Event 10 triggers on the first of: the fisher test resolved, the party's first return to the Blackard Inn after Ring Secured, or the fallback (first Short or Long Rest or first nightfall after Ring Secured). If the party reaches the inn or the fallback first, it stays unmarked unless already marked (proposed) | 10 |
 | Godefroy Turned | 11 | Penelope Freed and Lady Godefroy Appeased are both marked | 12, 13 |
 | Batteries Destroyed | 11 | Any one arcane battery is destroyed (departure from the draft, open item 33) | 12 |
 | Virginia Freed | 11 | The party breaks Virginia's chains | 12, 13 |
@@ -659,7 +659,7 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 | Ring refused by Byron | The page needs no check and the Ring changes hands. Withholding it brings Virginia's request. The Ring is never stolen in the plan (departure from the draft, open item 32) |
 | Byron's stabilization (Event 10) | The draft makes him stabilize on a Medicine check or healing magic before he talks. The plan has a servant tend him, and he tells everything regardless of any check or healing (proposed; departure from the draft, open item 34) |
 | "Combat (Optional)" for the fisher | He flees from a confrontation and fights only if cornered. At 0 Hit Points he falls Unconscious and stable, never dead |
-| Event 10 trigger and the fisher test | Event 10 triggers when the fisher test at the Wharf is resolved, or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first, so Fisher Saved is always decided before Event 10 reads it (proposed) |
+| Event 10 trigger and the fisher test | Event 10 triggers on the first of: the fisher test at the Wharf resolved, the party's first return to the Blackard Inn after Ring Secured, or the fallback (the first Short or Long Rest or first nightfall after Ring Secured, wherever the party is, with Fisher Saved unmarked unless already marked), so Fisher Saved is always decided before Event 10 reads it and the chapter never stalls (proposed) |
 | "More than an hour" clock | Dropped. The Creature will not start the machine until the party arrives. Rests are allowed (departure from the draft, open item 34) |
 | "Softened up" Phase One | Phase Two begins when the Creature reaches 0 Hit Points. Nothing else triggers it |
 | Contested-check count and "Adjusting Difficulty" | The draft's count stands. No reduction, no push effect (departure from the draft, open item 34) |
@@ -733,7 +733,7 @@ Start -> Event 01 The Vision and the Briefing
             Event 07 Mordentshire Investigation  (24, 16, 26, 12, 22; marks Diary Recovered, Rod Recovered, Mausoleum Located if it completes the second clue)
             Event 08 The House on Gryphon Hill    (39, 42 to 47; marks Missing Page Found, Penelope Freed, Lady Godefroy Appeased, and Mausoleum Located if the tracks complete the second clue)
       -> Event 09 The Gathering  (M8, and the Wharf 24 for the fisher; requires Missing Page Found; marks Ring Secured, Fisher Saved, Byron Read the Page, and Rod Recovered and Mausoleum Located if not already marked)
-      -> Event 10 The Serpent's Triumph  (M3; triggers when the fisher test at the Wharf is resolved, or on the party's first return to the Blackard Inn after Ring Secured, whichever comes first, so Fisher Saved is always decided first)
+      -> Event 10 The Serpent's Triumph  (M3; triggers on the first of: the fisher test at the Wharf resolved, the party's first return to the Blackard Inn after Ring Secured, or the fallback of the first Short or Long Rest or first nightfall after Ring Secured, so Fisher Saved is always decided first and the chapter never stalls)
       -> Event 11 The Weathermay Mausoleum  (T1, T3, T4, T6; Godefroy Turned or fights; Batteries Destroyed; Virginia Freed)
       -> Event 12 The Soul-Echo  (T5; fixed ending)
       -> Event 13 The Price of Redemption  (38, M3; Level Up)
