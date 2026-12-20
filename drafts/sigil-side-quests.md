@@ -175,7 +175,7 @@ Bennis gives the party access to the guest's room. The guest went by "Arithmos."
 - **DC 14 Wisdom (Perception) check:** Faint scratches on the windowsill show someone stood here for long periods watching the street.
 - **DC 16 Intelligence (Arcana) check on the component:** It is part of a quadrone's internal mechanism, deliberately removed, not broken.
 
-**Belongings:** a satchel with 50 each of copper, silver, and gold pieces; three identical gray robes folded into perfect squares; a box of 24 colored stones in a repeating pattern; and a journal in Modron. A scribe of the High Courts translates it for Bennis by evening. It contains daily "chaos pattern" observations and a final entry: *"Experiment Day 21: Have achieved understanding of concept 'relaxation.' Will now attempt 'vacation' protocol. Conclusion pending."*
+**Belongings:** a satchel with 50 each of copper, silver, and gold pieces; three identical gray robes folded into perfect squares; a box of 24 colored stones in a repeating pattern; and a journal in Modron. A scribe of the High Courts translates it for Bennis by evening. It contains daily "chaos pattern" observations and a final entry: *"Experiment Day 18: Have achieved understanding of concept 'relaxation.' Will now attempt 'vacation' protocol. Conclusion pending."*
 
 > [!info]**Tracking Unit-447**
 > **Witnesses:** The bariaur doorman, Korath, heard "Arithmos" muttering, "Vacation complete. Next: unknown. Query: what do free beings do?" A tiefling fruit seller (DC 13 Charisma (Persuasion) check) recalls a cloaked figure staring at her pyramids of fruit for ten minutes. The Harmonium has received reports of a cloaked figure standing perfectly still in public squares taking notes.
