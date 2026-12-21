@@ -1,6 +1,6 @@
 # Chapter 5 Structuring Document: The House on Gryphon Hill
 
-Working document for the DM. It is a blueprint, not chapter text: no read-aloud, no stat blocks, no check numbers, no encounter numbers. It specifies every future file of the Chapter 5 chapter journal and its four location journals, then lists everyone who speaks so you can decide who gets an NPC entry. Nothing here is written to a campaign page.
+Working document for the DM. It is a blueprint, not chapter text: no read-aloud, no stat blocks, no check numbers, no encounter numbers. It specifies every future file of the Chapter 5 chapter journal and its four location journals, then lists everyone who speaks and records who gets an NPC entry (item 43, decided). Nothing here is written to a campaign page.
 
 ---
 
@@ -8,7 +8,7 @@ Working document for the DM. It is a blueprint, not chapter text: no read-aloud,
 
 **Status.** Third structuring pass, ready for your review. It follows the Ember page model in `adventure-reloaded` and `foundry-journal`. The spine is your draft "Old Shadows Surface" (four parts, sandbox, fixed outcomes). The classic module the draft descends from supplies lore, cast and the area numbering and names. It is never named or quoted here beyond a few words.
 
-This pass applies your rulings on Daelilah's Kas moment (seed in Chapter 9, full in Chapter 10), Morana's departure from Escher and the Sending, module locations, the iron doors and the duplicate headings, the arcane batteries, the three restored draft mechanics, the diary dates, and a new set of secrets. Section 13 lists what is decided, by its old item number, and what is still open.
+This pass applies your rulings on Daelilah's Kas moment (seed in Chapter 9, full in Chapter 10), Morana's departure from Escher and the Sending, module locations, the iron doors and the duplicate headings, the arcane batteries, the three restored draft mechanics, the diary dates, and a new set of secrets. S2 and S3 stand. S1 and S4 are now secrets about the people of the story, and your pick between the candidates in section 4 is open. Section 13 lists what is decided, by its old item number, and what is still open.
 
 ### Tags used in this document
 
@@ -35,8 +35,8 @@ Checks are written as who does what to learn what. The numbers are left to draft
 | Locations (user ruling) | Use the module's locations. Create a new one only where the module has none that would serve. Every keyed area here uses the module's number and name (section 5) |
 | Lieutenant | Lord Godefroy's haunt fills the gap left by Azalin, who is not in Mordent in Chapter 5 |
 | Wild Cards | The Barovia reunion stays. You will supply their profiles later |
-| Secrets (user ruling) | The Creature's Plan (S2) stands. The other three are replaced (section 4) |
-| Roster | Not decided. Section 7 lists everyone; you decide who gets an entry (item 43) |
+| Secrets (user ruling) | The Creature's Plan (S2) and Released on Terms (S3, candidate 3A) stand. S1 and S4 are replaced by secrets about the people of the story, with the pick open (section 4) |
+| Roster | Decided (item 43): the facts-sheet six plus Lord Godefroy. One-scene speakers are written inside the chapter text |
 
 ### Assumptions
 
@@ -70,7 +70,7 @@ Title: `# Chapter 5: The House on Gryphon Hill`. One `[!gamemaster]` block, then
 - **General or Threat.** The Creature Strahd, the Soul Harvester: the evil half of Strahd von Zarovich, split off by the Apparatus. He swaps the souls of Mordent's people with monsters and feeds the agony to Vecna's ritual. Ally: the Alchemist Strahd, who lives as Vasili von Holtz.
 - **Chapter focus (user ruling).** Morana Belasco. Her tie to the campaign is her father Escher's service to Strahd, and every Morana beat in this chapter runs through it. She left Escher in Chapter 1. Daelilah supports; her Kas moment is seeded in Chapter 9 and played in full in Chapter 10, and Chapter 5 plants nothing of it.
 - **Vecna's Link.** Narrated as a sensation, never as a rule. It shows the coast in a vision (Event 1), holds the heading through the Mists, wrongs the party near the Converted fisher, and peaks at the mausoleum. It also guides the party on to Dargaard Keep at the close. Link texts are slots (section 10).
-- **Power of Secrets.** Four secrets (proposed, section 4): The Mists Held Him, The Creature's Plan, Released on Terms, A God Set Aside. Spend and keep rules live in the DM Guide and are not restated. Morana holds no secret and gets none in this chapter (user ruling); she can still learn and hold the four chapter secrets like any other character. Daelilah's Survivor's Debt is untouched in Chapter 5.
+- **Power of Secrets.** Four secrets (section 4): She Has Not Asked (S1, recommended, pick open), The Creature's Plan, Released on Terms, The Night on the Hill (S4, recommended, pick open). Two are about people of the story and none is tied to a player character. Spend and keep rules live in the DM Guide and are not restated. Morana holds no secret and gets none in this chapter (user ruling); she can still learn and hold the four chapter secrets like any other character. Daelilah's Survivor's Debt is untouched in Chapter 5.
 
 ### Backstory outline (DM prose)
 
@@ -145,7 +145,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Social and qna:** one `[!social]` per Wild Card (profiles pending). Topics: What happened to Strahd? What do you know of the Soul Harvester? Can you come? (No: the Dark Powers would not let them leave once they entered.) What can the Academy give us? Sofya traveled with the Wild Cards as a guide, not as a sixth member, and they say so (item 4, decided).
 - **Fixed results (proposed):** each family scene gives exactly one thing. Amanya tells the party how the Sunsword ended Strahd's rule, as a tool for the road, not a personal beat for its bearer. Ismark gives Rudolph the lesson that a plan needs a second exit. Hyalma gives Anya the Academy's records on the Domains of Dread. The Academy gives a full Long Rest and no goods. Morana is offered a bed and a seat at the table.
 - **Morana beat (proposed, invented):** if Morana gives her name, Ireena tells her the Wild Cards freed her father from Strahd's castle months after Strahd turned him, and could not cure him (Escher's entry). It is the party's first plain statement that her father's service to Strahd was something done to him. Morana decides what to say back. Nothing mechanical follows.
-- **Secrets:** S1 (The Mists Held Him). Any character who reads the Academy's Domains of Dread records with Anya and succeeds on an Intelligence (History) check learns it. Fallback in Event 3.
+- **Secrets:** none learned here.
 - **Hazards, Outcomes:** none.
 - **Next Steps:** Event 3 at sunset.
 - **Overview / Summary:** "The party returns to Van Richten's Academy and its families before the road to Mordent." / "We came home to Barovia. Our parents are proud and afraid, and they cannot follow us."
@@ -157,7 +157,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Social and qna:** Sofya. Topics: About Mordent? About the Mists? About the Domains? About Strahd? About the Wild Cards? Her Darklord line follows A2. The Mists connect Barovia and Mordent and the Vistani pact carries the party; nothing here calls the two domains adjacent (item 2, decided).
 - **Exploration:** none. The Mists are narration plus the Link beat. They carry no check and no test (the draft's test belonged to the dropped party member).
 - **Morana thread (proposed, invented):** on the second night Sofya, who knew Barovia, recognises the name Belasco and says a bard of that name was Strahd's cupbearer and heard what the castle's guests said after the second cup (Escher's entry gives the cupbearer and the listening; Sofya knowing him is invented). Sofya speaks to Morana, not about her. Morana decides what to say back. Nothing mechanical follows.
-- **Secrets:** fallback for S1. Sofya tells any character who asks her about the Dark Powers' other prisoners on the second night that the Mists once held a lich who got out. No check (invented: she knows).
+- **Secrets:** none learned here.
 - **Hazards, Outcomes:** none.
 - **Next Steps:** Event 4.
 - **Link:** slot L2.
@@ -177,8 +177,9 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 
 - **Scenes:** The Parlor; An Awkward Introduction.
 - **Readaloud beats:** the manor on its cliff and the gatehouse (M1); Mistress Ardent greeting the party in the courtyard (M2; module cast, proposed); the anteroom (M3); the parlor (M6), Byron by the fire and Virginia at the window; Byron's request (the changed townsfolk, the missing, the reward); Vasili freezing in the doorway at the Sunsword; Byron's introduction; Vasili's excuse and exit.
-- **Social and qna:** Byron, Virginia, Vasili. Byron topics: What is happening? What do you want? Who is Vasili? The reward. Byron says he likes Vasili and does not trust him (item 13, decided). Virginia topics: About Vasili? She pleads that he is a victim.
+- **Social and qna:** Byron, Virginia, Vasili. Byron topics: What is happening? What do you want? Who is Vasili? The reward. Byron says he likes Vasili and does not trust him (item 13, decided). Virginia topics: About Vasili? She pleads that he is a victim. What do you make of him? (the S1 gate, below).
 - **Exploration:** none.
+- **Secrets:** S1 (She Has Not Asked, recommended). Any character who is gentle with Virginia once Byron has made his request and asks what she makes of Vasili learns it. No check. Fallback in Event 6.
 - **Hazards, Outcomes:** none.
 - **Next Steps:** a servant arrives with Vasili's request; Event 6.
 - **Overview / Summary:** "Lord Byron Weathermay asks the party to learn what is changing his village." / "We met Lord Byron Weathermay, his daughter Virginia and her fiance Vasili, who went white at the sight of the Sunsword."
@@ -199,7 +200,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Social and qna:** Vasili. Topics: The monster the Wild Cards fought; The Apparatus (Azalin built it with him, and Azalin is gone); What transpossession is; The Creature; Why us; The diary; What he cannot remember (the Rod and the Ring); Escher.
 - **Fixed results:** Morana's reply decides the branch. If she is silent, the first character who speaks to Vasili afterwards decides. If no character speaks, the scene ends in silence and marks Hostility (proposed fallback). Compassion marks **Vasili Met With Compassion**. Hostility marks **Vasili Met With Hostility**. In both cases he gives the same help; only his later lines change.
 - **Exploration (verification, never a fail state):** *Detect Thoughts* shows guilt, fear and fragmentary memories of being Strahd. *Zone of Truth* makes him speak honestly. Sofya confirms soul-splitting is possible. His books on psychology and science and the page on hypnotic procedure in M29 corroborate him with no magic (the module's room contents; item 11, decided: no separate laboratory).
-- **Secrets:** none learned here. Vasili's account is not a secret.
+- **Secrets:** fallback for S1. Any character who asks Vasili whether Virginia knows what he is hears that she has never asked, and that he has let her not ask. No check (invented). Vasili's account itself is not a secret.
 - **Outcomes:** Vasili Met With Compassion or Vasili Met With Hostility.
 - **Next Steps:** Events 7 and 8 in either order (the party sets out); Event 9 once the Missing Page is read.
 - **Link:** slot L3 (the Link splits in two near Vasili).
@@ -267,11 +268,11 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Scenes:** The Knoll of the Dead; The Open Doors; The Stage; The Creature's Welcome; Phase One.
 - **Where:** the wagon path and Entrance (T1), the Narthex (T3, the stage), the Nave (T4), with Godefroy's haunt rising from the Paupered Dead (T6). The Apparatus waits in T5, behind its shield.
 - **Readaloud beats:** the knoll, the green light and the brass plaque on the east door, naming Virginia's mother, seen as the party rounds the mausoleum to the south face (T1, proposed); the open doors (T1); the Narthex platform and the Creature's greeting and speech (T3); the Nave with Virginia chained to the upright bronze coffin (T4), and the glow of the Apparatus and Vasili in the pod below it, seen from the stair (T5, proposed; the pod is open if the hour is held and sealed and glowing if Hour Spent is marked); Morana's reply branch; Godefroy's choice; one phase-ending beat.
-- **Social and qna:** the Creature (brief qna runs only if the party talks before the fight). Godefroy's haunt appears (encounter in section 8, turn condition in section 9): he turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked, and otherwise fights as the Creature's lieutenant.
+- **Social and qna:** the Creature (brief qna runs only if the party talks before the fight). Virginia, chained in T4, answers any character who is kind to her (the S4 gate). Godefroy's haunt appears (encounter in section 8, turn condition in section 9): he turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked, and otherwise fights as the Creature's lieutenant.
 - **Morana beat (proposed, invented):** the Creature smells Escher's blood in her and speaks of the consort who loved him: the cupbearer who poured for him, who confessed his fascination (Escher's entry), and who never asked what became of the others. That Escher loved him, and that the Creature recognises her by it, is invented. The beat points at the dread of the catacombs (Escher's entry) and never at her mother or her birth (item 40, decided). Fixed reply per answer: defiance (he names her father's fear and moves on), silence (he remarks that her father went quiet too), immediate action (he answers the strike with one remark and nothing more). Her answer decides nothing mechanical.
 - **Exploration:** the four arcane batteries in the Nave (T4); Virginia's chains (T4). Destroying any battery before Phase Two marks **Batteries Destroyed**. Destroying three or more also marks **Shield Weakened**. Freeing Virginia marks **Virginia Freed**.
 - **Hazards:** Phase One (boss-design build), fought in T3 and T4. The Apparatus's shield, in T5, is impenetrable in this phase. The Creature's taunts in Phase One follow the same rule as Phase Two (Event 12): aimed at the party at large, never at Daelilah or the Sunsword.
-- **Secrets:** S4 (A God Set Aside) is learned in the Creature's speech (T3): any character who listens and succeeds on an Intelligence (Arcana) check recognises the cost he describes, and Anya learns it with no check (her Forbidden Text, proposed hook). The fallback gate for S2 is the same speech: any character who listens and succeeds on a Wisdom (Insight) check.
+- **Secrets:** S4 (The Night on the Hill, recommended) is learned in the Nave (T4): any character who frees Virginia, or speaks to her while she is chained, and asks about the vault learns it with no check (invented). Fallback in Event 13. The fallback gate for S2 is the Creature's speech (T3): any character who listens and succeeds on a Wisdom (Insight) check.
 - **Reads:** Penelope Freed and Lady Godefroy Appeased (together they decide Godefroy Turned); Hour Spent (the pod).
 - **Outcomes:** Godefroy Turned; Batteries Destroyed; Shield Weakened; Virginia Freed; Hour Spent (if it has not been marked already).
 - **Next Steps:** Event 12 when the Creature reaches 0 Hit Points.
@@ -295,6 +296,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Secrets:** none learned here.
 - **Reads (proposed):** Rod Recovered (always marked by now, so a character always holds the Rod). Batteries Destroyed, Shield Weakened and Godefroy Turned (the modifiers above). Hour Spent (the opening round). Vasili Met With Compassion or Vasili Met With Hostility (his farewell is warm or formal, and says the same thing). Virginia Freed: if marked, she is with the party in T5 and he speaks his last words to her within reach; if not, he speaks them up the stair to T4, where she is still chained, and the golden surge snaps her chains as he goes. She comes down the stair to T5 at the end of the scene.
 - **Vasili's last words to Morana for Escher (proposed, invented):** he turns to Morana after Virginia and gives her a message for Escher: the man who kept him is gone, and what is left of him is sorry. He asks nothing. The message is short enough for a Sending. It is recorded as a message the party carries. There is no delivery scene in Chapter 5. Morana decides whether she will carry it. The words are spoken whether or not she answers.
+- **What the Machine Left (item 45, decided):** beside the control panel in T5 lies Vecna's generic order for Chapters 5 and 6, found automatically in the aftermath. Its text is the Vecna entry's (`campaign/setting/npcs/73-vecna.md:57` and `:103`) and is not written here.
 - **Outcomes:** none. The ending is fixed: Vasili dies, the Soul-Echo is destroyed, the Apparatus is destroyed, the Rod is destroyed with it (item 8, decided).
 - **Next Steps:** Event 13.
 - **Overview / Summary:** "The party must use the Rod of Rastinon to overload the Apparatus." / "We drove the Rod into the machine. Vasili chose to take the Creature into the light with him."
@@ -306,10 +308,10 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Readaloud beats:** the funeral on the cliff and Virginia's rose; Byron's thanks and the reward; Virginia's words (variant per outcome); Morana's moment with Virginia (below); Sofya's return and the Mists (the Dark Powers let the party go, item 3, decided); the Academy courtyard and the Wild Cards (always occurs, because the portal is there); the sanctum and the debrief; Tasha's Sending (below).
 - **Morana's moment (proposed, invented):** Virginia asks Morana what Vasili said to her at the end. Morana gives it or keeps it. One conditional beat per outcome: if Compassion, Virginia hears that he was gentle with her; if Hostility, she hears that he was formal and exact, and that he did not flinch. Nothing else follows.
 - **The Sending for Escher (proposed, invented):** at the debrief Tasha offers a Sending to anyone the party wants to reach, and Morana may use it to carry Vasili's message to Escher in Evernight. If she sends it, **Message Sent** is marked. If she declines, it is not. Nothing mechanical follows either way, and Escher's reply, if any, belongs to a later chapter. Escher stays offstage in Chapter 5 (item 39, decided).
-- **Social and qna:** Byron, Virginia, Sofya, the Wild Cards, Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Apparatus? What do we do next? What does the Ritual cost Vecna? (Tasha answers; S4 fallback.) Sofya answers how the party is allowed to leave Mordent (S3 fallback).
+- **Social and qna:** Byron, Virginia, Sofya, the Wild Cards, Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Apparatus? What do we do next? Byron answers about his wife, Lady Elise, at the cliffs (S4 fallback). Sofya answers how the party is allowed to leave Mordent (S3 fallback).
 - **Exploration:** any character who watches "Mordenkainen" at the debrief and succeeds on an Insight check notices his questions are only about killing generals efficiently. It has no mechanical effect (item 18, decided).
 - **Fixed results:** Alustriel says "another general has fallen" and does not number the generals (item 7, decided).
-- **Secrets:** fallbacks only: S3 from Sofya, S4 from Tasha. Any character who asks gets them with no check.
+- **Secrets:** fallbacks only: S3 from Sofya, S4 from Byron. Any character who asks gets them with no check.
 - **Outcomes:** Message Sent (if Morana sends it). Reads Penelope Freed, Virginia Freed, Byron Read the Page, Vasili Met With Compassion, Vasili Met With Hostility, Godefroy Turned, Ring Secured.
 - **Next Steps:** `#### Level Up`: the party reaches Level 15, and Vecna's Link now points toward Krynn and Dargaard Keep, narrated as a sensation (slot L6). Then Chapter 6.
 - **Overview / Summary:** "The party buries Vasili, returns to Sigil and reports to the Wizards Three." / "We buried Vasili above the sea. The Soul Harvester is gone, and Alustriel has our next target."
@@ -352,63 +354,61 @@ Notes:
 
 ## 4. Secrets registry
 
-Rule source: DM 14 (secrets are learned through social interaction, investigation or showing empathy; the DM says "You have learned a powerful secret" and names it). User ruling: only The Creature's Plan (S2) stood. The other three are replaced. A secret here is a concrete piece of hidden knowledge about the world, the villains or the General Hunt that carries weight in Chapter 11. It is not a recap of this chapter's plot.
+Rule source: DM 14 (secrets are learned through social interaction, investigation or showing empathy; the DM says "You have learned a powerful secret" and names it). User rulings: The Creature's Plan (S2) stands, and so does Released on Terms (S3, candidate 3A). S1 and S4 are replaced by secrets about the people of the story: what a person did, hid, was, wanted or owed. A secret here is not a recap of this chapter's plot, and none is tied to a player character's own story or character secret.
 
-All nine candidates in 4.2 draw only on facts already in the files, and each cites its backing. The sources inside the scenes (who tells it, where) are invented and tagged. None names or points at Kas: the Kas entry keeps "Mordenkainen" unmarked until Chapter 9, and Kas's tell has no Chapter 5 outcome (item 18), so no secret is tied to it. Morana gets no secret of her own (user ruling); she can learn all four.
+Other chapters write their secrets the same way, and the new candidates follow them. A person holds the secret and tells it in their own words: Gertrude's silence about the attack (`campaign/setting/npcs/16-gertrude.md:47`), Figaro's warnings he did not press (`24-figaro.md:98`), Marian Xavere's admiration of Acererak (`36-marian-xavere.md:44`), Rerak's wish never to serve (`34-rerak.md:48`), Naxa's cloak (`62-naxa.md:42`) and Ikasa's sight of Palenna Tindertoe (`31-ikasa.md:40`). Kindness or a plain question opens each one, and most carry no check. In Chapter 11 a secret counts once in the Keeping Secrets table (DM 14), so a person's secret weighs the same as a world secret. The theme is the Vecna entry's: he holds that whoever learns a creature's one fatal secret owns the creature (`73-vecna.md:17`), and a secret the party keeps out of kindness is the opposite of how he uses them.
+
+Every candidate in 4.2 cites the file that backs its facts and tags the human angle (invented) where no file gives it. None names or points at Kas: the Kas entry keeps "Mordenkainen" unmarked until Chapter 9, and Kas's tell has no Chapter 5 outcome (item 18). Morana gets no secret of her own (user ruling); she can learn all four.
 
 ### 4.1 The registry (recommended set, proposed)
 
 | Secret | Flat statement (DM text) | Gate | Event | Fallback | Moment of Clarity answer |
 |---|---|---|---|---|---|
-| S1 The Mists Held Him | Vecna was once a prisoner of the Dark Powers. The Mists made him Darklord of Cavitius, and he got out. They are the only force that has held him. | Any character who reads the Academy's Domains of Dread records with Anya and succeeds on an Intelligence (History) check | 2 | Sofya, Event 3: any character who asks about the Dark Powers' other prisoners on the second night. No check | Mordent will not let the party leave until the Apparatus is destroyed. The Dark Powers allow it then. |
+| S1 She Has Not Asked | Virginia Weathermay has known for months that the man she will marry is hiding something. She has chosen not to ask what. | Any character who is gentle with Virginia once Byron has made his request and asks what she makes of Vasili. No check | 5 (M6) | Vasili, Event 6 (M29): any character who asks whether Virginia knows what he is. No check | Virginia would rather hear the truth from the party than be shielded from it. If she is told everything, she stands with Vasili and asks her father to give up the Ring. |
 | S2 The Creature's Plan | The Creature means to erase Vasili and live his life, with Virginia. | Any character who reads the Missing Page itself and succeeds on an Investigation check | 9 | The Creature's speech (Event 11, T3): any character who listens and succeeds on an Insight check | The Creature will not start the machine until the party arrives. He wants an audience. |
 | S3 Released on Terms | The Dark Powers let a prisoner out only on terms, and the Mists take back the one who fails them. | Any character who asks Godefroy how a prisoner of the Mists is ever freed, once the party has met Lady Godefroy or Penelope. No check | 8 | Sofya, Event 13 (Roads Out of Town, 29): any character who asks how the party is allowed to leave Mordent. No check | Godefroy serves the Creature only because the Creature holds his wife and daughter. Freeing Penelope and appeasing Lady Godefroy turns him. |
-| S4 A God Set Aside | For as long as he weaves the Ritual of Remaking, Vecna is not a god. He has set his divinity aside and taken back the archlich's form. | Any character who listens to the Creature's speech in T3 and succeeds on an Intelligence (Arcana) check. Anya learns it with no check (her Forbidden Text, proposed hook) | 11 | Tasha, Event 13: any character who asks what the Ritual costs Vecna. No check | The Apparatus's shield will not break until the Creature is brought low. The Soul-Echo that follows cannot be killed by blows, only by the Rod. |
+| S4 The Night on the Hill | Lady Elise Weathermay died on Gryphon Hill the night Lord Byron lost the use of his legs. The village was told it was a fever, and Virginia has never let her father know she saw him carried home. | Any character who frees Virginia, or speaks to her while she is chained, and asks about the vault. No check | 11 (T4) | Byron, Event 13 (the estate cliffs, 38): any character who asks him about his wife. No check | The Creature will not harm Virginia while Vasili lives. She is chained in her mother's tomb because he means her to watch. |
 
 Notes:
 
-- **Spending** follows DM 14: one spend per chapter, with no timing gate. S1 is available from Event 2 (or Event 3), S3 from Event 8, S2 from Event 9 and S4 from Event 11, so every secret can be spent inside the chapter.
-- **Chapter 11 pool.** Four learnable secrets raise the Keeping Secrets count (item 21, decided: four stay).
+- **Spending** follows DM 14: one spend per chapter, with no timing gate. S1 is available from Event 5, S3 from Event 8, S2 from Event 9 and S4 from Event 11, so every secret can be spent inside the chapter. S2 and S3 are unchanged. The S1 and S4 rows show the recommended pair (1A and 4A) and change if you pick another candidate.
+- **Chapter 11 pool.** Four learnable secrets raise the Keeping Secrets count (item 21: four stay; the S1 and S4 picks are open).
 
 ### 4.2 Candidates by slot (nine, all proposed)
 
-Each slot replaces one of the old secrets: S1 replaces The Split Soul (Events 2 to 6), S3 replaces What the Apparatus Is For (Events 8 to 10), S4 replaces Vasili's Choice (Events 11 to 13). Recommended picks are marked in bold. Backing cites the file that holds the fact.
+S1 (Events 2 to 6) and S4 (Events 11 to 13) hold six new candidates about the people of the story, each tagged proposed. S3 is unchanged: 3A stands (user ruling), and 3B and 3C stay as the unchosen alternatives. Recommended picks are marked in bold. Backing cites the file that holds the fact, and the human angle is tagged (invented) where no file gives it. Retired candidates: The Mists Held Him, No Home to Be Sent To, The Spire Refused Him Once (old S1); A God Set Aside, The Hand and the Eye Are Not Relics, The Power Comes Back to Him (old S4).
 
 **Slot S1 (Events 2 to 6)**
 
 | ID | Name and exact wording | Gate and where learned | Fallback | Moment of Clarity answer | Why it matters later |
 |---|---|---|---|---|---|
-| **1A (recommended)** | **The Mists Held Him.** "Vecna was once a prisoner of the Dark Powers. The Mists made him Darklord of Cavitius, and he got out. They are the only force that has held him." Backing: `campaign/setting/npcs/73-vecna.md:23, 53`; facts sheet line 151. | Event 2. Any character who reads the Academy's Domains of Dread records with Anya (Hyalma gives them to her) and succeeds on an Intelligence (History) check (invented: the Academy holds the record) | Event 3. Sofya tells any character who asks about the Dark Powers' other prisoners. No check (invented: she knows) | Mordent will not let the party leave until the Apparatus is destroyed. The Dark Powers allow it then | Chapter 11 ends when the Dark Powers reclaim Vecna, the one thing he fears (`73-vecna.md:65, 66`). A table holding this recognises the Mist when it rolls in, and Vecna's silence about the Dark Powers reads as fear. No rule is added. It names nobody and is safe before Chapter 9 |
-| 1B | **No Home to Be Sent To.** "A banishment sends a creature to its home plane. Vecna has made himself native to so many planes that he has none." Backing: facts sheet line 151; `73-vecna.md:64, 66`. | Event 6. Any character who shows Vasili the Chime of Exile and asks what it would do to Vecna. No check (invented: Vasili reasons it out from how the Apparatus counterfeits a soul) | Event 9. Vasili repeats it to any character who asks what could stop Vecna himself. No check | Vasili means everything he says and does not know the Creature's plan. The torn page is in the House | Chapter 11, where the Chime fails and "the party's lowest moment" lands (`73-vecna.md:64`). Learning it here spends that beat and points the table at the Chime, which "Mordenkainen" retrieved in Chapter 2. Not recommended unless you want the beat known in advance |
-| 1C | **The Spire Refused Him Once.** "Vecna tried to take the Spire in Sigil once and failed. The Lady of Pain cast him out, and it cost him much of his power." Backing: `73-vecna.md:25, 49`. | Event 2. Any character who reads the Academy's Vecna file with Anya and succeeds on an Intelligence (History) check (invented) | Event 13. Alustriel, asked what Vecna has tried before. No check | The portal from Sigil cannot open in Mordent. The way in is through the Mists, with Sofya | Chapter 10's ending, where Vecna goes to Sigil to anchor the ritual to the Spire, and Chapter 11. Learning it now tells the table where he will go. Not recommended: it spoils the Chapter 10 reveal |
+| **1A (recommended)** | **She Has Not Asked.** "Virginia Weathermay has known for months that the man she will marry is hiding something. She has chosen not to ask what." Whose story: Virginia's. Backing: `campaign/setting/places/05-mordent-and-gryphon-hill.md:36` (Virginia is frightened by the dread from Gryphon Hill and finds her strength in her love); Event 5 and Event 9 of this document (she pleads that he is a victim, and she asks her father once she is told everything). That she suspects and has chosen silence is (invented). | Event 5, the Parlor (M6). Any character who is gentle with Virginia once Byron has made his request and asks what she makes of Vasili learns it. No check (kindness opens it, as with Gertrude and Ikasa) | Event 6, the Alchemist's Room (M29). Vasili tells any character who asks whether Virginia knows what he is that she has never asked him, and that he has let her not ask. No check (invented) | Virginia would rather hear the truth from the party than be shielded from it. If she is told everything, she stands with Vasili and asks her father to give up the Ring | It pays inside the chapter: Virginia's request to Byron in Event 9 and her question to Morana in Event 13 both turn on it. In Chapter 11 it counts once. It is the opposite of Vecna's doctrine that a fatal secret owns its creature (`73-vecna.md:17`), because it is known, left unspoken out of love, and binds nobody. It names no general and nobody from Chapter 9, so it is safe |
+| 1B | **Byron Has Already Signed.** "Lord Byron Weathermay signed the marriage settlement a month ago and locked it in his safe. He cannot bring himself to send it, and he cannot bring himself to burn it." Whose story: Byron's. Backing: `05-mordent-and-gryphon-hill.md:34` (he is suspicious of the fiance and wants the truth before he allows the marriage); item 13 (he says he likes Vasili and does not trust him); section 5b (the safe in M8 holds the module's deeds). The signing is (invented). | Event 5, the Parlor (M6). Any character who is kind to Byron when he speaks of Virginia and asks whether he has made up his mind learns it. No check (invented: he tells it to kindness and to nothing else) | Event 5, the courtyard (M2). Mistress Ardent, asked whether her lord will give his blessing, says he has signed and not sent. No check (invented; she is module cast placed at M2) | Byron will not forbid the match whatever the party finds. He wants proof that his fear is wrong, and he gives up the Ring to the first proof he believes | It pays at the Gathering (Event 9): the settlement lies in the safe beside the Ring, and Byron's handing over the Ring reads as the same wish. At the funeral (Event 13) he burns it on the cliff (proposed, no outcome). In Chapter 11 it counts once. Weaker than 1A, because Byron already says half of it aloud in the parlor |
+| 1C | **The Hand That Woke Him.** "Escher Belasco opened Strahd's coffin himself, out of fascination with the dark. The massacre in the crypt was his doing." Whose story: Escher's, offstage. Backing: `campaign/setting/npcs/09-escher-belasco.md:17` and `:19`; Event 6 of this document, beats 2 to 5 (Vasili remembers Escher's confession). That Vasili tells it to the party is (invented). | Event 6, the Alchemist's Room (M29). Any character who asks Vasili what Escher confessed to learns it. No check (invented: Vasili owns what he did) | Event 3. Sofya, on the second night, says the Vistani in Barovia told of a bard seen at the crypt the night the Count woke. No check (invented) | Vasili means everything he says. He does not know the Creature's plan, and the torn page is in the House on Gryphon Hill | It sits on Morana's thread (section 10), who gets no secret (user ruling), so the table would hear it as hers in all but name. It also spends what the Sending is for, which is Escher's own reply in a later chapter. In Chapter 11 it counts once, and Vecna's "I have nothing of yours" (`73-vecna.md:63`) is untouched. Not recommended |
 
 **Slot S3 (Events 8 to 10)**
 
 | ID | Name and exact wording | Gate and where learned | Fallback | Moment of Clarity answer | Why it matters later |
 |---|---|---|---|---|---|
 | **3A (recommended)** | **Released on Terms.** "The Dark Powers let a prisoner out only on terms, and the Mists take back the one who fails them." Backing: `campaign/setting/npcs/13-kas.md:27`; `campaign/setting/multiverse/14-domains-of-dread.md:8, 22, 30` (Darklords are prisoners). | Event 8. Any character who asks Godefroy through his portrait (42F) how a prisoner of the Mists is ever freed, once the party has met Lady Godefroy or Penelope. No check (invented: Godefroy tells it) | Event 13. Sofya, at Roads Out of Town (29), tells any character who asks how the party is allowed to leave Mordent. No check | Godefroy serves the Creature only because the Creature holds his wife and daughter. Freeing Penelope and appeasing Lady Godefroy turns him | It names nobody and fits the party's own exit from Mordent, so it is safe before Chapter 9. DM-only: when Kas's release on terms is explained in Chapter 9, the table already knows what such terms are, and his clock in Chapter 10 reads at once. In Chapter 11 the same rule is why the Mists reclaim Vecna |
-| 3B | **The Cage Opened Once.** "The Apparatus was built to counterfeit a soul the Mists would not recognize. It carried both halves of Azalin out of Mordent." Backing: facts sheet line 117; DM 08 line 22. The counterfeit reading is proposed. | Event 8. Any character who studies the blueprints in 46F and succeeds on an Intelligence (Arcana) check. Anya learns it with no check (her Forbidden Text) | Event 9. Vasili, in "What Vasili Remembers", tells any character who asks how he and Azalin meant to leave. No check | The Apparatus is not in the House. The tracks lead to the Weathermay estate | Thin. It explains one way out of a domain besides release on terms, and nothing in Chapters 9 to 11 reads it. Not recommended |
+| 3B | **The Cage Opened Once.** "The Apparatus was built to counterfeit a soul the Mists would not recognize. It carried both halves of Azalin out of Mordent." Backing: facts sheet line 117; DM 08 line 22. The counterfeit reading is proposed. | Event 8. Any character who studies the blueprints in 46F and succeeds on an Intelligence (Arcana) check | Event 9. Vasili, in "What Vasili Remembers", tells any character who asks how he and Azalin meant to leave. No check | The Apparatus is not in the House. The tracks lead to the Weathermay estate | Thin. It explains one way out of a domain besides release on terms, and nothing in Chapters 9 to 11 reads it. Not recommended |
 | 3C | **Vecna Spends His Own.** "Vecna keeps no loyalty to his generals. He will spend any of them, the Creature included, the moment the Ritual needs it." Backing: `73-vecna.md:47`; DM 09. | Event 8. Any character who questions Arlie (43J) about the Creature's master and succeeds on a Wisdom (Insight) check hears him say it, bitterly, before he drops the act (invented) | Event 13. Tasha, asked about Vecna's generals. No check | Arlie is a vampire spawn and attacks the first time he is alone with a character | Low. Chapter 10 has Vecna call Kas his final vessel, and nothing earlier needs this. Not recommended |
 
 **Slot S4 (Events 11 to 13)**
 
 | ID | Name and exact wording | Gate and where learned | Fallback | Moment of Clarity answer | Why it matters later |
 |---|---|---|---|---|---|
-| **4A (recommended)** | **A God Set Aside.** "For as long as he weaves the Ritual of Remaking, Vecna is not a god. He has set his divinity aside and taken back the archlich's form." Backing: `73-vecna.md:27, 66`; `campaign/setting/multiverse/11-sigil-the-city-of-doors.md:92` (pre-god status). | Event 11. Any character who listens to the Creature's speech in T3 and succeeds on an Intelligence (Arcana) check. Anya learns it with no check (her Forbidden Text, proposed hook) | Event 13. Tasha, asked what the Ritual costs Vecna. No check | The Apparatus's shield will not break until the Creature is brought low. The Soul-Echo that follows cannot be killed by blows, only by the Rod | Chapter 11 is set in Sigil, which bars gods, and Vecna enters only because he is not one. A table holding this reads why the finale is possible at all, and the Keeping Secrets bonuses count it like any other. It names nobody and adds no rule |
-| 4B | **The Hand and the Eye Are Not Relics.** "The Hand and the Eye of Vecna are not relics. They are pieces of his own body, and each still carries a fragment of his will." Backing: `73-vecna.md:21, 66`. | Event 11. Any character who listens to the Creature's speech in T3 and succeeds on an Intelligence (Religion) check; the Creature scorns the cults that call them relics (invented) | Event 13. Alustriel, asked what the cults worship. No check | Same as 4A | Chapter 10, where Kas holds both and they overwrite him when he falls. Learning it now lets the table guess the twist and ask who carries them. Not recommended |
-| 4C | **The Power Comes Back to Him.** "When a general falls, the power he held returns to Vecna." Backing: `73-vecna.md:59`. | Event 11. Any character who listens to the Creature's speech in T3 and succeeds on a Wisdom (Insight) check hears him boast of it (invented) | Event 13. Tasha, asked about the generals. No check | Same as 4A | Chapter 10, where Vecna says the party's work "served him better than they knew." Learning it in Chapter 5 undercuts the hunt's premise (DM 11) before the table can feel it. Not recommended: risky |
+| **4A (recommended)** | **The Night on the Hill.** "Lady Elise Weathermay died on Gryphon Hill the night Lord Byron lost the use of his legs. The village was told it was a fever, and Virginia has never let her father know she saw him carried home." Whose story: Byron's and Virginia's. Backing: `05-mordent-and-gryphon-hill.md:34` (his disability, and his wish to know the truth about the evil at Gryphon Hill) and `:40` (the house on the hill); section 5d of this document (a plaque on the east door names Lady Elise, proposed). The night, the lie and Virginia's silence are (invented). | Event 11, the Nave (T4). Any character who frees Virginia, or speaks to her while she is chained, and asks about the vault learns it. No check (invented: she is in her mother's tomb and tells kindness) | Event 13, the estate cliffs (38). Byron, thanking the party, tells any character who asks about his wife. No check (invented) | The Creature will not harm Virginia while Vasili lives. She is chained in her mother's tomb because he means her to watch | It pays in Event 13: Byron's thanks and Virginia's words at the funeral read differently once the table knows that neither has told the other. In Chapter 11 it counts once. It carries the same theme as 1A, a secret kept for another's sake that owns nobody, set against Vecna's doctrine (`73-vecna.md:17`). It names no general and nobody from Chapter 9, so it is safe |
+| 4B | **The Cellar Was His to Give.** "Lord Wilfred Godefroy opened his cellar to Strahd and Azalin because he hoped the Apparatus would carry him out of Mordent too." Whose story: Godefroy's. Backing: facts sheet lines 116 and 117 (the prisoners, and who got out); `campaign/setting/multiverse/14-domains-of-dread.md:30` (no Darklord can leave); section 1, backstory 2 and 6 of this document (the Apparatus was built in his house, and he serves the Creature). That he let them in, and why, is (invented). | Event 11, the Nave (T4) or the Paupered Dead (T6). Any character who speaks to Godefroy's haunt as it turns or as it falls and asks why the Apparatus was built in his house learns it. No check (invented) | Event 13. Sofya, at Roads Out of Town (29), tells any character who asks about the Darklord. No check (invented: her Darklord line, A2) | Godefroy wants the Apparatus destroyed, because it never could have carried him out | It echoes Vecna, who left his own domain by a means he has never described (`73-vecna.md:23`), and it sits beside S3, since a Darklord is a prisoner who leaves only on terms. In Chapter 11 it counts once. Not recommended: Godefroy would then carry both S3 and S4 |
+| 4C | **A Door Never Meant to Open.** "Vecna promised the Creature the way out of Mordent that the Apparatus never gave him. That promise is the whole of the Creature's reason for serving." Whose story: the Creature's. Backing: facts sheet lines 116 and 117 (Strahd did not get out); DM 08 line 31 (Vecna recruited him); `73-vecna.md:47` (Vecna has no loyalty to a general and promised Tiamat a place he does not mean to keep). The promise itself is (invented). | Event 11, the Narthex (T3). Any character who answers the Creature's welcome by asking what Vecna is paying him learns it. No check (invented: he boasts) | Event 12, the Hall of the Glorious Dead (T5). Vasili, in the lull before the Rod goes in, tells any character who asks what his other half wants that it is the door the two of them built and only one of them walked through. No check (invented) | The Creature will not leave the Apparatus before it runs its course. He needs it to finish for his own door, and he does not retreat from T5 | It is the same pattern as Vecna's promise to Tiamat (`73-vecna.md:47`), shown early. In Chapter 11 it counts once. Not recommended: the Creature already carries S2, and a second secret about the same man reads as a recap of the chapter's villain |
 
-### 4.3 Why these three
+### 4.3 Why these two
 
-1A, 3A and 4A are recommended for five reasons.
+**1A, She Has Not Asked.** It is the quietest secret in the chapter and the one that changes the most scenes, because Event 9's fixed rule about Virginia and Event 13's funeral beat both turn on it. It needs no check and no plot, so a table that learns it learns a person.
 
-- Each is something the Vecna entry says he hides (`73-vecna.md:66`: he is not a god while he weaves, the Dark Powers are the one thing he fears), and the entry leaves "what the party can learn" to the chapter.
-- Each names nobody and is safe before Chapter 9.
-- Each has weight in Chapter 11 (the Dark Powers reclaim him, the Mists' terms, Sigil's bar on gods) without adding a rule.
-- Each comes from a source the party meets by the road: the Academy and Sofya, the Darklord himself, the Creature's own speech. Each has a no-check fallback, so nobody is blocked.
-- 4A gives Anya's Forbidden Text, the theory of the Ritual of Remaking, a hook that costs no check.
+**4A, The Night on the Hill.** It gives the Weathermays' scenes in Events 11 and 13 a second meaning without adding a mechanic, and it lands in the room where the party stands beside Virginia. It costs nothing to learn, since Virginia and then Byron both tell it to kindness, and it names nobody outside the chapter.
 
-1A and 3A share the Dark Powers, so a table that keeps both holds one thread. If you want variety, swap 1A for 1B, at the cost of the Chapter 11 Chime beat.
+The two sit with S2 and S3 as one set: a villain's plan, a Darklord's terms, and two secrets kept out of love.
 
 ---
 
@@ -453,7 +453,7 @@ File names are the module number in lowercase, zero-padded to two digits where i
 | 22 | `22-old-books.md` | Old Books: Tobais, the plans, Godefroy's story | R, N, K, I |
 | 24 | `24-wharf.md` | Wharf: the Converted fisher | R, N, K, H |
 | 26 | `26-sanitarium.md` | Sanitarium: d'Honaire; the Rod in a display case in the ground-floor private study (the module's ground floor holds a private study; it places no Rod there; proposed) | R, N, K, I |
-| 38 | `38-heather-house-and-weathermay-mausoleum.md` | Heather House and Weathermay Mausoleum (the estate): the funeral on the cliff edge. The module names Heather House Point (a promontory) without a number, so the funeral uses this estate label (proposed) | R, N |
+| 38 | `38-heather-house-and-weathermay-mausoleum.md` | Heather House and Weathermay Mausoleum (the estate): the funeral on the cliff edge. The module names Heather House Point (a promontory) without a number, so the funeral uses this estate label (proposed); Byron's answer about his wife (S4 fallback, recommended) | R, N, S |
 | 39 | `39-gryphon-road.md` | Gryphon Road: Event 8's approach, the muddy track up to the house | R |
 
 **Unkeyed (module areas, flavor only, no outcome):** 2A Upper Guest Rooms (the room that causes delirium; not used); 3 Mordentshire Streets; 4 Livery; 5 Garrison; 6 Shipping House; 7 The Seventh Sea; 8 Traveler's Inn; 9 Warehouse; 10 Mill Bridge; 11 Old Mill; 13 Old Salt House; 14 Salty Dog Tavern; 15 Butcher; 17 Bakery; 18 Market (18A, 18B, 18C); 19 Mayor's Home; 20 Groundskeeper; 21 Private Homes; 23 Kervil Shop; 25 Fisherman's Alley; 27 Farms (27A to 27D); 28 Ardent Bay; 30 North Road; 31 The North Moors; 32 Cliffs; 33 South Road; 34 Dark Woods; 35 Heather House Estate (woods); 36 (map only, no text); 37 Heather Road; 40 The Bog; 41 Cemetery; 48 The Guardians; 49 The Heath; the town cemetery mausoleum inside 12. Area 47 (Hidden Track) is keyed in the house journal and area 42 (Gryphon Hill) is its first entry.
@@ -474,10 +474,10 @@ File names are the module number in lowercase, zero-padded to two digits where i
 | M1 | `m01-gatehouse.md` | Gatehouse: gate and guards; the gates hang open | R, N |
 | M2 | `m02-courtyard.md` | Courtyard: the party arrives; Mistress Ardent greets them at the manor doors | R, N |
 | M3 | `m03-anteroom.md` | Anteroom: the entrance (Event 5); the ruined hall and Byron's stabilization (Event 10); Byron's thanks (Event 13) | R, N, K |
-| M6 | `m06-parlor.md` | Parlor: Byron and Virginia meet the party | R, N |
+| M6 | `m06-parlor.md` | Parlor: Byron and Virginia meet the party; Virginia's answer about Vasili (S1 gate, recommended) | R, N, S |
 | M8 | `m08-study.md` | Study: Byron's safe and the Ring (the module's safe holds gems and deeds; the Ring is added, proposed); the Gathering | R, N, K, I |
 | M26 | `m26-guest-room.md` | Guest Room (four rooms): the party's lodging, Short and Long Rests | R |
-| M29 | `m29-alchemists-room.md` | Alchemist's Room: Vasili's room; the Event 6 confession; corroborating books and the hypnosis page | R, N, K, S |
+| M29 | `m29-alchemists-room.md` | Alchemist's Room: Vasili's room; the Event 6 confession; corroborating books and the hypnosis page; Vasili's answer about Virginia (S1 fallback, recommended) | R, N, K, S |
 
 **Unkeyed (module areas, flavor only, no outcome):** M4 Porch; M5 Sunroom; M7 Library; M9 Boarded-Up Room; M10 Stables; M11 Groundskeepers' Quarters; M12 Tack and Gear Rooms; M13 Servants' Anteroom; M14 Servants' Quarters; M15 Kitchen; M16 Pantry; M17 Dining Room; M18 Office; M19 Ballroom; M20 Hall; M21 Sitting Room; M22 Lord Weathermay's Dressing Room; M23 Master Bedroom; M24 Lady Weathermay's Room; M25 Lady Weathermay's Dressing Room; M27 Old Lady Weathermay's Chamber; M28 Linen Closets; M30 Trophy Room; M31 Balconies; M32 Implement Storage; M33 Weapons Room; M34 Empty Room; M35 Cistern; M36 Guardroom; M37 Cell; M38 Wine Cellar; M39 Hidden Room; M40 The Creature's Lair; M41 Treasure Room. The module treats M19, M27 and M40 as sites for the Apparatus; here the Apparatus is in the mausoleum (T5), so those three stay empty (item 36, decided).
 
@@ -565,8 +565,8 @@ File names are the module number in lowercase, zero-padded to two digits where i
 | Code | File | Area (module heading) and use | Flags |
 |---|---|---|---|
 | T1 | `t01-entrance.md` | Entrance: wagon path, the open doors (the south entrance carries no plaque). A brass plaque on the east door, "The Weathermay Family Vault" in the module, is where Virginia's mother, Lady Elise, is named (the plaque is the draft's grave marker moved to a plaque door; proposed) | R |
-| T3 | `t03-narthex.md` | Narthex (Entryway): the stage; the Creature's welcome and speech; S4's gate and S2's fallback gate | R, N, K, H, S |
-| T4 | `t04-the-nave.md` | The Nave: the crypt chamber; Phase One; Virginia's chains (the golden surge snaps them in Event 12 if she is not freed); the four batteries | R, N, K, H |
+| T3 | `t03-narthex.md` | Narthex (Entryway): the stage; the Creature's welcome and speech; S2's fallback gate | R, N, K, H, S |
+| T4 | `t04-the-nave.md` | The Nave: the crypt chamber; Phase One; Virginia's chains (the golden surge snaps them in Event 12 if she is not freed); the four batteries; Virginia's answer about the vault (S4 gate, recommended) | R, N, K, H, S |
 | T5 | `t05-hall-of-the-glorious-dead.md` | Hall of the Glorious Dead: the Apparatus, the pod, the panel, Phase Two, the crater and the Blade; Virginia arrives here in Event 12 | R, N, K, H, I |
 | T6 | `t06-the-paupered-dead.md` | The Paupered Dead: Godefroy's haunt rises | R, N, H |
 
@@ -585,6 +585,7 @@ File names are the module number in lowercase, zero-padded to two digits where i
 | The Apparatus | Swaps souls and harvests agony | The Creature | Weathermay Mausoleum, T5 | Not obtained | Destroyed in Event 12 |
 | Ruby brooch | A Godefroy relic that alerts the Creature | None | Master's wardrobe, 43E | Taking it | The Creature greets that character first in Event 11; the statues animate if it leaves by 42A (proposed) |
 | Blade of the Redeemed | Strahd's mortal sword, cleansed | Nobody | The crater in T5 | Found automatically after Event 12 | Legendary, numbers per the draft; reviewed by the item designer |
+| Vecna's generic order | A written order to the one who holds this place (Chapters 5 and 6) | The Creature | Beside the control panel in T5 | Found automatically in the aftermath of Event 12 (item 45, decided) | The text is the Vecna entry's generic order and is not written here |
 | House loot | The draft's treasure, unchanged | Various | 46J, 45, 43E | Per area | Draft values stand. Byron's reward is 5,000 gp (item 29) |
 
 - **Soul Searcher** (module): not in your draft and not placed (item 20, decided).
@@ -594,7 +595,7 @@ File names are the module number in lowercase, zero-padded to two digits where i
 
 ## 7. Speaking-roles ledger
 
-The user decides who gets an entry (item 43). Status values: **roster** (on the facts-sheet Chapter 5 roster), **candidate**, **non-speaking**, **awaiting your profile** (Wild Cards), **existing entry** (already written). Origin values: draft, module, new. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields; "ask" otherwise. Alignment follows the stat block the chapter picks (session 5 ruling), so the Noble and Vampire blocks supply it later.
+The roster is decided (item 43): the facts-sheet six plus Lord Godefroy get entries, and every other speaker is written inside the chapter text. Status values: **roster** (the facts-sheet six plus Godefroy), **candidate** (written inside the chapter text, no entry), **non-speaking**, **awaiting your profile** (Wild Cards), **existing entry** (already written). Origin values: draft, module, new. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields; "ask" otherwise. Alignment follows the stat block the chapter picks (session 5 ruling), so the Noble and Vampire blocks supply it later.
 
 Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs, and are not listed. Morana is the chapter's focus: the NPCs who speak to her are row 6 (Event 2, Ireena), 10 (Event 3), 24 (Events 6 and 12), 23 (Event 13), 2 (Event 13, the Sending) and 37 (Event 11), and row 44 is her father, who never appears.
 
@@ -603,15 +604,15 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
 | 1 | Alustriel Silverhand | 1, 13: briefing, debrief | Briefs on Domains of Dread and the portal; congratulates; says "another general has fallen" | draft | no (Ch 2) | Alustriel Silverhand (Chaotic good, Human, she/her) | existing entry (11) |
-| 2 | Tasha | 1, 13 | Asks technical questions; tells what the Ritual costs Vecna if asked (S4 fallback); offers the Sending for Escher (Event 13, invented) | draft | no (Ch 2) | Tasha (Chaotic neutral, ask, she/her) | existing entry (12) |
+| 2 | Tasha | 1, 13 | Asks technical questions; offers the Sending for Escher (Event 13, invented) | draft | no (Ch 2) | Tasha (Chaotic neutral, ask, she/her) | existing entry (12) |
 | 3 | "Mordenkainen" (Kas) | 1, 13 | Routes the party; asks only tactical questions | draft | no (Ch 2, 9) | Kas (Neutral evil, Human, he/him) | existing entry (13) |
 | 4 | The vision's voice | 1: the vision | One whispered line | draft | no | none | unnamed (item 24, decided) |
 | 5 | Amanya | 2, 13: reunion, return | Calls out from the steps; welcomes the party; tells how the Sunsword ended Strahd | draft | no | ask | awaiting your profile |
 | 6 | Ireena Kolyana | 2, 13 | History professor, Daelilah's mother. Speaks the word to Morana about freeing her father (item 25, decided) | draft, new | no | ask | awaiting your profile |
 | 7 | Ismark Kolyanovich | 2, 13 | Gruff Master-at-Arms, Rudolph's father | draft | no | ask | awaiting your profile |
 | 8 | Dae Goltorah | 2, 13 | Headmistress, Rudolph's mother | draft | no | ask | awaiting your profile |
-| 9 | Hyalma Stonepond | 2: Hyalma's Word | Gives Anya the Academy's records on the Domains of Dread (S1 gate); sends word to Sofya | draft | no | ask | awaiting your profile |
-| 10 | Sofya Kovachi | 3, 4, 6, 13 | Guide, lore, return to Barovia; tells of the Dark Powers' prisoners (S1 fallback); explains how the party is allowed to leave (S3 fallback). Speaks to Morana of the cupbearer Belasco (Event 3, invented). Traveled with the Wild Cards as a guide | draft, new | **yes** | ask | roster; no profile, no voice |
+| 9 | Hyalma Stonepond | 2: Hyalma's Word | Gives Anya the Academy's records on the Domains of Dread; sends word to Sofya | draft | no | ask | awaiting your profile |
+| 10 | Sofya Kovachi | 3, 4, 6, 13 | Guide, lore, return to Barovia; names the Dark Powers' other prisoners on the road (A2); explains how the party is allowed to leave (S3 fallback). Speaks to Morana of the cupbearer Belasco (Event 3, invented). Traveled with the Wild Cards as a guide | draft, new | **yes** | ask | roster; no profile, no voice |
 | 11 | Academy students, scholars | 2: courtyard | Background | draft | no | none | non-speaking |
 
 ### 7b. Mordentshire
@@ -633,9 +634,9 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 22 | Lord Byron Weathermay | 5, 9, 10, 13 | Quest-giver; hands over the Ring; wounded, stabilized or left to rest, then tells what he saw; funeral | draft, module | **yes** | Byron Weathermay (ask, ask, he/him) | roster |
-| 23 | Lady Virginia Weathermay | 5, 11, 12, 13 | Pleads for Vasili; chained; mourns; asks Morana what Vasili said (Event 13, invented) | draft, module, new | **yes** | Virginia Weathermay (ask, ask, she/her) | roster |
-| 24 | Vasili von Holtz (the Alchemist Strahd) | 5, 6, 9, 12 | Confesses to the party and turns to Morana about Escher (invented); reads the page; sacrifices himself; gives Morana a message for Escher (invented) | draft, module, new | **yes** | Vasili von Holtz (ask, ask, he/him implied by DM 10) | roster |
+| 22 | Lord Byron Weathermay | 5, 9, 10, 13 | Quest-giver; hands over the Ring; wounded, stabilized or left to rest, then tells what he saw; funeral; tells of his wife, Lady Elise, if asked (S4 fallback, invented) | draft, module | **yes** | Byron Weathermay (ask, ask, he/him) | roster |
+| 23 | Lady Virginia Weathermay | 5, 11, 12, 13 | Pleads for Vasili; tells a kind character what she makes of him (S1, invented); chained in the Nave, tells a kind character about the vault and her mother (S4, invented); mourns; asks Morana what Vasili said (Event 13, invented) | draft, module, new | **yes** | Virginia Weathermay (ask, ask, she/her) | roster |
+| 24 | Vasili von Holtz (the Alchemist Strahd) | 5, 6, 9, 12 | Confesses to the party and turns to Morana about Escher (invented); reads the page; answers whether Virginia knows what he is (S1 fallback, invented); sacrifices himself; gives Morana a message for Escher (invented) | draft, module, new | **yes** | Vasili von Holtz (ask, ask, he/him implied by DM 10) | roster |
 | 25 | Heather House servant | 6: summons; 10: tending Byron | One line | draft | no | none | unnamed speaker |
 | 26 | Mistress Ardent | 5, 6, 10: greets the party at M2; could be the servant | Virginia's retainer and childhood friend | module | no | ask | candidate (placed at M2, proposed) |
 | 27 | Other module household (the Fielders, Winifred Kleinen, Bridget Dumas, the Heatherbys) | none | Not placed | module | no | ask | non-speaking |
@@ -644,7 +645,7 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 28 | Lord Wilfred Godefroy (haunt) | 8: 42F portrait; 11: T6 and T4 | Warns the party off; says the Creature holds his family; explains how the Mists release a prisoner (S3, invented); turns or fights | new (module haunt; the draft says only "a Darklord" and "former Godefroy servants") | no | Wilfred Godefroy (ask, ask, he/him) | candidate |
+| 28 | Lord Wilfred Godefroy (haunt) | 8: 42F portrait; 11: T6 and T4 | Warns the party off; says the Creature holds his family; explains how the Mists release a prisoner (S3, invented); turns or fights | new (module haunt; the draft says only "a Darklord" and "former Godefroy servants") | **yes** | Wilfred Godefroy (ask, ask, he/him) | roster (item 43, decided) |
 | 29 | Lady Godefroy | 8: 43E | Banshee; grief; the clue "one half wept" | draft, module | no | ask | candidate |
 | 30 | Penelope Godefroy | 8: 43H | Wants to leave; the machine below | draft, module | no | ask | candidate |
 | 31 | Three servant ghosts | 8: 42D | "Join us in eternal service" | draft | no | none | non-speaking beyond one chant |
@@ -658,7 +659,7 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 37 | The Creature Strahd | 10, 11, 12 | The note signed "S."; the speech that carries S4 and the S2 fallback; speaks to Morana of the consort who loved him (invented); three fixed Phase Two taunts aimed at the party at large and the Rod-bearer by role, never at Daelilah or the Sunsword (Event 12, proposed) | draft, module, new | **yes** | Creature Strahd (ask, ask, he/him implied by DM 10) | roster |
+| 37 | The Creature Strahd | 10, 11, 12 | The note signed "S."; the speech that carries the S2 fallback; speaks to Morana of the consort who loved him (invented); three fixed Phase Two taunts aimed at the party at large and the Rod-bearer by role, never at Daelilah or the Sunsword (Event 12, proposed) | draft, module, new | **yes** | Creature Strahd (ask, ask, he/him implied by DM 10) | roster |
 | 38 | The Soul-Echo | 12 | The Creature's second form; same voice | draft | no | none | form of row 37 |
 | 39 | Converted villagers (the Creature's minions) | 11 | Background | draft | no | none | non-speaking |
 | 40 | Azalin | none | Absent; backstory in the diary and Vasili's account only | draft | no | none | no appearance |
@@ -672,7 +673,7 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 |---|---|---|---|---|---|---|---|
 | 44 | Escher Belasco | none; named in 2, 3, 6, 11, 12, 13 | Morana's father: Strahd's turned consort and cupbearer, now a vampire spawn in Evernight. Morana left him in Chapter 1. Remembered by Vasili and the Creature, spoken of by a Wild Card and Sofya, sent Vasili's message by Sending if Morana chooses. Never present and never speaks in Chapter 5 | Chapter 1 NPC | no (Ch 1) | Escher Belasco (Neutral evil, Human, he/him) | existing entry (09); no new entry needed |
 
-**Roster check.** The six facts-sheet names appear in rows 10, 16, 22, 23, 24 and 37. The Wild Cards are rows 5 to 9. Row count: 44.
+**Roster check.** The six facts-sheet names appear in rows 10, 16, 22, 23, 24 and 37, and Lord Godefroy (row 28) is added (item 43, decided). The Wild Cards are rows 5 to 9. Row count: 44.
 
 ---
 
@@ -747,9 +748,9 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 
 ### Party threads
 
-- **Morana (focus, user ruling).** One thread: her father Escher's service to Strahd, which DM 18 names as her tie to Strahd's world. She left Escher in Chapter 1. She holds no secret and gets none, but she can learn and hold the four chapter secrets. She is an exception to the Academy-graduate premise (item 42). (a) Event 2: she is a guest at the Academy, and Ireena tells her the Wild Cards freed her father from the castle (proposed, invented). (b) Event 3: Sofya recognises the name Belasco and speaks of the cupbearer (invented). (c) Event 6: Vasili turns to her, owns what Strahd did to Escher, and her reply makes the compassion choice that marks the branch (invented, except the Escher facts from his entry). (d) Event 11: the Creature smells her father's blood in her and speaks of the consort who loved him; one fixed response per answer (invented). (e) Event 12: Vasili's last words to her are a message for Escher, recorded as a message the party carries (invented). (f) Event 13: her moment with Virginia, and Tasha's Sending, which Morana may use to send the message (invented). Escher is never present. Chapter 11 later sets her aside with "I have nothing of yours", which this chapter does not pre-empt. No beat touches her mother, how she became a dhampir, or any kinship with Strahd (item 40, decided).
+- **Morana (focus, user ruling).** One thread: her father Escher's service to Strahd, which DM 18 names as her tie to Strahd's world. She left Escher in Chapter 1. She holds no secret and gets none, but she can learn and hold the four chapter secrets, and none of the four is about her or her father in the recommended set. She is an exception to the Academy-graduate premise (item 42). (a) Event 2: she is a guest at the Academy, and Ireena tells her the Wild Cards freed her father from the castle (proposed, invented). (b) Event 3: Sofya recognises the name Belasco and speaks of the cupbearer (invented). (c) Event 6: Vasili turns to her, owns what Strahd did to Escher, and her reply makes the compassion choice that marks the branch (invented, except the Escher facts from his entry). (d) Event 11: the Creature smells her father's blood in her and speaks of the consort who loved him; one fixed response per answer (invented). (e) Event 12: Vasili's last words to her are a message for Escher, recorded as a message the party carries (invented). (f) Event 13: her moment with Virginia, and Tasha's Sending, which Morana may use to send the message (invented). Escher is never present. Chapter 11 later sets her aside with "I have nothing of yours", which this chapter does not pre-empt. No beat touches her mother, how she became a dhampir, or any kinship with Strahd (item 40, decided).
 - **Daelilah (supporting).** She carries the Sunsword and uses it in the fights; Vasili freezes at the sight of the Sunsword in Event 5, and Amanya tells the party how it ended Strahd's rule in Event 2. Those are tools, not personal beats. She has no personal scene, no taunts aimed at her and no emotional beat reserved for her in this chapter. **The Survivor's Debt is not touched** (DM 18: the stranger stays unnamed until Chapter 9). Her Kas moment is in both chapters that hold Kas: the seed in Chapter 9 (Kas's line to her at the betrayal, `campaign/setting/npcs/13-kas.md:101`) and the full beat in Chapter 10 (the fight with Kas as final gatekeeper). Chapter 5 plants nothing of it (user ruling, item 17). The draft's cloaked figure belonged to the dropped party member and is not reused.
-- **Anya (short hook).** Her Forbidden Text, the theory of the Ritual of Remaking. DM 18 suggests she be the one who recognizes a general's role in the ritual. The plan makes her learn S4 (A God Set Aside) with no check when the Creature describes the Ritual's cost in Event 11 (proposed). Event 2: Hyalma's records, and the S1 gate she opens for the party.
+- **Anya (short hook).** Her Forbidden Text, the theory of the Ritual of Remaking. DM 18 suggests she be the one who recognizes a general's role in the ritual. No secret is tied to it, because no chapter secret is tied to a player character. Event 2: Hyalma gives her the Academy's records on the Domains of Dread, as information only.
 - **Rudolph (short hook).** DM 18: give him chances to plan and lead. Event 2: Ismark's lesson. Event 10: Byron and the guards turn to him when the party plans the assault. The contract is not touched.
 - **Kas.** Event 13: his tell (section 2). No outcome, because Chapter 9 does not read one (item 18).
 
@@ -766,7 +767,7 @@ Every place the draft leaves an outcome to the DM, with the fixed result. All fi
 
 ### Vecna's writing register
 
-**The Chapter 5 Vecna text is Daelilah's unbidden text** from the Vecna entry (`campaign/setting/npcs/73-vecna.md:57` and `:107`): a message in her journal, beside "I was lucky to walk away", not a personal scene and seen only by her player. Placement (proposed): it appears the first time Daelilah opens her journal after a Long Rest in the Guest Room (M26) following Event 6. It is the Vecna entry's text and is not written here. **The Morana slot stays empty.** Morana holds no secret and gets none, and Vecna says "I have nothing of yours" to her in Chapter 11. The Vecna entry also sets a generic order for Chapters 5 and 6; its placement in Chapter 5 is item 45. The Link gains no rules (guidance and bypassing protections only).
+**The Chapter 5 Vecna text is Daelilah's unbidden text** from the Vecna entry (`campaign/setting/npcs/73-vecna.md:57` and `:107`): a message in her journal, beside "I was lucky to walk away", not a personal scene and seen only by her player. Placement (proposed): it appears the first time Daelilah opens her journal after a Long Rest in the Guest Room (M26) following Event 6. It is the Vecna entry's text and is not written here. **The Morana slot stays empty.** Morana holds no secret and gets none, and Vecna says "I have nothing of yours" to her in Chapter 11. The Vecna entry also sets a generic order for Chapters 5 and 6; it sits beside the control panel in T5, found in the aftermath of Event 12 (item 45, decided). The Link gains no rules (guidance and bypassing protections only).
 
 ---
 
@@ -782,10 +783,10 @@ Each note answers: what was wrong, what replaced it, what it accomplishes. Writt
 6. **The dropped party member.** The draft's fifth PC and her Mists visions are removed. Accomplishes: the four-PC party is the chapter's whole.
 7. **A countable hour.** The draft's one-hour timer is kept, but as a fixed count (four things spend it) and a small cost (one fewer round of preparation). Accomplishes: preparation never gets the party punished, and the DM never judges it.
 8. **Rod of Rastinon is not a Rod of Seven Parts piece.** It is Vasili's key and is not related to that artifact. Accomplishes: it can be destroyed without touching the General Hunt's structure.
-9. **Four secrets about the world.** S2 stands. S1, S3 and S4 are new: what the Dark Powers have done to Vecna, how the Mists release a prisoner, and what the Ritual costs him. Accomplishes: each secret weighs in Chapter 11 and none recaps the chapter.
+9. **Four secrets, two about people.** S2 stands, and S3 (how the Mists release a prisoner) stands. S1 and S4 are secrets about the people of the story, in the manner of the other chapters' confessions: what Virginia has chosen not to ask, and what Byron and Virginia each kept from the other. Accomplishes: each secret counts in Chapter 11 and none recaps the chapter, and the two human ones set a secret kept out of kindness against Vecna's habit of harvesting them.
 10. **Morana leads.** Replaces a Daelilah-centered chapter. The chapter's emotional spine is Escher's service to Strahd, carried by Morana, who has no secret to tie her to the campaign and who left Escher in Chapter 1. Accomplishes: a secretless character gets a chapter of her own, and Daelilah's Kas moment is kept for Chapters 9 and 10.
 11. **The module's own places.** Every keyed area uses the module's number and name. Accomplishes: a DM with the module open finds every room by its printed number.
-12. **Planted payoffs.** Kas's tell at the debrief (Chapter 9), the Link's turn to Krynn (Chapter 6), Morana's Escher thread (Chapter 1 payoff, Message Sent for a later Escher scene, and the "I have nothing of yours" beat in Chapter 11), Released on Terms (Chapters 9 and 10) and A God Set Aside (Chapter 11).
+12. **Planted payoffs.** Kas's tell at the debrief (Chapter 9), the Link's turn to Krynn (Chapter 6), Morana's Escher thread (Chapter 1 payoff, Message Sent for a later Escher scene, and the "I have nothing of yours" beat in Chapter 11), Released on Terms (Chapters 9 and 10), and the two secrets kept out of kindness (She Has Not Asked and The Night on the Hill) against Vecna's doctrine in Chapter 11.
 
 ---
 
@@ -795,20 +796,20 @@ Text diagram first, Mermaid later.
 
 ```
 Start -> Event 01 The Vision and the Briefing
-      -> Event 02 Homecoming  (S1 gate: the Academy's records)
-      -> Event 03 Sofya and the Mists  (S1 fallback)
+      -> Event 02 Homecoming
+      -> Event 03 Sofya and the Mists
       -> Event 04 The Summons  (29, 2, 1, 2B, 2C)
-      -> Event 05 Heather House  (M1, M2, M3, M6)
-      -> Event 06 The Alchemist's Confession  (M29)
+      -> Event 05 Heather House  (M1, M2, M3, M6; S1 from Virginia)
+      -> Event 06 The Alchemist's Confession  (M29; S1 fallback from Vasili)
             branches: Vasili Met With Compassion | Vasili Met With Hostility (Morana chooses; rejoin at 07)
       -> HUB (Events 7 and 8 in either order, no clock; Event 9 opens only once Event 8 has marked the Missing Page)
             Event 07 Mordentshire Investigation  (24, 16, 26, 12, 22; marks Diary Recovered, Rod Recovered, Mausoleum Located if it completes the second clue)
             Event 08 The House on Gryphon Hill    (39, 42 to 47; marks Missing Page Found, Penelope Freed, Lady Godefroy Appeased, and Mausoleum Located if the tracks complete the second clue; S3 from Godefroy)
       -> Event 09 The Gathering  (M8, and the Wharf 24 for the fisher; requires Missing Page Found; S2; marks Ring Secured, Fisher Saved, Byron Read the Page, and Rod Recovered and Mausoleum Located if not already marked)
       -> Event 10 The Serpent's Triumph  (M3; triggers on the first of: the fisher test at the Wharf resolved, the party's first return to the Blackard Inn after Ring Secured, or the fallback of the first Short or Long Rest or first nightfall after Ring Secured, so Fisher Saved is always decided first and the chapter never stalls; marks Byron Stabilized or Byron Left to Rest; the one-hour budget starts here)
-      -> Event 11 The Weathermay Mausoleum  (T1, T3, T4, T6; Godefroy Turned or fights; Batteries Destroyed, Shield Weakened; Virginia Freed; Hour Spent if marked; S4 and the S2 fallback in the speech)
+      -> Event 11 The Weathermay Mausoleum  (T1, T3, T4, T6; Godefroy Turned or fights; Batteries Destroyed, Shield Weakened; Virginia Freed; Hour Spent if marked; S4 from Virginia in T4, and the S2 fallback in the speech)
       -> Event 12 The Soul-Echo  (T5; fixed ending; Adjusting Difficulty triggers; the opening round only if the hour is held)
-      -> Event 13 The Price of Redemption  (38, 29, M3; Message Sent if Morana uses the Sending; Level Up; S3 and S4 fallbacks)
+      -> Event 13 The Price of Redemption  (38, 29, M3; Message Sent if Morana uses the Sending; Level Up; S3 fallback from Sofya, S4 fallback from Byron)
       -> Chapter 6
 ```
 
@@ -818,7 +819,7 @@ Notes: Events 7 and 8 can interleave with each other, and Event 7's sites stay o
 
 ## 13. Open items
 
-User rulings are applied. Items decided are listed by their old number in the Decided table and are removed from the open list, so numbering stays stable. **Decided:** 1 to 24, 26 to 42, and the parts of 25 the ruling covers (Amanya calls out; Ireena speaks to Morana). **Open:** the rest of 25, and the new items 43 to 45.
+User rulings are applied. Items decided are listed by their old number in the Decided table and are removed from the open list, so numbering stays stable. **Decided:** 1 to 20, 22 to 24, 26 to 45, and the parts of 21 (S2 and S3) and 25 (Amanya calls out; Ireena speaks to Morana) the rulings cover. **Open:** the rest of 21 (the S1 and S4 picks) and the rest of 25.
 
 ### Decided
 
@@ -844,7 +845,7 @@ User rulings are applied. Items decided are listed by their old number in the De
 | 18 | No outcome for Kas's tell. Revisit in Chapter 9 |
 | 19 | Drop the Favor of House Weathermay |
 | 20 | Leave out the Soul Searcher |
-| 21 | S2 (The Creature's Plan) stands. S1, S3 and S4 are replaced by new secrets (section 4). Four secrets stay |
+| 21 (part) | S2 (The Creature's Plan) and S3 (Released on Terms, candidate 3A) stand. S1 and S4 are replaced by secrets about the people of the story, and the pick is open (below). Four secrets stay |
 | 22 | Keep all six invented Escher lines |
 | 23 | The Creature keeps Lady Godefroy and Penelope bound in the House and tells Godefroy that finishing his work will release them (invented). Freeing Penelope and appeasing Lady Godefroy turns him |
 | 24 | The vision's voice stays unnamed |
@@ -866,12 +867,13 @@ User rulings are applied. Items decided are listed by their old number in the De
 | 40 | Write nothing about Morana's origin |
 | 41 | Module occupants: follow the draft |
 | 42 | Morana is an exception to the Academy-graduate premise (a guest in Events 2 and 13). The premise lines in `CLAUDE.md` and the facts sheet now carry the exception |
+| 43 | NPC roster: the facts-sheet six (Byron, Virginia, d'Honaire, the Creature, Vasili, Sofya) plus Lord Godefroy. One-scene speakers (the village clue givers, Lady Godefroy, Penelope, Arlie) are written inside the chapter text |
+| 44 | DM 08 now puts the Creature's recruitment under "Months Ago" (done and merged) |
+| 45 | Vecna's generic order sits beside the control panel in T5, found in the aftermath of Event 12 |
 
 ### Open
 
 | # | Item | What the files say | Recommendation |
 |---|---|---|---|
 | 25 (rest) | Wild Cards' alignment, ancestry and pronouns (Amanya, Ireena, Ismark, Dae, Hyalma), and any other Wild Card detail that needs your profiles | The draft gives some; no file gives all. The Wild Cards are not profiled (facts sheet) | Fill from your profiles. Until then the headers in section 7 say "ask" |
-| 43 | NPC roster: who gets entries | The facts sheet lists six Chapter 5 NPCs (Byron, Virginia, d'Honaire, the Creature, Vasili, Sofya). Section 7 lists many more speakers, and the roster rule gives an entry to anyone with a speaking role | Keep the six and add Lord Godefroy, who carries the Turned branch and S3. The other one-scene speakers (the village clue givers, Lady Godefroy, Penelope, Arlie) are written inside the chapter text |
-| 44 | DM 08's timeline for the Creature (new) | DM 08 puts the Creature's recruitment under "Decades Ago" and the Apparatus under "Years Ago", but the Creature only exists since the split, and your diary dates the split at its last entries | Move the Creature's recruitment in DM 08 to "Months Ago". No file is edited here |
-| 45 | Where Vecna's generic order sits in Chapter 5 (new) | The Vecna entry says Chapters 5 and 6 use the generic order, left among the general's papers or relics, and gives no location (`campaign/setting/npcs/73-vecna.md:57`) | Place it beside the control panel in T5, found in the aftermath of Event 12 |
+| 21 (rest) | The S1 and S4 picks | Section 4.2 gives three candidates per slot, each about a person of the story, with its backing, gate, fallback and Moment of Clarity answer. S2 and S3 are fixed | Take 1A (She Has Not Asked, Virginia) and 4A (The Night on the Hill, Byron and Virginia). Each costs no check, and 4A is learned in the room where Virginia is chained, so it can still be spent inside the chapter |
