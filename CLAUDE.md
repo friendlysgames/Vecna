@@ -21,7 +21,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 ## Campaign Snapshot
 
 - **Levels:** 10 to 20, milestone advancement, one level per chapter.
-- **Premise:** Characters are graduates of Van Richten's Academy of Monster Hunters. A Vecnan ritual in Neverwinter gives them **Vecna's Link**, which guides them to each general and lets them bypass the protections around them.
+- **Premise:** Characters are graduates of Van Richten's Academy of Monster Hunters, except Morana, whom the party meets in the Shadowfell in Chapter 1. A Vecnan ritual in Neverwinter gives them **Vecna's Link**, which guides them to each general and lets them bypass the protections around them.
 - **Patrons:** The Wizards Three in Sigil: Alustriel Silverhand, Tasha, and **Kas posing as Mordenkainen** (revealed in Chapter 9).
 - **Central mechanic:** *The Power of Secrets.* Secrets learned in play can be spent for a one-time effect, or kept for a cumulative bonus against Vecna in Chapter 11.
 
