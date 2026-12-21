@@ -32,7 +32,7 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
 
 ## Premise
 
-- Characters are graduates of Van Richten's Academy of Monster Hunters (remix only; not in the source).
+- Characters are graduates of Van Richten's Academy of Monster Hunters (remix only; not in the source), except Morana, who is not a graduate. The party meets her in the Shadowfell in Chapter 1.
 - A Vecnan ritual in Neverwinter gives them **Vecna's Link**.
 - The **General Hunt** replaces the source's Rod of Seven Parts hunt. Rod-piece rules do not carry over.
 - Patrons are the **Wizards Three** in Sigil: Alustriel Silverhand, Tasha, and Kas posing as Mordenkainen (wearing the *Crown of Lies*). Kas is revealed in Chapter 9.
@@ -66,7 +66,7 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
 | Morana Belasco | Dhampir Bard (College of Spirits) | None |
 
 - Anya, Daelilah and Rudolph are childhood friends. Daelilah and Rudolph are cousins.
-- Chapter 5 (Mordent) centres on Daelilah. The Infernal Contract is called in during Chapter 8 (Avernus). Morana's father Escher Belasco appears in Chapter 1.
+- Chapter 5 (Mordent) centres on Morana, through her father Escher's service to Strahd (user ruling, session 6). She holds no secret and gets none. Daelilah supports in Chapter 5: she carries the Sunsword and fights, with no personal scene. Her moment is the fight with Kas, seeded in Chapter 9 (where Kas's fixed line to her already sits) and paid in full in Chapter 10. Vecna's Chapter 5 unbidden text for Daelilah stays in Chapter 5. The Infernal Contract is called in during Chapter 8 (Avernus). Morana's father Escher Belasco appears in Chapter 1.
 
 | Secrets kept | Benefit in the final battle |
 |---|---|
@@ -113,7 +113,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 
 - **Barovia is no longer a Domain of Dread.** It has been reintegrated into the Forgotten Realms; Van Richten's Academy stands in it. Say "was the domain of Strahd", never "is".
 - **Vecna's Link is gained partway through Chapter 1, before the party reaches Evernight, which is also in Chapter 1.** Not at the end of the chapter, and not in Evernight.
-- **Mordent's one Darklord is Lord Wilfred Godefroy.** Strahd's halves and Azalin are prisoners in his domain, not Darklords. A Darklord is the being a domain's demiplane is tailored to.
+- **Mordent's one Darklord is Lord Wilfred Godefroy.** Strahd's halves are prisoners in his domain, not Darklords. Azalin's halves were prisoners there too, and both escaped Mordent (DM 08). A Darklord is the being a domain's demiplane is tailored to.
 - **The Apparatus.** Strahd and the lich Azalin built it together to escape Mordent, and it split them both. Strahd became the good Alchemist and the evil Creature. Azalin, as his lore says, became Firan and Darcalus Rex. Both halves of Azalin got out of Mordent, and Strahd did not, so Azalin is not in Mordent in Chapter 5. The NPC profile for Azalin ("temporarily leashed by the Creature Strahd", who "will betray" the party) no longer fits and needs rewriting.
 
 ## Krynn, Dargaard Keep and Eleos (user rulings)
