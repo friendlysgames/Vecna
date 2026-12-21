@@ -22,6 +22,10 @@ EXTRA_PAGES = {
         "planning/chapter-5-structure.md",
         "Chapter 5 structure (planning draft)",
     ),
+    "drafts/chapter-4-structure.md": (
+        "planning/chapter-4-structure.md",
+        "Chapter 4 structure (planning draft)",
+    ),
 }
 
 
