@@ -48,6 +48,7 @@ A fact with no tag is backed by a campaign file, and the file is cited. Checks a
 | A6 | **Two names are placeholders.** "Sahir Dovan" (the Curator's cover) and "House Dalmeer" (the host) are working names so the tables can be read. Both are open items 1 and 2 (invented). |
 | A7 | **No clock, one wait.** The investigation has no clock. The Curator's plan does not move until the party presents its invitations at the doors, in the way the Creature in Chapter 5 does not start the machine until the party arrives (proposed). |
 | A8 | **How the party learns where the Curator will be, and who the eight are.** (1) The Hands took a courier, Pel Tassun, a week ago. His satchel held a note in the Curator's hand telling its proxy to buy the Casket of the Quiet Hour at the Dalmeer auction, ending "I will take delivery in person." The proxy's paddle number is on it. J'mon reads it to the party in Event 3, so the party knows the place, the night and that the Curator will attend. (2) The Matriarch gave the Hands the Pavilion's invitation roll for door duty, about sixty names. (3) Jamil gave J'mon the ledger of everyone admitted to the closed stacks in the past year. J'mon hands the party both lists in Event 3 and says nothing about what to do with them. The players compare them. Exactly eight names are on both, the Curator in cover is one of them, and a player who lays the lists side by side finds the eight with no check. Both lists are written as player handouts when the chapter text is written: about sixty names on the roll, about thirty on the ledger, every shared name spelled the same way on both. If nobody has compared them when Event 5 opens, Ayira has, and says so at the Dossier scene (fallback, so the chapter never stalls). Everything in Event 4 then narrows the eight. Ayira's notes on the eight, given in Event 5, are the "dossier" the other events mention (proposed, invented). |
+| A9 | **What points the party at each site.** The auction handbill is pasted along the portal street in Event 2. It names House Dalmeer as host, the night of the Lamp, the seven lots and their consignors (Taji Rasaan's Row for the Casket, the Cobalt Soul for the two manuscripts, the house's mask-maker), and says inquiries go to the steward at the tavern on Circlet Walk. Together with the courier's note and the two lists from Event 3, it gives every site at least one pointer, and the chain of what each person says gives the rest (4a). The handbill's text is written as a player handout when the chapter text is written (proposed, invented). |
 
 ### Target files and Foundry page order
 
@@ -137,9 +138,9 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 ### Event 2: The Jewel of Hope
 
 - **Scenes:** The Portal Street; The Heat in the Bazaar; The Hands Arrive.
-- **Readaloud beats:** the doorway and the first breath of dry heat (the place page's arrival text is the model, `04-ank-harel-and-marquet.md:73`); the sound and smell of the Suncut Bazaar a street away; the Link humming faintly; the Hands arriving at the mouth of the street; Ayira Maydak's first words.
+- **Readaloud beats:** the doorway and the first breath of dry heat (the place page's arrival text is the model, `04-ank-harel-and-marquet.md:73`); the sound and smell of the Suncut Bazaar a street away; the Link humming faintly; the handbills pasted along the street wall; the Hands arriving at the mouth of the street; Ayira Maydak's first words.
 - **Social and qna:** Ayira. Topics: Who are you? Why were we stopped? (A portal opened in the city without notice.) Are we under arrest? (No: J'mon asked for the party.) Where are we going? What is the Code? (Ayira summarizes in one line and cites no text, open item 3.)
-- **Fixed results (proposed):** the Hands escort and never force. The party keeps its weapons and gear, by J'mon's word. No site is visited before Event 3. A party that refuses is told once, plainly, and the Hands wait; the Link and the heat make the next step plain. No outcome is marked either way.
+- **Fixed results (proposed):** the Hands escort and never force. The party keeps its weapons and gear, by J'mon's word. No site is visited before Event 3. The portal street is papered with the Dalmeer auction handbill (items table, A9). Any character who reads it learns the host, the night of the Lamp, the lots and their consignors, and where to send inquiries, with no check. A party that refuses is told once, plainly, and the Hands wait; the Link and the heat make the next step plain. No outcome is marked either way.
 - **Hazards, Outcomes:** none.
 - **Next Steps:** Event 3.
 - **Link:** slot L2.
@@ -165,24 +166,26 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 ### Event 4: The Investigation (hub)
 
 - **Scenes (any order, one per site):** The Antiquities Row; The Bone Garden; The Ord Bastion; The Hands' Jail; The University Library; The Temple of the Mentor; The Spring and the Canals; The Mask-Maker's Roof; The Steward's Tavern.
-- **Hub rules (proposed).** No clock and no required order. Each site is one scene with one named person, one fixed result and no repeat visit. The writ opens every door in the city (items table). Ayira walks the party to the Bastion and the jail and stays at the Bastion. Elsewhere the party goes alone. No site closes before the first bell of Event 6. Event 5 opens on the first of three triggers (section 2 table), and the sites stay open after it.
+- **Hub rules (proposed).** No clock and no required order. Each site is one scene with one named person, one fixed result and no repeat visit. The writ opens every door in the city (items table). Ayira walks the party to the Bastion and the jail and stays at the Bastion. Elsewhere the party goes alone. Every site has two pointers (4a). If the party has found no pointer to a site, it never needs one: whenever a character asks Ayira where to look next, Ayira names the lowest-numbered site whose person the party has not met, and says what the Hands know of that person (fallback, so no site is lost and no check gates one). No site closes before the first bell of Event 6. Event 5 opens on the first of three triggers (section 2 table), and the sites stay open after it.
 - **Readaloud beats:** one arrival beat per site; the dealer's shelf and its Sigil crates; the stoneyard; the Bastion's records room; the cell; the scholar's study; the Sanctuary's quiet; the canal landing; the rooftop road; the tavern's back room.
 - **Social and qna:** each site's person (section 7). Each `[!social]` is followed by its qna run. Common topics: What do you know of the Cobalt Soul? Who has been buying in secret? Who is spending coin from far away? Every person answers only what the site table gives, and deflects the rest in character.
 - **How the sites are reached and what they give.** Two tables. The first says where and how, the second says who does what to learn what.
 
-**4a. Where**
+**4a. Where, and what points the party there**
 
-| # | Site | District | Person | Reached |
-|---|---|---|---|---|
-| 1 | The Antiquities Row stall | Suncut Bazaar | Taji Rasaan, dealer (invented) | On foot from the portal street |
-| 2 | The Bone Garden | Suncut Bazaar, north end | Nashira Dov, stone trader (invented) | On foot through the Bazaar |
-| 3 | The Ord Bastion | Sand-Herald | Ayira Maydak | Ayira escorts |
-| 4 | The Hands' jail | Sigil District | Pel Tassun, a courier (invented) | Ayira escorts; the writ |
-| 5 | The University Library | Sigil District | Professor Neriah Quill-Ashan (invented) | On foot; the writ |
-| 6 | The Temple of the Mentor | Guided District | Jamil A'alithiya | On foot; open to the public |
-| 7 | The spring and the canals | River District | Ilyas Quarn, spring-warden (invented) | By canal boat from the Bazaar |
-| 8 | The mask-maker's roof | Alluvium District | Hasna Veyl, mask-maker (invented) | Up the rooftop road from Circlet Walk |
-| 9 | The steward's tavern | Circlet Walk | Ouri Kess, steward of House Dalmeer (invented) | On foot; the tavern is packed and loud |
+Every site has two pointers, all of them things a player can read or hear. None is behind a check. The pointers are the auction handbill (Event 2), the courier's note and the two lists (Event 3), J'mon and Ayira (Event 3), and what a person at an earlier site says (the chain).
+
+| # | Site | District | Person | Reached | Pointed to by |
+|---|---|---|---|---|---|
+| 1 | The Antiquities Row stall | Suncut Bazaar | Taji Rasaan, dealer (invented) | On foot from the portal street | The handbill names Taji Rasaan's Row as consignor of Lot 6, the Casket of the Quiet Hour. The courier's note names the Casket |
+| 2 | The Bone Garden | Suncut Bazaar, north end | Nashira Dov, stone trader (invented) | On foot through the Bazaar | Taji's receipt for the agent's stone (site 1). Ayira, at the Bastion (site 3), says the Pavilion's cellar was freshly walled last month (invented) |
+| 3 | The Ord Bastion | Sand-Herald | Ayira Maydak | Ayira escorts | J'mon sends the party there in Event 3. It is Ayira's base |
+| 4 | The Hands' jail | Sigil District | Pel Tassun, a courier (invented) | Ayira escorts; the writ | J'mon names the courier and the jail in Event 3. Ayira offers to take the party |
+| 5 | The University Library | Sigil District | Professor Neriah Quill-Ashan (invented) | On foot; the writ | Her name is on both lists. The ledger shows her closed-stacks reading |
+| 6 | The Temple of the Mentor | Guided District | Jamil A'alithiya | On foot; open to the public | The handbill names the Cobalt Soul as consignor of Lots 2 and 4. J'mon names Jamil in Event 3. The ledger is his |
+| 7 | The spring and the canals | River District | Ilyas Quarn, spring-warden (invented) | By canal boat from the Bazaar | Pel (site 4) was paid at the canal landing. Nashira's receipt (site 2) shows the stone came by barge |
+| 8 | The mask-maker's roof | Alluvium District | Hasna Veyl, mask-maker (invented) | Up the rooftop road from Circlet Walk | The handbill and the invitation say masks are required and name the house's mask-maker. Ouri's guest record (site 9) names the house's mask-maker |
+| 9 | The steward's tavern | Circlet Walk | Ouri Kess, steward of House Dalmeer (invented) | On foot; the tavern is packed and loud | The handbill says "inquiries to the steward of House Dalmeer, at the tavern on Circlet Walk". The roll names him as keeper of the list |
 
 **4b. What each site gives**
 
@@ -638,6 +641,7 @@ No module numbers exist for this chapter, so the codes are our own: two letters 
 | Casket of the Quiet Hour (Lot 6) | A Vestige of Divergence sealed against divination | Paddle 14, then the Curator | GP03, GP06 | Found empty in CD06 | The vehicle for the key. Returned to House Dalmeer |
 | Lots 1 to 5 and 7 | Vestiges and manuscripts | Their winners | GP03 | Not obtained | Fixed purposes only (section 2, Event 6) |
 | Brass scale | One warm brass scale | Nobody | The floor of GP02 where J'mon stood | Any character who looks at the floor at M4 | A hint of what J'mon is. Warm to the touch, with no other effect. J'mon says "Keep it" (Event 10) |
+| The auction handbill | The Dalmeer auction's public notice (player handout) | Nobody | Pasted along the portal street, Event 2 | Any character who reads it | Host, night, lots, consignors and where to send inquiries (A9) |
 | The courier's note | The Curator's order to its proxy | J'mon | Event 3 | J'mon reads it aloud and hands it over | Names the Dalmeer auction at the Golden Pavilion, the night of the Lamp, the Casket of the Quiet Hour and the proxy's paddle number, and ends "I will take delivery in person". It does not name the key (A8) |
 | The invitation roll | The Pavilion's guest list, about sixty names (player handout) | The party | J'mon, Event 3 | Given in every case | One of the two lists. The eight names are the only names on both, and the players find them (A8) |
 | The closed-stacks ledger | Everyone admitted to the closed stacks in the past year, about thirty names (player handout) | The party | J'mon, Event 3 (from Jamil) | Given in every case | The other list. The eight names are the only names on both, and the players find them (A8) |
@@ -749,6 +753,7 @@ Every place a DM would otherwise decide, with the fixed result. All fixes are (p
 |---|---|
 | How the party learns the ball matters | J'mon reads the courier's note in Event 3. It names the auction, the night and the Casket, and says the Curator will take delivery in person |
 | Where the eight suspects come from | J'mon hands over the Pavilion's invitation roll and Jamil's closed-stacks ledger in Event 3. The players compare them and find the eight names that are on both. No check. If nobody has compared them when Event 5 opens, Ayira has and says so at the Dossier scene (fallback) |
+| How the party knows where to investigate | Two pointers per site (4a), all of them read or heard and none behind a check. The handbill (Event 2), the note and the two lists (Event 3), J'mon and Ayira (Event 3) and each person's word start the chain. If a character asks Ayira where to look next, Ayira names the lowest-numbered site whose person the party has not met |
 | Order of the investigation | No clock and no required order. No site closes before the first bell. The plan waits for the doors (A7) |
 | When Event 5 opens | The first of: the fourth site visited, the party asks Ayira for the invitation, the first Long Rest after Event 3 |
 | A lead the party misses | It is forgone, never blocking. Some are also given by a Moment of Clarity (section 4) |
