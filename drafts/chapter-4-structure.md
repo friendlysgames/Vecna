@@ -47,6 +47,7 @@ A fact with no tag is backed by a campaign file, and the file is cited. Checks a
 | A5 | **Link texts.** The Chapter 4 Vecna text is two pieces (section 10). They are written in the Vecna entry and are not written here. Link slots L1 to L6 are empty. |
 | A6 | **Two names are placeholders.** "Sahir Dovan" (the Curator's cover) and "House Dalmeer" (the host) are working names so the tables can be read. Both are open items 1 and 2 (invented). |
 | A7 | **No clock, one wait.** The investigation has no clock. The Curator's plan does not move until the party presents its invitations at the doors, in the way the Creature in Chapter 5 does not start the machine until the party arrives (proposed). |
+| A8 | **How the party learns where the Curator will be, and who the eight are.** (1) The Hands took a courier, Pel Tassun, a week ago. His satchel held a note in the Curator's hand telling its proxy to buy the Casket of the Quiet Hour at the Dalmeer auction, ending "I will take delivery in person." The proxy's paddle number is on it. J'mon reads it to the party in Event 3, so the party knows the place, the night and that the Curator will attend. (2) The Matriarch gave the Hands the Pavilion's invitation roll for door duty, about sixty names. (3) Jamil gave J'mon the ledger of everyone admitted to the closed stacks in the past year. Ayira lays the two lists together in Event 3. Exactly eight names are on both, and the Curator in cover is one of them. The party needs no check and does no search to get either piece. Everything in Event 4 narrows the eight. Ayira's notes on the eight, given in Event 5, are the "dossier" the other events mention (proposed, invented). |
 
 ### Target files and Foundry page order
 
@@ -147,11 +148,11 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 
 ### Event 3: The Guardian's Summons
 
-- **Scenes:** The Climb to the Sand-Herald District; The Palace Gate; The Audience; The Terms; The Writ.
+- **Scenes:** The Climb to the Sand-Herald District; The Palace Gate; The Audience; The Note; The Two Lists; The Terms; The Writ.
 - **Where:** the Cerulean Palace, seat of government on the upper central platform, with close to fifty Hands at its gates and most of the city's courts inside (`04-ank-harel-and-marquet.md:47`, `:55`). The Ord Bastion stands nearby. The audience hall is a scene, not a keyed area (proposed).
 - **Readaloud beats:** the climb through platforms of different heights; the gate and the Hands; the hall and its stillness; J'mon (slender, androgynous, black eyes whose pupils burn like molten metal, `:59`); the heat that settles around J'mon; J'mon's opening, in J'mon's own words; the terms; the writ handed over.
-- **Social and qna:** J'mon (lawful neutral, they/them). Topics: Who are you? (the city's guardian; the question goes no further). What have you lost? (A hand is at work in the Cobalt Soul's archive, and J'mon cannot see it.) Who is it? (J'mon has a name from a captured courier's note, "the Curator of Whispers", and no face, A3.) What does it want? (The First Dichotomy, a "secret of making" in the vault under the archive.) Why can't you find it? (Whatever shields it shields it from J'mon.) Why us? (J'mon sees the Link, and it passes what J'mon cannot.) What do you offer? (The writ, Ayira, a dossier, a place at the ball.) What do you ask? (Work within the Code, and end it without a public fight.)
-- **Fixed results (proposed):** kindness and hostility change only J'mon's closing line. J'mon is neither warmed nor angered. The writ, Ayira and the dossier are given in every case. J'mon does not leave the hall, fight, or show any sign of what J'mon is. If a character asks what J'mon is, J'mon says "the city's guardian" and moves to the next question.
+- **Social and qna:** J'mon (lawful neutral, they/them). Topics: Who are you? (the city's guardian; the question goes no further). What have you lost? (A hand is at work in the Cobalt Soul's archive, and J'mon cannot see it.) Who is it? (J'mon has a name from the note taken from a captured courier, "the Curator of Whispers", and no face, A3. The courier, Pel Tassun, is in the Hands' jail, Event 4.) Where will it be? (The note names a place and a night: the Dalmeer auction at the Golden Pavilion, on the night of the Lamp, and ends "I will take delivery in person". J'mon gives the party the note, and it is read aloud, A8.) Who might it be? (J'mon cannot see the thief, but Ayira holds two lists and the eight names on both, A8.) What does it want? (The First Dichotomy, a "secret of making" in the vault under the archive.) Why can't you find it? (Whatever shields it shields it from J'mon.) Why us? (J'mon sees the Link, and it passes what J'mon cannot.) What do you offer? (The writ, Ayira, the two lists and the eight names, invitations to the ball as guests of the Hands.) What do you ask? (Work within the Code, and end it without a public fight.)
+- **Fixed results (proposed):** kindness and hostility change only J'mon's closing line. J'mon is neither warmed nor angered. The writ, Ayira, the note and the eight names are given in every case. The note says where and when, and the eight names are the only names on both lists (A8). J'mon does not leave the hall, fight, or show any sign of what J'mon is. If a character asks what J'mon is, J'mon says "the city's guardian" and moves to the next question.
 - **Exploration:** none.
 - **Anya's hook (user ruling):** when J'mon names The First Dichotomy as a "secret of making", Anya may say what the phrase brings back from the chapter she read. No check and no outcome. Her Forbidden Text is untouched and nobody else learns of it.
 - **Secrets:** none learned here.
@@ -159,7 +160,7 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 - **Next Steps:** Event 4. The writ is marked in the items table.
 - **Link:** none planned.
 - **Spoiler note:** J'mon is Devo'ssa, an ancient brass dragon (`:69`). That stays in DM Notes. The only hints on the page are the eyes and the heat. The party never sees the dragon, and J'mon never confirms or denies a guess.
-- **Overview / Summary:** "J'mon Sa Ord tells the party a thief is robbing the Cobalt Soul unseen, and offers an alliance." / "We met J'mon Sa Ord. They cannot see the thief but can see our Link, so they gave us a writ and a guide."
+- **Overview / Summary:** "J'mon Sa Ord tells the party a thief is robbing the Cobalt Soul unseen, reads a captured note that names the Pavilion's auction, and offers an alliance." / "We met J'mon Sa Ord. They cannot see the thief but can see our Link. A note says the thief will take delivery in person at the Dalmeer auction, and only eight guests could be it. We have a writ and a guide."
 
 ### Event 4: The Investigation (hub)
 
@@ -197,7 +198,7 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 | 8 | Any character who walks the rooftop road once with Hasna, a short scene with no check, learns the roofs from the Pavilion's terrace to the Temple's walls. | none | **Rooftop Route** |
 | 9 | Any character who shows Ouri the writ and tells him the truth gets his record of the benefactor's guests. He warns the Matriarch that night. | F | **Host Warned** |
 
-- **The suspect list (invented).** Eight guests, all drawn from Ayira's dossier because each had cause and means to be near both the court and the Cobalt Soul. The Curator is Sahir Dovan, always (proposed). "Matches" lists the clues each suspect fits, and a suspect who fails any clue the party holds is cleared.
+- **The suspect list (invented).** Eight guests, the only names on both the Pavilion's invitation roll and the Cobalt Soul's closed-stacks ledger (A8). Each therefore had a seat at the ball and a reason to be near the order's stacks. The Curator is Sahir Dovan, always (proposed). "Matches" lists the clues each suspect fits, and a suspect who fails any clue the party holds is cleared.
 
 | Suspect | Who | Matches | Where at the ball |
 |---|---|---|---|
@@ -226,7 +227,7 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 
 - **Scenes:** The Dossier; The Pavilion Walk; The Matriarch's Study; The Covers; The Plan Table.
 - **Where:** the Ord Bastion for the dossier (a scene); the Golden Pavilion (GP01, GP02, GP10) for the walk. The Pavilion lies in the Sand-Herald District near the Cerulean Palace (proposed; the venue name is the earlier write-up's and no campaign file has it).
-- **Readaloud beats:** Ayira laying out the eight names; the Pavilion's doors and its hall in daylight, the stage and the dais; Matriarch Zuleika Dalmeer receiving the party in her study; the masks laid out, one for each character; the party's cover names; Rudolph standing over the floor plan.
+- **Readaloud beats:** Ayira laying out her notes on the eight names; the Pavilion's doors and its hall in daylight, the stage and the dais; Matriarch Zuleika Dalmeer receiving the party in her study; the masks laid out, one for each character; the party's cover names; Rudolph standing over the floor plan.
 - **Social and qna:** Ayira (the dossier, the covers); the Matriarch (host, she/her; a woman proud of a house with nothing left under it). Matriarch topics: What is the auction for? (The Guided District's temples, and the house's name.) Who are your guests? Who paid for the Pavilion's gilding? She deflects the last until she is kindly asked, which is the S2 gate.
 - **Cover identities (invented).** Anya: a visiting archivist from Rexxentrum, seated with the Cobalt Soul. Daelilah: the guard-captain of a caravan house, posted at the doors as a "guest of the Hands". Rudolph: a caravan-house factor with a paddle and a plan. Morana: a performer the host has engaged for the interlude. Each cover fits its role.
 - **The four roles (proposed).** Anya, the archive and the vault. Rudolph, the plan. Daelilah, security. Morana, the room. Each is written as a fixed moment with a fixed result in Event 6, one per character. Open item 4 asks whether the roles are fixed or chosen.
@@ -636,6 +637,9 @@ No module numbers exist for this chapter, so the codes are our own: two letters 
 | Casket of the Quiet Hour (Lot 6) | A Vestige of Divergence sealed against divination | Paddle 14, then the Curator | GP03, GP06 | Found empty in CD06 | The vehicle for the key. Returned to House Dalmeer |
 | Lots 1 to 5 and 7 | Vestiges and manuscripts | Their winners | GP03 | Not obtained | Fixed purposes only (section 2, Event 6) |
 | Brass scale | One warm brass scale | Nobody | The floor of GP02 where J'mon stood | Any character who looks at the floor at M4 | A hint of what J'mon is. Warm to the touch, with no other effect. J'mon says "Keep it" (Event 10) |
+| The courier's note | The Curator's order to its proxy | J'mon | Event 3 | J'mon reads it aloud and hands it over | Names the Dalmeer auction at the Golden Pavilion, the night of the Lamp, the Casket of the Quiet Hour and the proxy's paddle number, and ends "I will take delivery in person". It does not name the key (A8) |
+| The invitation roll | The Pavilion's guest list, about sixty names | Ayira | Ord Bastion | Given in Event 3 | One of the two lists that make the eight (A8) |
+| The closed-stacks ledger | Everyone admitted to the closed stacks in the past year | Ayira (from Jamil, through J'mon) | Ord Bastion | Given in Event 3 | The other list. The eight names are the only names on both (A8) |
 | Masks and cover papers | Four cover identities | The party | Event 5 | Issued by Ayira | Disguise for the ball only |
 | The annotated diary | A stolen diary of a former High Curator, with Vecna's annotation | The Curator | CD03 | Found automatically | The Chapter 4 Vecna text (section 10), not written here |
 | The missing folio | The folio that vanished six months ago | The Curator | CD03 | Recovered | Returned to Jamil. S4 |
@@ -742,6 +746,8 @@ Every place a DM would otherwise decide, with the fixed result. All fixes are (p
 
 | Gap | Fixed result |
 |---|---|
+| How the party learns the ball matters | J'mon reads the courier's note in Event 3. It names the auction, the night and the Casket, and says the Curator will take delivery in person |
+| Where the eight suspects come from | Ayira overlays the Pavilion's invitation roll and Jamil's closed-stacks ledger in Event 3. The eight names are the only names on both. No check |
 | Order of the investigation | No clock and no required order. No site closes before the first bell. The plan waits for the doors (A7) |
 | When Event 5 opens | The first of: the fourth site visited, the party asks Ayira for the invitation, the first Long Rest after Event 3 |
 | A lead the party misses | It is forgone, never blocking. Some are also given by a Moment of Clarity (section 4) |
@@ -824,7 +830,7 @@ Text diagram first, Mermaid later.
 ```
 Start -> Event 01 The Vision and the Briefing  (sanctum; Kas's tell; L1)
       -> Event 02 The Jewel of Hope            (portal street, Suncut Bazaar; L2)
-      -> Event 03 The Guardian's Summons       (Cerulean Palace; the writ; Anya's hook)
+      -> Event 03 The Guardian's Summons       (Cerulean Palace; the writ; the courier's note and the two lists give the place, the night and the eight names; Anya's hook)
       -> HUB Event 04 The Investigation        (nine sites, any order, no clock)
             sites: 1 Antiquities Row | 2 Bone Garden (E2) | 3 Ord Bastion (S1) | 4 Hands' jail (E1)
                    5 University | 6 Temple (TM02, TM03) | 7 River District | 8 Alluvium | 9 Circlet Walk
