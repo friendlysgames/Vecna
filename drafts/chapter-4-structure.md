@@ -456,7 +456,7 @@ No role is assigned and no plan is expected. The Curator's operation is six beat
 - **Where:** the Sanctuary (TM02), the High Curator's Office (TM03) and the Vault (TM08), where the tome is returned. J'mon's word is a short scene on the steps of the Temple's gate, TM01 (proposed). The portal street for the departure.
 - **Readaloud beats:** the Door sealing for good; Jamil returning the First Dichotomy to its vault (or, if it never left, sealing the vault again) with the order's own key; the ceremony and the honorary membership; J'mon's few words; the Matriarch's thanks; Maran's confession (S3 fallback); the Link turning; the portal.
 - **Social and qna:** Jamil, J'mon, Ayira, the Matriarch, the freed copyists, Maran. Jamil topics: What now? (The tome stays in the vault under the order's guard, fixed.) What does membership give? (The use of the order's archives in other cities, `04-the-cobalt-soul.md:35`.) What of the folio? (S4.)
-- **Fixed results (proposed):** the First Dichotomy stays in Ank'Harel under the Cobalt Soul's guard. The party is made honorary members, as the Echo later says drily (`77-echo-of-the-curator.md:68`). J'mon takes the writ back. If the party holds the brass scale, J'mon looks at it and says "Keep it." J'mon never says what it is. The party's Link turns toward Mordent, and the party returns to the sanctum through the portal. There is no sanctum scene in this chapter, and no Kas tell here (section 10).
+- **Fixed results (proposed):** the First Dichotomy stays in Ank'Harel under the Cobalt Soul's guard. The party is made honorary members, as the Echo later says drily (`77-echo-of-the-curator.md:68`). J'mon takes the writ back and gives the party the gift (items table; its design is deferred). If the party holds the brass scale, J'mon looks at it and says "Keep it." J'mon never says what it is. The party's Link turns toward Mordent, and the party returns to the sanctum through the portal. There is no sanctum scene in this chapter, and no Kas tell here (section 10).
 - **Exploration:** none.
 - **Secrets:** S4, The Folio He Did Not Report (Jamil, TM03). Any character who is kind to Jamil and asks about the folio learns it with no check. S3 fallback with Maran at the Court's thanks (no check).
 - **Reads:** Doors Held (if marked, Tamir stands whole beside Ayira at the ceremony and Ayira's thanks are warm; if not, Tamir is freed but bruised and Ayira's thanks are brief and exact). Court Turned (if marked, the court attends in force and the Matriarch's thanks are public; if not, she thanks the party in private). Copyists Freed (if marked, the copyists attend and confirm the Curator's work). Curator Exposed (if marked, the city is told the Curator's name; if not, Ayira says the city will be told only that the benefactor left, and the party's honor stays inside the order). Key Secured (if marked, Jamil still has the key on his chain and the vault was never opened; if not, the key was recovered in Event 9). Operations Dismantled.
@@ -676,6 +676,7 @@ No module numbers exist for this chapter, so the codes are our own: two letters 
 | The missing folio | The folio that vanished six months ago | The Curator | CD03 | Recovered | Returned to Jamil. S4 |
 | The First Dichotomy | The original text of a secret of making | The Cobalt Soul; then the Curator | TM08; then CD07 | Recovered after the Curator falls | Returned to the vault. The party does not keep it. Under the order's guard (user ruling) |
 | The Curator's hoard | Stolen Vestiges and books | The Curator | CD03, CD04 | Returned to their owners | The party may keep one small item each, chosen by the item designer later (proposed). No numbers here |
+| J'mon's gift (placeholder) | An item from J'mon that follows the rules for the Vestiges of Divergence but is not a Vestige | The party | J'mon, Event 10 (proposed, open item 17) | Given in every case | Its properties, its stages and its price are designed when the final chapter is written (user ruling, session 7). Not the brass scale, which the party finds on the floor at M4 |
 | Honorary membership | The Cobalt Soul's reward | The party | TM02, Event 10 | The ceremony | The use of the order's archives in other cities (`04-the-cobalt-soul.md:35`) |
 
 - **No reference items carried.** The earlier write-up's named items are not used.
@@ -905,6 +906,7 @@ User rulings are applied and recorded first.
 | 9 | Chapter 5 follows: Event 10 ends with the Link pointing at Mordent and the party returning to the sanctum (user ruling) |
 | 10 | The roster is the facts sheet's four, "all fresh" (`vecna-facts.md:230`). Every other speaker is written inside the chapter text unless you rule otherwise |
 | 11 | No roles are assigned. The players figure out their own plan, and the story allows any plan (user ruling, session 7). The ball runs on the Curator's six-beat operation, a Resolver and Plan B |
+| 12 | J'mon gives the party an item that uses the rules for the Vestiges of Divergence but is not a Vestige. It is designed when the final chapter is written (user ruling, session 7) |
 
 ### Open
 
@@ -926,3 +928,4 @@ User rulings are applied and recorded first.
 | 14 | The writ of passage's exact benefit | The ruling says an item with a fixed benefit | As in the items table: passage, weapons kept, closed rooms open |
 | 15 | Whether honorary membership gives anything beyond use of archives in other cities | The Cobalt Soul page says only that (`04-the-cobalt-soul.md:35`) | Nothing more |
 | 16 | Chapter 4's NPC voices | None exist | Approve a profile and voice for each roster NPC before drafting |
+| 17 | When J'mon gives the gift, and what it must do | The ruling fixes the item's rules and that J'mon gives it, nothing more | Event 10, as thanks. Design it when the final chapter is written, from the Vestiges of Divergence rules pulled through `rules-lookup` or a research bundle (the files give none). Keep it distinct from the brass scale, and pitch it to a level 14 party |
