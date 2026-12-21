@@ -50,7 +50,8 @@
 .page-content {
   font-family: "Vollkorn", Georgia, serif;
   font-size: 18px;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 .page-content p, .page-content ul, .page-content ol { line-height: 1.65; }
 .page-content h1, .page-content h2, .page-content h3 {
@@ -150,4 +151,58 @@
   .page-content section.block.qna { padding: 0; }
   .page-content section.block.qna .question { padding: 0.65rem 1rem; }
   .page-content section.block.qna .answer { padding: 0.7rem 1rem 0.85rem; }
+}
+
+/* Tables: scroll sideways on wide screens, stack as cards on phones. */
+.page-content img, .page-content video { max-width: 100%; height: auto; }
+.page-content pre { overflow-x: auto; max-width: 100%; }
+.page-content .table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  margin: 1rem 0;
+}
+.page-content .table-wrap table { margin: 0; }
+.page-content td, .page-content th { vertical-align: top; }
+@media (max-width: 700px) {
+  .page-content .table-wrap { overflow-x: visible; }
+  .page-content .table-wrap table,
+  .page-content .table-wrap tbody,
+  .page-content .table-wrap tr,
+  .page-content .table-wrap td,
+  .page-content .table-wrap th { display: block; width: 100%; box-sizing: border-box; }
+  .page-content .table-wrap thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
+  }
+  .page-content .table-wrap table { border: 0; font-size: 1rem; }
+  .page-content .table-wrap tr {
+    margin: 0 0 0.9rem;
+    border: 1px solid var(--content-border);
+    border-radius: 6px;
+    background: rgba(127, 127, 127, 0.07);
+    overflow: hidden;
+  }
+  .page-content .table-wrap td, .page-content .table-wrap th {
+    border: 0;
+    border-bottom: 1px solid var(--content-border);
+    padding: 0.45rem 0.8rem 0.55rem;
+    line-height: 1.5;
+  }
+  .page-content .table-wrap tr > :last-child { border-bottom: 0; }
+  .page-content .table-wrap td:empty { display: none; }
+  .page-content .table-wrap td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    opacity: 0.65;
+    margin-bottom: 0.1rem;
+  }
+  .page-content .table-wrap td[data-label="#"]::before { display: none; }
+  .page-content .table-wrap td:first-child {
+    background: var(--toolbar-bg, rgba(0, 0, 0, 0.15));
+    font-weight: 600;
+  }
 }
