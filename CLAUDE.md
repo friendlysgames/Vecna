@@ -152,6 +152,7 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **NPC roster rule** (user ruling, session 5). An NPC gets a profile and an entry only if they have a speaking role. A named character with no lines gets neither. A character a player plays (Eleos) is not an NPC.
 - **Profanity.** Characters swear as they would in life, inside quotation marks; the narrator does not. A line or veil agreed at Session 0 overrides this for that table.
 - **Start every session from the latest handoff only.** Read the most recent `session N handoff.md` (the highest N) and none of the earlier ones.
+- **Always read the DM Guide first** (user ruling), along with this file and the latest handoff: every page in `campaign/guides/dm-guide/`, before planning, asking questions or writing.
 - **Output:** campaign documents are `.md` source files. Convert `.txt` sources to `.md` only when asked.
 
 ## Git
