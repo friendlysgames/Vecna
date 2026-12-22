@@ -1,0 +1,3513 @@
+
+===== PDF page 1 =====
+
+
+
+
+===== PDF page 2 =====
+
+P
+R O U D LY
+S
+H A D O W O F T H E
+DD LLSS BB
+C
+R E DI T S
+Lea d Desig ner: Meagha n J
+Ma nagi ng E ditor: Chuck Marti nell
+E diti ng: Bria n Holt, Shardae Rudel
+Gra p hic Desig n & La yo ut: Ed Mekeel, Te mplate by
+Natha naël Roux - htt ps:// w w w. bar kalot desig ns.co m
+Co ver Ill ustrator: Ele na Za mbelli
+I nterior Art: Bria n Pho nglua ngtha m, Cecilia Ta marit,
+Matt Morro w.
+So me art work © 2015 Dea n Spe ncer, © 2022 Alec Ada ms,
+used with per missio n. All rights reserved.
+The world of Dragonlance and Dungeons & Dra
+All content © The Dragonlance Nexus uno fficial Dragonlance conte
+Dungeons & Dragons D & D their logos Wizards of the Coast are
+2222222
+P
+R ES E N TS
+B R
+E L A C K O S E
+RR
+Cartogra p her: Meagha n J
+Fore wor d: Fore word © 2023 Ja mes Lo wder. Author
+photo by De nise Robi nso n, used with per missio n. All
+rights reserved.
+Special thanks to Ja mes Lo wder, Margaret Weis, Tracy
+Hick man, Laura Hick man, Voronica Whitney- Robinson, Edo
+van Belko m, Lisa S med man, Michael Gray, F. Wesley Schneider
+and all the creators of Dragonlance: Shado w of the Dragon
+Queen, as well as the entire Dragonlance Nexus tea m.
+And a special thank you to our play testers: Ari, Ben,
+Brendan, Ja mes, Jess, Julia, Justin, Lyssa, Matt, Michael,
+Morgan, and Rachel!
+O C
+N T H E O V E R
+Lord Lore n Soth, the K night of the Black Rose, exists i n a
+world of tor me nt i n retributio n for his dark si ns agai nst the
+gods. A group of adve nturers e nters the hau nted fortress
+of Dargaard Keep, with the i nte ntio n of e ndi ng his evil
+i nflue nce i n Sola m nia duri ng the War of the La nce.
+agons are o wned by Wizards of the Coast LLC
+ent ne ws articles art work and more by the fans for the fans Dragonlance
+e © Wizards of the Coast LLC a subsidiary of Hasbro Inc
+
+===== PDF page 3 =====
+
+F
+O R E W O R D
+Shared worlds that gro w out of role-playi ng ga mes are
+special. Without ga me masters recasti ng the source material
+to suit the stories most appropriate for their table or players
+populati ng the sce narios with their characters, a n R P G
+shared world is i nco mplete. It’s a stage boasti ng i nteresti ng
+sets with nothi ng happe ni ng i n fro nt of those backdrops to
+give the m mea ni ng.
+The ce ntral place of players i n the creatio n of R P G
+shared worlds make the groups surrou ndi ng those I Ps
+(e ntertai n me nt busi ness shortha nd for “i ntellectual
+properties”) u nusual as well. Sure, tabletop ga mi ng
+co m mu nities suffer fro m the i nevitable No True Fa n
+gatekeepi ng a nd predictable social media screa mi ng matches
+about which editio n of a rules syste m is The Best, but the
+people attracted to R P Gs te nd to be less fixated o n status
+hierarchy a nd i m mutable ca no n tha n other fa n circles. After
+all, each group’s versio n of the world varies at least a little
+fro m all the other versio ns. Every ga mer i n the co nversatio n
+has also co ntributed so methi ng to the setti ng, whether it’s
+a player character featured i n a local ca mpaig n or a sce nario
+published world wide. So meti mes creators move back a nd
+forth bet wee n those roles a nd audie nces, especially no w
+with the adve nt of co m mu nity co nte nt progra ms such as
+the Du ngeo n Masters Guild. Without the D Ms Guild, you
+might not get the cha nce to e njoy Meagha n J’s work o n this
+marvelous sce nario pitti ng your P Cs agai nst Kry n n’s reside nt
+death k night supre me.
+I have so me experie nce with a shifti ng shared world role.
+It was as a player I first e ncou ntered Lord Soth. Before I’d
+read the Chro nicles Trilogy or I’d worked o n the seco nd
+ge neratio n of Drago nla nce fictio n as a n editor at TS R, a nd
+lo ng before the Rave nloft novel Knight of the Black Rose
+existed eve n a placeholder title o n the book depart me nt
+schedule, I played through Dragons of Despair a nd the other
+early D L series modules, with our group’s origi nal characters
+subbi ng for the Heroes of the La nce. Soth quite thoroughly
+kicked arou nd my u nderpo wered Raistli n sta nd-i n, alo ng
+with the rest of the party. The death k night was, i n short,
+the i mplacable adversary he tur ned out to be whe n I first
+read the novels a nd later wrote hi m i n his Rave nloft fictio n
+i ncar natio n.
+You’ll meet that rele ntless, da ngerous versio n of the
+character agai n i n these pages. Meagha n foregrou nds Soth’s
+ide ntity as a villai n here. He is, as she notes, a mo nster. It’s
+i mporta nt for a nyo ne writi ng Soth to spotlight his si ns. He
+is n’t a n a ntihero i n the traditio nal literary se nse. As depicted
+by Margaret Weis a nd Tracy Hick ma n, his creators, Soth is
+defi ned by his defia nt ack no wledge me nt of his o w n terrible
+actio ns. That’s the most i ntrigui ng aspect of his perso nality.
+Surely the frag me nts of all those failed autobiographies
+Meagha n cleverly scatters i n Soth’s study sho wcase his
+obsti nate e mbrace of villai ny.
+Getti ng those ce ntral details right whe n addi ng to a shared
+world is i mporta nt, a nd as Meagha n de mo nstrates through
+her work with podcasts such as the D a nd D Book Club
+( no w titled U nalig ned) a nd the Drago nla nce Ca nticle, she
+k no ws her stuff whe n it co mes to Kry n n. But shared worlds
+are also at their best whe n they feature ma ny differe nt
+voices a nd varied perspectives. It ca n be a lot of fu n as a n
+author to see others develop your additio ns to the world
+i n ways you might not have eve n co nsidered. Whe n I
+created Soth’s se neschal Caradoc, he was more of a mopey
+a nd ruthless weasel tha n the vai n a nd ruthless s martass
+he’s sho w n hi mself to be i n the ha nds of other creators.
+Should I get the cha nce to write Caradoc agai n, I’ll happily
+i ntegrate those ne w takes. Still, if you’re not looki ng to
+rei magi ne the setti ng co mpletely, keepi ng true to the source
+material’s ce ntral spirit i n a sce nario mea ns you are more
+likely to be speaki ng a co m mo n la nguage with your pote ntial
+storytelli ng part ners —the G Ms a nd players who will flesh
+out your adve nture.
+Ulti mately, a n additio n to a ga mi ng shared world ca n be
+see n as successful if it e nlighte ns or develops the setti ng for
+other players, a nd there’s a lot i n Shado w of the Black Rose to
+expa nd your Kry n n. The sce nario i ncludes not just a stro ng
+ce ntral quest, but several i ntrigui ng story hooks that cry out
+for more exploratio n a nd develop me nt, such as the actor so
+fa mous for playi ng Hu ma he wrote a me moir that doubles as
+a guide for i mperso nati ng a K night of Sola m nia. A nd that’s
+before you get to the sce nario’s co nclusio n. The pote ntial
+destructio n of Dargaard’s master ope ns up ma ny i ntrigui ng
+possibilities. What happe ns to Kry n n a nd eve n to Soth
+hi mself i n the after math of Shado w of the Black Rose depe nds
+upo n your ga mi ng group a nd whatever po wers (or eve n
+Dark Po wers) have their eye o n the death k night i n your
+ho me ca mpaig n.
+To begi n telli ng your versio n of this epic tale, gather up your
+frie nds a nd tur n the page …
+—Ja mes Lo w der
+Nedragaard Keep, June 2023
+3333333
+
+===== PDF page 4 =====
+
+I
+N T R O D U C TI O N
+Welco me to Shado w of the Black Rose, a 5e D D adve nture set
+i n the world of Drago nla nce.
+“Shado w of the Black Rose” is a n adve nture i nte nded for
+four to five player characters bet wee n 11th a nd 13th level.
+The adve nture ca n be played as a n epilogue to Dragonlance:
+Shado w of the Dragon Queen or as a sta ndalo ne du ngeo n cra wl.
+The focus of the adve nture is exploratio n a nd co mbat with
+roleplay opportu nities i nterspersed bet wee n. It should take 3
+to 4 sessio ns to co mplete.
+I n additio n to the core D D ga me
+books, you will also need Dragonlance: Shado w of the Dragon
+Queen to ru n this adve nture. It i ncludes stat blocks for
+Lor d Sot h , Cara doc , Lee dara , Werste n Ker n a nd the
+s keletal k nig hts.
+Several mo nsters featured i n this adve nture ca n be fou nd
+i n Mordenkainen Presents: Monsters of the Multiverse . Also
+reco m m nded is Tasslehoff’s Pouches of Everything Revised
+fro m the D M’s Guild, although it’s not necessary for
+this adve nture.
+4444444
+A B
+D V E N T U R E A C K G R O U N D
+The death k night Lord Soth, called the K night of the Black
+Rose, first appeared i n the novel Dragons of Spring Da wning
+published i n 1985 as the third i nstall me nt of the Dragonlance
+Chronicles Trilogy by Margaret Weis a nd Tracy Hick ma n.
+I n this adve nture, the full accou nt of Lord Soth’s story is
+located i n “ Appe ndix D: Lord Soth”. Du ngeo n Masters may
+wish to read it i n adva nce, but it is not necessary. “ Appe ndix
+C: Ha ndouts” co ntai ns a docu me nt for players called “ A Tale
+of Lord Soth, K night of the Rose”. The ha ndout provides the
+broad, ge nerally k no w n a nd accepted facts of his life to be
+give n to players. The follo wi ng sectio n is i nte nded to be read
+by the Du ngeo n Master before ru n ni ng the adve nture:
+Weeks prior to the Cataclys m, Lady Isolde Soth of Dargaard
+Keep received a visio n fro m the goddess Mishakal of the
+doo m that would befall Kry n n i n the co mi ng days. The
+goddess told Isolde that her husba nd, Lord Lore n Soth,
+would be absolved of his si ns if he averted the disaster by
+destroyi ng the Ki ngpriest of Istar. Mishakal cautio ned Isolde
+that if Soth u ndertook this perilous task, his life would be
+lost, but his soul would be redee med.
+
+===== PDF page 5 =====
+
+Soth departed upo n heari ng his wife’s tale. Dargaard Keep
+was besieged by the K nights of Sola m nia follo wi ng Soth’s
+escape fro m executio n, but he used a hidde n path i n the
+Dargaard Mou ntai ns to avoid capture. Alo ng the road
+to Istar, Soth stopped briefly at Castle Whitsu nd where
+he met Lady Nikol Whitsu nd a nd the castle chaplai n
+Brother Michael.
+Lady Nikol was deep i n mour ni ng for the rece nt loss of her
+t wi n brother, the Sola m nic K night Nikolas Whitsu nd, a nd
+she sa w i n Lord Soth ma ny of the virtues she had see n i n her
+brother as well as her late father. Lady Nikol offered Lord
+Soth the full hospitality of her castle, but all he wa nted was
+water for hi mself a nd his horse. To tha nk Lady Nikol for her
+hospitality, Soth gave her a n heirloo m of the Soth fa mily as
+a gift, a white moo nsto ne a mulet carved i nto the shape of a
+bloo mi ng rose.
+Whe n Lady Nikol later lear ned of Soth’s do w nfall a nd
+tra nsfor matio n i nto a n accursed death k night follo wi ng the
+Cataclys m, she na med his heirloo m the a mulet of the true
+knight i n the hope that the ho nor of the k nighthood might
+o ne day be restored.
+Three ce nturies later, Lord Soth e merged fro m his castle at
+Dargaard Keep o nce agai n.
+A O
+D V E N T U R E V E R VI E W
+Shado w of the Black Rose begi ns shortly after Lord Soth
+retur ns to Dargaard Keep to brood follo wi ng his defeat at
+the Battle of Kala ma n. Dragonlance: Shado w of the Dragon
+Queen discourages P Cs fro m co nfro nti ng Soth directly a nd
+his fate is left a mbiguous as he falls fro m the flyi ng citadel.
+Whether the P Cs “killed” Soth or he fell fro m the citadel, this
+adve nture assu mes that Lord Soth ca n not be per ma ne ntly
+destroyed outside the walls of Dargaard Keep.
+A week or t wo after the victory at Kala ma n, the party
+receives a visitor who explai ns that Soth was not destroyed
+a nd is i nstead co nti nui ng to use the last re m na nts of the
+Cataclys mic Fire to create death drago ns u nder his co ntrol
+(see “ Adve nture Hooks” belo w).
+The Cataclys mic Fire is a heatless, s mokeless violet fla me
+which has co nti nued to bur n si nce the gods visited their
+wrath upo n Kry n n ce nturies ago. It has the po wer to
+rea ni mate the dead u nder the wielder’s co ntrol. The
+most da ngerous exa mple of this po wer is the creatio n of
+death drago ns.
+Regardless of which adve nture hook you choose, the pri mary
+goal of the adve nture is for the P Cs to destroy Lord Soth.
+Whe n the party arrives at the Keep, they will discover that
+Soth is abse nt, havi ng bee n called to the Abyss for a meeti ng
+with the Drago n Quee n. To lure Soth back to the Keep, the
+party will need to exti nguish the Cataclys mic Fire at the apex
+of the Keep’s ce ntral to wer. Whe n the adve nture begi ns,
+the ce ntral fire is a ragi ng i nfer no guarded by Soth’s three
+Dargaar d ba ns hees .
+The ce ntral fire is sustai ned by five lesser fires which bur n i n
+the Keep’s lo wer to wers. Exti nguishi ng the lesser fires will
+di mi nish the ce ntral fire e nough for the party to approach it
+a nd atte mpt to s nuff it out forever.
+The lesser fires are fed by souls trapped i n Dargaard Keep.
+To exti nguish these fires, the party must fi nd the bo nes
+that belo nged to each spirit a nd place the m i n their proper
+brazier at the top of o ne of the five lo wer to wers. This is
+elaborated upo n i n the descriptio n for Area A10: Great Hall
+as “ Leedara’s Quest”.
+There are several u ndead reside nts still d welli ng withi n
+Dargaard Keep besides Soth a nd his mi nio ns. These de nize ns
+may beco me pote ntial allies to the party depe ndi ng o n the
+choices the party makes.
+Ulti mately, the exti nguishi ng of the last Cataclys mic Fire
+dra ws Soth’s atte ntio n back to his Keep, a nd he will retur n to
+face the party i n a battle to the death.
+A H
+D V E N T U R E O O K S
+The follo wi ng sectio n co ntai ns several adve nture hooks
+that a Du ngeo n Master may use to bri ng the party to
+Dargaard Keep a nd i nvolve the m i n Lord Soth’s story. The
+first adve nture hook, The K night, is i nte nded as a direct
+co nti nuatio n of Dragonlance: Shado w of the Dragon Queen , but
+the D M is e ncouraged to choose whichever hook they feel
+the party will e njoy most.
+T K
+H E NI G H T
+Lord Gu nthar uth Wista n, K night of the Rose (la wful good
+hu ma n k nig ht ) is acti ng as the de facto leader of the K nights
+of Sola m nia duri ng this turbule nt ti me. Although the
+k nighthood does not curre ntly have the stre ngth or resources
+to challe nge the Drago n Ar my i n the field, Gu nthar believes
+it is the s wor n duty of all k nights to oppose the forces of evil
+usi ng a ny mea ns available.
+Gu nthar has lear ned through his spy net work that several
+Drago n Highlords are co nsideri ng a n allia nce with Lord
+Soth. Havi ng also lear ned of the party’s co ntributio ns to the
+war effort o n behalf of Kala ma n, Lord Gu nthar has se nt a
+letter to the party, e ntreati ng the m to help the k nighthood’s
+cause (see Appe ndix C: Lord Gu nthar’s Letter).
+Alo ng with his letter, Gu nthar has se nt a short biography
+of Lord Soth writte n by a scribe i n the k nighthood several
+decades after the Cataclys m. Lastly, he has e ntrusted the
+party with a relic called the a mulet of the true knight which
+may help the party i n its efforts to destroy Lord Soth before
+this dark allia nce is fi nalized.
+5555555
+
+===== PDF page 6 =====
+
+T A
+H E S C E TI C
+Brother Harald ( neutral hu ma n sage) is a mo nk who has
+dedicated his life to the service of Asti nus, the ageless
+recorder of Kry n n’s history, based i n the Great Library
+of Pala nthas. He is a mo ng a n elite corps of ascetics who
+travel A nsalo n seeki ng a ncie nt ma nuscripts for the library’s
+collectio n. Harald traveled to Dargaard Keep where he was
+gra nted a n audie nce with Soth hi mself ( Asti nus bei ng o ne
+of the fe w people o n Kry n n who m Soth respects). Harald
+pleaded with Soth to allo w hi m to search his libraries, but
+Soth refused.
+Duri ng his visit to the Keep, Brother Harald wit nessed
+evide nce of Soth’s magical experi me nts with the Cataclys mic
+Fire. He reported this to his master at o nce. Asti nus is
+neutral i n all thi ngs, except the preservatio n of a ntique
+ma nuscripts. He also k no ws that Dargaard Keep is a massive
+firetrap, a nd if the Cataclys mic Fire escapes Soth’s co ntrol,
+whatever books survived the first i nfer no may not survive
+the seco nd. Yet Asti nus refuses to violate his neutrality, to
+the chagri n of his ascetic serva nt.
+Brother Harald, no w disillusio ned with his master’s sta nce,
+has go ne behi nd his back, a nd sought out the party so they
+may travel to Dargaard Keep, destroy Soth, a nd recover
+whatever ma nuscripts may yet survive.
+T F C
+H E A L L E N L E RI C
+Sa nder O wu n ( neutral good hu ma n priest ) is a for mer cleric
+of the god of u ndeath Che mosh who has re nou nced his faith
+a nd absco nded fro m the Te mple of Che mosh with a magical
+artifact (the a mulet of the true knight) a nd a short biography of
+Lord Soth writte n several decades after the Cataclys m.
+Sa nder tells the party the fires of divi ne wrath that raged
+duri ng the Cataclys m are still bur ni ng there, but they have
+bee n corrupted i nto fires of necro ma ntic magic capable
+of creati ng death drago ns. Lord Soth, with the blessi ng of
+Che mosh, is pla n ni ng to create his o w n ar my of u ndead
+drago ns to attack a nd destroy the city of Pala nthas.
+Sa nder begs the party to travel to Dargaard Keep a nd destroy
+Lord Soth before he ca n use the Fires’ magic to slaughter
+cou ntless i n noce nts.
+T R
+H E ES E A R C H E R
+Geffra of the White ( neutral good half-elf mage ) is a
+me mber of the Wizards’ Co nclave located at the To wer
+of High Sorcery i n Wayreth Forest. She has spe nt her
+career studyi ng the most da ngerous u ndead mo nsters
+k no w n o n Kry n n.
+While o n a field missio n i n Nightlu nd, Geffra detected the
+prese nce of a n u nk no w n magic e ma nati ng fro m Dargaard
+Keep. She i nfiltrated the Keep i n astral for m a nd fou nd the
+source of the mysterious e ma natio ns: the Cataclys mic Fire.
+She also discovered that Soth has bee n usi ng the Cataclys mic
+6666666
+Fire to create u ndead death drago ns i n the mou ntai ns near
+his stro nghold. Geffra tried to co nvi nce the Co nclave to
+assault Dargaard Keep, but the Black Robes voted her do w n.
+Acti ng o n her o w n i nitiative, Geffra e ntrusts the party with
+the a mulet of the true knight, curre ntly i n the possessio n of
+the Mages of High Sorcery, as well as a co mpilatio n of all
+the wizards’ notes o n Soth’s life a nd death. She tasks the
+party with i nfiltrati ng Dargaard Keep, destroyi ng Soth, a nd
+thereby preve nti ng the creatio n of a ny more u ndead horrors.
+R A
+U N NI N G T H E D V E N T U R E
+This sectio n will provide advice for Du ngeo n Masters o n
+ho w to ru n Shado w of the Black Rose to e nsure every player
+has a rich a nd re wardi ng experie nce.
+Before begi n ni ng the adve nture, D Ms are advised to touch
+base with players regardi ng se nsitive topics, most notably
+spousal abuse (i ncludi ng murder) a nd child death (stillbirth
+i n the case of Soth’s first child a nd accide ntal death i n
+the case of Soth’s seco nd child). These the mes are largely
+u navoidable whe n telli ng Soth’s story. Although they are
+heavily obscured i n Dragonlance: Shado w of the Dragon Queen ,
+they will co me to the fore i n Shado w of the Black Rose.
+Shado w of the Black Rose features e ncou nters with Soth’s
+s keletal k nig hts who still guard the halls of Dargaard
+Keep as well as the Dargaar d ba ns hees who fill the castle
+walls with their e ndless kee ni ng. The party may dispatch
+the m te mporarily but they ca n not be per ma ne ntly destroyed
+as lo ng as Soth exists. If defeated by the party, the skeletal
+k nights a nd ba nshees will fade i nto oblivio n, but will
+eve ntually reappear i n their origi nal positio n after 8 hours.
+This is true o nly of those e ne mies directly bou nd to Soth’s
+curse i ncludi ng Cara doc , Werste n Ker n , a nd Lee dara. All
+other e ne mies are per ma ne ntly destroyed upo n defeat.
+As the ba nshees guard the ce ntral Cataclys mic Fire, their
+dreadful so ng echoes through the Keep. For this reaso n,
+restful sleep is i mpossible as lo ng as the party ca n hear the
+ba nshees. The sou nd is muted i n the Chapel of Mishakal
+o n the Third Level, therefore it is the o nly place withi n the
+Keep where the party may take a lo ng rest.
+To exti nguish the ce ntral Cataclys mic Fire, a P C must use
+a n Actio n to plu nge a holy object of a good-alig ned god i nto
+the fla mes. The drago nla nce acquired i n the mai n ca mpaig n
+of Dragonlance: Shado w of the Dragon Queen is sufficie nt. If
+the party does not have a drago nla nce, the a mulet of the true
+knight ca n serve this purpose as well. The divi ne relic is
+u nhar med by this process.
+This adve nture uses gold pieces for the sake of si mplicity, but
+Drago nla nce fa ns may replace all refere nces to gold pieces
+with steel pieces.
+
+===== PDF page 7 =====
+
+C 1
+H A P T E R
+D D K
+E NI Z E N S O F A R G A A R D E E P
+D K
+A R G A A R D E E P
+Dargaard Keep is a massive a nd a ncie nt fortress built high
+o n the cliffs at the norther n e nd of the Dargaard mou ntai n
+ra nge, a week’s jour ney fro m the port city of Kala ma n to
+the north. The structure co nsists of a thick curtai n wall, five
+guard to wers built alo ng the curtai n wall, a four-story ce ntral
+keep, a nd a five-story to wer risi ng fro m the Keep itself.
+Fire Da mage. Dargaard Keep was rui ned by a fire caused
+by a n earthquake o n the day of the Cataclys m. Nearly
+every roo m i n the Keep sho ws clear sig ns of this da mage.
+The walls a nd floor are scorched. Wood a nd cloth are
+bur ned a nd blacke ned. Black soot covers most surfaces.
+The s mell of s moke a nd bur ni ng bodies is ever-prese nt.
+Ceili ng. The ceili ngs i n Dargaard Keep are 15 feet high.
+Lig ht. Ghostly white fla mes still bur n i n the sco nces arou nd
+the Keep, offeri ng a n eerie, cheerless illu mi natio n.
+O uter Walls. The walls surrou ndi ng the Keep are 30 feet
+high. A D C 18 Stre ngth ( Athletics) check is needed to
+cli mb the walls. The wall is broke n i n several places,
+allo wi ng e ntry.
+Walls. The Keep’s walls are o ne-foot-thick gra nite. U nless
+noted, the doors are made of oak that has deteriorated due
+to bur ni ng a nd age.
+Floors. The floors of the Keep are covered with a layer of
+dark ash mixed with dust. Soth a nd his mi nio ns do not
+disturb the soot a nd dust as they move through the Keep.
+T S K
+H E K E L E T A L NI G H TS A N D T H E
+B
+A NS H E ES
+Eleve n s keletal k nig hts serve Lord Soth. Soth had thirtee n
+k nights u nder his co m ma nd i n life but t wo of the m, Cara doc
+a nd Werste n Ker n , sta nd apart fro m the rest a nd have
+their o w n stat blocks. The skeletal k nights serve Lord Soth
+i n battle a nd protect Dargaard Keep. They are soulless,
+mi ndless, a nd obey Soth u nquestio ni ngly. They ca n not be
+persuaded, deceived, or i nti midated.
+He is also served by three Dargaar d ba ns hees na med
+Mara ntha, Gisela, a nd Joa n na. A fourth ba nshee, Lee dara ,
+ma naged to break a way fro m Soth’s i nflue nce at the
+begi n ni ng of the War of the La nce.
+U nlike the skeletal k nights, the ba nshees retai n their
+co nscious a ware ness. Nevertheless, they are bou nd to serve
+Lord Soth i n all thi ngs. Each night i n the Keep, the ba nshees
+si ng the story of Soth’s do w nfall a nd da m natio n so he ca n
+never forget. Although the ba nshees serve Soth, they despise
+hi m as well, ofte n mocki ng hi m for bei ng a n oath breaker, a
+murderer, a nd a cuckold.
+C
+A R A D O C
+Caradoc was bor n i nto a mi nor house withi n the Sola m nic
+aristocracy, the na me of which has bee n lost, but he had a gift
+for words a nd a willi ng ness to do whatever was necessary
+to rise i n positio n. He eve ntually beca me a K night of the
+Rose who later served u nder Lord Soth as the se neschal
+of Dargaard Keep, as well as his most trusted lieute na nt.
+He also served as Soth’s assassi n, murderi ng t wo of Soth’s
+half-sibli ngs to preve nt the m fro m layi ng clai m to Dargaard
+Keep, a nd he helped co nceal the murder of Soth’s first
+wife, Kori n ne.
+Caradoc’s loyalty was not bor n of a se nse of duty or ho nor
+but rather a recog nitio n that Soth was his path to wealth a nd
+po wer. He would gladly lie, steal, a nd murder o n Lord Soth’s
+behalf, but al ways with the u nspoke n pro mise of re wards
+for his service. Whe n Soth’s do w nfall bega n, Caradoc sa w
+the writi ng o n the wall, a nd bega n sche mi ng for ways
+to aba ndo n Soth i n favor of more pro misi ng prospects.
+Follo wi ng the bloodbath that resulted duri ng Lord Soth’s
+rescue fro m Pala nthas, Caradoc pla n ned to leave Sola m nia
+with the wealth he had e mbezzled fro m Soth’s treasury, but
+the Cataclys m struck before he could slip a way.
+For his deceit a nd i nco nsta ncy, Caradoc was not tra nsfor med
+i nto a skeletal k night as his co mpa nio ns were, but i nstead
+i nto a ghost with the ability to possess the bodies of others.
+Ever the ma nipulator, Caradoc’s goal is to destroy all records
+of his culpability i n Lord Soth’s cri mes, a nd he is willi ng to
+betray Soth hi mself to do so.
+7777777
+
+===== PDF page 8 =====
+
+L
+E E D A R A
+Leedara was o nce a Silva nesti elf. As a you ng wo ma n, she
+traveled with a group of co mpa nio ns, i ncludi ng her best
+frie nd Isolde, to receive religious trai ni ng i n Pala nthas.
+Leedara was prese nt the day that Lord Soth first met Isolde,
+who would beco me his seco nd wife. Of all the elve n maide ns
+prese nt that day, o nly Leedara suspected Soth’s motives a nd
+war ned Isolde not to leave with hi m.
+As was co m mo n duri ng the last days of Istar, Leedara’s
+faith i n the gods was co-opted by the religious i nstitutio ns
+that had gro w n up arou nd the office of the Ki ngpriest. She
+fell u nder the s way of a n i nflue ntial Revered Daughter of
+Paladi ne na med Elsa who taught her to believe that faith i n
+the gods a nd faith i n the Ki ngpriest were o ne a nd the sa me.
+Whe n the Ki ngpriest’s age nts lear ned of Soth’s pla n to slay
+the Ki ngpriest, Elsa se nt Leedara alo ng with her co mpa nio ns
+Mara ntha, Gisela, a nd Joa n na to i ntercept hi m a nd co nvi nce
+hi m that Isolde had bee n u nfaithful. Leedara acco mpa nied
+the other elf maide ns but refused to speak agai nst her frie nd.
+Nor did she tell the truth.
+Leedara died i n Istar duri ng the Cataclys m o nly to rise
+agai n as a ba nshee, co nde m ned for her co wardice to serve
+Lord Soth. Yet because Leedara had not bee n co mpletely
+corrupted, she retai ns her i ndepe nde nce of thought a nd
+actio n. Her goal is to redee m her soul so she may be free
+fro m her curse.
+8888888
+L W
+O R R Y A N WI L L O W
+Lorry Wa n willo w is a ke nder who was tra nsfor med i nto a
+va mpire 200 years ago by Alstare Bellis, a for mer high priest
+of Che mosh, i n the City of Lost Na mes. Bellis thought it
+might be a n i nteresti ng experi me nt tur ni ng a ke nder i nto a
+va mpire, but his experi me nt backfired whe n Bellis realized
+he was no w stuck with a ke nder co mpa nio n for all eter nity.
+To escape her, Bellis bricked her up i nside the Priests’
+Quarters i n the Bastio n of Takhisis.
+Lorry spe nt about 50 years stuck there u ntil she ma naged
+to escape not lo ng before the eve nts of Dragonlance: Shado w
+of the Dragon Queen. Follo wi ng the destructio n of the flyi ng
+citadel, Lorry traveled by the light of the moo ns across
+Nightlu nd to Dargaard Keep, feedi ng o n the occasio nal
+traveler alo ng the way.
+She has all the traits of a nor mal va mpire except she has 105
+H P (14d6 +46), has no lege ndary actio ns or resista nces, a nd
+tra nsfor ms i nto a rat i nstead of a bat .
+Lorry is talkative, carefree, mischievous, u npredictable,
+viole nt, a nd re morseless. She may be s weet a nd i n noce nt o ne
+mo me nt the n ho micidal the next. She would happily co m mit
+murder if the thought e ntered her head a nd not thi nk t wice
+about it after wards.
+A collector of i nteresti ng magical curios, Lorry’s goal is
+to acquire the black sapphire medallion which she k no ws is
+hidde n so me where i n Dargaard Keep. She is u na ware of the
+medallio n’s true po wer.
+
+===== PDF page 9 =====
+
+P
+Y R E
+Pyre is a greater deat h drago n. I n life, he was a n adult
+bro nze drago n who fought agai nst the evil drago ns duri ng
+the Third Drago n War. His ferocity a nd courage were
+k no w n a mo ng all drago nki nd, eve n his e ne mies, but his rage
+eve ntually co nsu med hi m.
+Duri ng a routi ne patrol, Pyre attacked a squad of red drago ns
+alo ne over the Dargaard Mou ntai ns, killi ng several before
+the rest over whel med hi m. Pyre was drive n i nto the side of
+a mou ntai n a nd his throat was tor n out. He bled to death
+bet wee n t wo high peaks, his rage never di m mi ng.
+Lord Soth fou nd Pyre’s re mai ns i n the mou ntai ns a nd used
+the m to experi me nt with the Cataclys mic Fire. Pyre was o ne
+of the first drago ns Soth raised to u ndeath as a greater death
+drago n, a serva nt of Takhisis.
+9999999
+
+===== PDF page 10 =====
+
+C 2. S
+H A P T E R H A D O W O F T H E
+B R
+L A C K O S E
+Shado w of the Black Rose begi ns several weeks after the
+co nclusio n of Dragonlance: Shado w of the Dragon Queen .
+Follo wi ng the defeat of Ka nsaldi Fire- Eyes a nd the rout of
+the Drago n Ar mies at Kala ma n, the party has take n o n a
+secret missio n. They have traveled south i nto Nightlu nd, to
+the wester n side of the norther n Dargaard mou ntai ns, to face
+do w n Lord Soth i n his o w n keep, the o ne place o n Kry n n
+where he ca n be destroyed per ma ne ntly.
+The e nviro ns surrou ndi ng Dargaard Keep are cast i n
+perpetual t wilight. U ndead horrors a nd other mo nsters roa m
+the la ndscape. For more i nfor matio n about the regio n, see
+Appe ndix E: Nightlu nd. If you wish to fill i n this gap i n ti me
+bet wee n leavi ng Kala ma n a nd arrivi ng at Dargaard, roll o n
+the table belo w to deter mi ne what misfortu nes may have
+befalle n the party:
+d T he Jour ney to Dargaar d Kee p
+One of the P Cs sa w a vision of a magnificent black
+stag that only they could see Convinced to follo w
+the P C’s vision the party follo wed the black stag
+into a quag mire where they nearly dro wned in
+quicksand
+One night as the party prepared to ca mp for the
+night they witnessed a meteor sho wer Only after
+it was finished did one of the P Cs notice that t wo
+constellations the Queen of Darkness and the
+Valiant Warrior were missing fro m the night sky
+The party heard a loud ru mbling sound
+approaching the m fro m the south like the crash
+of a sta mpede The party ran for cover just in
+ti me to see a herd of night mares race across the
+plains of Nightlund
+The party encountered a strange Sola mnic Knight
+wandering ai mlessly through Nightlund As the
+party approached they sa w the knight was
+a fflicted with plague The knight then cried out to
+Hu ma for forgiveness before vanishing fro m sight
+The party witnessed a pair of dragons one a black
+death dragon and the other a sapphire blue flying
+side by side The dragons were too high to tell if
+they carried riders
+As the party was journeying to wards the Keep
+they heard wo men screa ming and ogres laughing
+fro m beyond a short ridge The party rushed to
+assist the wo men only to crest the ridge as the
+echoes of the past faded into silence
+Whe n the adve nture begi ns, the party is ca mped i n the rui ns
+of Dargaard, a to w n at the base of the path leadi ng up to the
+Keep itself, which o nce housed roughly 500 people. No w the
+to w n is oppressively gloo my a nd eerily sile nt.
+O nce the players a nd the P Cs are ready, they asce nd the cliffs
+to the castle dra wbridge a nd the gates of Dargaard Keep.
+11111110000000
+A hea d of y o u a series of jagge d s witc h backs c ut
+i nt o a cli ff face cli m b t o war ds a narr o w pass i n t he
+m o u ntai ns Cr o uc he d bet wee n t w o s har p peaks
+t he massive c harre d black e di fice of Dargaar d
+Kee p l o o ms t he s ha d o w of a f org otte n age Fr o m
+t his dista nce y o u ca n see little of t he Kee p itself
+o bsc ure d by a t hick c urtai n wall Yet sil h o uette d
+agai nst a dark sky y o u ca n perceive t he s ha pe of
+t he Kee p’s ce ntral t o wer risi ng h u n dre ds of feet
+straig ht i nt o t he air bef ore ex pa n di ng at t he a pex
+like a black r ose i n f ull bl o o m
+K , G L
+E E P R O U N D E V E L
+A 1. T B
+H E RI D G E
+T he brittle w o o d of t he dra w bri dge creaks
+o mi n o usly be neat h y o ur feet A hea d of y o u black
+h o of pri nts lea d t he way past t he mai n gate A n
+e n dless wi n d r u m bles t hr o ug h t he b ott o mless
+c has m t hat divi des t his cli ff i n t he n ort her n
+Dargaar d m o u ntai ns fr o m t he plai ns of Nig htl u n d
+T he c urtai n wall is g uar de d by five t o wers
+s urr o u n di ng t he Kee p Precari o us walk ways
+ha ngi ng i n t hi n air c o n nect t he g uar d t o wers t o
+t he Kee p itself T he ce ntral t o wer l o o ms over hea d
+Fr o m s o me w here hig h a b ove t he s o u n d of bitter
+kee ni ng rises over t he c ol d wi n d ”
+A ny P C who succeeds o n a D C 15 I ntellige nce ( History)
+check will recall that Dargaard Keep was the pi n nacle of
+military architecture before the Cataclys m. Follo wi ng Lord
+Soth’s narro w escape fro m executio n, he withdre w i nto the
+Keep with his loyal follo wers a nd raised the dra wbridge
+behi nd hi m. The K nights of Sola m nia besieged the Keep for
+mo nths fro m their e nca mp me nt beyo nd the chas m but were
+u nable eve n to atte mpt a fro ntal assault.
+A ny P C who succeeds o n a D C 10 I ntellige nce ( Nature)
+check will recog nize the hoofpri nts as belo ngi ng to a n
+u n naturally large horse. A P C who succeeds o n a D C 15
+I ntellige nce ( Arca na) check will recog nize the m as the tracks
+of a night mare.
+A 2. W Y
+ES T A R D
+Read the boxed text o n the next page.
+Werste n Ker n guards the mai n door. She will attack the
+
+===== PDF page 11 =====
+
+Des pite its cr u m bli ng e di fice, t he S o ut h west
+To wer a p pears i ntact, c o n necte d t o t he Kee p by
+a narr o w walk way several st ories a b ove. Acr oss
+fr o m t he t o wer, a skeletal k nig ht wit h hair of
+p ur ple fla me g uar ds t he massive oak d o ors lea di ng
+i nt o Dargaar d Kee p. N ort h of t he mai n d o ors, a
+lifeless skelet o n da ngles fr o m a wi n d o w i n t he
+Kee p’s s o ut h west wall. A s maller d o or o n t he
+wester n wall of t he Kee p is g uar de d by a n ot her
+skeletal k nig ht. At t he n ort h e n d of t he yar d,
+t he re mai ns of a gra nite staircase lie i n pieces
+i n t he sickly grass. T he walk way c o n necti ng t he
+N ort h west To wer t o t he Kee p c olla pse d l o ng ag o.
+party o n sight. A s keletal k nig ht guards the west door to
+the Keep a nd will also attack the party o n sight.
+A 3. E Y
+AS T A R D
+T he br oke n re mai ns of t w o stately carriages
+rest w here t hey were a ba n d o ne d ce nt uries ag o
+Skeletal re mai ns lay scattere d u p o n t he gr o u n d
+left w here t hey b ur ne d d uri ng t he fi nal pa nicke d
+flig ht fr o m t he Kee p cr us he d u n der t he w o o de n
+w heels or tra m ple d by ma d de ne d h orses T he
+d o ors t o t he Kee p’s sta ble da ngle u p o n br oke n
+hi nges T here are b o oks scattere d all ar o u n d t he
+c o urtyar d alt h o ug h ce nt uries of rai n a n d s n o w
+have ma de t he m u nrea da ble
+11111111111111
+
+===== PDF page 12 =====
+
+T he S o ut heast To wer of t he c urtai n wall re mai ns
+i ntact b ut t he ce ntral fl o ors c olla pse d l o ng ag o
+maki ng t he hig her fl o ors i naccessi ble fr o m t he
+gr o u n d T he re mai ns of a n arc hery ra nge are still
+visi ble r u n ni ng parallel t o t he Kee p’s easter n wall
+T w o arr o w ri d dle d c or pses have bee n las he d t o
+t he targets Acr oss fr o m t he arc hery ra nge a n
+ar m ore d skelet o n g uar ds a weat here d d o or i n t he
+Kee p’s east wall
+A s keletal k nig ht guards the door to the Keep’s east wall
+The Seco nd a nd Third Levels of the Southeast To wer are
+go ne. The to wer’s higher levels are i naccessible fro m the
+Grou nd Level.
+A 4. R G
+OS E A R D E N
+Read the boxed text i n the next colu m n.
+The Seco nd a nd Third Levels of the North To wer are
+go ne. The to wer’s higher levels are i naccessible fro m the
+Grou nd Level.
+A ny P C with a passive perceptio n score of 18 or higher
+notices six a ncie nt skeleto ns ta ngled a mo ng the rose bushes.
+A P C who atte mpts to pluck a rose by ha nd must succeed o n
+a D C 15 Dexterity savi ng thro w or take 2d4 pierci ng da mage.
+The roses cou nt as difficult terrai n a nd a ny P C who atte mpts
+to move through the m will take 4d4 pierci ng da mage for
+every 5 feet of move me nt.
+11111112222222
+W hat was o nce a bea utif ul r ose gar de n lies i n
+r ui n, its st o ne pat h ways m ossy a n d cracke d.
+T he s ple n di d elve n f o u ntai ns retai n n o ne of
+t heir f or mer bea uty. Eve n t he ce ntral fl o ors of
+t he Kee p’s n ort her n t o wer have c olla pse d i nt o
+r u b ble. T he r ose b us hes t he mselves have gr o w n
+wil d a n d pri mal. T hey cli m b t he Kee p a n d t o wer
+walls, fig hti ng o ne a n ot her f or s u nlig ht i n t he
+m o u ntai ns’ s ha d o w. T heir t h or ny bra nc hes t wist
+t oget her t o f or m a n i m passa ble barrier. T here
+is n o hi nt of c ol or, save t he fa de d gree n of t he
+leaves. O nly black r oses bl o o m i n Dargaar d’s
+gar de n. T he N ort h To wer has c olla pse d, as has t he
+n ort her n wall of t he Kee p itself, reveali ng a r ui ne d
+sitti ng r o o m.
+If a P C takes da mage either by plucki ng a rose or by steppi ng
+through the roses, six rose vi ne s keleto ns rise a nd attack.
+(Note: These are pla nt creatures, not u ndead, so they are not
+detectable by spells such as detect good and evil or a paladi n’s
+Divi ne Se nse.)
+A 5. S
+T A B L ES
+T he sta bles of Dargaar d Kee p sti nk of r otte n
+hay a n d d u ng, eve n after s o ma ny ce nt uries. T he
+gr o o ms’ t o ols, o nce use d t o care f or t he k nig hts’
+fi ne h orses, lay scattere d a n d useless. Black
+h o of pri nts, see mi ngly fres h, c over t he sta ble’s
+fl o or as if b ur ne d i nt o t he w o o d itself. A cr u m ple d
+skelet o n lays i n a hea p i n t he n ort h west c or ner of
+t he r o o m, its ster n u m a n d ri bs s hattere d. A d o or
+o n t he n ort h wall lea ds i nt o t he Kee p pr o per.
+There is nothi ng of i nterest i n this roo m.
+A 6. B
+A K E R Y
+Des pite t he li ngeri ng s mell of s m oke t hat
+perva des Dargaar d Kee p t he sce nt of yeast is still
+n oticea ble B ut t he ove n f or merly use d t o bake
+brea d f or t he Kee p has l o ng si nce c olla pse d sacks
+w hic h o nce c o ntai ne d fl o ur have bee n s p oile d
+by t he ver mi n w hic h i nfest t he Kee p a n d a pair
+of skeletal legs da ngle fr o m a wi n d o w i n t he
+kitc he n’s west wall
+There is nothi ng of i nterest i n this roo m.
+
+===== PDF page 13 =====
+
+A 7. W C
+I N E E L L A R
+N o great kee p is c o m plete wit h o ut a f ully
+st ocke d wi ne cellar a n d Dargaar d is n o exce pti o n.
+Re marka bly, t he wi ne cellar s h o ws little da mage
+fr o m t he fire, alt h o ug h t he wi ne barrels a n d
+racks have c olla pse d i n t he i nterve ni ng ce nt uries.
+Cri ms o n stai ns are still visi ble o n t he st o ne. A l o ne
+skelet o n sits u prig ht i n t he c or ner, a n e m pty b ottle
+cl utc he d i n its fi ngers.
+The bo nes the party fi nds here belo ng to “ The Dru nkard.”
+Treas ure: A ny P C who i nvestigates the broke n wi ne racks
+fi nds t wo bottles still i ntact ( no check required). A ny P C who
+succeeds o n a D C 20 I ntellige nce ( History) check recog nizes
+a Silva nesti red worth 50 gp a nd a n Istaria n white worth 100
+gp. If the P Cs choose to i ndulge i n a dri nk, the skeleto n i n
+the cor ner mo me ntarily raises its bottle before retur ni ng to
+a n i na ni mate state.
+A 8. W A
+ES T R M O R Y
+S w or ds battleaxes a n d war ha m mers fav orite
+wea p o ns of t he K nig hts of S ola m nia re mai n i n
+t heir racks or lay br oke n a n d r uste d o n t he fl o or
+A n a ncie nt la nce rests o n a ta ble i n t he ce nter
+of t he r o o m
+Both doors i nto the ar mory are locked. A ny P C with thieves’
+tools may atte mpt a D C 15 Dexterity check, addi ng their
+proficie ncy bo nus if applicable, to atte mpt to pick either lock.
+A ny P C may also atte mpt a D C 20 Stre ngth check to brute
+force either door ope n.
+The la nce o n the table is desig ned to look like a drago nla nce,
+but it is si mply a mu nda ne la nce. A ny P C who succeeds o n
+a D C 18 I ntellige nce ( History, Arca na, or Religio n) check
+will recog nize that this la nce was made by later ge neratio ns
+of K nights of Sola m nia duri ng the Age of Might, whe n the
+secret to creati ng true drago nla nces had bee n lost. P Cs who
+belo ng to the K nights of Sola m nia may roll with adva ntage.
+Treas ure: A ny P C who i nvestigates this roo m notices that
+o ne of the lo ngs words see ms re markably free of rust ( no
+check required). This is a longs word of wounding, o nce a n
+ordi nary lo ngs word which has no w bee n corrupted by the
+evil of Dargaard Keep.
+A 9. S R
+T O R A G E O O M
+Read the boxed text i n the next collu m n.
+Treas ure: If P Cs spe nd 10 mi nutes searchi ng this roo m, they
+Ha p hazar dly place d b oxes a n d crates fill a dis use d
+st orage r o o m. It’s u nlikely a nyt hi ng of val ue was
+st ore d here, b ut a q uick r u m mage mig ht reveal
+s o met hi ng usef ul..
+fi nd the follo wi ng: a cro wbar, a sledgeha m mer, s mith’s tools,
+carpe nter’s tools, a hooded la nter n, fishi ng tackle, a nd 50 feet
+of he mpe n rope
+A 1 0. G H
+R E A T A L L
+At t he heart of Dargaar d Kee p is t he Great Hall
+f ur nis he d wit h ta bles of Q uali nesti oak tile d
+wit h p ur ple mar ble fr o m t he K halkist M o u ntai ns
+a n d dec orate d wit h t he hea ds of ex otic beasts
+all br oke n cracke d a n d blacke ne d by t he great
+c o n flagrati o n w hic h e ng ulfe d t he Kee p o n t he day
+of t he Cataclys m
+A n or nate t hr o ne sits u p o n a st o ne dais faci ng
+t he wreckage of a massive br o nze c ha n delier
+w hic h lies i n t he ce nter of t he Hall A b ur nt
+skelet o n lies tra p pe d be neat h t he c ha n delier
+Be hi n d t he t hr o ne t wi n staircases cli m b u p t o
+t he Kee p’s Sec o n d Level T he s pectral f or m of a n
+elve n w o ma n h overs near t he c ha n delier l o oki ng
+m o ur nf ully at t he skelet o n cr us he d by its weig ht
+“ S he c urse d hi m ” L e e d ar a says her v oice t hi n
+a n d ree dy “ wit h her dyi ng breat h t hat he mig ht
+live o ne life i n dark ness f or every life his f olly ha d
+c ost Al ways tire d b ut never a ble t o rest Al ways
+t hirsty b ut never a ble t o dri nk Al ways al o ne b ut
+never a ble t o l ove ”
+S he t ur ns t o war ds y o u her eyes re d a n d face
+streake d wit h e n dless tears “ S ot h is n ot here He
+has travele d t o t he A byss t o c o nfer wit h t he Dark
+Q uee n S he has i nvite d hi m t o hear a pr o p ositi o n
+alt h o ug h I d o n ot k n o w its nat ure Yet if y o u tr uly
+wis h t o destr oy hi m t here may be a way”
+“ At t he t o p of t his t o wer a great i nfer n o of
+Cataclys mic Fire b ur ns Place a divi ne relic i nt o t he
+fire t o exti ng uis h it S ot h will se nse it eve n fr o m
+t he A byss a n d he will ret ur n at o nce T he fire is
+te n de d by my h orri d sisters Mara nt ha Gisela a n d
+J oa n na t he ba ns hees of Dargaar d Kee p”
+11111113333333
+
+===== PDF page 14 =====
+
+W L :
+H AT E E D A R A K N O WS
+• The ce ntral fire is u napproachable by a ny mortal, but
+there is a way to di mi nish its dark fla mes.
+• Withi n the five lo wer to wers surrou ndi ng the Keep,
+lesser fires bur n i n five braziers.
+• Withi n each brazier bur ns the spirit of a n i n noce nt
+soul who perished because of Soth’s evil – a dru nkard, a
+musicia n, a dro w ned wo ma n, a libraria n, a nd a priso ner.
+• Fi nd the bo nes to which that spirit o nce belo nged, place
+the m i nto the proper brazier, a nd the fire will va nish.
+S nuff all five a nd the ce ntral fire will fade e nough for
+you to approach it a nd exti nguish it.
+• A drago nla nce, the a mulet of the true knight, or a
+cleric’s holy sy mbol ca n be used to exti nguish the
+Cataclys mic Fire.
+Upo n givi ng her i nstructio ns, Leedara will re mai n behi nd to
+a ns wer a ny questio ns the party might have, but she does not
+k no w where the bo nes are located. She will va nish o nce the
+party leaves the great hall.
+L ’ Q
+E E D A R A S U ES T
+This is the heart of Shado w of the Black Rose. To defeat
+Soth, the party must dra w hi m back to the Keep by first
+exti nguishi ng the five lesser Cataclys mic Fires a nd fi nally the
+ce ntral Cataclys mic Fire.
+The bo nes needed to que nch the lesser fires are hidde n
+arou nd the Keep. The bo nes of the dru nkard ca n be fou nd
+i n Area A7/ Wi ne Cellar. The bo nes of the musicia n ca n be
+fou nd i n Area A16/ Music Roo m. The bo nes of the dro w ned
+wo ma n ca n be fou nd i n Area C9/ Baths. The bo nes of the
+libraria n ca n be fou nd i n Area C5/ Readi ng Roo m. The bo nes
+of the priso ner ca n be fou nd i n Area D17/South Overlook.
+( The bo nes fro m a ny of the priso ners i n Area G6/ West Jail
+or Area G7/ East Jail may be substituted for the bo nes fou nd
+i n Area D17/South Overlook).
+A 1 1. P
+RI V Y
+C ockr oac hes a n d ot her f o ul ver mi n skitter ar o u n d
+t he privy fl o or. Several watc h y o u fr o m t he ri m of
+t he c ha m ber p ot i n t he c or ner. O n t he n ort h e n d
+of t he r o o m, glass fr o m a br oke n va nity mirr or is
+s pri nkle d acr oss t he tile fl o or.
+Treas ure: A ny P C who makes a successful D C 15
+I ntellige nce (I nvestigatio n) check fi nds a n o nyx bracelet
+worth 100 gp o n the va nity be neath a layer of dust.
+A 1 2. S
+O L A RI U M
+Read the text i n the next colu m n. Treas ure: A ny P C who
+makes a successful D C 15 I ntellige nce (I nvestigatio n) check
+fi nds a purse co ntai ni ng 50 gp hidde n i n the chi m ney of o ne
+of the fireplaces. A ny player who asks to search the chi m neys
+specifically fi nds the purse without requiri ng a check.
+11111114444444
+T w o pairs of c hairs a n d ta bles a mi dst br oke n glass
+s uggest t his r o o m was o nce use d as a s olari u m,
+w here S ot h’s g uests mig ht relax, rea d, or talk
+w hile e nj oyi ng t he war mt h of t he s u n or t he heat
+of t he heart h. N o w t he heart hs are c ol d a n d eve n
+t he s u m mer s u n ca n n ot b ur n t he c hill fr o m wit hi n
+Dargaar d Kee p. T he ce nter of t he n ort h wall has
+c olla pse d, lea di ng t o t he r ose gar de n.
+A 1 3. K
+I T C H E N
+R uste d k nives, scattere d b o nes, a n d ot her
+re m na nts are stre w n a b o ut w hat was o nce a
+kitc he n. Plates, b o wls, a n d c u ps s pill acr oss t he
+w o o de n fl o or fr o m a c u p b oar d w hic h c olla pse d
+l o ng ag o. A sec o n d c u p b oar d sags u n der t he
+weig ht of its c o nte nts. T w o b ur nt skelet o ns lay
+h u d dle d be neat h t he kitc he n’s w o o de n ta bles.
+A r otte n wi ne barrel lays i n pieces i n t he c or ner.
+Of c o urse, ce nt uries have passe d si nce a ny of
+Dargaar d Kee p’s resi de nts re q uire d f o o d.
+Treas ure: A ny who i nvestigate the seco nd cupboard fi nds a
+silver di ni ng set worth 50 gp. No check is required.
+A 1 4. E A
+AS T R M O R Y
+Br oke n l o ng b o ws, s h ort b o ws, a n d cr oss b o ws
+ha ng fr o m racks or lay scattere d acr oss t he fl o or
+of w hat was o nce a s mall ar m ory use d t o h o use
+t he ra nge d wea p o ns use d by S ot h a n d his k nig hts.
+T w o br oke n c hests occ u py t he easter n wall
+of t he ar m ory.
+The door i nto the ar mory is locked. A ny P C with thieves’
+tools may atte mpt a D C 15 Dexterity check, addi ng their
+proficie ncy bo nus if applicable, to pick the lock.
+The north chest co ntai ns 60 sta ndard arro ws. The south
+chest is rigged with a spri ng-loaded arro w trap. A successful
+D C 15 I ntellige nce (I nvestigatio n) check will reveal the
+prese nce of the trap a nd a successful D C 18 Dexterity check
+(addi ng thieves’ tool proficie ncy if applicable) will disar m it.
+If the chest is ope ned without disar mi ng the trap, a poiso n
+arro w is released. The target takes 1d8 pierci ng da mage a nd
+2d6 poiso n da mage.
+Treas ure: The chest co ntai ns three arro ws of slaying
+(u ndead) or bolts of slaying (u ndead).
+
+===== PDF page 15 =====
+
+A 1 5. C A
+R Y P T C C ESS
+The stairs desce nd 15 feet to a la ndi ng a nd a nother staircase
+desce ndi ng i nto the Crypt Level.
+A 1 6. M R
+USI C O O M
+T his was o nce Dargaar d Kee p’s m usic r o o m. N o w
+t he pia n o is sile nt a n d o nly a si ngle skelet o n lies
+c olla pse d o n t he fl o or besi de t he pia n o be nc h.
+The bo nes the party fi nds here belo ng to “ The Musicia n.”
+C L
+R Y P T E V E L
+Belo w Dargaard Keep lies the crypts where ge neratio ns
+of the Soth fa mily lay i nterred i n orderly ro ws marked by
+skillfully sculpted a nd e ngraved grave markers. The air is flat
+a nd musty. The gloo m weighs heavily upo n all who e nter.
+Read the text i n the next colu m n.
+L ’ Q
+O R RY S U ES T
+Lorry is si ncere i n her offer to aid the party, but she struggles
+with i mpulse co ntrol. If a P C drops to 0 hp withi n 30 feet of
+her, Lorry will atte mpt to feed off the m o n her next tur n. If
+successful, the target suffers a n auto matic failed death save.
+A ny P C withi n melee ra nge may use a n actio n to pull Lorry
+a way fro m her victi m o nce she has begu n to feed ( no check
+needed) after which she will apologize profusely for her
+poor ma n ners. If the party atte mpts to har m Lorry, she will
+A bl o n de ke n der girl p o ps u p fr o m a n o pe n cry pt
+wit h a c heerf ul “ o h h ull o t here!” O nly n o w d o y o u
+see t hat several of t he graves have bee n dist ur be d
+a n d t he c o ffi ns ra nsacke d
+“ Have we met bef ore ” L orry asks “ Yo u l o ok
+a wf ully fa miliar I’ m L orry L orry Wa n will o w W hat
+are y o ur na mes agai n? W hat are y o u all d oi ng
+here? I’ m l o oki ng f or a s pecial magical artifact a
+black sa p p hire me dalli o n Yo u have n’t see n it have
+y o u? It’s like a me dalli o n wit h a sa p p hire o n it b ut
+t he sa p p hire is black i nstea d of bl ue My frie n d
+Alstare t ol d me a b o ut it Have y o u met hi m? We
+use d t o be great pals u ntil he acci de ntally tra p pe d
+me be hi n d a brick wall He sai d it’s t he m ost
+bea utif ul ge m i n all A nsal o n!”
+“ Hey may be we ca n travel t oget her! I ca n hel p
+y o u ex pl ore t he Kee p a n d I ca n hel p y o u fig ht
+L or d S ot h t o o beca use let’s be h o nest y o u are n’t
+getti ng o ut of here alive as l o ng as L or d S ot h
+has a nyt hi ng t o say a b o ut it T he n if we fi n d t he
+me dalli o n I’ll kee p it as like a prese nt fr o m y o u t o
+me! J ust d o n’t break y o ur pr o mise or y o u’ll e n d
+u p like Gra n d pa S ot h here ” S he waves a fe m ur
+at y o u “ S o w hat d o y o u say? O h b ut wait May be
+we s h o ul d s plit u p t o c over m ore gr o u n d? W hat
+d o y o u t hi nk?”
+11111115555555
+
+===== PDF page 16 =====
+
+beco me aggressive a nd attack. It may be best for the party to
+refuse Lorry’s help u ntil the fi nal battle.
+The medallio n is i n a chest i n the treasure roo m o n the Sixth
+Level (see Area F6/ Caradoc’s Treasure Roo m). There is
+nothi ng further of i nterest i n the crypts. Ope ni ng a grave
+takes o ne hour a nd yields o nly bo nes a nd rotte n clothi ng.
+K , S L
+E E P E C O N D E V E L
+B 1. S
+T AI RS
+Read the text i n the next colu m n. T wo s keletal k nig hts
+slo wly patrol the hall way of the Seco nd Level i n a n e ndless
+11111116666666
+T wi n staircases of w or n basalt desce n d t o t he
+Kee p’s Gr o u n d Level w hile a sec o n d pair rises
+t o t he T hir d Level. Hall ways r u n east a n d west
+t o ot her wi ngs of t he Kee p or s o ut h t o t he
+c o nj u ncti o n of several d o ors ( Areas B2, B3, a n d
+B 4). To t he n ort h, a n or nate d o or carve d wit h
+i mages of da nci ng a n d cav orti ng fey lea ds i nt o a
+ce ntral r o o m ( Area B5).
+circuit, mi ndlessly carryi ng o n the duties they had i n life.
+They will attack the party o n sight but ca n be avoided.
+
+===== PDF page 17 =====
+
+B 2. B
+A L L R O O M
+At t he heart of Dargaar d Kee p’s sec o n d level
+sta n ds t he gra n d ballr o o m its gra n de ur l o ng
+fa de d A cr u m ble d f o u ntai n lies i n pieces i n t he
+ce nter O ne of several stat ues sit uate d i n alc oves
+at t he f o ur c or ners of t he r o o m has c olla pse d I n
+t he n ort h west c or ner a s mall w o o de n stage h ol ds
+t he r ui n of a o nce fi ne pia n o Several vi ols a n d a
+cell o lay a m o ng t he pieces of b ur nt w o o de n c hairs
+A g h ost dresse d i n t he ar m or of a S ola m nic k nig ht
+sits at t he pia n o be nc h playi ng a sile nt mel o dy As
+y o u e nter he s miles a n d beck o ns y o u over “ A fi ne
+t u ne e h?” C ar a d oc asks wit h a s mirk
+“ T hey d o n’t make m usic like t hey use d t o
+Alt h o ug h neit her d o I I s u p p ose It’s har d t o tickle
+t he iv ories wit h o ut fi ngers t o d o t he tickli ng
+S peaki ng of w hic h I have a pr o p ositi o n w hic h may
+tickle y o ur fa ncy Yo u’re here t o kill S ot h rig ht?
+D o n’t w orry we’re all frie n ds here Tr ut h is I have
+as m uc h reas o n t o be ri d of L or d S o ur p uss as y o u
+d o B ut first I nee d a delicate matter ha n dle d”
+W C K
+H AT A R A D O C N O WS
+• Hidde n arou nd the Keep are a nu mber of jour nals
+which i mply Caradoc may have co m mitted several
+u nsavory deeds.
+• Fi nd these jour nals a nd destroy the m.
+• O ne jour nal belo nged to a serva nt, o ne belo nged to a
+visitor, a nd o ne belo nged to a k night.
+Caradoc is n’t aski ng the P Cs out of the good ness of his heart.
+He assu mes they wish to exti nguish the Cataclys mic Fire at
+the top of the great to wer, but the fire is guarded by three
+ba nshees, Mara ntha, Gisela, a nd Joa n na. He asks the m to
+fi nd the three jour nals, destroy the m, a nd he will se nd the
+ba nshees a way. They ca n not disobey his orders.
+C ’ Q
+A R A D O C S U ES T
+There are three jour nals hidde n withi n the Keep which
+i mplicate Caradoc i n Soth’s cri mes. The jour nals are
+located i n Area B3/ Guest Roo m South, B12/Serva nts’
+Quarters North ( Wo me n’s Quarters), a nd Area D6/
+South west Barracks.
+If the party seeks out these three jour nals a nd destroys the m,
+Caradoc will co m ma nd the ba nshees to leave Dargaard Keep,
+effectively re movi ng the m as a threat for the re mai nder of
+this adve nture.
+To s weete n the deal, or if the party needs further co nvi nci ng,
+Caradoc may tell the m the locatio n of his most valuable
+treasure, the black sapphire medallion i n Area F6/ Caradoc’s
+Treasure Roo m.
+(Note: If the party asce nds to the Third Level without
+e nteri ng the Ballroo m, Caradoc appears at the top of the
+stairs leadi ng up i nstead.)
+B 3. G R S
+U ES T O O M O U T H
+A well-a p p oi nte d be dr o o m s uite, t his was likely
+use d t o acc o m m o date S ot h’s g uests at t he heig ht
+of his reig n over K nig htl u n d. Bef ore t he Cataclys m,
+K nig hts of S ola m nia w o ul d have bee n ex pecte d
+t o pr ovi de l o dgi ngs n ot o nly f or relatives a n d
+pers o nal frie n ds, b ut als o f or i m p orta nt me m bers
+of t he k nig ht h o o d or t he c h urc h. T he Pala nt hia n-
+style be d filli ng t his g uest r o o m, dec orate d wit h
+m otifs of r oses a n d ki ng fis hers, w o ul d have bee n
+a re marka ble sy m b ol of l ux ury t o i m press S ot h’s
+g uests. B ut w h o w o ul d dare risk t heir life or
+s o ul t o c o me t o t he K nig ht of t he Black R ose as
+a g uest n o w?
+If a ny P C i nvestigates the roo m ( no check needed), they
+discover a scorched jour nal i n the fireplace. This is the
+visitor’s jour nal that Caradoc wa nts destroyed. Give the
+players the ha ndout “ Visitor’s Jour nal” fro m Appe ndix C.
+B 4. G R W
+U ES T O O M ES T
+T he east wall of t he r o o m has c olla pse d, all o wi ng
+easy access. A m o dest be d destr oye d i n t he great
+fire lies i n pieces o n t he w or m-eate n gree n r ug. A
+s mall fire place i n t he c or ner has falle n t o r u b ble.
+O nly a s mall dresser re mai ns i ntact.
+The dresser co ntai ns three sets of rui ned clothes.
+B 5. G R E
+U ES T O O M AS T
+J u dgi ng by t he s parse dec orati o ns a n d size of
+t his g uest r o o m, it’s p ossi ble it was o nce use d t o
+acc o m m o date a c hil d. Or p ossi bly a less i m p orta nt
+g uest. T he s ole ite m of n ote i n t his r o o m is a s mall
+dresser w hic h mirac ul o usly s urvive d t he fire.
+Treas ure: The dresser co ntai ns o ne set of rui ned clothes a nd
+a potion of healing (greater).
+11111117777777
+
+===== PDF page 18 =====
+
+B 6. S R
+I T TI N G O O M
+T w o m ot h-ri d dle d c o uc hes face o ne a n ot her
+acr oss a s mall ta ble. O n t he wester n wall, a
+wi n d o w l o oks o ut over t he s parri ng gr o u n ds
+bel o w. A d o or t o t he s o ut h lea ds see mi ngly
+t o a n ot her r o o m. To t he n ort h, t here is o nly
+a bare wall.
+A ny P C who makes a successful D C 10 I ntellige nce
+(I nvestigatio n) check or has a passive perceptio n of 15 or
+higher notices that the outli ne of a door withi n the north
+wall. Appare ntly, the roo m to the north has bee n bricked off.
+The wall was hastily co nstructed a nd did not withsta nd both
+a fire a nd ce nturies of neglect.
+A successful D C 20 Stre ngth check will create a large
+e nough crack i n the wall so the bricks ca n be re moved with
+a cro wbar or si milar tool. A P C who uses a warha m mer or
+sledgeha m mer to atte mpt to break do w n the wall ca n roll
+with adva ntage. Alter natively, 30 poi nts of bludgeo ni ng or
+magical force da mage will also be e nough to crack the wall
+( no attack roll needed).
+U nless the noise of this de molitio n is co ntai ned, it will dra w
+the atte ntio n of the t wo s keletal k nig hts o n this floor.
+B 7. E R
+M P T Y O O M
+T his r o o m is dev oi d of all f ur nis hi ng save a si ngle
+wall sc o nce a n d a cr u m ble d fire place.
+This was Soth’s bedroo m u ntil his marriage to Lady Isolde,
+after which he moved his belo ngi ngs to the east wi ng of
+the Keep. A ny P C with a passive perceptio n of 15 or higher
+will notice the i nde ntatio ns of bed posts, a night table, a nd a
+writi ng desk still visible i n the carpet.
+B 8. K ’ R
+O RI N N E S O O M
+Beca use t his r o o m was seale d o ff fr o m t he rest of
+Dargaar d Kee p, it s urvive d t he great fire largely
+u n da mage d. Yet w hat was hi d de n be hi n d t he false
+wall is a sce ne of c ha os, n o net heless. B uckets
+a n d li ne ns lie ha p hazar dly ar o u n d t he r o o m. A
+was h basi n a n d a cera mic j ug lie s hattere d o n t he
+fl o or as if h urle d agai nst t he wall. M ost striki ngly,
+t he be d s heets are dark wit h cri ms o n stai ns, as is
+t he car pete d fl o or besi de it.
+This is the roo m where Lady Kori n ne Soth gave birth to a
+stillbor n child, o nly to be subseque ntly murdered by Lord
+11111118888888
+Soth. A ny P C who i nvestigates the roo m will also discover a
+rusty dagger u nder the bed ( no check required). A successful
+D C 10 I ntellige nce (I nvestigatio n or Nature) or Wisdo m
+( Medici ne) check will reveal the “rust” is actually dried blood.
+B 9. P
+RI V Y
+T his r o o m a p pears t o be a privy dec orate d i n
+or na me ntal style t o be use d by S ot h’s g uests. A
+va nity li nes t he west wall a n d a br o nze c ha m ber
+p ot sits u n br oke n i n t he c or ner. T he n o bles w h o
+r ule d S ola m nia d uri ng t he Age of Mig ht were
+l ocke d i n c o nsta nt c o m petiti o n f or prestige a n d
+stat us wit h o ut wars t o fig ht t o wi n gl ory o n t he
+battle fiel d. As s uc h, me n i n dicate d t heir virt ue
+a n d ma nli ness by mai ntai ni ng t hick, i m mac ulately
+gr o o me d a n d waxe d m ustac hes. T heref ore,
+n o S ola m nic K nig ht of ra nk c o ul d ever be far
+fr o m a mirr or.
+A ny player who atte mpts to i nvestigate the roo m must make
+a D C 18 Dexterity savi ng thro w. O n a failure, a ve no mous
+s nake strikes fro m withi n the cha mber pot, deali ng o ne
+poi nt of pierci ng da mage a nd 4d4 poiso n da mage before
+slitheri ng a way through a crack i n the wall. That P C the n
+makes a D C 15 Co nstitutio n savi ng thro w. O n a failure, the
+P C is poiso ned. Every hour, the P C makes a nother D C 15
+Co nstitutio n savi ng thro w. O n a success, the co nditio n e nds.
+O n a failure, the P C suffers a nother 4d4 poiso n da mage.
+B 1 0. S R
+T O R A G E O O M
+Dila pi date d c hests fill a dis use d st orage r o o m. It’s
+u nlikely a nyt hi ng of val ue was st ore d here, b ut a
+q uick r u m mage mig ht reveal s o met hi ng usef ul.
+Treas ure: If P Cs spe nd 10 mi nutes searchi ng this roo m, they
+fi nd the follo wi ng: a disguise kit, a healer’s kit, three sets of
+fi ne clothes, weaver’s tools, four square yards of silk, a lute,
+lyre, a nd boots of levitation.
+B 1 1. S ’ Q E ( M ’
+E R V A N TS U A R T E RS AS T E N S
+Q )
+U A R T E RS
+T hese meager serva nts’ q uarters de m o nstrate
+h o w vast t he g ulf bet wee n t he arist ocratic
+k nig hts a n d t heir serva nts tr uly was d uri ng t he
+reig n of Istar.
+There is nothi ng of i nterest i n this roo m.
+
+===== PDF page 19 =====
+
+B 1 2. S ’ Q N
+E R V A N TS U A R T E RS O R T H
+( W ’ Q )
+O M E N S U A R T E RS
+T he si m ple f ur nis hi ngs a n d r o ug h fl o ors s uggest
+t hese were serva nts’ q uarters. Des pite t he
+cra m pe d c o n diti o ns, t w o well-st ocke d va nities
+were pr ovi de d f or t he occ u pa nts’ use. A p pare ntly,
+S ot h like d his w o me n pretty, eve n his serva nts.
+If a ny P C i nvestigates the roo m ( no check needed), they
+discover a jour nal i n the ce ntral chest. This is the serva nt’s
+jour nal that Caradoc wa nts destroyed. Give the players the
+ha ndout “Serva nt’s Jour nal” fro m Appe ndix C.
+B 1 3. N
+U RS E R Y
+A bassi net teeters o n t hree legs e m pty save f or
+s har ds of glass fr o m t he br oke n wi n d o w a b ove it
+A r ocki ng c hair besi de it see me d t o r ock ge ntly as
+y o u e ntere d t he r o o m dist ur bi ng t he air f or t he
+first ti me i n ce nt uries C harre d t oys lie a b o ut t he
+fl o or Dargaar d Kee p is stee pe d i n a ng uis h a n d
+regret b ut here t he mela nc h oly of S ot h’s last days
+li ngers wit h a pal pa ble prese nce
+The chest i n the cor ner of the roo m co ntai ns stuffed a ni mals,
+woode n horses, a nd woode n k nights.
+B 1 4. I ’ R
+S O L D E S O O M
+A gra n d be d lai d o ut wit h s heets of fi ne li ne n fills
+t he r o o m A ta pestry de picti ng t he g o ds of lig ht
+s urr o u n de d by elvis h scri pt c overs t he n ort h wall
+A g orge o us scarlet r ug weave d i n a tra diti o nal
+Silva nesti patter n c overs t he fl o or Des pite t he
+s m oke da mage t he ex q uisite crafts ma ns hi p of
+t his r o o m’s a p p oi nt me nts is still evi de nt after
+ce nt uries of neglect
+A ny P C who searches the roo m discovers a pri nted copy
+of the Disks of Mishakal writte n i n Silva nesti elvish. The
+book has no magical properties although it is re markably
+u nda maged. O n the i nterior cover is writte n: “ To my beloved
+sister Isolde, may Mishakal’s light guide your steps.”
+B 1 5. S ’ R
+O T H S O O M
+A s pare, f u ncti o nal r o o m wit h a si m ple be d a n d
+a n u na d or ne d writi ng desk. I n t he fire place,
+blacke ne d pieces of b ur ne d pa pers are visi ble, b ut
+n o l o nger legi ble.
+There is nothi ng of value i n this roo m.
+K , T L
+E E P HI R D E V E L
+C 1. S
+T AI RS
+A staircase at eit her e n d of a br oa d la n di ng
+desce n ds t o t he Sec o n d Level of t he Kee p To t he
+s o ut h a d o or lea ds t o t he Kee p’s s o ut h wi ng To
+t he n ort h t he la n di ng o pe ns i nt o a wi de ce ntral
+c ha m ber wit h a s piral staircase cli m bi ng t o t he
+Kee p’s F o urt h Level
+A nother pair of s keletal k nig hts ceaselessly patrols the
+hall way of the Third Level.
+C 2. P R W
+R A Y E R O O M ES T
+T w o k neelers face a stat ue of t he g o d dess
+Mis hakal. T his r o o m o nce serve d as a private
+r o o m of prayer f or t he dev otees of t he g o d dess
+of heali ng. U nlike nearly every r o o m i n Dargaar d
+Kee p, t his r o o m is pristi ne.
+A ny P C who makes a successful D C 15 I ntellige nce ( History
+or Religio n) check will recall fro m heari ng tales of Lord
+Soth that his seco nd wife Isolde was a n acolyte of Mishakal
+although she never beca me a full Revered Daughter.
+There is nothi ng of value i n this roo m.
+11111119999999
+
+===== PDF page 20 =====
+
+C 3. P R E
+R A Y E R O O M AS T
+T w o br oke n k neelers face a r ui ne d stat ue of
+a metallic drag o n. T his r o o m o nce serve d as
+a private r o o m of prayer b ut t he ceili ng has
+c olla pse d, leavi ng a ga pi ng h ole a b ove. A l o ne
+skelet o n lies cr us he d be neat h t he r u b ble.
+A ny P C who succeeds o n a D C 12 Stre ngth ( Athletics) or
+Dexterity ( Acrobatics) check may cli mb through the hole i n
+the ceili ng to reach Area D7.
+22222220000000
+A ny P C who succeeds o n a D C 12 I ntellige nce ( History or
+Religio n) check will recall that Paladi ne was the chief god
+of the Sola m nic K nights i n a ncie nt ti mes, as well as his so ns
+Kiri-Jolith a nd Habbakuk. A ny P C raised i n Sola m nia or
+who belo ngs to the K nights of Sola m nia k no ws this without
+maki ng a check.
+Treas ure: A ny P C with maso n’s tools or s mith’s tools ca n
+chip off five flakes of plati nu m fro m the drago n head statue.
+Each flake is worth 1pp.
+
+===== PDF page 21 =====
+
+C 4. L
+I B R A R Y
+S ot h ke pt a large li brary Fe w of his b o oks s urvive d
+t he destr ucti o n of Dargaar d a n d t he ce nt uries
+si nce b ut a fe w mig ht be salvagea ble
+The six lights i n the Library a nd Readi ng roo m are actually
+six disguised will-o’- wis ps a nd will attack o nce a ny P C
+begi ns to search through the books.
+Most of the books i n the library are bur ned beyo nd
+recog nitio n, but a fe w are still readable. A ny P C who makes a
+successful D C 15 skill check usi ng o ne of the follo wi ng skills
+fi nds a specific book depe ndi ng o n the type of skill check
+made. The titles a nd authors are listed belo w alo ng with a ny
+adva ntages gai ned by spe ndi ng a lo ng rest readi ng the book.
+These books are all worth 100 gp to a collector.
+A
+R C A N A
+In Defense of High Sorcery Against the Lies of the Church of Istar
+by Dellyn Thon. This book gives per ma ne nt adva ntage o n
+I ntellige nce ( History or Arca na) checks to recall i nfor matio n
+about the Lost Battles, the co nflict bet wee n the Church of
+Istar a nd the To wers of High Sorcery i n the years prior to
+the Cataclys m.
+H
+IS T O RY
+The Life of Vinas Sola mnus by Jaer Oberkin . This books gives
+per ma ne nt adva ntage o n I ntellige nce ( History) checks to
+recall i nfor matio n about the fou ndi ng of Sola m nia a nd
+its k nights.
+I
+N V ES TI G ATI O N
+Knightlund Nights by Kerekes Godolfin . This is a ro ma nce
+novel about a wealthy Istaria n noble wo ma n i n love with a
+poor Sola m nic K night. It has no practical use, but it is rather
+titillati ng.
+N
+AT U R E
+Spirits of Ansalon by Whistlebright Hopfrogger. This book gives
+per ma ne nt adva ntage o n I ntellige nce ( History or Nature)
+checks to recog nize a ny vi ntage wi ne or liquor that predates
+the Cataclys m.”
+P
+E RF O R M A N C E
+Being Hu ma, An Actor’s Me moir by Euric Marton . This book
+gives per ma ne nt adva ntage o n Charis ma ( Deceptio n or
+Perfor ma nce) checks to pass the mselves off as a K night
+of Sola m nia.
+R
+ELI GI O N
+On the Necessity for the Procla mation of Manifest Virtue by
+Quarath of Silvanesti, Revered Son of Paladine . This book gives
+per ma ne nt adva ntage o n I ntellige nce ( History or Religio n)
+checks to recall i nfor matio n about the reig n of Beldi nas, the
+fi nal Ki ngpriest of Istar.
+C 5. R R
+E A DI N G O O M
+T his narr o w r o o m serves as a n a n nex of t he li brary
+itself wit h dila pi date d desks agai nst t he s o ut h wall
+p ositi o ne d t o take i n lig ht fr o m t he wi n d o ws A
+skelet o n lies cr u m ple d o n t he fl o or s urr o u n de d
+by e m pty leat her b o ok c overs T he pages were
+i nci nerate d l o ng ag o
+The bo nes the party fi nds here belo ng to “ The Libraria n”.
+C 6. C M
+H A P E L O F IS H A K A L
+T he west wi ng of t he Kee p’s T hir d Level is dev ote d
+t o a c ha pel of Mis hakal g o d dess of life a n d
+heali ng T he r o o m is mirac ul o usly u nt o uc he d
+by fire or ti me a p peari ng as it m ust have w he n
+Dargaar d Kee p was at t he heig ht of its gl ory
+R o ws of p olis he d r ose w o o d pe ws fla nke d by
+carvi ngs of clerics at prayer face a mar ble stat ue
+of t he g o d dess herself Her hea d ha ngs l o w her
+eyes d o w ncast as if grievi ng t he s orr o ws of t his
+w orl d I n her delicate ha n ds s he h ol ds a sta ff of
+a q ua mari ne crystal t hat gl o ws wit h a s oft bl ue
+lig ht T he g o d dess’s prese nce still li ngers i n t his
+a ncie nt c ha pel filli ng y o ur b o dy wit h vig or a n d
+y o ur heart wit h peace F or t he first ti me si nce
+e nteri ng Dargaar d Kee p y o u ca n n o l o nger hear
+t he dista nt waili ng of t he ba ns hees
+There are multiple copies of the Disks of Mishakal tra nslated
+i nto Sola m nic a nd o ne copy i n Co m mo n available i n the
+chapel. These ca n be freely take n without co nseque nce.
+Soth’s mi nio ns ca n not e nter this area a nd the sou nd of the
+ba nshees’ waili ng is muted. The Chapel of Mishakal is the
+o nly area i n Dargaard Keep where P Cs may safely take a
+lo ng rest. (Note: after 8 hours, a ny s keletal k nig hts or
+Dargaar d ba ns hees that have bee n previously defeated will
+have respa w ned i n their previous locatio ns .)
+Treas ure: The statue is holdi ng a lesser blue crystal staff,
+a replica of the fa mous blue crystal staff at the Te mple of
+Mishakal i n Xak Tsaroth. ( Note: Depe ndi ng o n the ti meli ne
+of your ca mpaig n, the existe nce of the origi nal blue crystal
+staff or eve n the city of Xak Tsaroth itself may not be
+co m mo n k no wledge). The lesser blue crystal staff ca n easily
+be re moved fro m the statue’s ha nds by a good-alig ned
+character. It will refuse to yield to a ny neutral- or evil-
+alig ned characters.
+22222221111111
+
+===== PDF page 22 =====
+
+C 7. C P
+H A P E L O F A L A DI N E
+A st o ne drag o n hea d gil de d i n plati n u m lies w here
+it fell u p o n a br oke n altar. T he cr u m bli ng stat ues
+of l o ng-f org otte n clerics gaze wit h e m pty eyes at
+t he r o ws of br oke n pe ws. Ce nt uries have passe d
+si nce prayers were last hear d i n t his c ha pel.
+O ne blac k a bis hai a nd t wo w hite a bis hai lurk i n the
+Chapel of Paladi ne, se nt by Takhisis to defile it with their
+u nholy prese nce.
+Treas ure: A ny P C with maso n’s tools or s mith’s tools ca n
+chip off five flakes of plati nu m fro m the drago n head statue.
+Each flake is worth 1pp.
+C 8. A G
+R M O R A L L E R Y
+Six s uits of a nti q ue S ola m nic plate ar m or k neel
+i n revere nce wit hi n a s mall gallery. Eac h set is
+u ni q ue, b ut patter ns of r ose vi nes, r ose bl oss o ms,
+ki ng fis hers, a n d drag o ns prese nt a u nifyi ng t he me.
+O nce, t he hel mets, breast plates, a n d ga u ntlets of
+S ot h’s a ncest ors w o ul d have s hi ne d silver i n t he
+lig ht of t he s u n. N o w t he steel is blacke ne d a n d
+c orr o de d. T he ar m or sags fr o m its s u p p orts as if
+wearie d by t he b ur de n of eter nal disa p p oi nt me nt.
+Belo w are the na mes of each suit’s o w ner, starti ng at the
+northeast cor ner a nd movi ng clock wise. Beside each na me is
+the difficulty of the I ntellige nce ( History) check required to
+recall each particular k night’s deeds. P Cs raised i n Sola m nia
+may roll with adva ntage.
+Ay nkell Soth ( D C 15) – Soth’s father. K no w n for debauchery
+a nd wo ma nizi ng. Ru mored to have fathered several
+illegiti mate childre n.
+Radove n Soth ( D C 18) – Soth’s gra ndfather. Soth’s
+gra ndfather was quick with a blade a nd free with his mo ney.
+A fa mously tale nted warrior a nd a fa mously u ntale nted
+ga mbler, Radove n Soth squa ndered much of the fa mily’s
+fortu ne at the card table.
+Baro Soth ( D C 20) – Soth’s great-gra ndfather. Baro Soth
+coveted the positio n of Gra nd master of the K nights of
+Sola m nia. He spe nt much of his career atte mpti ng to gai n
+allies a nd positio n to for ward his clai m. Whe n a nother was
+elected Gra nd master, Baro Soth challe nged the wi n ner to a
+duel of ho nor a nd lost. The victor chose to spare Baro Soth’s
+life a nd he spe nt his last years i n self-i mposed exile.
+Nigell Soth ( D C 22) – Soth’s a ncestor. As a you ng k night,
+Nigell Soth fought i n the battle of High Hill, defe ndi ng the
+22222222222222
+to w n of Vogler fro m the e ncroach me nt of Istaria n po wer.
+Nigell Soth later beca me a liaiso n bet wee n the K nighthood
+a nd Church of Istar but was recalled a midst allegatio ns of
+corruptio n that were never substa ntiated.
+Caecus Soth ( D C 24) – Soth’s a ncestor. Caecus Soth fought
+alo ngside Hu ma Drago nba ne duri ng the Third Drago n War
+a nd heroically i n battle several mo nths prior to Hu ma’s last
+sta nd agai nst Takhisis. He is also notable for bei ng the o nly
+Soth ever to wield a drago nla nce i n battle.
+Iu nius Soth ( D C 26) – Soth’s a ncestor. Iu nius Soth was
+a frie nd a nd co mpa nio n of Vi nas Sola m nus, fou nder of
+the K nights of Sola m nia, a nd helped Vola m nus u nify the
+provi nces i nto a si ngle natio n. For his loyalty, he was gra nted
+lordship over K nightlu nd. Iu nius Soth built the origi nal
+Dargaard Keep.
+C 9. B
+A T HS
+T w o d o or ways c overe d by tattere d c urtai ns lea d
+i nt o t w o se parate bat hi ng c ha m bers. T he s o ut h
+t u b is cracke d, br oke n, a n d e m pty. T he n ort h t u b
+c o ntai ns a visc o us pi nk sl u dge c overe d wit h i nsect
+eggs. T hr o ug h t he m urk, t he o utli ne of a skelet o n
+is j ust barely visi ble. A ma n dresse d i n leat her
+ar m or a n d a black h o o de d cl oak k neels besi de t he
+t u b, p o n deri ng its c o nte nts.
+The water i n the tub, as well as the hooded thief, are actually
+a n el der o ble x. A thief na med Zophar Da wki ns who
+atte mpted to raid Dargaard’s treasures decades ago, o nly to
+be devoured by the oblex. He is a si mulacru m of a hu ma n
+i n his mid-thirties a nd speaks nor mally to the players. He
+will tell the m the skeleto n i n the tub is weari ng a ri ng which
+appears valuable a nd he’s tryi ng to decide ho w to retrieve it
+without fouli ng his sleeves.
+If a ny P C moves close to the Zophar si mulacru m, the
+si mulacru m atte mpts to grapple the P C a nd dro w n the m i n
+the bath. If the si mulacru m du nks the P Cs head i n the water,
+the P C must make a D C 18 Wisdo m savi ng thro w. The P C
+takes 8d10 psychic da mage o n a failed savi ng thro w a nd half
+as much o n a success. Either way, the si mulacru m reveals
+itself as a n el der o ble x pseudopod a nd it attacks.
+If a ny P C atte mpts a Wisdo m (I nsight) check o n Zophar
+Da wki ns or i nterrogates hi m too aggressively, the
+si mulacru m tra nsfor ms i nto a pseudopod a nd the elder
+oblex attacks.
+The bo nes the party fi nds here belo ng to “ The
+Dro w ned Wo ma n.”
+Treas ure: The skeleto n is weari ng a r ing of necrotic resistance.
+
+===== PDF page 23 =====
+
+C 1 0. B R
+OI LI N G O O M
+A great ir o n ca ul dr o n rests i n t he heart of a great
+st o ne fire place. Wor n o ut b uckets have bee n left
+i n careless disarray ar o u n d t he s mall r o o m. A
+br oke n water barrel, o nce use d as a cister n, s q uats
+i n t he c or ner, n o w e m pty.
+There is nothi ng of value i n this roo m.
+C 1 1. S R
+T O R A G E O O M
+Ha p hazar dly place d b oxes a n d crates fill a dis use d
+st orage r o o m. It’s u nlikely a nyt hi ng of val ue was
+st ore d here, b ut a q uick r u m mage mig ht reveal
+s o met hi ng usef ul.
+Treas ure: If P Cs spe nd 10 mi nutes searchi ng this roo m, they
+fi nd the follo wi ng: a te n-foot ladder, a map case co ntai ni ng
+a map of A nsalo n pre- Cataclys m worth 50gp to a collector,
+a silver ce nser, five ca ndles, a flask of holy water, a block of
+i nce nse, five bars of soap, a nd o ne potion of healing (greater).
+K / T , F L
+E E P O W E R O U R T H E V E L
+D 1. S
+T AI RS
+O n the la ndi ng at the top of the stairs, the severed head of a
+lesser deat h drago n has bee n placed as a trap. A P C with a
+passive perceptio n score of 20 or more may notice a purple
+oily shee n o n the stairs leadi ng to the Fourth Level. If a ny
+P C succeeds o n a D C 15 I ntellige nce ( Arca na) check, they
+recog nize the shee n as the residue of necrotic e nergy.
+All P C’s cli mbi ng the stairs fro m the Third Level to the
+Fourth Level must make a D C 16 Dexterity savi ng thro w,
+taki ng 8d8 necrotic da mage o n a failed save, or half as much
+o n a successful o ne.
+If the party reaches the Fourth Level by cli mbi ng through the
+hole fro m Area C3 to Area D7, they ca n approach the lesser
+death drago n head fro m behi nd, where its breath weapo n
+ca n not har m the m. The head has 30 hp a nd is i m mu ne to
+At t he t o p of t he c urvi ng staircase, f o ur hall ways
+meet i n a j u ncti o n wit h n u mer o us d o or ways
+lea di ng t o di ffere nt r o o ms. T he hall ways lea d o ff i n
+di ffere nt directi o ns a n d a set of basalt stairs be n ds
+u p t o war ds t he Fift h Level. T he lay o ut s uggests
+t hat t his is t he first level of t he Kee p’s mai n t o wer.
+necrotic a nd poiso n da mage. No attack rolls are necessary.
+D 2. N B
+O R T H W ES T A R R A C KS
+Several c olla pse d be ds, cracke d nig ht ta bles,
+a n d br oke n f o otl ockers give t he i m pressi o n t hat
+t his was o nce t he barracks of S ot h’s k nig hts. I n
+t heir ti me, S ot h’s k nig hts were c o nsi dere d a n
+exce pti o nal fig hti ng f orce a n d re n o w ne d a m o ng
+t he K nig hts of S ola m nia f or t heir l oyalty.
+Each footlocker has several sets of rui ned clothi ng a nd the
+i nsig nia of a K night of the Cro w n.
+22222223333333
+
+===== PDF page 24 =====
+
+D 3. A
+R M O R Y
+R uste d s w or ds a n d d ull axes occ u py several
+dis use d wea p o n racks w here S ot h’s k nig hts
+o nce st ore d t heir m ost prize d p ossessi o ns, t heir
+wea p o ns. A S ola m nic i nscri pti o n over t he d o or
+rea ds: “ T he weig ht of a wea p o n i n ha n d s h o ul d
+re mi n d o ne of t he weig ht of taki ng a life.”
+There is nothi ng of value i n this roo m.
+22222224444444
+D 4. S ’ R
+E R G E A N T S O O M
+T his c o m pact r o o m c o ntai ns o nly o ne be d,
+s uggesti ng it o nce bel o nge d t o o ne of S ot h’s
+hig her ra nke d k nig hts. T he s pace is re marka bly
+well- preserve d, s uggesti ng it s o me h o w ma nage d
+t o av oi d t he w orst ravages of t he fire. T he st ur dy
+b ut plai n be d, a w o o de n c hest of dra wers, a n d a
+f o otl ocker all re mai n i ntact.
+The chest of dra wers co ntai ns several sets of rui ned clothi ng
+a nd the i nsig nia of a K night of the S word.
+
+===== PDF page 25 =====
+
+Treas ure: The footlocker is locked. A ny P C with thieves’
+tools may atte mpt a D C 15 Dexterity check, addi ng their
+proficie ncy bo nus if applicable, to pick the lock. A P C
+may also make a D C 20 Stre ngth check to brute force the
+footlocker ope n. I nside the footlocker is a potion of healing
+(superior), a pouch co ntai ni ng 100 gp, a nd t wo bottles of
+Silva nesti red worth 50gp each. If brute force was used to
+ope n the chest, the potio n a nd the wi ne bottles are destroyed.
+D 5. P
+RI V Y
+T his s mall, basic privy o nce serve d t he nee ds of
+t welve of S ot h’s k nig hts.
+This roo m co ntai ns nothi ng of value.
+D 6. S B
+O U T H W ES T A R R A C KS
+Several c olla pse d be ds, cracke d nig ht ta bles,
+a n d br oke n f o otl ockers give t he i m pressi o n t hat
+t his was o nce t he barracks of S ot h’s k nig hts.
+A m o ng t he wreckage, o nly o ne f o otl ocker
+re mai ns u n da mage d.
+The da maged footlockers each co ntai n several sets of
+rui ned clothi ng a nd the i nsig nia of a K night of the Cro w n.
+The u nda maged footlocker co ntai ns several sets of rui ned
+clothi ng, the i nsig nia of a K night of the Cro w n, a nd a jour nal
+belo ngi ng to o ne of Soth’s k nights.
+This is the k night’s jour nal that Cara doc wa nts
+destroyed. Give the players the ha ndout “ K night’s Jour nal”
+fro m Appe ndix C.
+D 7. S ’ R
+E R G E A N T S O O M
+T he fl o or of t his narr o w r o o m has al m ost e ntirely
+c olla pse d, leavi ng a pit wit h a pile of r u b ble bel o w
+( C3). O nly a c hest of dra wers re mai ns i n its place.
+Treas ure: The chest of dra wers holds a pouch co ntai ni ng
+50 gp, several sets of rui ned clothi ng, a nd the i nsig nia of a
+K night of the S word.
+D 8. S B
+O U T H E AS T A R R A C KS
+T his was o nce t he k nig hts barracks. O nly t w o of
+S ot h’s k nig hts are re me m bere d n o w. T he ot her
+eleve n are f org otte n by all, save S ot h hi mself. I n
+t he e n d, t heir o be die nce c ost t he m n ot o nly t heir
+s o uls, b ut t heir very na mes as well.
+Each footlocker co ntai ns several sets of rui ned clothes a nd
+the i nsig nia of a K night of the Cro w n.
+D 9. W O
+ES T V E R L O O K
+T he West Overl o ok faces t he West Yar d as well
+as t he S o ut h west a n d N ort h west To wers. T he
+stair bri dge c o n necti ng t he West Overl o ok t o t he
+N ort h west To wer has c olla pse d i nt o br oke n pieces
+f o ur st ories bel o w.
+A s keletal k nig ht sta nds a watch here a nd will attack the
+party o n sight. If co mbat begi ns o n a ny of the three occupied
+Overlooks ( West, South, a nd East), the other t wo s keletal
+k nig hts will co me to assist their co mrade.
+D 1 0. S T
+O U T H W ES T O W E R
+S pirali ng st o ne stairs lea di ng u p t o t he t o p of t he
+t o wer a n d d o w n t o gr o u n d level disa p pear ar o u n d
+a c ol u m n at t he ce nter of t he t o wer. A heavy d o or
+may pr ovi de access fr o m t he To wer t o t he Kee p.
+D 1 1. N T
+O R T H W ES T O W E R
+St o ne stairs lea di ng u p t o t he t o p of t he t o wer a n d
+d o w n t o gr o u n d level disa p pear ar o u n d a c ol u m n
+at t he ce nter of t he t o wer. A mass of r u b ble
+c h okes t he d o or way w hic h o nce pr ovi de d access
+t o t he To wer fr o m t he Kee p.
+The stair bridge co n necti ng the North west To wer to the
+West Overlook has collapsed.
+D 1 2. N O
+O R T H V E R L O O K
+T he N ort h Overl o ok faces t he r ose gar de n bel o w.
+A stair bri dge c o n nects t he N ort h Overl o ok t o t he
+N ort h To wer.
+A nother s keletal k nig ht guards this positio n.
+D 1 3. N T
+O R T H O W E R
+T he staircase lea di ng d o w n t o gr o u n d level has
+c olla pse d, leavi ng o nly a ga pi ng h ole i n t he fl o or.
+Stairs lea d hig her t o t he t o p of t he t o wer. A heavy
+d o or pr ovi des access fr o m t he To wer t o t he Kee p.
+22222225555555
+
+===== PDF page 26 =====
+
+D 1 4. E O
+AS T V E R L O O K
+T he East Overl o ok faces t he arc hery ra nge o n
+t he gr o u n d level. Stair bri dges c o n nect t he
+East Overl o ok t o t he N ort heast To wer a n d t he
+S o ut heast To wer.
+This overlook is guarded by a s keletal k nig ht.
+D 1 5. N T
+O R T H E AS T O W E R
+S pirali ng st o ne stairs lea di ng u p t o t he t o p of t he
+t o wer a n d d o w n t o gr o u n d level disa p pear ar o u n d
+a c ol u m n at t he ce nter of t he t o wer. A heavy d o or
+may pr ovi de access fr o m t he To wer t o t he Kee p.
+D 1 6. S T
+O U T H E AS T O W E R
+T he staircase lea di ng d o w n t o gr o u n d level has
+c olla pse d, leavi ng o nly a ga pi ng h ole i n t he fl o or.
+S piral stairs lea d hig her t o t he t o p of t he t o wer.
+A heavy d o or pr ovi des access fr o m t he To wer
+t o t he Kee p.
+D 1 7. S O
+O U T H V E R L O O K
+T he S o ut h Overl o ok faces t he dra w bri dge t o
+Dargaar d Kee p. Fr o m here, o ne ca n see t he plai ns
+of Nig htl u n d far bel o w. A skelet o n lies s urr o u n de d
+by br oke n glass, cl utc hi ng a r otte n le ngt h of
+k n otte d cl ot h i n its ha n d.
+The bo nes the party fi nds here belo ng to “ The Priso ner”.
+T , F L
+O W E R I F T H E V E L
+E 1. T O
+A B L E O F A T HS
+A n ex pa nsive ta ble of a ncie nt Q uali nesti oak fills
+t his c ha m ber, fla nke d by t w o stat ues of m o u nte d
+k nig hts. F o urtee n c hairs s urr o u n d t he ta ble.
+Or nate wi n d o ws a b ove a st o ne r ostr u m o n t he
+t o wer’s s o ut h wall all o w s o me lig ht t o e nter.
+A b ove t he wi n d o ws, a fa de d b ust of t he Plati n u m
+Drag o n gazes d o w n u p o n t he c ha m ber.
+22222226666666
+If a P C touches the Table of Oaths or the Plati nu m Drago n
+bust, t wo nig ht mares ridde n by wrait hs e merge fro m
+withi n the statues a nd attack the party.
+E 2. S T / ” T P ”
+O U T H W ES T O W E R H E RIS O N E R
+A s m okeless pl u me of p ur ple fire t hras hes
+ceaselessly left a n d rig ht, back a n d f ort h, as if
+fr ustrate d by its c o n fi ne me nt wit hi n t he br o nze
+brazier. L o oki ng i nt o t he fla mes, y o u see a visi o n
+of a ma n dresse d i n t he r o ug h gar b of a pris o ner, a
+k n otte d be ds heet gri p pe d i n his ha n ds, atte m pti ng
+t o ra p pel d o w n a b ur ni ng t o wer, as t he fla mes
+begi n t o eat t hr o ug h his makes hift r o pe.
+This visio n represe nts “ The Priso ner”, who died atte mpti ng
+to escape the ce ntral to wer duri ng the fire. His bo nes ca n be
+fou nd i n Area D17/South Overlook. Whe n his bo nes are
+placed i n the brazier, the fire fades a way.
+E 3. N T / ” T
+O R T H W ES T O W E R H E
+M ”
+USI CI A N
+Vi olet fla me t wirls a n d da nces t o a feveris h
+cresce n d o bef ore c olla psi ng u p o n itself at t he
+ce nter of a six- p oi nte d brazier, t he n rises agai n.
+Wit hi n t he fire h overs a visi o n of a ma n sitti ng at a
+pia n o i n a s mall m usic r o o m. T he walls, t he c hairs,
+eve n t he pia n o are b ur ni ng, yet t he ma n plays o n,
+his fi ngers flyi ng acr oss t he keys as he p o u n ds o ut
+a sile nt t u ne as his ski n begi ns t o melt.
+This visio n represe nts “ The Musicia n”, a pia no player who
+died duri ng the great fire. His bo nes ca n be fou nd i n Area
+A16/ Music Roo m. Whe n his bo nes are placed i n the brazier,
+the fire fades a way.
+E 4. N T / ” T D
+O R T H O W E R H E R O W N E D
+W ”
+O M A N
+A met hyst-like e m bers gl o w dee p wit hi n t he
+brazier, di m at first, t he n brig hter a n d brig hter,
+u ntil at last t he fla mes er u pt t o war d t he ceili ng.
+Wit hi n, y o u be h ol d a visi o n of a w o ma n k neeli ng
+besi de a bat ht u b f ull of water as fla mes rage
+acr oss t he walls s urr o u n di ng her a n d t he ceili ng
+a b ove her. F ully dresse d, t he w o ma n pl u nges
+i nt o t he water, h ol di ng her breat h f or as
+l o ng as s he ca n.
+
+===== PDF page 27 =====
+
+This visio n represe nts “ The Dro w ned Wo ma n”, a wo ma n
+who accide ntally dro w ned i n a bathtub while atte mpti ng
+to avoid the fire that destroyed the Keep. Her bo nes ca n be
+fou nd i n Area C9/ Baths. Whe n her bo nes are placed i n the
+brazier, the fire fades a way.
+E 5. N T / ” T
+O R T H E AS T O W E R H E
+D ”
+R U N K A R D
+T he A s p utteri ng g o ut of vi olet fire s ways t his way
+a n d t hat a b ove its brazier i n a hy p n otic, dizzyi ng
+m oti o n. Yo u ca n gli m pse a visi o n of a ma n sitti ng
+i n t he c or ner of a st o ne r o o m, s urr o u n de d by
+e m pty wi ne b ottles, s wiggi ng merrily as t he w orl d
+b ur ns ar o u n d hi m
+This visio n represe nts “ The Dru nkard”, a me mber of Soth’s
+staff who beca me trapped i n the wi ne cellar duri ng the fire.
+His bo nes ca n be fou nd i n Area A7/ Wi ne Cellar. Whe n his
+bo nes are placed i n the brazier, the fire fades a way.
+E 6. S T / ” T L ”
+O U T H E AS T O W E R H E I B R A RI A N
+P ur ple fla mes w hi p fra ntically back a n d f ort h,
+c o ntai ne d wit hi n t heir br o nze brazier, se n di ng
+s mall fire balls bey o n d its c o n fi nes t o va nis h o n t he
+fl o or. I nsi de t he brazier, y o u wit ness a visi o n of a
+ma n sta n di ng by a n o pe n wi n d o w, s urr o u n de d by
+piles of b o oks. He des perately fli ngs b o oks o ut
+t he wi n d o w, tryi ng t o save t he preci o us v ol u mes
+fr o m destr ucti o n
+22222227777777
+
+===== PDF page 28 =====
+
+This visio n represe nts “ The Libraria n”, who died tryi ng to
+save the books i n Soth’s library fro m bur ni ng. His bo nes ca n
+be fou nd i n Area C4/ Readi ng Roo m. Whe n his bo nes are
+placed i n the brazier, the fire fades a way.
+T , S L
+O W E R I X T H E V E L
+F 1. S
+T AI RS
+Read the text i n the next colu m n. The statue is a n iro n
+gole m with the False Appeara nce feature. It does not carry
+a s word. Whe n a P C atte mpts to ope n the door to Caradoc’s
+Study or Caradoc’s Treasure Roo m, the gole m co mes to life
+a nd attacks. The doors o n this floor are iro n wood a nd all
+have a 19 A C a nd 40 hp. The gole m will break through to
+22222228888888
+A large, br o nze stat ue of Cara d oc as a bea utif ul,
+se mi- n u de fey sta n ds at t he ce nter of t his level of
+t he t o wer. L or d S ot h w o ul d never have a p pr ove d
+s uc h le w d art, s uggesti ng t his fl o or m ust have
+bel o nge d t o his se nesc hal. T hree hall ways wit h
+n u mer o us d o ors bra nc h o ff i n t hree di ffere nt
+directi o ns, e n di ng i n large wi n d o ws w hic h m ust
+have o nce o ffere d s ple n di d vie ws.
+reach the party if they atte mpt to hide i n o ne of the roo ms.
+The doors are large e nough for the gole m to fit through.
+
+===== PDF page 29 =====
+
+F 2. C ’ W
+A R A D O C S AS H R O O M
+A n e n or m o us was hr o o m f ur nis he d wit h a
+ma h oga ny va nity a n d a n ex q uisite brass t u b
+occ u pies nearly a q uarter of t his level of t he
+t o wer. Eve n t he c ha m ber p ot is ma de of fi ne
+Istaria n cera mic.
+A P C who makes a successful D C 18 I ntellige nce
+(I nvestigatio n) check or a P C with a passive perceptio n of
+20 or higher notices that the right ar m of the ma n nequi n
+beside the tub is actually a lever. Si milarly, a ny P C who looks
+u nder the rug notices a trapdoor with no appare nt ha ndle.
+Pulli ng the ar m of the ma n nequi n do w n causes the trapdoor
+to u nlock with a click. Be neath the trapdoor is a s mall niche
+co ntai ni ng a bag of 10 ge ms worth 20gp each.
+F 3. C ’ S
+A R A D O C S T U D Y
+A fa de d st u ffe d c hair faces a cr u m bli ng fire place
+o n t he n ort h e n d of t his oste ntati o us st u dy. A fi ne
+desk, n o w cracke d, occ u pies t he east wall. R o ws of
+b o oks li ne t he west wall. As L or d S ot h’s se nesc hal,
+Cara d oc was res p o nsi ble f or t he day-t o- day
+a d mi nistrati o n n ot o nly of Dargaar d Kee p, b ut of
+all K nig htl u n d.
+The books alo ng the wall are accou nt books a nd ledgers
+detaili ng the taxes paid to Dargaard Keep by the peasa nts
+of K nightlu nd as well as the expe nses for mai ntai ni ng
+the regio n a nd the Keep. A ny P C who spe nds 10 mi nutes
+studyi ng the ledger a nd succeeds o n a D C 15 I ntellige nce
+( History) check recog nizes that Caradoc was e mbezzli ng a
+s mall but sig nifica nt perce ntage of Lord Soth’s reve nue i nto
+his o w n secret coffers.
+A ny P C who i nvestigates the desk discovers a hidde n dra wer
+( no check necessary). The dra wer co ntai ns the silver key
+to Area F6.
+F 4. S R
+T O R A G E O O M
+Ha p hazar dly place d b oxes a n d crates fill a dis use d
+st orage r o o m. It’s u nlikely a nyt hi ng of val ue was
+st ore d here, b ut a q uick r u m mage mig ht reveal
+s o met hi ng usef ul.
+Treas ure: If P Cs spe nd 10 mi nutes searchi ng this roo m, they
+fi nd the follo wi ng: thieves’ tools, a grappli ng hook, ma nacles,
+a steel mirror, a cro wbar, a forgery kit, a nd a poiso ner’s kit.
+F 5. C ’ B
+A R A D O C S E D C H A M B E R
+T he m ot h-eate n pelt of a dire bear c overs t he
+fl o or bet wee n a br oke n pl us h c o uc h a n d a be d
+s uita ble f or t he L or d May or of Pala nt has. A n
+overly large fire place al o ng t he s o ut h wall m ust
+have ma de t his r o o m u nc o mf orta bly war m.
+Treas ure: A headband of intellect ha ngs fro m o ne of
+the bedposts.
+F 6. C ’ T R
+A R A D O C S R E AS U R E O O M
+T w o st ur dy treas ure c hests sit u n dist ur be d agai nst
+t he west wall of t his ti ny r o o m.
+The door to this roo m is locked a nd trapped. The door
+ca n be ope ned safely usi ng the key fro m Area F3. A ny P C
+who succeeds o n a D C 15 I ntellige nce (I nvestigatio n) check
+discovers a poiso n needle trap, D C 18 to disar m. The door is
+iro n wood a nd ca n not be forced ope n by a P C.
+If the P C atte mpts to pick the lock without disar mi ng the
+trap first, the P C must make a D C 20 Dexterity savi ng thro w,
+sufferi ng 3d6 poiso n da mage o n a failed save a nd beco mi ng
+poiso ned for o ne hour.
+Both treasure chests are magically locked.
+Treas ure: The north chest co ntai ns 250 gp a nd the black
+sapphire medallion. The south chest co ntai ns 250 gp, o ne
+potion of di minution, o ne potion of invisibility, o ne potion of
+featherfall, a nd eyes of char ming.
+T , S L
+O W E R E V E N T H E V E L
+(Note: The party should e ncou nter Lorr y Wa n willo w i n
+Area G5/ Treasury Vault. If the party fails to gai n access to
+that roo m, Lorry appears fro m the top of the stairs leadi ng to
+the Eighth Level.)
+G 1. S
+T AI RS
+T w o hall ways lea d west a n d east t o a pair of
+d o u ble wi n d o ws o n eit her si de of t he t o wer. A
+d o or sta n ds o n t he n ort h si de of eac h hall way. To
+t he s o ut h, a pair of steel- barre d gates face o ne
+a n ot her acr oss a s mall passage way.
+O nce the party has explored the Jails or the Guard Statio n,
+four bo da ks still dressed i n the tattered a nd bur nt u nifor ms
+22222229999999
+
+===== PDF page 30 =====
+
+of priso n guards appear a nd attack. They fight with clubs
+i nstead of fists.
+These me n were n’t k nights, merely sadists that Soth fou nd
+useful for guardi ng priso ners. Whe n the fire bega n to e ngulf
+Dargaard Keep, they prayed to Che mosh, god of u ndeath, to
+save the m fro m the tor me nt of the Abyss. Che mosh heard
+their prayers, tra nsfor mi ng the m i nto u ndead abo mi natio ns.
+G 2. G S
+U A R D T A TI O N
+A s mall, plai n desk sits i n t he mi d dle of a n
+u na d or ne d r o o m wit h a n o pe n, i nk-stai ne d b o ok
+lyi ng u p o n it. Be hi n d t he desk, a c hest ba n de d
+wit h ir o n has wit hst o o d t he e ffects of fire a n d
+ti me. T w o wea p o n racks h ol d several a ncie nt
+s w or ds. Bet wee n t he t w o racks, a d o or lea ds t o a
+s mall privy.
+The book o n the desk is largely u nreadable due to a bottle
+of spilled i nk. A ny P C who takes a mo me nt to i nspect it
+carefully will discover that this is a jailer’s logbook detaili ng
+the mi nutia of each priso ner’s day. As the siege of Dargaard
+Keep progressed, priso ners were ofte n the last to be fed a nd
+the first to be abused.
+Treas ure: The chest co ntai ns te n sets of ma nacles, four
+clubs, te n iro n spikes, o ne vicious whip, a nd o ne rope of
+entangle ment. It also co ntai ns a key ri ng which ca n ope n the
+doors to both jails a nd all the cells withi n.
+G 3. T E
+R E AS U R Y N T R A N C E
+T his s mall r o o m feat ures o nly a heavy st o ne d o or
+i n t he n ort h wall. Wor ds are carve d o n t he d o or i n
+t he S ola m nic la ng uage.
+The sto ne door is sealed tight although there is no visible
+lock. The words o n the door read: “ The key is i n your ha nd.”
+To ope n the door, a P C must s mear a s mall a mou nt of blood
+o n the door. The blood va nishes a nd the door ope ns. The
+door ca n not be ope ned by brute force. A ti ny creature, like a
+rat, ca n slip u nder it.
+G 4. T C
+R E AS U R Y H E C K P OI N T
+O n t he west wall, a sec o n d st o ne d o or lea ds i nt o
+a n ot her i n ner r o o m. T here is a s q uare o pe ni ng,
+a b o ut five i nc hes by five i nc hes, t w o t hir ds of t he
+way u p t he d o or. T he st o ne ar o u n d t he o pe ni ng is
+stai ne d dark re d.
+33333330000000
+This door is also sealed tight with no visible lock a nd
+features Sola m nic words carved i nto it. The words read: “ The
+key is your ha nd.” If a P C puts their ha nd i n the ope ni ng,
+they ca n feel a s mall release o n the other side. Pressi ng the
+release will cause the door to slo wly ope n.
+If a nythi ng else is placed through the ope ni ng, a mecha nis m
+o n the other side activates, droppi ng a s mall but razor-
+sharp ada ma nti ne guilloti ne, which resets after 6 seco nds.
+This door ca n not be ope ned by brute force either, but ti ny
+creatures ca n wriggle u nder it.
+G 5. T V
+R E AS U R Y A U L T
+F o ur pristi ne treas ure c hests li ne t he west wall of
+t his ti ny va ult. T he first t hree c hests are o pe n a n d
+glitteri ng wit h g ol d. A pale, bl o n de- haire d ke n der
+k neels i n fr o nt of t he f o urt h c hest, w orki ng at it
+wit h her l ock pick.
+Whe n the P Cs e nter this roo m, they fi nd the va mpire Lorr y
+Wa n willo w havi ng fi nished picki ng the lock o n the last
+chest ( Lorry was able to e nter the roo m by shapeshifti ng i nto
+a rat a nd wriggli ng u nder both doors.)
+If the party has fou nd the black sapphire medallion, they are
+able to give it to her no w. I n gratitude, Lorry will acco mpa ny
+the party u ntil Lord Soth is defeated. If the party has the
+medallio n but refuses to give it to her, Lorry will beco me
+a ngry a nd attack. A P C who makes a successful D C 17
+Charis ma ( Deceptio n) check ca n co nvi nce Lorry that they
+never fou nd the medallio n. I n this case, Lorry will co nti nue
+to search the Keep rather tha n help the m defeat Soth.
+If the party has killed Lorry, the roo m is e mpty except for the
+chests. Each is locked, but not trapped, a nd ca n be ope ned
+with a successful D C 18 Dexterity check usi ng thieves’ tools.
+Treas ure: The first three chests co ntai n 1000 gp. The
+fourth chest co ntai ns o ne mace of disruption a nd o ne holy
+avenger longs word.
+G 6. W J
+ES T AI L
+The steel-barred door to this area is locked, a nd ope ned
+usi ng the key ri ng fou nd i n Area G2. The lock ca n be picked
+with a successful D C 15 Dexterity check usi ng thieves’ tools.
+I n t he n ort h west c or ner of t he r o o m, t he d o or t o
+a relatively large jail cell ha ngs o pe n. I n t he Age of
+Mig ht, as n o w, pris o ners of a hig her stati o n were
+give n better acc o m m o dati o ns t ha n c o m m o ners.
+I n t he ot her f o ur cells, t he skelet o ns of tra p pe d
+pris o ns lay cr u m ple d w here t hey die d, c o ns u me d
+by fire a n d s m oke.
+
+===== PDF page 31 =====
+
+The lock o n each cell ca n be picked with a successful D C 18
+Dexterity check usi ng thieves’ tools but there is nothi ng of
+value i n a ny of the cells. Cell doors ca n not be forced ope n.
+G 7. E J
+AS T AI L
+The steel-barred door to this area is locked, a nd ope ned
+usi ng the key ri ng fou nd i n Area G2. The lock ca n be picked
+with a successful D C 15 Dexterity check usi ng thieves’ tools.
+F o ur s mall cells li ne t he west wall of t his r o o m.
+T he skelet o ns of pris o ners jaile d wit hi n Dargaar d
+Kee p re mai n w here t hey die d. I n t he n ort heast
+c or ner, a skelet o n lies a mi dst t he r ui ns of a c hair
+use d i n a vai n atte m pt t o esca pe a gri m deat h.
+The lock o n each cell ca n be picked with a successful D C 18
+Dexterity check usi ng thieves’ tools but there is nothi ng of
+value i n a ny of the cells. Cell doors ca n not be forced ope n.
+33333331111111
+
+===== PDF page 32 =====
+
+T , E L
+O W E R I G H T H E V E L
+H 1. S ’ S
+O T H S T U D Y
+At t he t o p of t he stairs is S ot h’s pers o nal st u dy.
+To t he west, a s hattere d desk wit h a si ngle w or n
+c hair a b uts a wall. To t he east, t w o c hairs face o ne
+a n ot her acr oss a s mall ta ble. T w o d o ors t o t he
+n ort h a n d s o ut h lea d t o a d diti o nal r o o ms. A large
+fire place d o mi nates t he east wall. O n t he west
+wall, a n o d dly p ositi o ne d d o or w o ul d see m t o lea d
+n o w here exce pt i nt o t hi n air.
+33333332222222
+If the party has not co mpleted “ Caradoc’s Quest”, the door
+o n the west wall is u nguarded. Before the party ca n ope n
+it, Cara doc will appear a nd ad mo nish the m to destroy the
+jour nals as he requested. If the party refuses, he will shrug
+his shoulders a nd wish the m luck agai nst the ba nshees at the
+top of the to wer. He will not atte mpt to stop the party fro m
+co nti nui ng o n ward.
+If the party has already co mpleted “ Caradoc’s Quest”, the
+door o n the west wall is guarded by a spectral elve n wo ma n
+with glo wi ng bloodshot eyes who glares at the party with
+a malevole nt s mirk. This is Mara ntha, o ne of the three
+Dargaar d ba ns hees .
+
+===== PDF page 33 =====
+
+Mara ntha the n attacks, usi ng her Wail as soo n as possible.
+Whe n the party searches this roo m, they fi nd a desk that
+co ntai ns several aba ndo ned me moirs with differe nt titles:
+The Perso nal Me moirs of Lord Lore n Soth, The Private
+Recollectio ns of Lord Soth of Dargaard Keep, A Defe nse
+of My Character a nd My Actio ns by Lore n Soth, K night
+of the Rose, My Triu mphs, My Mistakes by Lord Soth of
+K nightlu nd a nd others.
+Treas ure: The desk also co ntai ns te n sheets of parch me nt,
+three i nk pe ns, o ne bottle of i nk, o ne block of seali ng wax, a
+mag nifyi ng glass, a nd te n feet of rope tied i n a noose.
+H 2. S ’ L
+O T H S I B R A R Y
+L or d S ot h ke pt a prestigi o us c ollecti o n of b o oks
+o n t he t hir d level of Dargaar d Kee p, b ut his m ost
+val ua ble a n d i m p orta nt v ol u mes were ke pt here i n
+his pers o nal li brary. R o ws of b o oks li ne t he walls.
+A free-sta n di ng b o oks helf i n t he ce nter of t he
+r o o m has partially c olla pse d. M ost of t he b o oks
+have bee n heavily da mage d by s m oke, fire, or age,
+b ut a preci o us fe w a p pear t o have s urvive d. At
+t he li brary’s n ort h e n d, a h uge wi n d o w faces t he
+Dargaar d m o u ntai ns bel o w.
+Treas ure: Soth’s collectio n co ntai ns books which must have
+bee n a ncie nt i n his day, i ncludi ng a lost biography of the
+wizard Magius, a n epic poe m about the First Drago n War
+i n archaic elvish, a n origi nal copy of the S wordsheath Scroll,
+a nd a n Atlas of Taladas. The historia n Asti nus of Pala nthas
+(or his age nts) will buy these books fro m the players for
+200gp. The library also co ntai ns the Spellbook of Galan Dracos.
+H 3. S ’ S
+O T H S A N C T U M
+A gil de d t hr o ne, u p h olstere d i n p ur ple Erg ot hia n
+leat her, faces a n e n or m o us wi n d o w. Bey o n d t he
+cracke d glass, t he ex pa nsive vista of Nig htl u n d lays
+bef ore y o u. O nce, L or d S ot h m ust have sat here
+t o s urvey his pr o d uctive a n d pr os per o us d o mai n.
+N o w, a per pet ual gl o o m darke ns t he la n dsca pe,
+s o t hick as t o be nearly i m pe netra ble t o t he lig ht
+of s u n a n d m o o ns alike. Yet t h o ug h t he gl o o m
+o bsc ures details, t he h usks of a fe w a ba n d o ne d
+villages re mai n visi ble. T he traces of r oa ds w here
+merc ha nts a n d travelers tr o d ca n still be see n
+fr o m t his heig ht. Scraggly f orests n o w sta n d
+w here t here was o nce fertile far mla n d
+Treas ure: A brass spyglass rests o n the table
+beside the thro ne.
+33333333333333
+
+===== PDF page 34 =====
+
+T , N L
+O W E R I N T H E V E L
+T A
+H E P E X
+A s wirli ng t o wer of vi olet fla me t wists ma dly o n a
+platf or m at t he ce nter of t he t o wer r o of casti ng
+its u neart hly lig ht i n all directi o ns T he fire writ hes
+s o u n dlessly a b ove a six p oi nte d br o nze brazier
+t he faces of me n w o me n a n d c hil dre n h u ma n
+a n d n o n h u ma n a p pear fr o m wit hi n t he e n dlessly
+t wisti ng c ol u m n of fla me o nly t o s plit merge
+a n d si nk o nce m ore i nt o t he brillia nt dark ness
+Eig ht raise d platf or ms s urr o u n d t he e dge of t he
+r o of c o n necte d by s h ort staircases Tattere d
+p ur ple ba n ners beari ng t he sy m b ols of t he cr o w n
+t he s w or d t he r ose a n d t he ki ng fis her ha ng
+s us pe n de d fr o m bet wee n t he platf or ms w hi p pi ng
+i n t he wi n d A layer of cl o u d o bsc ures t he Gr o u n d
+Level of t he Kee p h u n dre ds of feet bel o w All
+ar o u n d i n f ull pa n ora mic vie w t he Dargaar d
+m o u ntai n t o t he n ort h a n d Nig htl u n d t o t he s o ut h
+stretc h u nc o u nte d leag ues t o t he dista nt h oriz o n
+33333334444444
+T C F
+H E ATA CLYS MI C I R E
+If the Dargaar d ba ns hees were not dis missed by Caradoc
+whe n the party arrives, all three are floati ng i n a ri ng
+arou nd the Cataclys mic Fire, feedi ng it with their ghastly
+la me ntatio ns. They will attack the party o n sight. If the party
+retreats do w n the ladder, the ba nshees do not follo w.
+Whe n a P C atte mpts to use a divi ne relic to exti nguish
+the Cataclys mic Fire here, the Fire tra nsfor ms i nto a
+catacl ys mic fire ele me ntal. The party must destroy
+its ele me ntal for m before the Cataclys mic Fire ca n be
+exti nguished. Read the follo wi ng:
+As t he divi ne relic t o uc hes t he Cataclys mic Fire
+it lea ps back war ds as if rec oili ng i n pai n Te n drils
+of fla me exte n d fr o m eit her si de A s ha pe vag uely
+rese m bli ng a face a p pears i n t he ce nter
+The ele me ntal ca n not move, so it will re mai n at the ce nter
+of the to wer a nd rele ntlessly attack with ra nged or melee
+attacks, although it will avoid P Cs with resista nce to fire
+a nd necrotic da mage o nce it’s a ware of their resista nce.
+Re me mber that the ele me ntal’s Cataclys mic Aura feature
+mea ns that a ny P C who starts its tur n withi n 5 feet of the
+ele me ntal or hits the ele me ntal with a melee attack takes 4
+(2d6) necrotic da mage. O nce the ele me ntal is defeated, the
+Cataclys mic Fire will retur n to its nor mal, i na ni mate state.
+
+===== PDF page 35 =====
+
+T F C
+H E I N A L O N F R O N T A TI O N
+O nce the cataclys mic fire ele me ntal is exti nguished,
+read the belo w.
+Fr o m t he dark ness a b ove a s ha pe wreat he d i n
+fla me desce n ds t o war d t he r o of A lesser deat h
+drag o n la n ds wit h a cras h all o wi ng his ri der t o
+dis m o u nt bef ore ret ur ni ng t o t he sky L or d S ot h
+K nig ht of t he Black R ose sta n ds bef ore y o u
+ar m ore d i n mail crafte d fr o m t he hi de of a deat h
+drag o n T he s m ol deri ng e m bers i n t he h oll o w of
+his eye s ockets blaze o fferi ng a brief gli m pse of
+t he b ur nt a n d blacke ne d sk ull be neat h t he hel m
+Lor d Sot h uses the stat block prese nted i n Dragonlance:
+Shado w of the Dragon Queen with the follo wi ng Lair Actio ns.
+L A
+AI R C TI O NS
+Withi n Dargaard Keep, Lor d Sot h has access to Lair
+Actio ns. O n i nitiative cou nt 20 (losi ng i nitiative ties), he
+takes a lair actio n to cause o ne of the follo wi ng effects; Lord
+Soth ca n’t use the sa me effect t wo rou nds i n a ro w.
+• Lord Soth covers the grou nd with a layer of ice i n a
+20-foot radius withi n a 300-foot ra nge. U ntil i nitiative
+cou nt 20 o n the next rou nd, the area is co nsidered
+difficult terrai n.
+• Lord Soth si ngs a hau nti ng dirge, i nspiri ng feeli ngs of
+guilt a nd re morse. Every hu ma noid withi n 60 feet that
+ca n hear hi m must make a D C 19 Wisdo m savi ng thro w
+or beco me frighte ned u ntil i nitiative cou nt 20 o n the
+next rou nd.
+• Roll 1d6. O n a 6, Soth’s Word of Death ability or
+Cataclys mic Fire ability recharges.
+If a P C is withi n 5 feet of the edge of the roof of the Keep,
+Soth may atte mpt to grapple or shove the P C off the roof.
+A ny creature who falls off the roof of the Keep takes 10d6
+bludgeo ni ng da mage a nd la nds o n o ne of the Overlooks o n
+the Fourth Level. That creature must spe nd their next 1d4
+tur ns ru n ni ng back up the to wer u nless they have a faster
+mea ns of reachi ng the roof.
+Pyre, the greater deat h drago n, will atte mpt to use his
+breath weapo n agai nst as ma ny targets as possible. O n
+subseque nt tur ns, he will atte mpt to recharge his breath
+weapo n a nd use it agai n. If it fails to recharge, he will use
+Bite a nd Cla w attacks i nstead. Re me mber that a ny P C hit
+with a Bite attack is auto matically grappled.
+If the party has e nlisted the help of the va mpire Lorr y
+Wa n willo w , she will assist the party by distracti ng Soth
+(usi ng the Help actio n) or attacki ng with her vicious hoopak.
+She ca n also grapple Soth hi mself with a successful U nar med
+Strike attack. She will not use her Bite attack si nce he is
+i m mu ne to necrotic da mage.
+If Lorry starts her tur n with a P C at 0 hp withi n 30 feet of
+her, she will use her next tur n to bite that P C, triggeri ng
+a n auto matic death savi ng thro w fail o n a hit. She ca n’t
+resist. A ny P C withi n melee ra nge of Lorry may use a n
+actio n to pull her a way, after which she will retur n to the
+fight as nor mal.
+If the P Cs are struggli ng, you may have Leedara appear a nd
+joi n the battle as well. No ne of her attacks ca n har m Soth or
+Pyre, but she ca n provide the Help actio n.
+F E
+I NIS HI N G T H E N C O U N T E R
+O nce Lord Soth has bee n reduced to 0 hp, he will fall pro ne
+a nd beco me i ncapacitated u ntil the e nd of his next tur n. At
+this poi nt, Lee dara will appear (if she’s not prese nt already)
+a nd call out to whichever P C is holdi ng the a mulet of the true
+knight to press the a mulet agai nst Soth’s flesh.
+If Soth is not destroyed by the begi n ni ng of his next tur n,
+he will retur n to co mbat with 20 hp a nd his Word of Death
+ability recharged.
+A ny P C holdi ng the a mulet who is withi n 5 feet of Soth
+while he is i ncapacitated i n this ma n ner may use a free actio n
+to re move either Lord Soth’s hel m or o ne of his gau ntlets,
+reveali ng the charred ski n a nd bo ne be neath. The P C may
+the n use a nother free actio n to press the a mulet to his
+exposed flesh.
+(Note: Pyre will atte mpt to stop the P C if possible).
+Whe n the a mulet touches Soth’s flesh, read the follo wi ng.
+A hellis h screa m er u pts fr o m S ot h’s b ur ne d a n d
+atr o p hie d v ocal c h or ds F or t he first ti me i n
+ce nt uries S ot h feels tr ue pai n teari ng t hr o ug h his
+u n dea d b o dy i n a seari ng wave T he pi n p oi nts of
+re d lig ht i n his e m pty eyes begi n t o blaze brig hter
+a n d brig hter u ntil a cri ms o n fla me er u pts fr o m
+t he h oll o w s ockets He o pe ns his m o ut h t o screa m
+agai n a n d u nleas hes a n ot her blazi ng t orre nt T he
+fire q uickly s prea ds a n d e ng ulfs his b o dy re d uci ng
+t he drea de d K nig ht of t he Black R ose t o as h O nly
+S ot h’s i nfa m o us mace a n d a s uit of deat h drag o n
+scale ar m or re mai n
+O nce Soth is destroyed, all of Soth’s skeletal k nights a nd
+ba nshees are destroyed as well. If Pyre is still i n co mbat, his
+breath weapo n i m mediately recharges. He will fight o n u ntil
+he is destroyed.
+33333335555555
+
+===== PDF page 36 =====
+
+A A:
+P P E N DI X M O N S T E R S
+The follo wi ng are stat blocks for afore me ntio ned creatures
+i n this adve nture.
+C F E
+ATA CLYS MI C I R E L E M E N TAL
+The Cataclys mic Fire Ele me ntal rises like a spi n ni ng pillar of
+violet fla me fro m a deep brazier of ice-cold coals at the apex
+of Dargaard Keep. Whe n provoked, the ele me ntal assu mes
+the vague shape of a skeletal hu ma noid torso, its black
+bo nes blazi ng with purple fire, upo n a writhi ng serpe nti ne
+pyre. The te ndrils of fla me which serve as its ar ms strike
+like cracki ng whips while it lau nches bolts of dark fire fro m
+its chest.
+While ele me ntal bei ngs are typically avatars of nature’s
+destructive pote ntial, the Cataclys mic Fire Ele me ntal is a
+ma nifestatio n of all the terror a nd grief experie nced by the
+victi ms of the Cataclys m, stoked i nto a n u nque nchable rage
+by the dark goddess Takhisis.
+C F E
+A T A C L Y S MI C I R E L E M E N T A L
+Huge ele mental chaotic evil
+—
+Ar mor Class natural ar mor
+Hit Poi nts d
+S pee d ft
+—
+S T R D E X C O N I N T WI S C H A
+—
+Savi ng T hro ws Con
+Da mage Vul nera bilites radiant
+Da mage Resista nces bludgeoning piercing and slashing fro m
+non magical attacks
+Da mage I m mu nities fire necrotic poison
+Co n ditio n I m mu nities exhausted grappled paralyzed petrified
+poisoned prone restrained unconscious
+Se nses darkvision 6 0 ft., passive Perception 12
+La nguages understands Abyssal but can’t speak
+C halle nge 15 (13, 0 0 0 xp)
+—
+Cataclys mic Aura A creature that touches the ele mental or
+hits it with a melee attack while within feet of it takes d
+necrotic da mage
+Illu mi nati o n The ele mental sheds bright light in a foot radius
+and di m light in a foot radius
+A C TI O N S
+Multiattack The ele mental makes three attacks per turn
+Cataclys mic Sla m Melee Weapon Attack to hit reach
+ft one target Hit d fire da mage and d
+necrotic da mage
+Catacys mic Fire Bolt Ranged Spell Attack to hit range
+ft one target Hit d fire da mage and d
+necrotic da mage
+33333336666666
+D A R G A A R D B A N S H E E
+The Ba nshees of Dargaard Keep are the restless spirits of
+Silva nesti elf wo me n who fell u nder the corrupti ng i nflue nce
+of the Church of Istar. Their curse is a pu nish me nt fro m
+the gods the mselves for the sadistic pleasure they took i n
+fulfilli ng the Ki ngpriest’s tyra n nical whi ms.
+D B
+A R G A A R D A N S H E E
+Mediu m undead la wful evil
+—
+Ar mor Class natural ar mor
+Hit Poi nts d
+S pee d ft fly ft hover
+—
+S T R D E X C O N I N T WI S C H A
+—
+Savi ng T hro ws Cha
+Da mage Resista nces acid fire lightning thunder bludgeoning
+piercing and slashing fro m non magical attacks
+Da mage I m mu nitites cold necrotic poison
+Co n ditio n I m mu nities char med exhaustion frightened
+grappled paralyzed petrified poisoned prone restrained
+Se nses darkvision 6 0 ft., passive Perception 15
+La nguages Co m mon Istarian Silvanesti Sola mnic
+C halle nge xp
+—
+Detect Life The Dargaard banshee can magically sense the
+presence of creatures up to miles a way that aren’t undead or
+constructs She kno ws the general direction they’re in but not
+their exact location
+Magic Resista nce The banshee can move through other
+creatures and objects as if they were di fficult terrain She takes
+d force da mage if she ends their turn inside an object
+Multiattack The banshee makes three Corrupting Touch
+attacks per turn
+Corru pti ng Touc h Melee Spell Attack to hit reach ft one
+target Hit d necrotic da mage
+Ma d de ni ng So ng The banshee sings a song that triggers
+me mories of past regrets and failures She targets three
+creatures within feet of her Each target must succeed on
+a D C Wisdo m saving thro w or take d psychic
+da mage and i m mediately use its reaction if available to
+move up to its move ment a way fro m her On a successful
+save the target takes half as much da mage and doesn’t use its
+reaction to move
+Horrifyi ng Visage Each non undead creature within feet of
+the banshee that can see her must succeed on a D C Wisdo m
+saving thro w or be frightened for minute A frightened target
+can repeat the saving thro w at the end of each of its turns
+with disadvantage if the banshee is within line of sight ending
+the e ffect on itself on a success If a target’s saving thro w is
+successful or the e ffect ends for it the target is i m mune to the
+Dargaard banshee’s Horrifying Visage for the next hours
+Wail Rec harge The banshee releases a mournful wail
+This wail has no e ffect on constructs and undead All other
+creatures within feet of her that can hear her must make
+a D C Constitution saving thro w On a failure a creature
+drops to hit points On a success the creature takes d
+psychic da mage
+
+===== PDF page 37 =====
+
+R O S E VI N E S K E L E T O N
+Years of exposure to the death k night’s evil have tra nsfor med
+the roses i nto a se mi-i ntellige nt, co nglo merate bei ng of
+t wisted vi nes a nd vicious thor ns wrapped arou nd the
+skeleto ns of those who beco me e nta ngled i n the rose bushes
+while atte mpti ng to flee the bur ni ng Keep ce nturies ago.
+The roses survive o n the blood of a ni mals who beco me
+i mpaled upo n their thor ns. To hu nt larger prey, the roses
+ma nipulate the skeleto ns caught withi n their vi nes like
+mario nette puppets. They shred the ski n of their victi ms
+with thor ny flails to wet the soil with fresh blood.
+R V S
+O S E I N E K E L E T O N
+Mediu m plant neutral evil
+—
+Ar mor Class natural ar mor
+Hit Poi nts d
+S pee d ft
+—
+S T R D E X C O N I N T WI S C H A
+—
+Da mage Resista nces bludgeoning piercing
+Co n ditio n I m mu nities blinded deafened exhaustion
+Se nses blindsight 3 0 ft.
+La nguages none
+C halle nge 6 (2,3 0 0 xp)
+—
+False A p peara nce While the rose vine skeleton re mains
+motionless it is indistinguishable fro m a nor mal plant
+Pr otective Th or ns A creature that touches the rose vine
+skeleton or hits it with a melee attack while within feet of it
+takes d piercing da mage
+A C TI O N S
+Multiattack The rose vine skeleton makes t wo Attacks per turn
+Co nstrict Melee Weapon Attack to hit reach ft one
+creature Hit The target takes d piercing da mage and
+it is grappled escape D C Until this grapple ends the target
+is restrained and it takes d piercing da mage at the start
+of each of its turns
+T hor n Las h Melee Weapon Attack to hit reach ft one
+target Hit d piercing da mage If the attack hits and
+the target is Large or s maller the rose vine skeleton can pull the
+target up to feet closer
+A B:
+P P E N DI X M A GI C I T E M S
+The follo wi ng is a collectio n of the notable magic ite ms
+fou nd i n Dargaard Keep.
+A T K
+M UL E T OF T H E R U E NI G H T
+Wondrous ite m, legendary
+Carved fro m a piece of fla wless moo nsto ne i nto the shape
+of a rose i n bloo m a nd hu ng fro m a heavy silver chai n, this
+a mulet was o nce a treasured heirloo m of the Soth fa mily.
+The a mulet was gifted by Lord Soth to Lady Nikol Whitsu nd
+i n gratitude for her hospitality o n his failed jour ney to avert
+the Cataclys m.
+Soth was a true k night by la w, but never i n his heart. Lady
+Nikol was a true k night i n her heart, but never by la w. The
+passi ng of the a mulet to a true k night i n a last act of ho nor
+fro m a false k night hallo wed the a mulet with the blessi ng of
+Kiri-Jolith. His blessi ng i mbued the a mulet with the po wer
+to u ndo Lord Soth whe n the ti me was right. I n the ce nturies
+si nce Nikol’s death, the a mulet was lost a nd its curre nt
+whereabouts re mai n u nk no w n.
+As a divi ne relic, the a mulet ca n be used to exti nguish
+Cataclys mic Fire.
+B S M
+L A C K A P P HI R E E D ALLI O N
+Wondrous ite m, very rare (requires attune ment)
+This s mall medallio n is pure silver with a fla wless black
+sapphire at its ce nter. O nce per day, whe n a hu ma noid
+creature dies withi n 60 feet of you, you may use a reactio n
+to capture the creature’s soul withi n the medallio n. The soul
+is co ntai ned u ntil you use a bo nus actio n to release it. While
+the soul re mai ns i mpriso ned, you may speak to the soul
+telepathically at will. The soul is not required to respo nd i n
+a ny way. The medallio n ca n o nly hold o ne soul at a ti me.
+D D S M
+E AT H R A G O N C AL E AIL
+Ar mor (scale mail), very rare (requires attune ment)
+Death drago n scale mail is made fro m the hide of a death
+drago n. The scales are mid night black with a violet shee n.
+While you are weari ng this ar mor, you gai n a +1 bo nus
+to A C a nd you have adva ntage o n savi ng thro ws agai nst
+a drago n’s Frightful Prese nce a nd breath weapo n. You
+also have resista nce to either necrotic or fire da mage
+(your choice).
+Upo n co mpleti ng a lo ng rest, you may s witch the da mage
+resista nce gra nted by this ar mor.
+33333337777777
+
+===== PDF page 38 =====
+
+L B C S
+ESS E R L U E RYS TAL TAFF
+Staff, very rare (requires attune ment by a cleric of good align ment)
+Above the falle n city of Xak Tsaroth i n the la nd of
+Aba nasi nia sta nds a te mple to Mishakal, goddess of life
+a nd heali ng. At the heart of the te mple was a statue of the
+goddess holdi ng a sacred artifact of holy po wer k no w n
+si mply as the blue crystal staff. Copies of the fa mous staff
+were created a nd placed i n te mples to Mishakal across
+A nsalo n. Although these copies lacked the full po wer of the
+origi nal, they were no netheless pote nt sy mbols of Mishakal’s
+blessi ng. A fe w still exist i n lost te mples a nd chapels
+across A nsalo n.
+The staff ca n be wielded as a magical quarterstaff, gra nti ng a
++1 bo nus to attack a nd da mage rolls. The staff also does 2d6
+radia nt da mage to a ny perso n or creature of evil alig n me nt
+with who m it co mes i nto physical co ntact.
+S pells. The lesser blue crystal staff has 8 charges. While
+holdi ng it, you ca n use a n actio n a nd expe nd 1 or more of its
+charges to cast o ne of the follo wi ng spells fro m it, usi ng your
+spell save D C a nd spellcasti ng ability modifier: co m mand (2
+charges), continual fla me (6 charges), cure wounds (2 charges
+per spell level, up to a maxi mu m of 3rd level), detect poison
+and disease (1 charge), lesser restoration (6 charges), a nd re move
+curse (6 charges).
+The staff regai ns 1d4 expe nded charges daily at da w n.
+T F B
+H E O RS A K E N R A N D
+Weapon ( mace), legendary (requires attune ment)
+Soth’s Mace is a magical weapo n that gra nts a +3 bo nus
+to attack a nd da mage rolls. O nce per tur n, whe n you hit a
+creature with Soth’s Mace, you may deal a n additio nal 4d6
+necrotic da mage. That creature ca n not regai n hit poi nts u ntil
+the start of your next tur n.
+33333338888888
+T S G D
+H E PELL B O O K OF AL A N R A C OS
+Wondrous ite m, legendary (requires attune ment by an evil- or
+neutral-aligned wizard)
+Duri ng the Third Drago n War, whe n the forces of Takhisis
+last assaulted the world of Kry n n, her forces o n A nsalo n
+were led by a re negade mage na med Gala n Dracos. Dracos
+crafted po werful spellbooks bou nd i n the scaled hide of
+metallic drago ns slai n by the forces of evil. This volu me is
+bou nd i n the hide of a silver drago n with a rou nd e merald
+i n the ce nter of the cover. While attu ned to this book,
+you gai n +1 bo nus to spell attacks a nd a +1 bo nus to your
+spell save D C.
+Whe n fou nd, the book co ntai ns the follo wi ng spells: chain
+lightning, cone of cold, i m molation, vitriolic sphere, stinking cloud,
+a nd su m mon draconic spirit. It also fu nctio ns as a spellbook.
+While you are holdi ng the book, you ca n use it as a
+spellcasti ng focus for your wizard spells.
+The book has 3 charges a nd it regai ns 1d3 expe nded charges
+daily at da w n. You ca n use the charges i n the follo wi ng ways
+while holdi ng it:
+• If you spe nd 1 mi nute studyi ng the book, you ca n
+expe nd 1 charge to replace o ne of your prepared wizard
+spells with a differe nt spell i n the book. The ne w spell
+must be of the evocatio n school.
+• Whe n you cast a n evocatio n spell, you ca n expe nd 1
+charge to i mpose disadva ntage o n the first savi ng thro w
+o ne target makes agai nst the spell.
+V H
+I CI O US O O PA K
+Weapon (hoopak), rare
+A vicious hoopak (such as the o ne carried by Lorry
+Wa n willo w) is si milar to a nor mal hoopak i n appeara nce.
+Ho wever, whe n you roll a 20 o n your attack roll with this
+magic weapo n, the target takes a n extra 7 da mage of the
+weapo n’s type.
+
+===== PDF page 39 =====
+
+A C: H
+P P E N DI X A N D O U T S
+The follo wi ng are the afore me ntio ned ha ndouts available to
+share with the P Cs.
+L G ’ L
+O R D U N T H A R S E T T E R
+G REETI N G S T O T HE H ER OE S OF KAL A M A N ,
+I C P S N R O O N A N D I G A G S R Y I S A A N T N G U O D L F Y A O M T O I U Y L N R T D H G , C . A O Y U O B K R U U N A T I F G G T O E H R H T O A Y S N O W E D U O R U D V L A A G D L Y L S O B O R E R D , I G R I A O O U N N W S D S N V U C E I C O D C H M T
+.
+W ORK T O BE D O NE
+M L Y R O O E A U R T R U D T S R H H S N A A T O L T L T O S H V H , O I E T I S N H N D A T R S C I H T C I E U L H L R A F L S S D Y E I . D W N W E R G L C I L A T C S T I S E T T U L N A P E D O T E D N O L . A T M R H E I W G H S A O A F A T P R L E Y D V A
+BE DE STR O YE D F ORE VER
+W S F T C H I O I A E R T T T R E H A H E I C I L F L N S Y O A D T R S A E E A M L I R P Y I C O G U E A W F S N A E E I T R R R R D D E E T , T A O O C T K O E O C Y E N D R P O F A E U R N B A : O T G U N E E R T T R R N T O A S L H V U O E T E S R L H D D T E T O A S O L R A G K O D S O T T A H U R Q R I
+.
+O N CE A N D F OR ALL
+Y Q T E A D A O O R Y O N U U E W E E O D A S E U M M R T N , N U D H ’ F B S M S E S O U T A R F T T B A A D C N A I V L H O L O A E L M A R C S D L U I K L A O . T S I T E R N A W S H I N S O I E , C T A M S R L E A H P E T O R O A H N E W U M I C T U S I I T T S F S I H G D T C H E U S W L A L N P L E O A O O O R Y T T N D G D . H E O C Y . N O W O I N OU E U U M O Y R O S E T T K U , N H S T S C P O A O T W I
+A W C HI R L L I S T E O T R N D I E G O S N T W ’ W S N S I F H T A T O H L R O L T M . W L Y Y E R R L E A E . F A T T D T T E H E I R E R T , . T B C Y H O O A E O U R K E C H F C A U A L V O T L A E N Y C T . R L A I Y E T N S C H E S M E I , R V
+MI N D WIT HI N IT S PA GE S
+T C S N K E H A I I E E T K N A O S S G C L L E P O Y C R A T I S O H S E M N S D H A T B L . E I I Y T V T E S A E R H M . A E W V I C O E T S H L A M E E L A A L D N N A E F D M A N R U R I A L O T T E M I M T E F T S A D H W C E O A T L L A S A A T D M M H A U Y N A L I T S E N A
+D P U A R R G G E A A H R I D M F K R E O E P M I T S H E A S N E A L B A S N C D E S S S O N O C N E T A
+W IT H H O N
+OR,
+LOR D GU NT H AR UT H W I STA N, KNI G HT
+T M W P O A I A R T R L Y H I E I N T T N G T H E E T Y R H O E K U W I I D T N T E O H G F P T E F R N H L I E S O E E S W M T E I O R G F A Y H N T D K I W A E O T L S R H A T D E M R S H A E E N R I , O S E S S TI O L F L
+,
+V A D O E N U R E K R E . Y E C O P O S U O N F T F M O H R R A O Y A N T N T H H D A E A T R V I H E E I O , S N W A I M N W T I I D N N T I E H O O S N N T S L S H Y E E D T A , H D R E E E I R A C B E T A H O , N U C K N A A N D I N S G T S S H O U T R O E T H
+R Q I N U G E N C E A M E H A H N E N I R ’ C A S S D K N E T O D K D S E W . E A N E O T I P F H H , H T O A E D H V M X R E E E T A I , C N G N A O O A G N T N UI A D A S U C S . R L T H I Y H D T S O H W M R E H I I K A T C R C T Y Y A F N R T T I N E A O R C M O E L O A F Y I R T S N D H H I M S E A I S R T C O E F Y V O I T U L H , E
+I W O T R E W E I M R T S K B E O H I E N H E N L S F A E Y I U V B D R C E A L C S S U W T E R I E . E S T T P S L H H O F A E A N R U S D L B T Y A O E I L L ’ T D N U L S H I E T ’ A D C S I H L U N A S A N C D T P D E N A I A Y R O T N B , K C N E G H E H T P I A A W O N O S N E F G W D E E M T N R R K A H , U A T E D T N H C E H D E S O L O A U R E B L L V A S D E D L I S G R U N T O S E F E U P N L I R E S L A R E S L E D S - Y
+.
+PA S S
+V , R A E E T L L D H M A T A T W Y E W S O B K U E I N R T V O I I E N W V M V E A S A D L . B U I O A N T U H B T L T E E H L F E I O C R L R LI U S D B T E R S S I A S O T R T O Y A H U , O S N F H H D I O T E S R H R T E L S I T T F H A E R N I E , D G A I A T H N N I G D S E HI S
+N A O I W T T K A O H O S L I F E W S A N T M T A H I R I R L U T Y O S S H U T N E E N I H D D R I , L S T O P O I O O L T L S M H - S . E I T F B H A K L A T Y N T E I D T G S H H Q E O T U T S L E H A F S S T O G T L A T L V P O O E E W R D T I E S O N S O G T N L R T A T O H D O Y E Y T HE
+T OF T HE TRUE K NI G HT
+.
+HE F A CE OF S OL A M NI A A N D S OT H I S T HE I NFE CTI O N
+.
+N D F OR ALL
+OF T HE R O SE , ISLE OF S A N CRI ST .
+33333339999999
+
+===== PDF page 40 =====
+
+T T L S , K
+H E A L E O F O R D O T H NI G H T O F
+R
+T H E OS E
+TThhee ffoolllloo wwii nngg ddooccuu mmee nntt iiss ccoolllleecctteedd ffrroo mm oorraall aaccccoouu nnttss
+ggiivvee nn ttoo BBrrootthheerr TTeelliiuuss rreeggaarrddii nngg tthhee lliiffee,, ddeeaatthh,, aa nndd ddoooo mm
+ooff LLoorrdd LLoorree nn SSootthh ooff DDaarrggaaaarrdd KKeeeepp,, KK nniigghhtt ooff tthhee RRoossee,,
+llaatteellyy ccaalllleedd KK nniigghhtt ooff tthhee BBllaacckk RRoossee..
+T N A L H O P O E T P R E R R E D O E N X C I A S E M S N O A T T T 9 E H C 1 L A Y 2 T W A A I. C 5 S L A 5 Y . B S Y O ( M E R S I A N C C R H I S D N O I L P S T A R A H I R E S O S T R N E A R T R O O E R A T T C S H H U E Y E R
+S
+O K R O F N A F I O N P T G T K A H H H L E O T A L F S N U S Q T N U K W H D I N O I A R R P E G S D R D H , O T . T U V I H N O U N E P F D C E O O E T R N N . H L E S Y K F N O O R I D L T L O A G H U O S H ’ E T S G W I , H H C N T T O E G O H R L M E S P G O T L E I O F E R T T T L I A H W E O ’
+T
+C M D M T E S C U N T E I E O R T A H N S S N I D R E R H T E S S T I A A R E D L E S M K N E D A O A O S T S L N F A U S A O I Y T T S L L W R F K A S T H A O O R M H O N R M O I O N I M F G I O S M N A N S N T B T . S G E I H U O U E T T M L R E H V F A G Q . I L O D U A V L A I I I Y N L S C D N D O O K R G L I L G W H Y D A I L I S E N A S I C P G D N E O D C R D C O I E I O E T L V A C A N E M ’ E I T A S P D N T O S A T E R S S N W S I S U S A H R O E T A P V N W N R I H R
+T
+K M A O A C H R R C I E R U N Y S E N E X E H D A I ’S C S S T D M O E D I T E A S H T T T A H I R I N E . L S S O S P O E F I N S T O C H L O E D U E R D . T E A O T T H F H E I H O R A F V M I S A N R O G R T I H M A U ’S G
+U
+A W W S H U I L E M C T R I H M S M A T A W R E T A Y N E S L E Y K P X , E L E R A C N S C U O , T E T I D H K O N N U I W N . G A D H S E T S R O C T O O S H F I N E V T E I G H S C E E C T A E B S P D Y E W , D O S S R T J O D R U L I . S P A T P I M E S C N O I D E T C H O
+U S C O D N A F O E F T C T A A T A I C T H C H T H O L E T H R Y F H A S D E U I A N V L M T N D E G N B H W D I T I U T A F T S S O E M T . N W Q A H A U A N A T E S I T S A O T W C N W A C E , Y W O R L A U E A S S N I O T S T D A O H G B F O ’ I S Y N O V E O H T W L N I I O ’ F S S T E U O N E WI I F R T F S O R H E L O A E L ’ D N S D A . D E F U T O G R S I H R O E V T
+S
+T F B R O E E L E U P L N B O O R S T W T E R E E I Q D D U G . E G T N E H T R T A H E T E E D V T F E H L W N E A H T E S M N K E E C S T E A P H N R E N A W O F G A I T E E S D R B E S Y T H H F M A R U K O L O E L U U Y N N G T H K V A I N I T O N O H L W E E S N N T , T R K L U B E Y C U E K T
+E F A U T V U D O E N I C N I R R A C S S H N L N U O A H O I G E I B L R S T A S Y S T S D Y A I T E L T R C N A I R A O R D F N G L I S E T S R D I M T U A I E A A O B G T V S S Y D G E N E , E E D R U T I . H A S N R K T E R T D A O H E T E V H L T P W E K A E H W A O L N D A R I S E W T T H R G A I A C S I S H B T S L O T S O I C N A O , U L N M N D T N I T A G E H D I N D H M M E A , S T A N T P O N I T E I A LO D O H W R D N I R E N N T T H I D B S S I T S S E . F S H S P Y O I O E L O K O R S F S K K N I N T I I E T D E H S L A L G S E T B V H H O T I H E A T W F A E N N M S E L D R S A G P L K W O E E
+44444440000000
+E R Y R R E N E W A N R D R I T T L A I Y R 0 N ) G . D G A EB O A F R A T D I T N H M I G S O T U D H N O E T C AI A U N D M O E R P N E T T I GI I O N O N N T O H O F E F A Y K E C N A I A R L G E H P N T R D L E A U V R N I D O M U A S R LY KIN G
+O ’ S N W I O E F N P O A R D F L L O T S O H H O M I R U Y O D S N T I A D K O , O N N F N I D B E , G D I I H H N N A T E F R L G L Y G U W E E A T L A N A E R S T I R V I A D A A W L T L E E S K D D , H E O E T H T U P O E O , S L E T W A A . H A N E D S D Y R T G A H R K N E O A K R N R I T O U N E L F N D E E R K T S N H I H G E I L G P H A T D O R F I A
+R I N R H S A E V E A I S L T S R N S A E E S O P G D N S N O O Y T C R E T T U E T A H E L O T Y G D F A T L T L A O I A F A O N V O R D R D K E R N O I D S U M P A A M I R S N A B F S O N E O A E N I T L T R E L V O H H E E O T A G ’ D S F N T O R E T S T S H M O I U H E A I E B S A L P S T S V R R S C R E A S O A E O N Q A U D U S E U Y L U P T S E S , C L T N I E E B I N T N U ’ A S A T A T T M N C R H E T M I O E H H D A L A E E Y L R I P I T R L R F I S E . A O A O S I R L G N D O E S T E F H O E F
+S G R E D F I E T R R O E S O T D K W P K I L O F A R E I C N E A N R S E E E S V U E O N R C T L A H L E A A T R W E . H E E K T H S M E I A G F H G T L T E A R L D E L R G I A A A D LL Y F Y A MILY
+O H B F F Y A O N R R T D A C H N E E H K S I I , . S N T TI K E T N R I L V E G E S H N , T T I S A O N F N D L E L O D F A N T H D O I S S D , K A A N N R I D G G A H S T A E S R N D T L E E N D K E C E B E Y P D , TO
+T V O M C E R H E E N I R R B V T Y O E C O D D O L E H M A A I P T D M A O V Y I N U I S I N N I O S D N O I T E N A K S R R O . F L I F R W T N A O H L T E M E H S Y I N E T M D S I W P I U E N R N S R E G E T D H E T A F A N O K O B S A L L P L E L E R S O E W T V W B H O I E Y O N N C T G A T O N O N T S L V H I D O E N T H C H E E ’ R S
+T K P B , Y T A C H A N O E N N S K A S E N L U A I O M R G I N T H N . H T G Q S A U A B T A L E L K E E S R I R , W E I I N B T GI O L H E I N W N G C . B O D E N LI A F E L R V A G E G A D R A A R T T D O I O H N K A E V E E P
+E R E L L N O N I I R A F O M I H V N G N E E S R E H G C N E H ’ T E H S E C S A W E K T D E I N E D H H I I V M R E A N E G E B O V H D C R N E T T A C A O H T L L E B C E M U H S E E P N E B O F E A D I E T N N G R E O I I W E R I N S N O E T D . , E N N T A E W O S T E H N E N E E S L L O L S Y A S F T W E S I T E I D N P O F E S U I A K D O R N N R L A S I E R D T S T A W K E U H H F E N R E M T E D S N E E T R S N E R T E S T N A O I G T . I F S S H O O E S T R N A H . . E
+
+===== PDF page 41 =====
+
+K ’ J
+NI G H T S O U R N A L
+Fou nd i n Area D6/South west Barracks.
+T HE J OUR N AL OF C OL M F AR OL D , KNI G HT OF T HE C R O W N
+1 4 T O F D L A E Y U R W G A R S E E A N , T H 9 RI 6 L 1 L I I N . G A . DAY I N DEE D ! MY C O MR A DE S A N D I WERE
+T M A N R Y P O A P T L V R O E H O R L E A I D S C N I H G T S E A P D T O W E , T E , T W S E A T E D N H D W E I S T A M W H R E O D K L F E O O W R L A O L D N M O D E S W N E O O R D T S D H H H E I O T R U M O E TI D I W N N A U T R G S O D I T N B P O A F A T R L A T I L L A G E E N R H T . T T H . . A S A M S Y W H L W E O E N R D DI D
+WE F OU N D A GR OUP OF ELVE N M AI DE N S U N DER ATTA CK BY O GRE
+R M O C M F A A E A I T R S T C D C U H E H Y A E R L , F S T C I O A . R E R L L E S T O A H , B T U E O U U R T N R B L E R S Y O U S W N T M O E E B I R E S N O D F O F S O G R R M A T E V B A H E R N E T U S H I U M H E S S I A E I P R A S D E A E S G A N N T N O D S D O G D D A W I S V A F S C E I S C R I G F A U P L H P L N I T I E H G , N S A H E B . R T U . . M T B E Y T D W W E H P . E E K A Y I S L L U A L W F D E F E I D E R N R E E T E ’ H N S D R O E N E O
+RI G HT N O W, WE ARE C A MPE D O N T HE PL AI N S E A ST OF T HE
+V I N G A AR D R I VER A N D I A M WRITI N G T HI S E NTR Y BY T HE LI G HT OF
+S OLI N ARI T HR OU G H T HE D O OR OF MY TE NT . OUR DE STI N ATI O N I S
+S L B T E O I R A LL U D TI P S F A U O L L T A H E N L . T F H H A G E I S R H , L A I S N B A E D M L E I E C E I D V D E I E , S D O A L T LT O D H E E O , U S B C G A O H C R K T W T E O O N M E D U S A O T R F G P T A R H A O E R CE D M E AI D K D E E E WI N P T S H S , O O A UT
+H I S L O P R H D Y S SI C O I T A H N S M AI A D Y T T H R E E A L T A H D E Y R ’S . A NKLE WA S BR OKE N . TO MY E YE S ,
+S HE APPE ARE D T O BE SLI G HTLY FAV ORI N G IT , BUT IT I S N OT MY
+PL A CE T O C O NTR A DI CT MY L OR D . HE K N O W S W H AT C OUR SE OF A CTI O N
+I S BE ST. IT I S MY DUT Y O NLY T O O BE Y.
+2 0 Y URT H GREE N, 9 6 2 I. A.
+O T B F H H R A N A E O N C C D M K E V S I T A A N H N S G E G H A N O I A A L , N A K D , E R W E D T I S A W C P L O L E R E I L T A T I E H A E N B F A . R T T B E A Y H T I R O E T C W R D H A E E N M A S U L R C I B C U O I A G H U N R H N E H T G D L A Y T O S A F H H E R C O S H O L D A A D A O R N L I M I M G N S N Y E G E A D L P R F I I S E I N . N R A . E T S T O , O O N L I U L I I R G K T H E T C T L A H , E E M M R T P Y I O M O E E N S .
+C I T H O C L A U W D R H R G E U S E N E S S D L . T O T H R H A W D T E H E J S W N U E O D L T G M O H E U R S S D W T A F S I S O N O R T A T E R F H R R O V E O W E L S A N T S S E E D A C T N , O O D N I S D L D I A E I V A M D E R N S N E O . O D U T R A W B L S H E O E L R A I N D E C , M V U E A I R R T D D A I H E D D E R O E N C R O , T
+H E SI WE T A T T R E I . E D NO T N O E R O E F S C U U S E D L I O D R . D S OT H WIT H OUT BL O O D S HE D , BUT TTHHEERREE
+WERE SI MPLY T O O M A N Y K NI G HT S GU AR DI N G HI M . WHE N T HE Y DRE W
+S F O W R O E R V D E S R , TA C I A N R T A E D D O C W I O T R H D T ER H E E D BL U O S O T D O O A F T T M A Y C K F . E LL NO O W W S M . Y H A N D S WILL BBEE
+LOR D S OT H A D DRE S SE D U S ALL . HE T OL D U S T H AT T HE C H AR GE S
+A G AI N ST HI M WERE FAL SE , A N D T HE JU D GE S WERE PER SE CUTI N G HHII MM
+F B W O I O T O D R U H L D E I T D R N H S F E G I O T R R O W E G O O I R K V W E E N C C O U G O M S A M F I P T O N L H R . I T E C I I H L T E I N V I T E H N O I S L S T D H W E W U E I O S R R W T D T E H R S R E A E , T A B F C T U O H T H R E E C R M E Y K Y D N I A S T N G O O H D U T L T T S A H S K D T A E I T O L . I L P N T G S AA S H LL HH E T II AA H VV DD E E II E I RR NN R EE SS ..
+IT I S MY DUT Y O NLY T O O BE Y. WH AT EL SE D O I H AVE LEFT ?
+S ’ J
+E R V A N T S O U R N A L
+Fou nd i n Area B12/Serva nts’ Quarters North ( Wo me n’s
+Quarters). A s mall perso nal jour nal lies tucked i n a mo ng
+rotted clothes. Most of the pages are too faded to read, but
+five e ntries are still legible:
+2 7 Y U R T H G R E E N , 9 6 2 I. A.
+LO R D S O T H A N D T H E K NI G H T S R E T U R N E D T O T H E
+K E E P T O D AY LI K E T H E Y W E R E R A CI N G T O O U T R U N
+S A R G O N N A S HI M S ELF . LO R D S O T H W A S S U P P O S E D
+T O B E G OI N G T O A N I M P O R T A N T M E E TI N G B U T N O W
+T H E M E N A R E S AYI N G H E W A S A C C U S E D OF T H E
+M U R D E R OF L A D Y KO RI N N E !
+9 F L E U R G R E E N, 9 6 2 I. A.
+ALL T H E O T H E R S E R VI N G W O M E N A R E W HI S P E RI N G
+N O W . EV E N T H E M E N A R E W HI S P E RI N G . AF T E R
+L A D Y KO RI N N E DI E D , CA R A D O C W O UL D N ’T L E T A N Y
+OF U S S E E H E R , E V E N T O S AY G O O D B YE , A N D T H E N
+H E O R D E R E D H E R B O D Y B U R N E D ! TH AT ’S N O T T H E
+S OL A M NI C W AY ! SI R C A R A D O C S HI V E R S M Y S KI N .
+H I S E YE S A R E S O C OL D A N D FL AT. I D O N O T D O U BT
+H E W O UL D B E WILLI N G T O C O N C E AL A M U R D E R IF
+L O R D S O T H A S K E D .
+2 8 G IL D E M B E R, 9 6 2 I. A.
+TO D AY I S SI X M O N T H S SI N C E T H E SI E G E B E G A N .
+E A C H M O R NI N G B EF O R E I B E GI N M Y D U TI E S , I L O O K
+O U T T H E S O U T H WI N D O W AT T H E R O W S OF T E N T S O N
+T H E O T H E R SI D E OF T H E C H A S M . I W O N D E R IF I E V E R
+S E R V E D A N Y OF T H E K NI G H T S W H O A R E C A M P E D O U T
+T H E R E RI G H T T HI S M O M E N T A N D SL O WLY ST A R VI N G U S
+T O D E AT H . MY M O T H E R AL W AY S T ELL S M E H O W L U C K Y
+I W A S T O C O M E I N T O M Y L O R D S O T H ’S S E R VI C E B U T
+N O W I’M AF R AI D I MI G H T DI E I N HI S S E R VI C E T O O .
+2 0 D A R K E M B E R , 9 6 2 I. A.
+LO R D S O T H ST R U C K W I N N Y T O D AY. HE HI T H E R
+S O H A R D T H AT S H E F ELL A N D C R A C K E D H E R H E A D O N
+T H E FL O O R . TH E R E W A S E VIL I N HI S E YE S . TH A N K
+T H E G O D S T H AT L A D Y IS OL D E W A S T H E R E T O ST O P
+HI M , O R I F E A R H E MI G H T H AV E KILL E D H E R . I’M S O
+H U N G R Y . I W O UL D S N E A K A W AY I N T H E NI G H T IF I
+C O UL D . BU T W H E R E C A N I G O ?
+A ny P C who makes a successful D C 10 I ntellige nce ( History)
+check recalls that the Cataclys m happe ned o n 3 Ne wkolt, 963
+I. A., three weeks after the last e ntry.
+44444441111111
+
+===== PDF page 42 =====
+
+V ’ J
+ISI T O R S O U R N A L
+Fou nd i n Area B2/ Guest Roo m South.
+2 D EE PK OLT, 9 6 2 I. A.
+I E T T N H I S J A T H O G Y A I A V T R E A H D M E O E F N H H T S E E O , R N S T E P O L , I O T A A N A L D L L G I M E T I I D Y R C E T O A O I F N T V T S T I H H S E E I I X N T F Q K A U D I O M A S F E I R D T I G E S L A O A A W R R R H D C D E H N I S K T E I O E E T C S P H T H , U . A R T L E O L B , U T D W A E A N N L P D O K A R T W T O .
+L B A E A S E D N D Y O D S E I S F O F T I S H C O U H L T T A H . S ’ S T HE P A R E K R E H S N A O T N N O D A L M H A E P I R H D Y S B S E I F D C U I . S A S N H E , O R V IS E P T R R V E A H G N E N R . A I N C C O P Y N R S A H T Y A A T S N O TLY ,
+P AL A DI NE NI G HTLY F O R HE R WELL -BEI N G , BUT IT SEE M S IT
+I S HI S WILL T H AT S HE E N DU RE S T HI S P RE SE NT CI R CU M STA N CE
+W I T T H H O E UT M O HI O S D C AT O M T F H O E R T K . EE P I S O P P RE S SI VELY G RI M . THE
+SE R VA NT S A N D K NI G HT S FE A R F O R T HEI R L A D Y , F O R S HE I S
+BEL O VE D B Y ALL .
+SOT H ’S SE NE S C H AL , SI R C A R A D O C , I S T HE O NLY O NE W H O
+A P PE A R S O BLI VI OU S T O T HE M O O D AT T HE KEE P. HE I S A R AT HE R
+O DI OU S M A N A N D ME RELY BEI N G I N HI S P RE SE N CE SE R VE S T O
+C HILL M Y BL O O D . I H AVE HE A R D RU M O R S F R O M SE NI O R K NI G HT S
+T H AT C A R A D O C WA S O N CE I N VE STI G ATE D F O R T HE MU R DE R OF A
+H ALF -ELVE N MILK M AI D A N D A H ALF -ELVE N B A R D, BUT A P PA RE NTLY
+N O CLE A R E VI DE N CE C OUL D BE F OU N D . IT W OUL D N’T SU R P RI SE ME
+T O LE A R N T HE RU M O R S WE RE T RUE.
+4 D WH E I E L P E K O S L H T A , R I 9 N G 6 2 A I C . U A P . OF WI NE WIT H O NE OF LO R D S OT H ’S
+SE R VA NT S , I A SKE D T HE OL D M A N W H AT S OT H ’S F AT HE R H A D
+B S E MI L E O V E G T E N H H N T L ’ I S H W K A O E F V . A M E T E H T N T H E . A E R K E H O H E L N A D E D A V F S A E T E N E R F R I V O I N N H N S I D I G S N N E U M F S A A A T S T N E H F D E H O R A T R I D H N D A L T R A T I U N T HI K H G I S E H N E L Y G D A O , S U A G T N N A G R D M E E B T R G L O I A L S N R D O G D T , M . H E A N D
+H A H D I B S E C E N O M S M U E S N P T E S C T S E P D A R O K F E D M U M R Y D E C R U I R N I G O S T IT W Y O . H S A I L R F - C E A L R V A E D S. O C NO W
+I MI H ST AV R E E S L S E E A S R N . E I D F T A H A M T I S A T R Y E N S KE S L L OF S H O I T S H H M A A D Y P H R A O V D E U C H E A D D H EL AL V F E - N
+ELVE N C HIL D RE N, T H O SE C HIL D RE N MI G HT P R O VE P R O BLE M ATI C
+F P IL O O L R S E S L G I I O B T R L I E D M T A S T H E O A T T S H I C ’ B S L A I R C N L A G A D I S O M C T O T M O I S G E D H C T A U R R H E G A A S V A E O R T D M H U ’ R S KE D E E ( R A P E . N D D I S T S I H T O U T S H ’ H S I S O O W N W N )
+SE AT OF P O WE R ?
+5 N D O EE A P M K O O U L N T T , O 9 F 6 R 2 A T I I . O A N . ALI ZI N G C A N E A SE M Y SU S PI CI O N S . I
+MU ST G O T O LO R D S OT H A N D I NF O R M HI M W H AT I SU S PE CT HI S
+SE NE S C H AL MI G HT H AVE D O NE . LO R D S OT H I S F A M OU S F O R HI S
+I NTE G RIT Y A N D DE DI C ATI O N T O T HE M E A SU RE. HE WILL WA NT T O
+TAKE S WIFT A CTI O N.
+44444442222222
+A D: L S
+P P E N DI X O R D O T H
+B
+I O G R A P HY
+Si nce Lord Soth’s creatio n, nu merous authors a nd ga me
+desig ners have co ntributed to or altered the lore of his
+character, resulti ng i n several co ntradictio ns. This adve nture
+aattttee mmppttss ttoo ssyy nnccrreettiizzee tthhee vvaarriioouuss ii nnccaarr nnaattiioo nnss ooff LLoorrdd SSootthh
+ttoo mmaaii nnttaaii nn aass mmuucchh ooff tthhee eessttaabblliisshheedd ccaa nnoo nn aass ppoossssiibbllee..
+SSoo mmee cchhaa nnggeess wweerree mmaaddee ffoorr tthhee ssaakkee ooff nnaarrrraattiivvee ccoohheessiioo nn..
+AAppppee nnddiixx FF ccoo nnttaaii nnss aa ccoo mmpplleettee rreeaaddii nngg lliisstt ooff nnoovveellss aa nndd
+sshhoorrtt ssttoorriieess tthhaatt ffeeaattuurree LLoorrdd SSootthh aass aa pprroo mmii nnee nntt cchhaarraacctteerr..
+BB W L
+EE FF OO RR EE T H E A R O F T H E A N C E
+LLoorree nn SSootthh wwaass bboorr nn ii nn 5500 PP CC (( PPrree-- CCaattaaccllyyss mm,,
+aapppprrooxxii mmaatteellyy 440000 yyeeaarrss bbeeffoorree tthhee eevvee nnttss ooff Dragonlance:
+SShhaaddoo ww ooff tthhee DDrraaggoonn QQuueeeenn.) He was bor n i n the provi nce
+ooff KK nniigghhttlluu nndd ii nn tthhee nnaattiioo nn ooff SSoollaa mm nniiaa.. HHee wwaass tthhee llaasstt
+ddeessccee nnddaa nntt ooff aa nnoobbllee llii nnee ooff SSoollaa mm nniicc KK nniigghhttss tthhaatt hhaadd
+dd wwii nnddlleedd ii nn wweeaalltthh,, ii nnfflluuee nnccee,, aa nndd hhoo nnoorr tthhaa nnkkss llaarrggeellyy ttoo
+SSootthh’’ss ssccoouu nnddrreell ffaatthheerr,, AAyy nnkkeellll..
+WWhhee nn hhee rreeaacchheedd aadduulltthhoooodd,, SSootthh jjooii nneedd tthhee KK nniigghhttss ooff
+SSoollaa mm nniiaa aass aa KK nniigghhtt ooff tthhee SS wwoorrdd aa nndd bbeeggaa nn rreebbuuiillddii nngg
+hhiiss ffaa mmiillyy’’ss lleeggaaccyy aass wweellll aass hhiiss ffaa mmiillyy’’ss aa nncceessttrraall hhoo mmee,,
+DDaarrggaaaarrdd KKeeeepp.. SSootthh wwaass bbeettrrootthheedd ttoo LLaaddyy KKoorrii nn nnee GGllaaddrriiaa,,
+tthhee ddaauugghhtteerr ooff aa wweeaalltthhyy aa nndd rreessppeeccttaabbllee SSoollaa mm nniicc ffaa mmiillyy,, ii nn
+aa mmaarrrriiaaggee ooff mmuuttuuaall bbee nneeffiitt ffoorr bbootthh ppaarrttiieess..
+YYeett tthheerree wwaass aallrreeaaddyy aa sshhaaddoo ww oo nn SSootthh’’ss hheeaarrtt.. TToo sseeccuurree
+hhiiss ccllaaii mm ttoo DDaarrggaaaarrdd KKeeeepp,, hhee oorrddeerreedd hhiiss lliieeuuttee nnaa nntt,, aa
+KK nniigghhtt ooff SSoollaa mm nniiaa nnaa mmeedd SSiirr CCaarraaddoocc,, ttoo mmuurrddeerr hhiiss oo ww nn
+iilllleeggiittii mmaattee hhaallff--ssiibbllii nnggss..
+WWhhee nn tthhee rreeccoo nnssttrruuccttiioo nn ooff DDaarrggaaaarrdd KKeeeepp wwaass aatt llaasstt
+ccoo mmpplleettee,, tthhee ccaassttllee ssttoooodd aass oo nnee ooff tthhee ggrreeaatt aarrcchhiitteeccttuurraall
+mmaarrvveellss ooff AA nnssaalloo nn.. SSootthh mmaarrrriieedd LLaaddyy KKoorrii nn nnee ii nn aa nn
+eexxttrraavvaaggaa nntt cceelleebbrraattiioo nn aatt tthhee KKeeeepp.. TThhaatt ssaa mmee ddaayy,, SSootthh wwaass
+aacccceepptteedd ii nnttoo tthhee rraa nnkkss ooff tthhee KK nniigghhttss ooff tthhee RRoossee.. NNoo ww SSootthh
+rruulleedd oovveerr aallll ooff KK nniigghhttlluu nndd.. HHiiss rriissee ttoo ppoo wweerr wwaass ccoo mmpplleettee..
+Soth set hi mself a ne w goal: securi ng his li ne by fatheri ng
+a n heir. Yet he a nd Kori n ne were u nable to co nceive, a nd
+Soth eve ntually withdre w his affectio ns fro m his wife. I n
+desperatio n, she visited a woods witch who told Kori n ne
+that she would co nceive a child but the child’s out ward
+appeara nce would match its father’s soul. That night,
+Kori n ne we nt to her husba nd’s bedcha mber a nd a child was
+at last co nceived.
+The next day, Soth left with his retai ners to atte nd a
+meeti ng i n the city of Pala nthas. Alo ng the way, the k nights
+e ncou ntered a party of you ng elve n wo me n u nder assault by
+a ba nd of ogre raiders. Soth a nd his k nights leapt i nto actio ns
+a nd drove the over matched ogre brutes a way.
+Soth was i m mediately s mitte n with o ne of the acolytes,
+a beautiful a nd pious Silva nesti elf maid na med Isolde.
+Isolde a nd her elve n co mpa nio ns were acolytes-i n-trai ni ng,
+traveli ng to Pala nthas. She had bee n i njured i n the attack
+
+===== PDF page 43 =====
+
+a nd Soth i nsisted she retur ned with hi m to Dargaard Keep
+at o nce so she might be treated by his perso nal physicia n.
+Isolde, s mitte n as well, agreed.
+O nly o ne of her co mpa nio ns, her devoted frie nd Leedara,
+tried to dissuade Isolde fro m leavi ng with Soth. A nother
+o ne of her co mpa nio ns, the a mbitious a nd sche mi ng
+Mara ntha, e ncouraged Isolde to acco mpa ny the po werful a nd
+i nflue ntial k night.
+Soth a nd Isolde retur ned to Dargaard Keep a nd, upo n her
+recovery, she was i nstalled as Lady Kori n ne’s ha nd maide n.
+Soth a nd Isolde bega n a secret love affair as his wife fought
+through a difficult preg na ncy.
+Kori n ne’s labor was lo ng a nd pai nful, but she survived . Soth
+we nt to visit his wife a nd i nfa nt so n o nly to discover that the
+child was stillbor n. Worse still, the child was mo nstrously
+defor med a nd could never have survived outside the wo mb.
+I n a fiery rage, Soth dre w his dagger a nd murdered Kori n ne.
+He the n ordered his se neschal Caradoc to dispose of her body
+a nd the body of the child i n a rushed, closed-casket cere mo ny
+follo wed by i m mediate cre matio n. (Note: I n Dragonlance:
+Shado w of the Dragon Queen, all refere nce to a child bor n of
+Kori n ne Soth is re moved.)
+Follo wi ng Kori n ne’s death, Soth a nd Isolde were married
+before the proper mour ni ng period had elapsed. Ru mors
+bega n to spread that Soth had murdered his wife so he might
+marry his mistress. The ru mors o nly i nte nsified whe n Isolde
+beca me preg na nt. Whispers of Soth’s cri mes reached the
+ears of Kori n ne’s pare nts who de ma nded the K nights of
+Sola m nia’s leadership lau nch a n i nvestigatio n.
+Soth was called to Pala nthas u nder false prete nses. Upo n
+arrival, he was arrested a nd placed o n trial for murder. Soth’s
+perso nal physicia n, u nder the i nflue nce of magic, ad mitted
+that Kori n ne had bee n alive a nd stable before Soth e ntered
+the roo m a nd that he had perso nally wit nessed the after math
+of the viole nce do ne upo n her. Soth was fou nd guilty of
+murder, stripped of his k nighthood, stripped of his holdi ngs,
+a nd se nte nced to death.
+Soth was placed i n a cart a nd tra nsported to the executio n
+block like a co m mo n cri mi nal. The people of Pala nthas
+jeered a nd thre w garbage at the o nce-proud k night. Soth
+was led to the scaffold a nd his head was placed upo n the
+block. But before the stroke could fall, Soth’s loyal k nights,
+led by Werste n Ker n, lau nched a surprise attack. Soth was
+rescued, but several of the k nights overseei ng the executio n
+were killed.
+Soth a nd his me n escaped to Dargaard Keep where he was
+besieged by the Sola m nic K nights. As the siege co nti nued,
+supplies ra n lo w, a nd those re mai ni ng i n the Keep bega n to
+starve. Soth beca me i ncreasi ngly sulle n a nd viole nt.
+Lady Isolde prayed to the goddess Mishakal that Soth might
+so meho w redee m his ho nor. I n a drea m, Mishakal appeared
+to Isolde a nd war ned her of the co mi ng Cataclys m. She told
+Isolde that Soth must travel to the city of Istar a nd destroy
+the Ki ngpriest before he could i nvoke the gods’ wrath. Soth’s
+life would be lost i n the process, but the world would be
+spared destructio n a nd his sacrifice would bala nce out the
+evil he had do ne.
+Soth departed upo n heari ng his wife’s tale. Dargaard Keep
+was besieged by the K nights of Sola m nia, but Soth used a
+hidde n path i n the Dargaard Mou ntai ns to avoid capture.
+Alo ng the road to Istar, Soth stopped briefly at Castle
+Whitsu nd where he met Lady Nikol Whitsu nd a nd the castle
+chaplai n, Brother Michael.
+Lady Nikol was deep i n mour ni ng for the rece nt loss of her
+t wi n brother, the Sola m nic K night Nikolas Whitsu nd. She
+believed she sa w i n Lord Soth ma ny of the virtues she had
+see n i n her brother as well as her late father. Lady Nikol
+offered Lord Soth the full hospitality of her castle but all he
+wa nted was water for hi mself a nd his horse. To tha nk Lady
+Nikol for her hospitality, Soth gave her a n heirloo m of the
+Soth fa mily as a gift, a white moo nsto ne a mulet carved i nto
+the shape of a bloo mi ng rose.
+As Soth approached Istar, he was co nfro nted by a group
+of four elve n wo me n who were s wor n disciples of the
+Ki ngpriest. These were, i n fact, the sa me elve n wo me n
+who m Soth had rescued fro m ogre raiders. Three of the m
+– Mara ntha, Gisela, a nd Joa n na – mocked Soth, telli ng hi m
+44444443333333
+
+===== PDF page 44 =====
+
+he was a fool a nd a cuckold, that Isolde’s drea m was o nly a
+prete nse to se nd Soth to his death so she might be free to
+marry a better ma n. O nly Leedara re mai ned sile nt, feari ng
+what Soth might do to her frie nd.
+Soth aba ndo ned his quest a nd retur ned to his castle. He
+co nfro nted Isolde i n the great hall of the Keep. As she
+clutched their ne wbor n so n, he accused her of adultery a nd
+dre w his s word to slay both her a nd the child.
+At that mo me nt, the Keep was rocked by a n earthquake
+as a fiery mou ntai n struck the city of Istar a nd shook the
+co nti ne nt of A nsalo n to its core. The great hall’s gra nd
+cha ndelier broke free a nd fell, crushi ng Isolde. Her dress
+caught fire a nd she cried out to Soth to save their child. Soth
+tur ned his back o n her a nd took his seat upo n his thro ne.
+With her dyi ng breath, Isolde called upo n the gods to lay a
+curse upo n Lord Soth, that he would d well i n dark ness o ne
+lifeti me for every life his folly had cost.
+The fla mes e ngulfed Isolde a nd the child, the n spread
+through the great hall a nd the rest of the Keep, tur ni ng the
+o nce-glorious castle i nto a to weri ng fu neral pyre. Soth,
+Caradoc, Werste n Ker n, a nd the eleve n other k nights
+who had re mai ned loyal to Soth were bur ned alive i n the
+co nflagratio n. The i n noce nt serva nts d welli ng i n Dargaard
+died as well.
+Yet death was not the e nd for Soth. The gods heard Isolde’s
+prayer a nd Soth a woke as a n u ndead death k night. Those
+who had aided Soth i n his evil shared his doo m. Caradoc
+a woke as a ghost without a physical for m. His other t welve
+retai ners were raised as u ndead warriors, mi ndless serva nts
+to Soth’s will. The elve n wo me n who had th warted Soth’s
+quest to destroy the Ki ngpriest were cursed as well. They
+died i n the Cataclys m o nly to a wake n i n Dargaard Keep
+as waili ng spirits co nde m ned to serve Soth a nd to si ng to
+hi m the so ng of his da m natio n, night after sleepless night,
+through all the lo ng, dark ce nturies.
+The provi nce of K nightlu nd was nick na med Nightlu nd
+follo wi ng Soth’s do w nfall. He re mai ned i n his Keep, a malig n
+prese nce loo mi ng over the e ntire regio n like a dark cloud, a
+re mi nder to all the pe nalty for breaki ng o ne’s sacred vo ws.
+Follo wi ng his tra nsfor matio n, Lord Soth briefly appeared
+outside the walls of Dargaard Keep a year after the Cataclys m
+i n the vici nity of Pala nthas. He had sought out Lady Nikol
+Whitsu nd to seek her aid i n e ndi ng his curse. He eve n stood
+by her side to defe nd the Great Library of Asti nus fro m a
+fa natical mob. But Nikol could not a nd would not help Soth.
+His pu nish me nt had bee n well deserved. Soth retur ned to his
+Keep where he would re mai n for the next three ce nturies.
+Dragonlance: Shado w of the Dragon Queen begi ns 350 years
+after Soth’s death. As Quee n Takhisis prepared to lau nch a
+full-scale war o n A nsalo n, she bega n whisperi ng i nto Soth’s
+mi nd, telli ng hi m of the Cataclys mic Fire that still bur ned
+u nder Castle Kala ma n, a nd its po wer to create death drago ns.
+44444444444444
+Takhisis co m ma nded Soth to seize the Cataclys mic Fire a nd
+carry it to the metallic drago n graveyard at O nyari. There,
+he was able to raise a n ar my of death drago ns whose magic
+lifted the Bastio n of Takhisis i nto the sky, creati ng the first
+flyi ng citadel. Soth piloted the stro nghold to Kala ma n so
+it could serve as a lau nchi ng poi nt for the i nvasio n of the
+city. Ho wever, the attack was th warted whe n a group of
+adve nturers used a drago nla nce to s nuff out the Cataclys mic
+Fire i n the Bastio n’s sa nctu m, causi ng the citadel to plu m met
+fro m the sky.
+F S D
+O L L O WI N G H A D O W O F T H E R A G O N
+Q
+U E E N
+Follo wi ng Soth’s defeat at the flyi ng citadel, he retur ned to
+Dargaard Keep, deter mi ned to take no further part i n the
+war. Quee n Takhisis i nvited Soth to a perso nal meeti ng with
+her i n the Abyss. ( Note: This is whe n “Shado w of the Black
+Rose” begi ns.)
+Duri ng their meeti ng, Takhisis atte mpted to cajole Soth i nto
+servi ng u nder Highlord Ariakus, but he refused. He would
+serve u nder no o ne who m he did not respect. Soth made
+a deal with Takhisis i nstead. If o ne of her highlords could
+survive a night alo ne at Dargaard Keep, Soth would agree
+to serve hi m.
+Kitiara uth Matar, Highlord of the Blue Drago n Ar my,
+was the o nly o ne of the Quee n’s co m ma nders willi ng to
+a ns wer this challe nge. She traveled to Dargaard Keep where
+she faced Soth’s u ndead warriors a nd his ba nshees alo ne,
+e mergi ng victorious. Whe n Kitiara met Soth, she challe nged
+hi m to si ngle co mbat. Soth accepted. Kitiara could not defeat
+hi m, but her courage a nd resolve wo n his respect, a nd he
+vo wed to serve her.
+Lord Soth i nvited Kitiara to take up reside nce at Dargaard
+Keep. He eve n i nterve ned whe n Drago n Highlord Ariakus
+follo wed her there to execute her for faili ng to take the
+High Clerist’s To wer. Kitiara told Ariakus that she a nd Soth
+had co ncocted a pla n to kid nap the elve n pri ncess Laura na
+Ka na n, Golde n Ge neral of the K nights of Sola m nia.
+O nce Laura na had bee n lured i nto Kitiara’s trap, Lord Soth
+captured her. She was brought to the Te mple of the Dark
+Quee n i n Neraka where Kitiara pla n ned to offer Laura na
+to Takhisis as a sacrifice. If the goddess approved of the
+gift, Kitiara would ask her to tra nsfor m Laura na i nto a
+co mpa nio n for Soth.
+Soth’s hopes of obtai ni ng a n u ndead elve n co nsort were
+foiled by Ta nis Half- Elve n who helped Laura na escape
+duri ng a chaotic meeti ng of all the Drago n Highlords
+i n Neraka. As the Te mple collapsed arou nd the m, Soth
+atte mpted to preve nt the pair’s escape, but Kitiara e ntreated
+hi m to let the m go, decidi ng she would rather they live with
+the k no wledge that they o wed her their lives tha n die here.
+
+===== PDF page 45 =====
+
+I n the t wo years follo wi ng the e nd of the War of the La nce,
+Lord Soth’s allia nce with Kitiara held fir m. She pla n ned a
+direct attack agai nst the city of Pala nthas. She would attack
+fro m the air with her flyi ng citadel a nd her drago ns while
+Soth attacked o n the grou nd with his skeletal k nights. Soth
+was eager to exact reve nge o n the city that had mocked a nd
+co nde m ned hi m.
+Yet Soth secretly devised a ne w pla n to obtai n a n eter nal
+co mpa nio n. This ti me he set his sights not o n a n elve n
+maide n, but o n Kitiara herself. He told the dark elf mage
+Dala mar that Kitiara pla n ned to aid her brother, the elf’s
+master Raistli n Majere, i n the arch mage’s pla n to usurp
+Takhisis’s positio n as ruler of the evil gods. This was a lie.
+Kitiara opposed her brother’s pla n a nd Soth k ne w it. After
+this meeti ng, Soth told Kitiara that Dala mar pla n ned to aid
+Raistli n Majere’s pla n to usurp Takhisis. This was also a lie.
+Dala mar opposed Raistli n as well.
+Whe n Dala mar a nd Kitiara faced o ne a nother duri ng
+the Battle of Pala nthas, both believed due to Lord Soth’s
+deceptio n that the other was pla n ni ng to help Raistli n
+Majere, whe n actually both wa nted to stop hi m. Dala mar
+killed Kitiara with a wa nd of light ni ng, after which Lord
+Soth arrived to collect her corpse a nd carry it back to
+Dargaard Keep.
+Lord Soth se nt his se neschal Caradoc, no w a ghost, i nto the
+Abyss to collect Kitiara’s soul i n the black sapphire medallio n.
+Caradoc failed, retur ni ng to Soth e mpty ha nded, mea ni ng
+Soth could not co njure Kitiara to u nlife as his co mpa nio n. I n
+a rage, Soth s napped the ghost’s spectral neck.
+Mea n while, the Dark Po wers of the de mipla ne co m mo nly
+k no w n as Rave nloft watched Lord Soth with covetous eyes.
+They had lo ng desired to bri ng Soth to their real m, but
+Takhisis’s will had preve nted it. Furious with Soth at havi ng
+o ne of her favorites killed, Takhisis withdre w her protectio n.
+The mists of Rave nloft gathered arou nd Dargaard Keep,
+tra nsporti ng Soth a nd Caradoc to Barovia, do mai n of the
+va mpire Strahd vo n Zarovich.
+Caradoc escaped Soth’s clutches a nd disappeared i nto
+Barovia. Soth for med a n allia nce with a d warve n werebadger
+na med Azrael Dak a nd a Vista ni mystic na med Magda
+Kulkevich to track hi m do w n. U nk no w n to Soth, Caradoc
+had co me u nder the protectio n of Cou nt Strahd. The
+va mpire atte mpted to ma nipulate Lord Soth i nto doi ng his
+biddi ng by te mpti ng hi m with the mea ns to retur n to Kry n n,
+but whe n Soth lear ned that Caradoc was at Castle Rave nloft,
+he lau nched a o ne- ma n assault agai nst the castle. Strahd was
+forced to se nd Caradoc a way. Soth pursued Caradoc i nto the
+mists a nd e nded his for mer ally’s existe nce at last
+.
+With no desire to retur n to Barovia a nd no way ho me,
+Soth wa ndered deeper i nto the mists. As he did so, a ne w
+do mai n called Sithicus for med arou nd hi m. A differe nt
+versio n of Dargaard Keep appeared there, which Soth
+na med Nedragaard Keep, as did the skeletal k nights a nd the
+ba nshees. Kry n n’s black moo n, Nuitari, hu ng i n the night sky
+above Sithicus.
+Lord Soth ruled Sithicus for several decades, but he gre w
+bored a nd frustrated with his disordered real m. He sought
+to escape i nto the past usi ng magical Me mory Mirrors
+with the u ni nte nded co nseque nce that Sithicus bega n to
+literally fall apart. Soth was retur ned to Sithicus whe n a
+party of adve nturers forced hi m out of the mirrors a nd
+destroyed the m.
+As a disi nterested Lord Soth sat idle o n his thro ne, his
+se neschal Azrael sche med with the lord of the do mai n
+of I nvidia to assault Nedragaard Keep a nd i nstall the
+werebadger as ruler of Sithicus. U nbek no w nst to all, this plot
+was master mi nded by I nza Kulkevich, Magda’s daughter,
+who wa nted to destroy Soth i n hopes that the Dark Po wers
+would i nstall her as ruler.
+At the sa me ti me, three mysterious figures appeared i n
+Sithicus: the Bloody Cobbler, the Whisperi ng Beast, a nd the
+White Rose. All three aided a n adve nturer na med Ga nelo n
+i n his quest to preve nt the destructio n of Sithicus a nd the
+deaths of all who lived there. O nce I nza a nd Azrael were
+defeated, it was revealed that the Bloody Cobbler was a n
+i ncar natio n of Soth’s seco nd so n, Peradur, the Whisperi ng
+Beast was a n i ncar natio n of his first so n, who died na meless,
+a nd the White Rose was a n i ncar natio n of his seco nd wife,
+Isolde De nissa.
+The three figures had appeared i n Sithicus to dra w Soth
+out of his i n ward gaze so he could suffer his pu nish me nt,
+but Soth chose not to participate i n his tor me nt, deprivi ng
+the Dark Po wers of their fu n. They released Soth fro m
+Rave nloft a nd se nt hi m back to Kry n n at the begi n ni ng of
+the Age of Mortals.
+Lord Soth d welt alo ne i n Dargaard Keep for ma ny years,
+without eve n the dubious co mpa nio nship of his skeletal
+k nights or his ba nshees, who did not retur n with hi m.
+Whe n Takhisis, i n the guise of the O ne God, bega n a ne w
+war of co nquest led by her disciple Mi na a nd po wered by
+the River of Souls, she o nce agai n sought to e nlist Soth i nto
+her service.
+Mi na appeared at Dargaard Keep a nd e ntreated Soth to joi n
+her. Lord Soth was n’t fooled by the O ne God’s guise. He
+k ne w Mi na was a serva nt of Takhisis. Mi na offered Lord
+Soth a place at her side. She would lead the ar my of the livi ng
+a nd he would lead the ar my of the dead. Together, they
+would co nquer all of Kry n n, a nd he would be re warded with
+u nli mited po wer. Soth decli ned. He k ne w Takhisis would
+use Mi na a nd discard her, just as she had do ne to hi m. Mi na
+refused to back do w n. Takhisis, to frighte n Soth i nto joi ni ng
+her cause, restored his mortality as Mi na brought Dargaard
+Keep crashi ng do w n arou nd hi m.
+Lord Soth was n’t afraid of death, nor of the eter nal tor me nt
+of the Abyss, nor of the void of Che mosh. Soth had gai ned
+44444445555555
+
+===== PDF page 46 =====
+
+a ne w perspective i n the last several decades a nd realized his
+pu nish me nt had bee n just. Whatever was do ne to hi m was
+exactly what he deserved. Dargaard Keep collapsed a nd Soth
+was buried u nder the rubble. No o ne k no ws whether Soth
+is bei ng tor me nted or whether his fi nal defia nce of the Dark
+Quee n ear ned hi m so me s mall measure of rede mptio n.
+P M
+E RS O N A LI T Y A N D O TI V A TI O N
+Soth was origi nally co nceived as a po werful villai n for the
+forces of light to overco me. Ho wever, as ofte n happe ns, the
+character took o n a life of his o w n a nd eve ntually evolved
+i nto a ki nd of a nti-hero. He has ma ny qualities a casual reader
+might ad mire; Soth is po werful, mysterious, a nd ruthless, but
+he is not a mi ndless killer nor a po wer- mad tyra nt.
+Yet D Ms should never lose sight of the fact that Soth is
+a true mo nster. Eve n as a livi ng ma n, he was a fie nd. He
+ordered the murder of his half-sibli ngs, he murdered his
+first wife, a nd whe n he had the opportu nity to ato ne for his
+si ns, he i ndulged his jealousy i nstead. He allo wed his seco nd
+wife, his so n, his follo wers, a nd cou ntless i n noce nts to die
+for his cri mes.
+Eve n i n death, Soth is still bou nd by certai n rules of k nightly
+co nduct. He must salute his oppo ne nts before battle begi ns,
+he ca n not attack defe nseless e ne mies, a nd he ca n not attack
+u n mou nted e ne mies fro m horseback (or drago nback).
+Soth’s prete nse to wards chivalry is nevertheless a mockery
+of the k nightly values he o nce s wore to uphold. He has no
+co mpu nctio n agai nst orderi ng his mi nio ns to attack u nar med
+or u n mou nted e ne mies. Fi nally, it is a rare oppo ne nt who
+ca n withsta nd Soth’s po werful magic no matter ho w well-
+prepared they might be.
+Whe n speaki ng, Soth’s voice echoes as if fro m a deep pit.
+He exudes a n aura of cold that makes sta ndi ng withi n 5 feet
+of hi m physically u nco mfortable. Despite his malevole nt
+prese nce, whe n i nteracti ng with P Cs Soth should be stoic,
+focused, a nd eve n courteous. He is ruthless a nd re morseless,
+but he is a prag matist, not a sadist. He does not mock,
+a nd he does not joke. He will ig nore a ny atte mpts to
+ba nter with hi m.
+Soth is drive n by his va nity. I n life, he wished to be see n as
+a parago n of k nightly virtue a nd prestige a nd was willi ng to
+break every oath he ever s wore to achieve his goals. I n death,
+he vie ws hi mself as a victi m of circu msta nces, u nfaithful
+wives, a sche mi ng lieute na nt, a n u njust k nighthood, eve n the
+gods the mselves. Although he ad mits his cri mes freely, he
+does not truly hold hi mself respo nsible.
+I n later stories, Soth seeks a wo ma n to joi n hi m i n u ndeath as
+his co mpa nio n for eter nity. This may add a n extra ele me nt of
+da nger to your adve nture. D Ms are advised to be certai n the
+player of Soth’s i nte nded victi m is co mfortable participati ng
+i n this particular narrative.
+T
+A C TI CS
+44444446666666
+T wo pote ntial stat blocks for Lord Soth exist. There is
+o ne specifically for Soth i n Dragonlance: Shado w of the
+Dragon Queen a nd there is a ge neric death k night stat block
+i n the Monster Manual. This sectio n assu mes the D M is
+usi ng the for mer.
+I n co mbat, Lord Soth does not toy with his oppo ne nts. He
+will attack with as much force as possible a nd as s wiftly
+as possible. He is a master tacticia n a nd will be able to
+quickly assess a party’s stre ngths a nd weak nesses. O n his
+first tur n, he will salute the party with his Forsaken Brand
+raised, the n use Word of Death agai nst the most susceptible
+party me mber.
+Follo wi ng this i nitial assault, Soth will attack ruthlessly with
+his Forsake n Bra nd, holdi ng his Cataclys mic Fire attack u ntil
+the P Cs are positio ned for maxi mu m da mage.
+Prior to each of his tur ns, he will use his Lege ndary Actio ns
+to cast spells to do mi nate his oppo ne nts. If Soth is cor nered
+or surrou nded, he will i nstead spe nd o ne Lege ndary Actio n
+to use his I mplacable Ma neuver ability.
+Soth will use his Lege ndary Resista nces co nservatively,
+savi ng the m for whe n he really needs the m. Re me mber
+that Soth has the magic resista nce feature, gra nti ng
+hi m adva ntage o n savi ng thro ws agai nst spells a nd
+magical effects.
+As a n alter native to Soth’s Forsake n Bra nd, he may use a
+lo ngs word i nstead:
+Lo ngs wor d. Melee Weapo n Attack: +11 to hit, reach 5ft.,
+o ne target. Hit: 9 (1d8 + 5) slashi ng da mage, or 10 (1d10 +
+5) slashi ng da mage if used with t wo ha nds, plus 18 (4d8)
+necrotic da mage.
+If Soth is wieldi ng a lo ngs word i n o ne ha nd, he gai ns access
+to the Parry feature:
+Parr y. Lord Soth adds 6 to his A C agai nst o ne melee attack
+that would hit hi m. To do so, Lord Soth must see the attack
+a nd be wieldi ng a melee weapo n.
+He ca n also carry a shield i n his off ha nd.
+Lair Actio ns. Withi n Dargaard Keep, Lord Soth has access
+to Lair Actio ns. O n i nitiative cou nt 20 (losi ng i nitiative
+ties), Lord Soth takes a lair actio n to cause o ne of the
+follo wi ng effects; Lord Soth ca n’t use the sa me effect t wo
+rou nds i n a ro w.
+• Lord Soth covers the grou nd with a layer of ice i n a
+20-foot radius withi n a 300-foot ra nge. U ntil i nitiative
+cou nt 20 o n the next rou nd, the area is co nsidered
+difficult terrai n. A ny creature sta ndi ng o n the ice has
+disadva ntage o n Dexterity savi ng thro ws.
+• Lord Soth si ngs a hau nti ng dirge, i nspiri ng feeli ngs of
+guilt a nd re morse. Every hu ma noid withi n 60 feet that
+ca n hear hi m must make a D C 19 Wisdo m savi ng thro w
+
+===== PDF page 47 =====
+
+or beco me frighte ned u ntil i nitiative cou nt 20 o n the
+next rou nd.
+• Roll 1d6. O n a 6, Soth’s Word of Death ability or
+Cataclys mic Fire ability recharges.
+• ( Alter nate) Soth su m mo ns a skeletal k night, a ba nshee,
+or a night mare to fight by his side.
+Lord Soth will fight to the death. He will never flee, never
+surre nder, a nd never sho w mercy.
+A E: N
+P P E N DI X I G H T L U N D
+A thousa nd years before the Cataclys m, the area east of
+the Vi ngaard River a nd west of the Norther n Dargaard
+Mou ntai ns was orga nized i nto a provi nce called K nightlu nd
+by Vi nas Sola m nus, fou nder of Sola m nia a nd its fa mous
+k nighthood. Rulership of the provi nce was gra nted to Iu nius
+Soth, a co mpa nio n of Sola m nus, as a re ward for his loyalty,
+bravery, a nd service.
+Whe n Lore n Soth, the last scio n of that a ncie nt fa mily, was
+cursed by the gods, the provi nce of K nightlu nd was cursed as
+well. Dark clouds perpetually cover the Dargaard mou ntai ns,
+leavi ng the e ntire regio n i n shado w. The la nd is wild, rugged,
+a nd treacherous, i nhabited by fearso me beasts a nd mo nsters.
+The o nly people i n Nightlu nd are the ba ndits of Broke n
+Be nd, the ca n nibals of Cutter’s Hollo w, a nd dark clerics a nd
+wizards who d well i n their o w n protected e nclaves.
+The regio n nearest to the Keep has bee n aba ndo ned. No
+o ne lives withi n sight of the Keep itself. Eve n a ni mals shu n
+Dargaard Keep except for i nsects, spiders, rode nts, bats,
+s nakes, a nd carrio n birds that see med to have developed a
+tolera nce for the evil aura radiati ng fro m the rui n. Pla nt life
+is like wise scarce near the Keep except for the hardiest trees,
+weeds, a nd grasses. Curiously, black rose bushes thrive here,
+eve n o n the grou nds of the Keep itself.
+D K
+A R G A A R D E E P
+Dargaard Keep was origi nally built by Iu nius Soth o n the
+cliffs at the norther n e nd of the Dargaard ra nge. With a
+chas m protecti ng it fro m the south a nd mou ntai ns o n all
+sides, the castle was virtually u nassailable a nd i ndeed never
+fell u ntil it was destroyed fro m withi n.
+The Keep was the architectural marvel of its age a nd
+re mai ned so for ce nturies. The stro nghold co nsisted of a
+ce ntral structure surrou nded by five to wers with a curtai n
+wall bet wee n the m. The mai n structure was topped by a n
+e nor mous to wer styled i nto the shape of a rose, the sy mbol
+of the K nights of Sola m nia.
+The fortress was built so well that eve n a n earthquake,
+which devastated Nightlu nd duri ng the Cataclys m, could not
+topple it. Ho wever, that earthquake caused a fire withi n the
+Keep that raged through the night, leavi ng Dargaard Keep
+a bur nt a nd blacke ned rui n. I n the subseque nt ce nturies, the
+Keep has falle n eve n further i nto rui n, as weather a nd ti me
+ceaselessly chip a way at what re mai ns.
+D ( )
+A R G A A R D VILL A G E
+The village of Dargaard bega n as a te mporary settle me nt
+for the workers buildi ng Dargaard Keep. O nce the Keep
+was fi nished, the village co nti nued to gro w, beco mi ng vital
+to the support of the Keep as well as the ad mi nistratio n
+of K nightlu nd provi nce. Although Dargaard was never as
+prosperous as Kala ma n to the northeast, it had most of the
+a me nities the Age of Might had to offer, i ncludi ng paved
+roads, public baths, nu merous te mples, a nd a Theater
+of Bra nchala.
+Dargaard was devastated by the earthquake that shook
+K nightlu nd o n the day of the Cataclys m. The streets cracked
+a nd broke. Hu ndreds of ho mes were destroyed by fire. Great
+public works collapsed to the grou nd. Hu ndreds perished.
+Survivors suffered fro m disease a nd starvatio n. Those who
+could flee did so, carryi ng stories of the fire that destroyed
+Dargaard Keep a nd the first reports of night marish creatures
+no w d welli ng withi n. Follo wi ng the first wi nter after the
+Cataclys m, a force fro m Kala ma n was se nt to survey the
+da mage a nd assist survivors. They fou nd the village utterly
+deserted. Those who had bee n left behi nd whe n the city was
+evacuated had va nished without a trace.
+Dargaard barely rese mbles a settle me nt a ny lo nger. Al most
+every buildi ng that survived the Cataclys m has collapsed.
+Nothi ng lives there, hu ma n or a ni mal. Adve nturers who
+have visited Dargaard a nd retur ned describe a ghost-hau nted
+rui n, terrifyi ng by day, deadly by night.
+B B
+R O K E N E N D
+What re mai ns of the village of Broke n Be nd sits at the
+ju nctio n of the Vi ngaard River a nd the Gold River. All goods
+a nd people traveli ng fro m K nightlu nd west to Maelgoth
+a nd Pala nthas or south to Gaardlu nd a nd Le mish o nce had
+to pass through Broke n Be nd. Follo wi ng the Cataclys m, all
+co m merce to a nd fro m Nightlu nd ceased, a nd the village
+was eve ntually aba ndo ned, its ho mes, shops, i n ns, a nd
+docks deserted.
+The village fou nd a seco nd life duri ng the Age of Despair.
+Si nce Nightlu nd had bee n left o n its o w n by what re mai ned
+of the Sola m nic gover n me nt, Broke n Be nd beca me a
+have n for high way me n, river pirates, a nd worse. O nly the
+occasio nal adve nturer, merce nary, or bou nty hu nter passes
+through no w. Ho nest folk avoid the village at all costs.
+Accordi ng to the old stories, a fa mous riverboat called the
+Star of Sola m nus was docked at Broke n Be nd o n the day of
+the Cataclys m. The boat sa nk to the botto m of the Vi ngaard
+River, where it lies to this day, supposedly lade n with exotic
+Istaria n treasures.
+C ’ H
+U T T E R S OLL O W
+Cutter’s Hollo w was a treetop village i n ce ntral K nightlu nd,
+built i n a large grove of valle n wood trees, o ne of the fe w
+places o n A nsalo n where the mighty trees gro w. The village
+was respo nsible for harvesti ng much of K nightlu nd’s lu mber
+fro m the surrou ndi ng forests. Yet as the i nflue nce of Istar
+gre w, so did its de ma nds for ra w materials, a nd the foresters
+44444447777777
+
+===== PDF page 48 =====
+
+of Cutter’s Hollo w bega n to cut do w n their o w n valle n wood
+trees to mai ntai n the supply.
+Whe n the Cataclys m struck, a forest fire ig nited the woods
+surrou ndi ng Cutter’s Hollo w. The people were trapped high
+i n their treetop ho mes. Although the fires could not da mage
+the hearty valle n woods, the fires did destroy the stairs,
+ropes, ladders, a nd other mea ns by which the people of the
+village ca me a nd we nt fro m their ho mes. The reside nts were
+effectively stra nded hu ndreds of feet above the earth.
+Isolated a nd starvi ng, the o nce ge ntle folk of Cutter’s
+Hollo w rapidly desce nded i nto viole nce, murder, a nd eve n
+ca n nibalis m. The Mad me n of the Hollo w, as they are no w
+k no w n, eve ntually ma naged to reco nstruct the mea ns to
+reach the grou nd belo w, but ce nturies of i nbreedi ng had
+tra nsfor med their desce nda nts i n mi nd a nd body. They
+practice stra nge rites led by dark druids, i ncludi ng hu ma n
+sacrifice, for the paga n spirits they believed d well i n the
+highest bra nches of the trees.
+D H
+A R KLI N G ALL
+O n the easter n side of the Norther n Dargaard Mou ntai ns, i n
+what is tech nically Est wilde, a cave like a gapi ng red mouth
+ope ns i nto a passage u nder the mou ntai ns. The passage
+travels o n for miles, follo wi ng no discer nable path. No o ne
+ca n say whether the passage is a natural for matio n, created
+by magic, or carved out by mortal ha nds. The passage
+cul mi nates i n a caver nous grotto of glassy obsidia n. The
+rui ns of a o nce-beautiful city co nstructed with a noticeably
+elve n aesthetic still cli ng to the cave walls. The caver n is
+u ni nhabitable due to the palpable feeli ng of grief a nd despair
+that seizes a nyo ne who steps i nto it.
+I
+R O N VAL E
+Iro nvale was a te mple a nd mi ni ng co mplex co nstructed
+by a prosperous iro n speculator o nly a fe w mo nths before
+the Cataclys m who clai med to have a hu nch that iro n ore
+was about to beco me a hot co m modity i n A nsalo n. This
+speculator was a high priest of Hiddukel, god of thieves, liars,
+a nd grifters. Hiddukel had told his disciple that a disaster
+was about to befall A nsalo n a nd soo n steel would be more
+valuable tha n gold. Si nce the Cataclys m, the worship of
+Hiddukel has bee n practiced o nly i n secret, but his clerics still
+jour ney routi nely to Iro nvale to meet a nd excha nge the souls
+they have collected fro m hapless me n a nd wo me n. The more
+souls a cleric offers to Hiddukel a nd the greater their worth,
+the higher that cleric rises i n their god’s favor.
+L T
+AS T O W E R
+The Last To wer was o nce a guard to wer called Wyrdgate
+which stood at the southeaster n edge of Nightlu nd. The
+k night who oversa w the to wer’s co nstructio n ig nored the
+war ni ngs of the local peasa ntry, who tried to co nvi nce their
+lord that the la nd was foul, but their protestatio ns we nt
+u nheeded. The terrai n surrou ndi ng the to wer collapsed
+i nto a deep si nkhole as a n earthquake viole ntly shook all of
+K nightlu nd o n the day of the Cataclys m. O nly the cru mbli ng
+44444448888888
+to wer itself re mai ned, teeteri ng precariously upo n its
+fou ndatio ns, surrou nded by a botto mless moat.
+It is no w reclai med by the mages of the Black Robes. The veil
+bet wee n Kry n n a nd the Shado wfell is thi n o n the la nd where
+Wyrdgate was built. Wizards travel to the Last To wer to
+dra w upo n the negative e nergies of the Shado wfell to work
+po werful spells, but o nly a sca nt fe w loyal disciples of Nuitari
+k no w of a nother to wer, a lege ndary sa nctuary beyo nd.
+S ’ W
+O UL S O U N D
+Soul’s Wou nd is the na me of a deep ca nyo n south west of
+Dargaard Keep. The ca nyo n is sacred to Che mosh, whose
+disciples make pilgri mages to a lake of skeleto ns at the
+lo west depths of the Wou nd. Here, his priests believe, the
+barrier bet wee n the mortal real m a nd the screa mi ng void of
+Che mosh is thi n nest. Beside the black waters, they perfor m
+foul rituals to create night marish u ndead creatures a nd
+spread the terror of Che mosh across A nsalo n.
+A N
+D V E N T U R ES I N I G H TL U N D
+Nightlu nd, a la nd of a ncie nt curses, cloaked i n dark ness,
+i nfested with u ndead, provides a n ideal setti ng for a ny
+Du ngeo n Master i nterested i n ru n ni ng a horror-the med
+adve nture withi n the Drago nla nce setti ng.
+A
+D Na me
+An i mpulsive arborist fro m Star mont journeyed
+into Nightlund a month ago with several mercenary
+bodyguards to study the vallen wood trees of Cutter’s
+Hollo w None have returned
+One of the party me mbers accidentally sold their
+soul to a priest of Hiddukel after falling on hard
+ti mes The party must travel to the soul exchange at
+Ironvale to buy it back
+An old treasure hunter has acquired a gno mish
+breathing device that allo ws a person to re main
+indefinitely under water He wants to recruit the
+party to salvage the wreck of the Star of Sola mnus
+fro m the waters of Broken Bend
+Black Robes fro m across Ansalon have begun to
+convene upon the Last To wer to open the portal to
+the Shado wfell
+A disgraced elven historian believes that Darkling
+Hall may have been the ho me of a no w extinct race
+of “dark” elves and hires the party to escort hi m
+under the mountains to discover the truth
+A mysterious illness is spreading through Maelgoth
+causing people’s o wn skeletons to attack the m The
+crisis began with an inept cleric of Che mosh who fled
+to Soul’s Wound The party is hired to find the cleric
+and bring hi m back to the city
+The leader of an actor’s troupe has heard a story
+that the ghosts haunting the Theater of Branchala
+in Dargaard to wn perfor m a lost play by the
+ancient elven bard Quivalen when the red moon is
+full He wants to hire the party to acquire a copy
+of the text
+The last scion of the Gladria fa mily is on his
+deathbed He begs the party to travel to Dargaard
+Keep retrieve Lady Korinne’s ashes fro m her
+crypt and bring the m back to Palanthas to be
+buried a mong her people
+
+===== PDF page 49 =====
+
+A F: L S N
+P P E N DI X O R D O T H O V E L S
+S
+A N D T O RI E S
+This list is chro nologically ordered by Lord Soth’s
+fictio nal life.
+Lord Soth (1996) by Edo Va n Belko m
+“ True Knight” (1992) by Margaret Weis a nd Tracy Hick ma n
+fro m The Cataclys m a nthology
+Dragons of the Highlord Skies (2007) by Margaret Weis a nd
+Tracy Hick ma n
+Dragons of Spring Da wning (1985) by Margaret Weis a nd
+Tracy Hick ma n
+Test of the T wins (1986) by Margaret Weis a nd
+Tracy Hick ma n
+P
+R O D U C T
+T J K M : T K
+H E O U R N A LS O F A Z T H E I N O T A U R H E A
+A T ........................................
+U T U M N WI LI G H T
+C K , C 3 & 4 (
+H A M PI O NS O F R Y N N H A P T E RS T W O
+C K , W ’ A ( S
+H A M PI O NS O F R Y N N A R S F T E R M A T H O
+Knight of the Black Rose (1991) by Ja mes Lo wder
+“ Rigor of the Ga me” (1994) by Ja mes Lo wder fro m the Tales
+of Ravenloft a nthology
+Spectre of the Black Rose (1999) by Ja mes Lo wder a nd
+Voro nica Whit ney- Robi nso n
+Dragons of a Vanished Moon (2002) by Margaret Weis a nd
+Tracy Hick ma n
+A
+LS O R E C O M M E N D E D
+When Black Roses Bloo m, a n AD D 2 nd Editio n Rave nloft
+adve nture by Lisa S med ma n
+Dargaard Keep , a n AD D 1st Editio n Drago nla nce adve nture
+by Michael Gray featured i n D L 16: “ World of Kry n n”.
+S
+C H E D U L E
+( R K )....................... 2 0 2 3
+A Z E L A TI I C H A R D N A A K
+...................................................... F 2 0 2 3
+A L L
+- )........................................... E 2 0 2 4
+P A C K A R LY
+)................................... E 2 0 2 4
+U R C E B O O K A R LY
+44444449999999
+
+===== PDF page 50 =====
+
+55555550000000
