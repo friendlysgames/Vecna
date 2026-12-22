@@ -8,6 +8,7 @@ Some of the most prominent potential triggers in this campaign include:
 
 - **Cosmic Horror:** Encounters with Aberrations and beings whose existence defies natural law.
 - **Gothic & Body Horror:** Descriptions of undeath, physical corruption, and monstrous transformations (especially in the Ravenloft and Krynn sections).
+- **Family Violence & Child Death:** A husband's murder of his wife, stillbirth, the death of children and ghosts that possess the living (especially in the Krynn section).
 - **Betrayal & Gaslighting:** A central NPC ally is actively manipulating the party for the entire campaign.
 - **Hopelessness & Despair:** The characters will visit worlds that have been utterly destroyed or are trapped in eternal misery.
 - **Loss of Agency:** Some monster abilities and plot points may involve characters losing control of their actions or minds.
