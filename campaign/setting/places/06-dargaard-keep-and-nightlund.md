@@ -34,7 +34,7 @@ Lord Loren Soth, the Knight of the Black Rose, ranked among the greatest Knights
 Soth's undead hold the keep, and **Lord Soth's Legion** describes the whole garrison.
 
 - **The skeletal knights:** The thirteen who died with Soth rose again to serve him.
-- **Wersten Kern:** Once captain of Soth's guard, he now stands watch as one of the skeletal knights.
+- **Wersten Kern:** Once captain of Soth's guard, she now stands watch as one of the skeletal knights.
 - **The banshees:** Three banshees, the elf maidens who came with Isolde, haunt the keep and sing of Soth's crimes each night. Their wails can kill the living.
 - **Caradoc:** Soth's seneschal in life, a cunning and ruthless man who planted the doubts that twisted his lord's mind. He is now a ghost bound to the keep.
 - **Pyre:** Soth rides this greater death dragon.
@@ -51,7 +51,7 @@ Soth's undead hold the keep, and **Lord Soth's Legion** describes the whole garr
 
 > [!gamemaster]**DM Notes**
 >
-> - **The Soul Siphon:** Soth built a necromantic device within Dargaard Keep. It taps the psychic echoes of the millions who died in the Cataclysm and channels the grief of Krynn's dead to Vecna's ritual. The Cataclysmic Fire is its heart, and the sorrow of the spirits trapped in the keep powers it.
+> - **The Soul Siphon:** Soth built a necromantic device within Dargaard Keep. It taps the psychic echoes of the millions who died in the Cataclysm and channels the grief of Krynn's dead to Vecna's ritual. The device stands in Soth's sanctum, fed by the Cataclysmic Fire and powered by the sorrow of the spirits trapped in the keep.
 > - **Soth and Takhisis:** Takhisis, the Queen of Darkness and the goddess other worlds know as Tiamat, wanted Soth as her eternal champion. He rejected her and chose Vecna, who offered a purpose beyond torment. Among Vecna's generals, Soth is the Sorrow Collector.
 
 > [!readaloud]
