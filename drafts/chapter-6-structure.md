@@ -50,7 +50,13 @@ Checks are written as who does what to learn what. The numbers are left to draft
 | Siphon | A separate machine in Soth's sanctum (H3), fed by the central Cataclysmic Fire. The goal is to destroy it |
 | Soth at the start | Away for Vecna, gathering a last Siphon part. Quenching the central fire brings him home |
 | Amulet | The amulet of the true knight is dropped as a way to destroy Soth. The fire needs another relic (section 6) |
-| History (user correction) | A different party, which included Eleos, played the earlier Krynn game: it met Leedara, dealt with Caradoc, fought Wersten Kern and used the mirror on Soth. Eleos survived Soth. Soth, Leedara, Caradoc and Kern remember Eleos only. Anya, Daelilah, Rudolph and Morana have never met them and learn the history only from Eleos |
+| History (user correction) | A different party, which included Eleos, played the earlier Krynn game: it met Leedara, dealt with Caradoc, fought Wersten Kern and used the mirror on Soth. Eleos survived Soth. Soth, Leedara, Caradoc and Kern remember Eleos only. Anya, Daelilah, Rudolph and Morana have never met them. What Eleos tells them is decided in play, and the chapter says nothing about it |
+| Eleos's gear (user ruling) | Eleos brings neither the mirror nor the dragonlance. Neither appears as an option or an item |
+| After the chapter (user ruling) | Eleos stays on Krynn to watch the keep for Soth's return. Later chapters are for four (Event 12) |
+| The last part (user ruling) | A Vecnan part that Vecna supplies himself, showing how this Siphon plugs into the Ritual of Remaking. Soth is away receiving it (name and description proposed, Event 11) |
+| Lorry's medallion (user ruling) | Keeps the real risk: a player character who dies near Lorry can be caught in it |
+| Leedara (user ruling) | Not freed. Soth will reform, so she stays to watch him |
+| Content note (user ruling) | Added to DM 03 and the Players' Guide triggers page, done separately |
 | Spotlight | Shared. Five new souls in the five bone rooms, one echoing each character. The players work out which bones go to which brazier and where they lie. Each soul has at least two pointers and a fallback |
 | Plans | Any plan works against the guards, Caradoc, the banshees and Soth. Each has stop conditions, not one scripted answer |
 | Canon over the module | Three banshees, no Tarsis, Pyre is a greater death dragon, Soth rejected Takhisis for Vecna. Thirteen skeletal knights per the facts sheet and the Legion page (the module's count differs, item 6 in section 13). Wersten Kern is "she" |
@@ -65,8 +71,8 @@ Checks are written as who does what to learn what. The numbers are left to draft
 |---|---|
 | A1 | **Eleos.** From Event 2 he is in the party. His scouting is a handout (invented): the keep's levels, the knights' patrols on the Second and Third Levels, the Chapel's quiet and the five lights in the lower towers. It never lists the souls or the bones |
 | A2 | **The earlier game.** Leedara, Caradoc, Kern and Soth remember Eleos only, from the earlier game. The other four are strangers to them. Recognition beats go to Eleos (section 10), and the others learn of the past only from him |
-| A3 | **The mirror.** The earlier party, with Eleos, used the mirror of reflected pasts on Soth. It is not in the keep and this party does not hold it (proposed, item 4) |
-| A4 | **Soth is away at the Blood Sea.** He went for the last Siphon part, a stone from the sunken temple at Istar (proposed, item 2) |
+| A3 | **The mirror.** The earlier party, with Eleos, used the mirror of reflected pasts on Soth. Eleos does not bring it (user ruling), and it is not in the keep |
+| A4 | **Soth is away receiving the Coupling.** The last Siphon part is a Vecnan component that Vecna supplies himself (user ruling; the name and description are proposed, Event 11 and section 6) |
 | A5 | **Eight hours.** Defeated skeletal knights and banshees fade and return to their posts after eight hours. The Chapel of Mishakal is the only place for a Long Rest (module). Soth, Caradoc, Leedara and Kern are bound to the curse and return the same way |
 | A6 | **The Link.** Narrated as a sensation. It guides the party to Nightlund and past the generals' protection, and it adds no other rule |
 | A7 | **Sigil.** The Chapter 2 sanctum journal serves Events 1 and 12. No Sigil location journal |
@@ -93,7 +99,7 @@ Title: `# Chapter 6: The Sorrow of Dargaard Keep`. One `[!gamemaster]` block, th
 - **Chapter goal.** Destroy the Siphon. Soth cannot be destroyed, so the party beats him and the Siphon is gone, and he reforms later with nothing to feed.
 - **Vecna's Link.** Narrated as a sensation. It pulls the party to the keep, hums loudest in the sanctum and turns toward Oerth at the close. Link slots are in section 10.
 - **Power of Secrets.** Four secrets (section 4): What She Did Not Say (S1, Leedara, Event 4), Whose Horse (S2, Marantha, Event 9), The Seneschal's Knife (S3, Caradoc, Event 5) and Someone Who Can't Leave (S4, Lorry, Event 7). Spend and keep rules live in the DM Guide and are not restated. None is about a player character.
-- **Content note.** Spousal murder, stillbirth and the death of a child, cruelty to servants and prisoners, starvation in a siege, and a ghost who takes over a living body. The module's own pre-run advice asks the DM to speak to the table first. Session 0 should cover it (item 1, section 13). The DM Guide's triggers page already lists gothic horror, body horror and loss of agency.
+- **Content note.** Spousal murder, stillbirth and the death of a child, cruelty to servants and prisoners, starvation in a siege, and a ghost who takes over a living body. The module's own pre-run advice asks the DM to speak to the table first. A line on these subjects has been added to DM 03 and the Players' Guide triggers page (done separately, user ruling).
 
 ### Backstory outline (DM prose)
 
@@ -102,7 +108,7 @@ Title: `# Chapter 6: The Sorrow of Dargaard Keep`. One `[!gamemaster]` block, th
 3. **The doubt.** Isolde's companions, among them Leedara, Marantha, Gisela and Joanna, met Soth on his way to stop the Cataclysm. The three told him Isolde had been unfaithful. Leedara stood beside them and did not contradict them, though she knew the claim was false. Soth turned back, drew steel on Isolde and their child, and the Cataclysm struck. Isolde's dying breath cursed him to live one life for every life lost.
 4. **The keep.** Fire swept the keep. Soth and his knights rose as undead, and the maidens woke as spirits condemned to sing his downfall each night. Caradoc woke as a ghost who can leave only inside a stolen body.
 5. **Vecna.** Soth refused Takhisis, who wanted him as her champion. Vecna offered a purpose beyond torment, and Soth took it. He traveled Ansalon for parts and built the Siphon in his sanctum. A column of Cataclysmic Fire from the Apex feeds it, and the grief of the keep's trapped dead sustains the fire.
-6. **Now.** The Siphon lacks one part. Soth has gone to Istar's sunken temple for it and left the keep to his dead (proposed, A4). Leedara knows he is gone and tells the party how to bring him home.
+6. **Now.** The Siphon lacks one part. Soth has gone to receive it from Vecna's own hand, the Coupling, and left the keep to his dead (proposed, A4). Leedara knows he is gone and tells the party how to bring him home.
 7. **The five.** Five innocents burn in five braziers in the lower towers. They are the Siphon's tethers. Each must be freed by laying its bones in its brazier.
 
 ### Involved Characters (list shape: bold name, faction in parentheses, one-line role)
@@ -201,7 +207,7 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
 - **Readaloud beats:** the long hall, the dais and the throne, the fallen bronze chandelier, the skeleton crushed beneath it; Leedara drifting near it; her telling of Isolde's curse; her words about the fire; the sisters' song far above.
 - **Social and qna:** Leedara. She is sorrowful and exact, and she does not push. She remembers Eleos and greets him by name, and the other four are strangers she takes as his companions (A2). Topics:
   - What is this place? What is the curse? Who was Isolde?
-  - Where is Lord Soth? He has gone for the last part of his machine. She says the machine is in his sanctum and that the sisters' song feeds the fire that feeds it. The part is a stone from the temple at Istar, taken from the Blood Sea (proposed, A4).
+  - Where is Lord Soth? He has gone for the last part of his machine. She says the machine is in his sanctum and that the sisters' song feeds the fire that feeds it. The part is one Vecna supplies himself, which Soth has gone to receive. She does not know its name (proposed, A4).
   - How can he be brought home? The five lesser fires burn in five lower towers, one soul in each. The bones that belonged to each must be set in its brazier. Then the central fire can be approached and quenched with a holy relic of a good god. Soth will sense it and return at once.
   - Where are the bones? She does not know. She does know who the five were, and says so only if a character describes a vision to her (the fallback, section 4 and Event 6).
   - What is a holy relic here? She says Isolde loved the Chapel of Mishakal upstairs, and its staff may answer a good heart (the pointer to the relic, section 6).
@@ -305,7 +311,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Social and qna:** Lorry Wanwillow (she/her; module). She is talkative, mischievous and unpredictable, and sincere in her offer, though she struggles with impulse control (module). Topics:
   - Who are you? Lorry, a kender who was turned into a vampire by Alstare Bellis two centuries ago and bricked up in the Bastion of Takhisis for fifty years (module).
   - What does she want? The black sapphire medallion, which she knows is in the keep. She says it is for her collection.
-  - Can she help? She offers to explore with the party and fight Soth. The module advises refusing until the final battle (module, item 8).
+  - Can she help? She offers to explore with the party and fight Soth. The module advises refusing until the final battle (module).
   - What does she know? That a medallion is in a chest in Caradoc's treasure room on the Sixth Level (module).
 - **Danger.** If a character falls unconscious close to her, she will try to feed. A character within reach can pull her off (module). If the party harms her, she attacks.
 - **Secrets:** S4 (Someone Who Can't Leave). Any character who stays and keeps Lorry company without fear (no weapon drawn, no step back, no stalling) and asks what she will do with the medallion learns it. No check. Fallback in Event 8: she says it when the party shows her the medallion, or when she shows them she has taken it herself (see below). The secret stays reachable for a party that never enters the crypts.
@@ -333,7 +339,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Hazards:** the nightmares, the golem, the bodaks, the guillotine, the poison needle (section 8).
 - **Wraiths (changed).** The module's nightmares are ridden by wraiths. The facts sheet says there are no wraiths in this campaign, so the riders here are spectral knights of Soth's order, a stat block chosen at drafting (proposed).
 - **Outcomes:** Medallion Found, Lorry Allied (if the party gives her the medallion, or lets her keep the one she took, and she joins), Lorry Refused (if the party keeps it from her or refuses her and she attacks or leaves, per the module). Event 11 reads both: Lorry Allied helps in the fight, and Lorry Refused keeps her out of it.
-- **Lorry's price (proposed).** The medallion captures the soul of a humanoid who dies near its wearer (module). If Lorry holds it, a character who dies near her is caught in the medallion. She does not give it back until Soth is beaten. If S4 is known, the party knows her reason (item 8).
+- **Lorry's price (proposed).** The medallion captures the soul of a humanoid who dies near its wearer (module). If Lorry holds it, a character who dies near her is caught in the medallion. This real risk is kept (user ruling). She does not give it back until Soth is beaten. If S4 is known, the party knows her reason.
 - **Next Steps:** Event 9 when the party climbs to the Eighth Level.
 - **Link:** none.
 - **Overview / Summary:** "The party climbs the central tower past Caradoc's rooms, the jails and the treasury." / "We climbed the tower, past the seneschal's rooms and the jails. The vault had a trap that only a bare hand could pass."
@@ -347,7 +353,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Marantha's post (proposed).** The module guards H1 with Marantha only if Caradoc's quest is done, so S2 would be unreachable otherwise. Here Marantha holds H1 on every branch until the party first enters or the fifth fire goes out, whichever comes first. If she is at H1, the party meets her first. If Fires Out comes first, she joins the ring at the Apex (Event 10). If Journals Burned is marked, Gisela and Joanna are gone from the Apex and Marantha stays at H1 throughout. Caradoc's order does not reach her, because Soth set her post (invented). If the quest is not completed, the module puts Caradoc at the same west door; here both stand there, and Caradoc's lines are the S3 fallback (Journal Kept) if the party carries a journal or the torn page.
 - **The Siphon (invented, user ruling).** A lattice of black iron and bone around the throne. A flue of violet flame drops from the Apex and feeds it. Five Threads of light run from it into the walls toward the five braziers. In its heart is an empty cradle the shape of a stone. Vecna's order lies beside the cradle (Event 12). The Siphon can be attacked at any time, but the cradle cannot be broken while any Thread still stands. A Thread is cut when its soul is freed (Librarian Freed, Prisoner Freed, Musician Freed, Drowned Woman Freed and Drunkard Freed each cut one). A party that comes to H3 before freeing all five finds the standing Threads and must cut each by any method that fits (holy or radiant power on the light, a dispel, or freeing its soul as in Event 6). With all five freed, no Thread stands and the cradle can be broken at once. Counts of work are deferred to drafting.
 - **Exploration (who does what to learn what):**
-  - Any character who searches H1's desk finds the memoirs and a half-written note of Soth's: "the high altar stone, the sunken temple, three nights at sea" (invented). It confirms where he has gone and what he went for (the last part). No check.
+  - Any character who searches H1's desk finds the memoirs and a half-written note of Soth's naming the Coupling, the part Vecna sends, and the hour it is to be received (invented). It confirms where he has gone and what he went for. No check.
   - Any character who searches H2 finds the books (module). A buyer such as Astinus or his agents pays well for them (module).
   - Any character who studies the Siphon and succeeds on an Intelligence (Arcana) check sees where the cradle seats and that the five Threads are not tied to its heart, so cutting them takes no force on the cradle (invented).
   - Anya's hook (short): she may recognize the Siphon's role in the ritual before any check. It is information only (DM 18).
@@ -378,7 +384,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 
 - **Scenes:** The Landing; The Descent; The Seating; The Fall.
 - **Where:** the Apex, the central tower, H3. Soth lands on the Apex.
-- **Trigger (proposed).** The first of Fire Quenched or Siphon Broken. After the party's next turn Soth and Pyre arrive over the roof (fixed, so the DM never judges). Event 11 reads Siphon Seen: a party that has seen the Siphon knows what the stone in Pyre's harness is for, and a party that has not learns it as Soth carries it down. It also reads the Freed outcomes and Lorry Allied and Lorry Refused.
+- **Trigger (proposed).** The first of Fire Quenched or Siphon Broken. After the party's next turn Soth and Pyre arrive over the roof (fixed, so the DM never judges). Event 11 reads Siphon Seen: a party that has seen the Siphon knows what the Coupling in Pyre's harness is for, and a party that has not learns it as Soth carries it down. The Coupling (proposed): a spindle of pale metal etched with the Ritual of Remaking's own sigils. Where it seats, it shows the party how this Siphon plugs into the Ritual, which is information only. It also reads the Freed outcomes and Lorry Allied and Lorry Refused.
 - **Readaloud beats:** the roar and the shadow over the Apex; Pyre's descent; Soth dismounting in armor of death-dragon hide; his speech; the reliquary at the saddle; the descent into the tower; the seating; the fall.
 - **Social and qna:** Soth. He is silent, brooding and exact. His voice echoes as from a deep pit (module). He remembers Eleos only, and the other four are strangers to him (A2). He says little: a demand or a line. His lines are few, and none are read-aloud here (section 7).
 - **Soth's operation (any plan works).** The six beats happen in order unless the party stops them. Any method that makes a stop condition true stops that beat.
@@ -396,13 +402,13 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **A plan the table does not name (fixed).** It works if it makes a stop condition true without a fight, with no check. If it needs a roll, it takes one check named by what the character does, Hard. Numbers are deferred.
 - **Leedara in the fight (module, proposed).** If S1 was learned, she appears at the Apex and gives the Help action, and she may say Isolde's name to Soth on a character's request. If S1 was not learned, she stays away.
 - **Lorry in the fight (module).** If Lorry Allied is marked, she distracts Soth with the Help action or attacks with her hoopak. She will not bite him, since he is immune to necrotic damage (module). If Lorry Refused is marked she stays out of the fight.
-- **Part Taken.** If the party takes or breaks the stone in B2 or B3, Part Taken is marked and Event 12 reads it.
+- **Part Taken.** If the party takes or breaks the Coupling in B2 or B3, Part Taken is marked and Event 12 reads it.
 - **Lair actions and the roof (module).** Ice in an area around Soth, a dirge, and Pyre's breath on as many targets as he can reach. Numbers go to boss-design.
 - **S2 and S1 and Soth.** A beaten Soth does not stay beaten, which is the point: the Siphon gone means he has nothing to feed when he reforms.
 - **Outcomes:** Part Taken (the part is removed or broken before the seating), Siphon Fed (the part is seated), Siphon Broken (the cradle is broken), Soth Beaten.
 - **Next Steps:** Event 12 when Soth is beaten and the Siphon is broken. If Soth is beaten and the Siphon stands, the party breaks it now before he reforms. He does not reform in the fight.
 - **Link:** slot L4 continues (the pull goes quiet).
-- **Overview / Summary:** "Soth comes home and the party races to break his machine." / "Soth came home on Pyre with the last stone of his machine. We broke the Siphon and beat him, and he fell to ash."
+- **Overview / Summary:** "Soth comes home and the party races to break his machine." / "Soth came home on Pyre with the last part of his machine. We broke the Siphon and beat him, and he fell to ash."
 
 ### Event 12: What the Fire Left
 
@@ -414,6 +420,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Social and qna:** Caradoc (if present), Lorry (if allied), Leedara (if she stands), Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Siphon? What happened to Soth? What is next? Alustriel says another general's work is broken, and she does not number them. She says Soth will gather himself in time and has nothing left to feed. If Part Taken is marked, she adds that Vecna's machine is now missing its last stone and cannot be rebuilt soon.- **Exploration:** any character who watches "Mordenkainen" at the debrief and succeeds on an Insight check notices he asks only how long Soth takes to reform. No mechanical effect (as Chapter 5's Kas tell).
 - **Secrets:** none learned here. Fallbacks have already fired.
 - **Outcomes:** none new. This event reads the outcomes in section 3.
+- **Eleos stays (user ruling).** Eleos stays on Krynn to watch the keep for Soth's return. Leedara is not freed and stays too, since Soth will reform. Later chapters are for four characters.
 - **Next Steps:** `#### Level Up`: the party reaches Level 16, and Vecna's Link now points toward Oerth (L5). Then Chapter 7.
 - **Overview / Summary:** "The party returns to Sigil and reports that the Siphon is broken." / "The Siphon is broken and Soth is ash, for now. The Link points at Oerth."
 
@@ -434,7 +441,7 @@ Names are written once and reused verbatim. An outcome appears only where a late
 | Drowned Woman Freed | 6 | Hesper's bones go into the E4 brazier. One Thread is cut | 9, 11 |
 | Drunkard Freed | 6 | Bram's bones go into the E5 brazier. One Thread is cut | 9, 11 |
 | Fires Out | 6 | The fifth soul is freed. The central fire can be approached | 9, 10 |
-| Relic Held | 6 | A character holds the Chapel's staff (or the dragonlance, if the group has it). It is the only thing the central fire accepts | 10 |
+| Relic Held | 6 | A character holds the Chapel's staff. It is the only thing the central fire accepts | 10 |
 | Lorry Met | 7 | The party meets Lorry in the crypts | 8, 11 |
 | Medallion Found | 8 | The party opens the chest in F6 | 8 |
 | Lorry Allied | 8 | The party gives Lorry the medallion, or lets her keep the one she took, and she joins | 11, 12 |
@@ -480,7 +487,7 @@ Notes:
 
 | Secret | Backing | Why it matters later |
 |---|---|---|
-| S1 What She Did Not Say | The module has Leedara refuse to speak against her friend, though she did not tell the truth either (module). That she let Soth think she agreed is your wording. Eleos may know from the earlier game that she helped turn Soth back, so the silence is the new fact even for him | It frees her: if S1 is known she stands with the party in Event 11, and its hint is the one move against Soth that costs nothing. In Chapter 11 it counts once |
+| S1 What She Did Not Say | The module has Leedara refuse to speak against her friend, though she did not tell the truth either (module). That she let Soth think she agreed is your wording. Eleos may know from the earlier game that she helped turn Soth back, so the silence is the new fact even for him | If S1 is known she stands with the party in Event 11 but is not freed (Soth will reform, so she stays to watch him), and its hint is the one move against Soth that costs nothing. In Chapter 11 it counts once |
 | S2 Whose Horse | Marantha is ambitious and scheming, encouraged Isolde to go with Soth and mocks him as a cuckold (module). The push and the late lie are your wording | Its hint points at the way to break the ring in Event 10, and it recasts the nightly song as a lie. It is the chapter's one secret about a monster who is not sorry |
 | S3 The Seneschal's Knife | The module has Caradoc help conceal the murder, burn the body and order the child burned (module). That he did the killing, at Soth's order, is your ruling | It changes who is guilty without clearing Soth, and its hint warns of the one boss-beat that is a grab. In Chapter 11 it counts once |
 | S4 Someone Who Can't Leave | Lorry wants the medallion for her collection, and the module says she does not know its power (module). That she wants someone in it is your wording | Its hint opens the treasury. The reason is a lonely kender who will not let anyone leave her, in a keep full of the dead who cannot |
@@ -622,13 +629,12 @@ Notes: "I" and "I2" are the Apex's file codes (proposed), because the module giv
 | Item | Function | Holder | Location | How the party gets it | What it does |
 |---|---|---|---|---|---|
 | The Chapel's staff | A lesser blue crystal staff of Mishakal, a replica of the famous one at Xak Tsaroth | The statue | C6 | Take it. It yields to a good-aligned character and always to Eleos (proposed). It refuses neutral and evil ones (module) | **The relic (proposed).** Plunged into the central fire, it quenches it and is unharmed. It also bars Caradoc's grab from its bearer (Event 11) |
-| The dragonlance | A holy object of a good god | Eleos, if the earlier party kept it | None | (ask) Whether Eleos kept it from the earlier game. If so, it also quenches the fire | An alternative relic (module) |
 | The A8 lance | A mundane lance made to look like a dragonlance | Nobody | A8 | Take it | Not a holy object. Plunged into the fire it burns (fixed, proposed) |
 | The bones | Five sets of bones | Nobody | A7, A16, C5, C9, D17 | Search the room | One set per brazier |
 | The three journals | The records Caradoc wants burned | Nobody | B3, B12, D6 | Search the room (no check) | The Visitor's, Servant's and Knight's Journals. Burned for Caradoc's bargain, or kept for S3's fallback |
 | The silver key | Opens F6 | Nobody | F3, a hidden drawer in the desk | Investigate the desk (no check) | F6 opens without the needle trap |
 | The black sapphire medallion | Captures a dying humanoid's soul nearby, once a day, and holds it until released | Nobody | F6, the north chest | Open the chest with the key | Lorry wants it. A gift to her makes Lorry Allied. Lorry's price (Event 8) |
-| The last Siphon part | A stone from the high altar of Istar's sunken temple (proposed, item 2) | Soth | Pyre's harness | Take it in Event 11 | If seated, the Siphon discharges. If broken, Part Taken |
+| The Coupling (proposed) | The last Siphon part: a Vecnan spindle of pale metal etched with the Ritual's sigils, which Vecna supplies himself and which shows how this Siphon plugs into the Ritual of Remaking | Soth | Pyre's harness | Take it in Event 11 | If seated, the Siphon discharges. If broken, Part Taken |
 | The Soul Siphon | The machine | Soth | H3 | Break it | The chapter's goal |
 | Soth's mace, the Forsaken Brand | A mace that adds necrotic damage and stops regaining hit points | Soth | The ash in Event 12 | Found automatically | Module numbers go to the item designer |
 | Death dragon scale mail | Armor with a bonus and resistance to necrotic or fire | Soth | The ash in Event 12 | Found automatically | Module numbers go to the item designer |
@@ -660,7 +666,7 @@ Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fie
 
 | # | Character | Event: scene | Says or does | Origin | Entry | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 5 | Lord Soth | 11 | Few lines. To Eleos, the mirror; the Siphon and Isolde to anyone | module, new | yes | Lord Soth (Lawful evil, ask, he/him) | roster |
+| 5 | Lord Soth | 11 | Few lines. He recognises Eleos; the Siphon and Isolde to anyone | module, new | yes | Lord Soth (Lawful evil, ask, he/him) | roster |
 | 6 | Leedara | 4, 6, 11, 12 | The briefing, S1, her stand, a word at the end | module, new | yes | Leedara (ask, Elf, she/her) | roster |
 | 7 | Caradoc | 5 (the landing and the ballroom), 8, 9, 11, 12 | The bargain, S3, the grab, a last word | module, new | yes | Caradoc (ask, ask, he/him) | roster |
 | 8 | Marantha | 9, 10 | Mockery, S2 | module, new | yes | Marantha (ask, ask, she/her) | roster |
@@ -726,7 +732,7 @@ Every place the module leaves an outcome to the DM, with the fixed result. All f
 
 | Module gap | Fixed result |
 |---|---|
-| Soth is "away at the Abyss" | He is at the Blood Sea of Istar, for the last part (A4). Leedara says so |
+| Soth is "away at the Abyss" | He is away receiving the Coupling from Vecna (A4). Leedara says so |
 | Soth returns "at once" | After the party's next turn, once the first of Fire Quenched and Siphon Broken is marked |
 | Soth "destroyed" with the amulet | Dropped. At 0 hit points he falls to ash and reforms later. Pyre flees |
 | The skeletal knights and banshees "destroyed with Soth" | They are not. They fade and return after eight hours (module) |
@@ -739,7 +745,7 @@ Every place the module leaves an outcome to the DM, with the fixed result. All f
 | The Librarian's bones "in C4" in the vision text | C5, the Reading Room (the room heading and the bone note agree, and C4 is the Library) |
 | Wrong bones in a brazier | Nothing happens and nothing is lost |
 | The Prisoner's bones | D17, or any prisoner in G6 or G7 (module). Substitute bones give no echo moment |
-| Which relic quenches the fire | The Chapel's staff, or the dragonlance if the group has it. The A8 lance is not holy |
+| Which relic quenches the fire | The Chapel's staff. The A8 lance is not holy |
 | The staff "refuses neutral and evil" | It always answers Eleos. Any good-aligned character takes it. If none is good, Eleos carries it |
 | The oblex "dunks the PC's head" | Optional lure. A character who refuses Zophar's ring is not attacked |
 | Lorry "may be best to refuse until the final battle" | She is sincere and unpredictable. The party may accept or refuse her at any scene. Lorry Allied is marked only when she receives the medallion |
@@ -749,7 +755,7 @@ Every place the module leaves an outcome to the DM, with the fixed result. All f
 | Soth's loot | The mace and the mail stay in the ash. He reforms without them (item 11) |
 | The eight-hour return | It applies to knights, banshees, Caradoc, Kern and Leedara (module). It does not apply to Lorry or the oblex |
 | "The party can rest" | Only in C6 (module) |
-| The mirror | It is not in the keep. No one in this party holds it (A3) |
+| The mirror | It is not in the keep, and Eleos does not bring it (A3) |
 | The earlier game | Recognition beats go to Eleos only. The other four meet Soth, Leedara, Caradoc and Kern as strangers and learn the past only from Eleos (A2) |
 | Eleos's survival | A player-character fact. No NPC states it |
 | A plan the table does not name | It works if it makes a stop condition true without a fight, with no check. Otherwise one Hard check |
@@ -777,7 +783,7 @@ Only Eleos has history with Soth, Leedara, Caradoc and Kern. Anya, Daelilah, Rud
 | Leedara | Warm. She is glad to see Eleos again and treats the other four as his companions |
 | Caradoc | A false welcome and wariness toward Eleos, who knows what he is. The other four are strangers to him |
 | Wersten Kern | A salute to Eleos. The duel offer stands for anyone |
-| Soth | If he speaks to Eleos, a few words about the mirror. To the other four he says nothing of the kind |
+| Soth | He knows Eleos and may say so in a line. To the other four he says nothing of the kind |
 
 ### Link slots (empty; no text written)
 
@@ -860,19 +866,21 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 | 12 | Speaking cast is whoever speaks in the chapter, decided by the drafter. Soth, Leedara, Caradoc, Marantha and Lorry get entries. Eleos stays a player character |
 | 13 | The prose writer chooses the event structure. This pass chose twelve events (section 0) |
 | 14 | Area codes and names are the module's. C5 is the Reading Room |
+| 15 | What Eleos tells the others about the earlier game is decided in play. The chapter says nothing about it. Leedara, Caradoc, Kern and Soth still recognise Eleos |
+| 16 | Eleos brings neither the mirror nor the dragonlance. Both are removed as options and items |
+| 17 | Eleos stays on Krynn after Chapter 6 to watch the keep for Soth's return. Later chapters are for four (Event 12) |
+| 18 | The last Siphon part is a Vecnan part that Vecna supplies himself, showing how this Siphon plugs into the Ritual of Remaking. Soth is away receiving it. I named it the Coupling (proposed). The Istar altar stone is gone everywhere |
+| 19 | The Chapel's staff is the relic that quenches the fire |
+| 20 | Lorry's medallion keeps the real risk to a player character who dies near her |
+| 21 | Leedara is not freed. Soth will reform, so she stays to watch him |
+| 22 | The Session 0 content note is added to DM 03 and the Players' Guide triggers page (done separately) |
+| 23 | Setting pages are fixed separately (Kern "she", the Krynn page's "end Lord Soth", the Keep page's "Siphon's heart"), so those flags are removed |
 
 ### Open
 
 | # | Item | What the files say | Recommendation |
 |---|---|---|---|
-| 1 | Session 0 content note | The module advises talking to the table about spousal murder and child death (module). DM 03 lists gothic horror, body horror and loss of agency | Add a line on spousal murder, stillbirth, child death and possession to DM 03 or the Session 0 page, and have the DM raise it before Chapter 6 |
-| 2 | The last Siphon part and where Soth gets it | DM 08 says Soth traveled for components and the Legion page says only that the parts came from across Ansalon. No file names the last one | Proposed: a stone from the high altar of Istar's sunken temple, taken from the Blood Sea. It fits Leedara, Marantha and the Cataclysm. Say if you want another |
-| 3 | The relic | The Chapel's staff is a module item. The dragonlance came from the earlier game | Keep the staff. Say whether Eleos kept the dragonlance |
-| 4 | What Eleos knows | The earlier party, which included Eleos, met Soth, Leedara, Caradoc and Kern. Only Eleos is remembered | Say what Eleos knows and tells the others (the mirror, Leedara's help, Caradoc's possession), and who holds the mirror. The mirror is assumed gone |
-| 5 | Eleos after Chapter 6 | DM 18 writes four characters and DM 10 calls him an ally | Say whether he stays, departs or fades |
 | 6 | The eleventh rank-and-file knight | The module's own count is thirteen: eleven rank and file, plus Kern and Caradoc (module lines 448 to 451), and the barracks text says two knights are remembered and eleven forgotten. That matches the facts sheet. The register here places ten rank-and-file knights | Say where the eleventh stands, or I place it at drafting from the map. The earlier worry about a count conflict is withdrawn |
-| 7 | Kern's pronoun on setting pages | The Keep page (line 37) says "he". The module says "she" and you ruled "she" | Change the Keep page's "he" to "she" when you allow edits to setting pages |
-| 8 | Lorry's price | The medallion captures a soul of a dying humanoid nearby, once a day (module). Giving it to her risks a PC's soul | Keep it as a hook, or cut it. Say which |
 | 9 | Leedara's status | The module calls her a banshee. The facts sheet says three banshees plus the ghost Caradoc | Treat her as a ghost who broke from the curse. Say so or give her a type |
 | 10 | Siphon Fed | Nothing in the files reads it | Read by the Chapter 7 text only. Cut it if you prefer a clean fail state |
 | 11 | Soth's mace and mail | The module leaves them in the ash | He reforms without them. Say if he keeps them |
@@ -881,6 +889,4 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 | 14 | Tower routes | I did not read every stair. D11 is rubble, D13 and D16's stairs have collapsed | Verify the routes against the module's map at drafting. In particular the proposed E3 route (the Northwest Tower's ground-level door) and the foot of the central tower stair, where I put Lorry on the mandatory path |
 | 19 | Invented items on the mandatory path | The torn page in A10, Caradoc on the first landing, Lorry at the foot of the tower stair, and the lament's verse are all mine | Keep, or strike any. Each exists only so that S3, S4 and the souls cannot stall |
 | 15 | The Visitor's Journal's room | The handout says B2, the room text and the quest say B3 | B3 stands |
-| 16 | The Krynn page and the Keep page | The Krynn page says "find and end Lord Soth". The Keep page calls the fire the Siphon's heart | Flagged, not changed. Change the Krynn page and the Keep page when you allow edits to setting pages |
 | 17 | NPC voices | No approved voices exist for the five entries | Approve a profile and voice for each before drafting |
-| 18 | Leedara's release | The module wants her free of her curse. The finale does not give it | Say if she is freed when she faces Soth |
