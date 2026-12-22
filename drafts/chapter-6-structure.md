@@ -869,7 +869,7 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 | 15 | What Eleos tells the others about the earlier game is decided in play. The chapter says nothing about it. Leedara, Caradoc, Kern and Soth still recognise Eleos |
 | 16 | Eleos brings neither the mirror nor the dragonlance. Both are removed as options and items |
 | 17 | Eleos stays on Krynn after Chapter 6 to watch the keep for Soth's return. Later chapters are for four (Event 12) |
-| 18 | The last Siphon part is a Vecnan part that Vecna supplies himself, showing how this Siphon plugs into the Ritual of Remaking. Soth is away receiving it. I named it the Coupling (proposed). The Istar altar stone is gone everywhere |
+| 18 | The last Siphon part is a Vecnan part that Vecna supplies himself, showing how this Siphon plugs into the Ritual of Remaking. Soth is away receiving it. Its name, the Coupling, is (proposed) |
 | 19 | The Chapel's staff is the relic that quenches the fire |
 | 20 | Lorry's medallion keeps the real risk to a player character who dies near her |
 | 21 | Leedara is not freed. Soth will reform, so she stays to watch him |
