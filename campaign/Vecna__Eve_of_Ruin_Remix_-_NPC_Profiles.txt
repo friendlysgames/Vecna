@@ -334,24 +334,154 @@ Cosmic Horror (General)
 Chapter 4: The Ruined Colossus (Remixed to Exandria)
 The Curator of Whispers (General)
 * Roleplaying Information
-   * Resonance. The suave, intellectual adversary. This general is a threat that must be out-thought, not just overpowered. The players should feel they are in a high-stakes game of espionage and intrigue.
-   * Emotions. Suave confidence, intellectual superiority, condescending amusement, frustration when outmaneuvered.
-   * Motivations. To acquire the "secret of making" for Vecna. To prove its intellectual and strategic mastery over any guardians, including the PCs and J'mon Sa Ord. To collect rare and powerful secrets for its own pleasure.
-   * Inspirations. Hannibal Lecter (Silence of the Lambs) for his intellect and refined taste for cruelty; Grand Admiral Thrawn (Star Wars) for his strategic genius.
+   * Resonance. The most agreeable person at the party. The players should enjoy talking to Sahir Dovan, tell him more than they meant to and realize afterward that he answered nothing. When the cover falls, the courtesy stays and the warmth goes. It is calm and curious in the demiplane, and it is never afraid.
+   * Emotions. Curiosity, amusement and a collector's appraisal. Irritation, shown as slower and more exact speech, when a plan is seen through. A private love of the archive it came to rob. Contempt it does not say aloud, and a stress on He and His whenever the Master is named.
+   * Motivations. To take the key and to read The First Dichotomy before anyone else does. To keep one line of it from Vecna. To remain pleasant to everyone and unseen by J'mon until the vault is open.
+   * Inspirations. Tom Ripley (The Talented Mr. Ripley) for a borrowed face worn with attentive charm. Professor Moriarty (The Final Problem) for the amused patience of a man at the center of a web of servants who never see him at work.
 * Character Information
-   * Persona. It appears as a charming and knowledgeable collector or scholar, able to move through Ank'harel's high society. To its agents, it is a demanding and unforgiving spymaster. Deep down, it is a Rakshasa, a being of ancient, lawful evil that sees all others as pawns in its intricate games.
-   * Morale. It avoids direct physical combat at all costs, preferring to use illusions, minions, and elaborate traps. It will always have an escape plan. If cornered, it will fight with cunning and spite, but its primary goal is always survival.
-   * Relationships. It is a general of Vecna. It is the primary antagonist to the city's guardian, J'mon Sa Ord.
+   * Persona. To the world, it is Sahir Dovan, a generous collector of Calamity relics, the best listener in the room, who trades harmless true gossip for whatever people tell him and never takes off his gloves. To those it uses, it is a voice in the ear that is obeyed without being understood. To the Master it is a cunning instrument that reports faithfully. Deep down, it is a rakshasa who loves the archive it came to rob and means to read one text first and keep a single line of it for itself.
+   * Morale. It avoids direct fighting. It keeps its distance, speaks courteously and lets charmed servants, illusions and the demiplane do the dangerous work. At the ball it escapes rather than fight, and it never abandons the plan. In its demiplane it does not flee, because the tome is there. When the fight turns against it the borrowed face falls away and it fights in its true form, calm to the end. It dies praising the archive.
+   * Relationships. It is a general of Vecna, bound by a contract that signed over its essence. It is a former member of the Cobalt Soul, expelled for stealing forbidden knowledge, and its mark is Jamil A'alithiya, who carries the vault key. It is wary of J'mon Sa Ord, who cannot find it. It uses Tamir Maydak, a vault guard, three scribes, Lord Idris Maran and a polite man who holds Paddle 14, and it owns House Dalmeer's debts. Its agents ruined Tivvum in Sigil, and Shemeshka resents its trade there. Vecna later drew the Echo of the Curator of Whispers from his memory of it.
 J'mon Sa Ord (Ally)
 * Roleplaying Information
-   * Resonance. The enigmatic and overwhelmingly powerful ally. The players should feel a sense of awe and mystery. J'mon Sa Ord doesn't walk them through the solution; they provide cryptic clues and powerful, timely aid, making the players feel like they are agents of a truly ancient power.
-   * Emotions. Regal detachment, watchfulness, ancient patience, absolute resolve when the city is threatened.
-   * Motivations. To protect Ank'harel and its secrets from all threats. To maintain the balance of power within the city. To test the worthiness of those who would act as the city's defenders.
-   * Inspirations. The Emperor from Dune or a benevolent version of the Shadow Broker from Mass Effect. A ruler who operates through layers of agents and secrets.
+   * Resonance. The patient ruler who is older than the city and chooses to look plain. The players should feel that they are standing in front of something that has outlived everyone who might have taught it to be anxious, and that its help is real and has limits. J'mon never explains themself, and the party is left with the questions J'mon does not answer.
+   * Emotions. Calm, a long watchfulness and a protectiveness toward the city and the Hands. Frustration at the thief, which shows as heat and never as sound. Loneliness under all of it, which J'mon would not name.
+   * Motivations. To protect Ank'Harel and the Hands. To find and end the thief in the archive without a public fight. To learn whether the party can be trusted with what J'mon cannot do. To keep what they are to themself.
+   * Inspirations. Elrond (The Lord of the Rings), a long-lived keeper of a refuge who has watched friends fade and put his trust in the next generation. The Ancient One (Doctor Strange), a guardian who keeps her nature in reserve and sends others to do what she will not.
 * Character Information
-   * Persona. Publicly, J'mon Sa Ord is a powerful, gender-fluid deific figure whose appearance changes. To the party, they are a source of intelligence and resources, a patron whose full power is never revealed. Deep down, J'mon Sa Ord is an ancient brass dragon, the sworn protector of Ank'harel for centuries.
-   * Morale. They operate through agents (including the PCs) and political power. They will not directly engage the Curator unless the threat becomes absolutely critical, preferring to empower the heroes to act on their behalf. Their confidence is absolute.
-   * Relationships. Guardian of Ank'harel. Forms a temporary, strategic alliance with the PCs against their common enemy, the Curator.
+   * Persona. To the world, J'mon is the slender, plain-dressed ruler of Ank'Harel, who rarely appears in public and acts through agents, writs and the Hands. To those they trust, J'mon is a patient and exact ally who gives the same help to anyone who needs it and asks little in return. Deep down, J'mon is the ancient brass dragon Devo'ssa, who has outlived every friend made in the city and keeps what they are to themself.
+   * Morale. J'mon never fights in front of the party and never leaves the audience hall. Insults and kindness do not move them, and the only sign of strain is the warmth rising in a room. They do not confirm or deny a guess about what they are.
+   * Relationships. The founder and ruler of Ank'Harel and of the Hands of Ord, whom they trust because the Hands are always being renewed. Ayira Maydak is their liaison to the party. Jamil A'alithiya and the Cobalt Soul are allies. The Curator of Whispers is the enemy they cannot see, and the party's Link is the only thing that can.
+Ayira Maydak (Ally)
+* Roleplaying Information
+   * Resonance. The soldier who has one weak point and guards it with everything she has. The players should feel the reliability of someone who keeps every rule, then feel the cost of that when a rule and her brother pull different ways. She is a competent ally who is also trying to protect one man.
+   * Emotions. Discipline, a dry reserve and a controlled worry that shows only in her small habits. Shame at having kept silent. Relief, when it comes, is brief and she does not know what to do with it.
+   * Motivations. To serve J'mon and keep the city's order. To protect Tamir and learn the truth about him before anyone else does. To make sure that if he did something wrong, it is she who answers for it.
+   * Inspirations. Brienne of Tarth (A Song of Ice and Fire), a dutiful soldier who keeps her word exactly and pays for it. Captain Holt (Brooklyn Nine-Nine), a formal officer whose dry reserve hides how much he cares about a very few people.
+* Character Information
+   * Persona. To the world, she is a courteous, efficient Hand of Ord who escorts the party and tolerates no nonsense. To those she trusts, she is a dry, exact ally who says what the Hands know and keeps her promises to the letter. Deep down, she is the older sister of a brother she fears is lost, and she has told no one.
+   * Morale. She holds her post and her temper under any pressure. She will not draw steel in the Pavilion without cause, and she will break a rule for one person only. Told her brother is charmed, she believes it at once and moves to protect him.
+   * Relationships. A Hand of Ord who grew up in the Ord Bastion and serves J'mon Sa Ord as the party's liaison. Her younger brother Tamir Maydak is charmed. Dame Revka Sul has noticed the same change in him, and neither woman has told the other. She works beside Jamil A'alithiya in the Temple of the Mentor.
+Jamil A'alithiya (Ally)
+* Roleplaying Information
+   * Resonance. The youngest man in the room who is trying hard to deserve it. The players should like him at once, trust him, and slowly see that his warmth is covering something he cannot afford to say.
+   * Emotions. Warmth, quick enthusiasm and a careful watchfulness. Under them sits a private dread of being shown to have failed, and a loneliness he has not named, since he suspects everyone close to him.
+   * Motivations. To keep The First Dichotomy safe. To find the lost folio without a public scandal. To deserve the office he holds and to prove that his youth was never the reason he got it.
+   * Inspirations. Spencer Reid (Criminal Minds), the youngest and brightest in the room, warm to everyone and afraid of being wrong. Hermione Granger (Harry Potter), who treats every mistake as proof that people were right to doubt her.
+* Character Information
+   * Persona. To the world, he is the warm, quick High Curator of the Marquesian archive, who greets strangers as if he had been waiting for them and gives credit away freely. To those he trusts, he is a careful scholar and a loyal ally of J'mon Sa Ord and the Hands. Deep down, he is afraid that one mistake will prove his doubters right, and he has hidden the loss of a folio from everyone, suspecting his own curators.
+   * Morale. He does not scare easily and does not break, and he is very hard to charm. He is a monk and a wizard who will fight to hold the vault. A public failure is what shakes him, and he will blame himself loudly if the key is taken.
+   * Relationships. He is High Curator of the Cobalt Soul's Marquesian archive. He trained under Archivist Lenna Orsh, who knows about the folio without his knowing it. He gave J'mon Sa Ord the ledger of closed-stacks readers. He knows Professor Neriah Quill-Ashan only as a reader, and Sahir Dovan as a courteous collector. He does not know that Sahir Dovan is the Curator of Whispers.
+Matriarch Zuleika Dalmeer
+* Roleplaying Information
+   * Resonance. The gracious host with nothing under her house. The players should feel the pleasure of a well-run evening and then see that every courtesy is spent from a purse that is empty, so that the kindness they offer her is the first she has not had to buy.
+   * Emotions. Pride, hospitality and a steady fear of being seen. Warmth toward anyone who is kind without pity, and a quick, polite chill toward anyone who treats the house as already lost.
+   * Motivations. To get through the night with the house's name intact. To keep anyone from learning that the house is ruined. To see the Mask of the Seventh Mourner home. Beneath these, to deserve the rescue she believes she has been given.
+   * Inspirations. Blanche DuBois (A Streetcar Named Desire), who keeps up the manners of a house that is already lost. Lady Dedlock (Bleak House), a proud woman whose standing rests on a fact she cannot let anyone see.
+* Character Information
+   * Persona. To the world, she is a gracious host who greets every guest by name and rank and never lets a conversation turn to money. To those she trusts, such as her steward Ouri Kess, she is a tired woman who counts the glasses and the candles and says what each one costs. Deep down, she is a proud woman who believes that she is being rescued and does not wonder what it costs.
+   * Morale. High while the night goes as planned, and she steadies when a guest is kind. She loses her composure only when someone pities the house or when she learns that her benefactor used her. Told the truth, she acts at once and would trade the house's name to shut the doors.
+   * Relationships. Her cousin Dalen Mereth carries the letters and does the bidding, and she is fond of Dalen without knowing what Dalen wants. Ouri Kess, her steward, keeps the roll and the accounts and knows the house to the coin. Kasim Orfel mocks the gilding and Lord Idris Maran is a nuisance she invited for his name. The Professor has corrected her menu. The Hands guard her doors at her request, and she holds J'mon's coming as the finest honor the house has had. She has never met her benefactor, who is the Curator of Whispers, and she does not know that Sahir Dovan is the Curator.
+Lord Idris Maran
+* Roleplaying Information
+   * Resonance. The charming man who has stopped asking where his luck comes from. The players should enjoy his company and then see how little of his luck is his own.
+   * Emotions. Good cheer, a gambler's appetite for risk and a growing unease he drowns in drink. Relief when someone is kind to him without a price, and sharp shame when Orfel laughs.
+   * Motivations. To finish the patron's last favor and be free of him. To keep the charter and the family's respect. To avoid being laughed at in front of the court.
+   * Inspirations. Pip (Great Expectations), a young man whose rise came from an unseen benefactor and who will not ask what it cost. Bret Maverick (Maverick), the cheerful gambler whose charm covers how little he controls.
+* Character Information
+   * Persona. To the world, he is a generous gambler who bets on everything and keeps a crowd around him. To those he trusts, he is a younger son who knows his luck has been too steady. Deep down, he fears that the charter was won by a lie and that the patron who gave him the tip can take everything back.
+   * Morale. Easy and buoyant at the tables, and brittle under Orfel's contempt. He breaks away from his patron if someone offers him a way out that spares his pride, and he drinks more when he does not have one.
+   * Relationships. His unseen patron is the Curator of Whispers, and Maran has never seen its face. Kasim Orfel, the man he ruined, is suing before Magistrate Lorqa Danesh to win the charter back. Jamil A'alithiya is the man Maran has been told to outbid on Lot 4. His family is proud of its heir and does not look into how the charter was won. He wears the patron's green glass bead on his left cuff as a lucky charm and does not know it marks him. He does not know that Sahir Dovan is the Curator.
+Merchant-Prince Kasim Orfel
+* Roleplaying Information
+   * Resonance. The generous creditor. The players should feel flattered and slightly in debt, and should find that his noise is useful once someone else is the target.
+   * Emotions. Pride in his climb, old anger over the charter, hunger for an audience and real warmth that comes with an invoice.
+   * Motivations. To get the charter back. To see Maran ruined in public. To learn why the benefactor invited him. To be thanked loudly and often.
+   * Inspirations. Del Boy Trotter (Only Fools and Horses) for the self-made patter and the schemes that nearly work. Jay Gatsby (The Great Gatsby) for gifts used as proof of standing.
+* Character Information
+   * Persona. To the world, Orfel is a loud, open-handed spice trader who began as a camel driver and says so within the minute. To those who owe him, he is a warm friend who keeps exact count of every favor. Deep down, he is a man who lost the center of his fortune in one season to a whisper, and has never stopped adding up the cost.
+   * Morale. Steady and boastful. He does not break under pressure, but he cannot bear pity, and a public humiliation by Maran would turn him spiteful and reckless.
+   * Relationships. Rival of Lord Idris Maran, who holds his charter. Suitor before Magistrate Danesh, who returned his saffron. Dismissive of the Matriarch and her new gilding. Does not know the whisper came from the Curator of Whispers, and does not know that Sahir Dovan is the Curator.
+Professor Neriah Quill-Ashan
+* Roleplaying Information
+   * Resonance. The brilliant, tactless scholar who is nearly always right and does not see why that should upset anyone. The players should enjoy being corrected by her and respect the way she keeps her word.
+   * Emotions. Impatience, delight in a good argument, bafflement at feelings and, when she is wrong, a short honest surprise.
+   * Motivations. To prove the Weeping Ledger a fake. To keep the promise she made to Orsh. To defend the Magistrate because the facts clear him.
+   * Inspirations. Temperance Brennan (Bones), who is exact and blunt and cannot see why truth should be softened. Professor McGonagall (Harry Potter), the stern teacher who fails the unprepared without apology and defends the innocent with ferocity.
+* Character Information
+   * Persona. To the world, she is a blunt, exact scholar of the university library who corrects everyone in pencil and has failed three rectors' nephews. To those she trusts, she is a loyal keeper of confidences who keeps a promise exactly as it was made. Deep down, she is a tactless woman who has never understood why people are afraid of the truth, and who has bought from a doubtful dealer for years without asking where the goods came from.
+   * Morale. She is not afraid of anyone and enjoys a quarrel. Being laughed at in a crowded room is the one thing that stings, and being proved wrong is a surprise she takes honestly.
+   * Relationships. She holds Archivist Lenna Orsh's confidence about the missing folio and has not told Jamil A'alithiya. She vouches in writing for Magistrate Lorqa Danesh. She distrusts Lady Anshara Teveq's papers and holds that Teveq knows a great deal about papers for a woman who collects glass. She knows Sahir Dovan only as a courteous reader and does not know he is the Curator of Whispers.
+Magistrate Lorqa Danesh
+* Roleplaying Information
+   * Resonance. The upright official with a secret softness. The players should feel that asking nothing of him is the most useful thing they can do all night.
+   * Emotions. Weariness, a careful decency, private grief for his wife and embarrassment over the permit.
+   * Motivations. To have one evening without a petition. To find out who is paying his clerk. To keep his court honest and his feet out of public view.
+   * Inspirations. Atticus Finch (To Kill a Mockingbird) for the fair, tired man whose decency is plain to everyone. Captain von Trapp (The Sound of Music) for the stern man who is found out by music.
+* Character Information
+   * Persona. To the world, Danesh is a stiff, fair magistrate who returns every gift and hears every case on its merits. To those who ask nothing of him, he is a courteous and slightly shy man who lingers. Deep down, he is a widower who learned to dance for his wife and has never found anyone to dance with since.
+   * Morale. Dignified under accusation and slow to anger. A public charge shakes him less than the sight of his own carelessness with the permit.
+   * Relationships. Hears Orfel's suit against Maran. Returned three baskets of saffron. Knows Dame Revka by her record. Was lecturing in Professor Quill-Ashan's hall the night the folio vanished. Does not know what the cellar wall hides and does not know that Sahir Dovan is the Curator.
+Dame Revka Sul
+* Roleplaying Information
+   * Resonance. The old soldier who cannot stop standing the watch. The players should feel they are speaking to the one person at the ball who has already noticed the problem.
+   * Emotions. Restlessness, loyalty she cannot spend, old resentment of her release and a soldier's dread that someone she trained is in trouble.
+   * Motivations. To learn what is wrong with the door guard. To find the benefactor. To keep the people she trained alive.
+   * Inspirations. Sam Vimes (Guards! Guards!) for the watchman who cannot stop watching. Mad-Eye Moody (Harry Potter) for the veteran who counts exits and trusts no polite man.
+* Character Information
+   * Persona. To the world, Revka is a gruff retired Hand who collects arms and stands with her back to a wall. To those she trusts, she is loyal to the point of discomfort and kinder than she lets anyone see. Deep down, she is a soldier whose service for life was ended by a kindness she has never forgiven.
+   * Morale. Hard to shake and prone to action. She will take a lifter bare-handed before she waits for orders, and she stands straight when J'mon enters without choosing to.
+   * Relationships. Trained half of the Hands on the doors. Knew Ayira and Tamir Maydak as children in the Bastion. Has noticed Tamir has changed, as Ayira has, and neither has said so. Carries a green glass bead taken from a man who followed her home. Does not know the Hands are charmed or who Sahir Dovan is.
+Heir Dalen Mereth
+* Roleplaying Information
+   * Resonance. The kind cousin who wants out. The players should feel protective of Dalen and notice that their honesty is what makes them useful.
+   * Emotions. Nervous kindness, shame at being a burden and a growing dread of the polite man. Relief at any gentleness, and a flash of courage when someone asks Dalen what they want.
+   * Motivations. To get out of the Matriarch's house and the debt that goes with it. To have someone else tell her the truth. To be asked what they want, once.
+   * Inspirations. Fanny Price (Mansfield Park), the poor cousin raised on charity who is kind and unable to pretend. Samwise Gamgee (The Lord of the Rings), who is loyal and frightened and does the right thing anyway.
+* Character Information
+   * Persona. To the world, Dalen is an agreeable young cousin who runs the house's errands and smiles when the house's generosity is mentioned. To those they trust, Dalen is an orphan who is tired of being reminded of the charity. Deep down, Dalen is afraid of the letters and the man who brought them, and cannot say so to the one person who ought to hear it.
+   * Morale. Fragile. Dalen holds up under routine duty and cracks under pressure, especially after drinking. Any kindness steadies them, and a lie sends them red and fidgeting.
+   * Relationships. Matriarch Zuleika Dalmeer raised Dalen on her charity, and Dalen loves and fears her. Ouri Kess, her steward, is the cautious friend who has been kind for years. The polite man who handed over the benefactor's letters now holds Paddle 14. Sahir Dovan is the only guest who asked how Dalen was, and Dalen thinks well of him. He is the Curator in cover, and Dalen does not know it.
+Lady Anshara Teveq
+* Roleplaying Information
+   * Resonance. The dry widow who sees through every mask in the room except the one that matters. The players should feel that she is on their side as long as they stay honest with her.
+   * Emotions. Boredom, mischief, grief for her husband and a long-held fear of an unknown hand.
+   * Motivations. To buy back the Ledger before anyone examines its papers. To keep the Professor from them. To learn who the buyer was.
+   * Inspirations. Violet Crawley, the Dowager Countess (Downton Abbey) for the withering dryness and the old loyalties underneath.
+* Character Information
+   * Persona. To the world, Teveq is a witty, bored collector of glass and maps who guesses who people are behind their masks. To those who are honest with her, she is warm, loyal and wickedly funny. Deep down, she is a widow who sold her husband's last forgery to bury him, and has feared the buyer's handwriting ever since.
+   * Morale. Cool under pressure and unafraid of scandal. The one thing that cracks her is the thought of her husband's work being examined in public.
+   * Relationships. Sold the Ledger to a buyer who wrote left-handed and asked for no receipt. Ordered stone from the Bone Garden for a private strongroom, separate from the stone in the Pavilion's cellar. Wary of Professor Quill-Ashan. Loses the Ledger to Dame Revka if left alone. Does not know the buyer was the Curator and does not know that Sahir Dovan is the Curator.
+Archivist Lenna Orsh
+* Roleplaying Information
+   * Resonance. The loyal subordinate who has seen the problem first and cannot say it. The players should want to help her long before she asks, because she has been carrying this alone and would give a great deal to be wrong.
+   * Emotions. Loyalty, anxious restraint, a dry kindness toward the frightened and a growing dread of the month's end.
+   * Motivations. To have Jamil admit the loss. To keep the archive's records true. To protect the man she trained from a report she does not want to write.
+   * Inspirations. Mr. Stevens (The Remains of the Day), who gives his loyalty to a fault and keeps silent about what it costs him. Madam Pince (Harry Potter), the librarian whose strictness is the way she guards the books.
+* Character Information
+   * Persona. To the world, she is a precise, reserved archivist who answers exactly what is asked. To those she trusts, she is quietly kind, especially to frightened new monks. Deep down, she is a loyal woman who has found a loss she believes her High Curator is hiding, and she cannot decide whether to protect him or press him.
+   * Morale. She is steady and does not panic, but silence wears her down. She will hold her report until the night is over if asked to give Jamil the chance to speak, and she will sign the month's reckoning truthfully whatever it costs her.
+   * Relationships. She trained Jamil A'alithiya when he was new in the stacks and now serves under him. She has told only Professor Neriah Quill-Ashan what she found. She believes Jamil knows about the folio, and he does not know that she knows. She knows Sahir Dovan only as a reader and does not know he is the Curator of Whispers.
+Master Pell Sorun
+* Roleplaying Information
+   * Resonance. The vain professional with the sharpest eyes in the room. The players should feel he is more useful if he is respected than if he is pushed.
+   * Emotions. Pride in his craft, a dread of dropped things, hurt over rudeness and a quiet, reluctant suspicion.
+   * Motivations. To call a flawless night. To win a post at the Cerulean Palace. To find out why the buyer of the casket never looks at what he buys.
+   * Inspirations. Jeeves (Jeeves and Wooster) for formal vanity in a craft done perfectly. Hercule Poirot (Murder on the Orient Express) for the small, exact man who notices the one detail that is wrong.
+* Character Information
+   * Persona. To the world, Sorun is a formal, quick-voiced auctioneer who calls every lot in the same words. To those who praise his craft by name, he is generous with his attention and his help. Deep down, he is a man who once dropped a lot in front of three hundred people and still dreams of the sound.
+   * Morale. Brittle when slighted and steady while working. He will not embarrass his employer unless he is sure, and then he follows the house's rules to the letter.
+   * Relationships. Hired by House Dalmeer through its steward. Respects the Matriarch and the Cobalt Soul's table. Watches Dame Revka and is watched back. Has noticed that Paddle 14 never looks at a lot. Does not know the bidder is charmed and does not know that Sahir Dovan is the Curator.
+Tamir Maydak
+* Roleplaying Information
+   * Resonance. The fine man behind the glass. The players should feel a person with a voice that is trying to come through, and a small, bright pleasure when one of them finishes his joke.
+   * Emotions. Charmed, none beyond a flicker. Freed, shame, bewilderment and a joker's relief at being laughed with again.
+   * Motivations. Charmed, to stand where he was told. Freed, to learn what he did and make it right with his sister and the Hands.
+   * Inspirations. Théoden (The Lord of the Rings), a ruler freed from a whispering voice who has to learn what it made him do. Hawkeye Pierce (MASH), a barracks joker whose humor is how he holds a hard place together.
+* Character Information
+   * Persona. To the world, he is a polite, still Hand of Ord at the Pavilion's left door who answers in the same few phrases. To those who know him, he is the joker of the Ord Bastion, loud and quick, who tells his own jokes before he reaches the end. Deep down, he is a young man who wants to be useful and loved, and who has been made a tool without knowing it.
+   * Morale. Charmed, he holds his post until told otherwise and fights as ordered, and he is subdued and never killed. Freed, he is shaken and mortified and wants the whole of what he did told to him plainly.
+   * Relationships. The younger brother of Ayira Maydak, who fears he was bought. A Hand of Ord and a child of the Ord Bastion. Dame Revka Sul has noticed that he no longer laughs at his own jokes. The Curator of Whispers has used him as a messenger for a month.
 Chapter 5: Death House (Remixed to The House on Gryphon Hill)
 (Profiles for both Strahds are in the previous document)
 Lord Byron Weathermay
