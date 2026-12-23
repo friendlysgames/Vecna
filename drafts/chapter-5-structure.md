@@ -44,7 +44,7 @@ Checks are written as who does what to learn what. The numbers are left to draft
 |---|---|
 | A1 | **Dates (user ruling).** The diary keeps your draft's Barovian year numbers: the defeat entry is dated 736 and the split entry 756, with entries between. Barovian years are not mapped to the Realms calendar, and time moves differently in the Shadowfell, so the twenty years between the entries need not equal anything on the Material plane. The Material-plane count is separate: Strahd's rule ended 26 years ago (1491 DR, campaign year 1517 DR). Azalin's test and escape came after Strahd's, off the page. |
 | A2 | **Sofya's Darklord line** names Lord Wilfred Godefroy and the Dark Powers' other prisoners (a creature on the moors, a scholar who knows too much). It does not say "fractured, broken", and it does not name Strahd. |
-| A3 | **Godefroy** wants his wife and daughter Penelope laid to rest. The Creature keeps them bound in the House and holds them over him (invented). The party can turn him by freeing Penelope and appeasing Lady Godefroy. He speaks. |
+| A3 | **Godefroy** murdered his wife Estelle and his daughter Penelope, then killed himself (user ruling, session 9). He wants them laid to rest because their haunting is his punishment. The Creature keeps them bound in the House and holds them over him (invented). He is grateful to whoever ends it, and not sorry. The party can turn him by freeing Penelope and appeasing Lady Godefroy. He speaks. |
 | A4 | **Arlie Esterbridge** stays as a deceptive-spawn scene (your own creation). Whether he gets an entry is your call. |
 | A5 | **Vasili's rooms.** He rented the room above the smithy before the split and moved to Heather House after. |
 | A6 | **Link texts** for Chapter 5 are empty slots (section 10), not written. Vecna's Chapter 5 text is Daelilah's unbidden text, already written in the Vecna entry (section 10). |
@@ -77,9 +77,9 @@ Title: `# Chapter 5: The House on Gryphon Hill`. One `[!gamemaster]` block, then
 1. **Strahd's fall.** The Wild Cards ended Strahd's rule in Barovia 26 years ago (the Material-plane count). The Dark Powers moved what remained of him into Mordent as a prisoner in Godefroy's domain. Barovia was his domain; it has since rejoined Faerûn.
 2. **The work.** With the lich Azalin he spent years building the Apparatus at the House on Gryphon Hill. The diary dates the work in Barovian years, 736 to 756 (your draft; not mapped to the Realms calendar). It was meant to counterfeit a soul the Mists would not recognize, so that both prisoners could leave Mordent (the escape is in the draft's diary; the counterfeit reading is proposed).
 3. **The split.** The diary's last entries (January 756) record the test. Strahd tested it first. It tore him into the Alchemist and the Creature. Azalin's own test and escape came after, off the page, and both of his halves got out of Mordent. Azalin is gone from Mordent and never appears.
-4. **The Alchemist.** He woke in Docteur d'Honaire's care with his memories "behind glass", found his diary in the room he once rented above the smithy, and was taken in at Heather House. He is engaged to Virginia Weathermay.
-5. **The Creature.** He took the Apparatus, moved it to the Weathermay Mausoleum and serves Vecna as the Soul Harvester. His private plan is to erase Vasili and wear his life, Virginia included.
-6. **Godefroy.** The Darklord's haunt serves the Creature because the Creature keeps Lady Godefroy and Penelope bound in the House (invented mechanism, item 23).
+4. **The Alchemist.** He woke in Docteur d'Honaire's care with his memories "behind glass", found his diary in the room he once rented above the smithy, and was taken in at Heather House, where he has lived for about a year. He put the diary back, because he could not keep it under the same roof as Virginia. He is engaged to her. He has Strahd's face, but fair, warm and tired (user ruling, session 9).
+5. **The Creature.** He has the same face with Strahd's dark hair and pallor (user ruling, session 9). He took the Apparatus, moved it to the Weathermay Mausoleum and serves Vecna as the Soul Harvester. His private plan is to erase Vasili and wear his life, Virginia included.
+6. **Godefroy.** The Darklord's haunt serves the Creature because the Creature keeps Lady Godefroy and Penelope bound in the House and promises to release them when his work is done (invented mechanism, item 23). Godefroy murdered them both (user ruling, session 9). He remains Darklord after the chapter: if he turned, he has the quiet he wanted and cannot bear it; if he fought and lost, he reforms in the House, where they are waiting for him.
 7. **The missing pieces.** The diary's last page is torn out and hidden in the House. The Rod of Rastinon sits in a doctor's display case. The Ring of Reversion sits in Byron's safe.
 8. **Escher Belasco.** In Barovia the Strahd who ruled turned the village bard Escher Belasco and kept him in the castle as consort and cupbearer; Escher confessed his fascination, and lived in dread of the catacombs where Strahd locked his castoff consorts (Escher's entry). Both halves of Strahd carry that memory: the draft gives the Creature Vasili's memories, and Vasili's are intact behind glass. Escher is Morana's father. He is in Evernight and is not in Mordent. Morana left him in Chapter 1 (user ruling). She was born after Strahd's rule ended, so neither half knew of her (Escher's entry says she was born in the years that followed; the structure draws the inference, proposed).
 
@@ -89,8 +89,8 @@ Title: `# Chapter 5: The House on Gryphon Hill`. One `[!gamemaster]` block, then
 - **The Creature Strahd** (Vecna's generals): the Soul Harvester.
 - **Lord Byron Weathermay** and **Lady Virginia Weathermay** (House Weathermay): quest-giver and the Creature's target.
 - **Docteur Germain d'Honaire** (Mordentshire): keeper of the Rod.
-- **Sofya Kovachi** (Vistani): guide through the Mists, who traveled with the Wild Cards as a guide, and returns for the party.
-- **Lord Wilfred Godefroy**, **Lady Godefroy** and **Penelope Godefroy** (the House's dead): lieutenant, banshee, child ghost.
+- **Sofya Kovachi** (Vistani): guide through the Mists, who traveled with the Wild Cards for a time as an honorary member, and returns for the party.
+- **Lord Wilfred Godefroy**, **Lady Estelle Godefroy** and **Penelope Godefroy** (the House's dead): lieutenant, banshee, child ghost.
 - **Arlie Esterbridge** (the House): vampire spawn posing as a castaway.
 - **Elwin Hobson**, **Father Joshua**, **Tobais**, **Dominic** (Mordentshire): clue givers.
 - **The Wild Cards** (Van Richten's Academy): Amanya, Ireena, Ismark, Dae and Hyalma, the party's parents.
@@ -142,9 +142,9 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 
 - **Scenes:** The Courtyard; Family Reunions; Hyalma's Word.
 - **Readaloud beats:** arrival in the Academy courtyard with the restored silver dragon statue; Amanya's voice calling from the steps (item 25, decided); one reunion beat per family (Daelilah with Amanya and Ireena, Rudolph with Ismark and Dae, Anya with Hyalma; equal weight, none a spotlight); Morana's welcome as a guest, because she is not an Academy graduate (user ruling, item 42); Ireena's word to Morana (below); Hyalma sending word to Sofya.
-- **Social and qna:** one `[!social]` per Wild Card (profiles pending). Topics: What happened to Strahd? What do you know of the Soul Harvester? Can you come? (No: the Dark Powers would not let them leave once they entered.) What can the Academy give us? Sofya traveled with the Wild Cards as a guide, not as a sixth member, and they say so (item 4, decided).
+- **Social and qna:** one `[!social]` per Wild Card (profiles pending). Topics: What happened to Strahd? What do you know of the Soul Harvester? Can you come? (No: the Dark Powers would not let them leave once they entered.) What can the Academy give us? Sofya traveled with the Wild Cards for a time and is an honorary member, and they say so (item 4, decided).
 - **Fixed results (proposed):** each family scene gives exactly one thing. Amanya tells the party how the Sunsword ended Strahd's rule, as a tool for the road, not a personal beat for its bearer. Ismark gives Rudolph the lesson that a plan needs a second exit. Hyalma gives Anya the Academy's records on the Domains of Dread. The Academy gives a full Long Rest and no goods. Morana is offered a bed and a seat at the table.
-- **Morana beat (proposed, invented):** if Morana gives her name, Ireena tells her the Wild Cards freed her father from Strahd's castle months after Strahd turned him, and could not cure him (Escher's entry). It is the party's first plain statement that her father's service to Strahd was something done to him. Morana decides what to say back. Nothing mechanical follows.
+- **Morana beat (proposed, invented):** if Morana gives her name, Ireena tells her the Wild Cards freed her father from Strahd's castle months after Strahd turned him, and did not cure him (Escher's entry). It is the party's first plain statement that her father's service to Strahd was something done to him. Morana decides what to say back. Nothing mechanical follows.
 - **Secrets:** none learned here.
 - **Hazards, Outcomes:** none.
 - **Next Steps:** Event 3 at sunset.
@@ -270,7 +270,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Where:** the wagon path and Entrance (T1), the Narthex (T3, the stage), the Nave (T4), with Godefroy's haunt rising from the Paupered Dead (T6). The Apparatus waits in T5, behind its shield.
 - **Readaloud beats:** the knoll, the green light and the brass plaque on the east door, naming Virginia's mother, seen as the party rounds the mausoleum to the south face (T1, proposed); the open doors (T1); the Narthex platform and the Creature's greeting and speech (T3); the Nave with Virginia chained to the upright bronze coffin (T4), and the glow of the Apparatus and Vasili in the pod below it, seen from the stair (T5, proposed; the pod is open if the hour is held and sealed and glowing if Hour Spent is marked); Morana's reply branch; Godefroy's choice; one phase-ending beat.
 - **Social and qna:** the Creature (brief qna runs only if the party talks before the fight). Virginia, chained in T4, answers any character who is kind to her. Godefroy's haunt appears (encounter in section 8, turn condition in section 9): he turns if **Penelope Freed** and **Lady Godefroy Appeased** are both marked, and otherwise fights as the Creature's lieutenant.
-- **Morana beat (proposed, invented):** the Creature smells Escher's blood in her and speaks of the consort who loved him: the cupbearer who poured for him, who confessed his fascination (Escher's entry), and who never asked what became of the others. That Escher loved him, and that the Creature recognises her by it, is invented. The beat points at the dread of the catacombs (Escher's entry) and never at her mother or her birth (item 40, decided). Fixed reply per answer: defiance (he names her father's fear and moves on), silence (he remarks that her father went quiet too), immediate action (he answers the strike with one remark and nothing more). Her answer decides nothing mechanical.
+- **Morana beat (proposed, invented):** the Creature smells Escher's blood in her and speaks of the consort who loved him: the cupbearer who poured for him, who confessed his fascination (Escher's entry), and who never asked what became of the others. It was partly true: Escher loved him once, briefly, before the dread, and has never admitted it (user ruling, session 9). The Creature says it as a boast. Vasili knows it too and does not say it in Event 6, because it is Escher's to tell. That the Creature recognises her by the blood is invented. The beat points at the dread of the catacombs (Escher's entry) and never at her mother or her birth (item 40, decided). Fixed reply per answer: defiance (he names her father's fear and moves on), silence (he remarks that her father went quiet too), immediate action (he answers the strike with one remark and nothing more). Her answer decides nothing mechanical.
 - **Exploration:** the four arcane batteries in the Nave (T4); Virginia's chains (T4). Destroying any battery before Phase Two marks **Batteries Destroyed**. Destroying three or more also marks **Shield Weakened**. Freeing Virginia marks **Virginia Freed**.
 - **Hazards:** Phase One (boss-design build), fought in T3 and T4. The Apparatus's shield, in T5, is impenetrable in this phase. The Creature's taunts in Phase One follow the same rule as Phase Two (Event 12): aimed at the party at large, never at Daelilah or the Sunsword.
 - **Secrets:** the fallback gate for S2 is the Creature's speech (T3): any character who listens and succeeds on a Wisdom (Insight) check.
@@ -309,7 +309,7 @@ Every event page ends with `## Overview` and `## Summary`. The placeholder lines
 - **Readaloud beats:** the funeral on the cliff and Virginia's rose; Byron's thanks and the reward; Virginia's words (variant per outcome); Morana's moment with Virginia (below); Sofya's return and the Mists (the Dark Powers let the party go, item 3, decided); the Academy courtyard and the Wild Cards (always occurs, because the portal is there); the sanctum and the debrief; Tasha's Sending (below).
 - **Morana's moment (proposed, invented):** Virginia asks Morana what Vasili said to her at the end. Morana gives it or keeps it. One conditional beat per outcome: if Compassion, Virginia hears that he was gentle with her; if Hostility, she hears that he was formal and exact, and that he did not flinch. Nothing else follows.
 - **The Sending for Escher (proposed, invented):** at the debrief Tasha offers a Sending to anyone the party wants to reach, and Morana may use it to carry Vasili's message to Escher in Evernight. If she sends it, **Message Sent** is marked. If she declines, it is not. Nothing mechanical follows either way, and Escher's reply, if any, belongs to a later chapter. Escher stays offstage in Chapter 5 (item 39, decided).
-- **Social and qna:** Byron, Virginia, Sofya, the Wild Cards, Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Apparatus? What do we do next? d'Honaire, attending as the village's physician (proposed), answers about his unpublished notes (S4 fallback). Sofya answers how the party is allowed to leave Mordent (S3 fallback).
+- **Social and qna:** Byron, Virginia, Sofya, the Wild Cards, Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Apparatus? What do we do next? d'Honaire answers about his unpublished notes at the funeral (38; S4 fallback) and is not at the debrief, because he does not leave Mordent. Sofya answers, at Roads Out of Town (29), how the party is allowed to leave Mordent (S3 fallback).
 - **Exploration:** any character who watches "Mordenkainen" at the debrief and succeeds on an Insight check notices his questions are only about killing generals efficiently. It has no mechanical effect (item 18, decided).
 - **Fixed results:** Alustriel says "another general has fallen" and does not number the generals (item 7, decided).
 - **Secrets:** fallbacks only: S3 from Sofya, S4 from d'Honaire. Any character who asks gets them with no check.
@@ -543,7 +543,7 @@ File names are the module number in lowercase, zero-padded to two digits where i
 
 **Area assignments (proposed).**
 
-- **The approach and the open doors:** T1 Entrance, with the wagon path (module: a wide worn path of heavy wagons) and the knoll. The Creature leaves the three-lock doors open. The module puts brass plaques on every door except the south entrance. Lady Elise's name is on the east door's plaque (proposed), which the party sees as it rounds the mausoleum to the south face.
+- **The approach and the open doors:** T1 Entrance, with the wagon path (module: a wide worn path of heavy wagons) and the knoll. The Creature leaves the three-lock doors open. The module puts brass plaques on every door except the south entrance. The east door's plaque reads "The Weathermay Family Vault", with Lady Elise's name added beneath it (proposed), which the party sees as it rounds the mausoleum to the south face.
 - **The stage:** T3 Narthex, the platform five feet up with its three low risers and fire dish. The Creature waits there and speaks. The module's phantom portcullis trap is not used.
 - **The crypt chamber:** T4 The Nave, the circular room under the dome. The module's bronze coffin stands upright facing the south door, empty because Azalin never appears (proposed). **Virginia's chains** run to it, and she stays chained here through Event 11. In Event 12 she is with the party in T5 if Virginia Freed is marked; if not, the golden surge snaps her chains in T4 and she comes down the stair to T5 at the end of the scene (proposed). The four **arcane batteries** (the count is proposed; the draft gives none) stand around the Nave with cables running through the floor toward T5.
 - **The Apparatus, the pods and the control panel:** T5. Vasili is in the pod, which is open if the hour is held and sealed if Hour Spent is marked. The Rod's control panel is here. Virginia joins the party here in Event 12 (see T4). The **sarcophagi** are T5's three crypts, used as cover in Phase Two. The module's spectres, jeweled remains, Renier's Sun Blade and its -1 save penalty are not used (item 41, decided).
@@ -561,7 +561,7 @@ File names are the module number in lowercase, zero-padded to two digits where i
 
 | Code | File | Area (module heading) and use | Flags |
 |---|---|---|---|
-| T1 | `t01-entrance.md` | Entrance: wagon path, the open doors (the south entrance carries no plaque). A brass plaque on the east door, "The Weathermay Family Vault" in the module, is where Virginia's mother, Lady Elise, is named (the plaque is the draft's grave marker moved to a plaque door; proposed) | R |
+| T1 | `t01-entrance.md` | Entrance: wagon path, the open doors (the south entrance carries no plaque). A brass plaque on the east door, "The Weathermay Family Vault" in the module, has the name of Virginia's mother, Lady Elise, added beneath it (the plaque is the draft's grave marker moved to a plaque door; proposed) | R |
 | T3 | `t03-narthex.md` | Narthex (Entryway): the stage; the Creature's welcome and speech; S2's fallback gate | R, N, K, H, S |
 | T4 | `t04-the-nave.md` | The Nave: the crypt chamber; Phase One; Virginia's chains (the golden surge snaps them in Event 12 if she is not freed); the four batteries | R, N, K, H, S |
 | T5 | `t05-hall-of-the-glorious-dead.md` | Hall of the Glorious Dead: the Apparatus, the pod, the panel, Phase Two, the crater and the Blade; Virginia arrives here in Event 12 | R, N, K, H, I |
@@ -592,7 +592,7 @@ File names are the module number in lowercase, zero-padded to two digits where i
 
 ## 7. Speaking-roles ledger
 
-The roster is decided (item 43): the facts-sheet six plus Lord Godefroy get entries, and every other speaker is written inside the chapter text. Status values: **roster** (the facts-sheet six plus Godefroy), **candidate** (written inside the chapter text, no entry), **non-speaking**, **awaiting your profile** (Wild Cards), **existing entry** (already written). Origin values: draft, module, new. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields; "ask" otherwise. Alignment follows the stat block the chapter picks (session 5 ruling), so the Noble and Vampire blocks supply it later.
+The roster is decided (item 43): the facts-sheet six plus Lord Godefroy get entries, and every other speaker is written inside the chapter text. Status values: **roster** (the facts-sheet six plus Godefroy), **candidate** (written inside the chapter text, no entry), **non-speaking**, **awaiting your profile** (Wild Cards), **existing entry** (already written). Origin values: draft, module, new. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields; "ask" otherwise. A named NPC has the alignment they would have, whatever their stat block says (user ruling, session 9, replacing session 5's).
 
 Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs, and are not listed. Morana is the chapter's focus: the NPCs who speak to her are row 6 (Event 2, Ireena), 10 (Event 3), 24 (Events 6 and 12), 23 (Event 13), 2 (Event 13, the Sending) and 37 (Event 11), and row 44 is her father, who never appears.
 
@@ -609,7 +609,7 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 | 7 | Ismark Kolyanovich | 2, 13 | Gruff Master-at-Arms, Rudolph's father | draft | no | ask | awaiting your profile |
 | 8 | Dae Goltorah | 2, 13 | Headmistress, Rudolph's mother | draft | no | ask | awaiting your profile |
 | 9 | Hyalma Stonepond | 2: Hyalma's Word | Gives Anya the Academy's records on the Domains of Dread; sends word to Sofya | draft | no | ask | awaiting your profile |
-| 10 | Sofya Kovachi | 3, 4, 6, 13 | Guide, lore, return to Barovia; names the Dark Powers' other prisoners on the road (A2); explains how the party is allowed to leave (S3 fallback). Speaks to Morana of the cupbearer Belasco (Event 3, invented). Traveled with the Wild Cards as a guide | draft, new | **yes** | ask | roster; no profile, no voice |
+| 10 | Sofya Kovachi | 3, 4, 6, 13 | Guide, lore, return to Barovia; names the Dark Powers' other prisoners on the road (A2); explains how the party is allowed to leave (S3 fallback). Speaks to Morana of the cupbearer Belasco (Event 3, invented). An honorary Wild Card who traveled with them for a time | draft, new | **yes** | Sofya Kovachi (ask, Human, she/her) | entry (49), awaiting her profile |
 | 11 | Academy students, scholars | 2: courtyard | Background | draft | no | none | non-speaking |
 
 ### 7b. Mordentshire
@@ -620,7 +620,7 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 | 13 | House Weathermay guards (two) | 4: the summons (2C) | The taller delivers the request | draft | no | none | unnamed speaker |
 | 14 | The Converted fisher | 7, 9: the wharf (24) | Smiles with wrong eyes; wakes and tells what he heard | draft | no | none | unnamed speaker |
 | 15 | Elwin Hobson | 7: the smithy (16) | Smith; the ironwork order that carried Byron's seal | draft, module | no | ask | candidate |
-| 16 | Docteur Germain d'Honaire | 7: the sanitarium (26); 9: the Gathering (if the Rod is still to be collected); 13: the funeral | Skeptic; patient notes; the Rod; tells a colleague about the two voices he heard under mesmerism (S4, invented); attends the funeral (S4 fallback, proposed) | draft, module | **yes** | ask | roster; the profile in the planning file is stale |
+| 16 | Docteur Germain d'Honaire | 7: the sanitarium (26); 9: the Gathering (if the Rod is still to be collected); 13: the funeral | Skeptic; patient notes; the Rod; tells a colleague about the two voices he heard under mesmerism (S4, invented); attends the funeral (S4 fallback, proposed) | draft, module | **yes** | Germain d'Honaire (Neutral good, Human, he/him) | entry (53) |
 | 17 | Father Joshua | 7: the church (12) | Terrified witness | draft, module (Joshua Talbot) | no | ask | candidate |
 | 18 | Tobais | 7: the bookshop (22) | Plans; Godefroy's story | draft, module (Tobais Kenkiny) | no | ask | candidate |
 | 19 | Gwydion, town balladier | none (module area 2C, not used) | Rumor source; not used by the draft | module | no | ask | candidate (not placed) |
@@ -631,9 +631,9 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 22 | Lord Byron Weathermay | 5, 9, 10, 13 | Quest-giver; hands over the Ring; wounded, stabilized or left to rest, then tells what he saw; funeral | draft, module | **yes** | Byron Weathermay (ask, ask, he/him) | roster |
-| 23 | Lady Virginia Weathermay | 5, 11, 12, 13 | Pleads for Vasili; tells a kind character what she makes of him (S1, invented); chained in the Nave; mourns; asks Morana what Vasili said (Event 13, invented) | draft, module, new | **yes** | Virginia Weathermay (ask, ask, she/her) | roster |
-| 24 | Vasili von Holtz (the Alchemist Strahd) | 5, 6, 9, 12 | Confesses to the party and turns to Morana about Escher (invented); reads the page; answers whether Virginia knows what he is (S1 fallback, invented); sacrifices himself; gives Morana a message for Escher (invented) | draft, module, new | **yes** | Vasili von Holtz (ask, ask, he/him implied by DM 10) | roster |
+| 22 | Lord Byron Weathermay | 5, 9, 10, 13 | Quest-giver; hands over the Ring; wounded, stabilized or left to rest, then tells what he saw; funeral | draft, module | **yes** | Byron Weathermay (Lawful good, Human, he/him) | entry (50) |
+| 23 | Lady Virginia Weathermay | 5, 11, 12, 13 | Pleads for Vasili; tells a kind character what she makes of him (S1, invented); chained in the Nave; mourns; asks Morana what Vasili said (Event 13, invented) | draft, module, new | **yes** | Virginia Weathermay (Lawful good, Human, she/her) | entry (51) |
+| 24 | Vasili von Holtz (the Alchemist Strahd) | 5, 6, 9, 12 | Confesses to the party and turns to Morana about Escher (invented); reads the page; answers whether Virginia knows what he is (S1 fallback, invented); sacrifices himself; gives Morana a message for Escher (invented) | draft, module, new | **yes** | Vasili von Holtz (Neutral good, half of a human man, he/him) | entry (52) |
 | 25 | Heather House servant | 6: summons; 10: tending Byron | One line | draft | no | none | unnamed speaker |
 | 26 | Mistress Ardent | 5, 6, 10: greets the party at M2; could be the servant | Virginia's retainer and childhood friend | module | no | ask | candidate (placed at M2, proposed) |
 | 27 | Other module household (the Fielders, Winifred Kleinen, Bridget Dumas, the Heatherbys) | none | Not placed | module | no | ask | non-speaking |
@@ -642,8 +642,8 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 28 | Lord Wilfred Godefroy (haunt) | 8: 42F portrait; 11: T6 and T4 | Warns the party off; says the Creature holds his family; explains how the Mists release a prisoner (S3, invented); turns or fights | new (module haunt; the draft says only "a Darklord" and "former Godefroy servants") | **yes** | Wilfred Godefroy (ask, ask, he/him) | roster (item 43, decided) |
-| 29 | Lady Godefroy | 8: 43E | Banshee; grief; the clue "one half wept" | draft, module | no | ask | candidate |
+| 28 | Lord Wilfred Godefroy (haunt) | 8: 42F portrait; 11: T6 and T4 | Warns the party off; says the Creature holds his family; explains how the Mists release a prisoner (S3, invented); turns or fights | new (module haunt; the draft says only "a Darklord" and "former Godefroy servants") | **yes** | Wilfred Godefroy (Chaotic evil, Ghost, he/him) | entry (54) |
+| 29 | Lady Estelle Godefroy | 8: 43E | Banshee; grief; the clue "one half wept" | draft, module | no | ask | candidate |
 | 30 | Penelope Godefroy | 8: 43H | Wants to leave; the machine below | draft, module | no | ask | candidate |
 | 31 | Three servant ghosts | 8: 42D | "Join us in eternal service" | draft | no | none | non-speaking beyond one chant |
 | 32 | Arlie Esterbridge | 8: 43J | Posing as a shipwrecked sailor | draft, module | no | ask | candidate (assumed A4) |
@@ -656,7 +656,7 @@ Party members (Morana, Daelilah, Anya, Rudolph) are player characters, not NPCs,
 
 | # | Character | Event: scene | Says or does | Origin | On roster | Header | Status |
 |---|---|---|---|---|---|---|---|
-| 37 | The Creature Strahd | 10, 11, 12 | The note signed "S."; the speech that carries the S2 fallback; speaks to Morana of the consort who loved him (invented); three fixed Phase Two taunts aimed at the party at large and the Rod-bearer by role, never at Daelilah or the Sunsword (Event 12, proposed) | draft, module, new | **yes** | Creature Strahd (ask, ask, he/him implied by DM 10) | roster |
+| 37 | The Creature Strahd | 10, 11, 12 | The note signed "S."; the speech that carries the S2 fallback; speaks to Morana of the consort who loved him (invented); three fixed Phase Two taunts aimed at the party at large and the Rod-bearer by role, never at Daelilah or the Sunsword (Event 12, proposed) | draft, module, new | **yes** | Creature Strahd (Lawful evil, Vampire, he/him) | entry (55) |
 | 38 | The Soul-Echo | 12 | The Creature's second form; same voice | draft | no | none | form of row 37 |
 | 39 | Converted villagers (the Creature's minions) | 11 | Background | draft | no | none | non-speaking |
 | 40 | Azalin | none | Absent; backstory in the diary and Vasili's account only | draft | no | none | no appearance |
@@ -825,7 +825,7 @@ User rulings are applied. Items decided are listed by their old number in the De
 | 1 | Keep the Rod of Rastinon as Vasili's key. It is not a Rod of Seven Parts piece and is not related to that artifact. State it in design notes |
 | 2 | Drop "adjacent" for Barovia and Mordent. The Mists connect them, and Sofya's Vistani pact carries the party |
 | 3 | The Dark Powers let the party leave Mordent once the Apparatus is destroyed |
-| 4 | Sofya traveled with the Wild Cards as a guide, not as a sixth member |
+| 4 | Sofya traveled with the Wild Cards for a time and is an honorary member of the band (user ruling, session 9, replacing "a guide, not a sixth member") |
 | 5 | All four characters feel the Link beat (L4). No ranking |
 | 6 | Facts-sheet line 116 is now split (done): Strahd's halves are prisoners in his domain; Azalin's halves were too, and both escaped |
 | 7 | Alustriel says "another general has fallen". No numbering |
