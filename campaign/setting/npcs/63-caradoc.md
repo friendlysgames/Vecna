@@ -52,3 +52,31 @@ The wit stops when the journals come up, and it stops completely at Korinne's na
 - **Emotions.** Vanity, appetite and a courtier's ease, with fear underneath that surfaces only when Korinne or the journals are named. Contempt for his master, who has never lied to him.
 - **Motivations.** To see the three journals burned. To walk out of the keep in a living body with a clean name. To keep his master from learning how much has been taken, though his master already knows.
 - **Inspirations.** Petyr Baelish, Littlefinger (A Song of Ice and Fire), who is charming and useful and always angling for a seat that is not his. Loki (the Marvel films), whose wit is a way of staying out of reach of what he has done.
+
+## Voice
+
+*A vain, fast-talking ghost with a courtier's timing and a compliment with a hook in it, who goes flat, formal and brief the moment the journals or Korinne come up.*
+
+- **Sound:** Light, quick and pleased with itself, pitched for an audience. The pace runs ahead of the listener, with asides and a half-smile in the voice. When the jokes stop it drops a register, slows to a stop and sounds like a different man.
+- **Sentence shape:** 16 to 22 words, built as a joke with a flattery on the end and the real question tucked inside. Then, when the journals or Korinne come up, 4 to 6 words, formal, with no joke and no contraction. He answers a direct question with a joke, a flattering question or a lie.
+- **Word choice:** A seneschal's, with a courtier's polish. "Honored", "my dears", "my master's house", "a delicate matter". He calls Soth "Lord Sourpuss" and the leader of any group something grand. He says "we" for the keep and "I" for the treasure.
+- **Swearing:** *Casual · Colourful · Phrase.* Elegant and amused: "that sanctimonious tin saint", "bugger the lot of them". Once, afraid, plain and ugly: "Fuck. No. Fuck."
+- **Personality in speech:** He flatters whoever seems in charge first and laughs at his own jokes. His lies are warm and cost him nothing, and a visitor who catches one is invited to find it funny. Pressed on the journals he asks a question back.
+- **Quirks:** His fingers play the silent melody on his own sleeve, or on whatever is nearest, while he lies, and they go still when the journals or Korinne come up. Use it once per scene.
+- **Signature phrases:** "A fine tune, eh?" "Lord Sourpuss." "A delicate matter."
+- **Never:** He never admits fear or says "sorry", and he never gives a straight account of the journals. He is never sincere while the fingers are moving.
+- **Fixed lines:** "A fine tune, eh?" "Hard to tickle the ivories without fingers to do the tickling." "I have as much reason to be rid of Lord Sourpuss as you do." And his secret: "I killed his first wife at his orders."
+- **Sample lines:**
+  - *Greeting:* "A fine tune, eh? Hard to tickle the ivories without fingers to do the tickling. Welcome to my master's house, my dears."
+  - *To Eleos:* "Eleos! What a surprise. Please stay on that side of the piano. I'm terribly attached to it."
+  - *The bargain:* "Three little journals, burned, and I see the banshees off the roof. I'll even throw in my treasure room, a gift between friends."
+  - *Of Soth:* "I have as much reason to be rid of Lord Sourpuss as you do. More, possibly. He sulks at such length."
+  - *Deflecting about the journals:* "Gossip, my dear, written by people with no gift for it. Have you read them? What did you make of the hand?"
+  - *Naming the treasure room:* "Up the central tower, next to my study. There's a black sapphire medallion. I'd wear it myself, but it falls straight through."
+  - *Of the household's musician:* "She asked to leave every spring. Charming girl. We never could seem to spare her."
+  - *When the jokes stop:* "Where did you get that page." The fingers go still. "Give it to me."
+  - *The secret (fixed):* "I killed his first wife at his orders." A thin smile. "Ash can't testify, you see."
+  - *Seizing a body:* "Oh, this is a good one. Strong knees, steady hands. Thank you. I'll take it from here."
+  - *Back at the piano:* "Don't mind me. Just a small holiday. Did I miss anything? This piano is dreadful."
+  - *When Soth answers a question about him:* "My lord. That will do."
+  - *When afraid:* "Fuck. No. Fuck. Get it away from me. Please."

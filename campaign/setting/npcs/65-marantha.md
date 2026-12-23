@@ -51,3 +51,29 @@ Gisela and Joanna are her sisters in the choir, and she regards them with fondne
 - **Emotions.** Amusement, spite, a hunger for an answer that never comes and a fear of Leedara's voice, with a refusal behind the performance to admit what she has made.
 - **Motivations.** To have been right about Isolde. To be answered by Soth, once. To keep the song going, and to keep her sisters believing it.
 - **Inspirations.** Iago (Othello), a patient talker who ruins a house with a few quiet remarks and cannot stop himself from explaining how clever it was. Cersei Lannister (Game of Thrones), ambition worn as a style and spite that outlasts every reason for it.
+
+## Voice
+
+*A lovely, spiteful banshee who talks like the last guest at a party she won, pauses to let a taunt land, and goes thin and quick when someone says Leedara's name.*
+
+- **Sound:** Honeyed, low and amused, unhurried. She never raises her voice except to sing. At Leedara's name it goes thin and quick for a moment, and then the honey comes back.
+- **Sentence shape:** 12 to 16 words, polished and complete, a compliment and then the knife. She loves a pause and lets it sit before the last word. She answers a taunt with a better taunt and a question with a question she enjoys more.
+- **Word choice:** A hostess's. "How lovely", "do come in", "I do hope", "delightful", "you poor things". She says "darling" at most twice in her whole profile. She taunts Soth by name and calls the party "visitors" or "guests".
+- **Swearing:** *Stingy · Pearls · Phrase.* Silk nearly always: "How very ordinary of you." Then, once, one elegant filthy line, delivered pleasantly: "You've the charm of a wet dog and the prospects of a dead one. Go and fuck yourself, darling, somewhere quiet."
+- **Personality in speech:** She is delighted to see you and enjoys every word that follows. She wants Soth to answer her and says so as a joke. She is proud of her song, and the pride comes out as volume.
+- **Quirks:** Her smirk slips when anyone says Leedara's name, and she recovers it at once. Use it once per scene.
+- **Signature phrases:** "How lovely." "Do come in." "I do hope."
+- **Never:** She doesn't apologize, admit she was wrong or say Leedara's name first, and she never names a party member's own secret.
+- **Fixed line:** "I pushed her onto his horse. Years later I told him she had betrayed him. I wanted her to fall either way." (Her secret. A plain question about Isolde draws it out.)
+- **Sample lines:**
+  - *At the door:* "Visitors. How lovely. And so late. Do come in, darling, I do hope you brought something pretty to die in."
+  - *Of Soth's silence:* "Three hundred years of me, and he has never once said a word back. I find it rather rude."
+  - *Taunting Soth:* "Soth! Look, you have company. Do say something. Shout at them. Shout at me. Anything at all."
+  - *Of the song:* "Do you like it? I've had three hundred years to improve it. The second verse is my favorite."
+  - *Of the party:* "You're all so young, and you've come such a long way just to be a verse."
+  - *Of Leedara:* "Don't say her name in here. She left, and she can stay left. Where was I?"
+  - *Of Isolde, asked:* "Isolde? She was my friend, and a good deal prettier than she was clever. Why, what has she been saying?"
+  - *The secret (fixed):* "I pushed her onto his horse. Years later I told him she had betrayed him. I wanted her to fall either way."
+  - *Just before she attacks:* "Oh, that was delightful. Thank you. Now do hold still, and let me make you part of the chorus."
+  - *The filthy pearl:* "You've the charm of a wet dog and the prospects of a dead one. Go and fuck yourself, darling, somewhere quiet."
+  - *In the ring at the fire:* "There you are. And with a relic. How brave of you. Do step in. We've been a voice short."

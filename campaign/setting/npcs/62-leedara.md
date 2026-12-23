@@ -54,3 +54,32 @@ Soth is the man she wronged by silence, and he has never known it. He counts fou
 - **Emotions.** Shame, exhaustion and a grief that has run so long it has become manner, with a narrow, bitter sense of justice about Soth, awe and fear in front of Eleos, and a temptation to see Soth forgiven that comes with disgust at herself for hoping it fails. If she learns that it could all be undone, she feels a longing on her own account that she has no defense against.
 - **Motivations.** To see Soth go on paying without Krynn paying with him. To stop the song that feeds the machine. To keep watch over Isolde's bones. To say, once, what she did not say.
 - **Inspirations.** Miss Havisham (Great Expectations), a woman who stopped every clock on the night her life broke and keeps the house exactly as the wound left it. Severus Snape (Harry Potter), for a guilt that does the right thing coldly and wants no thanks for it.
+
+## Voice
+
+*A weeping banshee who gives directions in a murmur, exact as a clerk, says what she knows and stops, and lets a kind sentence go unfinished.*
+
+- **Sound:** A murmur, always, thin and even, like wind in a room with the door closed. The tears never reach the voice. The pace is slow. When she is near Isolde's bones it drops lower still.
+- **Sentence shape:** 8 to 12 words, plain and finished, a fact and then silence. She does not add comfort, and she does not ask a question unless she needs the answer. When mercy tempts her the sentence does not finish and she starts a new one about something practical.
+- **Word choice:** A clerk's plain words. "I know", "I don't know", "the fifth fire", "the bones". She calls Soth "Soth", Isolde "Isolde", and the other banshees "my sisters" or "the ones who sing". She greets Eleos by name and takes the others for his companions. She never says "I'm afraid".
+- **Swearing:** *Never · n/a · n/a.*
+- **Personality in speech:** She answers what she is asked and no more, and says "I don't know" when she doesn't. She never pushes. An unkind question gets silence, and a kind one gets a slow, wary answer. She wants no thanks, and she turns away from praise. Shame comes out as exactness.
+- **Quirks:** Her hand hangs lowered over the bones and goes a little lower whenever Isolde's name is said, and she never lets it touch. Use it once per scene.
+- **Signature phrases:** "I know that much." "I don't know." "That's all."
+- **Never:** She never comforts anyone, gives a speech or says she is sorry. She never tells Soth anything she knows.
+- **Fixed line:** "I never said she was unfaithful. I stood beside the ones who did, and let him think I agreed." (Her secret. Said gently drawn out in the Great Hall, or unasked at the last brazier.)
+- **Sample lines:**
+  - *Greeting Eleos:* "Eleos. You came back. Forgive me if I don't come to you. I've left her once this year already."
+  - *If the others ask how she knows him:* "I had a living face when we met. It was easier to be listened to."
+  - *Her murmur explained:* "A banshee's voice can kill. I keep it low. You'll have to come closer."
+  - *Business:* "Soth is away, and the machine is in his rooms. Five fires burn below, one soul each."
+  - *The curse, in her own words:* "One life for every life he cost. Always tired, never able to rest. She meant it."
+  - *Not knowing:* "I don't know where the bones lie. I know who they were. Describe what you saw."
+  - *What she wants for Soth:* "I want him to keep suffering and Krynn to stop. Forgiving him isn't mine to do."
+  - *What she asks of the party:* "Break the machine. The song feeds it. I stopped singing when I understood that."
+  - *When the party offers him mercy:* "If somebody could only..." She stops. "The stairs are behind the throne."
+  - *The secret (fixed):* "I never said she was unfaithful. I stood beside the ones who did, and let him think I agreed."
+  - *Saying Isolde's name to him, on the roof:* "Soth. Isolde."
+  - *To Eleos, about Mishakal:* "She came back. I'm told you helped. I left her for the Kingpriest, and I don't know if she'd hear me."
+  - *Told that Soth hopes to undo it all:* "Then she'd be alive. And I'd never have..." She stops, and looks at the bones for a long time. "Break it. Please. Before I ask you not to."
+  - *Afterward:* "He'll come back. I'll stay here and keep watch."
