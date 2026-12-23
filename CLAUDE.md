@@ -23,7 +23,8 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 - **Levels:** 10 to 20, milestone advancement, one level per chapter.
 - **Premise:** Characters are graduates of Van Richten's Academy of Monster Hunters, except Morana, whom the party meets in the Shadowfell in Chapter 1. A Vecnan ritual in Neverwinter gives them **Vecna's Link**, which guides them to each general and lets them bypass the protections around them.
 - **Patrons:** The Wizards Three in Sigil: Alustriel Silverhand, Tasha, and **Kas posing as Mordenkainen** (revealed in Chapter 9).
-- **Central mechanic:** *The Power of Secrets.* Secrets learned in play can be spent for a one-time effect, or kept for a cumulative bonus against Vecna in Chapter 11.
+- **Central mechanic:** *The Power of Secrets.* Secrets learned in play can be spent for a one-time effect, or kept for a cumulative bonus against Vecna in Chapter 11 (tiers at 6, 12, 17 and 22 kept).
+- **Interludes:** six required Sigil episodes, one in each break from Chapter 3 to 4 through Chapter 8 to 9: The Debt Collector, The Stolen Technique, The Vanishing Guest, The Missing Fence, The Forbidden Translation, The Stolen Voice. They pace the campaign and give no level.
 
 | Ch. | Level | Title (remix, per Introduction) | Setting | General or threat |
 |---|---|---|---|---|
@@ -55,6 +56,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` | NPC profiles in the Roleplaying Information / Character Information format. Being recalibrated to the NPCs the campaign actually has (session 5). Planning document, CRLF line endings. |
 | `campaign/Sigil_Gazetteer__The_City_of_Doors.txt` | Planning draft: Sigil's six wards, seven key locations with services, prices, NPC profiles and quest hooks, three faction headquarters, two Important NPCs, and a d12 random encounter table. Foundry-style HTML (`fvtt advice` callouts, `narrative` divs), not markdown. |
 | `drafts/` | Earlier written chapters in the old standard adventure format, kept for later conversion to Ember style: `chapter-1-return-from-neverdeath-graveyard.md`, `chapter-2-the-wizards-three.md`, `chapter-3-the-lambent-zeniths-last-voyage.md` and `sigil-side-quests.md` (six side quests built on the gazetteer). Outside `campaign/` on purpose, so the viewer skips them. |
+| `drafts/treasure-plan.md`, `drafts/kas-timeline.md` | Campaign-wide plans that every chapter follows (session 10): treasure for levels 10 to 20 with the growing items, and Kas's tells from Chapter 2 to 9. Not shown in the viewer. |
 | `01 - Ember.zip` | The Ember export, the structural and voice reference for page layout. Extract it to the scratchpad before using it: `unzip -q "01 - Ember.zip" -d <scratchpad>/ember`. |
 | `.claude/skills/` | 18 skills: 16 converted from Waterdeep, plus `find-skills` and `pdf`. See below. |
 | `.claude/agents/` | 7 agents, converted from Waterdeep. See below. |
@@ -75,6 +77,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 
 ```
 campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-notes.md   (one Foundry Journal Entry per chapter)
+campaign/interludes/NN-slug/ same pages as a chapter journal   (one per Interlude, in play order)
 campaign/locations/slug/     area-overview.md and keyed rooms
 campaign/guides/             players-guide/, dm-guide/, secrets tracker
 campaign/setting/            multiverse/, organizations/, places/, npcs/   (lore, faction, place and NPC pages)
@@ -93,7 +96,7 @@ Resolve these before treating the files as final. Do not silently pick a side.
 - **NPC profiles and entries cover Chapters 1 to 11 and the Sigil cast** (119 entries in `campaign/setting/npcs/`, voices in `character-voices/voices/`). Sofya Kovachi (Chapter 5, file 49) waits for the profile her player is writing. The Wild Cards wait for the profiles the user will send. The entries are numbered in chapter order, with 49 held for Sofya and 56 to 60 for the Wild Cards, so handoffs before session 9 use older numbers.
 - **Sigil gazetteer** (`campaign/Sigil_Gazetteer__The_City_of_Doors.txt`) and `drafts/sigil-side-quests.md` were reconciled with the thirteen Sigil NPC entries in session 5 (canon wards, Planescape factions, the rakshasa Shemeshka, the tiefling Ruskin, Factol Faith). The Sigil page was rewritten to match. The gazetteer still carries a few em-dashes inside sentences the reconciliation did not rewrite.
 - **Drafts in `drafts/`** are old-format, unchecked chapters. Known overlaps and open items:
-  - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Keep one.
+  - Chapter 3's Sigil section (Torvin Shadowmantle accuses Tivvum of a forged wand, forger Mirelle in Sootfall Alley) duplicates the gazetteer's Tivvum hook "The Authenticated Fake". Resolved: the gazetteer hook is cut (user ruling, session 10).
   - `sigil-side-quests.md` expands the gazetteer's other hooks. It assumes the Cobalt Soul and Alustriel as faction hand-offs.
   - The *Chime of Exile* (Kas's banishment device) is in the Chapter 2 draft and in the published adventure's Chapter 2, where Kas, posing as Mordenkainen, retrieves it from one of the sanctum's cabinets. In the source it is Alustriel's property and can send Vecna back to Oerth. User ruling (session 5): it stays in Chapter 2, and it fails on Vecna in Chapter 11 (see the facts sheet). Kas's NPC entry states both facts.
 - **Viewer scope (decided).** The viewer shows only finished campaign content, the guides and setting journals. Planning documents (the chapter outline and NPC profiles) stay out of it. They are `.txt`, which the viewer ignores. If one is ever converted to `.md` under `campaign/`, it would start appearing, so keep planning documents out of `campaign/` or as `.txt`. One exception, by the user's request (session 6): the viewer also shows `drafts/chapter-4-structure.md`, `drafts/chapter-5-structure.md` and `drafts/chapter-6-structure.md` as pages in a "Planning" section, titled "Chapter 4 structure (planning draft)", "Chapter 5 structure (planning draft)" and "Chapter 6 structure (planning draft)", added by `EXTRA_PAGES` in `scripts/build-viewer.py` without copying the file into `campaign/`. The repository is public, so that Pages page is public too.
@@ -139,7 +142,10 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 
 - **No fabrication.** Facts about the adventure come from the files in this repo or from material the user supplies. Say when something is not in the files.
 - **Ask before resolving conflicts.** Where files disagree (see Known Gaps), present the options and a recommendation instead of choosing.
-- **Boss and encounter work** goes through `boss-design` and `cr2-encounter-builder`.
+- **Boss and encounter work** goes through `boss-design` and `cr2-encounter-builder`. Bruising for normal fights, Bloody for generals, harder for Kas and Vecna. Generals have 2 phases, Kas 3, Vecna 5 (user ruling, session 10).
+- **Never assume a player's action** (user ruling, session 10). No page says what a player character thinks, feels, asks or does. Write possible actions as "if", with a result for doing nothing.
+- **Treasure and Kas's tells** follow `drafts/treasure-plan.md` and `drafts/kas-timeline.md`. Read both before writing any chapter or Interlude.
+- **Chapters are written in order from Chapter 1,** with each Interlude between the chapters it separates (user ruling, session 10).
 - **Plan before drafting.** Agree an outline for a chapter or section before writing its prose.
 - **Wait to be asked.** Finish the current task, then stop. Do not start the next chapter or section unprompted.
 - **Lore source order and the wiki.** Campaign files and the whole-campaign reference first, then `sources/adventure-veor.json`, then published canon: the Fandom wikis through a research bundle (`scripts/research/bundle.py`), Mistipedia (the Fraternity of Shadows Ravenloft wiki, `scripts/research/mistipedia.py`, the better source for Ravenloft and Domains of Dread lore) and `rules-lookup` for 5etools. The wikis are CC BY-SA and mix every edition, so they are research only: never paste it, and give the edition or book with each fact. Anything no source backs goes on a "needs your input" list.
