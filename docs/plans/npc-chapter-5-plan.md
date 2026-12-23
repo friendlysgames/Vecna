@@ -14,6 +14,7 @@ The entries draw on `drafts/chapter-5-structure.md`, your earlier write-up, the 
 | Escher and Strahd | It was partly true. Escher loved him once, briefly, before the dread. He never admits it, and his own entry does not change |
 | Alignment | Named NPCs get the alignment they would have, whatever their stat block says. This replaces the session 5 ruling |
 | The two Strahds | One face, two versions. The Creature has Strahd's dark hair and pallor. Vasili has the same face, fair, warm and tired |
+| Strahd's constant | He never lied and never lost his composure, and both halves keep this. They may leave things out. (Added after approval; it replaces the Soul-Echo's broken sentences below) |
 | Sofya | Not a mere guide but an honorary Wild Card. Written once her player's profile arrives |
 
 ## The six entries (about 2,000 to 3,000 words each, voices included)
@@ -98,7 +99,7 @@ You approve these after the entries are merged. Starting directions:
 - **Byron:** measured and courteous, with a soldier's habit of asking for numbers.
 - **Virginia:** gentle, precise and well read. She notices what is not said, and tells you that she noticed.
 - **Vasili:** careful and quiet. He says "the man I was", and says "I" of Strahd's deeds only when he forces himself to.
-- **The Creature:** the same vocabulary with the care removed. Velvet, theatrical, certain of an audience. As the Soul-Echo his sentences come apart.
+- **The Creature:** the same vocabulary with the care removed. Velvet, theatrical, certain of an audience. As the Soul-Echo he is as composed as ever.
 - **How the pair works:** both use the same phrases ("Forgive me", "You are kind to come"). Vasili means them. The Creature is mocking a guest.
 - **d'Honaire:** dry and clinical, retreating into Latin and case notes when frightened.
 - **Godefroy:** clipped orders from a man used to servants, breaking off when a child laughs somewhere in the house.
