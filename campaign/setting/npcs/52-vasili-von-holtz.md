@@ -8,7 +8,7 @@
 > - **Featured in:** **The House on Gryphon Hill** (Chapter 5), **Mordent and Gryphon Hill**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
 
-Vasili von Holtz is a quiet scholar who lives as a guest of House Weathermay in Mordentshire and is engaged to the daughter of the house. He is also the good half of Strahd von Zarovich, torn away by the Apparatus at the House on Gryphon Hill, and he knows it. The other half, **the Creature Strahd**, took the will to command and the appetite, and Vasili was left with the memories, which reach him as if through glass. He wants to end the Creature and to deserve the woman who has agreed to marry him. He hides, from everyone in the village, what he is.
+Vasili von Holtz is a quiet scholar who lives as a guest of House Weathermay in Mordentshire and is engaged to the daughter of the house. He is also the good half of Strahd von Zarovich, torn away by the Apparatus at the House on Gryphon Hill, and he knows it. The other half, **the Creature Strahd**, took the will to command and the appetite, and Vasili was left with the regret. His memories of being Strahd reach him as if through glass. He wants to end the Creature and to deserve the woman who has agreed to marry him. He hides, from everyone in the village, what he is.
 
 ## Background
 
@@ -32,21 +32,21 @@ He owes d'Honaire a debt he cannot repay, since the doctor kept him in a quiet r
 
 > [!gamemaster]**DM Notes**
 >
-> - **First meeting:** He walks into the parlor at Heather House while Lord Byron is speaking to the party, and Byron introduces him. He freezes in the doorway at the sight of the Sunsword, makes a stumbling excuse about the hour and leaves. Play it as fear and not as rudeness. He sends for the party soon after, and receives them standing, in his room, with a daybook and a pencil on the table. His first words are, "Forgive me. You are kind to come." He offers the better chair, pours water for each guest and does not drink.
+> - **First meeting:** He comes to the parlor at Heather House while Lord Byron is speaking to the party, and freezes in the doorway at the sight of the Sunsword. Byron calls him in and introduces him, and he makes a stumbling excuse about the hour and leaves. Play it as fear and not as rudeness. He sends for the party soon after, and receives them standing, in his room, with a daybook and a pencil on the table. His first words are, "Forgive me. You are kind to come." He offers the better chair, pours water for each guest and does not drink.
 > - **The confession:** He says, "I am Strahd. Or what's left of him." He tells the account of the Apparatus plainly, explains transpossession, names the Creature and asks the party to stop him. He asks for each of the party's names and stops at "Belasco". He then turns to Morana and tells her what he remembers, in this order:
 >   1. The man he was turned the village bard Escher Belasco into his consort and cupbearer and kept him in the castle.
 >   2. Escher lived in dread of being locked in the catacombs with the castoff consorts.
 >   3. Escher confessed a fascination, and the man he was took the confession as his due.
 >   4. The cupbearer listened to the guests, and the man he was used what Escher heard to read them.
->   5. He never knew of a daughter, because the Wild Cards ended Strahd's rule before she was born.
+>   5. He never knew that Escher had a daughter.
 >   6. What was done to her father was done, and it is hers to carry or put down. He does not ask her to forgive him.
 >
 >   He says nothing of her mother, her birth or any kinship.
-> - **What he withholds from Morana:** He knows that Escher loved Strahd once, briefly, before the dread, and that Escher has never admitted it. He tells Morana only that her father confessed a fascination and was afraid of the catacombs, because the rest is Escher's to tell.
+> - **What he withholds from Morana:** He knows that Escher loved Strahd once, briefly, before the dread, and that Escher has never admitted it. He leaves that out of what he tells Morana, because it is Escher's to tell.
 > - **What opens him:** Any honest question. Compassion from Morana, or from the first character who speaks to him after her, warms him and he leans on the party. Hostility, or silence from everyone, makes him formal and exact. In both cases he gives the same help and the same facts.
 > - **What he asks in return:** Nothing for himself. He asks that the party keep Virginia out of the Creature's reach and that no one hurt Byron. When Virginia learns who he is, he asks that the party let her decide what she thinks of it.
 > - **What he knows and does not know:** He knows what the Apparatus does, that the Creature serves Vecna's Ritual and what the man he was did to Escher. He does not know where the machine is, and he will not go back to the House on Gryphon Hill. He has forgotten the rod and the ring, and he cannot say what the Creature plans for him. Reading the missing page gives him all three.
-> - **What he hides:** That he is Strahd, from the Weathermays and the village. If any character asks whether Virginia knows what he is, he says that she has never asked, that he has let her not ask, and that he is fairly sure she has known for months that there is something to ask about. Tell the party, "You have learned a powerful secret." This is the fallback for the secret that Virginia holds in her own entry, and it needs no check.
+> - **What he hides:** That he is Strahd, from the Weathermays and the village. If any character asks whether Virginia knows what he is, he says that she has never asked, and that he has let her not ask. Tell the party, "You have learned a powerful secret." This is the fallback for the secret that Virginia holds in her own entry, and it needs no check.
 > - **If left alone:** He stays at Heather House and writes. He does not leave Virginia's side unless Byron asks it. The page, the rod and the ring come to him only through the party, and he reads the missing page the moment it is put in his hands.
 > - **Afterward:** In every outcome he dies in the machine, taking the Soul-Echo with him, after he speaks to Virginia and gives Morana a message for Escher. The message is that the man who kept him is gone, and that what is left of him is sorry. A small funeral on the cliff follows, and Virginia keeps his diary if the party found it.
 > - **The party's characters:** Morana is the person he turns to, and he tells her nothing about her father that he does not remember himself. The Sunsword makes him freeze at first, and he asks its bearer for nothing. Anya, who has read the Forbidden Text, gets a colleague's answers about the Apparatus and its limits.
