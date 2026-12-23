@@ -70,7 +70,7 @@ Checks are written as who does what to learn what. The numbers are left to draft
 | # | Assumption |
 |---|---|
 | A1 | **Eleos.** From Event 2 he is in the party. His scouting is a handout (invented): the keep's levels, the knights' patrols on the Second and Third Levels, the Chapel's quiet and the five lights in the lower towers. It never lists the souls or the bones |
-| A2 | **The earlier game.** Leedara, Caradoc, Kern and Soth remember Eleos only, from the earlier game. The other four are strangers to them. Recognition beats go to Eleos (section 10), and the others learn of the past only from him |
+| A2 | **The earlier game.** Leedara, Caradoc, Kern, Soth and Lorry (user ruling, session 9) remember Eleos only, from the earlier game. The other four are strangers to them. Recognition beats go to Eleos (section 10), and the others learn of the past only from him |
 | A3 | **The mirror.** The earlier party, with Eleos, used the mirror of reflected pasts on Soth. Eleos does not bring it (user ruling), and it is not in the keep |
 | A4 | **Soth is away receiving the Coupling.** The last Siphon part is a Vecnan component that Vecna supplies himself (user ruling; the name and description are proposed, Event 11 and section 6) |
 | A5 | **Eight hours.** Defeated skeletal knights and banshees fade and return to their posts after eight hours. The Chapel of Mishakal is the only place for a Long Rest (module). Soth, Caradoc, Leedara and Kern are bound to the curse and return the same way |
@@ -309,7 +309,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Where:** the Crypt Level, reached from A15 by stairs that descend to a landing and then into the crypts (module).
 - **Readaloud beats:** rows of graves marked with carved stones; several graves opened and coffins ransacked; a blonde kender girl popping up from an open crypt with a cheerful greeting; her offer; her asking after a black sapphire medallion.
 - **Social and qna:** Lorry Wanwillow (she/her; module). She is talkative, mischievous and unpredictable, and sincere in her offer, though she struggles with impulse control (module). Topics:
-  - Who are you? Lorry, a kender who was turned into a vampire by Alstare Bellis two centuries ago and bricked up in the Bastion of Takhisis for fifty years (module).
+  - Who are you? Lorry, a kender who was turned into a vampire by Alstare Bellis two centuries ago, put up with for fifty years and then bricked up in the temple of Takhisis that later flew over Kalaman. Eleos's party freed her from the wall three months ago (user ruling, session 9), so she knows him on sight and is overjoyed to see him.
   - What does she want? The black sapphire medallion, which she knows is in the keep. She says it is for her collection.
   - Can she help? She offers to explore with the party and fight Soth. The module advises refusing until the final battle (module).
   - What does she know? That the medallion is in Caradoc's treasure room on the Sixth Level, that it holds a soul, and that an iron golem chases whoever goes in, which is why she wants company (session 9). "For my collection" is a fib.
@@ -785,6 +785,7 @@ Only Eleos has history with Soth, Leedara, Caradoc and Kern. Anya, Daelilah, Rud
 |---|---|
 | Leedara | Warm. She is glad to see Eleos again and treats the other four as his companions |
 | Caradoc | A false welcome and wariness toward Eleos, who knows what he is. The other four are strangers to him |
+| Lorry | Overjoyed. Eleos and his party let her out of the wall, and she treats the other four as friends because they are with him |
 | Wersten Kern | A salute to Eleos. The duel offer stands for anyone |
 | Soth | He knows Eleos and may say so in a line. To the other four he says nothing of the kind |
 
@@ -860,7 +861,7 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 | 3 | The Siphon is a separate machine in H3, fed by the central fire. The goal is to destroy it |
 | 4 | Soth is away at the start, gathering a last part. Quenching the central fire brings him home |
 | 5 | The amulet of the true knight is dropped. The fire needs another relic |
-| 6 | A different party, including Eleos, played the earlier Krynn game. Soth, Leedara, Caradoc and Kern remember Eleos only. The other four are strangers to them and know the past only from Eleos (user correction) |
+| 6 | A different party, including Eleos, played the earlier Krynn game. Soth, Leedara, Caradoc, Kern and Lorry remember Eleos only. The other four are strangers to them and know the past only from Eleos (user correction; Lorry added in session 9, because his party freed her from the wall) |
 | 7 | Five new souls, one echoing each character. Players work out bones and braziers. Each has two pointers and a fallback |
 | 8 | Any plan works against guards, Caradoc, banshees and Soth, with stop conditions |
 | 9 | Canon over the module: three banshees, no Tarsis, Pyre is a greater death dragon, Soth serves Vecna behind Takhisis's back (user ruling, session 9), thirteen skeletal knights per the facts sheet (the module agrees: eleven rank and file, Kern and Caradoc). Wersten Kern is "she" |
