@@ -276,7 +276,7 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
   - House Dalmeer's debt notes are in the Curator's demiplane, and the party decides what becomes of them.
   - **Chapter 4 takes place in 840 PD** (user ruling), which is 1517 DR on Toril. That is 28 years after Vecna was banished from Exandria (812 PD) and three years before *Critical Role* campaign three (843 PD). So the Divine Gate stands, the gods are gods, J'mon's true form is a secret, and Jamil (born about 807 PD) is about 33. Nothing from campaign three has happened or is hinted at.
   - **J'mon asked Whitestone first** (user ruling). J'mon wrote to Lord Percival and Lady Vex'ahlia de Rolo for help, but they were indisposed by some other business, which is not named. J'mon at first assumes that the party was sent by them. The de Rolos do not appear.
-  - The eleven invented guests are neutral (alignment follows the 2024 stat blocks). Ancestries and backgrounds are in `docs/plans/npc-chapter-4-plan.md`.
+  - **A named NPC has the alignment they would have, whatever their stat block says** (user ruling, replacing session 5's "alignment follows the stat block"). The invented guests: Danesh, Dame Revka and Orsh lawful good; Dalen and Quill-Ashan neutral good; Tamir chaotic good; Zuleika Dalmeer and Sorun lawful neutral; Orfel neutral; Maran and Lady Teveq chaotic neutral. Entries outside Chapters 4 and 5 keep what they have. Ancestries and backgrounds are in `docs/plans/npc-chapter-4-plan.md`.
 
 ## Open gaps (do not resolve silently)
 

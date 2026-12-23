@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A scholar in Chapter 4 who holds Orsh's confidence about the missing folio, vouches in writing for Magistrate Danesh, and wants to prove a Vestige at the ball a fake.
-> - **Identity:** A neutral gnome woman, she/her, small and sharp-eyed, with a pencil behind one ear.
+> - **Identity:** A neutral good gnome woman, she/her, small and sharp-eyed, with a pencil behind one ear.
 > - **Affiliation:** The university library in the Sigil District of Ank'Harel.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**, **The Cobalt Soul**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

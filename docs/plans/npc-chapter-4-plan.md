@@ -41,7 +41,7 @@ Everything marked **(new)** is my invention. Approving the plan approves it, so 
 
 ## The nine shorter entries (about 1,200 to 1,500 words each)
 
-All nine are neutral, because the 2024 stat blocks for these roles are neutral and you ruled that alignment follows the stat block.
+All nine were neutral when this plan was approved. The Chapter 5 plan (`docs/plans/npc-chapter-5-plan.md`) gives them and the two hosts their own alignments.
 
 | File | NPC | Ancestry (new), pronouns | Wants tonight | New background |
 |---|---|---|---|---|

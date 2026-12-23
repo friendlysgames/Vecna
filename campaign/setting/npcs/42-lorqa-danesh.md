@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A guest at the ball in Chapter 4. He is falsely accused there of stealing from the archive, and if he is cleared and won over he can order the court to keep its seats.
-> - **Identity:** A neutral half-elf man, he/him, lean and upright, in a white heron mask and a magistrate's plain gray coat.
+> - **Identity:** A lawful good half-elf man, he/him, lean and upright, in a white heron mask and a magistrate's plain gray coat.
 > - **Affiliation:** The courts of the Cerulean Palace.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
