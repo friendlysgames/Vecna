@@ -70,10 +70,12 @@ Chapter titles are the remix titles from the DM Guide's Adventure Summary, and r
 
 | Secrets kept | Benefit in the final battle |
 |---|---|
-| 1 to 4 | **Flicker of Hope.** Each character starts with Heroic Inspiration. |
-| 5 to 8 | **Mental Fortitude.** Advantage on the first saving throw against one of Vecna's spells or magical effects. |
-| 9 to 12 | **Ritual Disruption.** Once, as a group action, Vecna makes a DC 20 Constitution save or is stunned until the end of his next turn. |
-| 13+ | **Foundational Flaw.** Once, as a group action, Vecna becomes vulnerable to all damage types until the end of his next turn. |
+| 6 to 11 | **Flicker of Hope.** Each character starts with Heroic Inspiration. |
+| 12 to 16 | **Mental Fortitude.** Advantage on the first saving throw against one of Vecna's spells or magical effects. |
+| 17 to 21 | **Ritual Disruption.** Once, as a group action, Vecna makes a DC 20 Constitution save or is stunned until the end of his next turn. |
+| 22+ | **Foundational Flaw.** Once, as a group action, Vecna becomes vulnerable to all damage types until the end of his next turn. |
+
+The tiers start at 6, 12, 17 and 22 kept secrets (user ruling, session 10; they were 1, 5, 9 and 13). Fewer than six give nothing.
 
 ## Factions (`campaign/setting/organizations/`)
 
@@ -167,7 +169,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **The Lady's Ward** is named for the statues and monuments of powerful women, not for the Lady of Pain, who claims no ward.
 - **No Planescape factions on the Sigil page.** The Gazetteer keeps them all.
 - **Vecna and the no-gods rule:** no god may enter Sigil, and Vecna can enter because he is not a god yet (weakened to pre-god status while he weaves the Ritual of Remaking).
-- **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. The Chime stays in Chapter 2 as the draft has it (Kas retrieves it from a sanctum cabinet and Alustriel offers it to the party); the ruling stands and nothing is dropped. The Chime fails on Vecna in Chapter 11 (user ruling, session 5, repeated); Kas's NPC entry states it.
+- **The Chime of Exile does not work on Vecna** in the finale: he has no home plane any more (he is native to too many planes). Despair follows, and then the Dark Powers reclaim him, the only force that can hold him. The Chime stays in Chapter 2 as the draft has it (Kas retrieves it from a sanctum cabinet and Alustriel offers it to the party); the ruling stands and nothing is dropped. The Chime fails on Vecna in Chapter 11 (user ruling, session 5, repeated); Kas's NPC entry states it. For the Chime used on Kas, see the session 10 rulings.
 - **No Sigil Penumbra page.** The user dropped it from the setting guide ("Why are we including the penumbra in the setting guide???"). If Chapter 11 is rewritten, its districts are the reference's three (the Lower, Clerk's and Guildhall wards).
 - **Pandemonium:** four layers (Pandesmos, Cocytus, Phlegethon, Agathion); Pandesmos is the first layer. The Chapter 9 portal's mechanism and arrival point are left unstated. Chapter 10's places are described on **Pandesmos** and **Vecna's Grasp** (Batch H; see "Chapter 10 (Batch H)" below).
 - **Lolth's Forces** covers the Chapter 2 role only: Lolth is the patron of the Web's Edge cultists, who venerate Ker-arach as a sign of her favor and are unaware Vecna uses its web. Lolth's alliance with Vecna is undecided; under the Chapter 10 ruling her forces under Camlash take part in the war as a third army, independent of Vecna (the Lolth's Forces page still covers Chapter 2 only and is to be updated; the war is not between Lolth and Miska). Lolth is the Spider Queen of Exandria.
@@ -272,7 +274,7 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 - The ball is the midpoint. The boss fight is in the Curator's hidden demiplane inside the Temple of the Mentor's archive. The Curator is killed in Ank'Harel, the tome stays under the Cobalt Soul's guard, and the party are made honorary members.
 - The ball is open roleplay: everybody at it has a personality and an agenda. No roles are assigned and any plan can work.
 - J'mon's true form is hinted and never shown. J'mon acts through agents, never fights in front of the party, and appears at the ball in public. The generals' protection stops J'mon from locating the Curator, and the Link bypasses it.
-- J'mon gives the party an item that uses the Vestiges of Divergence rules but is not a Vestige. It is designed when the final chapter is written.
+- J'mon gives the party an item that uses the Vestiges of Divergence rules but is not a Vestige. **Session 10 replaces part of this:** the gift is Rudolph's, not the party's, and it is designed now, in `drafts/treasure-plan.md`.
 - **Rulings of session 9 (user).**
   - The Curator's cover name is Sahir Dovan ("he" only in cover, "it" otherwise). The host is House Dalmeer under Matriarch Zuleika Dalmeer, a dupe who has never met her benefactor.
   - The Curator dies for good. Its contract with Vecna signed over its essence, which is spent in the ritual unread, so Vecna never learns its ambition. The Echo in Chapter 11 is still made from Vecna's own memory.
@@ -287,6 +289,35 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
   - **Chapter 4 takes place in 840 PD** (user ruling), which is 1517 DR on Toril. That is 28 years after Vecna was banished from Exandria (812 PD) and three years before *Critical Role* campaign three (843 PD). So the Divine Gate stands, the gods are gods, J'mon's true form is a secret, and Jamil (born about 807 PD) is about 33. Nothing from campaign three has happened or is hinted at.
   - **J'mon asked Whitestone first** (user ruling). J'mon wrote to Lord Percival and Lady Vex'ahlia de Rolo for help, but they were indisposed by some other business, which is not named. J'mon at first assumes that the party was sent by them. The de Rolos do not appear.
   - **A named NPC has the alignment they would have, whatever their stat block says** (user ruling, replacing session 5's "alignment follows the stat block"). The invented guests: Danesh, Dame Revka and Orsh lawful good; Dalen and Quill-Ashan neutral good; Tamir chaotic good; Zuleika Dalmeer and Sorun lawful neutral; Orfel neutral; Maran and Lady Teveq chaotic neutral. Entries outside Chapters 4 and 5 keep what they have. Ancestries and backgrounds are in `docs/plans/npc-chapter-4-plan.md`.
+
+## Interludes, fights, treasure and Kas's tells (user rulings, session 10)
+
+The detail is in `drafts/treasure-plan.md` and `drafts/kas-timeline.md`.
+
+- **Interludes.** The six Sigil side quests are required, because they pace the campaign, and they are called **Interludes**. There is one per break, each runs one session (two at most), and the order is fixed:
+
+| Break | Level | Interlude |
+|---|---|---|
+| Chapter 3 to 4 | 13 | The Debt Collector |
+| Chapter 4 to 5 | 14 | The Stolen Technique |
+| Chapter 5 to 6 | 15 | The Vanishing Guest |
+| Chapter 6 to 7 | 16 | The Missing Fence |
+| Chapter 7 to 8 | 17 | The Forbidden Translation |
+| Chapter 8 to 9 | 18 | The Stolen Voice |
+
+- **How an Interlude works.** It has one fixed opening and a stated reason that the hunt can wait. Refusing or failing never blocks the next chapter. It gives no level and no powerful secret, and it has one fixed payoff in a later chapter. Each has its own journal. The gazetteer hook "The Authenticated Fake" is cut, because Chapter 3 tells that story.
+- **Writing order.** Chapter 1 first, then in order, each Interlude between the chapters it separates. One sample event and one sample room come before the rest of the text.
+- **Never assume a player's action** (user ruling). No page says what a player character thinks, feels, asks or does. Text for what a character might do is written as "if", with a result for doing nothing.
+- **Fights.** Bruising normally and Bloody for generals (CR 2.0), harder for Kas and Vecna. Every general has 2 phases, Kas has 3 and Vecna has 5, all built with `boss-design`.
+- **Kas has Legendary Resistances in every phase.** The players know neither that he has them nor how many.
+- **No called shots** (user ruling). 5e has none, so the Hand and Eye of Vecna can't be targeted on Kas.
+- **Maps.** Published maps where the rooms are unchanged. Everywhere else the text gives dimensions.
+- **Treasure.** About 25 percent above the 2024 DMG's pace. Each character has one item that grows in three steps (Rare, Very Rare, Legendary): Daelilah the Sunsword, Rudolph J'mon's gift, Anya a grimoire from Jamil, Morana a tarokka deck sent by Arabelle through Sofya. Rudolph's character is built around dragons and the dragon warrior.
+- **J'mon's gift** is hand wraps cut from the gold sash J'mon wears. It uses the Dormant, Awakened and Exalted steps of the Vestiges of Divergence. J'mon never says what the wraps are.
+- **Artifacts.** The party can get two: the **Sword of Kas** (the real one, Chapter 10, Torment of Kas) and **Luba's Tarokka of Souls** (what Morana's deck proves to be in Chapter 11). The Hand and Eye can't be obtained, and a killing blow with the Sword doesn't burn them. The Mists reclaim the *Crown of Lies* when Kas falls. The Tome of Lost Time is destroyed and *The First Dichotomy* returns to its vault.
+- **The Chime of Exile on Kas.** He spends a Legendary Resistance to ignore it. If he has none left in his third phase, the Mists take his soul to Tovag, the Hand and Eye hold his body, and Vecna rises in it as planned. In phases one and two, running out only ends that phase.
+- **What the party holds in Chapter 3** (user). Anya: *Ring of Spell Storing*, *Chime of Exile*, *Cloak of Protection*, *Wand of the War Mage +1*, *Lantern of Revealing*, *Bag of Holding*, and spell scrolls of 3rd, 4th and 6th level. Daelilah: the Sunsword, *Plate Armor +1*, *Cloak of Protection*, a *Sending Stone* whose pair is in Menzoberranzan. Morana: *Dagger +2*, *Cloak of Displacement*, *Amulet of Health*, a *Spell Scroll of Revivify*. Rudolph: *Dragonhide Belt +1*, *Cloak of Displacement*, *Ring of Mind Shielding*, *Immovable Rod*. **Eleos** ended the earlier Krynn game at level 12 with a *Ring of X-ray Vision* and *Wraps of Unarmed Power +2*.
+- **Kas's tells.** Before Chapter 9 the players can suspect "Mordenkainen" but never prove it. The proof is Velgar's, in Chapter 9, hours before the betrayal. Anya's big scene is in The Stolen Voice.
 
 ## Open gaps (do not resolve silently)
 
