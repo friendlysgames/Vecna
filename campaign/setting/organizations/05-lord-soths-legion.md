@@ -28,5 +28,5 @@ The thirteen skeletal knights were Soth's own in life and now ride nightmares. E
 
 > [!gamemaster]**DM Notes**
 >
-> - **A general of Vecna:** Soth rejected Takhisis, the Queen of Darkness and the Tiamat of other worlds, in favor of Vecna and serves as one of his generals, the Sorrow Collector. Vecna chose him for his sorrow, and the legion serves Vecna through him. See **The General Hunt**.
+> - **A general of Vecna:** Soth serves in secret as one of Vecna's generals, the Sorrow Collector. Takhisis, the Queen of Darkness and the Tiamat of other worlds, still believes that he serves her. Vecna chose him for his sorrow, and the legion serves Vecna through him. See **The General Hunt**.
 > - **The Soul Siphon:** Soth built the Soul Siphon inside Dargaard Keep from parts gathered across Ansalon, and the legion defends it. The device draws on the grief of Krynn's dead and on the spirits trapped there. See **Dargaard Keep and Nightlund** for the keep and the device.

@@ -52,7 +52,7 @@ Soth's undead hold the keep, and **Lord Soth's Legion** describes the whole garr
 > [!gamemaster]**DM Notes**
 >
 > - **The Soul Siphon:** Soth built a necromantic device within Dargaard Keep. It taps the psychic echoes of the millions who died in the Cataclysm and channels the grief of Krynn's dead to Vecna's ritual. The device stands in Soth's sanctum, fed by the Cataclysmic Fire and powered by the sorrow of the spirits trapped in the keep.
-> - **Soth and Takhisis:** Takhisis, the Queen of Darkness and the goddess other worlds know as Tiamat, wanted Soth as her eternal champion. He rejected her and chose Vecna, who offered a purpose beyond torment. Among Vecna's generals, Soth is the Sorrow Collector.
+> - **Soth and Takhisis:** Takhisis, the Queen of Darkness and the goddess other worlds know as Tiamat, believes that Soth is hers. He rode for her when her war began in the spring, and he was already serving Vecna in secret. He hopes that Vecna's remade world will be one in which his crimes never happened. She does not know. Among Vecna's generals, Soth is the Sorrow Collector.
 
 > [!readaloud]
 > Cold air pulls at your clothes as you step onto a plain of dry, cracked earth and withered grass. The sky overhead is a single sheet of ash-gray cloud, and the light that reaches the ground is thin and flat. Ahead, switchbacks climb a cliff toward a narrow mountain pass, and a keep of blackened stone sits at the top. A violet flame burns at the crown of its tallest tower. From the keep, carried on the wind, comes a faint wailing that rises and falls.

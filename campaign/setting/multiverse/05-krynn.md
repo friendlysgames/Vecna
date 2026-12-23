@@ -49,4 +49,4 @@ The party comes to Krynn in **The Sorrow of Dargaard Keep** to find and stop Lor
 > [!gamemaster]**DM Notes**
 >
 > - **Takhisis and Tiamat:** Takhisis is the same goddess as Tiamat, whom **Exandria** calls the Scaled Tyrant. Windfall, Champion of Tiamat, appears in a later chapter. See **Forces of Tiamat**.
-> - **Soth's allegiance:** Lord Soth is the Sorrow Collector, a general of Vecna. He rejected Takhisis in favor of Vecna, who offered him a purpose beyond torment. **History of the Multiverse** tells how Vecna approached him.
+> - **Soth's allegiance:** Lord Soth is the Sorrow Collector, a general of Vecna. He also rides for Takhisis, who does not know that he serves Vecna in secret. Vecna offered him a purpose beyond torment, and Soth hopes that the remade world will be one in which his crimes never happened. **History of the Multiverse** tells how Vecna approached him.

@@ -27,4 +27,4 @@ The abishai are draconic devils, mortals who won Tiamat's favor before death and
 > [!gamemaster]**DM Notes**
 >
 > - **The pact with Vecna:** Windfall is a contracted general of Vecna, and Tiamat's alliance with him is a temporary business arrangement. **History of the Multiverse** tells how the pact came about. Tiamat may act out of annoyance at the disruption of her operations rather than loyalty to Vecna. An appeal to her self-interest and pride can sway her. See **The General Hunt**.
-> - **One god, many names:** Tiamat is the Scaled Tyrant of **Exandria** and the Takhisis of **Krynn**. Lord Soth refused her as Takhisis and chose Vecna. See **Krynn**.
+> - **One god, many names:** Tiamat is the Scaled Tyrant of **Exandria** and the Takhisis of **Krynn**. Lord Soth rides for her as Takhisis and serves Vecna in secret, and she does not know. See **Krynn**.
