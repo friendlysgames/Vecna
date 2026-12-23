@@ -24,9 +24,9 @@ Some months ago J'mon felt something wrong in the Cobalt Soul's archive in the G
 
 J'mon receives guests in a plain shirt with bare feet on the stone, and the plainness is a form of confidence, since nobody has ever mistaken the ruler of Ank'Harel for a servant. They listen without interrupting and answer in short level sentences, and they repeat a question unchanged when the answer was not an answer. Praise does not warm them and insults do not anger them. They end a conversation by turning to the next matter. When the heat in a room rises around them, the people who know J'mon stop talking, and that is the only sign J'mon gives of being moved.
 
-J'mon prefers to act through others. They send agents, writs and a liaison, and they have never been seen to raise a hand against anyone in the party's presence. The preference comes from a long habit of ruling by order and not by force, and it also serves a ruler who would rather not be asked what they are. Asked directly, J'mon calls themself the city's guardian and moves to the next question, and a guess is neither confirmed nor denied.
+J'mon prefers to act through others. They send agents, writs and a liaison, and they have never been seen to raise a hand against anyone in the party's presence. The preference comes from a long habit of ruling by order, and it also serves a ruler who would rather not be asked what they are. Asked directly, J'mon calls themself the city's guardian and moves to the next question, and a guess is neither confirmed nor denied.
 
-Beneath the composure is a long loneliness that J'mon would not call by that name. They love the city more reliably than any person in it, because a city lasts, and they spend that love on the Hands, who are the nearest thing the city has to people who last.
+Beneath the composure is a long loneliness that J'mon would not call by that name. They love the city more reliably than any person in it, because the city outlasts its people, and they spend that love on the Hands, whose children keep the corps renewed.
 
 ## Connections
 
@@ -53,7 +53,7 @@ The **Curator of Whispers** is the one enemy J'mon cannot see. J'mon knows its n
 
 ## Roleplaying
 
-- **Resonance.** The patient ruler who is older than the city and chooses to look plain. The players should feel that they are standing in front of something that has outlived everyone who might have taught it to be anxious, and that its help is real and has limits. J'mon never explains themself, and the unanswered questions are part of the weight.
+- **Resonance.** The patient ruler who is older than the city and chooses to look plain. The players should feel that they are standing in front of something that has outlived everyone who might have taught it to be anxious, and that its help is real and has limits. J'mon never explains themself, and the party is left with the questions J'mon does not answer.
 - **Emotions.** Calm, a long watchfulness and a protectiveness toward the city and the Hands. Frustration at the thief, which shows as heat and never as sound. Loneliness under all of it, which J'mon would not name.
 - **Motivations.** To protect Ank'Harel and the Hands. To find and end the thief in the archive without a public fight. To learn whether the party can be trusted with what J'mon cannot do. To keep what they are to themself.
 - **Inspirations.** Elrond (The Lord of the Rings), a long-lived keeper of a refuge who has watched friends fade and put his trust in the next generation. The Ancient One (Doctor Strange), a guardian who keeps her nature in reserve and sends others to do what she will not.
