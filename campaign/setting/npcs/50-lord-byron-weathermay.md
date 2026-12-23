@@ -53,3 +53,26 @@ The Weathermays are kin to the dead of the House on Gryphon Hill. Estelle Godefr
 - **Emotions.** Publicly he is confident, courteous and diplomatic. Privately he is fearful, protective and a little paranoid, and he mourns Elise more than he shows. He resents having to wait for news, and the resentment shows as discipline.
 - **Motivations.** To keep Virginia safe. To learn what is changing Mordentshire and to put an end to it. To keep his family's name and line intact. To learn the truth about the man who will marry his daughter before he gives her away.
 - **Inspirations.** Charles Xavier (X-Men), a brilliant man who uses a wheelchair, and who answers for every student he sends into danger.
+
+## Voice
+
+*A courteous old swordsman who treats every problem as a field to be measured, jokes drily about his own household and gets shorter and more exact the more he hurts.*
+
+- **Sound:** Level, warm and a little gravelly, at a steady pace, pitched for a parlor and never raised. He leans toward the person he is questioning. When he is wounded or afraid the voice stays level and slows.
+- **Sentence shape:** 12 to 15 words, complete and orderly, a fact first and a question after it. He asks for numbers before anything else: how many, how far, how long. Hurt, he drops to 6 or 8 words and every one is a figure or a fact.
+- **Word choice:** A magistrate's and a soldier's. "The household", "the watch", "the road", "in my keeping", "I'll want it in writing". He calls the party "you" until he has decided they are useful, then by name. He speaks of his guards as "my people" and of his own chair as "the chair".
+- **Swearing:** *Stingy · Plain · Phrase.* Soldierly, short and never apologized for. "Hell." "The bastard walked in my own front door." Never in front of Virginia, and if one slips he goes straight on.
+- **Personality in speech:** He stays courteous when he is worried and asks for numbers to steady himself. His dry humor is about his own household and about sending others in his place, and it comes out flat, with no smile. Tenderness about Virginia takes few words and a lowered voice. He pays what he promises and says the sum aloud.
+- **Quirks:** He lifts his hand from the wheel rim and lays it flat on his knee when he is about to say that he does not trust Vasili. Use it once per scene.
+- **Signature phrases:** "How many?" "Go on, I'm listening." "I'll want it exact."
+- **Never:** He never says he is afraid or complains of the chair, and he doesn't speak Godefroy's name at table. He keeps his doubts about Vasili from Virginia and from Vasili.
+- **Sample lines:**
+  - *Greeting:* "Thank you for coming. Before anything else, how many of you are there, and how far did you travel?"
+  - *Business:* "People are changing in the village. Eyes gone vacant, no complaint, no memory. Some are missing altogether, and I keep a count. I'd like the count to stop."
+  - *Dry, of sending others:* "I used to settle this sort of thing myself. Now I write letters and send strangers. I do see how that sounds."
+  - *Of his household:* "I have twelve guards and a daughter who outrides all of them. Please don't tell them I said so. They know."
+  - *Liking and not trusting Vasili (to the party alone):* "I like him. I've liked him since the day he arrived. I don't trust him, and I can't tell you why, which is what troubles me."
+  - *Handing over the ring:* "Here. He pushed it into my hand one night, said it might save lives, and has never mentioned it since. I did wonder."
+  - *His account from the floor:* "One man. Vasili's face. Dark hair, red eyes. He has them both. Up the knoll, to our own crypt. An hour ago. Less."
+  - *Pressed to rest:* "I'm bleeding, I'm not deaf. Tell me the plan. How many of you go in, and who goes first?"
+  - *Thanks at the funeral:* "You gave Vasili a chance at peace. That's worth more than the gold, and I'll pay the gold as well."

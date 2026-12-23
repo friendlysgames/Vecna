@@ -54,3 +54,27 @@ Her fear of the House on Gryphon Hill is older than Vasili and has no source she
 - **Emotions.** Publicly she is polite, composed and a little distant. Privately she is anxious, loving and braced for a loss she has not named, with a stubbornness that surprises people. The dread of the hill is a physical thing for her, felt in the stomach.
 - **Motivations.** To keep Vasili. To keep her father and the household safe. To know the truth about the hill without being the one to ask for it. In the end, to take up her family's duty and to be strong enough to carry it.
 - **Inspirations.** Mina Harker (Dracula), an educated woman who keeps her head and her loyalty when the horror reaches her door and who will not be shielded from the truth. Jane Eyre (Jane Eyre), a plain-spoken woman who weighs what she has been told against what she knows and chooses her course with her eyes open.
+
+## Voice
+
+*A gentle, well-read young woman who says aloud what she has noticed, lets a silence work and teases when she is at ease.*
+
+- **Sound:** Soft, clear and unhurried, a little low, pitched for one listener across a small room. She slows when she is about to ask something that matters. Under strain the voice gets quieter.
+- **Sentence shape:** 13 to 16 words, always finished, balanced and calm. She states what she noticed in the first sentence and asks her question in the second. She leaves a gap after it and does not fill it herself.
+- **Word choice:** Educated and provincial, plain with a few dry turns. "I noticed", "I'd rather not", "I should like to know". She calls her father "Father" and Vasili "Vasili". She repeats people's own words back to them.
+- **Swearing:** *Stingy · Plain · Clipped.* One mild word, once. "Damn." It shocks everyone in the room, her included, and she carries on at the same pace.
+- **Personality in speech:** She is honest, and says plainly when she would rather not answer. A tease is a question with the answer already in it. She is polite to strangers and warms only as they earn it, and she earns the truth from them by waiting. When her father or Vasili says less than he knows, she says what she saw.
+- **Quirks:** She slides one white gold armlet up her forearm and lets it fall back when she is about to say what she has noticed. Use it once per scene.
+- **Signature phrases:** "I noticed that." "I'd rather not say." "Do sit."
+- **Never:** She never lies, quotes a poem or author, or says she is afraid of the hill. She never tells a stranger that Ardent distrusts Vasili.
+- **Sample lines:**
+  - *Greeting:* "Welcome to Heather House. Do sit. My father will ask you how many you are, and I'm afraid he can see that for himself."
+  - *Noticing:* "You looked at the door when I said his name. I'd like to know why, if you're willing to say."
+  - *Plea:* "Please don't hurt him. Whatever is happening here, I have watched him for a year, and he is the one it is happening to."
+  - *Teasing:* "You've read every spine on that shelf and not touched one. You may, you know. They're only books, and I've been much ruder to them."
+  - *What she makes of Vasili (the secret):* "He's hiding something. I've known for months. I could ask him, and he'd tell me, and so I haven't asked."
+  - *Declining:* "I'd rather not say. It's mine, and I haven't finished with it yet."
+  - *When told everything:* "Thank you for telling me. I'm glad, though I'll need a little while. Please don't ever lie to me again."
+  - *The one curse:* "Damn." Then, quietly, "I'm sorry. What did the note say?"
+  - *At the funeral, to Morana:* "What did he say to you at the end? Only if you'd like to tell me."
+  - *To her father, afterward:* "Teach me the sword, Father. I'd like to start this week, before you've had time to think of reasons."

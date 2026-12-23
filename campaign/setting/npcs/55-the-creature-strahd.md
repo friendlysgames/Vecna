@@ -55,3 +55,36 @@ The Wild Cards, who ended his rule, are the people he resents most, and his taun
 - **Emotions.** Pride, appetite and a collector's covetousness. Boredom when no one is watching, and delight when someone is. Scorn for what he calls the leftover, and a resentment of the Wild Cards that surfaces as a raised eyebrow.
 - **Motivations.** To erase Vasili and live his life with Virginia. To keep the harvest running for Vecna as long as it is convenient. To go on not mentioning his plan to the Archlich. To have an audience for all of it.
 - **Inspirations.** Hannibal Lecter (The Silence of the Lambs), a courteous host who treats every conversation as a performance and every guest as a course. Mr. Hyde (Strange Case of Dr Jekyll and Mr Hyde), the half that gets out and wants the other's life without its conscience.
+
+## Voice
+
+*A velvet, theatrical host who gives long, balanced speeches to a room, says "Forgive me" before he does something unforgivable and never tells a lie.*
+
+- **Never lies, never loses composure:** The one trait he and Vasili both kept. Everything he says is true. He leaves things out, never mentions that he has, and is charming about it if he is caught. Nothing makes him shout, hurry, rage or beg.
+- **Sound:** Smooth, low and carrying, never shouted, pitched for a stage. It is Vasili's voice with the care taken out. He leans toward his nearest listener and slows. Bored, the pace goes languid. As the Soul-Echo it is exactly the same voice, unhurried and pleasant, coming from every side at once while everything else in the room howls.
+- **Sentence shape:** 16 to 22 words, long, balanced and finished, built as a compliment and then the knife. Where the Curator's courtesy asks a question, the Creature's makes a speech. "I" or "my" turns up in nearly every one. As the Soul-Echo, the same whole sentences, a little shorter.
+- **Word choice:** Courtly, with no contractions. "My guests", "my stage", "forgive me", "I confess", "delightful". He calls Vasili "the remainder" or "what fell off", and uses the name only to mock. He notes the day's one ordinary fact aloud, like a program. Of Vecna he is polite, bored and condescending.
+- **Swearing:** *Never · n/a · n/a.* He finds it common.
+- **Personality in speech:** He is proud and acquisitive, and says so pleasantly. He is genuinely funny in a cruel way and takes the compliment for it. He corrects anyone who calls him half a man, with a teacher's patience. He wants attention, and he keeps a talking guest talking.
+- **Quirks:** He squares his cuff slowly with two fingers whenever he finishes a point, so that the room can see him do it. Use it once per scene.
+- **Signature phrases:** "Forgive me." "You are kind to come." "My guests."
+- **Never:** He never lies, shouts or names Vasili in kindness. He doesn't volunteer that he means to take Vasili's life, and if he is asked outright he doesn't deny it. He never speaks of Morana's mother or her birth.
+- **Fixed lines:** The note left at Heather House, signed "S.": "The final ritual is at hand. Come to my stage and witness the birth of the true Lord of Mordent. You, my friends, will have the best seat in the house." To Morana, in the first person: "the consort who loved me."
+- **Shared with Vasili:** "Forgive me." "You are kind to come." "It has been raining since noon." Said by the Creature, each is a stage direction. The weather still has to be true.
+- **Sample lines:**
+  - *Greeting:* "Forgive me. You are kind to come. It has been raining since noon, and I had so hoped that it would, because it does wonders for the acoustics."
+  - *Called a half:* "Half? My dear guest, when a man loses a tooth, nobody stands about asking which of the two is the man."
+  - *Opening of the speech in the narthex:* "Consider what was wasted on the remainder: a warm house, a place at table, a clever girl who looks up when he comes into the room. He has had a year of it and spent the whole year apologizing. I should have known what to do with it by the first evening."
+  - *The note (fixed):* "The final ritual is at hand. Come to my stage and witness the birth of the true Lord of Mordent. You, my friends, will have the best seat in the house."
+  - *Of his guests:* "My guests are no trouble at all. I have taken out whatever it was that used to complain, and I must say the village is much quieter."
+  - *Asked outright if he means to take Vasili's place:* "What an excellent question. I do wish that he had thought to ask it."
+  - *Caught leaving something out:* "You did not ask. I would have been delighted to tell you, and I am a little hurt that nobody did."
+  - *To Morana:* "You smell of him. Of the consort who loved me, and who poured so beautifully, and never once asked what became of the others."
+  - *Her defiance:* "How well you say it. Your father had just that tone, until someone mentioned the catacombs, and then he poured with both hands. Shall we go on?"
+  - *Her silence:* "You have gone quiet. Your father did that too."
+  - *Her blow:* "Charming. Keep that for the second act."
+  - *Of Vecna:* "He is a most generous master. He asks for a great deal of screaming, and in all these months he has never once asked what I should like."
+  - *Soul-Echo, first attempt:* "Do forgive my not standing. I seem to be in every part of the room at once, and I find that it suits me."
+  - *Soul-Echo, second attempt:* "You hold it very well, bearer. It was made for my hand, and it was never a comfortable thing to hold."
+  - *Soul-Echo, third attempt:* "I have not told you one thing tonight that was not true. Believe me, then, when I say that this will cost somebody in this room his life."
+  - *Soul-Echo, when Vasili takes hold of him:* "Ah. There you are."
