@@ -12,23 +12,23 @@ Lady Anshara Teveq is an elf widow of Ank'Harel who collects glass and maps and 
 
 ## Background
 
-The Weeping Ledger is a true Vestige of Divergence, an old artifact of the Calamity, and Lady Teveq owned it for years. Its real history was too awkward to sell, so her husband wrote it a better one. He was a forger of provenance, the best in the city, and the Ledger's papers were the last piece he made. When he died she had nothing to bury him with, so she sold the Ledger with his papers attached and has not stopped thinking about it since.
+The Weeping Ledger is a true Vestige of Divergence, an old artifact of the Calamity, and Lady Teveq owned it for years. Its real history was too awkward to sell, so her husband, the best forger of provenance in the city, wrote it a better one, and those papers were the last piece he made. When he died she had nothing to bury him with, so she sold the Ledger with his papers attached, and she has not stopped thinking about it since.
 
-The buyer wrote left-handed, paid in full and asked for no receipt, which is the sort of thing she remembers. She has feared that hand for years, though the buyer never wrote to her again. She does not know who it was. Now the Ledger is a lot at the Dalmeer auction, and anyone with a lens might look closely at its papers and learn what her husband did.
+The buyer wrote left-handed, paid in full and asked for no receipt, which is the sort of thing she remembers. She has feared that hand for years, though the buyer never wrote to her again and she does not know who it was. Now the Ledger is a lot at the Dalmeer auction, and anyone with a lens might look closely at its papers and learn what her husband did.
 
 She has lately ordered stone from the Bone Garden for a private strongroom in her own house, where the rest of his workshop is to be walled in. The stoneyard's receipt book lists her order a few lines from the stone that went into the new wall in the Pavilion's cellar, and a careless reader takes the two for one. They are separate orders for separate walls, and she has nothing to do with the cellar. She buys everything through an agent so that nobody sees what she is looking for, which makes her look guilty of everything else.
 
 ## Personality
 
-Lady Teveq is quick, amused and unflattered. She tells people what she thinks of them and then waits to see whether they stay. Honest rudeness delights her, because it is rare in a room of masks, and she is least tolerant of the guests who say charming things they do not mean. She will look at a stranger's cuff, shoes and hands for ten seconds and then say who they are.
+Lady Teveq is quick, amused and unflattered, and she tells people what she thinks of them and then waits to see whether they stay. Honest rudeness delights her because it is rare in a room of masks, while guests who say charming things they do not mean get the least of her patience. She will look at a stranger's cuff, shoes and hands for ten seconds and then say who they are.
 
-She loves glass for its honesty. It breaks when it is struck and never pretends otherwise. She is gentle with people who do the same, and cold to anyone who lies to her face, though she is rarely lied to twice. She is not afraid of much, and she is afraid of the buyer's hand.
+She loves glass for its honesty, since it breaks when it is struck and never pretends otherwise. She is gentle with people who do the same and cold to anyone who lies to her face, though she is rarely lied to twice. Little frightens her except the buyer's hand.
 
 ## Connections
 
 **Professor Neriah Quill-Ashan** has noticed that Lady Teveq knows a great deal about papers for a woman who collects glass, and she means to examine the Ledger's. Lady Teveq wants that ten minutes denied her. **Dame Revka Sul** has shown an interest in the Ledger that Lady Teveq cannot explain, since the old soldier has never collected a book in her life. She remembers when **Lord Idris Maran** used to lose, and the season he stopped. She suspects the two facts are related.
 
-**Sahir Dovan** listens to her with real attention, and she has taken it for good manners. He is **the Curator of Whispers**, the buyer whose hand she fears, and she does not know it. She dealt with the buyer only by letter and has never seen a face.
+**Sahir Dovan** listens to her with real attention, which she has taken for good manners. He is **the Curator of Whispers**, the buyer whose hand she fears, though she does not know it, having dealt with the buyer only by letter and never seen a face.
 
 > [!gamemaster]**DM Notes**
 >
