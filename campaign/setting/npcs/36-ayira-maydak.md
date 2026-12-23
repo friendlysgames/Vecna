@@ -8,13 +8,13 @@
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**, **The Cobalt Soul**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Ayira Maydak is a Hand of Ord, raised in the Ord Bastion as a Hand's child, and J'mon has given her to the party as a guide and a guard. She is tall and dark-eyed, with copper skin and a long black braid, and she wears the deep blue and reddish brass of the Hands with the helmet under her arm. She carries herself like someone who has never needed to be told twice. The party finds her efficient, courteous and dry, and she will not be drawn into talk that has no use. She softens for one person only, her younger brother **Tamir Maydak**, and she has told no one that she is afraid for him.
+Ayira Maydak is a Hand of Ord, raised in the Ord Bastion as a Hand's child, and J'mon has given her to the party as a guide and a guard. She is tall and dark-eyed, with copper skin and a long black braid, and she wears the deep blue and reddish brass of the Hands with the helmet under her arm. She has never needed to be told anything twice. The party finds her efficient, courteous and dry, and she will not be drawn into talk that has no use. She softens for one person only, her younger brother **Tamir Maydak**, and she has told no one that she is afraid for him.
 
 ## Background
 
-The Hands of Ord serve for life, and a Hand may bring a family to live at the Ord Bastion, a mud-brick stronghold in the Sand-Herald District that is barracks, school and home at once. Ayira and Tamir were born to a Hand and grew up inside its walls. She is the elder, and she spent her childhood keeping her brother out of trouble in a building full of soldiers and one very funny boy. She joined the Hands when she was old enough, as most of the Bastion's children do, and she has risen on her record and no one's favor.
+The Hands of Ord serve for life, and a Hand may bring a family to live at the Ord Bastion, a mud-brick stronghold in the Sand-Herald District that is barracks, school and home at once. Ayira and Tamir were born to a Hand and grew up inside its walls. She is the elder, and she spent her childhood keeping her brother out of trouble in a building full of soldiers and one funny boy. She joined the Hands when she was old enough, as most of the Bastion's children do, and she has risen on her record.
 
-J'mon chose her to be the party's liaison, and she took the assignment as she takes all orders. She understands the work. The party is to be watched and helped in the same motion, and it falls to her to show them the city's courts and cells without letting them forget that the city has a Code. She does not talk about J'mon. She has stood in the same hall as the ruler of Ank'Harel many times and has never learned what J'mon is, and she has the sense not to wonder aloud.
+J'mon chose her to be the party's liaison, and she took the assignment as she takes all orders. She understands that the party is to be watched and helped in the same motion, and it falls to her to show them the city's courts and cells without letting them forget that the city has a Code. She does not talk about J'mon. She has stood in the same hall as the ruler of Ank'Harel many times and has never learned what J'mon is, and she has the sense not to wonder aloud.
 
 A month ago Ayira noticed that Tamir was carrying messages to people she could not name. He had stopped joking in the mess and kept to himself, and he wore a small green glass bead sewn into the cuff of his left sleeve, which she took for a bribe. She does not know that he is charmed. She believes that he sold himself for coin or for something worse, and that he is too ashamed to tell her. A Hand found bought loses the Bastion, and the Bastion is the only home either of them has had, so she has reported nothing. When he put in for the left door of the Golden Pavilion on the night of the ball, she took the place beside him, and she has told herself that she will find out the truth first.
 
@@ -22,11 +22,11 @@ Since the party arrived, she has compared the Pavilion's invitation roll against
 
 ## Personality
 
-Ayira is all business. She speaks in short complete sentences, gives orders as requests and never raises her voice, and her manner makes it clear that there will be no second request. She is courteous to strangers without being warm, and she watches the people she walks with the way a Hand watches a crowd, with her hand near but not on the sword. She keeps her word to the letter. When the party does what she asks, she says so, and she is exact in praise and in blame.
+Ayira is all business. She speaks in short complete sentences, gives orders as requests and never raises her voice, and her manner makes it clear that there will be no second request. She is courteous to strangers without being warm, and she watches the people she walks with as a Hand watches a crowd, with her hand near but not on the sword. She keeps her word to the letter. When the party does what she asks, she says so, and she is exact in praise and in blame.
 
-The one subject that cracks this is Tamir. She does not discuss him, and she changes the talk when someone else does. Yet she has moved her post to stand beside his, and she has worked three shifts in a row to be near him. A character who is kind to her about him will find that she has heard every word and will answer only in a lower voice. Her fear is that he did something wrong, and her shame is that she has not stopped it.
+The one subject that cracks this is Tamir. She does not discuss him, and she changes the talk when someone else does. Yet she has moved her post to stand beside his, and she has worked three shifts in a row to be near him. A character who is kind to her about him will find that she has heard every word and will answer only in a lower voice.
 
-She is not stupid, and she is not easily fooled. She has seen what the Curator's agents look like, and when she is told that the Hands have been charmed, she believes it at once, because it is the first explanation for her brother that does not end in his disgrace.
+She is sharp and hard to fool. She has seen what the Curator's agents look like, and when she is told that the Hands have been charmed, she believes it at once, because it is the first explanation for her brother that does not end in his disgrace.
 
 ## Connections
 
@@ -50,7 +50,7 @@ She is not stupid, and she is not easily fooled. She has seen what the Curator's
 
 ## Roleplaying
 
-- **Resonance.** The soldier who has one weak point and guards it with everything she has. The players should feel the reliability of someone who keeps every rule, then feel the cost of that when a rule and her brother pull different ways. She is a competent ally, and the care she takes of one man is what makes her human.
+- **Resonance.** The soldier who has one weak point and guards it with everything she has. The players should feel the reliability of someone who keeps every rule, then feel the cost of that when a rule and her brother pull different ways. She is a competent ally who is also trying to protect one man.
 - **Emotions.** Discipline, a dry reserve and a controlled worry that shows only in her small habits. Shame at having kept silent. Relief, when it comes, is brief and she does not know what to do with it.
 - **Motivations.** To serve J'mon and keep the city's order. To protect Tamir and learn the truth about him before anyone else does. To make sure that if he did something wrong, it is she who answers for it.
 - **Inspirations.** Brienne of Tarth (A Song of Ice and Fire), a dutiful soldier who keeps her word exactly and pays for it. Captain Holt (Brooklyn Nine-Nine), a formal officer whose dry reserve hides how much he cares about a very few people.
