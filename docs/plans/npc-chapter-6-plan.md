@@ -45,7 +45,7 @@ The entries draw on `drafts/chapter-6-structure.md`, your earlier write-up, the 
 - **What Soth does not know:** he counts four accusers on the road. He has never known that one of them was silent because she knew better **(new)**.
 - **Leedara** sang with the other three for three centuries. She stopped on the night she understood that the song had begun to feed the machine, and the dead of Krynn with it. She has not raised her voice since, because it could kill **(new)**. She keeps watch beside the chandelier because the bones under it are Isolde's. She served Mishakal in life and followed the Kingpriest instead. Eleos helped to bring her goddess back, so she treats him with something close to awe, and with shame **(new)**.
 - **Caradoc** wants the journals burned because he means to be respectable again in somebody else's face, and only ink can still name him **(new)**. He is the one person in the keep who lies to you.
-- **Lorry** was turned two centuries ago by a priest who tired of her and bricked her up for fifty years. She reached the keep within the last three months. She knows which room holds the medallion, and she wants company because an iron golem chases whoever goes in and she would like it to chase somebody else **(new)**.
+- **Lorry** was turned two centuries ago by a priest who tired of her and bricked her up for a century and a half. Eleos's party freed her from the wall of the flying citadel three months ago (corrected by the user after approval). She reached the keep within the last three months. She knows which room holds the medallion, and she wants company because an iron golem chases whoever goes in and she would like it to chase somebody else **(new)**.
 - **Marantha** believed that a marriage to Soth would ruin Isolde or raise her friends, and she would have been pleased with either **(new)**.
 
 ## Gaps and contradictions
@@ -68,7 +68,7 @@ The knight count (item 6) and the tower routes (item 14) are chapter matters and
 ## Limits carried over from your earlier rulings
 
 - The four secrets keep your exact wording, gates and fallbacks.
-- Soth, Leedara, Caradoc and Kern remember Eleos and nobody else. What he tells the party about three months ago is his player's to decide, so the entries say only that they have met.
+- Soth, Leedara, Caradoc, Kern and Lorry remember Eleos and nobody else. What he tells the party about three months ago is his player's to decide, so the entries say only that they have met.
 - Eleos brings neither the mirror nor the dragonlance.
 - No entry names the Companions, or a person or battle from later in the war, such as Kitiara's bargain with Soth. None says how the war will end. Beyond the gods' return, what Eleos's party did is left to you and his player.
 - Leedara is not freed, and Soth is not destroyed.
