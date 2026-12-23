@@ -228,7 +228,7 @@ Speaking roles only. "Fresh" = profile written new (Chapters 4 to 6). Status is 
 | 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Shanzezim, Escher Belasco, Newmy |
 | 2 | Alustriel, Tasha, Kas (as "Mordenkainen"), Malaina van Talstiv, Ker-arach, Gertrude, Ylellith, Maaltok, Sril Brayspoke |
 | 3 | Tivvum, Torvin Shadowmantle, Mirelle, Inda Malayuri, Figaro, Ilren, Kycera Duskstride, Lysan, Zastra, Daveras, Cirit, Ikasa, Redbud, Cosmic Horror (user rulings, session 5: Lysan and Zastra, Daveras, Ikasa and Redbud, Torvin and Mirelle added; Cirit added for her brig scene) |
-| 4 | The Curator of Whispers (in cover as Sahir Dovan, a working name), J'mon Sa Ord (Devo'ssa), Ayira Maydak, Jamil A'alithiya, Matriarch Zuleika Dalmeer, Lord Idris Maran, Merchant-Prince Kasim Orfel, Professor Neriah Quill-Ashan, Magistrate Lorqa Danesh, Dame Revka Sul, Heir Dalen Mereth, Lady Anshara Teveq, Archivist Lenna Orsh, Master Pell Sorun, Tamir Maydak (all fresh; user ruling, session 9: fifteen entries, 34 to 48) |
+| 4 | The Curator of Whispers (in cover as Sahir Dovan), J'mon Sa Ord (Devo'ssa), Ayira Maydak, Jamil A'alithiya, Matriarch Zuleika Dalmeer, Lord Idris Maran, Merchant-Prince Kasim Orfel, Professor Neriah Quill-Ashan, Magistrate Lorqa Danesh, Dame Revka Sul, Heir Dalen Mereth, Lady Anshara Teveq, Archivist Lenna Orsh, Master Pell Sorun, Tamir Maydak (all fresh; user ruling, session 9: fifteen entries, 34 to 48) |
 | 5 | Sofya Kovachi, Lord Byron Weathermay, Lady Virginia Weathermay, Vasili von Holtz (the Alchemist Strahd), Docteur Germain d'Honaire, Lord Wilfred Godefroy, the Creature Strahd (all fresh; entries 49 to 55). The Wild Cards (Amanya, Ireena, Ismark, Dae, Hyalma) are a separate later batch, from profiles the user supplies; 56 to 60 are held for them (user ruling, session 9) |
 | 6 | Lord Soth, Leedara, Caradoc, Lorry Wanwillow, Marantha (all fresh; entries 61 to 65). Every other speaker is written inside the chapter text |
 | 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak, Abalahin, The Jade Serpent Guardians, The Spirit Lights (user ruling, session 5: Abalahin, the Guardians and the Spirit Lights added; Acererak gets no entry) |
@@ -255,7 +255,15 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
 - The ball is open roleplay: everybody at it has a personality and an agenda. No roles are assigned and any plan can work.
 - J'mon's true form is hinted and never shown. J'mon acts through agents, never fights in front of the party, and appears at the ball in public. The generals' protection stops J'mon from locating the Curator, and the Link bypasses it.
 - J'mon gives the party an item that uses the Vestiges of Divergence rules but is not a Vestige. It is designed when the final chapter is written.
-- "Sahir Dovan" and "House Dalmeer" are working names until the user rules on them.
+- **Rulings of session 9 (user).**
+  - The Curator's cover name is Sahir Dovan ("he" only in cover, "it" otherwise). The host is House Dalmeer under Matriarch Zuleika Dalmeer, a dupe who has never met her benefactor.
+  - The Curator dies for good. Its contract with Vecna signed over its essence, which is spent in the ritual unread, so Vecna never learns its ambition. The Echo in Chapter 11 is still made from Vecna's own memory.
+  - It charms people with **the Whisper**, a power Vecna gave it: one sentence in the ear, obeyed without knowing. It thins with long use and ends at the Curator's death. The green glass bead marks everyone the Curator uses; the stare marks only those it has charmed.
+  - It secretly meant to read *The First Dichotomy* first and keep one line from Vecna.
+  - Ayira is lawful neutral, human, she/her, with no rank ("Sentinel" is not used). Dalen Mereth is they/them. The courier is Yarim Tassun.
+  - Jamil hid the loss of the folio. Orsh found the gap on her own, told only the Professor and believes he knows; he does not know that she does. The missing folio is not the Folio of Nine Hands.
+  - Ayira knows Tamir carries messages and fears he was bought. She does not know he is charmed.
+  - The eleven invented guests are neutral (alignment follows the 2024 stat blocks). Ancestries and backgrounds are in `docs/plans/npc-chapter-4-plan.md`.
 
 ## Open gaps (do not resolve silently)
 

@@ -35,7 +35,7 @@ A fact with no tag is backed by a campaign file, and the file is cited. Checks a
 | J'mon (user ruling) | Never shown, only hinted. J'mon is Devo'ssa, an ancient brass dragon, and that stays in DM Notes. Hints: molten pupils, settling heat, a brass scale. J'mon never fights in front of the party and acts through agents, a writ of passage and a liaison (Ayira Maydak). The generals' protection stops J'mon from locating the Curator, and the Link bypasses it. Lawful neutral, they/them. J'mon appears at the ball in public |
 | Kas (user ruling) | The Event 1 briefing carries one tell ("Good" lands a beat too fast). He also argues for speed and force, which DM 13 treats as his standing counsel and not a tell, and Alustriel and Tasha counsel respect for J'mon's authority. No outcome is read by Chapter 9 |
 | Chapter 5 (user ruling) | The closing event ends with a Link beat that points at Mordent and sends the party back to the Sigil sanctum. This is what the Chapter 5 document assumes |
-| Roster (facts sheet) | The Curator of Whispers, J'mon Sa Ord, Jamil A'alithiya and Ayira Maydak, "all fresh" (`vecna-facts.md:231`). The Matriarch, Lord Maran and the six other suspects are added for the ball (proposed, open item 5). Every other speaker is written inside the chapter text |
+| Roster (facts sheet) | The Curator of Whispers, J'mon Sa Ord, Jamil A'alithiya, Ayira Maydak, the Matriarch, the seven innocent suspects, Archivist Orsh, Master Pell Sorun and Tamir Maydak: fifteen entries (user ruling, session 9). Every other speaker is written inside the chapter text |
 
 ### Assumptions
 
@@ -44,11 +44,11 @@ A fact with no tag is backed by a campaign file, and the file is cited. Checks a
 | A1 | **Chapter 3 close.** The Chapter 3 draft has no return-to-Sigil scene (it ends at line 221, in the flooded atrium). The party is assumed to reach the sanctum and rest before Event 1 (assumed). |
 | A2 | **The portal.** The Wizards Three's sanctum portal connects to many places (`02-the-wizards-three.md:17`) and works both ways. Its Ank'Harel end opens on a red cobblestone street with a bazaar close by, as the place page's arrival text has it (`04-ank-harel-and-marquet.md:73`). The street is placed at the edge of the Suncut Bazaar (proposed). The old write-up's tavern rooftop is not used (assumed). |
 | A3 | **What the Wizards know.** They know Marquet, Ank'Harel and the Cobalt Soul from their library. They know nothing of the general. The vision supplies the title "Secret Thief" (the role title in the facts sheet) and the heat of a desert city. The name "Curator of Whispers" first reaches the party from J'mon in Event 3, drawn from a note found on a captured courier (proposed, invented). |
-| A4 | **Charm.** The Curator's agents are charmed, not dead or replaced. Charmed agents are subdued, never killed, and the charm on all of them ends when the Curator dies (proposed). The spell and the exact ending rule go through `rules-lookup` before drafting. |
+| A4 | **Charm.** The Curator's agents are charmed, not dead or replaced. Charmed agents are subdued, never killed, and the charm on all of them ends when the Curator dies. The charm is **the Whisper**, a power of the Curator's own that Vecna gave it: one sentence in the ear that a person obeys without knowing (user ruling, session 9). It is not a spell. It thins with long use, so the copyists, who have been under it longest, can be freed by a name from their old life. The green glass bead marks everyone the Curator uses. The stare marks only those it has charmed. |
 | A5 | **Link texts.** The Chapter 4 Vecna text is two pieces (section 10). They are written in the Vecna entry and are not written here. Link slots L1 to L6 are empty. |
-| A6 | **Two names are placeholders.** "Sahir Dovan" (the Curator's cover) and "House Dalmeer" (the host) are working names so the tables can be read. Both are open items 1 and 2 (invented). |
+| A6 | **Names.** "Sahir Dovan" (the Curator's cover), House Dalmeer and Matriarch Zuleika Dalmeer are kept (user ruling, session 9). |
 | A7 | **No clock, one wait.** The investigation has no clock. The Curator's plan does not move until the party presents its invitations at the doors, in the way the Creature in Chapter 5 does not start the machine until the party arrives (proposed). |
-| A8 | **How the party learns where the Curator will be, and who the eight are.** (1) The Hands took a courier, Pel Tassun, a week ago. His satchel held a note in the Curator's hand telling its proxy to buy the Casket of the Quiet Hour at the Dalmeer auction, ending "I will take delivery in person." The proxy's paddle number is on it. J'mon reads it to the party in Event 3, so the party knows the place, the night and that the Curator will attend. (2) The Matriarch gave the Hands the Pavilion's invitation roll for door duty, about sixty names. (3) Jamil gave J'mon the ledger of everyone admitted to the closed stacks in the past year. J'mon hands the party both lists in Event 3 and says nothing about what to do with them. The players compare them. Exactly eight names are on both, the Curator in cover is one of them, and a player who lays the lists side by side finds the eight with no check. Both lists are written as player handouts when the chapter text is written: about sixty names on the roll, about thirty on the ledger, every shared name spelled the same way on both. If nobody has compared them when Event 5 opens, Ayira has, and says so at the Dossier scene (fallback, so the chapter never stalls). Everything in Event 4 then narrows the eight. Ayira's notes on the eight, given in Event 5, are the "dossier" the other events mention (proposed, invented). |
+| A8 | **How the party learns where the Curator will be, and who the eight are.** (1) The Hands took a courier, Yarim Tassun, a week ago. His satchel held a note in the Curator's hand telling its proxy to buy the Casket of the Quiet Hour at the Dalmeer auction, ending "I will take delivery in person." The proxy's paddle number is on it. J'mon reads it to the party in Event 3, so the party knows the place, the night and that the Curator will attend. (2) The Matriarch gave the Hands the Pavilion's invitation roll for door duty, about sixty names. (3) Jamil gave J'mon the ledger of everyone admitted to the closed stacks in the past year. J'mon hands the party both lists in Event 3 and says nothing about what to do with them. The players compare them. Exactly eight names are on both, the Curator in cover is one of them, and a player who lays the lists side by side finds the eight with no check. Both lists are written as player handouts when the chapter text is written: about sixty names on the roll, about thirty on the ledger, every shared name spelled the same way on both. If nobody has compared them when Event 5 opens, Ayira has, and says so at the Dossier scene (fallback, so the chapter never stalls). Everything in Event 4 then narrows the eight. Ayira's notes on the eight, given in Event 5, are the "dossier" the other events mention (proposed, invented). |
 | A9 | **What points the party at each site.** The auction handbill is pasted along the portal street in Event 2. It names House Dalmeer as host, the night of the Lamp, the seven lots and their consignors (Taji Rasaan's Row for the Casket, the Cobalt Soul for the two manuscripts, the house's mask-maker), and says inquiries go to the steward at the tavern on Circlet Walk. Together with the courier's note and the two lists from Event 3, it gives every site at least one pointer, and the chain of what each person says gives the rest (4a). The handbill's text is written as a player handout when the chapter text is written (proposed, invented). |
 
 ### Target files and Foundry page order
@@ -94,7 +94,7 @@ Every name below that no campaign file writes (the host, the eight suspects, the
 - **The Curator of Whispers** (Vecna's generals): the Secret Thief, in cover as Sahir Dovan.
 - **Matriarch Zuleika Dalmeer** (House Dalmeer): the ball's host, deep in debt.
 - **The eight suspects** (high society): Lady Anshara Teveq, Lord Idris Maran, Merchant-Prince Kasim Orfel, Professor Neriah Quill-Ashan, Magistrate Lorqa Danesh, Dame Revka Sul, Heir Dalen Mereth and Sahir Dovan (section 2, Event 4).
-- **Investigation contacts:** Taji Rasaan, Nashira Dov, Pel Tassun, Ilyas Quarn, Hasna Veyl, Ouri Kess.
+- **Investigation contacts:** Taji Rasaan, Nashira Dov, Yarim Tassun, Ilyas Quarn, Hasna Veyl, Ouri Kess.
 - **Tamir Maydak** (Hands of Ord): a charmed Hand, Ayira's brother.
 - **Alustriel**, **Tasha** and **"Mordenkainen"** (the Wizards Three): briefing only.
 
@@ -153,7 +153,7 @@ Ten events (proposed final list). Events 1 to 3 are linear. Event 4 is a sandbox
 - **Scenes:** The Climb to the Sand-Herald District; The Palace Gate; The Audience; The Note; The Two Lists; The Terms; The Writ.
 - **Where:** the Cerulean Palace, seat of government on the upper central platform, with close to fifty Hands at its gates and most of the city's courts inside (`04-ank-harel-and-marquet.md:47`, `:55`). The Ord Bastion stands nearby. The audience hall is a scene, not a keyed area (proposed).
 - **Readaloud beats:** the climb through platforms of different heights; the gate and the Hands; the hall and its stillness; J'mon (slender, androgynous, black eyes whose pupils burn like molten metal, `:59`); the heat that settles around J'mon; J'mon's opening, in J'mon's own words; the terms; the writ handed over.
-- **Social and qna:** J'mon (lawful neutral, they/them). Topics: Who are you? (the city's guardian; the question goes no further). What have you lost? (A hand is at work in the Cobalt Soul's archive, and J'mon cannot see it.) Who is it? (J'mon has a name from the note taken from a captured courier, "the Curator of Whispers", and no face, A3. The courier, Pel Tassun, is in the Hands' jail, Event 4.) Where will it be? (The note names a place and a night: the Dalmeer auction at the Golden Pavilion, on the night of the Lamp, and ends "I will take delivery in person". J'mon gives the party the note, and it is read aloud, A8.) Who might it be? (J'mon cannot see the thief. The Hands hold the Pavilion's invitation roll and the Cobalt Soul's ledger of the closed stacks, and J'mon gives the party both and no more, A8.) What does it want? (The First Dichotomy, a "secret of making" in the vault under the archive.) Why can't you find it? (Whatever shields it shields it from J'mon.) Why us? (J'mon sees the Link, and it passes what J'mon cannot.) What do you offer? (The writ, Ayira, the note, the two lists, invitations to the ball as guests of the Hands.) What do you ask? (Work within the Code, and end it without a public fight.)
+- **Social and qna:** J'mon (lawful neutral, they/them). Topics: Who are you? (the city's guardian; the question goes no further). What have you lost? (A hand is at work in the Cobalt Soul's archive, and J'mon cannot see it.) Who is it? (J'mon has a name from the note taken from a captured courier, "the Curator of Whispers", and no face, A3. The courier, Yarim Tassun, is in the Hands' jail, Event 4.) Where will it be? (The note names a place and a night: the Dalmeer auction at the Golden Pavilion, on the night of the Lamp, and ends "I will take delivery in person". J'mon gives the party the note, and it is read aloud, A8.) Who might it be? (J'mon cannot see the thief. The Hands hold the Pavilion's invitation roll and the Cobalt Soul's ledger of the closed stacks, and J'mon gives the party both and no more, A8.) What does it want? (The First Dichotomy, a "secret of making" in the vault under the archive.) Why can't you find it? (Whatever shields it shields it from J'mon.) Why us? (J'mon sees the Link, and it passes what J'mon cannot.) What do you offer? (The writ, Ayira, the note, the two lists, invitations to the ball as guests of the Hands.) What do you ask? (Work within the Code, and end it without a public fight.)
 - **Fixed results (proposed):** kindness and hostility change only J'mon's closing line. J'mon is neither warmed nor angered. The writ, Ayira, the note and both lists are given in every case. The note says where and when. The eight names are the only names on both lists, and J'mon never points them out (A8). J'mon does not leave the hall, fight, or show any sign of what J'mon is. If a character asks what J'mon is, J'mon says "the city's guardian" and moves to the next question.
 - **Exploration:** none.
 - **Anya's hook (user ruling):** when J'mon names The First Dichotomy as a "secret of making", Anya may say what the phrase brings back from the chapter she read. No check and no outcome. Her Forbidden Text is untouched and nobody else learns of it.
@@ -181,10 +181,10 @@ Every site has two pointers, all of them things a player can read or hear. None 
 | 1 | The Antiquities Row stall | Suncut Bazaar | Taji Rasaan, dealer (invented) | On foot from the portal street | The handbill names Taji Rasaan's Row as consignor of Lot 6, the Casket of the Quiet Hour. The courier's note names the Casket |
 | 2 | The Bone Garden | Suncut Bazaar, north end | Nashira Dov, stone trader (invented) | On foot through the Bazaar | Taji's receipt for the agent's stone (site 1). Ayira, at the Bastion (site 3), says the Pavilion's cellar was freshly walled last month (invented) |
 | 3 | The Ord Bastion | Sand-Herald | Ayira Maydak | Ayira escorts | J'mon sends the party there in Event 3. It is Ayira's base |
-| 4 | The Hands' jail | Sigil District | Pel Tassun, a courier (invented) | Ayira escorts; the writ | J'mon names the courier and the jail in Event 3. Ayira offers to take the party |
+| 4 | The Hands' jail | Sigil District | Yarim Tassun, a courier (invented) | Ayira escorts; the writ | J'mon names the courier and the jail in Event 3. Ayira offers to take the party |
 | 5 | The University Library | Sigil District | Professor Neriah Quill-Ashan (invented) | On foot; the writ | Her name is on both lists. The ledger shows her closed-stacks reading |
 | 6 | The Temple of the Mentor | Guided District | Jamil A'alithiya | On foot; open to the public | The handbill names the Cobalt Soul as consignor of Lots 2 and 4. J'mon names Jamil in Event 3. The ledger is his |
-| 7 | The spring and the canals | River District | Ilyas Quarn, spring-warden (invented) | By canal boat from the Bazaar | Pel (site 4) was paid at the canal landing. Nashira's receipt (site 2) shows the stone came by barge |
+| 7 | The spring and the canals | River District | Ilyas Quarn, spring-warden (invented) | By canal boat from the Bazaar | Yarim (site 4) was paid at the canal landing. Nashira's receipt (site 2) shows the stone came by barge |
 | 8 | The mask-maker's roof | Alluvium District | Hasna Veyl, mask-maker (invented) | Up the rooftop road from Circlet Walk | The handbill and the invitation say masks are required and name the house's mask-maker. Ouri's guest record (site 9) names the house's mask-maker |
 | 9 | The steward's tavern | Circlet Walk | Ouri Kess, steward of House Dalmeer (invented) | On foot; the tavern is packed and loud | The handbill says "inquiries to the steward of House Dalmeer, at the tavern on Circlet Walk". The roll names him as keeper of the list |
 
@@ -195,8 +195,8 @@ Every site has two pointers, all of them things a player can read or hear. None 
 | 1 | Any character who names Tivvum gets the dealer's confession. Any other character asks about the Pavilion's catalog and succeeds on a Persuasion check. She bought Tivvum's Sigil stock cheap through an agent and consigned the Casket of the Quiet Hour to the auction on the same agent's word. She will swap the casket for a plain one. | A | **Lot Switched** |
 | 2 | Any character who arrives and fights beside Nashira (E2) is handed the receipt book. The stone went to a new wall in the Pavilion's service cellar, hiding a second door. Ayira's Hands seal it on the party's word. | B | **Exit Sealed** |
 | 3 | Any character who checks the Pavilion's invitation roll against the Hands' door records and succeeds on an Investigation check finds two invitations in false names. Ayira strikes them. S1 is learned here (section 4). | C | **Guest List Corrected** |
-| 4 | The party arrives as assassins reach Pel (E1). Once he is safe, any character who asks him gets the signs: a green glass bead sewn in the left cuff, and a stare that does not follow a conversation. No check. | D | **Agent Identified** |
-| 5 | Any character who asks the Professor about the Magistrate and succeeds on a Persuasion check hears that a stranger has been paying a clerk to learn where the Magistrate will sit at the ball (clue E), and that Lorqa Danesh was lecturing in her hall on the night a folio vanished from the archive. She knows the night because Archivist Lenna Orsh, who found the gap on the shelf, asked her in confidence what a thief would want with it (invented). She vouches for him in writing. The alibi is not a clue letter and changes nothing in the suspect table. The forged accusation against him at the ball then fails (6d). | E | **Guest Cleared** |
+| 4 | The party arrives as assassins reach Yarim (E1). Once he is safe, any character who asks him gets the signs: a green glass bead sewn in the left cuff, and a stare that does not follow a conversation. No check. | D | **Agent Identified** |
+| 5 | Any character who asks the Professor about the Magistrate and succeeds on a Persuasion check hears that a stranger has been paying a clerk to learn where the Magistrate will sit at the ball (clue E), and that Lorqa Danesh was lecturing in her hall on the night a folio vanished from the archive. She knows the night because Archivist Lenna Orsh, who found the gap on the shelf herself, asked her in confidence what a thief would want with it (invented). Neither has told Jamil. She vouches for him in writing. The alibi is not a clue letter and changes nothing in the suspect table. The forged accusation against him at the ball then fails (6d). | E | **Guest Cleared** |
 | 6 | Any character who asks Jamil kindly who keeps the Vault Stair hears that Brother Halim Orsan has stopped sleeping and answers as if reading. Jamil stands him down from the Vault Stair on J'mon's writ and sets another guard there. Halim stays in the Temple (Event 8). Jamil also says the key never leaves him and he will carry it to the ball. He will not hand it over, but he lets a character with a seat at his table watch it (fixed). | none | **Vault Guard Replaced** |
 | 7 | Any character who asks Ilyas about night barges and pays a small kindness (no check) learns lead-lined crates went to the Pavilion's water-gate. Ayira's Hands post watchers. | none | **Water-Gate Watched** |
 | 8 | Any character who walks the rooftop road once with Hasna, a short scene with no check, learns the roofs from the Pavilion's terrace to the Temple's walls. | none | **Rooftop Route** |
@@ -219,7 +219,7 @@ Every site has two pointers, all of them things a player can read or hear. None 
 - **Why each innocent matches (invented).** Every match has an ordinary reason that belongs to the guest's own agenda. The reasons are in 6d, and a guest who is won over gives them.
 - **What the leads are (proposed).** The nine leads are assets, not points. Each does one fixed thing at the ball (6g) and nothing else. No count of leads unlocks anything, and a party may use any, all or none of them in its own plan. Cover Known (the Curator can be named in public) needs three clues, or two that no suspect matches both.
 - **Chapter 3 callback.** Site 1 closes the Sigil thread: Tivvum's ruin was bought in Ank'Harel, and the buyer's agent signs left-handed. Shemeshka's later line that the payments "stopped a month ago" fits once the Curator is dead, and whether "a month" is exact depends on when the party reaches her, which no file fixes (`118-shemeshka.md:47`).
-- **Hazards (fixed combats).** **E1, The Silencing**, at the Hands' jail: charmed assassins reach Pel's cell as the party arrives. They are subdued, never killed, and Pel survives if the party wins. If it loses, Ayira's Hands reach Pel first and he gives the signs at the Bastion on the party's next visit. **E2, The Burning Ledger**, at the Bone Garden: charmed laborers come to burn Nashira's receipts as the party arrives. Both are tied to their sites and fire when the party enters (proposed). A lost fight sends the party back to the Bastion to recover and the site stays open, with the same agents on the next visit. Encounter detail is in section 8.
+- **Hazards (fixed combats).** **E1, The Silencing**, at the Hands' jail: charmed assassins reach Yarim's cell as the party arrives. They are subdued, never killed, and Yarim survives if the party wins. If it loses, Ayira's Hands reach Yarim first and he gives the signs at the Bastion on the party's next visit. **E2, The Burning Ledger**, at the Bone Garden: charmed laborers come to burn Nashira's receipts as the party arrives. Both are tied to their sites and fire when the party enters (proposed). A lost fight sends the party back to the Bastion to recover and the site stays open, with the same agents on the next visit. Encounter detail is in section 8.
 - **Exploration (who does what to learn what):** see table 4b. Every miss only forgoes the lead. A lead missed here may still be learned by the Moment of Clarity spend named in section 4.
 - **Secrets:** S1, The Brother at the Gate (Ayira, Ord Bastion). Any character who is kind to Ayira once the dossier is read, or who asks who stands at the Pavilion's doors, learns it with no check. Fallback in Event 6 at the doors (GP01).
 - **Outcomes:** the nine leads and Cover Known (section 3).
@@ -252,7 +252,7 @@ Every site has two pointers, all of them things a player can read or hear. None 
 - **Hazards, Outcomes:** none.
 - **Next Steps:** Event 6 when the party presents its invitations. The Curator's plan does not move before that (A7).
 - **Link:** none.
-- **Spoiler note:** the Matriarch does not know who her benefactor is (open item 2, recommended). Ayira's dossier never names Sahir Dovan as the Curator.
+- **Spoiler note:** the Matriarch does not know who her benefactor is (decided item 14). Ayira's dossier never names Sahir Dovan as the Curator.
 - **Overview / Summary:** "The party is given cover identities, the Pavilion's plan and eight suspects, and prepares for the ball." / "We have masks, a plan and a list of eight names. One of them is the thief, and the ball is next."
 
 ### Event 6: The Ball at the Golden Pavilion
@@ -263,7 +263,7 @@ The ball is open roleplay (user ruling). Everybody the party can meet has a pers
 
 - **Scenes (H3):** The Doors; The Mask Court; The Auction; The Unmasking; The Key Goes Out. The Interlude is a scene inside The Auction.
 - **Where:** the Golden Pavilion, GP01 to GP10 (section 5a). The Pavilion is House Dalmeer's, in the Sand-Herald District (proposed).
-- **The host (invented, open item 2).** House Dalmeer, headed by Matriarch Zuleika Dalmeer, ruined and proud. The benefactor who bought every note it owes set the ball and the lot list as its price, and the Matriarch has never met the benefactor. She is a dupe (recommended). Her cousin, Heir Dalen Mereth, is the house's only paddle.
+- **The host (invented, decided item 14).** House Dalmeer, headed by Matriarch Zuleika Dalmeer, ruined and proud. The benefactor who bought every note it owes set the ball and the lot list as its price, and the Matriarch has never met the benefactor. She is a dupe (recommended). Her cousin, Heir Dalen Mereth, is the house's only paddle.
 - **The auctioneer (invented).** Master Pell Sorun, a quick, formal man who calls every lot in the same words.
 
 **6a. The five movements**
@@ -334,7 +334,7 @@ The user ruling: the ball is open roleplay, and everybody at it has a personalit
 
 - **Personality:** charming, reckless and never alone by choice. He bets on everything, including which guest will leave first.
 - **Wants tonight:** to do his patron one last favor and be free of him (S3).
-- **Looks guilty because:** (C) he got a creditor through the doors under a false name, to buy a month's grace. (D) He wears a green glass bead on his left cuff, a gift from the patron. He does not know what it means, and he has no stare.
+- **Looks guilty because:** (C) he got a creditor through the doors under a false name, to buy a month's grace. (D) He wears a green glass bead on his left cuff, a gift from the patron. He does not know what it means, and he has no stare, because he is used and not charmed.
 - **Opens to:** anyone who treats him as more than a gambler and asks who taught him to win. This is the S3 gate (section 4).
 - **Asks in return:** a way out that does not end with Orfel laughing at him.
 - **Favor:** he drops his paddle on Lot 4. Jamil wins at once, is free to leave the table, and will stand wherever a character asks before J'mon enters, with that character at his elbow. This stops B4.
@@ -406,7 +406,7 @@ The user ruling: the ball is open roleplay, and everybody at it has a personalit
 |---|---|---|---|---|
 | **Matriarch Zuleika Dalmeer** (mask: a gold fox) | Gracious, proud, and counting every glass | The night to end before anyone learns the house is ruined | Kindness, and the question of how the house paid (S2). Then the truth about her benefactor | She shuts the doors on a signal and marks Host Warned if it is not marked. Stops B2 |
 | **Jamil A'alithiya** (mask: a paper crane) | Warm, quick, and touching the chain without noticing | The Folio of Nine Hands back. His curators gave it to the charity over his objection. He also wants nobody to ask about the missing folio | Anyone who treats the order's work as worth doing | He lets a character of any cover sit within reach of him and watch the key, and never hands it over. Stops B4 |
-| **Archivist Lenna Orsh** (mask: a ribbon across the eyes) | Precise, loyal and unhappy | Jamil to admit that a folio is missing. She found the gap, has told only the Professor, and must report it by the month's end | Anyone who asks why she keeps looking at Jamil | She gives up her own chair, within reach of the chain, to a character. Stops B4 |
+| **Archivist Lenna Orsh** (mask: a ribbon across the eyes) | Precise, loyal and unhappy | Jamil to admit that a folio is missing. She found the gap on her own, has told only the Professor, and must report it by the month's end. She believes Jamil knows. He does not know that she does | Anyone who asks why she keeps looking at Jamil | She gives up her own chair, within reach of the chain, to a character. Stops B4 |
 | **Master Pell Sorun** (no mask; he is working) | Vain about his craft, formal, and wounded by bad manners | A flawless night, and a post at the Cerulean Palace | Praise of his craft from someone who can name what he did well, or the question of what bothers him about Paddle 14, who never looks at a lot | He invokes the house's rule of inspection and opens Lot 6 on the dais in front of everyone. The seal is broken. Stops B3 |
 | **Ayira Maydak** (no mask; on duty) | All business | Tamir off the left door | Already the party's ally. S1 fallback (6f) | Relieves Tamir (B1) |
 | **Tamir Maydak** (no mask; on duty) | Charmed. The start of an old joke surfaces, then is gone | Nothing. He has been told to stand there | He cannot be won while he is charmed. A character who finishes his joke gets a real smile for a moment | None |
@@ -433,7 +433,7 @@ These knots let the players solve two guests at once, and give guests something 
 - **The Ledger.** Lady Teveq, the Professor and Dame Revka. Dame Revka does not want it once she has seen who minds. At the Interlude she will give it to whoever the party says. Lady Teveq burns the papers, and the Professor gets her ten minutes and learns that she was half wrong. Either of them is won by it.
 - **The gap on the shelf.** Jamil, Archivist Orsh and the Professor. Orsh will hold her report until the night is over if a character asks her to give Jamil the chance to say it himself. Asked about a missing folio at the ball, Jamil changes the subject and touches his chain (fixed). His secret (S4) opens in Event 8 or Event 10 and never here.
 - **The letters.** The Matriarch, Dalen and Paddle 14. If Dalen tells the Matriarch who handed over the letters, she believes it, and she is won over.
-- **The left door.** Dame Revka, Ayira and Tamir. Dame Revka and Ayira have each noticed and neither has said so. A character who puts them together gets Tamir relieved, so he does not open the left door at M5 and does not fight in the rear-guard. Doors Held still needs B1 stopped in M1.
+- **The left door.** Dame Revka, Ayira and Tamir. Dame Revka and Ayira have each noticed the change in him and neither has said so. Ayira also knows he carries messages and fears he was bought. A character who puts them together gets Tamir relieved, so he does not open the left door at M5 and does not fight in the rear-guard. Doors Held still needs B1 stopped in M1.
 
 **What they say about each other (true, and free to anyone who asks)**
 
@@ -491,7 +491,7 @@ No role is assigned and no plan is expected. The Curator's operation is six beat
 
 **What follows (fixed).**
 
-- If **B1** is stopped, Doors Held is marked. If not, the two agents are on the floor and Tamir opens the left door to the rear-guard at M5.
+- If **B1** is stopped, Doors Held is marked. If not, the two agents are on the floor and Tamir opens the left door to the rear-guard at M5, unless Ayira has relieved him (6d).
 - If **B2** is stopped, Court Turned is marked. If not, the court stampedes the doors and the party loses a beat.
 - If **B3** is stopped by any method, the key cannot be hidden and Key Marked is marked. If not, the casket is sealed against divination.
 - If **B4** or **B5** is stopped, **Key Secured** is marked. If not, the Curator leaves with the key.
@@ -563,7 +563,7 @@ No role is assigned and no plan is expected. The Curator's operation is six beat
 - **Where:** GP07, GP08 or GP09, then the streets to the Temple's gate (TM01).
 - **Readaloud beats:** the Curator's departure from GP06 (one beat per exit variant); the rear-guard closing behind it; the run to the Guided District; the Link naming the true runner among false ones (Roofs variant); Jamil and Ayira catching up in a Hands cart; the Temple's gate standing open.
 - **The exit rule (fixed, countable).** The Curator leaves by the first of three exits that is neither closed nor covered, in this order: the service passage (GP07), the water-gate (GP08), the roof (GP09). Exit Sealed closes GP07. Water-Gate Watched closes GP08. A character posted at GP07 or GP08 before the casket leaves GP06 covers it, and so does any plan that blocks it. Plan Held is marked when at least one of the two is closed or covered. The roof can be neither sealed nor covered, so it is the last resort. The party plays only the variant for the exit used.
-- **The rear-guard (proposed).** One group of charmed agents covers the Curator's flight. If Doors Held is not marked, a second group joins, with Tamir Maydak among them. They are subdued, never killed.
+- **The rear-guard (proposed).** One group of charmed agents covers the Curator's flight. If Doors Held is not marked, a second group joins, with Tamir Maydak among them unless Ayira has relieved him. They are subdued, never killed.
 - **Head Start (proposed).** Count the outcomes among Key Marked, Plan Held, Court Turned and Rooftop Route that are marked, up to three, then subtract the beats the party lost at the ball (minimum 0). That is **Head Start**. It is read in Event 9.
 - **Fixed results:** the Curator always reaches the Temple before the party and always passes through the Door in the Archive (Event 8). Nothing in this event can catch it. The party arrives at the gate behind it. The Curator is never lost, because the Link holds the thread (the Link guides, nothing more).
 - **Social and qna:** Jamil and Ayira on the run. Brief. Jamil blames himself if Key Marked is not marked, and thanks whoever watched the lift in the same breath if it is.
@@ -604,7 +604,7 @@ No role is assigned and no plan is expected. The Curator's operation is six beat
 - **Social and qna:** the Curator (short qna if the party talks before the blow); the copyists in CD05 (three Cobalt Soul scribes who vanished over the past year, invented).
 - **Exploration (who does what):** a character who has the Link bypasses the protection on the Gallery's false copies and the Curator's false walls (no check), as it bypasses the protection on every general (`12-vecnas-link.md:6`). A character who reads the Vestige wards in CD04 and succeeds on an Arcana check can take them apart. A character who is kind to the copyists in CD05 ends the charm by showing them a name from their own order (no check): they are **Copyists Freed**. A character who reads the diary in CD03 finds the annotation (Vecna's text, section 10).
 - **Hazards:** **E5, the Gallery of Masks** (if prepared). **E6 and E7, the Curator in two phases**, a boss-design build on the rakshasa stat block. Phase One, **the Collector's Table**: the Curator keeps its distance, speaks courteously and makes others do the dangerous work, using its charmed agents, its illusions and the demiplane. The party's aim is to reach the Heart and stop the Binding, in which the Curator is writing the First Dichotomy into the Vecnan network. If Key Secured is marked, the tome is still in the vault and the Binding begins only at Phase Two, when it drags the tome through the wall to the pedestal. If it is not marked, the tome is on the pedestal from the start. Phase Two, **the Fall of the Mask**: it begins when the Curator first reaches half its Hit Points (proposed). The borrowed face drops and the Curator fights in its true form, with the demiplane failing around it. These are intent only, and the build is for `boss-design`.
-- **Fixed results (proposed):** the Curator is killed in Ank'Harel. Its death ends the charm on every agent, breaks the Binding, and collapses the demiplane, leaving the archive and the vault untouched. The body does not return to the Hells (open item 6). The Curator's last words are one fixed beat: it praises the archive it came to rob and does not name Vecna's plan beyond what the Echo already says. The wording is written once the Curator's voice is approved (no voice is approved yet).
+- **Fixed results (proposed):** the Curator is killed in Ank'Harel. Its death ends the charm on every agent, breaks the Binding, and collapses the demiplane, leaving the archive and the vault untouched. It does not revive in the Nine Hells: its contract with Vecna signed over its essence, which is spent in the ritual unread (user ruling, session 9). The Curator's last words are one fixed beat: it praises the archive it came to rob and does not name Vecna's plan beyond what the Echo already says. The wording is written once the Curator's voice is approved (no voice is approved yet).
 - **Reads (from the outcomes registry):** Head Start (the Preparations), Key Secured (the Binding's timing), Curator Exposed (the welcome), Copyists Freed (if not marked at Phase One, the copyists fight as charmed attackers).
 - **Secrets:** none learned here.
 - **Outcomes:** Copyists Freed; Operations Dismantled (fixed at the Curator's death).
@@ -640,7 +640,7 @@ Names are written once and reused verbatim. An outcome appears only where a late
 | Lot Switched | 4 (site 1) | Taji swaps the casket for a plain one | 6 (M3, M5: the key cannot be hidden; Key Marked is won) |
 | Exit Sealed | 4 (site 2) | The Hands seal the service passage after the receipt book | 7 (the exit order) |
 | Guest List Corrected | 4 (site 3) | An Investigation success finds the two false names and Ayira strikes them | 6 (M1: Doors Held is won) |
-| Agent Identified | 4 (site 4) | Pel gives the signs once he is safe | 6 (M1, M3: Doors Held and Key Marked are won) |
+| Agent Identified | 4 (site 4) | Yarim gives the signs once he is safe | 6 (M1, M3: Doors Held and Key Marked are won) |
 | Guest Cleared | 4 (site 5) or 6 (M2) | A Persuasion success at the University, or winning the Professor over at the ball before the second bell, gets her written vouching for Danesh | 6 (the Accusation fails; Court Turned is won) |
 | Vault Guard Replaced | 4 (site 6) | Jamil replaces Brother Halim Orsan on J'mon's writ | 8 (the alarm sounds; the stacks are held by loyal monks, so E4 does not occur) |
 | Water-Gate Watched | 4 (site 7) | Ilyas names the barges and the Hands post watchers | 7 (the exit order) |
@@ -836,7 +836,7 @@ No module numbers exist for this chapter, so the codes are our own: two letters 
 | The closed-stacks ledger | Everyone admitted to the closed stacks in the past year, about thirty names (player handout) | The party | J'mon, Event 3 (from Jamil) | Given in every case | The other list. The eight names are the only names on both, and the players find them (A8) |
 | Masks and cover papers | One cover per character (six covers on offer, Event 5) | The party | Event 5 | Issued by Ayira | Disguise for the ball only |
 | The annotated diary | A stolen diary of a former High Curator, with Vecna's annotation | The Curator | CD03 | Found automatically | The Chapter 4 Vecna text (section 10), not written here |
-| The missing folio | The folio that vanished six months ago | The Curator | CD03 | Recovered | Returned to Jamil. S4 |
+| The missing folio | The folio that vanished six months ago. It is not the Folio of Nine Hands (Lot 4) | The Curator | CD03 | Recovered | Returned to Jamil. S4 |
 | The First Dichotomy | The original text of a secret of making | The Cobalt Soul; then the Curator | TM08; then CD07 | Recovered after the Curator falls | Returned to the vault. The party does not keep it. Under the order's guard (user ruling) |
 | The Curator's hoard | Stolen Vestiges and books | The Curator | CD03, CD04 | Returned to their owners | The party may keep one small item each, chosen by the item designer later (proposed). No numbers here |
 | J'mon's gift (placeholder) | An item from J'mon that follows the rules for the Vestiges of Divergence but is not a Vestige | The party | J'mon, Event 10 (proposed, open item 17) | Given in every case | Its properties, its stages and its price are designed when the final chapter is written (user ruling, session 7). Not the brass scale, which the party finds on the floor at M4 |
@@ -849,9 +849,9 @@ No module numbers exist for this chapter, so the codes are our own: two letters 
 
 ## 7. Speaking-roles ledger
 
-The roster is the facts sheet's four: the Curator of Whispers, J'mon Sa Ord, Jamil A'alithiya and Ayira Maydak, "all fresh" (`vecna-facts.md:231`). Eight ball guests are proposed beside them. Status values: **roster** (the four), **entry (proposed)** (a profile and an entry I suggest), **chapter text** and **candidate** (written inside the chapter text, no entry), **non-speaking**, **existing entry** (already written). Origin values: user ruling, file, invented. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields, "ask" otherwise.
+Fifteen people get an entry (user ruling, session 9): the Curator of Whispers, J'mon Sa Ord, Ayira Maydak, Jamil A'alithiya, the Matriarch, the seven innocent suspects, Orsh, Sorun and Tamir. Status values: **entry** (`campaign/setting/npcs/`, with its number), **chapter text** and **candidate** (written inside the chapter text, no entry), **non-speaking**, **existing entry** (already written). Origin values: user ruling, file, invented. Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields, "ask" otherwise.
 
-Party members (Anya, Daelilah, Rudolph, Morana) are player characters, not NPCs, and are not listed. **Voices are never improvised.** This document writes no speech. The personalities in 6d are the starting point for the ball's profiles. Every NPC voice comes from `character-voices` after you approve it. No Chapter 4 profile or voice exists (the profiles file's Chapter 4 section is stale, `session 5 handoff.md:105`), so the four roster NPCs and the eight ball guests need fresh profiles and voices.
+Party members (Anya, Daelilah, Rudolph, Morana) are player characters, not NPCs, and are not listed. **Voices are never improvised.** This document writes no speech. The personalities in 6d are the starting point for the ball's profiles. Every NPC voice comes from `character-voices` after you approve it. The entries and the NPC profiles file carry the personalities from here on.
 
 ### 7a. Sigil
 
@@ -861,31 +861,31 @@ Party members (Anya, Daelilah, Rudolph, Morana) are player characters, not NPCs,
 | 2 | Tasha | 1 | Dry remark on guests and hosts | file | Tasha (Chaotic neutral, ask, she/her) | existing entry (12) |
 | 3 | "Mordenkainen" (Kas) | 1 | Pushes for speed; the "Good" tell | file | Kas (Neutral evil, Human, he/him) | existing entry (13) |
 
-### 7b. The roster (all fresh)
+### 7b. The core four
 
 | # | Character | Event: scene | Says or does | Origin | Header | Status |
 |---|---|---|---|---|---|---|
-| 4 | J'mon Sa Ord | 3: audience; 6: blessing; 10: word | Names the problem; grants the writ; one beat at the ball; thanks | user ruling, file | J'mon Sa Ord (Lawful neutral, ask, they/them) | roster; no profile, no voice |
-| 5 | Ayira Maydak | 2, 3, 4, 5, 6, 7, 8, 10 | The Hands' liaison; the dossier; S1 | user ruling | Ayira Maydak (ask, ask, ask) | roster; no profile, no voice |
-| 6 | Jamil A'alithiya | 4, 6, 7, 8, 10 | High Curator; key-bearer; S4 | file | Jamil A'alithiya (Chaotic good, Human, he/him) | roster; no profile, no voice |
-| 7 | The Curator of Whispers | 6, 9 | In cover as Sahir Dovan, courteous; true form in the demiplane; last words | file | The Curator of Whispers (Lawful evil, Rakshasa, it/its) | roster; no profile, no voice |
+| 4 | J'mon Sa Ord | 3: audience; 6: blessing; 10: word | Names the problem; grants the writ; one beat at the ball; thanks | user ruling, file | J'mon Sa Ord (Lawful neutral, Brass dragon in secret, they/them) | entry (35) |
+| 5 | Ayira Maydak | 2, 3, 4, 5, 6, 7, 8, 10 | The Hands' liaison; the dossier; S1 | user ruling | Ayira Maydak (Lawful neutral, Human, she/her) | entry (36) |
+| 6 | Jamil A'alithiya | 4, 6, 7, 8, 10 | High Curator; key-bearer; S4 | file | Jamil A'alithiya (Chaotic good, Human, he/him) | entry (37) |
+| 7 | The Curator of Whispers | 6, 9 | In cover as Sahir Dovan, courteous; true form in the demiplane; last words | file | The Curator of Whispers (Lawful evil, Rakshasa, it/its) | entry (34) |
 
 ### 7c. The ball
 
 | # | Character | Event: scene | Says or does | Origin | Header | Status |
 |---|---|---|---|---|---|---|
-| 8 | Matriarch Zuleika Dalmeer | 5, 6, 10 | The host; S2; an agenda at the ball (6d) | invented | ask | entry (proposed; holds a secret, three events) |
-| 9 | Lord Idris Maran | 6, 10 | Gambler; the duped bidder; S3; an agenda at the ball (6d) | invented | ask | entry (proposed; holds a secret) |
-| 10 | Merchant-Prince Kasim Orfel | 6 | Spice trader; wants his charter back and Maran ruined | invented | ask | entry (proposed) |
-| 11 | Professor Neriah Quill-Ashan | 4, 6 | Scholar; vouches for Danesh; wants to prove Lot 3 a fake | invented | ask | entry (proposed) |
-| 12 | Magistrate Lorqa Danesh | 6 | Court magistrate; the Accusation; wants one evening without a petition | invented | ask | entry (proposed) |
-| 13 | Dame Revka Sul | 6 | Retired Hand; wants to know what is wrong with the door guard | invented | ask | entry (proposed) |
-| 14 | Heir Dalen Mereth | 6 | The host's cousin and paddle; wants out | invented | ask | entry (proposed) |
-| 15 | Lady Anshara Teveq | 6 | Widow; wants the Weeping Ledger's papers back | invented | ask | entry (proposed) |
-| 16 | Sahir Dovan | 6, 9 | The Curator's cover | invented | form of row 7 | not a separate NPC (open item 1) |
-| 17 | Master Pell Sorun | 6 | The auctioneer; wants a flawless night; has noticed Paddle 14 | invented | ask | chapter text (personality in 6d) |
-| 18 | Archivist Lenna Orsh | 6 | Keeps the order's table; has found the gap on the shelf | invented | ask | chapter text (personality in 6d) |
-| 19 | Tamir Maydak | 6, 7, 10 | A charmed Hand, Ayira's brother; a few lines | invented | ask | chapter text (personality in 6d) |
+| 8 | Matriarch Zuleika Dalmeer | 5, 6, 10 | The host; S2; an agenda at the ball (6d) | invented | Matriarch Zuleika Dalmeer (Neutral, Human, she/her) | entry (38) |
+| 9 | Lord Idris Maran | 6, 10 | Gambler; the duped bidder; S3; an agenda at the ball (6d) | invented | Lord Idris Maran (Neutral, Human, he/him) | entry (39) |
+| 10 | Merchant-Prince Kasim Orfel | 6 | Spice trader; wants his charter back and Maran ruined | invented | Merchant-Prince Kasim Orfel (Neutral, Human, he/him) | entry (40) |
+| 11 | Professor Neriah Quill-Ashan | 4, 6 | Scholar; vouches for Danesh; wants to prove Lot 3 a fake | invented | Professor Neriah Quill-Ashan (Neutral, Gnome, she/her) | entry (41) |
+| 12 | Magistrate Lorqa Danesh | 6 | Court magistrate; the Accusation; wants one evening without a petition | invented | Magistrate Lorqa Danesh (Neutral, Half-elf, he/him) | entry (42) |
+| 13 | Dame Revka Sul | 6 | Retired Hand; wants to know what is wrong with the door guard | invented | Dame Revka Sul (Neutral, Orc, she/her) | entry (43) |
+| 14 | Heir Dalen Mereth | 6 | The host's cousin and paddle; wants out | invented | Heir Dalen Mereth (Neutral, Human, they/them) | entry (44) |
+| 15 | Lady Anshara Teveq | 6 | Widow; wants the Weeping Ledger's papers back | invented | Lady Anshara Teveq (Neutral, Elf, she/her) | entry (45) |
+| 16 | Sahir Dovan | 6, 9 | The Curator's cover | invented | form of row 7 | not a separate NPC |
+| 17 | Master Pell Sorun | 6 | The auctioneer; wants a flawless night; has noticed Paddle 14 | invented | Master Pell Sorun (Neutral, Halfling, he/him) | entry (47) |
+| 18 | Archivist Lenna Orsh | 6 | Keeps the order's table; has found the gap on the shelf | invented | Archivist Lenna Orsh (Neutral, Human, she/her) | entry (46) |
+| 19 | Tamir Maydak | 6, 7, 10 | A charmed Hand, Ayira's brother; a few lines | invented | Tamir Maydak (Neutral, Human, he/him) | entry (48) |
 
 ### 7d. The investigation and the Temple
 
@@ -893,7 +893,7 @@ Party members (Anya, Daelilah, Rudolph, Morana) are player characters, not NPCs,
 |---|---|---|---|---|---|---|
 | 20 | Taji Rasaan | 4: Antiquities Row | Dealer; confesses; swaps the casket | invented | ask | candidate |
 | 21 | Nashira Dov | 4: Bone Garden | Stone trader; the receipt book | invented | ask | candidate |
-| 22 | Pel Tassun | 4: the jail | Courier; the signs | invented | ask | candidate |
+| 22 | Yarim Tassun | 4: the jail | Courier; the signs | invented | ask | candidate |
 | 23 | Ilyas Quarn | 4: the spring | Spring-warden; the barges | invented | ask | candidate |
 | 24 | Hasna Veyl | 4: the roof | Mask-maker; the rooftop road | invented | ask | candidate |
 | 25 | Ouri Kess | 4: the tavern | Steward of House Dalmeer | invented | ask | candidate |
@@ -914,7 +914,7 @@ Party members (Anya, Daelilah, Rudolph, Morana) are player characters, not NPCs,
 | 32 | Vecna | none | Texts only (section 10) | file | none | non-speaking |
 | 33 | Tivvum | none | Referenced in Event 4 | file | existing entry (20) | no new entry |
 
-**Roster check.** The four facts-sheet names appear in rows 4 to 7. Eight more are proposed (rows 8 to 15): the Matriarch, Maran and the six other suspects, because the ball is open roleplay and the party can talk to each of them at length. That is twelve entries for the chapter. Row count: 36.
+**Roster check.** Fifteen entries: rows 4 to 15 and 17 to 19 (user ruling, session 9). Row count: 36.
 
 ---
 
@@ -924,7 +924,7 @@ Numbers deferred. Route: **boss-design** for the Curator, **cr2-encounter-builde
 
 | Event | Area | Creatures | Role | Route |
 |---|---|---|---|---|
-| 4 | Hands' jail | **E1 The Silencing.** Charmed assassins (an assassin or spy block, reduced) | Protect Pel; subdued, never killed | standard |
+| 4 | Hands' jail | **E1 The Silencing.** Charmed assassins (an assassin or spy block, reduced) | Protect Yarim; subdued, never killed | standard |
 | 4 | The Bone Garden | **E2 The Burning Ledger.** Charmed laborers (a guard or commoner block) | Save the receipts | standard |
 | 6 | GP01, GP02 | No encounter by default. If steel is drawn the Hands (a guard or veteran block) end it | Fixed: the party loses a beat | none |
 | 7 | GP07, GP08 or GP09 | **E3 The Rear-Guard.** One group of charmed agents (two if Doors Held is not marked, with Tamir as a Hand block) | Pursuit | standard |
@@ -971,7 +971,7 @@ Every place a DM would otherwise decide, with the fixed result. All fixes are (p
 | Who can pass the Door in the Archive | Characters who hold the Link only. Nobody else sees it |
 | The Curator's Preparations | Head Start (the count of four outcomes, capped at three, minus lost beats) undoes them in a fixed order |
 | The Curator's welcome | Courteous in cover if Unexposed, true form and no parley if Exposed |
-| The Curator's death | It is killed in the demiplane, the Binding breaks and the demiplane collapses. No return to the Hells (open item 6) |
+| The Curator's death | It is killed in the demiplane, the Binding breaks and the demiplane collapses. No return to the Hells (decided item 15) |
 | The copyists | Copyists Freed if the party is kind to them before Phase One. Otherwise they fight as charmed attackers |
 | The First Dichotomy | Returned to the vault. The party keeps nothing of it |
 | Kas's tell | One, in Event 1. It has no outcome (user ruling) |
@@ -1073,24 +1073,24 @@ User rulings are applied and recorded first.
 | 7 | Kas: one tell in the Event 1 briefing; he pushes for speed and force and Alustriel and Tasha counsel respect. No outcome is read by Chapter 9. The party is assumed to rest in the sanctum after Chapter 3 (user ruling, assumed) |
 | 8 | Kept facts: the Curator is a rakshasa (lawful evil), an expelled member of the Cobalt Soul who passes as a collector or scholar; it wants The First Dichotomy in the vault below the archive; Jamil is chaotic good, human, he/him; the Curator's agent arranged the Chapter 3 forgery that ruined Tivvum; the Echo's lines hold (`109-echo-of-the-curator.md:65`, `:67`, `:68`) |
 | 9 | Chapter 5 follows: Event 10 ends with the Link pointing at Mordent and the party returning to the sanctum (user ruling) |
-| 10 | The roster starts from the facts sheet's four, "all fresh" (`vecna-facts.md:231`). Open item 5 lists the additions |
+| 10 | Fifteen NPC entries: the four, the Matriarch, the seven innocent suspects, Orsh, Sorun and Tamir (user ruling, session 9) |
 | 11 | No roles are assigned. The players figure out their own plan, and the story allows any plan (user ruling, session 7). The ball runs on the Curator's six-beat operation, a Resolver and Plan B |
 | 12 | J'mon gives the party an item that uses the rules for the Vestiges of Divergence but is not a Vestige. It is designed when the final chapter is written (user ruling, session 7) |
 | 13 | The ball is open roleplay for the players. Everybody at the ball has a personality and an agenda (user ruling). The cast in 6d is written on that ruling, and its details are (invented) |
+| 14 | The Curator's cover is Sahir Dovan, and the Curator itself has no other name in the text. The host is House Dalmeer under Matriarch Zuleika Dalmeer, a dupe who has never met her benefactor (user ruling, session 9; old open items 1 and 2) |
+| 15 | The Curator's death is final. Its contract with Vecna signed over its essence, so it does not revive in the Nine Hells. The essence is spent in the ritual and Vecna never reads it (user ruling, session 9; old open item 6) |
+| 16 | The charm is the Whisper, a power of the Curator's own given by Vecna, and it ends at the Curator's death (user ruling, session 9; old open item 9). Its rules are written with the chapter |
+| 17 | The Curator secretly means to read The First Dichotomy first and keep one line from Vecna (user ruling, session 9) |
+| 18 | Ayira is lawful neutral, human, she/her, with no rank. Dalen is they/them. The courier is Yarim Tassun (user ruling, session 9) |
 
 ### Open
 
 | # | Item | What the files say | Recommendation |
 |---|---|---|---|
-| 1 | The Curator's name and the cover persona it wears | No file names the Curator (`vecna-facts.md:106`) | Keep it unnamed in text. "Sahir Dovan" is a placeholder. Pick the cover persona's name, one a noble of Marquet would carry |
-| 2 | The host house, its head, and whether the host is a dupe | No file names a house | House Dalmeer and Matriarch Zuleika Dalmeer are placeholders. Recommend a dupe: ruined, proud, unaware her benefactor is the Curator |
 | 3 | What "the Seat" is and the text of the Code of Ord | Left unwritten (`vecna-facts.md:106`). The Code is only named (`04-ank-harel-and-marquet.md:55`) | Leave "the Seat" unused. Draft the Code with no provisions, and write one only if a scene needs it |
 | 4 | Does the Resolver (6e) hold at the table | The ruling: the players' plan is the plan | Test it on two or three sample plans before drafting. It says what stops each beat and what follows, and the numbers are left to drafting |
-| 5 | The NPC roster beyond the four | Facts sheet row 4 is the four | Twelve entries: the four, the Matriarch, and all seven innocent suspects (Teveq, Maran, Orfel, Quill-Ashan, Danesh, Sul, Mereth). Orsh, Sorun, Tamir and the investigation contacts stay in chapter text |
-| 6 | Does the Curator return to the Hells on death | The files say only that the Curator fell in Ank'Harel (`109-echo-of-the-curator.md:15`). The 2024 rakshasa's traits are unverified | Check `rules-lookup`. Recommend death is final in the demiplane |
 | 7 | Event 7 replaces "The Unmasking" (the unmasking is movement 4 of Event 6) | Your list had both | Accept. Event 7 is the chase |
 | 8 | Backward-facing hands as the unmasking tell | Only in the earlier write-up | Keep as a single beat at the unmasking, or cut it |
-| 9 | The charm: which spell, and how it ends | Not in any file | Confirm through `rules-lookup`. Recommend: it ends at the Curator's death |
 | 10 | The Golden Pavilion's district | The venue name is the earlier write-up's, which put it in a Sigil ward | Keep the name, place it in the Sand-Herald District near the palace |
 | 11 | Tivvum's payoff | Shemeshka's line is the only payoff (`118-shemeshka.md:47`) | One line from Taji or Ayira that Tivvum's stock will be returned, with no mechanics. Or none |
 | 12 | The vault key's name | None | "the Archive Key". Or keep it unnamed |
