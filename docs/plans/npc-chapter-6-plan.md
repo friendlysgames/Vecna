@@ -11,6 +11,7 @@ The entries draw on `drafts/chapter-6-structure.md`, your earlier write-up, the 
 | Topic | Ruling |
 |---|---|
 | Soth's constant | He admits every crime. He knows that he deserves the curse. He speaks in one-word sentences, or close to it |
+| Soth's honor | He never attacks from behind and never fights the unarmed. He tells them to arm, and captures them if they refuse (added after approval) |
 | Soth and the lie | The supposed betrayal was romantic, a lover, and nothing more (added after approval). He learned that Isolde was faithful as she died, holding up their son, and he sat down on his throne anyway |
 | Soth's travels | He never went to Barovia or left Krynn |
 | Leedara | A banshee. She still wants Soth to suffer, but not at Krynn's expense. If the party offers him mercy she is tempted, and hates herself for hoping that it fails |
