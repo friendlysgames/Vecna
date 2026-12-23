@@ -16,7 +16,7 @@ The entries draw on `drafts/chapter-6-structure.md`, your earlier write-up, the 
 | Leedara | A banshee. She still wants Soth to suffer, but not at Krynn's expense. If the party offers him mercy she is tempted, and hates herself for hoping that it fails |
 | Lorry | Funny, then frightening. She means no harm and has no idea what harm is |
 | Caradoc | Witty, and a coward underneath |
-| Time passed | The earlier Krynn game was three months ago. It is winter, 348 AC (corrected by the user after approval), the first year of the War of the Lance, so nothing from later in the war has happened |
+| Time passed | The earlier Krynn game was three months ago. It is very early winter, 348 AC (corrected by the user after approval), the first year of the War of the Lance, so nothing from later in the war has happened |
 | The Companions | They never met. On this Krynn, Tanis, Raistlin, Goldmoon and the rest are not the heroes of the war, and Eleos's party filled that place. The published course of the war doesn't apply |
 | The gods | Eleos's party brought the true gods and their healing back to Krynn. It is recent and newly known |
 
