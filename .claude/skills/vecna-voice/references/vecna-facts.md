@@ -263,6 +263,7 @@ NPC profile fields (7): Roleplaying Information (Resonance, Emotions, Motivation
   - Ayira is lawful neutral, human, she/her, with no rank ("Sentinel" is not used). Dalen Mereth is they/them. The courier is Yarim Tassun.
   - Jamil hid the loss of the folio. Orsh found the gap on her own, told only the Professor and believes he knows; he does not know that she does. The missing folio is not the Folio of Nine Hands.
   - Ayira knows Tamir carries messages and fears he was bought. She does not know he is charmed.
+  - **J'mon has fought Vecna.** When the Whispered One returned to Exandria, J'mon marched the Hands to Vasselheim and fought him as Devo'ssa. He caged them with force magic until others banished him (published Exandria lore, *Critical Role* campaign one; user ruling to include it). So Vecna knows what J'mon is. He has not told the Curator, which only suspects. J'mon does not know that Vecna sent the thief until the party says so, and never tells the party what shape they fought in.
   - The eleven invented guests are neutral (alignment follows the 2024 stat blocks). Ancestries and backgrounds are in `docs/plans/npc-chapter-4-plan.md`.
 
 ## Open gaps (do not resolve silently)

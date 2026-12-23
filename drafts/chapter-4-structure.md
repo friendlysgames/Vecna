@@ -1082,6 +1082,7 @@ User rulings are applied and recorded first.
 | 16 | The charm is the Whisper, a power of the Curator's own given by Vecna, and it ends at the Curator's death (user ruling, session 9; old open item 9). Its rules are written with the chapter |
 | 17 | The Curator secretly means to read The First Dichotomy first and keep one line from Vecna (user ruling, session 9) |
 | 18 | Ayira is lawful neutral, human, she/her, with no rank. Dalen is they/them. The courier is Yarim Tassun (user ruling, session 9) |
+| 19 | J'mon has fought Vecna before. When he returned to Exandria, J'mon fought him in dragon form and he caged them until others banished him. J'mon does not know he sent the thief until the party names him. Then the heat rises, J'mon says they stood against him once and were caged, and never says in what shape (user ruling, session 9) |
 
 ### Open
 
