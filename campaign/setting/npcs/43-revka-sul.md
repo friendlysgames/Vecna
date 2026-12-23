@@ -37,8 +37,8 @@ Magistrate **Lorqa Danesh** says she has been to four balls in her life and that
 > - **What she knows:** Tamir has changed, a man with a green bead on his cuff followed her home, and the benefactor invited her and she came to find out who that is.
 > - **What she does not know:** That Tamir is charmed, that Ayira knows he carries messages, or that Sahir Dovan, the best listener in the room, is the Curator of Whispers.
 > - **What she hides:** The bead, which she carries in a pouch. She holds none of the chapter's secrets.
-> - **Her favor:** She plants herself on the Gallery Stair and takes hold of the lifter bare-handed when the key goes. She asks for no steel and draws none, so the Hands do not step in.
-> - **If left alone:** She buys the Weeping Ledger to see who minds losing it. At the Interlude she follows Paddle 14 and loses him in the crowd. Once she has seen who minds, she will give the Ledger to whoever the party names.
+> - **Her favor:** She plants herself on the Gallery Stair and takes hold of the lifter bare-handed when the key goes. She asks for no steel and draws none, so the Hands do not step in. If she has bought the Weeping Ledger by then, she has no use for it once she has seen who minds, and she will give it to whoever the party names.
+> - **If left alone:** She buys the Weeping Ledger to see who minds losing it. At the Interlude she follows Paddle 14 and loses him in the crowd.
 > - **Afterward:** If Tamir comes through whole, she tells the party plainly that she owes them, and she means it. If he is bruised, she is silent for a while and then says the same thing in a lower voice. Her bead goes to the Hands.
 > - **The party:** **Daelilah** carries a sword of the sun and a soldier's bearing, and Revka warms to her within a minute. A character who quotes the Hands' own rules back to her gets a thinner smile.
 > - **The tell:** She rolls her left shoulder slowly, where the old wound is, before she decides anything. Use it once per scene.
