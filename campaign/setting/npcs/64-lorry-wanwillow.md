@@ -61,3 +61,32 @@ Eleos is her favorite person in the world, since he and his companions let her o
 - **Emotions.** Delight, restless curiosity, a lonely hunger she does not name and a puzzled hurt when anyone recoils. She has no real sense of why people are afraid.
 - **Motivations.** To have a friend who cannot leave. To get the medallion from Caradoc's treasure room without meeting the golem. To be good company, and to be forgiven her manners without having to explain them.
 - **Inspirations.** Claudia (Interview with the Vampire), a small, bright creature made into a predator, whom nobody ever taught what a life is worth. Luna Lovegood (Harry Potter), a sweet, strange girl who says unsettling things in a dreamy voice and does not know that they are unsettling.
+
+## Voice
+
+*A cheerful kender vampire who talks three subjects in one breath, answers her own questions, and says something appalling in exactly the same bright voice before going straight on.*
+
+- **Sound:** Bright, breathless, a little high, tumbling forward with no stops. She laughs where other people breathe, and the pace doesn't change for the appalling lines.
+- **Sentence shape:** Long, running on, joined by "and" and "anyway", three subjects at once, then one very short sentence. She asks a question and answers it before anyone else can. About one line in four holds something appalling.
+- **Word choice:** A magpie's delight and a thief's eye. "Oh!", "lovely", "marvelous", "anyway", "isn't it?". She gives out presents. She calls Soth "Grandpa Soth" and the party "friends" at once. Her swearing is euphemism: "oh, buttons", "oh, spoons".
+- **Swearing:** *Triggered · Euphemist · Clipped.* "Oh, buttons" for any mishap. She also cheerfully repeats a truly filthy word she heard from a dwarf, without knowing it's rude: "Shitarse!"
+- **Personality in speech:** She is delighted by nearly everything and answers a question with a story about something else. A silence she takes for shyness and tries a different story. She forgives everyone, Alstare most of all. She never has a grudge, and she never notices that she has said something dreadful.
+- **Quirks:** She pulls something out of a pocket, a button, a spoon or a stranger's ring, presses it into a hand and takes it back before it can be examined. Use it once per scene.
+- **Signature phrases:** "Oh, hullo there!" "Oh, buttons." "Anyway."
+- **Never:** She doesn't lower her voice, wink, threaten or apologize for what she is, and nothing she says is cruel on purpose.
+- **Fixed lines:** "Oh, hullo there!" (her greeting). "I don't want the medallion for my collection. I want someone in it who can't leave." (Her secret.)
+- **Sample lines:**
+  - *Greeting (fixed):* "Oh, hullo there! Have we met? You look awfully familiar, or maybe it's the light, it's so dusty down here."
+  - *Seeing Eleos:* "Eleos! You came back! I said you would, I told the lady in the third grave twice. This is Eleos, everybody, he let me out of a wall, and I only bit him the once. You're not going away again, are you?"
+  - *Her offer:* "I'm Lorry! Lorry Wanwillow! I could help you, I'm very good with doors and only a little bit dead, and if we find it, it's a present from you to me, which is so kind."
+  - *Business:* "It's for my collection, I've got lots of marvelous things, look, this is a spoon. Anyway, have you seen a black sapphire medallion? It's blacker than a blue one."
+  - *Of Alstare and the wall:* "Alstare was simply busy, and the wall was meant to be temporary, and it ran on a bit. A hundred and fifty years, I think. He was ever so good about it."
+  - *The first appalling thing:* "There was a man on the road who sang till about the second night, and then he went quiet, which was a shame. Oh, I do like your boots."
+  - *To someone who has been kind to her:* "You're so nice. You'd be lovely to keep. Is that a real buckle?"
+  - *After feeding:* "Oh, buttons, I'm so sorry about my manners. Here, have a button. It's a good one, and it's yours."
+  - *Given the medallion:* "Oh! It's even blacker than he said! Thank you, thank you, I'll keep it perfectly safe until the fight's over, you can hold it, no, I'll hold it."
+  - *Refused it:* "Oh. Well. That's a shame, I'd got my hopes up. I'm going to be a little bit cross now, and I'm sorry in advance."
+  - *Her secret (fixed):* "I don't want the medallion for my collection. I want someone in it who can't leave."
+  - *To Soth:* "Hullo, Grandpa Soth! I've heard so much about you! I'm dead too, isn't that nice? Oh, you're very tall."
+  - *Asked to let the person out:* "Of course! Why didn't you say? It's only a little catch. There. Was it a secret? Everyone looks so cross."
+  - *Filthy word, cheerfully:* "Oh, shitarse! A dwarf said that every time his cart got stuck. I think it means wheel."

@@ -58,3 +58,42 @@ Eleos is the only living person in the party whom Soth knows. They have met, and
 - **Emotions.** Grief without self-pity, a cold that is his own doing, and a patience that has lasted three centuries. Beneath them lies his flat agreement with the curse.
 - **Motivations.** To have it undone, with Isolde, their son and Korinne alive in a world that he does not expect to share. To finish the machine that might do it. To keep the song going, since he has judged that he deserves to hear it.
 - **Inspirations.** Darth Vader (Star Wars), the black-armored fallen knight whose cold is the price of what he did and who served a master in the hope of saving the woman he killed. Kurtz (Heart of Darkness), the man who looked at the whole of himself and named it in a few words.
+
+## Voice
+
+*A death knight who answers every question at once with the plainest true word, admits everything, excuses nothing and asks for nothing.*
+
+- **Sound:** Deep and level, as if it came up from the bottom of a pit, with no contempt in it and no heat. There is no pause before the answer. The voice does not rise at the end, whatever the question was.
+- **Sentence shape:** One to three words. The longest line he has is five words, and he has one. He makes no threats, taunts or pleas, and he asks no questions. The only orders he gives are "Arm" and "Take them." If a question has two parts he answers the first. To keep one word from sounding like a joke or a riddle, a DM answers at once, keeps the pitch flat, puts no weight on the word and does not smile. If the table laughs, wait it out and say nothing more. He never adds the second line that would make it clever.
+- **Word choice:** The plainest true word: a yes, a no, a name, "I", "Always", "Pride". Nothing figurative, nothing about fate or the dark, and no "was" or "would have" that softens a fact. He uses a person's name when he has it.
+- **Swearing:** *Never · n/a · n/a.*
+- **Personality in speech:** He is open from the first word, so nothing opens him. He agrees with every charge, including the ones nobody has made. He hears Isolde's name and stops, and what he says then, if anything, is smaller still. He does not thank, boast or explain.
+- **Quirks:** He turns the whole of himself to face whoever has spoken to him, slowly, plate and all, as a knight was once taught to do, and he goes on facing them after he has answered. Use it once per scene.
+- **Signature phrases:** "I." "No." "Always."
+- **Never:** He never jokes or excuses himself. He never strikes anyone from behind or fights anyone who can't fight back, and when he refuses he says so in the same one word. He doesn't say why unless asked, and then he says it in one word.
+- **Fixed lines:** "I." (who killed Korinne). "Caradoc." (who held the knife). "No." (to forgiveness). "Eleos." (his first word to Eleos). "Arm." (to anyone who is unarmed).
+- **Sample lines** (exchanges, since one word needs a question):
+  - *Seeing Eleos:* "Eleos."
+  - *Seeing the other four:* He looks at them and says nothing. If one speaks first, he turns to face that one and waits.
+  - *Asked who he is:* "Soth."
+  - *Asked who killed Korinne (fixed):* "I."
+  - *Asked who held the knife (fixed):* "Caradoc."
+  - *Asked if it was his order (the one five-word line):* "I said it. I left."
+  - *Asked whether he is sorry:* "Always."
+  - *Asked why he turned back:* "Pride."
+  - *Asked whether Isolde was faithful:* "Yes."
+  - *Asked what he did when he saw it:* "Sat."
+  - *Asked why he serves Vecna:* "Undo it."
+  - *Asked whom he would bring back:* "Isolde. The boy. Korinne."
+  - *Asked where he would be in that world:* "Gone."
+  - *Asked whether Vecna promised it:* "No."
+  - *Asked whether he served the Dragon Queen:* "Yes."
+  - *Asked whether she knows about Vecna:* "No."
+  - *To someone who is unarmed or won't fight (fixed):* "Arm."
+  - *To his knights, if they still refuse:* "Take them."
+  - *Asked why he doesn't just strike:* "Honor."
+  - *Asked if he has ever broken it:* "Once."
+  - *Offered forgiveness (fixed):* "No."
+  - *Asked if he knew about Caradoc's stealing:* "Every coin."
+  - *Isolde's name said to him:* He stops where he stands. If he is asked a second time, "Isolde."
+  - *Beaten:* "Fair."

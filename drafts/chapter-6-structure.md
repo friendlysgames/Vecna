@@ -652,7 +652,7 @@ Notes: "I" and "I2" are the Apex's file codes (proposed), because the module giv
 
 ## 7. Speaking-roles ledger
 
-The cast is whoever actually speaks in the chapter as structured (your ruling, decided by the drafter). **Entry** means an NPC entry in `campaign/setting/npcs/` and a profile. The four secret holders and Soth have entries. The rest are written inside the chapter text. Eleos is a player character and has no NPC lines and no entry. There are no approved voices for any of them yet, and none is improvised here.
+The cast is whoever actually speaks in the chapter as structured (your ruling, decided by the drafter). **Entry** means an NPC entry in `campaign/setting/npcs/` and a profile. The four secret holders and Soth have entries. The rest are written inside the chapter text. Eleos is a player character and has no NPC lines and no entry. Their approved voices are in `.claude/skills/character-voices/voices/ch06-the-sorrow-of-dargaard-keep.md`.
 
 Header = `Name (Alignment, Ancestry, pronouns)` only where a file writes the fields, "ask" otherwise.
 
