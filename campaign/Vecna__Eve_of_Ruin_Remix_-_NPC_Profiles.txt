@@ -506,12 +506,12 @@ Lady Virginia Weathermay (Ally)
 Vasili von Holtz (The Alchemist Strahd, Ally)
 * Roleplaying Information
    * Resonance. The kind, frightened half of a monster. The players should feel pity and unease together, as they sit across a table from a man who wears the face of the villain the Wild Cards fought and is trying to be someone else. His help is real, and so is the fact that he cannot be saved.
-   * Emotions. Fear of himself, a careful tenderness toward Virginia, a numbness he hates and a guilt that has no clear object. Under them is the steadiness of a man who has decided how he will end.
+   * Emotions. All of it is held behind a perfect calm. Fear of himself, a careful tenderness toward Virginia, a numbness he hates and a guilt that has no clear object. Under them is the steadiness of a man who has decided how he will end.
    * Motivations. To end the Creature. To deserve Virginia. To make a few memories that belong only to him. To say what Strahd did, plainly, to the people he did it to.
    * Inspirations. Angel (Buffy the Vampire Slayer), a monster with a conscience who knows the debt cannot be paid and tries to pay it anyway. Dr. Jekyll (Strange Case of Dr Jekyll and Mr Hyde), the decent half who understands that the other half will win unless he ends it.
 * Character Information
    * Persona. To the world, Vasili is a quiet, well-mannered scholar who lodges at Heather House and is engaged to Virginia Weathermay. To those he trusts, he is a careful, gentle man who thanks everyone too thoroughly and writes down one ordinary thing every day. Deep down, he is the good half of Strahd von Zarovich, who remembers the deeds as if through glass and is horrified by how little he feels.
-   * Morale. Vasili never fights for himself and never runs from what he has to do. Fear shows as stammered excuses and a hand over his daybook, and kindness makes him lean on the party. He always goes into the machine, and compassion or hostility changes only his tone.
+   * Morale. Vasili never fights for himself and never runs from what he has to do. He never lies and never loses his composure, so that fear shows only as stillness and a hand laid flat over his daybook, and kindness makes him lean on the party. He always goes into the machine, and compassion or hostility changes only his tone.
    * Relationships. Virginia is the reason he stays, and he has let her not ask what he is. Byron likes him and does not trust him, and Vasili thinks Byron right. Docteur d'Honaire kept him through his first quiet days. The Creature is his mirror and his enemy, and he owes Escher Belasco, through Morana, a plain account of what the man he was did.
 Docteur Germain d'Honaire (Ally)
 * Roleplaying Information
@@ -537,11 +537,11 @@ The Creature Strahd (General, including the Soul-Echo)
 * Roleplaying Information
    * Resonance. The courteous predator who has made a stage of a family tomb. The players should feel that they are being received and not attacked, and that the host's good manners are the threat. He is the same face as the man they trusted, with the care taken out.
    * Emotions. Pride, appetite and a collector's covetousness. Boredom when no one is watching, and delight when someone is. Scorn for what he calls the leftover, and a resentment of the Wild Cards that surfaces as a raised eyebrow.
-   * Motivations. To erase Vasili and live his life with Virginia. To keep the harvest running for Vecna as long as it is convenient. To keep his plan from the Archlich. To have an audience for all of it.
+   * Motivations. To erase Vasili and live his life with Virginia. To keep the harvest running for Vecna as long as it is convenient. To go on not mentioning his plan to the Archlich. To have an audience for all of it.
    * Inspirations. Hannibal Lecter (The Silence of the Lambs), a courteous host who treats every conversation as a performance and every guest as a course. Mr. Hyde (Strange Case of Dr Jekyll and Mr Hyde), the half that gets out and wants the other's life without its conscience.
 * Character Information
    * Persona. To the world, the Creature is the Soul Harvester, Vecna's general in Mordent, who swaps villagers' souls with monsters' and feeds the agony to the Ritual. To those he receives, he is a gracious, theatrical host who corrects anyone who calls him half a man. Deep down, he is the will and appetite of Strahd von Zarovich, who wants to erase Vasili and wear his life, and who hides that plan even from Vecna.
-   * Morale. He never fights before his audience has arrived, and he never loses his manners until the body breaks. As the Soul-Echo he keeps his voice and loses his sentences. Contempt shows as a slowly squared cuff, and he answers a strike with one remark and no more.
+   * Morale. He never fights before his audience has arrived, and he never lies and never loses his composure, even when his body breaks and he speaks as the Soul-Echo. He leaves things out and does not mention it. Contempt shows as a slowly squared cuff, and he answers a strike with one remark and no more.
    * Relationships. Vasili is his mirror and the part he means to erase, and Virginia is the prize. Vecna values him for his cruelty and for the harvest, and the Creature serves him as a convenience. Godefroy obeys him because he holds Godefroy's wife and daughter. He resents the Wild Cards and remembers Escher Belasco as a consort who loved him.
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
 Lord Soth (General)
