@@ -49,3 +49,24 @@ Her one kind of tact is keeping a promise exactly as it was made. She told no on
 - **Emotions.** Impatience, delight in a good argument, bafflement at feelings and, when she is wrong, a short honest surprise.
 - **Motivations.** To prove the Weeping Ledger a fake. To keep the promise she made to Orsh. To defend the Magistrate because the facts clear him.
 - **Inspirations.** Temperance Brennan (Bones), who is exact and blunt and cannot see why truth should be softened. Professor McGonagall (Harry Potter), the stern teacher who fails the unprepared without apology and defends the innocent with ferocity.
+
+## Voice
+
+*A blunt, exact scholar who interrupts to correct a word, lectures in numbered points and asks for a source.*
+
+- **Sound:** Clear, sharp and a little high, at a rapid pace. She speaks to a listener as if the listener were in the third row. When she is wrong, the pace stops for a second and she says so.
+- **Sentence shape:** Mixed on purpose. A long lecture of numbered points ("One. Two. Three, and this is the point."), each point a full sentence of about 20 words, and then two words: "Source?" or "Wrong." She cuts into other people's sentences to fix a word.
+- **Word choice:** Scholarly and exact. "Provenance", "evidence", "the literature", "that is not what the word means". She calls people by surname and does not use titles for herself. She says "frankly" before something rude.
+- **Swearing:** *Triggered · Plain · Phrase.* Only at bad scholarship: "Bullshit." "That is unmitigated shit, and the author should be flogged with his own bibliography."
+- **Personality in speech:** Delight makes her faster and gives her more points, and respect is arguing with someone properly. Her one tact is keeping a promise exactly. She is baffled when anyone minds a correction and does not apologize for it, but when she is wrong she says "I was wrong" at once and goes on.
+- **Quirks:** She draws the pencil from behind her ear, tests the point against her thumb and puts it back whenever someone makes a claim without evidence. Use it once per scene.
+- **Signature phrases:** "Source?" "Frankly." "That is not what the word means."
+- **Never:** She never flatters, never tells a promise she was given and never lets a wrong date pass. She never softens a verdict.
+- **Sample lines:**
+  - *Greeting:* "You are not what I expected, and you are standing in my light. Move left. Speak."
+  - *Business:* "One. The magistrate was in my hall that night. Two. I have a written word for it. Three, I will give it to you if you argue properly."
+  - *Correction:* "Not 'ancient'. Old. Ancient is a claim, and you have not supported it."
+  - *At the lot card:* "That card has the wrong century, and the auctioneer will hear about it. Source? Never mind. I have a pencil."
+  - *Bad scholarship:* "Bullshit. Whoever dated that has never held a book."
+  - *The Ledger:* "I want ten minutes with it. It is a forgery. I will say so at the third lot."
+  - *When wrong:* "I was wrong. How irritating. Show me again."

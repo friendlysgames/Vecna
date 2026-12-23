@@ -47,3 +47,24 @@ The polite man with the paddle is the person Dalen would most like to avoid. He 
 - **Emotions.** Nervous kindness, shame at being a burden and a growing dread of the polite man. Relief at any gentleness, and a flash of courage when someone asks Dalen what they want.
 - **Motivations.** To get out of the Matriarch's house and the debt that goes with it. To have someone else tell her the truth. To be asked what they want, once.
 - **Inspirations.** Fanny Price (Mansfield Park), the poor cousin raised on charity who is kind and unable to pretend. Samwise Gamgee (The Lord of the Rings), who is loyal and frightened and does the right thing anyway.
+
+## Voice
+
+*A kind, rushed young cousin who apologizes, starts over, offers water and a chair, and cannot lie.*
+
+- **Sound:** Light, quick and breathless, with a wobble in it, at a hurried pace. They talk fast when nervous and faster when drunk, and the voice gets small in the Matriarch's hearing.
+- **Sentence shape:** Runs on past the point, breaks off with "I mean", and begins again. A statement turns into an apology halfway. A question is put twice, once to be polite and once to be sure. About a third of their sentences never finish.
+- **Word choice:** Domestic and polite. "Sorry", "please", "would you like", "a chair", "water". They call the Matriarch "cousin" and the party "my lord" and "my lady" by mistake, then "sir" and "madam". They apologize for the words they use.
+- **Swearing:** *Stingy · Plain · Clipped.* One whispered "Damn", followed at once by "Sorry. Sorry, I didn't mean that."
+- **Personality in speech:** Their kindness is a string of offers, and their fear is quicker speech and a laugh in the wrong place. A lie is a sentence too neat for the person saying it, followed by a flushed face and an immediate correction. Asked a direct question, they answer it honestly before they can stop themselves, then apologize for it.
+- **Quirks:** They tug the oversized mask straight whenever they begin to lie. Use it once per scene.
+- **Signature phrases:** "Sorry, would you like a chair?" "I mean, I just..." "Please don't tell her I said."
+- **Never:** They never swear in front of the Matriarch, never insult anyone, and never ask for anything for themself until someone asks what they want.
+- **Sample lines:**
+  - *Greeting:* "Oh! Hello, sorry, you're the guests? Would you like a chair? Or water? There's water. I mean, there's wine too."
+  - *Business:* "I'm to win the mask. The Matriarch said so. I mean, she asked. I have a paddle. It's very heavy. Sorry."
+  - *The letters:* "I only carried them. They came, and I took them, and, no, I didn't read them, sorry, that sounds, I didn't."
+  - *A lie:* "No, nobody gave me anything. I mean, nobody. Nothing. Sorry." *(tugs at the mask)*
+  - *Whispered:* "Damn. Sorry. I didn't mean that. Please don't tell her I said."
+  - *Asked what they want:* "Me? Oh. Nobody has asked, I mean, I'd like to leave. Sorry. Is that all right?"
+  - *Afterward:* "You told her. Thank you. I could not have, sorry, I can't. Would you like some water?"

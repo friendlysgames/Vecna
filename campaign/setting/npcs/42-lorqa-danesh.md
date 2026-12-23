@@ -50,3 +50,24 @@ Orfel sent him three baskets of saffron, and Danesh sent back all three. He did 
 - **Emotions.** Weariness, a careful decency, private grief for his wife and embarrassment over the permit.
 - **Motivations.** To have one evening without a petition. To find out who is paying his clerk. To keep his court honest and his feet out of public view.
 - **Inspirations.** Atticus Finch (To Kill a Mockingbird) for the fair, tired man whose decency is plain to everyone. Captain von Trapp (The Sound of Music) for the stern man who is found out by music.
+
+## Voice
+
+*A stiff, fair magistrate who speaks in careful whole sentences, never says anything twice, and loosens into shy plain talk when anyone mentions dancing.*
+
+- **Sound:** Level, slow and a little formal, pitched for a courtroom and not for a ballroom. Left alone with someone who asks nothing, he slows further, the voice softens, and the sentences get plainer.
+- **Sentence shape:** About 17 words, whole and ordered, in the shape of a finding: the fact, the reason, the consequence. He does not repeat himself, so a rare joke arrives once and is gone. Thawed, his sentences get shorter and he stops halfway.
+- **Word choice:** Legal and plain. "The court", "I will hear it in the morning", "in so far as", "for the record". Thawed, he says "I'm told" and "rather" and names steps ("a turn, then the step"). He calls the party "madam" and "sir" and no one by a first name.
+- **Swearing:** *Never · n/a · n/a.* Never in public. One soft "Damn" in private, when he thinks of the permit, and he looks at the floor after it.
+- **Personality in speech:** His first answer to any request is a weary refusal, and decency follows as a note afterward about the appeal. Embarrassment makes his account very exact, and pleasure makes him pause before he answers. A person who asks nothing finds him lingering at the edge of the floor.
+- **Quirks:** His right heel lifts and taps the floor in time with the music, and he stops it when he notices he is watched. Use it once per scene.
+- **Signature phrases:** "The court sits in the morning." "I will say it once." "For the record."
+- **Never:** He never takes a gift, never repeats himself, never says he loves to dance and never asks anyone for anything.
+- **Sample lines:**
+  - *Greeting:* "Good evening. I came to this ball for the music, and I would be grateful if nobody petitioned me tonight."
+  - *Refusal:* "The court sits in the morning, madam. I will hear it then. I will not say it twice."
+  - *Business:* "The suit between Lord Maran and Merchant-Prince Orfel is before me. I cannot discuss it, and I would not, in any case."
+  - *Thawed:* "I'm told I lead too hard. It is the turn that gives me trouble. After that the step is easy."
+  - *Asked to dance:* "I have not, in some time. I am sorry. I mean, yes, rather. Thank you."
+  - *The permit:* "I signed it with the afternoon's papers, without going to see the wall. Damn. I would like to say that I read it."
+  - *Afterward:* "You asked for nothing the whole evening. I shall remember it, and I will say so, in public."

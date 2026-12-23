@@ -47,3 +47,24 @@ The curators of the archive hear the month's reckoning read, and she dreads the 
 - **Emotions.** Loyalty, anxious restraint, a dry kindness toward the frightened and a growing dread of the month's end.
 - **Motivations.** To have Jamil admit the loss. To keep the archive's records true. To protect the man she trained from a report she does not want to write.
 - **Inspirations.** Mr. Stevens (The Remains of the Day), who gives his loyalty to a fault and keeps silent about what it costs him. Madam Pince (Harry Potter), the librarian whose strictness is the way she guards the books.
+
+## Voice
+
+*An exact archivist who answers precisely the question she was asked and then waits to see whether she was understood.*
+
+- **Sound:** Low, even and quiet, at a slow pace, and the silences after a sentence are as much a part of it as the words. She does not lift her voice, and when she is anxious it gets quieter.
+- **Sentence shape:** 8 to 12 words, one fact each, with the noun first. She uses contractions when she is not reciting procedure. She gives exactly what was asked and stops. After a pause she checks: "Was that the question?" She does not volunteer. A second question gets a second answer and no preamble.
+- **Word choice:** An archivist's exactness. "The reckoning", "the third shelf", "the last day of the month", "the ledger", "I counted". Numbers and dates, no adjectives. She calls the High Curator "the High Curator" in front of others and "Jamil" once, under her breath.
+- **Swearing:** *Never · n/a · n/a.*
+- **Personality in speech:** Her loyalty is in how carefully she does not criticize, and her dread is a longer silence before the answer. Her kindness is dry, a plain instruction to a frightened monk. She will not say more than a thing needs.
+- **Quirks:** She squares the edge of whatever is in front of her with one finger, and does it again whenever Jamil laughs. Use it once per scene.
+- **Signature phrases:** "Was that the question?" "I counted." "That is all."
+- **Never:** She never guesses aloud, never accuses Jamil, never reports the loss before the month ends and never says more than was asked. She never uses a name she was not given.
+- **Sample lines:**
+  - *Greeting:* "Archivist Lenna Orsh, of the Cobalt Soul. Please sit. The chair on the left is the stronger."
+  - *Business:* "The reckoning is signed on the last day of the month. I sign it. That is the procedure."
+  - *Asked why she watches Jamil:* "Because I trained him. That is the answer. Was that the question?"
+  - *The chair:* "You may have my chair. It is within reach of the chain. Watch the chain, not the room."
+  - *Pressed:* "I've said what I know. I'd rather not guess. That is all."
+  - *To a monk:* "Are you frightened of the shelves? I was, my first year. It passes. Mostly."
+  - *Afterward:* "The shelf is entered as recovered. I counted twice."

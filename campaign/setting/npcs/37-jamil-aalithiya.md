@@ -53,3 +53,24 @@ J'mon Sa Ord is the ally he trusts most, and **Ayira Maydak** is the Hand who de
 - **Emotions.** Warmth, quick enthusiasm and a careful watchfulness. Under them sits a private dread of being shown to have failed, and a loneliness he has not named, since he suspects everyone close to him.
 - **Motivations.** To keep *The First Dichotomy* safe. To find the lost folio without a public scandal. To deserve the office he holds and to prove that his youth was never the reason he got it.
 - **Inspirations.** Spencer Reid (Criminal Minds), the youngest and brightest in the room, warm to everyone and afraid of being wrong. Hermione Granger (Harry Potter), who treats every mistake as proof that people were right to doubt her.
+
+## Voice
+
+*A warm, quick young High Curator who starts a thought, corrects himself, turns the conversation to you, and changes the subject badly the moment the folio comes up.*
+
+- **Sound:** Quick, bright and a little hoarse from talking, at a fast pace. He speeds up when he is pleased and speeds up more when he is nervous. When he is moved he stops completely for a breath and starts again lower.
+- **Sentence shape:** 15 to 18 words, with restarts: "I mean," "or rather," "no, wait." He answers before a question ends, gives credit away in the middle of the answer and finishes by asking the other person something. A bad subject gets a sentence that starts well and goes somewhere else.
+- **Word choice:** A scholar's, with a monk's discipline underneath. "Colleague", "wonderful", "to be fair", "the stacks", "the order". He gives titles generously and takes none. He calls the party "friends", Anya "colleague", and Orsh "Archivist" with fondness.
+- **Swearing:** *Casual · Plain · Clipped.* Mild, and he is embarrassed by it each time: "Damn. Sorry. That's not how a High Curator talks."
+- **Personality in speech:** He is warm by asking about the listener, and he guesses the end of other people's sentences correctly more often than not. When the missing folio comes up he answers a different question, quickly and with real enthusiasm, and returns to the subject of the Folio of Nine Hands, which he does like to talk about. He apologizes before he refuses.
+- **Quirks:** He closes his hand over the key's chain at his throat whenever the missing folio comes up. Use it once per scene.
+- **Signature phrases:** "Oh, that's wonderful." "To be fair." "No, wait."
+- **Never:** He never accuses a curator by name, never lies outright, and never says he is afraid. He never takes the key off his neck or says the folio is gone.
+- **Sample lines:**
+  - *Greeting:* "Oh, you're the ones J'mon sent! Come in, come in, I mean, please, sit, and tell me what you've seen of the city so far."
+  - *Business:* "The vault holds one tome, and the key is on me, or rather on this chain. I wouldn't trust it to anyone else."
+  - *To a scholar:* "That's a wonderful question, and, no, wait, it's a better question than my teachers asked me. I'd have to check."
+  - *The Folio of Nine Hands:* "My curators gave it to the auction, over my objection, I'll admit. It's a lovely thing. Have you seen the binding?"
+  - *The subject changes:* "A folio? Oh. No, we keep the stacks well. Did you want to hear about the ledger instead? It's very orderly."
+  - *Under pressure, mild:* "Damn. Sorry. I mean, it isn't what you think. I'd rather talk about this later."
+  - *Gratitude:* "You didn't have to do that. No, wait, let me say it properly. Thank you. I should have said it an hour ago."

@@ -42,6 +42,7 @@ Among her guests, **Merchant-Prince Kasim Orfel** says aloud what the others whi
 > - **How she is won:** Telling her the truth wins her, and so does Dalen telling her who handed over the letters, which she believes at once. Ouri does the same if the party has shown him the Hands' writ and told him plainly. Once she is won she asks what must be done, and she will shut the doors of the hall on a signal from the party when J'mon enters, so that the court keeps its seats and nobody runs.
 > - **If left alone:** She hosts the night as planned. She welcomes the guests, sends Dalen to bid on the mask, counts the glasses, and sees nothing wrong until the key is gone.
 > - **Afterward:** With the Curator dead, she learns what her benefactor was. If the court held its seats during J'mon's entrance, she thanks the party in public and her house's name is spoken in the Guided District as an honor. If the court did not, she thanks the party in private and says the night was not what she meant it to be. In either case she keeps her pride and loses her patron.
+> - **The debt notes:** The party finds every note the house owes in the Curator's demiplane. Given or burned in front of her, they free the house, and she has nothing to offer in return except its name, which she offers. If the party keeps them she asks once, courteously, what it means to do, and never asks again. If they are lost with the demiplane, nobody is left to call them, and she waits years for a letter that does not come.
 > - **The party's secrets:** She does not know any. **Rudolph**, who owes a bargain of his own, finds the question of how a debt was paid easy to ask, and she hears a fellow debtor in it and answers more readily. **Daelilah** carries a famous name and a famous sword, and the Matriarch notices who is not trading on either.
 > - **The tell:** Her eyes go to the nearest tray and her lips move for a moment, counting. Use it once per scene.
 
@@ -51,3 +52,24 @@ Among her guests, **Merchant-Prince Kasim Orfel** says aloud what the others whi
 - **Emotions.** Pride, hospitality and a steady fear of being seen. Warmth toward anyone who is kind without pity, and a quick, polite chill toward anyone who treats the house as already lost.
 - **Motivations.** To get through the night with the house's name intact. To keep anyone from learning that the house is ruined. To see the Mask of the Seventh Mourner home. Beneath these, to deserve the rescue she believes she has been given.
 - **Inspirations.** Blanche DuBois (A Streetcar Named Desire), who keeps up the manners of a house that is already lost. Lady Dedlock (Bleak House), a proud woman whose standing rests on a fact she cannot let anyone see.
+
+## Voice
+
+*A gracious host whose every compliment has a number hidden in it, and who ends a hard subject by turning to another guest.*
+
+- **Sound:** Warm, even and carrying, pitched for a hall and never raised. Her pace is measured, and she lets a compliment land before she goes on.
+- **Sentence shape:** Complete, balanced sentences of about 18 words. She praises the one thing that cost the guest effort, counts it aloud ("three hours, I should think"), and then moves on. Hard questions get a pleasant sentence about something near the question.
+- **Word choice:** Courtly and domestic. "Dear", "our house", "fortunate", "the evening", "I should think". She gives a guest's name and rank every time. A chill comes as "How unfortunate." A turn comes as "Have you met...?" or "And how is your mother?"
+- **Swearing:** *Never · n/a · n/a.* A cold "How unfortunate" does the work.
+- **Personality in speech:** Her pride is in how well she hosts, and her fear is a kind remark that comes slightly too quickly. She never refuses a question; she answers a different one. She cannot bear being pitied, so a pitying remark gets a slow, polite chill, while a kind remark with no pity in it gets the truth, said as a household sum.
+- **Quirks:** Her eyes go to the nearest tray and her lips move for a moment, counting. Use it once per scene.
+- **Signature phrases:** "How unfortunate." "The house has been fortunate." "Have you met...?"
+- **Never:** She never says the word ruin, never complains of cost, never asks for help and never talks about money in front of the guests. She never swears or raises her voice.
+- **Sample lines:**
+  - *Greeting:* "Welcome to the Golden Pavilion, dear. That is a lovely mask. Four hours of someone's work, I should think."
+  - *Business:* "The lots are chosen with the temples in mind. Every bid goes to the Guided District, and the house is glad of it."
+  - *The gilding:* "Fortunate, yes. The house has been fortunate this year, and I am trying very hard not to look surprised."
+  - *Turning away:* "Oh, but you must meet Lord Maran. He is a nuisance, but a charming one, and he has been asking."
+  - *Chill:* "How unfortunate. I had thought your evening was going so well."
+  - *Asked gently:* "The notes were bought, dear. All of them. I have never met whoever did it, and I am told that I should be grateful."
+  - *Afterward:* "Thank you. I ought to have asked who was paying. Do sit down, dear, you look exhausted, and we have been poor hosts."

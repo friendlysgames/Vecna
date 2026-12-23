@@ -50,6 +50,7 @@ Its servants are many and few of them know it. **Tamir Maydak** carries its mess
 > - **Its end and why it is final:** The Curator dies in the demiplane. Its death ends the Whisper on everyone, stops the copying of the tome and collapses the demiplane, and the archive and the vault stay untouched. A rakshasa killed away from the Nine Hells ordinarily wakes there in a new body. The Curator does not, because it signed its essence to Vecna, and the essence is spent in the ritual unread.
 > - **Its last words:** The Curator praises the archive it came to rob. It does not name Vecna's plan beyond what the Echo already says. It does not speak of the ambition.
 > - **What Vecna never learns:** He never learns of the line it meant to keep, because its essence reaches the ritual unread. The Echo in Chapter 11 is made from his own memory of the Curator and is unaffected.
+> - **The debt notes:** Every note House Dalmeer owes is in the demiplane, among the Curator's private papers, and the party finds them there once it is dead. Whoever holds them holds the house. The party can burn them, give them to **Matriarch Zuleika Dalmeer** or keep them.
 > - **Afterward:** The charm ends on every servant. The tome stays in the archive's vault, and the party is made honorary members of the order. Shemeshka later says the payments from Ank'Harel stopped about a month ago, and Alluvius Ruskin names the order only once the party belongs to it.
 > - **The party's secrets:** Sahir Dovan takes more interest in **Anya** than in anyone else, because a wizard who reads old texts is a reader he would like to meet. He learns nothing of her Forbidden Text unless she tells him. He guesses at **Rudolph**'s contract from the way Rudolph words a promise, and says nothing. **Daelilah** and **Morana** draw nothing from him.
 > - **The tell:** It smooths each glove at the wrist before asking a question that matters. Use it once per scene.
@@ -60,3 +61,28 @@ Its servants are many and few of them know it. **Tamir Maydak** carries its mess
 - **Emotions.** Curiosity, amusement and a collector's appraisal. Irritation, shown as slower and more exact speech, when a plan is seen through. A private love of the archive it came to rob. Contempt it does not say aloud, and a stress on He and His whenever the Master is named.
 - **Motivations.** To take the key and to read *The First Dichotomy* before anyone else does. To keep one line of it from Vecna. To remain pleasant to everyone and unseen by J'mon until the vault is open.
 - **Inspirations.** Tom Ripley (The Talented Mr. Ripley) for a borrowed face worn with attentive charm. Professor Moriarty (The Final Problem) for the amused patience of a man at the center of a web of servants who never see him at work.
+
+## Voice
+
+*A host who asks one question more than anyone expects and hands every answer back, and who, with the cover gone, keeps the same level courtesy and lets the amusement show.*
+
+Two registers. As **Sahir Dovan** (he/him) it is warm, unhurried and curious about you. As **itself** (it/its), after the cover falls, it is the same manners with the warmth taken out and the amusement left in. It matches its Echo in Chapter 11 in manner and diction, and it differs in being alive: it jokes, it is curious, and it has a private taste for the archive.
+
+- **Sound:** Smooth, even and pitched for one listener, never raised. As Sahir it leans in a little and slows to match whoever is talking. As itself the pace is the same, and when it is irritated each word is placed separately, so that a listener who has not met it before may think it is more interested.
+- **Sentence shape:** About 15 words, complete, built as a courtesy and then a question. Sahir ends nearly every turn on a question about the listener and answers none put to him. As itself it makes statements, and the question is a short, flat, exact one.
+- **Word choice:** A collector's. "Lovely", "thorough", "I'm told", "a pleasant city to work in". Sahir uses a name every time he has one, and remembers it. As itself it stops using names, as the Echo does, and says "you". Only as itself does it say "the Master", with a stress on "He" and "His", and "insects" as a classification. Contractions are few as Sahir and rare as itself.
+- **Swearing:** *Never · n/a · n/a.* Irritation shows as a slower, more exact sentence.
+- **Personality in speech:** Sahir pays for anything he is told with one true, harmless piece of gossip about another guest, then asks about the party. He talks honestly and at length about the Cobalt Soul and about nothing else. Pressed in private, he denies courteously and moves on. As itself, it enjoys being seen through a little and dislikes the plan being seen through much more.
+- **Quirks:** It smooths each glove at the wrist before asking a question that matters. Use it once per scene.
+- **Signature phrases:** "Do go on." "And you?" "How very thorough."
+- **Never:** It never raises its voice, never lies about the order, never swears, never says "insects" or "the Master" while it is Sahir, and never mentions the line of the book it means to keep. It never answers a direct question about itself with anything but a question.
+- **Fixed lines:** None for the original. The Echo's two fixed lines are in Chapter 11, and the original's diction is where they come from.
+- **Sample lines:**
+  - *Greeting (Sahir):* "Good evening. You came a long way for this, I'm told. How did the road treat you?"
+  - *Business (Sahir):* "The Matriarch had the lamps rehung twice this week. She is particular about the light. What do you make of the room?"
+  - *Turned back (Sahir):* "Me? I collect what the Calamity left behind, old things mostly, and the stories attached. What do you collect?"
+  - *On the order (Sahir):* "The Cobalt Soul keeps better books than any house in this city, and it keeps them out of conviction. I admire that very much."
+  - *Cover gone:* "You found the door. How very thorough of you. I had arranged the evening with some care, and you were not in it."
+  - *Irritated (itself):* "That took me years to arrange. I would like you to stand there a moment and consider how many."
+  - *Of the Master (itself):* "I report to the Master. He is not a patient listener, and I would rather you did not keep Him waiting."
+  - *Last words:* "It was a lovely archive. I do hope somebody looks after it."

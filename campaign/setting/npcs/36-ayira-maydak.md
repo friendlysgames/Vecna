@@ -54,3 +54,25 @@ She is sharp and hard to fool. She has seen what the Curator's agents look like,
 - **Emotions.** Discipline, a dry reserve and a controlled worry that shows only in her small habits. Shame at having kept silent. Relief, when it comes, is brief and she does not know what to do with it.
 - **Motivations.** To serve J'mon and keep the city's order. To protect Tamir and learn the truth about him before anyone else does. To make sure that if he did something wrong, it is she who answers for it.
 - **Inspirations.** Brienne of Tarth (A Song of Ice and Fire), a dutiful soldier who keeps her word exactly and pays for it. Captain Holt (Brooklyn Nine-Nine), a formal officer whose dry reserve hides how much he cares about a very few people.
+
+## Voice
+
+*A Hand who reports in short facts, phrases orders as requests and goes lower and slower for one name.*
+
+- **Sound:** Level, clear and dry, at a brisk pace, pitched to carry across a street without being loud. When she speaks of her brother she drops and slows, and her sentences get shorter.
+- **Sentence shape:** 8 to 10 words, each a finished report: who, where, when. She orders as a request ("Please stay on my left") and does not repeat it. Questions are short and have one answer.
+- **Word choice:** Military and civic. "The Bastion", "the left door", "second bell", "the Code", "stand down". She calls the party "you" and by their names once she has them. She is exact about praise and blame ("That was well done." "That was a mistake.").
+- **Swearing:** *Stingy · Plain · Clipped.* One curse, and it is about Tamir. "Damn it, Tamir." She says it low and does not say it twice.
+- **Personality in speech:** She uses almost no adjectives, and her dry humor is a flat fact set beside another. Worry appears only around Tamir: the sentence drops lower, and she changes the subject if someone else raises him. A kind word about him gets a short answer in a lower voice. She keeps her word to the letter and says so when someone has done as asked.
+- **Quirks:** She turns the helmet under her arm a quarter turn, as if to check the strap, when she is about to say something about Tamir. Use it once per scene.
+- **Signature phrases:** "Please stay close." "Noted." "That is the Code."
+- **Never:** She never raises her voice, never speaks about J'mon beyond an order, never volunteers what she suspects about her brother, and never asks the party for a favor for herself.
+- **Sample lines:**
+  - *Greeting:* "Ayira Maydak, Hand of Ord. J'mon has asked for you. Please keep your weapons sheathed in the street."
+  - *Business:* "Eight names are on both lists. I have a note on each. Please read them before the first bell."
+  - *At the Pavilion:* "Masks are checked here and weapons at the door. Please give your names to the Hand on the left."
+  - *The Code:* "No blades in the Pavilion. No violence at the ball. The Hands answer for both."
+  - *Praise:* "That was well done. Two of my own missed it."
+  - *Of her brother:* "He is on the left door. I would like him where I can see him."
+  - *Pressed:* "Damn it, Tamir." Then, "No. Excuse me. Go on."
+  - *Afterward:* "My brother is whole. I am grateful. Please say if there is anything the Hands can do."

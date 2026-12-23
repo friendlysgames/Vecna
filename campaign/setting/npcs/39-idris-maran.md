@@ -53,3 +53,24 @@ He is cleverer than he lets anyone see, and the cleverness has made him uneasy. 
 - **Emotions.** Good cheer, a gambler's appetite for risk and a growing unease he drowns in drink. Relief when someone is kind to him without a price, and sharp shame when Orfel laughs.
 - **Motivations.** To finish the patron's last favor and be free of him. To keep the charter and the family's respect. To avoid being laughed at in front of the court.
 - **Inspirations.** Pip (Great Expectations), a young man whose rise came from an unseen benefactor and who will not ask what it cost. Bret Maverick (Maverick), the cheerful gambler whose charm covers how little he controls.
+
+## Voice
+
+*A charming gambler who puts odds on everything, jokes before he answers, and stops betting only when something matters.*
+
+- **Sound:** Easy, fast and bright, with a laugh ready, at the pitch of a man talking to a crowd. When the subject turns real, the pace drops and he stops making jokes, and the voice sounds younger.
+- **Sentence shape:** 12 to 14 words, loose and quick, a joke or an odds line first and the answer second, if there is one. He asks questions across a room and bets on the reply.
+- **Word choice:** Gambling and flattery. "Odds", "my friend", "a sure thing", "I'll lay you three to one", "on the house". He calls the party "my friends" and the room "the table". He swears casually.
+- **Swearing:** *Casual · Colourful · Phrase.* Said with a grin and aimed at himself, at Orfel or at the dice: "that spice-sniffing, camel-kissing bastard", "bad shit luck".
+- **Personality in speech:** His charm is a compliment that is also a bet, and his unease is another drink and another wager. The one thing he cannot joke through is a question that treats him as more than a gambler, and the answer to that is plain and unbetted. He always pays his losses on the spot.
+- **Quirks:** He offers his hand on every bet, even to people who have not agreed to one. Use it once per scene.
+- **Signature phrases:** "I'll lay you odds." "Three to one." "On the house."
+- **Never:** He never says where the tips came from, never admits he is afraid of anyone, and never turns down a bet. He never bets on the thing that matters to him.
+- **Sample lines:**
+  - *Greeting:* "My friends! Three to one you came for the saffron, and ten to one you're staying for me. Drink?"
+  - *Business:* "Pick a lot, any lot, and I'll tell you what it fetches. I'm right more than is polite."
+  - *Of Orfel:* "That's the third bottle he's sent across the floor. I've bet the Gallery I can finish it and not go blind."
+  - *At the lots:* "Four to one the Folio goes to me. Eight to one the High Curator faints when it does. Any takers?"
+  - *Pressed:* "Shit, that's a bastard of a question. Ask me again after one more drink."
+  - *Serious:* "No odds on this one. I want out, and I don't know how."
+  - *After the charter:* "Tell Orfel the next bottle's mine. And tell him I'd like to shake his hand."

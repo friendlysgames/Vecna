@@ -837,6 +837,7 @@ No module numbers exist for this chapter, so the codes are our own: two letters 
 | Masks and cover papers | One cover per character (six covers on offer, Event 5) | The party | Event 5 | Issued by Ayira | Disguise for the ball only |
 | The annotated diary | A stolen diary of a former High Curator, with Vecna's annotation | The Curator | CD03 | Found automatically | The Chapter 4 Vecna text (section 10), not written here |
 | The missing folio | The folio that vanished six months ago. It is not the Folio of Nine Hands (Lot 4) | The Curator | CD03 | Recovered | Returned to Jamil. S4 |
+| House Dalmeer's debt notes | Every note the house owes, bought up by the benefactor | The Curator | CD03 | Found after the Curator's death | Whoever holds them holds the house. The party burns them, returns them to the Matriarch or keeps them (user ruling, session 9; the room is proposed) |
 | The First Dichotomy | The original text of a secret of making | The Cobalt Soul; then the Curator | TM08; then CD07 | Recovered after the Curator falls | Returned to the vault. The party does not keep it. Under the order's guard (user ruling) |
 | The Curator's hoard | Stolen Vestiges and books | The Curator | CD03, CD04 | Returned to their owners | The party may keep one small item each, chosen by the item designer later (proposed). No numbers here |
 | J'mon's gift (placeholder) | An item from J'mon that follows the rules for the Vestiges of Divergence but is not a Vestige | The party | J'mon, Event 10 (proposed, open item 17) | Given in every case | Its properties, its stages and its price are designed when the final chapter is written (user ruling, session 7). Not the brass scale, which the party finds on the floor at M4 |
@@ -1083,6 +1084,7 @@ User rulings are applied and recorded first.
 | 17 | The Curator secretly means to read The First Dichotomy first and keep one line from Vecna (user ruling, session 9) |
 | 18 | Ayira is lawful neutral, human, she/her, with no rank. Dalen is they/them. The courier is Yarim Tassun (user ruling, session 9) |
 | 19 | J'mon has fought Vecna before. When he returned to Exandria, J'mon fought him in dragon form and he caged them until others banished him. J'mon does not know he sent the thief until the party names him. Then the heat rises, J'mon says they stood against him once and were caged, and never says in what shape (user ruling, session 9) |
+| 20 | House Dalmeer's debt notes are in the Curator's demiplane. The party finds them after its death and decides whether to burn them, return them or keep them (user ruling, session 9) |
 
 ### Open
 
@@ -1098,5 +1100,4 @@ User rulings are applied and recorded first.
 | 13 | J'mon in person in Event 10 | The ruling says J'mon appears at the ball | Yes, short and in humanoid form. The writ is taken back |
 | 14 | The writ of passage's exact benefit | The ruling says an item with a fixed benefit | As in the items table: passage, weapons kept, closed rooms open |
 | 15 | Whether honorary membership gives anything beyond use of archives in other cities | The Cobalt Soul page says only that (`04-the-cobalt-soul.md:35`) | Nothing more |
-| 16 | Chapter 4's NPC voices | None exist | Approve a profile and voice for each roster NPC before drafting |
 | 17 | When J'mon gives the gift, and what it must do | The ruling fixes the item's rules and that J'mon gives it, nothing more | Event 10, as thanks. Design it when the final chapter is written, from the Vestiges of Divergence rules pulled through `rules-lookup` or a research bundle (the files give none). Keep it distinct from the brass scale, and pitch it to a level 14 party |

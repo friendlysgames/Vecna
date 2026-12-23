@@ -49,3 +49,24 @@ Magistrate **Lorqa Danesh** says she has been to four balls in her life and that
 - **Emotions.** Restlessness, loyalty she cannot spend, old resentment of her release and a soldier's dread that someone she trained is in trouble.
 - **Motivations.** To learn what is wrong with the door guard. To find the benefactor. To keep the people she trained alive.
 - **Inspirations.** Sam Vimes (Guards! Guards!) for the watchman who cannot stop watching. Mad-Eye Moody (Harry Potter) for the veteran who counts exits and trusts no polite man.
+
+## Voice
+
+*A gruff old Hand who gives observations in place of conversation, counts the exits and swears like a soldier in every sentence.*
+
+- **Sound:** Low, flat and rough, at a terse pace, pitched for a barracks yard. She does not drop it for anyone, and she does not look at the speaker. Her voice goes quieter when she speaks of someone she trained.
+- **Sentence shape:** 5 to 8 words, short and finished, a fact where the other person expected a reply. She answers a question with the shortest true sentence and no more. She counts out loud when a crowd moves: "Four doors. Two shit ones."
+- **Word choice:** Soldier's plain. "Door", "wall", "exit", "idiot", "Hand", "kid". She calls a polite man "polite" as a warning. She calls the party "you" and Ayira and Tamir "the kids".
+- **Swearing:** *Punctuation · Plain · Phrase.* Filthy and flat, and it means almost nothing: "Fuck's sake." "Two fucking exits, and one's a window." "Shit idea."
+- **Personality in speech:** She remarks on the room instead of making conversation. Her loyalty, which she cannot spend, comes out as a gruff "I trained him," and resentment of her release as a glare and a change of subject. She dislikes being thanked or managed and says so in four words.
+- **Quirks:** She rolls her left shoulder slowly, where the old wound is, before she decides anything. Use it once per scene.
+- **Signature phrases:** "Count the doors." "Too polite." "Fuck's sake."
+- **Never:** She never makes small talk, never lies, never calls it retirement without a glare and never says she is afraid for the Hands.
+- **Sample lines:**
+  - *Greeting:* "Four doors, one of them behind a fucking curtain. Who builds like this?"
+  - *Business:* "That kid on the left door. Funniest little shit I ever trained. Stopped laughing."
+  - *Of the bead:* "Man followed me home. Too fucking polite. Had this in his cuff."
+  - *At the stair:* "I've got the stair. You watch his fucking hands."
+  - *When thanked:* "Don't. I didn't do it for you."
+  - *Of the Hands:* "Sound lot. Idiots, mostly. Mine. Tell them I said nothing."
+  - *Afterward:* "I owe you. That's all. Don't make it a fucking speech."
