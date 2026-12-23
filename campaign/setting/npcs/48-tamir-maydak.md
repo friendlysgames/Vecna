@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A charmed Hand of Ord in Chapter 4. For a month he has carried the Curator's messages, and on the night of the ball he stands at the Pavilion's left door beside his sister.
-> - **Identity:** A neutral human, he/him, a young Hand in deep blue and reddish brass, with a bead of green glass sewn into his left cuff.
+> - **Identity:** A chaotic good human, he/him, a young Hand in deep blue and reddish brass, with a bead of green glass sewn into his left cuff.
 > - **Affiliation:** The Hands of Ord. He serves the Curator without knowing it.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

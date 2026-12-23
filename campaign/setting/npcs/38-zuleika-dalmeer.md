@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** Host of the masked ball and charity auction in Chapter 4. A proud, gracious and unwitting debtor of the Curator, who holds one of the chapter's secrets.
-> - **Identity:** A neutral human, she/her, straight-backed and dressed in the last good silk her house wove, with a gold fox mask at the ball.
+> - **Identity:** A lawful neutral human, she/her, straight-backed and dressed in the last good silk her house wove, with a gold fox mask at the ball.
 > - **Affiliation:** House Dalmeer, ruined and in debt to a benefactor she has never met. The benefactor is **The Curator of Whispers**, and she does not know it.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**, **The Cobalt Soul**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

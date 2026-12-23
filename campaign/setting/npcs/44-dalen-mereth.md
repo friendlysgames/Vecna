@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The Matriarch's young cousin and the house's only bidder at the ball in Chapter 4. They carried the benefactor's letters and fear what they mean.
-> - **Identity:** A neutral human, they/them, young and kind, in the house's fox mask a size too large.
+> - **Identity:** A neutral good human, they/them, young and kind, in the house's fox mask a size too large.
 > - **Affiliation:** House Dalmeer, raised on its charity. They have been used by **The Curator of Whispers** and do not know it.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses them owns it.

@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The auctioneer at the ball in Chapter 4. He has noticed that the buyer of the casket never looks at a lot, and he can open that lot in front of the room.
-> - **Identity:** A neutral halfling man, he/him, neat and quick, in a black coat with a silver gavel and no mask because he is working.
+> - **Identity:** A lawful neutral halfling man, he/him, neat and quick, in a black coat with a silver gavel and no mask because he is working.
 > - **Affiliation:** House Dalmeer's auction, as a hired professional.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

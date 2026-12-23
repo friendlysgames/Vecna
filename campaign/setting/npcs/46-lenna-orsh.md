@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** The archivist in Chapter 4 who found the missing folio on her own. She keeps the Cobalt Soul's table at the ball and waits for the High Curator to say what she believes he already knows.
-> - **Identity:** A neutral human woman, she/her, spare and exact, with ink at her cuffs.
+> - **Identity:** A lawful good human woman, she/her, spare and exact, with ink at her cuffs.
 > - **Affiliation:** The Cobalt Soul.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**, **The Cobalt Soul**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

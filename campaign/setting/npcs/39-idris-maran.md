@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A gambler and heir to a caravan house, and the Curator's unwitting hand at the ball in Chapter 4. He holds one of the chapter's secrets.
-> - **Identity:** A neutral human, he/him, a charming man in a gilded jackal mask with a green glass bead sewn in his left cuff.
+> - **Identity:** A chaotic neutral human, he/him, a charming man in a gilded jackal mask with a green glass bead sewn in his left cuff.
 > - **Affiliation:** The Maran caravan house, and an unseen patron who is **The Curator of Whispers**. He does not know it.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**, **The Cobalt Soul**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.

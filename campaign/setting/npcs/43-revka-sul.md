@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A guest at the ball in Chapter 4. She trained half of the Hands on the doors and is the first person to see that one of them has changed.
-> - **Identity:** A neutral orc woman, she/her, gray-streaked and heavy-shouldered, wearing her own mail veil for a mask.
+> - **Identity:** A lawful good orc woman, she/her, gray-streaked and heavy-shouldered, wearing her own mail veil for a mask.
 > - **Affiliation:** Formerly the Hands of Ord, released from their service by **J'mon Sa Ord**.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.

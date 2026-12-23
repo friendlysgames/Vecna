@@ -3,7 +3,7 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A guest at the ball in Chapter 4. She sold the Weeping Ledger years ago with forged papers, and she is the one guest who knows the Curator's handwriting.
-> - **Identity:** A neutral elf woman, she/her, silver-haired and very still, with a moth of smoked glass for a mask.
+> - **Identity:** A chaotic neutral elf woman, she/her, silver-haired and very still, with a moth of smoked glass for a mask.
 > - **Affiliation:** None. She is a widow who collects glass and maps.
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
