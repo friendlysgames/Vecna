@@ -1,0 +1,50 @@
+# Dame Revka Sul
+
+> [!gamemaster]**DM's Summary**
+>
+> - **Role:** A guest at the ball in Chapter 4. She trained half of the Hands on the doors and is the first person to see that one of them has changed.
+> - **Identity:** A neutral orc woman, she/her, gray-streaked and heavy-shouldered, wearing her own mail veil for a mask.
+> - **Affiliation:** Formerly the Hands of Ord, released from their service by **J'mon Sa Ord**.
+> - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
+> - **Stat block:** None is given here. The chapter that uses her owns it.
+
+Dame Revka Sul is a former Hand of Ord, an orc woman who spent most of her life in the Ord Bastion and has been bad at doing anything else since. She collects old arms, which keeps her hands busy, and she attends balls she does not enjoy in order to stand with her back to a wall and count the exits aloud. She trained half the Hands now at the Pavilion's doors. She came to the ball because the benefactor invited her, and she means to find out who that is.
+
+## Background
+
+The Hands of Ord serve for life, and many bring their families to live at the Bastion. Revka came up through the ranks as a recruit of the city's guard and spent decades on the walls and at the gates. She taught the doors, which is the part of the work that is mostly patience, and a whole generation of the Hands learned from her how to stand still for ten hours and still notice who was lying. She knew Ayira and Tamir Maydak as children who ran through the Bastion's yards.
+
+A wound ended her service. It was not a death or a disgrace, only a stiff left shoulder and a bad winter, and J'mon released her from the Hands as a kindness. She has never forgiven it. A Hand who is released has no post and no bed in the Bastion, and nothing marks the gap except that she is called Dame now and not Hand. She calls it retirement when she is asked and glares until the subject changes.
+
+Two things have bothered her this season. A man followed her home some weeks ago and was too polite about it, and when she took him by the collar she found a green glass bead sewn in his left cuff. She kept the bead and has not told anyone. Then she noticed that one of her own, a joker named Tamir, had stopped laughing at his own jokes.
+
+## Personality
+
+Revka is gruff and watchful and has no small talk. She stands where she can see the doors, answers a question with the shortest accurate sentence and counts the exits again whenever the crowd moves. She is blunt about people, loyal in a way that makes her uncomfortable, and kinder than she lets anyone see. She does not like being thanked and does not like being managed, and she can tell which is happening.
+
+When J'mon enters a room, her spine straightens before she decides to stand. She resents that, too.
+
+## Connections
+
+**Ayira Maydak** grew up in the Bastion under Revka's eye. Each of them has noticed the change in Tamir, and neither has said so to the other. A young Hand in a cheap cat mask is off duty and badly wants to impress Revka, and he is too frightened to go near her. She has not noticed him. She has noticed that the man holding Paddle 14 has not touched his drink all night.
+
+Magistrate **Lorqa Danesh** says she has been to four balls in her life and that three of them ended in an arrest. She finds this accurate. She has nothing against **Lord Idris Maran**, who has lost money to her at cards, and little patience for **Lady Anshara Teveq**, who talks too much about glass. The benefactor's invitation interests her more than any of them.
+
+> [!gamemaster]**DM Notes**
+>
+> - **First meeting:** She stands in the Mask Court with her back to a wall, counting exits under her breath. Anyone who speaks to her gets a short answer and a look that goes past them to the door.
+> - **What opens her:** Ask what she has noticed, or tell her plainly that the Hands have been charmed. She asks in return that Tamir and the others come through it alive.
+> - **What she knows:** Tamir has changed. A man followed her home with a green bead on his cuff. The benefactor invited her and she came to find out who that is. **She does not know** that Tamir is charmed, that Ayira knows he carries messages, or that Sahir Dovan, the best listener in the room, is the Curator of Whispers.
+> - **What she hides:** The bead, which she carries in a pouch. She holds none of the chapter's secrets.
+> - **Her favor:** She plants herself on the Gallery Stair and takes hold of the lifter bare-handed when the key goes. She asks for no steel and draws none, so the Hands do not step in.
+> - **If left alone:** She buys the Weeping Ledger to see who minds losing it. At the Interlude she follows Paddle 14 and loses him in the crowd. Once she has seen who minds, she will give the Ledger to whoever the party names.
+> - **Afterward:** If Tamir comes through whole, she tells the party plainly that she owes them, and she means it. If he is bruised, she is silent for a while and then says the same thing in a lower voice. Her bead goes to the Hands.
+> - **The party:** **Daelilah** carries a sword of the sun and a soldier's bearing, and Revka warms to her within a minute. A character who quotes the Hands' own rules back to her gets a thinner smile.
+> - **The tell:** She rolls her left shoulder slowly, where the old wound is, before she decides anything. Use it once per scene.
+
+## Roleplaying
+
+- **Resonance.** The old soldier who cannot stop standing the watch. The players should feel they are speaking to the one person at the ball who has already noticed the problem.
+- **Emotions.** Restlessness, loyalty she cannot spend, old resentment of her release and a soldier's dread that someone she trained is in trouble.
+- **Motivations.** To learn what is wrong with the door guard. To find the benefactor. To keep the people she trained alive.
+- **Inspirations.** Sam Vimes (Guards! Guards!) for the watchman who cannot stop watching. Mad-Eye Moody (Harry Potter) for the veteran who counts exits and trusts no polite man.
