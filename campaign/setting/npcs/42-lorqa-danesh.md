@@ -12,11 +12,11 @@ Lorqa Danesh is a magistrate of Ank'Harel, stiff, fair and tired of being asked 
 
 ## Background
 
-Danesh learned to dance for his wife, who disliked every other pastime he offered her and who was patient with his feet for two years before he got them right. She has since died. He has not danced in public since, and he has not stopped going to balls, where he stands at the edge of the floor and keeps time with his heel. Half the Palace has noticed. None of them has said so, because a magistrate who is mocked is a magistrate who may remember it.
+Danesh learned to dance for his wife, who disliked every other pastime he offered her and who was patient with his feet for two years before he got them right. She has since died, and he has not danced in public again, though he has not stopped going to balls, where he stands at the edge of the floor and keeps time with his heel. Half the Palace has noticed, but none of them has said so, because a mocked magistrate may remember it.
 
 His reputation is for fairness, and he has earned it by being dull on principle. He reads every filing and returns every gift, and he hears the case in front of him and no other. The suit of **Kasim Orfel** against **Lord Idris Maran** over the caravan charter has been before him for some time. He has tried to treat it like any other and has found it difficult, since one of them keeps sending him saffron.
 
-He is also careless in one place. He signed the permit for a new cellar wall at the Golden Pavilion with the afternoon's other papers, on a clerk's note that the work was routine, and he never went to see it. He does not know that the wall hides a second door. When he learns that the stone came from the Bone Garden, he will remember the page clearly and wish he did not.
+He has been careless once. He signed the permit for a new cellar wall at the Golden Pavilion with the afternoon's other papers, on a clerk's note that the work was routine, and never went to see it. He does not know that the wall hides a second door. When he learns that the stone came from the Bone Garden, he will remember the page clearly and wish he did not.
 
 ## Personality
 
