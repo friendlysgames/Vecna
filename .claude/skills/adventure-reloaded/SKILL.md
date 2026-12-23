@@ -366,7 +366,7 @@ Start → **Event 01 — [Name]** → branches:
 
 ### 7. NPC Entry (`campaign/setting/npcs/NN-name.md`)
 
-One file per NPC with a speaking role, numbered in chapter order. Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (recalibrated in session 5) plus the approved voice doc in `.claude/skills/character-voices/voices/`. File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes. The model is Ember's Notable Figures pages (Drevin Markus, Itakurius, Auria Fisher).
+One file per NPC with a speaking role, numbered in chapter order (34 to 48 Chapter 4, 49 to 55 Chapter 5, 56 to 60 held for the Wild Cards, 61 to 65 Chapter 6, 66 onward Chapter 7 to Sigil). Source of truth is `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (recalibrated in session 5) plus the approved voice doc in `.claude/skills/character-voices/voices/`. File naming: zero-padded `NN-` prefix, lowercase hyphenated name without quotes or apostrophes. The model is Ember's Notable Figures pages (Drevin Markus, Itakurius, Auria Fisher).
 
 **Audience.** The whole entry is DM-only (user ruling: every document except the Players' Guide is DM-only). State a character's true identity and secrets plainly. Do not hide Kas or Devo'ssa behind a callout, do not write a cover-only persona, and do not end with a player-safe Overview.
 
