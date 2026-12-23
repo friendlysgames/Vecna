@@ -8,7 +8,7 @@
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**, **The Cobalt Soul**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Professor Neriah Quill-Ashan is a gnome scholar at the university library in the Sigil District of Ank'Harel, the quarter of schools and stacks in the southeast of the city, which shares a name with **Sigil, the City of Doors** and nothing else. She is blunt, exact and forgetful that other people have feelings, and she has failed three rectors' nephews and is proud of it. She is also the only person who knows that a folio has vanished from the Cobalt Soul's closed stacks, apart from the archivist who told her and the High Curator who hid the loss. She keeps that confidence exactly. She wants to prove that the Weeping Ledger on offer at the Dalmeer auction is a fake, and she is half right.
+Professor Neriah Quill-Ashan is a gnome scholar at the university library in the Sigil District of Ank'Harel, the quarter of schools and stacks in the southeast of the city, which shares a name with **Sigil, the City of Doors** and nothing else. She is blunt, exact and forgetful that other people have feelings. She is also the only person who knows that a folio has vanished from the Cobalt Soul's closed stacks, apart from the archivist who told her and the High Curator who hid the loss. She wants to prove that the Weeping Ledger on offer at the Dalmeer auction is a fake, and she is half right.
 
 ## Background
 
@@ -33,8 +33,8 @@ Her one kind of tact is keeping a promise exactly as it was made. She told no on
 > - **First meeting:** At her study in the university library in the Sigil District, where J'mon's writ opens the door. She does not look up from a page until the party says something she can correct.
 > - **What opens her:** Anyone who argues with her properly, or who brings her evidence of any kind. She gives up what she knows to a character who argues the Magistrate's case on its merits.
 > - **What she asks:** Ten minutes with the Weeping Ledger. She will not say why until she has it in front of her.
-> - **What she knows:** That a stranger has been paying a clerk to learn where the Magistrate will sit at the ball. She knows that the Magistrate was lecturing in her hall on the night a folio vanished from the closed stacks, and she knows how she knows it, from Orsh. She knows the Ledger's papers are forged.
-> - **What she does not know:** That the Ledger is a true Vestige of Divergence. She knows nothing of the Curator, the hidden door or Sahir Dovan's nature, and she does not know that Jamil found the loss first. She knows only that Orsh thinks he knows.
+> - **What she knows:** That a stranger has been paying a clerk to learn where the Magistrate will sit at the ball. The Magistrate was lecturing in her hall on the night a folio vanished from the closed stacks, and she knows it from Orsh. She also knows the Ledger's papers are forged.
+> - **What she does not know:** That the Ledger is a true Vestige of Divergence. She knows nothing of the Curator, the hidden door or Sahir Dovan's nature, and she does not know that Jamil found the loss first, only that Orsh thinks he knows.
 > - **What she gives:** A written word that clears Magistrate Danesh. It defeats the accusation a masked guest makes against him when the auction begins. A character who has not yet seen her can still get it by winning her over at the ball before the auction starts.
 > - **What she hides:** That she brought a favorite student to the ball under a false name, and that she bought from Taji's stall for years without asking where the goods came from. She holds no secret that the party can learn.
 > - **If left alone:** She announces at the sale of the Weeping Ledger that it is false, and the room laughs at her. She spends the next lot correcting the auctioneer's card.

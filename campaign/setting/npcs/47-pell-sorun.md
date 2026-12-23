@@ -8,13 +8,13 @@
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
 
-Pell Sorun is the auctioneer of the Dalmeer ball, a halfling with a famous voice, who calls every lot in the same words and is proud of it. He is formal, quick and vain of his craft, and he is wounded by bad manners in a way that shows only as extra courtesy. He wants a flawless night and a standing post at the Cerulean Palace. He has also noticed that the paddle numbered fourteen belongs to a man who never looks at what he bids on.
+Pell Sorun is the auctioneer of the Dalmeer ball, a halfling with a famous voice, who calls every lot in the same words and is proud of it. He is formal, quick and vain of his craft. He wants a flawless night and a standing post at the Cerulean Palace. He has also noticed that the paddle numbered fourteen belongs to a man who never looks at what he bids on.
 
 ## Background
 
 Sorun learned his trade in the Suncut Bazaar, calling lots for dealers who paid by the day, and rose through the auction houses of the Sand-Herald District by never losing control of a room. He says the whole of it is breath and attention, and he checks both before every sale.
 
-He once dropped a lot. It was a glass lamp, a small thing, in front of three hundred people, and the sound it made has not left him. He dreams of it. Since then he lays two fingers on the plinth before he calls each lot, and he does not let porters carry anything while he is speaking.
+He once dropped a lot. It was a glass lamp, a small thing, in front of three hundred people, and the sound it made has not left him, and he dreams of it. Since then he lays two fingers on the plinth before he calls each lot, and he does not let porters carry anything while he is speaking.
 
 Sorun was hired by House Dalmeer through its steward, on terms that were generous enough to surprise him. The list of seven lots reached him a week ago with a note that the casket should go last of the bidding lots, and that it should be called as plainly as the rest. He has done the work properly and does not like to be told what is happening around it.
 
@@ -22,19 +22,20 @@ Sorun was hired by House Dalmeer through its steward, on terms that were generou
 
 Sorun is formal in everything. He calls a client by title, a rival by surname and the room by "ladies and gentlemen" in all circumstances. He is proud of the evenness of his voice and the speed of his hammer, and he is easily hurt by guests who talk through a call or tease the house in front of the bidders. A hurt shows as a longer bow. He does not forget it.
 
-Under the polish he is sharp and watchful. A good auctioneer reads the room's eyes to time the call, and Sorun reads them better than anyone else in Ank'Harel. That is why he sees when something is off. It does not make him brave. He would rather be wrong in private than right in public.
+Under the polish he is sharp and watchful. A good auctioneer reads the room's eyes to time the call, and Sorun reads them better than anyone else in Ank'Harel. That is why he sees when something is off, though it does not make him brave, and he will not voice a doubt in public on a feeling.
 
 ## Connections
 
 **Matriarch Zuleika Dalmeer** is his employer, and he would not embarrass her. **Heir Dalen Mereth**, who is to win the house's own mask for her, keeps a nervous eye on him. **Jamil A'alithiya** and the order's table are the other consignors he must respect, and he does. **Dame Revka Sul** is the guest he has watched most closely, since she watches him back.
 
-He does not know who the buyer behind Paddle 14 is. Sahir Dovan sits at the edge of the Court, and Sorun has noticed that this guest asks everything and answers nothing, but Sahir Dovan is the Curator of Whispers and Sorun does not know it. **Lord Idris Maran** and **Kasim Orfel** bid against each other with such enthusiasm that he has priced their rivalry into the first lot.
+He does not know who the buyer behind Paddle 14 is. Sahir Dovan sits at the edge of the Court, and Sorun has noticed that this guest asks everything and answers nothing, but he does not know that Sahir Dovan is the Curator of Whispers. **Lord Idris Maran** and **Kasim Orfel** bid against each other with such enthusiasm that he has priced their rivalry into the first lot.
 
 > [!gamemaster]**DM Notes**
 >
 > - **First meeting:** He is on the dais before the first bell, laying two fingers on each plinth and checking the lot cards. He answers a courteous question in full and a rude one in four words.
 > - **What opens him:** Praise his craft from someone who can say what he did well, such as the evenness of a call or the way he held the room after a stumble. Or ask what bothers him about Paddle 14. He asks only that someone with standing say afterward that he acted within his rules.
-> - **What he knows:** The man holding Paddle 14 never looks at a lot. His eyes rest on the middle distance whichever lot is on the dais. He answers the same three polite sentences whatever Sorun asks him. **He does not know** that the man is charmed, who he works for or what the casket carries. He does not know who Sahir Dovan is.
+> - **What he knows:** The man holding Paddle 14 never looks at a lot, and his eyes rest on the middle distance whichever lot is on the dais. He answers the same three polite sentences whatever Sorun asks him.
+> - **What he does not know:** That the man is charmed, who he works for or what the casket carries. He does not know who Sahir Dovan is.
 > - **What he hides:** His suspicion. A buyer who will not look at a lot may be a front for fraud, and the house's rules oblige him to act, but the steward's note singled out the casket, and he will not embarrass his employer on a feeling. He holds none of the chapter's secrets.
 > - **His favor:** He invokes the house's rule of inspection. Under it the auctioneer may open any lot on the dais before the hammer falls if he doubts it. He opens the casket in front of everyone and breaks its seal. He has used the rule only twice in his career.
 > - **If left alone:** He calls a flawless night, enters Paddle 14 in his book and says nothing. The casket sells unopened and goes to the Collector's Salon.

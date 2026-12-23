@@ -20,7 +20,7 @@ He is also careless in one place. He signed the permit for a new cellar wall at 
 
 ## Personality
 
-Danesh is courteous to everyone and warm to almost no one. He speaks slowly, in whole sentences, and he does not repeat himself, which makes his rare jokes land harder than he intends. He has little patience for flattery and none for a favor wrapped as a courtesy. A visitor who asks him for something is polite, he is polite back, and the matter ends there. A visitor who asks for nothing finds him lingering.
+Danesh is courteous to everyone and warm to almost no one. He speaks slowly, in whole sentences, and he does not repeat himself, which makes his rare jokes land harder than he intends. He has little patience for flattery and none for a favor wrapped as a courtesy. Someone who asks him for something gets politeness back and nothing more, while someone who asks for nothing finds him lingering.
 
 He is stubborn about procedure and kind about people when he thinks nobody will mention it. He will rule against a friend and then send the friend a note about the appeal. He has never been bribed and has never quite understood why people keep trying.
 
@@ -28,13 +28,14 @@ He is stubborn about procedure and kind about people when he thinks nobody will 
 
 Orfel sent him three baskets of saffron, and Danesh sent back all three. He did not ask Orfel to stop, because the sending told him something about the man. A clerk of his told him that a stranger was paying to learn where he would sit at the ball. Danesh told the clerk to keep taking the money in order to find out who it was, and he does not know it was Orfel. The clerk's wage has risen sharply.
 
-**Dame Revka Sul** has been to four balls in her life, and at three of them someone was arrested. He keeps an eye on her for this reason and admires her for the same one. He respects **Professor Neriah Quill-Ashan** and has lectured in her hall. **Matriarch Zuleika Dalmeer** sent his invitation personally, which struck him as odd, since the House has not invited a magistrate in years. **Sahir Dovan**, who talks with everyone, will ask him about the dancing. Sahir Dovan is the Curator of Whispers, and Danesh does not know it.
+**Dame Revka Sul** has been to four balls in her life, and at three of them someone was arrested. He keeps an eye on her for this reason and admires her for the same one. He respects **Professor Neriah Quill-Ashan** and has lectured in her hall. **Matriarch Zuleika Dalmeer** sent his invitation personally, which struck him as odd, since the House has not invited a magistrate in years. **Sahir Dovan**, who talks with everyone, will ask him about the dancing, and Danesh does not know that Sahir Dovan is the Curator of Whispers.
 
 > [!gamemaster]**DM Notes**
 >
 > - **First meeting:** He stands in the Mask Court near the dancing, watching the floor with his heel keeping time. A character who approaches with a petition or a favor gets a polite refusal and nothing else.
-> - **What opens him:** Ask him to dance, or talk with him for a while and ask for nothing. He asks nothing in return, and he is touched not to have been asked for anything.
-> - **What he knows:** Orfel and Maran are in his court. Someone has been paying his clerk. He signed the cellar permit unseen. **He does not know** that it is Orfel who pays his clerk, what the wall hides or where the stone came from. He does not know who Sahir Dovan is.
+> - **What opens him:** Ask him to dance, or talk with him for a while and ask for nothing. He asks nothing in return, and the lack of a petition touches him.
+> - **What he knows:** Orfel and Maran are in his court, someone has been paying his clerk, and he signed the cellar permit unseen.
+> - **What he does not know:** That it is Orfel who pays his clerk, what the wall hides or where the stone came from. He does not know who Sahir Dovan is.
 > - **What he hides:** The permit. It looks like negligence at best, and he would rather find out what is behind the wall on his own than be asked about it in public. He holds none of the chapter's secrets.
 > - **The accusation:** At the second bell a masked guest accuses him of carrying a folio out of the archive. He was lecturing in the Professor's hall on the night it vanished, and her written word clears him. If nobody has that word, the Hands lead him out of the hall.
 > - **If left alone:** The accusation finds him unready. He answers it with dignity and no evidence, and the room watches him go.
