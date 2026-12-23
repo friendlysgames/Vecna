@@ -118,6 +118,7 @@ No other artifact is placed.
 - **Spells.** Once per dawn each: *Call Lightning*, *Divine Word*, *Finger of Death* (DC 18).
 - **Bloodthirst.** If it hasn't drawn blood within 1 minute of being drawn, the wielder makes a DC 15 Charisma saving throw. On a success the wielder takes 3d6 Psychic damage. On a failure the sword dominates the wielder until it is fed.
 - **Nature.** Sentient, chaotic evil. It wants Vecna ruined.
+- **Getting it.** It is the manifested secret of the Torment of Kas, so the party has to take it, by talk or by force, to end that unreality. If nobody wants to wield it, it can still be carried.
 - **Slot.** It needs an attunement slot, so someone gives one up (section 7).
 
 ---
@@ -142,7 +143,7 @@ No other artifact is placed.
 | *Carpet of Flying* (5 by 7 feet) | Very Rare | No | The Warded Reliquary, CD04. Jamil says its owner can't be traced **(new)** | Stays in the sealed hoard and goes to the Cobalt Soul |
 | *Nolzur's Marvelous Pigments* | Very Rare | No | CD04. Jamil says its owner can't be traced **(new)** | Stays in the sealed hoard and goes to the Cobalt Soul |
 
-The other hoard pieces go back to their owners. This replaces the draft's "one small item each".
+J'mon's brass scale stays a keepsake with no power, so it isn't listed. The other hoard pieces go back to their owners. This replaces the draft's "one small item each".
 
 ### The Stolen Technique (level 14)
 
@@ -172,7 +173,7 @@ The other hoard pieces go back to their owners. This replaces the draft's "one s
 
 | Item | Rarity | Attune | Where and from whom | If the party misses it |
 |---|---|---|---|---|
-| *Chime of Opening* (10 uses) | Rare | No | Made by Unit-447 from its own mechanism, or sent by Bennis Wanderfeet if the modron went home **(new)** | If the party ignores the quest, Unit-447 is sent to Mechanus and Bennis gives nothing. The party doesn't get the chime |
+| *Chime of Opening* (10 uses) | Rare | No | It is the second component that Unit-447 gives from its own mechanism. If the party sent the modron home, Bennis Wanderfeet finds it in the empty suite and passes it on **(new)** | If the party ignores the quest, Unit-447 is sent to Mechanus and Bennis gives nothing. The party doesn't get the chime |
 
 ### Chapter 6: The Sorrow of Dargaard Keep (level 15 to 16)
 
@@ -180,8 +181,8 @@ The other hoard pieces go back to their owners. This replaces the draft's "one s
 |---|---|---|---|---|
 | The Sunsword (Very Rare step) | Very Rare | Yes | When the Prisoner's fire goes out | Happens in every case |
 | *Bracers of Defense* | Rare | Yes | The Chapel of Mishakal, C6, worn on a statue's wrists. Meant for Eleos, who may take them or not **(new)** | They stay on the statue |
-| Soth's mail (plate, reformed) | Very Rare | No | The ash after Soth falls | Missed if the party leaves without searching |
-| The Forsaken Brand | Legendary | No | The ash, with the mail | Missed if the party leaves without searching |
+| Soth's mail (plate, reformed) | Very Rare | No | The ash after Soth falls | Found automatically |
+| The Forsaken Brand | Legendary | No | The ash, with the mail | Found automatically |
 
 - **Soth's mail:** +2 AC, since Daelilah already wears *Plate Armor +1* **(new)**. Advantage on saves against a dragon's Frightful Presence and breath weapon. Resistance to Necrotic or Fire, chosen each Long Rest. The draft has it as scale mail, which nobody would wear, so it reforms as plate for a wearer trained in Heavy armor **(new)**. It needs no attunement **(new)**.
 - **The Forsaken Brand:** +3. Once per turn, extra 4d6 Necrotic damage. The target can't regain Hit Points until the start of the wielder's next turn. It needs no attunement **(new)**, and as a mace it suits a monk or a bard as well as a paladin.
@@ -201,7 +202,7 @@ No Rare or better. Grusk pays 2,000 gp and offers his services as a contact.
 | *Scarab of Protection* (12 charges) | Legendary | Yes | Rerak's crypt vault, T27 **(new)** | It stays in the vault |
 | *Manual of Bodily Health* | Very Rare | No | The copper tablets from T19. When they are returned, Laysa's elders let one character study them before they go home **(new)** | If the tablets are never returned, no manual |
 
-**The six ancestral treasures belong to the island:** the wand (T9), the ring (T13), the scimitar (T17), the tablets (T19), the orb (T23) and the sash (T27). Laysa pays 2,500 gp in gems for each. If the party keeps one instead, she stops paying for it, and **that item counts against the budget.** In exchange, a Very Rare item is left out of Chapter 8: the wand, scimitar, orb or sash each remove one, though never J'mon's wraps.
+**The six ancestral treasures belong to the island:** the wand (T9), the ring (T13), the scimitar (T17), the tablets (T19), the orb (T23) and the sash (T27). Laysa pays 2,500 gp in gems for each. If the party keeps one instead, she stops paying for it, and **that item counts against the budget.** In exchange, a Very Rare item is left out of Chapter 8: the wand, scimitar, orb or blue sash each remove one, though never J'mon's wraps.
 
 ### The Forbidden Translation (level 17)
 
@@ -217,7 +218,7 @@ No Rare or better. Grusk pays 2,000 gp and offers his services as a contact.
 | *Necklace of Fireballs* | Rare | No | Krysocol, 12,500 gp | Not bought |
 | *Ring of Shooting Stars* | Very Rare | Yes | Krysocol, 20,000 gp | Not bought |
 | *Amulet of Proof against Detection and Location* | Uncommon | Yes | Krysocol, 3,000 gp | Not counted |
-| *Sword of Life Stealing* | Rare | Yes | Kaylan. A shortsword, so that Rudolph or Daelilah can use it **(new)** | Stays with Kaylan |
+| *Sword of Life Stealing* | Rare | Yes | Kaylan. A shortsword, so that Rudolph or Daelilah can use it **(new)** | He never puts it down, so the party gets it only if he is defeated |
 | *Tome of Leadership and Influence* | Very Rare | No | Windfall's office | Missed if the party doesn't search the office |
 | Windfall's *Chromatic Tailcoat* | Very Rare | No | Windfall | Stays with Windfall |
 | *Luck Blade* | Legendary | Yes | The lobby's jackpot case. A shortsword: +1 to attacks and damage, +1 to saves, one reroll per dawn. Its Wishes are spent **(new)** | Missed if the case stays shut |
@@ -389,3 +390,14 @@ One hoard per chapter, following the 2024 DMG averages. A hoard is coins, gems a
 2. **Soth's gear (Chapter 6).** The plan leaves his mail and mace in the ash, and he reforms without them. Confirm, or say that he keeps them.
 3. **Gold in Chapters 8 and 10.** The DMG's average is 330,000 gp for each, and there is little to spend it on. I'd cut each to 50,000 gp.
 4. **Krysocol's curse (Chapter 8).** The item can't be taken off without *Remove Curse*. The write-up also turns a wearer into a lemure for good, and the plan drops that. Confirm.
+
+---
+
+## 11. NPC entries to update when their chapters are written
+
+- **Karan Teris (113):** she offers each character a week of training. The *Manual of Quickness of Action* is one book for the party, not a choice for each character.
+- **Unit-447 (116) and Bennis Wanderfeet (115):** the second component is a *Chime of Opening*.
+- **Kas of the Torment (102):** the Sword of Kas on his back is the real sword, not Vecna's copy.
+- **J'mon Sa Ord (35):** the gift is Rudolph's wraps, cut from J'mon's gold sash.
+- **Lyraelle (101) and Lord Malignus (100):** they carry the *Rod of Absorption*, the *Wand of Fireballs* and the *Ring of Protection*.
+- **Laysa Matulin (67):** her elders lend the copper tablets to one character for study.
