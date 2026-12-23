@@ -403,6 +403,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Leedara in the fight (module, proposed).** If S1 was learned, she appears at the Apex and gives the Help action, and she may say Isolde's name to Soth on a character's request. If S1 was not learned, she stays away.
 - **Lorry in the fight (module).** If Lorry Allied is marked, she distracts Soth with the Help action or attacks with her hoopak. She will not bite him, since he is immune to necrotic damage (module). If Lorry Refused is marked she stays out of the fight.
 - **Part Taken.** If the party takes or breaks the Coupling in B2 or B3, Part Taken is marked and Event 12 reads it.
+- **Soth's honor (user ruling, session 9).** He salutes before he fights, never attacks from behind and never fights anyone who is unarmed. A monk's hands and a caster's magic count as arms. If a character lays down their arms or refuses to fight, he says "Arm" and waits. If they still refuse, his knights take them alive to the cells on the Seventh Level (G6 and G7, proposed), and he goes down to seat the part. A captured character is unharmed, and he fights them the moment they choose to. The boss-design build follows these rules.
 - **Lair actions and the roof (module).** Ice in an area around Soth, a dirge, and Pyre's breath on as many targets as he can reach. Numbers go to boss-design.
 - **If Caradoc's grab succeeds (session 9).** He runs for the bridge in the stolen body. The Chapel's staff, or beating the body down, throws him out, and he is back at the piano within eight hours. If he gets away, he is dragged back the moment he loses the body.
 - **S2 and S1 and Soth.** A beaten Soth does not stay beaten, which is the point: the Siphon gone means he has nothing to feed when he reforms.
@@ -882,6 +883,7 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 | 26 | Caradoc is witty, and a coward underneath. Lorry is funny, then frightening (user ruling, session 9) |
 | 27 | The earlier Krynn game was three months ago, and it is very early winter, 348 AC, the first year of the War of the Lance. The Companions never met, so Eleos's party are the war's heroes, and they brought the true gods back to Krynn (user ruling, session 9) |
 | 28 | "Years later" in S2 holds: about four years passed between the rescue and the lie. Gisela and Joanna believe the lie they sing, and Marantha remembers it (session 9) |
+| 29 | Soth is a man of honor: he never attacks from behind and never fights the unarmed. He tells them to arm, and captures them if they refuse (user ruling, session 9) |
 
 ### Open
 
