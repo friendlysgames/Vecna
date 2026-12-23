@@ -309,7 +309,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Where:** the Crypt Level, reached from A15 by stairs that descend to a landing and then into the crypts (module).
 - **Readaloud beats:** rows of graves marked with carved stones; several graves opened and coffins ransacked; a blonde kender girl popping up from an open crypt with a cheerful greeting; her offer; her asking after a black sapphire medallion.
 - **Social and qna:** Lorry Wanwillow (she/her; module). She is talkative, mischievous and unpredictable, and sincere in her offer, though she struggles with impulse control (module). Topics:
-  - Who are you? Lorry, a kender who was turned into a vampire by Alstare Bellis two centuries ago, put up with for fifty years and then bricked up in the temple of Takhisis that later flew over Kalaman. Eleos's party freed her from the wall three months ago (user ruling, session 9), so she knows him on sight and is overjoyed to see him.
+  - Who are you? Lorry, a kender who was turned into a vampire by Alstare Bellis two centuries ago, put up with for fifty years and then bricked up in the temple of Takhisis that later flew over Kalaman. Eleos's party freed her from the wall three months ago (user ruling, session 9), so she knows him on sight and is overjoyed to see him. She helped them aboard the citadel until the fight with Kern, when Eleos was Bloodied and she took a bite out of him (user).
   - What does she want? The black sapphire medallion, which she knows is in the keep. She says it is for her collection.
   - Can she help? She offers to explore with the party and fight Soth. The module advises refusing until the final battle (module).
   - What does she know? That the medallion is in Caradoc's treasure room on the Sixth Level, that it holds a soul, and that an iron golem chases whoever goes in, which is why she wants company (session 9). "For my collection" is a fib.
@@ -783,7 +783,7 @@ Only Eleos has history with Soth, Leedara, Caradoc and Kern. Anya, Daelilah, Rud
 
 | Who | Recognition beat (for Eleos only) |
 |---|---|
-| Leedara | Warm. She is glad to see Eleos again and treats the other four as his companions |
+| Leedara | Warm. She met Eleos in the shape of a living elf, in Vogler and aboard the citadel (user, session 9). She is glad to see him again and treats the other four as his companions |
 | Caradoc | A false welcome and wariness toward Eleos, who knows what he is. The other four are strangers to him |
 | Lorry | Overjoyed. Eleos and his party let her out of the wall, and she treats the other four as friends because they are with him |
 | Wersten Kern | A salute to Eleos. The duel offer stands for anyone |
