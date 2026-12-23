@@ -389,9 +389,15 @@ def convert_file(path):
     return {'title': title, 'file': os.path.basename(path), 'html': html}
 
 
+def _page_sort_key(path):
+    # Compare digit runs as numbers, so 34-x.md sorts before 100-y.md.
+    parts = re.split(r'(\d+)', os.path.basename(path))
+    return [int(p) if i % 2 else p for i, p in enumerate(parts)]
+
+
 def gather_pages(target):
     if os.path.isdir(target):
-        files = sorted(glob.glob(os.path.join(target, '*.md')))
+        files = sorted(glob.glob(os.path.join(target, '*.md')), key=_page_sort_key)
         files = [f for f in files if os.path.basename(f) != 'design-notes.md']
         return [convert_file(f) for f in files]
     return [convert_file(target)]

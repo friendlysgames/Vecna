@@ -415,7 +415,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 - **Scenes:** The Ash; Vecna's Order; The Road Back; The Sanctum.
 - **Where:** the Apex and H3 for the aftermath; the Sigil sanctum for the debrief.
 - **Readaloud beats:** the ash where Soth stood, the mace and mail lying in it; Pyre gone into the dark; Caradoc's last word or his grab; Leedara's silence; the wailing stopping; the sisters gone from the keep; Alustriel's debrief.
-- **Found automatically.** Beside the Siphon's cradle lies Vecna's generic order for Chapters 5 and 6, the Vecna entry's text (`campaign/setting/npcs/73-vecna.md:103`). It is not written here.
+- **Found automatically.** Beside the Siphon's cradle lies Vecna's generic order for Chapters 5 and 6, the Vecna entry's text (`campaign/setting/npcs/105-vecna.md:103`). It is not written here.
 - **Loot.** Soth's mace, the Forsaken Brand, and his death dragon scale mail lie in the ash (module). He reforms without them (proposed, item 11).
 - **Social and qna:** Caradoc (if present), Lorry (if allied), Leedara (if she stands), Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Siphon? What happened to Soth? What is next? Alustriel says another general's work is broken, and she does not number them. She says Soth will gather himself in time and has nothing left to feed. If Part Taken is marked, she adds that Vecna's machine is now missing its last stone and cannot be rebuilt soon.- **Exploration:** any character who watches "Mordenkainen" at the debrief and succeeds on an Insight check notices he asks only how long Soth takes to reform. No mechanical effect (as Chapter 5's Kas tell).
 - **Secrets:** none learned here. Fallbacks have already fired.
@@ -465,7 +465,7 @@ Notes:
 
 Rule source: DM 14 (secrets are learned through social interaction, investigation or showing empathy; the DM says "You have learned a powerful secret" and names it). You picked these four, and the wording is exact. Each belongs to one speaker in one keyed area, is that person's own burden and is not a recap of the plot. None is about a player character, and none names Kas. Unspent secrets count in the Chapter 11 table (DM 14).
 
-Other chapters write secrets the same way: Gertrude's silence (`campaign/setting/npcs/16-gertrude.md:47`), Figaro's warnings he did not press (`24-figaro.md:98`), Rerak's wish never to serve (`34-rerak.md:48`) and Ikasa's sight (`31-ikasa.md:40`). Kindness or a plain question opens each one. The theme matches Vecna's doctrine that whoever learns a creature's one fatal secret owns it (`73-vecna.md:17`): four people hold a silence, and the party can keep or spend what they learn.
+Other chapters write secrets the same way: Gertrude's silence (`campaign/setting/npcs/16-gertrude.md:47`), Figaro's warnings he did not press (`24-figaro.md:98`), Rerak's wish never to serve (`66-rerak.md:48`) and Ikasa's sight (`31-ikasa.md:40`). Kindness or a plain question opens each one. The theme matches Vecna's doctrine that whoever learns a creature's one fatal secret owns it (`105-vecna.md:17`): four people hold a silence, and the party can keep or spend what they learn.
 
 ### 4.1 The registry
 
@@ -638,7 +638,7 @@ Notes: "I" and "I2" are the Apex's file codes (proposed), because the module giv
 | The Soul Siphon | The machine | Soth | H3 | Break it | The chapter's goal |
 | Soth's mace, the Forsaken Brand | A mace that adds necrotic damage and stops regaining hit points | Soth | The ash in Event 12 | Found automatically | Module numbers go to the item designer |
 | Death dragon scale mail | Armor with a bonus and resistance to necrotic or fire | Soth | The ash in Event 12 | Found automatically | Module numbers go to the item designer |
-| Vecna's generic order | A written order to the one who holds the place | Vecna | H3, beside the cradle | Found automatically in Event 12 | The text is `73-vecna.md:103`. It is not written here |
+| Vecna's generic order | A written order to the one who holds the place | Vecna | H3, beside the cradle | Found automatically in Event 12 | The text is `105-vecna.md:103`. It is not written here |
 | Eleos's scouting notes | A handout | Eleos | The table | Given in Event 2 (invented) | Levels, patrols, the Chapel's quiet and the five lights. It lists no souls and no bones |
 | Treasure | The module's rooms | Various | Per area | Per area | The module's values go to drafting |
 
@@ -797,7 +797,7 @@ Only Eleos has history with Soth, Leedara, Caradoc and Kern. Anya, Daelilah, Rud
 
 ### Vecna's writing register
 
-The Chapter 6 Vecna text is the **generic order** for Chapters 5 and 6, found beside the Siphon's cradle in H3 in Event 12. Its text is `73-vecna.md:103` and is not written here. The Vecna entry has no Chapter 6 unbidden text for any character and no Chapter 6 Link text. The Chapter 7 text (Rudolph's, `73-vecna.md:108`) is outside this chapter. Siphon Fed is read by Chapter 7 (item 10). The Link gains no rules.
+The Chapter 6 Vecna text is the **generic order** for Chapters 5 and 6, found beside the Siphon's cradle in H3 in Event 12. Its text is `105-vecna.md:103` and is not written here. The Vecna entry has no Chapter 6 unbidden text for any character and no Chapter 6 Link text. The Chapter 7 text (Rudolph's, `105-vecna.md:108`) is outside this chapter. Siphon Fed is read by Chapter 7 (item 10). The Link gains no rules.
 
 ---
 

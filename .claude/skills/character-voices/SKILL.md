@@ -14,24 +14,24 @@ description: >
 
 `vecna-voice` sets the narrator's voice: plain and easy to read. Colour belongs to the characters, and this skill holds that colour. Each NPC gets a profile that says how they sound, so that two characters never sound like the same person reading different lines.
 
-> **Status: framework only.** The Waterdeep voice docs were deleted when this campaign was converted. No Vecna voice has been written. **Never improvise a voice profile or present one as canon.** To get a voice, draft a profile for one chapter's NPCs from their NPC profile, show it to the user, and save it only once approved.
+> **Status:** approved voices exist for Chapters 1 to 3, 7 to 11 and the Sigil cast; `voices/README.md` lists them. Chapters 4 to 6 are being written now and have none yet. **Never improvise a voice profile or present one as canon.** To get a voice, draft a profile for one chapter's NPCs from their NPC profile, show it to the user, and save it only once approved.
 
 ## Where profiles will live
 
-One doc per chapter in `voices/`, named `chNN-slug.md`, in the order of the roster below. `voices/README.md` records which docs exist. Today none do.
+One doc per chapter in `voices/`, named `chNN-slug.md`, in the order of the roster below. `voices/README.md` records which docs exist.
 
 ## Roster
 
-Taken from the session 5 roster in `.claude/skills/vecna-voice/references/vecna-facts.md` (speaking roles only; Eleos is a player character and the Wild Cards, Azalin and Camlash are not profiled). **Voice: none drafted** for every row.
+The full, current roster is in `.claude/skills/vecna-voice/references/vecna-facts.md` (speaking roles only; Eleos is a player character and the Wild Cards, Azalin and Camlash are not profiled). The table is a summary with notes. Chapters 1 to 3, 7 to 11 and Sigil have approved voices; Chapters 4 to 6 have none yet.
 
 | Ch. | NPCs | Notes |
 |---|---|---|
 | 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Shanzezim, Escher Belasco, Newmy | Draft sample lines exist for Escher, Newmy, Neverember, Sarcelle, Indrina and Shanzezim (canon, rule 9) |
 | 2 | Alustriel, Tasha, Kas (as "Mordenkainen"), Malaina van Talstiv, Ker-arach, Gertrude, Ylellith, Maaltok, Sril Brayspoke | Kas needs a cover voice (rule 6). Ker-arach does not speak |
 | 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror, Kycera Duskstride, Tivvum | The Cosmic Horror does not speak |
-| 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Jamil A'alithiya, Ayira Maydak | Profiles fresh |
-| 5 | Byron Weathermay, Virginia Weathermay, Germain d'Honaire, Creature Strahd, Alchemist Strahd, Sofya Kovachi | Profiles fresh; the two Strahds are two characters (rule 7) |
-| 6 | Lord Soth, Caradoc, Leedara | Profiles fresh |
+| 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Ayira Maydak, Jamil A'alithiya and eleven ball guests | Profiles fresh. The Curator must match its Echo in Chapter 11 |
+| 5 | Sofya Kovachi, Byron Weathermay, Virginia Weathermay, Alchemist Strahd (Vasili von Holtz), Germain d'Honaire, Wilfred Godefroy, Creature Strahd | Profiles fresh; the two Strahds are two characters (rule 7) |
+| 6 | Lord Soth, Leedara, Caradoc, Lorry Wanwillow, Marantha | Profiles fresh |
 | 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak | |
 | 8 | Windfall, Tiamat, Nykaia, the five pit masters, Oganath | |
 | 9 | Kas (revealed), Velgar Vera | Kas speaks in his own voice after the reveal (rule 6) |
