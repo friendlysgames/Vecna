@@ -49,3 +49,24 @@ He does not know who the buyer behind Paddle 14 is. Sahir Dovan sits at the edge
 - **Emotions.** Pride in his craft, a dread of dropped things, hurt over rudeness and a quiet, reluctant suspicion.
 - **Motivations.** To call a flawless night. To win a post at the Cerulean Palace. To find out why the buyer of the casket never looks at what he buys.
 - **Inspirations.** Jeeves (Jeeves and Wooster) for formal vanity in a craft done perfectly. Hercule Poirot (Murder on the Orient Express) for the small, exact man who notices the one detail that is wrong.
+
+## Voice
+
+*A polished auctioneer whose calls have a beat you could march to, and who off the dais speaks in the stiff, wounded courtesy of a man who has been slighted.*
+
+- **Sound:** On the dais, a famous voice, crisp and rhythmic, pitched to the back of the room and never strained. Off it, quieter, precise and a degree too polite. A slight shows in a longer bow and a slower sentence.
+- **Sentence shape:** 12 to 15 words, balanced and rhythmic on the dais, with a rising pattern that ends on the price. Off the dais, complete, formal sentences. He answers a courteous question in full and a rude one in four words.
+- **Word choice:** "Ladies and gentlemen" in all circumstances. "The house", "the lot", "going once", "do I hear". Off the dais, "I should hate to", "with respect", "I would not presume". He calls a client by title and a rival by surname.
+- **Swearing:** *Triggered · Euphemist · Clipped.* Only when something is dropped or ruined, and always in substitutes: "Confound it." "Sweet suffering saints." He would not say anything stronger.
+- **Personality in speech:** His pride is the evenness of his call, and his hurt is extra courtesy. Suspicion is a very small pause and a sentence about the house's rules. He puts a doubt as a question about procedure and lets the other person say it.
+- **Quirks:** He lays two fingers on the edge of the plinth before each lot and taps twice. Use it once per scene.
+- **Signature phrases:** "Ladies and gentlemen." "Going once." "With respect."
+- **Never:** He never raises his voice, never insults a bidder, never names the buyer of a lot and never speaks of the dropped lamp.
+- **Sample lines:**
+  - *On the dais:* "Lot Three, ladies and gentlemen, a thing of weight and consequence. Who will open at forty? Forty, thank you, sir."
+  - *Calling:* "Forty, forty, now fifty, fifty to the gentleman in the lion. Going once, going twice."
+  - *Greeting off the dais:* "Good evening. You will forgive me if I do not shake hands. The plinth, you understand."
+  - *Wounded:* "I am sure the house meant no slight. I would only observe that the bidders were talking."
+  - *Under pressure:* "With respect, madam, I have only my rules. I would hate to use them."
+  - *Dropped lot:* "Confound it. Nobody touch that. Sweet suffering saints."
+  - *Afterward:* "I called it as I would any night. If the Palace was watching, I am pleased."

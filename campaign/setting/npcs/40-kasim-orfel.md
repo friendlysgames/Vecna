@@ -50,3 +50,24 @@ He paid a clerk to learn where the Magistrate would sit tonight, and he calls it
 - **Emotions.** Pride in his climb, old anger over the charter, hunger for an audience and real warmth that comes with an invoice.
 - **Motivations.** To get the charter back. To see Maran ruined in public. To learn why the benefactor invited him. To be thanked loudly and often.
 - **Inspirations.** Del Boy Trotter (Only Fools and Horses) for the self-made patter and the schemes that nearly work. Jay Gatsby (The Great Gatsby) for gifts used as proof of standing.
+
+## Voice
+
+*A loud, generous creditor who counts his favors aloud, shouts across the room and was a camel driver with more camels each time he says so.*
+
+- **Sound:** Big, rolling and warm, at the volume of a man calling down a caravan, and he does not lower it for a secret. He laughs at his own lines first. When he is angry about the charter the volume does not drop, it gets slower.
+- **Sentence shape:** 14 to 16 words, with a curse in nearly every one. He answers before he is asked, talks to the person across the room and says what the gift is worth in the same breath as he gives it.
+- **Word choice:** A trader's. "Favor", "the ledger", "owed", "a fair price", "the charter", "camels". He calls everyone "friend" and a man he dislikes by his full title. He tells every stranger he was a camel driver, with a few more camels each time.
+- **Swearing:** *Punctuation · Colourful · Phrase.* Cheerful and constant, never at the listener: "Sit down, sit, have a fucking date." "That camel-humping, saffron-stealing son of a goat."
+- **Personality in speech:** A gift is thrust at you before you have spoken, and the invoice follows: "That's one." The camels are his vanity, and his anger at Maran is a toast that is not a toast. He wants to be thanked in front of people, and he is truly kind to anyone who does it.
+- **Quirks:** He turns a heavy ring on his left thumb, one turn for each favor he is owed. Use it once per scene.
+- **Signature phrases:** "That's one." "When I was a camel driver." "Remember it."
+- **Never:** He never pities anyone, never lets a gift pass without a witness, and never admits a duty was unpaid. He never asks for a favor in a low voice.
+- **Sample lines:**
+  - *Greeting:* "Friend! Sit! Have a saffron cake, it's fucking marvelous. That's one, by the way. Say thank you louder."
+  - *Business:* "I had forty camels when I started. Sixty, now I think of it. Shit, they were good camels."
+  - *Of Maran:* "That jackal sits on my charter like a hen on a stolen egg. Tell him I said so."
+  - *To a friend:* "Two favors you owe me now, and I'll never ask for either. Just remember it, in front of people."
+  - *At the Interlude:* "To Lord Maran's luck, which has been remarkably faithful, shit, I wish it would be faithful to me."
+  - *Of the Magistrate:* "Four baskets of saffron, and not one thank you. That's the fairest man in Ank'Harel. I love the bastard."
+  - *Afterward:* "Spice for every one of you. You'll thank me properly, and I'll count it."

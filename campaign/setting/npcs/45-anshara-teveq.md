@@ -50,3 +50,24 @@ She loves glass for its honesty, since it breaks when it is struck and never pre
 - **Emotions.** Boredom, mischief, grief for her husband and a long-held fear of an unknown hand.
 - **Motivations.** To buy back the Ledger before anyone examines its papers. To keep the Professor from them. To learn who the buyer was.
 - **Inspirations.** Violet Crawley, the Dowager Countess (Downton Abbey) for the withering dryness and the old loyalties underneath.
+
+## Voice
+
+*A dry, bored widow who states what people are as flat facts, is rude for fun, and saves one filthy gem for the right moment.*
+
+- **Sound:** Low, dry and unhurried, with a drawl at the end of each sentence, at a leisurely pace and never louder than a conversation across a small table. When she is amused the pace slows and the voice gets quieter.
+- **Sentence shape:** 10 to 12 words, finished and flat. She does not ask, she states: "You are the one in the borrowed mask." She guesses at people in the first sentence and does not wait to be told if she is right. A better insult is always her answer.
+- **Word choice:** Cool and exact, with glass and map words ("flaw", "clear", "a bad cut", "edge"). She calls the party "darling" when she likes them, "my dear" when she does not, and "you" when she is bored. She is blunt in the plainest words.
+- **Swearing:** *Pearls · Colourful · Rant.* Mostly clean. Now and then, one elegant, filthy line, said without a change of pitch. "He fucks the way he plays cards, darling. Badly, at length and on credit." "That man could bore the cock off a statue."
+- **Personality in speech:** When she is amused she pauses before the insult, and when she is bored she says a single word. She is gentle with an honest person, and a flat sentence is her warmth. A lie to her face gets silence, then the true thing said back to the liar.
+- **Quirks:** She flicks a fingernail against any glass she holds and listens to the ring. Use it once per scene.
+- **Signature phrases:** "Darling." "How dull." "You are the one in the..."
+- **Never:** She never flatters, never asks a question she does not know the answer to and never speaks of her husband's workshop. She never raises her voice.
+- **Sample lines:**
+  - *Greeting:* "You are the one in the borrowed mask. Your shoes are older than your coat."
+  - *Business:* "Tell me something true and unkind about me. I will tell you what I think of the Ledger."
+  - *Of her glass:* "That goblet has a flaw, just under the rim. I would steal it if our hostess weren't counting."
+  - *Of Maran:* "He used to lose, darling, and then one season he didn't. The losing was more interesting."
+  - *Of the Professor:* "Neriah corrects menus in pencil. I find her restful, as long as it's someone else's menu."
+  - *The gem (of Lord Maran):* "He fucks the way he plays cards, darling. Badly, at length and on credit."
+  - *Afterward:* "I slept well, for once. Do take this. It's cut like a moth's wing, and I'm bored of it."

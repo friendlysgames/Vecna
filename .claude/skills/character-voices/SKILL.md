@@ -3,7 +3,7 @@ name: character-voices
 description: >
   How named characters in the Vecna: Eve of Ruin remix speak: a voice profile per NPC (sound,
   sentence shape, word choice, how personality shows in speech, quirks, signature phrases, what they
-  never say, sample lines). The framework and roster are in place; approved voices for Chapters 1 to 3, 7 to 11 and the Sigil cast are in voices/ (session 5).
+  never say, sample lines). The framework and roster are in place; approved voices for Chapters 1 to 4, 7 to 11 and the Sigil cast are in voices/.
   Further profiles are drafted chapter by chapter, with the user's approval. Load it whenever writing
   or revising NPC dialogue, qna answers, readaloud speech, or social blocks, and whenever a DM needs
   to perform a character at the table. Works with vecna-voice, which sets the narration around the
@@ -14,7 +14,7 @@ description: >
 
 `vecna-voice` sets the narrator's voice: plain and easy to read. Colour belongs to the characters, and this skill holds that colour. Each NPC gets a profile that says how they sound, so that two characters never sound like the same person reading different lines.
 
-> **Status:** approved voices exist for Chapters 1 to 3, 7 to 11 and the Sigil cast; `voices/README.md` lists them. Chapters 4 to 6 are being written now and have none yet. **Never improvise a voice profile or present one as canon.** To get a voice, draft a profile for one chapter's NPCs from their NPC profile, show it to the user, and save it only once approved.
+> **Status:** approved voices exist for Chapters 1 to 4, 7 to 11 and the Sigil cast; `voices/README.md` lists them. Chapters 5 and 6 have none yet. **Never improvise a voice profile or present one as canon.** To get a voice, draft a profile for one chapter's NPCs from their NPC profile, show it to the user, and save it only once approved.
 
 ## Where profiles will live
 
@@ -22,14 +22,14 @@ One doc per chapter in `voices/`, named `chNN-slug.md`, in the order of the rost
 
 ## Roster
 
-The full, current roster is in `.claude/skills/vecna-voice/references/vecna-facts.md` (speaking roles only; Eleos is a player character and the Wild Cards, Azalin and Camlash are not profiled). The table is a summary with notes. Chapters 1 to 3, 7 to 11 and Sigil have approved voices; Chapters 4 to 6 have none yet.
+The full, current roster is in `.claude/skills/vecna-voice/references/vecna-facts.md` (speaking roles only; Eleos is a player character and the Wild Cards, Azalin and Camlash are not profiled). The table is a summary with notes. Chapters 1 to 4, 7 to 11 and Sigil have approved voices; Chapters 5 and 6 have none yet.
 
 | Ch. | NPCs | Notes |
 |---|---|---|
 | 1 | Lord Dagult Neverember, Eldon Keyward, Indrina Lamsensettle, Sarcelle Malinosh, Umberto Noblin, Jerot Galgin, Shanzezim, Escher Belasco, Newmy | Draft sample lines exist for Escher, Newmy, Neverember, Sarcelle, Indrina and Shanzezim (canon, rule 9) |
 | 2 | Alustriel, Tasha, Kas (as "Mordenkainen"), Malaina van Talstiv, Ker-arach, Gertrude, Ylellith, Maaltok, Sril Brayspoke | Kas needs a cover voice (rule 6). Ker-arach does not speak |
 | 3 | Inda Malayuri, Figaro, Ilren, Cosmic Horror, Kycera Duskstride, Tivvum | The Cosmic Horror does not speak |
-| 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Ayira Maydak, Jamil A'alithiya and eleven ball guests | Profiles fresh. The Curator must match its Echo in Chapter 11 |
+| 4 | Curator of Whispers, J'mon Sa Ord (Devo'ssa), Ayira Maydak, Jamil A'alithiya and eleven ball guests | Approved (session 9). The Curator matches its Echo in Chapter 11 |
 | 5 | Sofya Kovachi, Byron Weathermay, Virginia Weathermay, Alchemist Strahd (Vasili von Holtz), Germain d'Honaire, Wilfred Godefroy, Creature Strahd | Profiles fresh; the two Strahds are two characters (rule 7) |
 | 6 | Lord Soth, Leedara, Caradoc, Lorry Wanwillow, Marantha | Profiles fresh |
 | 7 | Rerak, Laysa Matulin, Marian Xavere, Talo Yieria, Vogren Starcloak | |

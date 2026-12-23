@@ -62,3 +62,28 @@ The **Curator of Whispers** is the one enemy J'mon cannot see. J'mon knows its n
 - **Emotions.** Curiosity, a private amusement and a deep protectiveness toward the city and the Hands. Severity, instant and complete, when the city is wronged. Frustration at the thief, which shows as heat and never as sound. Loneliness under all of it, which J'mon would not name, and an old shame at having been caged by Vecna while others fought.
 - **Motivations.** To protect Ank'Harel and the Hands. To find and end the thief in the archive without a public fight. To learn whether the party can be trusted with what J'mon cannot do. Once Vecna is named, to see him lose something in Ank'Harel. To keep what they are to themself.
 - **Inspirations.** Elrond (The Lord of the Rings), a long-lived keeper of a refuge who has watched friends fade and put his trust in the next generation. The Ancient One (Doctor Strange), a guardian who keeps her nature in reserve and sends others to do what she will not.
+
+## Voice
+
+*A gracious, curious ruler with all the time in the world, who asks for proof, is privately amused by nearly everyone, and can turn from host to judge between one sentence and the next.*
+
+- **Sound:** Low, rich and unhurried, pitched to reach the far end of a throne room without effort. There is usually a smile in it. When they pass judgment the smile goes and the pace and volume stay exactly where they were, which is worse than shouting.
+- **Sentence shape:** About 14 words, whole and formal, with very few contractions. They greet, then ask, then weigh the answer aloud, then decide. A decision is short and begins with "Very well." They let a silence sit and watch what people do with it.
+- **Word choice:** Courtly and a little old-fashioned. "It is my pleasure", "I confess", "my city", "my Hands", "heroes". They use their full name when they speak as the ruler and "I" when they speak as themself. They mention old events as if they were recent, and other people's lives as if they were brief.
+- **Swearing:** *Never · n/a · n/a.*
+- **Personality in speech:** They are curious first, so a claim gets "How do you know this?" before it gets an opinion. Boldness earns a dry compliment, and honesty earns more than skill does. Loneliness slips out as a small remark about someone who has died, said lightly and not explained. Asked what they are, they say they are the city's guardian, seem to enjoy having been asked, and go on to the next thing.
+- **Quirks:** The warmth in the room rises a little when they are pressed or moved, and drops again. Use it once per scene.
+- **Signature phrases:** "Very well." "How do you know this?" "I confess..."
+- **Never:** They never raise their voice, never confirm a guess about what they are, never beg, and never pretend that a danger to the city is small. They never apologize for a judgment, though they will apologize handsomely for having been no help.
+- **Fixed lines:** They read the courier's note aloud, and it ends "I will take delivery in person." If the party holds the brass scale afterward, they say, "Keep it."
+- **Sample lines:**
+  - *Greeting:* "Welcome to Ank'Harel. I am J'mon Sa Ord. You came in without knocking, and I confess I am curious how."
+  - *Testing a claim:* "You are certain of this? How do you know it? I have been lied to by some very sincere people."
+  - *Business:* "There is a thief in my city and I cannot find it. It has been a long while since I had to say that aloud."
+  - *The writ:* "My Hands will let you pass with this. If you embarrass me, I shall want it back."
+  - *Amused:* "Four of you, against something that has hidden from me for half a year. I do enjoy visitors."
+  - *Asked what they are:* "I am the guardian of this city. Now, the courier. What did you make of him?"
+  - *As the judge:* "You drew steel in a house under my protection. Tell me why, and take some care over the answer."
+  - *Of time:* "The Bastion has a new cook. The last one was here for forty years. I had only just learned how he took his tea."
+  - *When Vecna is named:* "I have met him. I told him his time was done, and he put me in a cage." Then, after a moment, "It was not my finest day."
+  - *Afterward:* "You did what I could not. I intend to tell everyone that I chose you."

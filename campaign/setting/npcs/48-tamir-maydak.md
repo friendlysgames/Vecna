@@ -44,3 +44,27 @@ The freed Tamir is quick, warm and mortified, the joker of the barracks again wi
 - **Emotions.** Charmed, none beyond a flicker. Freed, shame, bewilderment and a joker's relief at being laughed with again.
 - **Motivations.** Charmed, to stand where he was told. Freed, to learn what he did and make it right with his sister and the Hands.
 - **Inspirations.** Théoden (The Lord of the Rings), a ruler freed from a whispering voice who has to learn what it made him do. Hawkeye Pierce (MASH), a barracks joker whose humor is how he holds a hard place together.
+
+## Voice
+
+*A Hand with three flat polite phrases and half of a joke, who, once freed, is a quick barracks joker who hides in a gag and then asks straight out what he did.*
+
+Two registers. **Charmed:** polite, flat and empty, with the same three phrases in the same order, and a joke that starts and stops. **Freed:** quick, warm, mortified, and the loudest voice at the Bastion's table again.
+
+- **Sound:** Charmed, level and pleasant, with no color, at a slow, even pace, and his eyes on a point beside you. Freed, bright, quick and a little hoarse, with a laugh at the end of his own sentences. When he asks what he did, the laugh goes and the pace stops.
+- **Sentence shape:** Charmed, 4 to 6 words, a polite phrase and nothing more. He gives the same three in the same order whatever he is asked. The joke, "So, a Hand, a cook and a locked pantry," comes up in the middle of a talk about the barracks and stops dead. Freed, about 15 words, joke first and the question last.
+- **Word choice:** Charmed, the Hands' courtesies: "honored guest", "the door", "please". Freed, barracks talk and nicknames. He calls the party "friends" and Ayira "Ayi". He is plain and comic in turn.
+- **Swearing:** *None · n/a · n/a* charmed; *Casual · Colourful · Phrase* freed. Said with a grin and a quick look at Ayira: "shit-stained, goat-brained", "that whole month, fuck".
+- **Personality in speech:** Charmed, he wants nothing and answers nothing. Freed, he holds a hard place together with humor, and the first thing he asks, of everyone and beginning with his sister, is what he did. He wants it told plainly and does not ask to be forgiven.
+- **Quirks:** His eyes stay on a point beside the speaker, and his right thumb works at the bead in his left cuff. Use it once per scene.
+- **Signature phrases:** Charmed: "Good evening, honored guest." "The Hands keep this door." "Please go in." Freed: "No, but listen." "So there's a Hand..."
+- **Never:** Charmed, he never answers a question, finishes the joke or looks at the speaker. Freed, he never jokes about what he did, and never says he is sorry before he knows what for.
+- **Fixed lines:** The joke's setup is fixed by the entry: a Hand, a cook and a locked pantry. The ending is not given to the charmed Tamir, and a character who finishes it gets a real smile for a moment.
+- **Sample lines:**
+  - *Charmed, greeting:* "Good evening, honored guest." And, to the next question, "The Hands keep this door." And, to the next, "Please go in."
+  - *Charmed, the joke:* "So, a Hand, a cook and a locked pantry walk into..." He stops. He looks at a point beside you.
+  - *Charmed, pressed:* "Good evening, honored guest." The same three, in the same order.
+  - *Freed, first words:* "Did I fall asleep? Ayi, was that me? Say something, I can't even tell what day it is."
+  - *Freed, the joke:* "So a Hand, a cook and a locked pantry walk in, and the Hand arrests the pantry. See? It's good. Why's nobody laughing?"
+  - *Freed, pressed:* "Don't laugh at me. Not yet. What did I do? I would like all of it, plainly."
+  - *Freed, with the party:* "A month. A fucking month. I carried what? To whom? Tell me I didn't hurt anyone."
