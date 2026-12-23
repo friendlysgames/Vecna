@@ -12,21 +12,21 @@ Lenna Orsh is an archivist of the Marquesian archive in Ank'Harel, one of the pe
 
 ## Background
 
-Orsh has served the archive longer than its High Curator has. She taught Jamil how the stacks are kept when he arrived as a new monk, and she remembers it more clearly than he would like. He has since risen above her to the High Curator's office, and she has never shown any sign of minding. She signs the reckoning of the closed stacks each month, a duty that falls to archivists, and she has never signed it without counting every shelf twice.
+Orsh has served the archive longer than its High Curator has, and she taught Jamil how the stacks are kept when he arrived as a new monk, which she remembers more clearly than he would like. He has since risen above her to the High Curator's office, and she has never shown any sign of minding. Each month she signs the reckoning of the closed stacks, a duty that falls to archivists, and she has never signed it without counting every shelf twice.
 
-Some time ago she counted a shelf and found an empty place where a folio belonged. She checked the ledger of readers and her own last count, and from them she could name the night it must have gone. She told no curator. She told one person, **Professor Neriah Quill-Ashan**, who reads in the closed stacks and has no stake in the order's politics, and she asked in confidence what a thief would want with such a folio. She did not go to the High Curator, because she was sure he knew. Nothing leaves the closed stacks without his hearing of it, and she has watched him walk past that shelf without once looking at it.
+Some time ago she counted a shelf and found an empty place where a folio belonged. She checked the ledger of readers and her own last count, and from them she could name the night it must have gone. She told no curator, only **Professor Neriah Quill-Ashan**, who reads in the closed stacks and has no stake in the order's politics, and she asked in confidence what a thief would want with such a folio. She did not go to the High Curator because she was sure he knew, since nothing leaves the closed stacks without his hearing of it and she has watched him walk past that shelf without once looking at it.
 
 ## Personality
 
-Orsh is precise in everything she does. She squares the edge of whatever lies in front of her, whether a page, a card or a glass, and she answers a question with exactly what was asked and then waits to see whether she was understood. She is not unkind, and she is generous with new monks who are frightened of the stacks. She simply sees no reason to say more than a thing needs.
+Orsh is precise in everything she does, squaring the edge of whatever lies in front of her, whether a page, a card or a glass, and answering a question with exactly what was asked before she waits to see whether she was understood. She is generous with new monks who are frightened of the stacks and sees no reason to say more than a thing needs.
 
-She is loyal to the order and to the man at its head, and she is deeply unhappy to be holding a secret that archive rule says she must not hold. She does not think he took the folio. She cannot tell why he keeps silent, and that is what disturbs her, because in her experience a person hides a loss either from shame or from someone he fears. She would rather be proved wrong about him than be forced to report him, and her days are spent hoping for a sign that she has misjudged the whole thing.
+She is loyal to the order and to the man at its head, and she is deeply unhappy to be holding a secret that archive rule says she must not hold. She does not think he took the folio, but she cannot tell why he keeps silent, and that disturbs her because in her experience a person hides a loss either from shame or from someone he fears. She would rather be proved wrong about him than be forced to report him, so she spends her days hoping for a sign that she has misjudged the whole thing.
 
 ## Connections
 
-Jamil is her old pupil and her superior, and she cannot decide whether to protect him or press him. She believes he knows about the folio. He does not know that she does. **Professor Neriah Quill-Ashan** is the only person she has told, and the Professor has kept the confidence to the letter.
+Jamil is her old pupil and her superior, and she cannot decide whether to protect him or press him. She believes he knows about the folio, though he does not know that she does. **Professor Neriah Quill-Ashan** is the only person she has told, and the Professor has kept the confidence to the letter.
 
-The curators of the archive are the people to whom the month's reckoning is read, and she dreads the day the shelf is entered as lost with no word from the High Curator beforehand. The Hands of Ord are the order's allies, and she has never had cause to deal with them herself. At the ball she keeps the order's table with Jamil. **Sahir Dovan** is one of the readers on her ledger, and she remembers him as a polite man who asked how the stacks were kept and listened to the answer.
+The curators of the archive hear the month's reckoning read, and she dreads the day the shelf is entered as lost with no word from the High Curator beforehand. The Hands of Ord are the order's allies, though she has never had cause to deal with them herself. At the ball she keeps the order's table with Jamil. She remembers **Sahir Dovan**, one of the readers on her ledger, as a polite man who asked how the stacks were kept and listened to the answer.
 
 > [!gamemaster]**DM Notes**
 >
