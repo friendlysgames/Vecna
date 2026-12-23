@@ -32,7 +32,7 @@ Vasili is his mirror, and the Creature thinks of the pair as a body and the stai
 
 He serves Vecna as the Soul Harvester, and Vecna values him for his cruelty and for the harvest and believes him wholly the Ritual's. The Creature has told him nothing of his plan, and finds that serving Vecna is a convenience. Godefroy is the Darklord of the domain in which the Creature is a prisoner, and the Creature still commands him, by keeping Godefroy's wife and daughter bound in the House and promising to free them when the work is done.
 
-The Wild Cards, who ended his rule, are the people he resents most, and his taunts go out to the party that stands in their shadow. **Escher Belasco** is one of the memories he takes out to examine. Escher loved him once, briefly, before the dread, and has never admitted it. The Creature remembers, and he will say so to Escher's daughter as a boast.
+The Wild Cards, who ended his rule, are the people he resents most, and his taunts go out to the party that stands in their shadow. **Escher Belasco** is one of the memories he takes out to examine. Escher loved him once, briefly, before the dread, and has never admitted it. The Creature remembers, and once he learns whose daughter Morana is, he says so to her as a boast.
 
 > [!gamemaster]**DM Notes**
 >

@@ -8,7 +8,7 @@
 > - **Featured in:** **The House on Gryphon Hill** (Chapter 5), **Mordent and Gryphon Hill**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
 
-Lord Wilfred Godefroy is the Darklord of Mordent and the most hated man in his own house. He is seen first as a portrait in the dining hall of the House on Gryphon Hill, a gaunt, grave nobleman in dark clothes, and a stranger could take the painting for a father who never recovered from his loss. In fact he murdered his wife and his daughter, and since his death they have haunted him, so that he now wants only for them to be gone. The Creature Strahd holds them bound in the House and promises to release them when his work is done, and a lord of the dead has agreed to serve a prisoner in his own domain for that promise. He is ashamed of the bargain but not of the crime.
+Lord Wilfred Godefroy is the Darklord of Mordent and the most hated man in his own house. He is seen first as a portrait in the dining hall of the House on Gryphon Hill, a gaunt, grave nobleman in dark clothes, and a stranger could take the painting for a father who never recovered from his loss. In fact he murdered his wife and his daughter, and they have haunted him ever since, so that he now wants only for them to be gone. The Creature Strahd holds them bound in the House and promises to release them when his work is done, and a lord of the dead has agreed to serve a prisoner in his own domain for that promise. He is ashamed of the bargain but not of the crime.
 
 ## Background
 
