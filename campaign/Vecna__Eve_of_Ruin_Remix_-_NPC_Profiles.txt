@@ -546,14 +546,14 @@ The Creature Strahd (General, including the Soul-Echo)
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
 Lord Soth (General)
 * Roleplaying Information
-   * Resonance. A condemned man who agrees with the sentence. The players should feel dread and pity together, because the monster across from them admits everything and begs for nothing. The fight is hard, and his answers in the lulls are harder to hear.
+   * Resonance. A condemned man who agrees with the sentence and has found a way to make the crime never have happened. The players should feel dread and pity together, because the monster across from them admits everything and begs for nothing. The fight is hard, and his answers in the lulls are harder to hear.
    * Emotions. Grief without self-pity, a cold that is his own doing, and a patience that has lasted three centuries. Beneath them lies his flat agreement with the curse.
-   * Motivations. To find a use for his sorrow. To go on serving the work that gives it one. To keep the song going, since he has judged that he deserves to hear it.
-   * Inspirations. Darth Vader (Star Wars), the black-armored fallen knight whose cold is the price of what he did and who goes on serving a master out of a debt he cannot repay. Kurtz (Heart of Darkness), the man who looked at the whole of himself and named it in a few words.
+   * Motivations. To have it undone, with Isolde, their son and Korinne alive in a world that he does not expect to share. To finish the machine that might do it. To keep the song going, since he has judged that he deserves to hear it.
+   * Inspirations. Darth Vader (Star Wars), the black-armored fallen knight whose cold is the price of what he did and who served a master in the hope of saving the woman he killed. Kurtz (Heart of Darkness), the man who looked at the whole of himself and named it in a few words.
 * Character Information
    * Persona. To the world, Lord Soth is the Knight of the Black Rose, a death knight whose cold fills the keep and whose name keeps the knights of Solamnia from its walls. To those who stand before him, he is a man who answers any question with one true word. Deep down, he is Loren Soth, who turned on a faithful wife and sat down on his throne when he saw it, and who has judged himself more harshly than any court did.
    * Morale. Soth never flees, never pleads and never lies. He salutes before a fight out of habit and fights without anger. Nothing a party says shakes him except Isolde's name, which stops him where he stands, and the only offer he answers is forgiveness, with "No."
-   * Relationships. Vecna gave him a use for his grief, and he serves it without complaint. Caradoc robbed him and killed for him, and Soth knows all of it and has never been asked. The banshees sing him the story of his fall each night, and he hears it out. Eleos is the one person in the party he knows, and he says his name.
+   * Relationships. He serves Vecna in secret, because a remade world might be one in which his crimes never happened. The Dragon Queen believes that he is hers. Caradoc robbed him and killed for him, and Soth knows all of it and has never been asked. The banshees sing him the story of his fall each night, and he hears it out. Eleos is the one person in the party he knows, and he says his name.
 Leedara (Guide)
 * Roleplaying Information
    * Resonance. The witness who has paid for her silence for more than three centuries and does not ask to be forgiven. The players should feel the chill of a woman who gives directions through endless tears, and then the discomfort of finding that her cold wish for Soth's suffering has a reason.
