@@ -14,7 +14,7 @@ Dame Revka Sul is a former Hand of Ord, an orc woman who spent most of her life 
 
 The Hands of Ord serve for life, and many bring their families to live at the Bastion. Revka came up through the ranks as a recruit of the city's guard and spent decades on the walls and at the gates. She taught the doors, which is the part of the work that is mostly patience, and a whole generation of the Hands learned from her how to stand still for ten hours and still notice who was lying. She knew Ayira and Tamir Maydak as children who ran through the Bastion's yards.
 
-A wound ended her service. It was not a death or a disgrace, only a stiff left shoulder and a bad winter, and J'mon released her from the Hands as a kindness. She has never forgiven it. A Hand who is released has no post and no bed in the Bastion, and nothing marks the gap except that she is called Dame now and not Hand. She calls it retirement when she is asked and glares until the subject changes.
+A wound ended her service, a stiff left shoulder after a bad winter, and J'mon released her from the Hands as a kindness. She has never forgiven it. A Hand who is released has no post and no bed in the Bastion, and nothing marks the gap except that she is called Dame now and not Hand. She calls it retirement when she is asked and glares until the subject changes.
 
 Two things have bothered her this season. A man followed her home some weeks ago and was too polite about it, and when she took him by the collar she found a green glass bead sewn in his left cuff. She kept the bead and has not told anyone. Then she noticed that one of her own, a joker named Tamir, had stopped laughing at his own jokes.
 
@@ -26,7 +26,7 @@ When J'mon enters a room, her spine straightens before she decides to stand. She
 
 ## Connections
 
-**Ayira Maydak** grew up in the Bastion under Revka's eye. Each of them has noticed the change in Tamir, and neither has said so to the other. A young Hand in a cheap cat mask is off duty and badly wants to impress Revka, and he is too frightened to go near her. She has not noticed him. She has noticed that the man holding Paddle 14 has not touched his drink all night.
+**Ayira Maydak** grew up in the Bastion under Revka's eye. Each of them has noticed the change in Tamir, and neither has said so to the other. A young Hand in a cheap cat mask is off duty and badly wants to impress Revka, and he is too frightened to go near her. She has not noticed him, though she has noticed that the man holding Paddle 14 has not touched his drink all night.
 
 Magistrate **Lorqa Danesh** says she has been to four balls in her life and that three of them ended in an arrest. She finds this accurate. She has nothing against **Lord Idris Maran**, who has lost money to her at cards, and little patience for **Lady Anshara Teveq**, who talks too much about glass. The benefactor's invitation interests her more than any of them.
 
@@ -34,7 +34,8 @@ Magistrate **Lorqa Danesh** says she has been to four balls in her life and that
 >
 > - **First meeting:** She stands in the Mask Court with her back to a wall, counting exits under her breath. Anyone who speaks to her gets a short answer and a look that goes past them to the door.
 > - **What opens her:** Ask what she has noticed, or tell her plainly that the Hands have been charmed. She asks in return that Tamir and the others come through it alive.
-> - **What she knows:** Tamir has changed. A man followed her home with a green bead on his cuff. The benefactor invited her and she came to find out who that is. **She does not know** that Tamir is charmed, that Ayira knows he carries messages, or that Sahir Dovan, the best listener in the room, is the Curator of Whispers.
+> - **What she knows:** Tamir has changed, a man with a green bead on his cuff followed her home, and the benefactor invited her and she came to find out who that is.
+> - **What she does not know:** That Tamir is charmed, that Ayira knows he carries messages, or that Sahir Dovan, the best listener in the room, is the Curator of Whispers.
 > - **What she hides:** The bead, which she carries in a pouch. She holds none of the chapter's secrets.
 > - **Her favor:** She plants herself on the Gallery Stair and takes hold of the lifter bare-handed when the key goes. She asks for no steel and draws none, so the Hands do not step in.
 > - **If left alone:** She buys the Weeping Ledger to see who minds losing it. At the Interlude she follows Paddle 14 and loses him in the crowd. Once she has seen who minds, she will give the Ledger to whoever the party names.

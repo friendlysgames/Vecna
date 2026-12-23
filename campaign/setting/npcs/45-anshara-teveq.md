@@ -8,7 +8,7 @@
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Lady Anshara Teveq is an elf widow of Ank'Harel who collects glass and maps and is bored by nearly everything else. At the masked ball she wears a moth of smoked glass and guesses aloud who people are under their masks, usually correctly and always before they have introduced themselves. She is dry, funny and bored by flattery, and she is delighted by honest rudeness. She came to buy back one lot, the Weeping Ledger, before anyone examines the papers that came with it.
+Lady Anshara Teveq is an elf widow of Ank'Harel who collects glass and maps and is bored by nearly everything else. At the masked ball she wears a moth of smoked glass and guesses aloud who people are under their masks, usually correctly and always before they have introduced themselves, and she came to buy back one lot, the Weeping Ledger, before anyone examines the papers that came with it.
 
 ## Background
 
@@ -34,7 +34,8 @@ She loves glass for its honesty. It breaks when it is struck and never pretends 
 >
 > - **First meeting:** She stands near the Mask Court's glassware, tapping a fingernail on a goblet. She guesses a character's identity within a sentence of meeting them and says it aloud, kindly or not.
 > - **What opens her:** Say something true and unflattering, or ask about her glass and listen to the answer. She asks in return that the party keep the papers from the Professor.
-> - **What she knows:** She sold the Ledger with forged papers. The buyer wrote left-handed and wanted no receipt. She ordered stone for a private strongroom. **She does not know** who the buyer was, that the buyer is Sahir Dovan, or that Sahir Dovan is the Curator. She does not know about the new wall in the Pavilion's cellar, or that her own order makes her look responsible for it.
+> - **What she knows:** She sold the Ledger with forged papers, the buyer wrote left-handed and wanted no receipt, and she ordered stone for a private strongroom.
+> - **What she does not know:** Who the buyer was, that the buyer is Sahir Dovan, or that Sahir Dovan is the Curator. She does not know about the new wall in the Pavilion's cellar, or that her own order makes her look responsible for it.
 > - **What she hides:** Her husband's forgery, and the workshop she means to wall up. She holds none of the chapter's four secrets.
 > - **Her favor:** Shown the courier's note in the Curator's hand, she knows the handwriting and says so. It was the hand that bought the Ledger and asked for no receipt. That narrows the guest list for the party.
 > - **If left alone:** She loses the Ledger to Dame Revka and spends the Interlude alone on the Gallery Stair.
