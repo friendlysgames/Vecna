@@ -51,3 +51,27 @@ His sanitarium takes in the village's frightened, and the town's rumors reach hi
 - **Emotions.** Curious, professional and slightly dismissive of anything he cannot examine, with a real concern for his patients. Under that, fear, which he treats as a symptom.
 - **Motivations.** To find a natural explanation for what he has seen. To treat his patients and keep them safe. To keep the notes locked away and to learn, if he can, whether he needs to unlock them.
 - **Inspirations.** Van Helsing (Dracula), a learned physician who has seen enough to doubt his doubts, played as a skeptic who has not yet been convinced. Dana Scully (The X-Files), who answers every impossibility with a rational cause and is honest enough to notice when the cause stops fitting.
+
+## Voice
+
+*A dry, brisk alienist who explains everything with numbered causes, condescends with charm and hides in Latin when he is truly afraid.*
+
+- **Sound:** Crisp, light and a little nasal, at a brisk pace, the voice of a man used to being the cleverest in the room. He lowers it for a diagnosis. When frightened it speeds up and goes flat.
+- **Sentence shape:** 14 to 18 words, with a subordinate clause or two, and a cause given in numbers ("one, the damp; two, the hour; three, the suggestion"). He answers with an explanation nobody asked for, and finishes it before anyone interrupts.
+- **Word choice:** Clinical and courtly. "In my professional opinion", "the patient presented with", "a perfectly ordinary cause", "I'd venture". He calls strangers "sir" and "madam", and he asks a colleague to call him Germain.
+- **Swearing:** *Triggered · Euphemist · Clipped.* A euphemist ("Bother", "Dear me", "Good heavens") until truly frightened, and then one plain word, which he does not repeat. "Shit."
+- **Personality in speech:** He is courteous to a patient and patronizing to everyone else. Frightened, he retreats into case notes and Latin. Treated as a colleague, he thaws at once, turns frank and is suddenly funny. He asks only to be told, afterward, what the cause was.
+- **Quirks:** He takes off his wire spectacles and polishes them on the end of his string tie when he is about to say something he does not believe. Use it once per scene.
+- **Signature phrases:** "In my professional opinion." "A perfectly ordinary explanation." "The patient presented with..."
+- **Never:** He never takes the pendulum out, calls the notes a secret or admits he fears them. He never offers to join the party.
+- **Fixed line:** "Under mesmerism he answered in two voices. The second knew my name, and my mother's. I wrote it down and I locked it away, and I will thank you not to call it science." (To a colleague who asks about the notes he has not published. At the funeral, if no one has asked before.)
+- **Sample lines:**
+  - *Greeting:* "Good afternoon. If you've come about a ghost, I'm obliged to tell you that in this village they are nearly always the cheese. Please, take a chair."
+  - *Business:* "Mass hysteria, in my professional opinion. One, the damp. Two, the dark. Three, a village with nothing to do of an evening but frighten itself."
+  - *The grinding stone:* "Three patients have told me of heavy carts at night, and stone grinding, up by the mausoleum. A shared nightmare. It's quite common. I looked it up."
+  - *To a colleague:* "Call me Germain. I'm so tired of being told my theories are very interesting by people who mean they are very wrong."
+  - *Giving up the rod:* "His, is it? He told me it was cursed. I told him it was quartz. Take it, and do let me know which of us was right."
+  - *Frightened:* "The patient presented with... with a second... *vox altera*, I wrote, as though Latin would help. Shit. Pardon me. Would you close that door?"
+  - *Of the notes (fixed):* "Under mesmerism he answered in two voices. The second knew my name, and my mother's. I wrote it down and I locked it away, and I will thank you not to call it science."
+  - *At the funeral, told the truth:* "Then it wasn't an illness." He polishes his spectacles for some time. "I had so hoped to be cleverer than this."
+  - *Of the rod, at the funeral:* "Destroyed. I see. I shall write it down as lost. I'd dusted it every Sunday, you know."

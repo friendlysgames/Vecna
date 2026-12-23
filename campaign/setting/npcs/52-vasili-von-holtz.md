@@ -60,3 +60,38 @@ He owes d'Honaire a debt he cannot repay, since the doctor kept him in a quiet r
 - **Emotions.** All of it is held behind a perfect calm. Fear of himself, a careful tenderness toward Virginia, a numbness he hates and a guilt that has no clear object. Under them is the steadiness of a man who has decided how he will end.
 - **Motivations.** To end the Creature. To deserve Virginia. To make a few memories that belong only to him. To say what Strahd did, plainly, to the people he did it to.
 - **Inspirations.** Angel (Buffy the Vampire Slayer), a monster with a conscience who knows the debt cannot be paid and tries to pay it anyway. Dr. Jekyll (Strange Case of Dr Jekyll and Mr Hyde), the decent half who understands that the other half will win unless he ends it.
+
+## Voice
+
+*A careful, quiet, apologetic man who says "the man I was" of the monster, delights in soup and weather, and, when he forces himself to say "I," goes short.*
+
+- **Never lies, never loses composure:** The one trait he and the Creature both kept. He does not weep, stammer or raise his voice, even at the end. Grief is a longer pause and then the same level tone. When he leaves something out, he says so if asked.
+- **Sound:** Quiet, level and a little hoarse, at a slow pace with stops in it, because he checks that each sentence is true before it goes out. With someone kind he leans in and the sentences run longer. With someone hostile he is formal, exact and brief.
+- **Sentence shape:** 10 to 14 words, whole and plain. He turns a question over before he answers, and he stops when he has finished a thought. When he says "I" of Strahd's deeds, the sentence drops to 3 to 5 words and does not explain itself.
+- **Word choice:** Educated and courteous. "Forgive me", "you are kind", "the man I was", "I should say", "if you would". He thanks servants thoroughly. Small things draw him out: weather, soup, the color of the sea. He uses contractions with the kind and few with the hostile.
+- **Swearing:** *Never · n/a · n/a.* Strahd did enough of that.
+- **Personality in speech:** He tells the truth, and stops a little short of the end of a subject when he is leaving something out. Nobody in the village has asked him about it. His humor is against himself and arrives sideways. He asks nothing for himself. He gives the same facts to the kind and the hostile, and the voice is the only thing that changes.
+- **Quirks:** When he finishes a thought he lays the pencil down square to the edge of the daybook. Use it once per scene.
+- **Signature phrases:** "Forgive me." "You are kind to come." "The man I was."
+- **Never:** He never lies and never loses his composure. He gives no orders, asks for no forgiveness and doesn't speak of Morana's mother. He never says aloud that he is afraid of Virginia learning the truth.
+- **Fixed lines:** "I am Strahd. Or what's left of him." (the confession). "To wear my happiness like a crown." (reading the missing page). "It ends now." (the machine).
+- **Shared with the Creature:** "Forgive me." "You are kind to come." "It has been raining since noon." He means them. (Change the weather to whatever it is that day, because it has to be true.) The pair of them sound like one man twice, and the difference is whether anyone is being watched.
+- **Sample lines:**
+  - *Greeting:* "Forgive me. You are kind to come. It has been raining since noon. I wrote it down. I like to."
+  - *Leaving the parlor:* "You must forgive me. I find I can't stay. Welcome to Heather House, all of you."
+  - *Offering the chair:* "Please, take the better chair. Water? I'll pour. I find I'd rather be useful than sit."
+  - *The confession (fixed):* "I am Strahd. Or what's left of him."
+  - *Of the man he was:* "The man I was kept your father in the castle and called it a kindness." He stops. "I kept him. I did that."
+  - *At Morana's name:* "Belasco." He puts the pencil down. "Forgive me. I knew a man of that name. I should tell you how."
+  - *Humor, against himself:* "I thanked the coat stand this morning. I had my mind on something else. Mistress Ardent saw, and I think it's made things worse."
+  - *Reading the missing page (fixed):* "'To wear my happiness like a crown.' That is what I wrote. Of course it is."
+  - *With the kind:* "It was leek soup today. I wrote that down too. I have several hundred years of someone else's dinners, you see, and I'd like a few of my own."
+  - *With the hostile:* "You may have every fact I hold. I ask nothing for them. The Creature has the machine. I do not know where."
+  - *Asked what he is leaving out:* "Yes, there's more. It belongs to your father, and I think he should be the one to tell you."
+  - *Asked why he never told Virginia:* "I have never lied to her. I have been very careful about where I stop talking, and I'm not proud of how good I am at it."
+  - *Ending the machine (fixed):* "It ends now."
+  - *Last words to Virginia, warm:* "You never asked. I think you knew, and you let me have the year anyway. I'm sorry. Thank you for the arguments."
+  - *Last words to Virginia, formal:* "You did not ask, and I should have told you. I am sorry for it. It was a good year."
+  - *To the party, before he goes:* "Thank you. Thank you for giving me a chance to choose who I would be."
+  - *Message for Escher, warm:* "Escher, the man who kept you is gone. What is left of him is sorry, and he wanted you to know."
+  - *Message for Escher, formal:* "The man who kept you is gone. What remains of him is sorry. He has nothing to add."

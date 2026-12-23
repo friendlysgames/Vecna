@@ -57,3 +57,27 @@ The Weathermays are his wife's kin, and they are the family that buried him amon
 - **Emotions.** Contempt, shame at serving, a quiet fear of his own family and an exhausted wish for silence. Gratitude, when it comes, is brief and has nothing under it.
 - **Motivations.** To be rid of the haunting that is his punishment. To free the dead he fears from the Creature's hold, and to be free of the Creature's orders. To be left alone in a quiet that he does not yet know he cannot bear.
 - **Inspirations.** Jack Torrance (The Shining), a man whose violence was always his own and whose house keeps the record of it. Jacob Marley (A Christmas Carol), a dead man in chains who knows exactly what put him there and has no use for pity.
+
+## Voice
+
+*A cold, abrupt Darklord who gives orders to servants who are not there, names nobody, asks nothing and stops mid-sentence at a child's laugh.*
+
+- **Sound:** Low, dry and clipped, pitched to carry down a long hall, with no warmth in it and no hurry. He looks past whoever he is ordering. When the laugh comes, he stops mid-sentence.
+- **Sentence shape:** 4 to 9 words, finished, in the imperative or the flat statement. He asks no questions. He says what you want and then refuses it. He breaks off mid-sentence at a child's laugh and starts a different sentence, and the first is never finished.
+- **Word choice:** Old, aristocratic and cold. "Leave", "the house", "the dead", "that creature", "it will not serve". He uses no names for anyone, not even his own wife and daughter, and calls the party "you". Of the crime he says "what happened in the house" and nothing more.
+- **Swearing:** *Triggered · Colourful · Phrase.* Only about the Creature, old-fashioned, vicious and cold: "That whoreson carrion." "Damned upstart."
+- **Personality in speech:** He is vain and tired. He refuses before he is asked, and he answers a plea with a dismissal. Once the party has met his dead he is no kinder, only direct. He asks nothing for himself beyond "End it", and never says sorry. Turned, he thanks in as few words as he can manage.
+- **Quirks:** A child's laugh somewhere in the house stops him mid-sentence. Use the laugh once per scene, and let him look past whoever he is ordering the rest of the time.
+- **Signature phrases:** "Leave." "It will not serve." "What happened in the house."
+- **Never:** He never says he killed anyone, begs, asks forgiveness or speaks of method.
+- **Fixed line:** "what happened in the house" (his only name for the crime, said as he will say it every time).
+- **Sample lines:**
+  - *Order to leave:* "You are not wanted. Leave the hall. Leave the house. You will not like..." He stops. A beat. "The portrait stays. Go."
+  - *Refusing a question:* "You want answers. I keep none for trespassers. The door is where you left it."
+  - *Of the crime:* "I will not speak of what happened in the house. Do not ask again."
+  - *Once they have met his dead:* "You have been upstairs. Then you know what he holds. I will answer. Be brief."
+  - *How a prisoner is freed (the secret):* "The Dark Powers let a man out on terms. Break them, and the Mists take him back."
+  - *Of the Creature:* "That whoreson carrion. My prisoner. He gives me orders in my own hall, and the servants hear it."
+  - *If he turns, thanks:* "It is quiet." He listens to it. "You have my thanks. Do not make me say it twice."
+  - *If he does not turn, rising to fight:* "I told you to leave. I do not enjoy repeating myself. Up, all of you. See them out."
+  - *The laugh:* "There is no one else in this..." A child laughs, somewhere above. He does not turn his head. "The door is behind you."
