@@ -40,6 +40,7 @@ Two registers. As **Sahir Dovan** (he/him) it is warm, unhurried and curious abo
 - **Fixed lines:** They read the courier's note aloud, and it ends "I will take delivery in person." If the party holds the brass scale afterward, they say, "Keep it."
 - **Sample lines:**
   - *Greeting:* "Welcome to Ank'Harel. I am J'mon Sa Ord. You came in without knocking, and I confess I am curious how."
+  - *Mistaking the party:* "You will be from Whitestone. Lord Percival wrote that he was indisposed. He did not mention that he was sending anyone, which is like him."
   - *Testing a claim:* "You are certain of this? How do you know it? I have been lied to by some very sincere people."
   - *Business:* "There is a thief in my city and I cannot find it. It has been a long while since I had to say that aloud."
   - *The writ:* "My Hands will let you pass with this. If you embarrass me, I shall want it back."
