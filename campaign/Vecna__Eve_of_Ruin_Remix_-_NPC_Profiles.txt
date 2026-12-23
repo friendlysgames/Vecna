@@ -546,14 +546,54 @@ The Creature Strahd (General, including the Soul-Echo)
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
 Lord Soth (General)
 * Roleplaying Information
-   * Resonance. An iconic, epic-level threat. The players should feel the weight of his legend. He is not a ranting villain, but a cold, silent, and inexorable force of death and sorrow. His presence should be chilling.
-   * Emotions. Eternal sorrow, cold rage, profound apathy, a flicker of his old knightly pride when challenged by worthy foes.
-   * Motivations. To fulfill his duty to Vecna, perhaps as a way to find meaning or release from his curse. To wallow in his own misery and drag others down with him. To defend his cursed keep from all intruders.
-   * Inspirations. The Lich King (World of Warcraft), Darth Vader (Star Wars). A tragic, fallen knight of immense power.
+   * Resonance. A condemned man who agrees with the sentence. The players should feel dread and pity together, because the monster across from them admits everything and begs for nothing. The fight is hard, and his answers in the lulls are harder to hear.
+   * Emotions. Grief without self-pity, a cold that is his own doing, and a patience that has lasted three centuries. Beneath them lies his flat agreement with the curse.
+   * Motivations. To find a use for his sorrow. To go on serving the work that gives it one. To keep the song going, since he has judged that he deserves to hear it.
+   * Inspirations. Darth Vader (Star Wars), the black-armored fallen knight whose cold is the price of what he did and who goes on serving a master out of a debt he cannot repay. Kurtz (Heart of Darkness), the man who looked at the whole of himself and named it in a few words.
 * Character Information
-   * Persona. He is a silent, brooding figure of dread, the Black Rose Knight. To his undead garrison, he is their absolute master. Deep down, he is a soul trapped in an eternal prison of his own making, forever reliving his betrayal and loss.
-   * Morale. He is a death knight and knows no fear. He will commit his full power to destroying any who invade his sanctum, seeing them as nothing more than an annoyance to be extinguished. He will fight to the bitter end.
-   * Relationships. A general of Vecna. Master of Dargaard Keep and its undead garrison.
+   * Persona. To the world, Lord Soth is the Knight of the Black Rose, a death knight whose cold fills the keep and whose name keeps the knights of Solamnia from its walls. To those who stand before him, he is a man who answers any question with one true word. Deep down, he is Loren Soth, who turned on a faithful wife and sat down on his throne when he saw it, and who has judged himself more harshly than any court did.
+   * Morale. Soth never flees, never pleads and never lies. He salutes before a fight out of habit and fights without anger. Nothing a party says shakes him except Isolde's name, which stops him where he stands, and the only offer he answers is forgiveness, with "No."
+   * Relationships. Vecna gave him a use for his grief, and he serves it without complaint. Caradoc robbed him and killed for him, and Soth knows all of it and has never been asked. The banshees sing him the story of his fall each night, and he hears it out. Eleos is the one person in the party he knows, and he says his name.
+Leedara (Guide)
+* Roleplaying Information
+   * Resonance. The witness who has paid for her silence for more than three centuries and does not ask to be forgiven. The players should feel the chill of a woman who gives directions through endless tears, and then the discomfort of finding that her cold wish for Soth's suffering has a reason.
+   * Emotions. Shame, exhaustion and a grief that has run so long it has become manner, with a narrow, bitter sense of justice about Soth, awe and fear in front of Eleos, and a temptation to see Soth forgiven that comes with disgust at herself for hoping it fails.
+   * Motivations. To see Soth go on paying without Krynn paying with him. To stop the song that feeds the machine. To keep watch over Isolde's bones. To say, once, what she did not say.
+   * Inspirations. Miss Havisham (Great Expectations), a woman who stopped every clock on the night her life broke and keeps the house exactly as the wound left it. Severus Snape (Harry Potter), for a guilt that does the right thing coldly and wants no thanks for it.
+* Character Information
+   * Persona. To the world, Leedara is a weeping spirit under the fallen chandelier who gives plain directions and never raises her voice. To those she trusts, she is exact and unhurried, and she answers every question she can. Deep down, she is the one of Isolde's companions who knew the accusation was false and stood silent beside the others, and she has let Soth think she agreed for more than three centuries.
+   * Morale. Leedara never flees the Great Hall and never sings again, because her voice could kill. She does not lie, and she does not push, so that pressure only makes her quieter. Kindness shakes her more than threats do, and an offer of mercy for Soth tempts her and shames her in the same moment.
+   * Relationships. Soth is the man she wronged by silence, and he counts her among his accusers. Isolde is the friend whose bones she watches. Marantha despises her and fears what she might say, and Gisela and Joanna believe the lie that she will not sing. Eleos she treats with awe and shame, for he helped to bring Mishakal back.
+Caradoc (Seneschal of Dargaard Keep)
+* Roleplaying Information
+   * Resonance. The charming liar in a house of the honest dead. The players should enjoy him and distrust him together, and feel the floor tilt when the jokes stop.
+   * Emotions. Vanity, appetite and a courtier's ease, with fear underneath that surfaces only when Korinne or the journals are named. Contempt for his master, who has never lied to him.
+   * Motivations. To see the three journals burned. To walk out of the keep in a living body with a clean name. To keep his master from learning how much has been taken, though his master already knows.
+   * Inspirations. Petyr Baelish, Littlefinger (A Song of Ice and Fire), who is charming and useful and always angling for a seat that is not his. Loki (the Marvel films), whose wit is a way of staying out of reach of what he has done.
+* Character Information
+   * Persona. To the world, Caradoc is a witty, gallant ghost in a knight's armor who plays a silent piano and offers guests a bargain. To those he is trying to use, he is warm, quick and generous with promises he does not mean. Deep down, he is a steward who killed a woman with his own dagger and has been afraid of being named ever since.
+   * Morale. Caradoc avoids a fight, bargains when he cannot, and hands the dangerous work to others. His jokes fail when Korinne or the journals come up, and a flat, sudden courtesy takes their place. He lies freely about everything except what the journals hold, which he cannot bring himself to deny when it is put in his hands.
+   * Relationships. Soth is his master and the one man he cannot charm, and he does not know that Soth has always known. Marantha answers to Soth, and he cannot command her. Gisela and Joanna still obey him. Leedara frightens him, and Lorry Wanwillow covets his medallion. Eleos he greets warmly, and keeps a chair between them.
+Lorry Wanwillow (Ally or danger)
+* Roleplaying Information
+   * Resonance. The cheerful neighbor at the edge of the grave. The players should laugh, like her, and then feel a chill that they cannot place, because nothing she said sounded different from the rest. The loneliness underneath is real, and it is what should stay with them afterward.
+   * Emotions. Delight, restless curiosity, a lonely hunger she does not name and a puzzled hurt when anyone recoils. She has no real sense of why people are afraid.
+   * Motivations. To have a friend who cannot leave. To get the medallion from Caradoc's treasure room without meeting the golem. To be good company, and to be forgiven her manners without having to explain them.
+   * Inspirations. Claudia (Interview with the Vampire), a small, bright creature made into a predator, whom nobody ever taught what a life is worth. Luna Lovegood (Harry Potter), a sweet, strange girl who says unsettling things in a dreamy voice and does not know that they are unsettling.
+* Character Information
+   * Persona. To the world, Lorry is a small, pale kender with a hoopak and pockets full of other people's things, who is delighted to meet you. To those who sit and listen, she is a talkative, generous friend who gives away buttons and tells long stories about her life. Deep down, she is a lonely creature who was bricked into a wall for fifty years and wants someone who cannot leave.
+   * Morale. Lorry fights with her hoopak and her teeth, and she never plans anything cruel. If she is given the medallion, she stays loyal until Soth is beaten. If she is refused, she is hurt first and then dangerous, and she may simply go and fetch it herself.
+   * Relationships. Alstare Bellis made her and walled her up, and she forgives him easily. She calls Lord Soth "Grandpa Soth" without having met him, and Caradoc keeps the treasure she wants. The dead in the crypts are her listeners, and Morana, who speaks with them, is the best news she has had in two centuries.
+Marantha (Banshee of Lord Soth)
+* Roleplaying Information
+   * Resonance. The guest who is delighted to see you and enjoys every word that follows. The players should feel the pleasure of being flattered and baited by a woman who is entirely at ease in a place built from her own lie, and the cold when they understand what she did.
+   * Emotions. Amusement, spite, a hunger for an answer that never comes and a fear of Leedara's voice, with a refusal behind the performance to admit what she has made.
+   * Motivations. To have been right about Isolde. To be answered by Soth, once. To keep the song going, and to keep her sisters believing it.
+   * Inspirations. Iago (Othello), a patient talker who ruins a house with a few quiet remarks and cannot stop himself from explaining how clever it was. Cersei Lannister (Game of Thrones), ambition worn as a style and spite that outlasts every reason for it.
+* Character Information
+   * Persona. To the world, Marantha is a lovely, glowing spirit with a smirk, guarding the west door of Soth's study as if it were her own parlor. To those who talk with her, she is amused and honeyed, quick to take any taunt and slow to end a conversation. Deep down, she is the one who pushed Isolde onto Soth's horse and then told him the lie, and she is the only one of the three who remembers that it was one.
+   * Morale. Marantha never retreats from her post and never apologizes. She cannot refuse a taunt, so she answers before she attacks, and she attacks once the talking is done. Being ignored hurts her more than being struck, and the sound of Leedara's name makes her smirk slip.
+   * Relationships. Soth never answers her mockery, and she has never forgiven him for it. Gisela and Joanna are her sisters in the choir, and they believe what she only remembers. Leedara she despises for going quiet and is a little afraid of. Caradoc cannot command her, since Soth set her post, and she finds him ridiculous.
 Chapter 7: Tomb of Wayward Souls
 Rerak
 * Roleplaying Information
