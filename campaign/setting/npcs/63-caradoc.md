@@ -12,7 +12,7 @@ Caradoc was Lord Soth's seneschal and is now the ghost of Dargaard Keep, a charm
 
 ## Background
 
-Caradoc ran the household of Dargaard Keep for the Knight of the Rose who ruled Knightlund, and he ran it to his own profit. For years he skimmed his master's revenue and kept the ledger in his study, and he had murdered the two half-siblings who might have claimed the keep, to his master's advantage. When Lord **Soth** was condemned in Palanthas, Caradoc ordered the knights to attack at the rescue. He never doubted that a man could be useful to a lord and be paid for it twice.
+Caradoc ran the household of Dargaard Keep for the Knight of the Rose who ruled Knightlund, and he ran it to his own profit. For years he skimmed his master's revenue and kept the ledger in his study, and he had murdered the two half-siblings who might have claimed the keep, to his master's advantage. When Lord **Soth** was condemned in Palanthas, Caradoc ordered the knights to attack at the rescue. He saw nothing wrong in being paid twice for the same service, once by the lord and once by himself.
 
 When Korinne Gladria bore a stillborn child, deformed, Soth in a rage told his seneschal to see to her and left the room. Caradoc took the words as an order and killed her with his own plain dagger, a steward's blade, not a knight's, and had her and the child burned before anyone could look. The household whispered, but he let no one see the room. The courts convicted Soth of the murder, and the histories agree with them. In the months before Soth set out for Istar, Caradoc had also been hinting to his master that Isolde, the elf whom Soth had brought home to be healed, was unfaithful to him. When three of her old companions met Soth on the road and told him the same lie, Soth was ready to believe it.
 
@@ -22,7 +22,7 @@ The Cataclysm made Caradoc a ghost, bound to the keep. He can go beyond the gate
 
 Caradoc is a performer who greets a guest as a host does, takes the measure of whoever appears to be in charge, flatters that person first and finds his own jokes the best in any room. He is vain in small things, such as his armor, his hair, his bronze statue of himself as a fey in the hall of the Table of Oaths and the way he likes to be seen to cross a floor. His lies are fluent and rarely told for a reason that matters, and a visitor who catches one is invited to find it funny. Beside Soth, who has never lied about himself, he looks like the keep's one living man.
 
-The wit stops when the journals come up, and it stops completely at Korinne's name. A fear he does not admit comes out of him then, in a flat courtesy that comes without warning, and the smirk goes with it. He avoids a fight when he can, bargains where he cannot, and hands the dangerous work to others. His plans for the keep are always for himself, and when Soth falls he means to take the nearest living body, which he has never doubted should be somebody else's.
+The wit stops when the journals come up, and it stops completely at Korinne's name. A fear he does not admit comes out of him then, in a flat courtesy that comes without warning, and the smirk goes with it. He avoids a fight when he can and bargains when he cannot, and he hands the dangerous work to others. His plans for the keep are always for himself, and he has never doubted that the living body he will need when Soth falls should belong to someone else.
 
 ## Connections
 
