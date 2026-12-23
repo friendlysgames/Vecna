@@ -483,37 +483,66 @@ Tamir Maydak
    * Morale. Charmed, he holds his post until told otherwise, opens the left door to the rear-guard at the end of the night and fights beside them if they fight. He is subdued and never killed. If Ayira moves him off the door, he neither opens it nor fights. Freed, he is shaken and mortified and wants the whole of what he did told to him plainly.
    * Relationships. He is the younger brother of Ayira Maydak, who fears he was bought, and a Hand of Ord raised in the Ord Bastion. Dame Revka Sul has noticed that he no longer laughs at his own jokes. The Curator of Whispers has used him as a messenger for a month, and he does not know it.
 Chapter 5: Death House (Remixed to The House on Gryphon Hill)
-(Profiles for both Strahds are in the previous document)
-Lord Byron Weathermay
+Lord Byron Weathermay (Quest-giver)
 * Roleplaying Information
-   * Resonance. The concerned father and quest-giver. The players should see him as a good, noble man trapped by circumstances beyond his control—his physical limitations and the supernatural threat to his daughter.
-   * Emotions. Fatherly love, worry, suspicion, frustration at his own helplessness.
-   * Motivations. To protect his daughter, Virginia. To uncover the truth about Count Strahd and the evil at Gryphon Hill before he allows the marriage.
-   * Inspirations. Professor X (X-Men), a powerful and intelligent leader confined to a wheelchair.
+   * Resonance. The old swordsman who now rules by asking questions. The players should feel that he is capable and used to authority, that he is frightened for his daughter, and that he treats them as people whose time and numbers he respects. He sends them because he cannot go himself.
+   * Emotions. Publicly he is confident, courteous and diplomatic. Privately he is fearful, protective and a little paranoid, and he mourns Elise more than he shows. He resents having to wait for news, and the resentment shows as discipline.
+   * Motivations. To keep Virginia safe. To learn what is changing Mordentshire and to put an end to it. To keep his family's name and line intact. To learn the truth about the man who will marry his daughter before he gives her away.
+   * Inspirations. Charles Xavier (X-Men), a brilliant man who uses a wheelchair, and who answers for every student he sends into danger.
 * Character Information
-   * Persona. He is a proud, noble lord, though his disability has tempered his pride with weariness. To his daughter, he is a loving father. Deep down, his old warrior's spirit chafes at his inability to act directly.
-   * Morale. He cannot fight but is a keen strategist. He will provide the PCs with resources, information, and support, acting as their patron.
-   * Relationships. Father of Virginia Weathermay. He is the potential father-in-law to the Alchemist Strahd, whom he is deeply suspicious of.
-Lady Virginia Weathermay
+   * Persona. To the world, Byron is the lord of Heather House and magistrate of Mordentshire, a broad, ruddy man in a wheelchair who leaves daily rule to the mayor and is trusted and pitied in equal measure. To those he receives, he is a courteous commander who asks how many, how armed and how far, and pays what he promises on the day he promises it. Deep down, he is a former swordsman afraid of failing his daughter, who likes the man she will marry and cannot make himself trust him.
+   * Morale. Byron never raises his voice and never begs. Fear for Virginia makes him more orderly, with more guards and the same question asked twice. Wounded, he is clear-headed and gives the whole account the moment someone tends him. If shown proof about Vasili, he acts at once.
+   * Relationships. Lady Virginia Weathermay is his only child and his reading companion. Vasili von Holtz is her fiancé, whom he likes and does not trust. Mistress Ardent shares his doubts. Docteur d'Honaire is his physician. Estelle Godefroy was born a Weathermay, and he was brought up to blame Lord Wilfred Godefroy for her death and never to speak his name.
+Lady Virginia Weathermay (Ally)
 * Roleplaying Information
-   * Resonance. The innocent heart of the conflict. The players should see her as the person they need to protect, the reason the stakes are so personal. Her love for the Alchemist and her terror of the Creature should be palpable.
-   * Emotions. Love, fear, confusion, loyalty.
-   * Motivations. To marry the Alchemist Strahd, whom she loves. To understand and overcome the shared trauma and memory loss that haunts them. To be free of the terror emanating from Gryphon Hill.
-   * Inspirations. Mina Harker (Dracula), the virtuous woman targeted by the vampire and central to the conflict between good and evil.
+   * Resonance. The perceptive young woman who has chosen to love a man with a secret. The players should feel that she sees more than she says, that her silence costs her something every day, and that she will take the truth if she is offered it with respect.
+   * Emotions. Publicly she is polite, composed and a little distant. Privately she is anxious, loving and braced for a loss she has not named, with a stubbornness that surprises people. The dread of the hill is a physical thing for her, felt in the stomach.
+   * Motivations. To keep Vasili. To keep her father and the household safe. To know the truth about the hill without being the one to ask for it. In the end, to take up her family's duty and to be strong enough to carry it.
+   * Inspirations. Mina Harker (Dracula), an educated woman who keeps her head and her loyalty when the horror reaches her door and who will not be shielded from the truth. Jane Eyre (Jane Eyre), a plain-spoken woman who weighs what she has been told against what she knows and chooses her course with her eyes open.
 * Character Information
-   * Persona. She is a kind, intelligent, and noble lady. To the Alchemist, she is a devoted and loving fiancée. Deep down, she is terrified by the inexplicable events and the darkness she senses, but her love for Strahd gives her strength.
-   * Morale. She is not a warrior but possesses a strong will. She will face fear to help the Alchemist or the PCs if she believes it is the right thing to do.
-   * Relationships. Daughter of Lord Byron. Fiancée of the Alchemist Strahd. The target of the vampire Creature Strahd's desires.
-Docteur Germain d'Honaire
+   * Persona. To the world, Virginia is the Lady of Heather House, who runs the estate's business beside her father, rides to the hunt and has refused every suitor in the village but one. To those she trusts, she is gentle, well read and exact, a woman who notices what is left unsaid and says that she noticed. Deep down, she knows her fiancé is hiding something and has chosen not to ask, because she fears the answer will take him and fears more that it will not.
+   * Morale. Virginia does not faint or flee. Chained and frightened, she answers anyone who is kind to her in a few plain words. Told the whole truth, she stands with Vasili. Pushed or handled, she gives a polite refusal and waits.
+   * Relationships. Lord Byron Weathermay is her father and her fixed point. Vasili von Holtz is her fiancé. Mistress Ardent, who grew up beside her, loves her and distrusts him. Lady Elise, her mother, is ten years dead, and her white gold armlets were hers. The Creature Strahd wants what made Vasili happy, and she is that.
+Vasili von Holtz (The Alchemist Strahd, Ally)
 * Roleplaying Information
-   * Resonance. The man of science in a world of superstition. He provides a unique, non-magical key to unlocking a supernatural mystery. The players should see him as a slightly skeptical but ultimately crucial tool.
-   * Emotions. Academic curiosity, professional skepticism, intellectual intrigue, a touch of fear when confronted with undeniable proof of the supernatural.
-   * Motivations. To test and prove his theories of mesmerism. To understand the fascinating mental maladies affecting the Alchemist and Virginia. To help his patients.
-   * Inspirations. Abraham Van Helsing (Dracula), the academic whose specialized knowledge becomes the key to fighting the monster.
+   * Resonance. The kind, frightened half of a monster. The players should feel pity and unease together, as they sit across a table from a man who wears the face of the villain the Wild Cards fought and is trying to be someone else. His help is real, and so is the fact that he cannot be saved.
+   * Emotions. Fear of himself, a careful tenderness toward Virginia, a numbness he hates and a guilt that has no clear object. Under them is the steadiness of a man who has decided how he will end.
+   * Motivations. To end the Creature. To deserve Virginia. To make a few memories that belong only to him. To say what Strahd did, plainly, to the people he did it to.
+   * Inspirations. Angel (Buffy the Vampire Slayer), a monster with a conscience who knows the debt cannot be paid and tries to pay it anyway. Dr. Jekyll (Strange Case of Dr Jekyll and Mr Hyde), the decent half who understands that the other half will win unless he ends it.
 * Character Information
-   * Persona. He is a scholarly, professional physician. To his patients, he is a caring, if slightly detached, doctor. Deep down, he is fascinated by the unknown and eager to push the boundaries of knowledge, even if it frightens him.
-   * Morale. He is a non-combatant and will avoid physical danger at all costs. His bravery lies in his willingness to confront the darkest corners of the mind.
-   * Relationships. He is the local physician. He becomes a key consultant for the PCs and the Alchemist.
+   * Persona. To the world, Vasili is a quiet, well-mannered scholar who lodges at Heather House and is engaged to Virginia Weathermay. To those he trusts, he is a careful, gentle man who thanks everyone too thoroughly and writes down one ordinary thing every day. Deep down, he is the good half of Strahd von Zarovich, who remembers the deeds as if through glass and is horrified by how little he feels.
+   * Morale. Vasili never fights for himself and never runs from what he has to do. Fear shows as stammered excuses and a hand over his daybook, and kindness makes him lean on the party. He always goes into the machine, and compassion or hostility changes only his tone.
+   * Relationships. Virginia is the reason he stays, and he has let her not ask what he is. Byron likes him and does not trust him, and Vasili thinks Byron right. Docteur d'Honaire kept him through his first quiet days. The Creature is his mirror and his enemy, and he owes Escher Belasco, through Morana, a plain account of what the man he was did.
+Docteur Germain d'Honaire (Ally)
+* Roleplaying Information
+   * Resonance. A man of science in a world of superstition who has begun to doubt his own certainty. The players should feel that he is probably right about most things and badly shaken by the one thing he cannot explain.
+   * Emotions. Curious, professional and slightly dismissive of anything he cannot examine, with a real concern for his patients. Under that, fear, which he treats as a symptom.
+   * Motivations. To find a natural explanation for what he has seen. To treat his patients and keep them safe. To keep the notes locked away and to learn, if he can, whether he needs to unlock them.
+   * Inspirations. Van Helsing (Dracula), a learned physician who has seen enough to doubt his doubts, played as a skeptic who has not yet been convinced. Dana Scully (The X-Files), who answers every impossibility with a rational cause and is honest enough to notice when the cause stops fitting.
+* Character Information
+   * Persona. To the world, d'Honaire is the physician and alienist of Mordentshire, a thin, angular skeptic who explains every haunting as hysteria and prescribes rest. To those he respects, he is a colleague who thaws at once, polishes his spectacles and talks as a scholar talks to a peer. Deep down, he heard a second voice speak his mother's name under mesmerism, has not touched the pendulum since, and suspects that his notes describe something that is not an illness.
+   * Morale. D'Honaire avoids danger and says so, with a lecture on the folly of heroism. When frightened he retreats into case notes and Latin. He never offers to join the party and never leaves Mordent. Treated as a colleague, he keeps his word and hands over what he holds.
+   * Relationships. Vasili von Holtz was his patient and, in his own mind, his one failure. Lord Byron Weathermay relies on him as the village's physician. Lady Virginia Weathermay is a patient's daughter he thinks sensible. He holds the crystal rod in a locked case and does not know what it is. He does not know that Vasili is half of Strahd.
+Lord Wilfred Godefroy (Darklord of Mordent)
+* Roleplaying Information
+   * Resonance. The tyrant who cannot escape his own punishment. The players should feel the cold of a man who is used to being obeyed and finds himself obeying, and then feel the discomfort of needing his help to free the people he wronged. He is a murderer and not a tragic one, and the table is allowed to hate him.
+   * Emotions. Contempt, shame at serving, a quiet fear of his own family and an exhausted wish for silence. Gratitude, when it comes, is brief and has nothing under it.
+   * Motivations. To be rid of the haunting that is his punishment. To free the dead he fears from the Creature's hold, and to be free of the Creature's orders. To be left alone in a quiet that he does not yet know he cannot bear.
+   * Inspirations. Jack Torrance (The Shining), a man whose violence was always his own and whose house keeps the record of it. Jacob Marley (A Christmas Carol), a dead man in chains who knows exactly what put him there and has no use for pity.
+* Character Information
+   * Persona. To the world, Godefroy is the Darklord of Mordent, a gaunt aristocrat in a portrait whose dead obey him and whose house is the most haunted in the land. To those who reach him, he is a cold, clipped voice that orders strangers out, and who tells what he must once they have met his wife or his daughter. Deep down, he is a petty man who murdered his father, his wife and his daughter, never says so, and wants the haunting to end because it is his punishment.
+   * Morale. He is a coward who commands an army. He does not fight to save himself, since he is already dead, and he fights hard to keep the two ghosts he fears bound or silent. If they are freed and shown mercy, he turns without apology. If he is beaten, he reforms in the House, where they wait for him.
+   * Relationships. The Creature Strahd holds his wife and daughter and gives him orders. Estelle and Penelope are his victims and his punishment. The Weathermays are his wife's kin and buried him among the nameless. They have forgotten the grave and kept the grudge. Vasili von Holtz is the Creature's other half, and Godefroy has no use for him. Vecna is the Creature's master and nothing to Godefroy but one more power he cannot refuse.
+The Creature Strahd (General, including the Soul-Echo)
+* Roleplaying Information
+   * Resonance. The courteous predator who has made a stage of a family tomb. The players should feel that they are being received and not attacked, and that the host's good manners are the threat. He is the same face as the man they trusted, with the care taken out.
+   * Emotions. Pride, appetite and a collector's covetousness. Boredom when no one is watching, and delight when someone is. Scorn for what he calls the leftover, and a resentment of the Wild Cards that surfaces as a raised eyebrow.
+   * Motivations. To erase Vasili and live his life with Virginia. To keep the harvest running for Vecna as long as it is convenient. To keep his plan from the Archlich. To have an audience for all of it.
+   * Inspirations. Hannibal Lecter (The Silence of the Lambs), a courteous host who treats every conversation as a performance and every guest as a course. Mr. Hyde (Strange Case of Dr Jekyll and Mr Hyde), the half that gets out and wants the other's life without its conscience.
+* Character Information
+   * Persona. To the world, the Creature is the Soul Harvester, Vecna's general in Mordent, who swaps villagers' souls with monsters' and feeds the agony to the Ritual. To those he receives, he is a gracious, theatrical host who corrects anyone who calls him half a man. Deep down, he is the will and appetite of Strahd von Zarovich, who wants to erase Vasili and wear his life, and who hides that plan even from Vecna.
+   * Morale. He never fights before his audience has arrived, and he never loses his manners until the body breaks. As the Soul-Echo he keeps his voice and loses his sentences. Contempt shows as a slowly squared cuff, and he answers a strike with one remark and no more.
+   * Relationships. Vasili is his mirror and the part he means to erase, and Virginia is the prize. Vecna values him for his cruelty and for the harvest, and the Creature serves him as a convenience. Godefroy obeys him because he holds Godefroy's wife and daughter. He resents the Wild Cards and remembers Escher Belasco as a consort who loved him.
 Chapter 6: Night of Blue Fire (Remixed to Dargaard Keep)
 Lord Soth (General)
 * Roleplaying Information
