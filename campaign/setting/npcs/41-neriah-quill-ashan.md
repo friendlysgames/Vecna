@@ -12,15 +12,15 @@ Professor Neriah Quill-Ashan is a gnome scholar at the university library in the
 
 ## Background
 
-The Professor has worked among the university's books for longer than most of her colleagues can say, and she has a reputation for correcting lecturers in the middle of their lectures. She has failed three rectors' nephews, each for the same reason, which was that they would not read the sources. She tells the story often and without apology. She reads in the Cobalt Soul's closed stacks, which the order opens only to a short list of scholars, and her name stands on the ledger of those who have gone in.
+The Professor has worked among the university's books for longer than most of her colleagues can say, and she has a reputation for correcting lecturers in the middle of their lectures. She has failed three rectors' nephews, each for the same reason, which was that they would not read the sources, a story she tells often and without apology. She reads in the Cobalt Soul's closed stacks, which the order opens only to a short list of scholars, and her name stands on the ledger of those who have gone in.
 
 For years she has bought manuscripts and Calamity relics from a dealer on Antiquities Row named Taji Rasaan, and she never once asked where the goods came from. It does not trouble her, and it will trouble her when someone else points it out. Some time ago **Archivist Lenna Orsh** came to her in confidence, said a folio was missing from the closed stacks, and asked what a thief would want with it. The Professor worked out that the night it must have gone was one on which Magistrate Danesh was giving a public lecture in her own hall. She has kept both facts to herself since.
 
 ## Personality
 
-The Professor corrects other people's work in pencil, whether it is a lecture, a menu or the card beside an auction lot, and she does it without malice and without noticing that anyone minds. She argues for the pleasure of arguing and respects anyone who argues back with evidence. Flattery bores her. She prefers an honest rudeness, and she is baffled when people take it badly.
+The Professor corrects other people's work in pencil, whether it is a lecture, a menu or the card beside an auction lot, and she does it without malice and without noticing that anyone minds. She argues for the pleasure of arguing and respects anyone who argues back with evidence. Flattery bores her, so she prefers an honest rudeness and is baffled when people take it badly.
 
-Her one kind of tact is keeping a promise exactly as it was made. She told no one what Orsh told her, and she has not worked out whether the High Curator ought to be told, because nobody has asked her to. She breaks smaller rules without noticing that they are rules. She has brought a favorite student to the ball under a borrowed name, because the student wanted to see the exhibit, and she would call it teaching if anyone called it smuggling.
+Her one kind of tact is keeping a promise exactly as it was made. She told no one what Orsh told her, and she has not worked out whether the High Curator ought to be told, because nobody has asked her to. She breaks smaller rules without noticing that they are rules, and she has brought a favorite student to the ball under a borrowed name because the student wanted to see the exhibit. She would call it teaching if anyone called it smuggling.
 
 ## Connections
 

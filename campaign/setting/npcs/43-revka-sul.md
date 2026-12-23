@@ -8,21 +8,21 @@
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Dame Revka Sul is a former Hand of Ord, an orc woman who spent most of her life in the Ord Bastion and has been bad at doing anything else since. She collects old arms, which keeps her hands busy, and she attends balls she does not enjoy in order to stand with her back to a wall and count the exits aloud. She trained half the Hands now at the Pavilion's doors. She came to the ball because the benefactor invited her, and she means to find out who that is.
+Dame Revka Sul is a former Hand of Ord, an orc woman who spent most of her life in the Ord Bastion and has been bad at doing anything else since. She collects old arms, which keeps her hands busy, and she attends balls she does not enjoy in order to stand with her back to a wall and count the exits aloud. She trained half the Hands now at the Pavilion's doors, and she came to the ball because an unnamed benefactor invited her and she means to find out who it is.
 
 ## Background
 
 The Hands of Ord serve for life, and many bring their families to live at the Bastion. Revka came up through the ranks as a recruit of the city's guard and spent decades on the walls and at the gates. She taught the doors, which is the part of the work that is mostly patience, and a whole generation of the Hands learned from her how to stand still for ten hours and still notice who was lying. She knew Ayira and Tamir Maydak as children who ran through the Bastion's yards.
 
-A wound ended her service, a stiff left shoulder after a bad winter, and J'mon released her from the Hands as a kindness. She has never forgiven it. A Hand who is released has no post and no bed in the Bastion, and nothing marks the gap except that she is called Dame now and not Hand. She calls it retirement when she is asked and glares until the subject changes.
+A wound ended her service, a stiff left shoulder after a bad winter, and J'mon released her from the Hands as a kindness. She has never forgiven it, since a Hand who is released has no post and no bed in the Bastion, and nothing marks the gap except that she is called Dame now where she was once called Hand. She calls it retirement when she is asked and glares until the subject changes.
 
 Two things have bothered her this season. A man followed her home some weeks ago and was too polite about it, and when she took him by the collar she found a green glass bead sewn in his left cuff. She kept the bead and has not told anyone. Then she noticed that one of her own, a joker named Tamir, had stopped laughing at his own jokes.
 
 ## Personality
 
-Revka is gruff and watchful and has no small talk. She stands where she can see the doors, answers a question with the shortest accurate sentence and counts the exits again whenever the crowd moves. She is blunt about people, loyal in a way that makes her uncomfortable, and kinder than she lets anyone see. She does not like being thanked and does not like being managed, and she can tell which is happening.
+Revka is gruff and watchful, with no small talk. She stands where she can see the doors, answers a question with the shortest accurate sentence and counts the exits again whenever the crowd moves. She is blunt about people, loyal in a way that makes her uncomfortable, and kinder than she lets anyone see. She does not like being thanked and does not like being managed, and she can tell which is happening.
 
-When J'mon enters a room, her spine straightens before she decides to stand. She resents that, too.
+When J'mon enters a room her spine straightens before she decides to stand, and she resents that, too.
 
 ## Connections
 
