@@ -44,11 +44,8 @@ The *Crown of Lies* hides him, and nothing the party can do before Chapter 9 pro
 | *Identify* or *Detect Magic* on him | Strong magic, as on any archmage. The circlet itself never shows |
 | A mirror, garlic, running water, an uninvited doorway | Nothing |
 | Healing magic or a Medicine check | He refuses to be fussed over: "I'm tired, not dying. Save it for the field." |
-| **Sunlight, including the Sunsword's** | Nothing. The Dark Powers' bargain shields him from sunlight for as long as his disguise holds |
 | The *Chime of Exile* | He spends a Legendary Resistance. Outwardly the note fades and he holds out a hand: "It isn't a dinner bell. Use it on him, once, when it will count." |
 | *Wish*, which Anya could cast from level 17 | It doesn't name him. The Dark Powers guard their bargain, and the answer that comes back is gray mist and a cold that smells of old iron. It gives the party the strongest reason to suspect him but proves nothing. Alustriel is troubled by it and starts to watch him |
-
-**The sunlight rule pays off later (new).** The shield ends when he drops the disguise in Chapter 9. From then on the Sunsword's light burns him, and Daelilah has the best weapon in the party for the fight in Chapter 10.
 
 **A paladin's power against Undead** also does nothing until Chapter 9, because the Crown makes him count as a Humanoid.
 

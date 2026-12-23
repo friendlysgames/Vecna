@@ -396,7 +396,7 @@ The souls are new and each echoes one character. Their lives are my change to yo
 | B3 The Seating | Soth seats the part in the Siphon's cradle | The part is gone, Soth is beaten, or the cradle is broken (it cannot be broken while a Thread stands, Event 9) | A character who breaks the cradle; a character who takes the part; Lorry's distraction if Lorry Allied |
 | B4 The Discharge | The Siphon discharges once into Vecna's ritual. Soth is restored (fixed) | None, once the part is seated. The party can still break the machine | The consequence is Siphon Fed (below) |
 | B5 The Grab | Caradoc seizes the nearest living body when Soth falls | A character holds the Chapel's staff or another holy object within reach, or the party knows his plan (S3's hint) and guards against it | A bearer of the staff cannot be taken |
-| B6 The Fall | Soth keeps fighting | He is beaten (hit points to 0). He falls to ash and his mace and mail remain. Pyre flees into the dark | The fall ends the beat whether or not the Siphon is broken |
+| B6 The Fall | Soth keeps fighting | He is beaten (hit points to 0). He falls to ash with his mace and mail, which he keeps. Pyre flees into the dark | The fall ends the beat whether or not the Siphon is broken |
 
 - **Siphon Fed.** If the part is seated, Siphon Fed is marked. The party still breaks the machine, and the machine has fired once. Nothing in Chapter 6's fiction changes beyond Vecna's written text in Event 12 and the Link beat. It is read only by the Chapter 7 text, outside this chapter (section 10). No event in this chapter reads it.
 - **A plan the table does not name (fixed).** It works if it makes a stop condition true without a fight, with no check. If it needs a roll, it takes one check named by what the character does, Hard. Numbers are deferred.
@@ -416,9 +416,9 @@ The souls are new and each echoes one character. Their lives are my change to yo
 
 - **Scenes:** The Ash; Vecna's Order; The Road Back; The Sanctum.
 - **Where:** the Apex and H3 for the aftermath; the Sigil sanctum for the debrief.
-- **Readaloud beats:** the ash where Soth stood, the mace and mail lying in it; Pyre gone into the dark; Caradoc's last word or his grab; Leedara's silence; the wailing stopping; the sisters gone from the keep; Alustriel's debrief.
+- **Readaloud beats:** the ash where Soth stood, his mace and mail gone to ash with him; Pyre gone into the dark; Caradoc's last word or his grab; Leedara's silence; the wailing stopping; the sisters gone from the keep; Alustriel's debrief.
 - **Found automatically.** Beside the Siphon's cradle lies Vecna's generic order for Chapters 5 and 6, the Vecna entry's text (`campaign/setting/npcs/105-vecna.md:103`). It is not written here.
-- **Loot.** Soth's mace, the Forsaken Brand, and his death dragon scale mail lie in the ash (module). He reforms without them (proposed, item 11).
+- **Loot.** None from Soth. He keeps his mace, the Forsaken Brand, and his death dragon scale mail. He falls to ash with them and reforms with them (user ruling, session 10).
 - **Social and qna:** Caradoc (if present), Lorry (if allied), Leedara (if she stands), Alustriel, Tasha, "Mordenkainen". Topics at the debrief: How did you do it? What was the Siphon? What happened to Soth? What is next? Alustriel says another general's work is broken, and she does not number them. She says Soth will gather himself in time and has nothing left to feed. If Part Taken is marked, she adds that Vecna's machine is now missing its last stone and cannot be rebuilt soon.
 - **Exploration:** any character who watches "Mordenkainen" at the debrief and succeeds on an Insight check notices he asks only how long Soth takes to reform. No mechanical effect (as Chapter 5's Kas tell).
 - **Secrets:** none learned here. Fallbacks have already fired.
@@ -639,8 +639,8 @@ Notes: "I" and "I2" are the Apex's file codes (proposed), because the module giv
 | The black sapphire medallion | Captures a dying humanoid's soul nearby, once a day, and holds it until released | Nobody | F6, the north chest | Open the chest with the key | Lorry wants it. A gift to her makes Lorry Allied. Lorry's price (Event 8) |
 | The Coupling (proposed) | The last Siphon part: a Vecnan spindle of pale metal etched with the Ritual's sigils, which Vecna supplies himself and which shows how this Siphon plugs into the Ritual of Remaking | Soth | Pyre's harness | Take it in Event 11 | If seated, the Siphon discharges. If broken, Part Taken |
 | The Soul Siphon | The machine | Soth | H3 | Break it | The chapter's goal |
-| Soth's mace, the Forsaken Brand | A mace that adds necrotic damage and stops regaining hit points | Soth | The ash in Event 12 | Found automatically | Module numbers go to the item designer |
-| Death dragon scale mail | Armor with a bonus and resistance to necrotic or fire | Soth | The ash in Event 12 | Found automatically | Module numbers go to the item designer |
+| Soth's mace, the Forsaken Brand | A mace that adds necrotic damage and stops regaining hit points | Soth | Soth | Not loot. He keeps it and reforms with it | Module numbers go to the item designer |
+| Death dragon scale mail | Armor with a bonus and resistance to necrotic or fire | Soth | Soth | Not loot. He keeps it and reforms with it | Module numbers go to the item designer |
 | Vecna's generic order | A written order to the one who holds the place | Vecna | H3, beside the cradle | Found automatically in Event 12 | The text is `105-vecna.md:103`. It is not written here |
 | Eleos's scouting notes | A handout | Eleos | The table | Given in Event 2 (invented) | Levels, patrols, the Chapel's quiet and the five lights. It lists no souls and no bones |
 | Treasure | The module's rooms | Various | Per area | Per area | The module's values go to drafting |
@@ -755,7 +755,7 @@ Every place the module leaves an outcome to the DM, with the fixed result. All f
 | Lorry "attacks if refused the medallion" | She attacks or leaves. A Deception check lets a character say the medallion was never found (module, one check, Hard) |
 | "Leedara may appear if struggling" | She appears at the finale only if S1 was learned |
 | "Soth's lair actions" and "the roof edge" | Module values go to boss-design. A fall lands on an overlook |
-| Soth's loot | The mace and the mail stay in the ash. He reforms without them (item 11) |
+| Soth's loot | None. He keeps his mace and mail, falls to ash with them and reforms with them (item 11, user ruling, session 10) |
 | The eight-hour return | It applies to knights, banshees, Caradoc, Kern and Leedara (module). It does not apply to Lorry or the oblex |
 | "The party can rest" | Only in C6 (module) |
 | The mirror | It is not in the keep, and Eleos does not bring it (A3) |
@@ -885,6 +885,7 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 | 27 | The earlier Krynn game was three months ago, and it is very early winter, 348 AC, the first year of the War of the Lance. The Companions never met, so Eleos's party are the war's heroes, and they brought the true gods back to Krynn (user ruling, session 9) |
 | 28 | "Years later" in S2 holds: about four years passed between the rescue and the lie. Gisela and Joanna believe the lie they sing, and Marantha remembers it (session 9) |
 | 29 | Soth is a man of honor: he never attacks from behind and never fights the unarmed. He tells them to arm, and captures them if they refuse (user ruling, session 9) |
+| 30 | Soth keeps his mail and mace. He falls to ash with them and reforms with them. They are not loot (open item 11, user ruling, session 10) |
 
 ### Open
 
@@ -892,7 +893,6 @@ User rulings are applied and recorded first. Speaking cast is a ruling, not an o
 |---|---|---|---|
 | 6 | The eleventh rank-and-file knight | The module's own count is thirteen: eleven rank and file, plus Kern and Caradoc (module lines 448 to 451), and the barracks text says two knights are remembered and eleven forgotten. That matches the facts sheet. The register here places ten rank-and-file knights | Say where the eleventh stands, or I place it at drafting from the map. The earlier worry about a count conflict is withdrawn |
 | 10 | Siphon Fed | Nothing in the files reads it | Read by the Chapter 7 text only. Cut it if you prefer a clean fail state |
-| 11 | Soth's mace and mail | The module leaves them in the ash | He reforms without them. Say if he keeps them |
 | 13 | Marantha's post | The module has her at H1 only if Caradoc's quest is done | Hold H1 until Fires Out so S2 holds. Caradoc's order does not reach her |
 | 14 | Tower routes | I did not read every stair. D11 is rubble, D13 and D16's stairs have collapsed | Verify the routes against the module's map at drafting. In particular the proposed E3 route (the Northwest Tower's ground-level door) and the foot of the central tower stair, where I put Lorry on the mandatory path |
 | 19 | Invented items on the mandatory path | The torn page in A10, Caradoc on the first landing, Lorry at the foot of the tower stair, and the lament's verse are all mine | Keep, or strike any. Each exists only so that S3, S4 and the souls cannot stall |

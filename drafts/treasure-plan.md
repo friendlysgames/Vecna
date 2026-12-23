@@ -1,6 +1,6 @@
 # The Treasure Plan: Levels 10 to 20
 
-Planning document for the DM and for whoever writes the chapters. It fixes every Rare-or-better item by name, place, holder and rules, the four growing items step by step, the artifacts and the gold per chapter. **DM only.** The Kas side of the story is in `drafts/kas-timeline.md`.
+Planning document for the DM and for whoever writes the chapters. It fixes every Rare-or-better item by name, place, holder and rules, the four growing items step by step, the artifacts, the gold per chapter and the shops of Sigil. **DM only.** The Kas side of the story is in `drafts/kas-timeline.md`.
 
 Items marked **(new)** were invented for this plan. Every number in the growing items is new. Item names are in italics. The rules are 2024.
 
@@ -11,7 +11,7 @@ Items marked **(new)** were invented for this plan. Every number in the growing 
 1. **Every item is chosen in the text.** No random rolls for treasure, and nothing in a chapter says "the DM decides".
 2. **No player action is assumed.** Where an item depends on something the party might do, the text says "if" and gives a result for missing it.
 3. **Nothing duplicates what they hold.** If an item would repeat a held one, it was changed or cut.
-4. **Gold can't buy Rare or better items beyond those listed.** Tivvum and every other Sigil shop sell Common and Uncommon items only **(new)**. Krysocol's stock (Chapter 8) is the one exception, and it is listed.
+4. **The party can buy magic items in Sigil,** from the fixed stock in section 9 **(new)**. Bought items come on top of the counts in section 6. Krysocol's stock (Chapter 8) is sold apart from the shops, and it is listed.
 5. **Each growing step happens because of an event,** never a check, a choice or a feeling the character is assumed to have.
 6. **Attunement stays at three.** No item raises it. Section 7 shows who has to give something up.
 7. **Each Rare-or-better item is counted once.** Each step of a growing item counts as one item. So does a single-use item, such as a *Potion of Supreme Healing*. The Sword of Kas, plot items and the epilogue gifts aren't counted.
@@ -44,7 +44,7 @@ Each has three steps. Each step is Rare, Very Rare, then Legendary. Every step k
 | **Very Rare** | Chapter 6, when the Prisoner's fire goes out (Dorrin Vael, who also died owing a debt) | +3. The extra damage against Undead rises to 2d8. An Undead it hits can't regain Hit Points until the start of the wielder's next turn |
 | **Legendary** | Chapter 10, when Kas falls | The extra 1d8 Radiant damage applies to every target, and the extra damage against Undead is 3d8. Once per dawn the wielder can cast *Sunburst* from it, using the wielder's spell save DC (DC 15 for a wielder with none) |
 
-**Note:** In Chapter 9 the Dark Powers' shield on Kas ends with his disguise, so the sunlight burns him in Chapter 10 (see `kas-timeline.md`, section 2).
+**Note:** Kas is a vampire, so the Sunsword's sunlight burns him once he fights openly in Chapter 10.
 
 ### 3b. J'mon's wraps (Rudolph; no attunement)
 
@@ -158,16 +158,17 @@ J'mon's brass scale stays a keepsake with no power, so it isn't listed. The othe
 |---|---|---|---|---|
 | Morana's tarokka deck | Rare | Bard | Sofya, on the way into the Mists | Given in every case |
 | *Spell Scroll of Resurrection* | Very Rare | No | The altar chest, House area 45 | The scroll stays in the chest, and the party can return for it before the chapter ends |
-| *Blade of the Redeemed* (reworked, see below) | Legendary | No | The T5 crater, after the Apparatus falls | Found automatically |
+| *Blade of the Redeemed* (see below) | Legendary | Yes | The T5 crater, after the Apparatus falls | Found automatically |
 | Byron's reward | 5,000 gp | | Byron, on the Missing Page | Paid in every case |
 
-**The rework (new, for your approval).** A +3 longsword would outshine Daelilah's growing Sunsword, and nobody else fights with a longsword. The draft's version is replaced. Its Final Sacrifice power is cut.
+**The Blade of the Redeemed** is the write-up's sword. It stays a longsword. Daelilah's father, Amanya, fought with a longsword and the Sunsword, one in each hand, and it fits her. Legendary, needs attunement.
 
-- No attunement. As a Bonus Action its holder sends it flying, and it hovers for 1 minute.
-- It moves up to 30 feet and attacks when sent and as a Bonus Action on later turns, using the holder's spell attack bonus.
-- It deals 1d8 plus the holder's spellcasting modifier in Radiant damage, plus 2d10 Radiant damage against Undead.
-- It has 5 charges and regains 1d4+1 at dawn. When it damages an Undead, the holder may spend one charge so that a creature within 30 feet regains Hit Points equal to the Radiant damage dealt.
-- It suits Morana, whose chapter this is.
+- **Bonus.** +3 to attack rolls and damage rolls.
+- **Undead Bane.** An extra 2d10 Radiant damage to an Undead it hits.
+- **Soul Siphon.** 5 charges, and it regains 1d4+1 at dawn. When it deals Radiant damage to an Undead, the wielder can spend 1 charge as a Bonus Action. One creature within 30 feet, the wielder included, then regains Hit Points equal to that Radiant damage.
+- **Final Sacrifice.** If the wielder drops to 0 Hit Points while holding it, they can choose to release its power, die, and be beyond any resurrection short of *Wish*. The sword is destroyed in golden light. The full text is in the Chapter 5 write-up.
+- **Light (new).** The write-up says it feels unnaturally light in the hand. In the 2024 rules neither a longsword nor a *Sun Blade* has the Light property, so without it the two can't be fought with together. With it, a wielder with the Dual Wielder feat can attack with the Blade and make the Bonus Action attack with the Sunsword, as Amanya did. Without the feat, both can still be held and used with the Attack action.
+- It sits beside the Sunsword and doesn't replace it.
 
 ### The Vanishing Guest (level 15)
 
@@ -181,13 +182,13 @@ J'mon's brass scale stays a keepsake with no power, so it isn't listed. The othe
 |---|---|---|---|---|
 | The Sunsword (Very Rare step) | Very Rare | Yes | When the Prisoner's fire goes out | Happens in every case |
 | *Bracers of Defense* | Rare | Yes | The Chapel of Mishakal, C6, worn on a statue's wrists. Meant for Eleos, who may take them or not **(new)** | They stay on the statue |
-| Soth's mail (plate, reformed) | Very Rare | No | The ash after Soth falls | Found automatically |
-| The Forsaken Brand | Legendary | No | The ash, with the mail | Found automatically |
+| *+2 Armor (plate)* | Very Rare | No | The Armory Gallery, C8. An ancestor's harness **(new)** | It stays in the gallery |
+| *Spell Scroll of Prismatic Wall* | Legendary | No | Soth's Library, H2, in place of the Spellbook of Galan Dracos **(new)** | It stays in the library |
 
-- **Soth's mail:** +2 AC, since Daelilah already wears *Plate Armor +1* **(new)**. Advantage on saves against a dragon's Frightful Presence and breath weapon. Resistance to Necrotic or Fire, chosen each Long Rest. The draft has it as scale mail, which nobody would wear, so it reforms as plate for a wearer trained in Heavy armor **(new)**. It needs no attunement **(new)**.
-- **The Forsaken Brand:** +3. Once per turn, extra 4d6 Necrotic damage. The target can't regain Hit Points until the start of the wielder's next turn. It needs no attunement **(new)**, and as a mace it suits a monk or a bard as well as a paladin.
-- **Assumption.** Both lie in the ash, and Soth reforms without them. This is open item 11 in the Chapter 6 draft (see section 10).
-- **Cut from the keep** because they go over the budget: longsword of wounding, boots of levitation, headband of intellect, arrows of slaying, holy avenger, mace of disruption, Spellbook of Galan Dracos.
+- **Soth keeps his mail and mace.** He falls to ash with them and reforms with them. Nothing of his is loot.
+- **The *+2 Armor*** is plate, better than Daelilah's *Plate Armor +1*, and it suits a wearer trained in Heavy armor.
+- **The scroll** is 9th level, on the Bard and Wizard lists. Anya or Morana below 17th level must succeed on a DC 19 spellcasting ability check to cast it, or the scroll is wasted. Anya can copy it into her spellbook once she can prepare 9th-level spells (DC 19 Arcana check). The scroll is used up either way.
+- **Cut from the keep** because they go over the budget: longsword of wounding, boots of levitation, headband of intellect, arrows of slaying, holy avenger, mace of disruption.
 - **Plot items, not counted:** Lorry's medallion, and the Chapel's staff, which stays with Eleos on Krynn **(new)**.
 
 ### The Missing Fence (level 16)
@@ -255,7 +256,7 @@ No Rare or better. Grusk pays 2,000 gp and offers his services as a contact.
 | *Cloak of Invisibility* | Legendary | Yes | The Ossuary Spire | Missed if the spire is not searched |
 | *Rod of Absorption* | Very Rare | Yes | Carried by Lyraelle | Missed if she is not defeated |
 | *Oil of Sharpness* | Very Rare | No | The Citadel's supply cache | Missed if the cache is not found |
-| *Ring of Protection* | Rare | Yes | On Lord Malignus | Missed if he is not defeated |
+| *Rope of Entanglement* | Rare | No | The Citadel's supply cache | Missed if the cache is not found |
 | *Wand of Fireballs* | Rare | Spellcaster | In Lyraelle's hand | Missed if she is not defeated |
 | *Bead of Force* | Rare | No | Hurricane Tower | Lost if the tower is not searched |
 
@@ -329,19 +330,19 @@ Players choose, so this is a suggestion. Each line is the standing set at the en
 |---|---|---|---|---|
 | Start | Spell Storing, Cloak of Protection, Wand | Sunsword, Cloak of Protection | Displacement, Amulet of Health | Belt, Displacement, Mind Shielding |
 | Ch. 4 | Spell Storing, Cloak, **grimoire** (wand off) | No change | No change | No change. Wraps need no slot |
-| Ch. 5 | No change | No change | Displacement, Amulet, **deck** (full) | No change |
-| Ch. 6 | No change | No change. Soth's mail replaces *Plate Armor +1* and needs no slot | No change | No change |
+| Ch. 5 | No change | Sunsword, **Blade of the Redeemed**, Cloak of Protection (full) | Displacement, Amulet, **deck** (full) | No change |
+| Ch. 6 | No change | No change. The *+2 Armor* replaces *Plate Armor +1* and needs no slot | No change | No change |
 | Ch. 7 | Spell Storing, grimoire, **Scarab** (Cloak off) | No change | No change | No change |
-| Ch. 8 | No change | Sunsword, Cloak, **one of** the Luck Blade, the Sword of Life Stealing or the Ring of Spell Turning | No change | No change. Any of the three would replace the Displacement or the Ring |
-| Ch. 10 | Rod of Absorption replaces the Scarab if she prefers it | Sunsword, Cloak, **Sword of Kas** (the Chapter 8 pick comes off), if she is the one who takes it | Cloak of Invisibility replaces the Displacement | No change |
+| Ch. 8 | No change | Full. The Luck Blade, the Sword of Life Stealing or the Ring of Spell Turning would each replace one of the three | No change | No change. Any of the three would replace the Displacement or the Ring |
+| Ch. 10 | Rod of Absorption replaces the Scarab if she prefers it | Full. The Sword of Kas or the Scarab, if she takes one, would replace one of the three | Cloak of Invisibility replaces the Displacement | No change |
 | Ch. 11 | No change. The Crystal needs no slot | No change | No change | No change |
 
 - **Eleos** has two free slots, so the *Bracers of Defense* cost him nothing.
-- **The Forsaken Brand** needs no slot, but Daelilah's Sunsword is still her better weapon. It is there for whoever wants it.
+- **Daelilah** has the Sunsword, the Blade and the Cloak from Chapter 5. Every later pick (the Luck Blade, the Sword of Life Stealing, the Ring of Spell Turning, the Sword of Kas, the Scarab) would replace one of those three.
 - **Rudolph** never needs to give up an item for his own growing item.
 - **Anya:** if she attunes to the grimoire, one item has to come off. The Chapter 4 text says so and leaves the choice to her player.
 
-**The goal of half is met.** Counting only new permanent items of Rare or better (not scrolls, potions, oil, manuals, tomes, beads or the Pigments, which are used up), there are **25**, and **13 need no attunement**: the Cape, J'mon's wraps, the Carpet, the Iron Bands, the Blade of the Redeemed, the Chime of Opening, Soth's mail, the Forsaken Brand, Tiamat's Token, the Tailcoat, the Memory Crystal, the Horn and the Crystal of Foresight.
+**The goal of half is met.** Counting only new permanent items of Rare or better (not scrolls, potions, oil, manuals, tomes, beads, the Pigments or the *Necklace of Fireballs*, which are used up), there are **24**, and **12 need no attunement**: the Cape, J'mon's wraps, the Carpet, the Iron Bands, the Chime of Opening, the *+2 Armor*, Tiamat's Token, the Tailcoat, the Memory Crystal, the Rope of Entanglement, the Horn and the Crystal of Foresight.
 
 ---
 
@@ -367,15 +368,89 @@ One hoard per chapter, following the 2024 DMG averages. A hoard is coins, gems a
 - **Portal keys from Ruskin:** 500 gp to a plane the party has visited, 2,000 gp to one it hasn't, 5,000 gp to one no one can name. A ragged buyer pays double.
 - **Costly spell components,** and **raising the dead** (*Raise Dead*, *Resurrection*).
 - **Copying spells** into the spellbook.
-- **Consumables** from Sigil shops, Common and Uncommon only.
+- **The shops of Sigil** (section 9) are the main use of gold. The Chapter 10 hoard pays for the strongbox in Chapter 11.
 - **Krysocol's shop** in Chapter 8: 12,500, 20,000 and 3,000 gp.
 - **Soul Coins** in the Dragon Queen's domain.
 
-**Flag:** 330,000 gp each in Chapters 8 and 10 has little to buy. The only large sinks are Krysocol's three items (35,500 gp) and *Resurrection* spells. You can cut both hoards or convert the gold to something useful.
+---
+
+## 9. The shops of Sigil
+
+Gold is spent here. The stock is fixed and replaces the gazetteer's random rolls.
+
+**Rules.** A piece stays on the shelf until it is bought. Each piece is one of a kind unless a number is given. A piece bought is gone. No shop sells anything that raises a spell save DC, any item the party already holds, or an item placed elsewhere in this plan.
+
+**What the party's own goods are worth when it sells them,** before the dealer's percentage: Common 100, Uncommon 400, Rare 4,000, Very Rare 40,000, Legendary 200,000 gp.
+
+### Tivvum's Antiquities (Market Ward)
+
+**The party's discount.** Tivvum gives the party a quarter off everything, for good, after Chapter 3, as her entry says. The prices below are before the discount. It also applies to her strongbox in Chapter 11. A'kin's markup is on the full price.
+
+**Always in stock.**
+
+- *Potion of Healing* 50 gp, *Potion of Greater Healing* 200 gp, *Potion of Superior Healing* 2,000 gp. Four of each per break.
+- *Spell Scrolls* of levels 1 to 3, 50 to 200 gp.
+- Identification, 25 gp.
+- She buys at 50% of value, and at 75% for the truly rare.
+- She orders an Uncommon or Rare item she lacks in a week, for 10% more.
+
+**Stock by break.** The prices of the +2 weapon, the +3 weapon, the *Ring of Regeneration* and the *Staff of Power* are the gazetteer's. The rest are **(new)** and set to sit beside hers.
+
+| Break | Item | Rarity | Attune | Price |
+|---|---|---|---|---|
+| 3 to 4 | One *+2 weapon*, of the buyer's choice of type | Rare | No | 5,000 |
+| 3 to 4 | *Heward's Handy Haversack* | Rare | No | 8,000 |
+| 3 to 4 | *Boots of Speed* | Rare | Yes | 8,000 |
+| 4 to 5 | *Gem of Seeing* | Rare | Yes | 8,000 |
+| 4 to 5 | *Elven Chain* | Rare | No | 8,000 |
+| 5 to 6 | *Ring of Free Action* | Rare | Yes | 8,000 |
+| 5 to 6 | *Portable Hole* | Rare | No | 8,000 |
+| 5 to 6 | *Ring of Regeneration* | Very Rare | Yes | 65,000 |
+| 6 to 7 | *Cloak of the Bat* | Rare | Yes | 8,000 |
+| 6 to 7 | *Mantle of Spell Resistance* | Rare | Yes | 8,000 |
+| 6 to 7 | One *+3 weapon*, of the buyer's choice of type | Very Rare | No | 50,000 |
+| 7 to 8 | *Ioun Stone of Agility* | Very Rare | Yes | 60,000 |
+| 7 to 8 | *Ioun Stone of Insight* | Very Rare | Yes | 60,000 |
+| 7 to 8 | *Ioun Stone of Leadership* | Very Rare | Yes | 60,000 |
+| 8 to 9 | *Belt of Fire Giant Strength* | Very Rare | Yes | 65,000 |
+| 8 to 9 | *Staff of Power* | Very Rare | Yes (sorcerer, warlock or wizard) | 95,000 |
+| 8 to 9 | *Armor of Invulnerability* | Legendary | Yes | 250,000 |
+
+**Chapter 11, during the siege.** The shops are shut. Tivvum has brought one strongbox to the Civic Festhall and sells from it before the party leaves for the Penumbra **(new)**.
+
+- Four *Potions of Supreme Healing*, 20,000 each.
+- *+3 Armor*, 200,000 plus the armor's own price (1,500 for plate). Legendary, no attunement.
+
+This is what the Chapter 10 gold is for.
+
+### A'kin the Friendly Fiend (Hive)
+
+He sells anything Tivvum has in stock, at a quarter more, plus his own curios **(new)**: *Dust of Disappearance* 250 gp and *Eversmoking Bottle* 500 gp (both Uncommon, no attunement). He buys nothing on this list back.
+
+### Marleth's Glimmering Acquisitions (Lower Ward)
+
+It opens after *The Missing Fence*, if she was brought home **(new)**. She buys the party's goods at 80% of value. She sells *Winged Boots*, *Brooch of Shielding* and *Pearl of Power*, 400 gp each. All three are Uncommon and need attunement, and the Pearl needs a spellcaster.
+
+### Ruskin's Scriptorium (Clerk's Ward)
+
+She copies *Spell Scrolls* to order **(new)**, any spell on the 2024 lists.
+
+| Level | Price |
+|---|---|
+| 4 | 2,000 gp |
+| 5 | 3,000 gp |
+| 6 | 20,000 gp |
+| 7 | 25,000 gp |
+| 8 | 30,000 gp |
+
+- She sells no 9th-level scrolls, so *Wish* isn't a spell she can copy.
+- Levels 7 and 8 are offered only from the break before Chapter 8.
+- A scroll is ready the next time the party returns to Sigil.
+- The Tower Sorcerous keeps a copy of everything she copies.
 
 ---
 
-## 9. Items they already hold that matter later
+## 10. Items they already hold that matter later
 
 - **The Chime of Exile on Kas (Chapter 9 to 10).** By the book it casts *Banishment* at DC 20 once per day, and a target at 50 Hit Points or fewer fails automatically. Kas spends a Legendary Resistance to ignore it. If he has none left in his third phase, the Mists take his soul to Tovag. The Hand and Eye hold his body, and Vecna rises in it as planned. In phases one and two, running out only ends that phase.
 - **The Chime on Vecna (Chapter 11).** It does nothing to him.
@@ -384,20 +459,20 @@ One hoard per chapter, following the 2024 DMG averages. A hoard is coins, gems a
 
 ---
 
-## 10. For you to decide
+## 11. For you to decide
 
-1. **The Blade of the Redeemed (Chapter 5).** The Legendary longsword becomes a flying, healing blade that suits Morana, so that it doesn't outshine Daelilah's Sunsword. Its Final Sacrifice is cut. Approve it, or keep the sword.
-2. **Soth's gear (Chapter 6).** The plan leaves his mail and mace in the ash, and he reforms without them. Confirm, or say that he keeps them.
-3. **Gold in Chapters 8 and 10.** The DMG's average is 330,000 gp for each, and there is little to spend it on. I'd cut each to 50,000 gp.
-4. **Krysocol's curse (Chapter 8).** The item can't be taken off without *Remove Curse*. The write-up also turns a wearer into a lemure for good, and the plan drops that. Confirm.
+1. **Krysocol's curse (Chapter 8).** The item can't be taken off without *Remove Curse*. The write-up also turns a wearer into a lemure for good, and the plan drops that. Confirm.
+2. **The Light property on the Blade of the Redeemed (Chapter 5).** It lets Daelilah fight with the Blade and the Sunsword together, as Amanya did. Approve it, or drop it.
+3. **The shop stock and prices (section 9).** Check that the stock and the prices look right.
 
 ---
 
-## 11. NPC entries to update when their chapters are written
+## 12. NPC entries to update when their chapters are written
 
 - **Karan Teris (113):** she offers each character a week of training. The *Manual of Quickness of Action* is one book for the party, not a choice for each character.
 - **Unit-447 (116) and Bennis Wanderfeet (115):** the second component is a *Chime of Opening*.
 - **Kas of the Torment (102):** the Sword of Kas on his back is the real sword, not Vecna's copy.
 - **J'mon Sa Ord (35):** the gift is Rudolph's wraps, cut from J'mon's gold sash.
-- **Lyraelle (101) and Lord Malignus (100):** they carry the *Rod of Absorption*, the *Wand of Fireballs* and the *Ring of Protection*.
+- **Lyraelle (101):** she carries the *Rod of Absorption* and the *Wand of Fireballs*. Lord Malignus (100) carries no item.
+- **Tivvum (20):** her fixed stock is in section 9.
 - **Laysa Matulin (67):** her elders lend the copper tablets to one character for study.
