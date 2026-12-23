@@ -39,7 +39,7 @@ Orfel sent him three baskets of saffron, and Danesh sent back all three. He did 
 > - **What he hides:** The permit. It looks like negligence at best, and he would rather find out what is behind the wall on his own than be asked about it in public. He holds none of the chapter's secrets.
 > - **The accusation:** At the second bell a masked guest accuses him of carrying a folio out of the archive. He was lecturing in the Professor's hall on the night it vanished, and her written word clears him. If nobody has that word, the Hands lead him out of the hall.
 > - **If left alone:** The accusation finds him unready. He answers it with dignity and no evidence, and the room watches him go.
-> - **His scene:** If he is cleared and won over, he rises when J'mon enters and orders the court to keep its seats. He cannot do it if the Hands have taken him from the room.
+> - **His scene:** If he has been won over and is still in the hall, he rises when J'mon enters and orders the court to keep its seats. He cannot do it if the Hands have taken him from the room.
 > - **Afterward:** Cleared, he remembers the party as the only guests who asked nothing, and says so in public. The court attends the ceremony in force. Accused and unrescued, he is released within the hour with an apology from the Hands, and he is cool toward the party for some time.
 > - **The party:** **Morana** can offer to name the next dance, which he will find hard to refuse. A character who mentions the permit will hear the whole story, in order, with a magistrate's dry shame.
 > - **The tell:** His right heel lifts and taps the floor in time with the music, and he stops it when he notices he is watched. Use it once per scene.

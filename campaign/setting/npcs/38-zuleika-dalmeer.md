@@ -43,7 +43,7 @@ Among her guests, **Merchant-Prince Kasim Orfel** says aloud what the others whi
 > - **If left alone:** She hosts the night as planned. She welcomes the guests, sends Dalen to bid on the mask, counts the glasses, and sees nothing wrong until the key is gone.
 > - **Afterward:** With the Curator dead, she learns what her benefactor was. If the court held its seats during J'mon's entrance, she thanks the party in public and her house's name is spoken in the Guided District as an honor. If the court did not, she thanks the party in private and says the night was not what she meant it to be. In either case she keeps her pride and loses her patron.
 > - **The party's secrets:** She does not know any. **Rudolph**, who owes a bargain of his own, finds the question of how a debt was paid easy to ask, and she hears a fellow debtor in it and answers more readily. **Daelilah** carries a famous name and a famous sword, and the Matriarch notices who is not trading on either.
-> - **The tell:** She touches a fingertip to the rim of the nearest glass and counts under her breath. Use it once per scene.
+> - **The tell:** Her eyes go to the nearest tray and her lips move for a moment, counting. Use it once per scene.
 
 ## Roleplaying
 

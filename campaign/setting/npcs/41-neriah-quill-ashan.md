@@ -26,7 +26,7 @@ Her one kind of tact is keeping a promise exactly as it was made. She told no on
 
 **Archivist Lenna Orsh** is the one person who trusts her, and the trust is mutual, since neither has told **Jamil A'alithiya** what they know. **Magistrate Lorqa Danesh** is no friend of hers, and she will write in his favor because the facts are on his side. **Lady Anshara Teveq** sold the Weeping Ledger years ago, and the Professor remarks that Teveq knows a great deal about papers for a woman who collects glass. **Dame Revka Sul** also bids on the Ledger, for reasons of her own.
 
-**Matriarch Zuleika Dalmeer** invited her for her name and has since had the menu corrected. **Sahir Dovan** is another name on the ledger of closed-stacks readers, and she remembers him as a courteous man who asked what she was reading. She has no idea what he is.
+**Matriarch Zuleika Dalmeer** invited her for her name and has since watched her correct the menu. **Sahir Dovan** is another name on the ledger of closed-stacks readers, and she remembers him as a courteous man who asked what she was reading. She has no idea what he is.
 
 > [!gamemaster]**DM Notes**
 >

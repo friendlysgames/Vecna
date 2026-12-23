@@ -28,7 +28,7 @@ He is cleverer than he lets anyone see, and the cleverness has made him uneasy. 
 
 ## Connections
 
-**Kasim Orfel** is the man he ruined and the man he fears. Orfel sends him bottles across the floor with cards attached, and Idris bets strangers he can finish them. **Lorqa Danesh** is the magistrate who will rule on the charter. Idris likes to tell people that Orfel has sent him three baskets of saffron and that all three have come back. Idris's family is proud of its heir and does not look into the charter's history, which suits him. **Anshara Teveq** tells anyone who asks that he used to lose and then, one season, stopped.
+**Kasim Orfel** is the man he ruined and the man he fears. Orfel sends him bottles across the floor with cards attached, and Idris bets strangers he can finish them. **Lorqa Danesh** is the magistrate who will rule on the charter. Idris likes to tell people that Orfel has sent the Magistrate three baskets of saffron and that all three have come back. Idris's family is proud of its heir and does not look into the charter's history, which suits him. **Anshara Teveq** tells anyone who asks that he used to lose and then, one season, stopped.
 
 **Jamil A'alithiya** is the man he has been told to outbid. Jamil is the youngest High Curator in the order's history, and Idris has no idea why a patron would want him held at a table. The patron has no face for Idris. It is a handwriting, a parcel and a run of luck, and the bead is its mark.
 
@@ -45,7 +45,7 @@ He is cleverer than he lets anyone see, and the cleverness has made him uneasy. 
 > - **If left alone:** He bids Jamil up on Lot 4 as he was told and drinks through the Interlude.
 > - **Afterward:** The patron's death ends the tips, the notes and his run of luck, so anything he wins afterward is his own. If he was won over and the charter is settled, Orfel shakes his hand in front of the court. If not, Orfel's suit goes on and Maran has no patron to whisper him a way out.
 > - **The party's secrets:** **Rudolph** holds an unpaid bargain of his own, so he finds the question of who taught Maran to win easy to ask and easy to mean. A character in a bidder's cover is courted by both Maran and Orfel, each trying to turn the wearer against the other.
-> - **The tell:** He turns the bead in his cuff under his thumb before each bet. Use it once per scene.
+> - **The tell:** He offers his hand on every bet, even to people who have not agreed to one. Use it once per scene.
 
 ## Roleplaying
 
