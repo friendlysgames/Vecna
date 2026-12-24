@@ -1,7 +1,7 @@
 # C22: Latrine
 
 > [!readaloud]
-> The stink reaches you at the end of the corridor, and by the doorway it is strong enough to make your eyes run. A deep pit fills the whole square of the room, ten feet across, with a walkway of gray boards laid over it. Below the boards there is only darkness, and flies walk in lines along the edge. A strip of slate nailed to the doorframe says, in chalk, "ONE AT A TIME. The boards are not rated."
+> The stink reaches you at the end of the corridor, and by the doorway it is strong enough to make your eyes run. A deep pit fills the whole square of the room, ten feet across, with a walkway of gray boards laid over it. Below the boards there is only darkness, and flies walk in lines along the edge. A strip of slate nailed to the doorframe says, in chalk, "ONE AT A TIME. The boards won't take two."
 
 C22 measures 10 feet by 10 feet. Its only open door is in its east wall and opens on the west end of **C23: Corridor**'s north arm. A secret way in the north wall leads to **C20: Indrina's Cell**.
 
