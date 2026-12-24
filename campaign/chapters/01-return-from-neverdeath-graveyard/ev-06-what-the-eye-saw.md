@@ -16,7 +16,7 @@
 >
 > If **Ritsi Lost** is marked, her player has no character in the fall. Ritsi's body lies in C26, and nothing in this Event is hers. Use the wait to ask her player for Morana's answers to two questions, where Morana is in her father's house and what she is doing when the door opens. **The Corpse Market** Event needs both, and **The Grave Pit** Event, which comes first, lasts about ten minutes of play.
 >
-> If **Ritsi Kept** is marked, Ritsi shares the vision, and her player chooses how the Link shows like the others. Read "the four of you" in place of "the three of you" in **The Web**.
+> If **Ritsi Kept** is marked, Ritsi shares the vision, and her player chooses how the Link shows like the others. In **The Web**, read "the four of you" in place of "the three of you" and "four loose strands" in place of "three loose strands".
 
 ### The Dark Between
 
@@ -47,7 +47,7 @@ The dark thins on the last line of the vision. Turn to each of the three players
 
 - A scent that nothing nearby is giving off.
 - A sound that only that character hears whenever Vecna's name is spoken.
-- A dull pain in a hand or an eye that carries no injury.
+- A dull pain in a left hand or a left eye that carries no injury.
 
 Do not choose for anyone or say what a character feels, and write each answer down. A player who does not answer has no manifestation yet, and the Link works as the blessing in **The Sacrifice Gallery** Event describes. The Link points nowhere yet, and none of the vision names a place.
 

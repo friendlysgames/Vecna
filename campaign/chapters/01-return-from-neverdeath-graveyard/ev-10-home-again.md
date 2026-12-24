@@ -95,7 +95,7 @@ If he told his account in the catacombs, the supper is only thanks. If he did no
 >
 > > "Well, he was a man to start with. People forget that. He was a wizard, and he didn't want to die, so he made himself a lich, and you'd think that would have been enough for anybody. It wasn't. He went after godhood, and he got it, and he did it by digging up things that had been buried on purpose. That's what you need to understand about him. He thinks secrets are what the world's made of. If you got hold of enough of them, you could pull the whole thing down and put up another one. Now, Kas. Where was I? Kas was his right hand. He was a vampire, and he was a swordsman, the best there's ever been. Vecna had a sword made for him, as a reward, and the sword talked. It told him he ought to be the one giving the orders. So he turned on Vecna, and they fought, and it brought the tower down, and all anybody found of Vecna was a hand and an eye. And that's where the books stop, every one of them. But I don't think either of them died. I think they both got out of there, and they still hate each other. I can't prove it. I've got a whole drawer full of notes, and I can't prove it."
 
-Either way, he pays each character 200 gp out of a drawer in his study. If any character took the illuminated book on the Eye and the Hand from **C17: Library**, he buys it at its worth, 450 gp.
+Whether or not he told it tonight, he pays each character who came 200 gp out of a drawer in his study. If any character took the illuminated book on the Eye and the Hand from **C17: Library**, he buys it at its worth, 450 gp.
 
 #### Sarcelle
 
@@ -106,7 +106,7 @@ If **Sarcelle Freed** is marked, she finds the party on the second morning, wher
 >
 > > "The watch told me you were here. I counted how many of you went down, and I counted how many came back up, and it's wrong, isn't it? It's not the same. Did they finish it? What they were doing. Please say they didn't."
 
-She listens to any answer. If she has not yet given her vision, she gives it now, unless the party mocked her predictions or pressed her to explain them in the cell. In that case she gives it only after a character tells her about the vision the three of them shared. Read the following aloud:
+She listens to any answer. If she has not yet given her vision, she gives it now, unless the party mocked her predictions or pressed her to explain them in the cell. In that case she gives it only after a character tells her about the vision they shared. Read the following aloud:
 
 > [!readaloud]
 > Sarcelle's eyes come off the doorpost. She goes along the party one face at a time, and her voice gets lower.
@@ -195,7 +195,13 @@ Then give each line that applies:
 - **Raina:** "There was a woman down there, just walking up and down. Raina Kairls, her name is. She isn't hurt, but there's... she's not in there. One of the temples of Oghma came and took her." Skip this if the party killed her.
 - **His family:** "I went to see his family. They gave me cake. They think he's in Waterdeep, and they won't hear it from me that he isn't, so I'd like your wizards to go, if it's all the same to you, once they've read what he left."
 
-For each prisoner who is not freed, the watch found the cell open and the prisoner dead, killed by the cell before it scattered. The captain names each one, and Neverember turns on him. He never blames the party. Read the following aloud:
+For each prisoner who is not freed, the watch found the cell open and the prisoner dead, killed by the cell before it scattered. Give the captain's line for each one who died:
+
+- **Indrina:** "The actress is dead, my lord. She was in her cell. Her butler's come for her, he's outside."
+- **Sarcelle:** "The young one from Blacklake didn't make it. They'd done it on their way out. I don't think they even stopped."
+- **Umberto:** "We found the old gnome. The historian. He'd been writing on the wall."
+
+Then Neverember turns on the captain. He never blames the party. Read the following aloud:
 
 > [!readaloud]
 > Neverember's smile goes thin, and his voice stays level.
@@ -209,7 +215,7 @@ Neverember hands over the deeds and keys of a furnished house for each character
 > [!readaloud]
 > He picks up a key, turns it so the priests can see it catch the light, and sets it in the nearest palm.
 >
-> > "Here. It's one each, furnished, like I said. And this is from the families. It's two thousand two hundred and fifty for everyone you brought home."
+> > "Here. It's one each, furnished, like I said. And this is from the families. It's two thousand two hundred and fifty for each one of them you brought home."
 
 If all four came home and no character insulted him or pressed the question of his descent, he adds a letter. Read the following aloud:
 

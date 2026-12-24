@@ -5,7 +5,7 @@
 > This Exploration Event occurs when the party leaves Neverember's villa to look over the homes of the four missing citizens. In this Event, the party can:
 >
 > - Visit the four homes in any order, or none of them.
-> - Find one clue in each home that needs no check and points at Hallix Mausoleum.
+> - Find one clue in each home that needs no check and points at Hallix Mausoleum or at the cult.
 > - Question one neighbor or servant at each home, and search the rooms for more.
 > - Take Umberto's note and partial map of the old guild halls.
 >
@@ -137,4 +137,4 @@ The party searches the four empty homes.
 
 ## Summary
 
-Each home held something the watch missed, and every one pointed at Hallix: Eldon's warning, Indrina's threat signed with a withered hand, Sarcelle's map and Umberto's tunnels.
+Each home held something the watch missed, Eldon's warning, Sarcelle's map and Umberto's tunnels all point at Hallix, and the threat Indrina was sent is signed with a withered hand.

@@ -18,7 +18,7 @@ When Evisha attacks, read the following aloud:
 
 > [!hazard]**The Lost Dolindars**
 >
-> **Creatures:** Two **Lost Sorrowsworn**, Evisha and Nolan.
+> **Creatures:** Two **Lost Sorrowsworn**, Evisha and Nolan. Their statistics are below.
 >
 > #### Evisha and Nolan
 > At the start of combat, Evisha goes for the nearest character. At the start of the second round, Nolan comes out of the rubble and goes for the character farthest from Evisha.
@@ -30,6 +30,26 @@ When Evisha attacks, read the following aloud:
 > **Alone.** Neither the Help action nor anything else that depends on it works in this room.
 >
 > Neither leaves B3, and neither follows a character onto the stairs. The battle ends when both are destroyed.
+
+> [!hazard]**Lost Sorrowsworn: Statistics**
+>
+> *Medium Monstrosity, Neutral Evil*
+>
+> **AC** 15 · **HP** 78 (12d8 + 24) · **Speed** 30 ft. · **Initiative** +1 (11)
+>
+> - **Str** 17 (+3), **Dex** 12 (+1), **Con** 15 (+2), **Int** 6 (-2), **Wis** 7 (-2), **Cha** 5 (-3)
+> - **Skills** Athletics +6
+> - **Resistances** Bludgeoning, Piercing and Slashing damage while in Dim Light or Darkness
+> - **Senses** Darkvision 60 ft., Passive Perception 8
+> - **CR** 7 (Proficiency Bonus +3)
+>
+> #### Actions
+> - **Multiattack.** The sorrowsworn makes two Arm attacks.
+> - **Arm.** *Melee Attack Roll:* +6, reach 10 ft. *Hit:* 14 (2d10 + 3) Piercing damage.
+> - **Embrace (Recharge 4–6).** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 25 (4d10 + 3) Piercing damage. If the target is Medium or smaller, it has the Grappled condition (escape DC 14). Until the grapple ends, the target has the Frightened condition and takes 27 (6d8) Psychic damage at the end of each of its turns. The sorrowsworn can hold one creature at a time.
+>
+> #### Reactions
+> - **Tightening Embrace.** *Trigger:* The sorrowsworn takes damage while it holds a creature. *Response:* The held creature takes 18 (4d8) Psychic damage.
 
 When Nolan joins, read the following aloud:
 

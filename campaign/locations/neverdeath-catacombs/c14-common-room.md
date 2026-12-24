@@ -111,6 +111,8 @@ Read the following aloud when Hannel arrives:
 
 > [!gamemaster]**What the Event Changes**
 >
+> If **Flooded** is marked, Oxtu and his fanatics have gone to the wheel rooms, C14 is empty, and its floor is difficult terrain.
+>
 > After the fight, C14 is empty, and the party can use the stairs north to C23 whether the fight is won or not.
 >
 > The cultists who are alive when the rite breaks scatter through C1 and the surface, and C14 stands empty in the **Home Again** Event.

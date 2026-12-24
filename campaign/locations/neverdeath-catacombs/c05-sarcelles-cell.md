@@ -1,7 +1,7 @@
 # C5: Sarcelle's Cell
 
 > [!readaloud]
-> A heavy padlock holds the middle door shut. Its iron is dark and oiled, while the door, the frame and the wall around it are furred with dust that has lain untouched for years.
+> A heavy padlock holds the middle door shut. The iron is new and freshly oiled, and the door, the frame and the wall it hangs on are so old that the edges have gone round.
 
 The padlock is the newest object in C3. Behind the door, a passage 5 feet wide runs 20 feet north to the cell, which measures 15 feet by 10 feet. Sarcelle Malinosh is the only occupant, and she hears the party working at the door long before she sees anyone.
 

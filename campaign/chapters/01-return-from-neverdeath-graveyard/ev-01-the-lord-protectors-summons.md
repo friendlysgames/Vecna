@@ -49,7 +49,7 @@ If a player answers, Neverember listens to the whole of it, nods and says, "That
 >
 > If anyone asks about his descent from Lord Nasher Alagondar, he turns brief and vague and steers back to the missing. Nothing in this Event raises the subject.
 >
-> Any character who watches him describe the victims and makes a successful DC 15 Wisdom (Insight) check notices that he mentions what the city will say before he mentions whether the four are safe.
+> Any character who watches him describe the victims and makes a successful DC 15 Wisdom (Insight) check notices that he talks about what the city is saying at least as often as he talks about whether the four are safe.
 
 > [!qna]**Who is missing?**
 >

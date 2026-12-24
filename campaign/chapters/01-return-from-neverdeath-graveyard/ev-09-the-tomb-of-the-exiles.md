@@ -43,7 +43,7 @@ The tomb has one place to rest. A Long Rest is possible only in B2, with Newmy k
 
 From B2 two stairs lead east, and each reaches **B5: Puzzle Door**. The north door leads through **B3: Lost Dolindars**, where Evisha and Nolan fight. The south door leads through **B4: Vault**, which holds the treasure and the *Necklace of Adaptation*, and has no enemies. Newmy tells the party she would take the south stair.
 
-A party that fights in B3 and then goes on to **B6** without a Long Rest meets a Brutal run, although a Short Rest in B2 or in a cleared room is available. A party that never enters B4 never holds the necklace, and Kevetta then has to be destroyed.
+A party that fights in B3 and then goes on to **B6** without a Long Rest has two hard fights in a row. A Short Rest is possible in B2 or in a cleared room between them. A party that never enters B4 never holds the necklace, and Kevetta then has to be destroyed.
 
 ### The Door
 
@@ -51,7 +51,7 @@ A party that fights in B3 and then goes on to **B6** without a Long Rest meets a
 
 ### The Matriarch
 
-**B6: Matriarch's Chamber** holds Kevetta Dolindar, the blades, the lever and the crevice. B6 covers the fight and its two phases, the way to spare her, the way she falls, and what happens if the party runs. Whichever way it ends, the crevice opens, and the party can leave for Neverwinter.
+**B6: Matriarch's Chamber** holds Kevetta Dolindar, the blades, the lever and the crevice. B6 covers the fight and its two phases, the way to spare her, the way she falls, and what happens if the party runs. Whether she is spared or destroyed, the crevice is open, and the party can leave for Neverwinter. If the party runs before her coffin splits, there is no way out yet.
 
 Morana gains the Link when she crosses. Mark **Morana Linked** then, as **B6** says.
 
@@ -63,7 +63,7 @@ The party steps into the light and arrives in Neverwinter's Pauper's Graveyard. 
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Morana Linked**: mark when Morana crosses the crevice. Read by **Home Again** and Chapter 2.
+> - **Morana Linked**: mark when Morana crosses the crevice. Read by Chapter 2.
 
 > [!gamemaster]**Next Steps**
 >
@@ -75,4 +75,4 @@ The party crosses the Dolindar tomb to the stable Crevice of Dusk.
 
 ## Summary
 
-We fought Escher's assistants at the tomb's door and rested in a hall swept by a ghost. We opened the Dolindars' puzzle door, met the matriarch who guards the crevice, and stepped into the light.
+Escher's assistants came for us at the tomb's door. A ghost keeps the hall there swept. Past the Dolindars' puzzle door we met the matriarch who guards the crevice, and the light behind her was the way home.
