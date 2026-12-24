@@ -1,7 +1,7 @@
 # C4: Trapped Grate
 
 > [!readaloud]
-> Past the door is a bare stone cell, ten feet on a side, and an iron grate covers nearly all of the floor. The gaps between the bars are five inches wide. Three feet down in a shallow pit lies a small golden harp, on its side in a drift of loose papers, with a rag next to it that has dried stiff and brown. In the corner, a broom handle leans against the wall with a bent nail lashed to one end.
+> Past the door is a bare stone cell, ten feet on a side, and an iron grate is set in the middle of the floor. The gaps between the bars are five inches wide. Three feet down in a shallow pit lies a small golden harp, on its side in a drift of loose papers, with a rag next to it that has dried stiff and brown. In the corner, a broom handle leans against the wall with a bent nail lashed to one end.
 
 The door stands at the end of a 5-foot stub off **C3: Uneven Chamber**, and the cell has no other exit. Nobody is here. The grate covers a pit 5 feet square and 3 feet deep. A cultist died here weeks ago while trying to take the harp.
 

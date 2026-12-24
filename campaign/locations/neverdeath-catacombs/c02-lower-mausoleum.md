@@ -5,7 +5,7 @@
 >
 > Four dead soldiers are on patrol. They trudge around the room in single file, a little out of step, and their boots have worn the paving into a groove. The one in front catches sight of your light and stops. The other three walk up and take their places beside him, and four pairs of eyes turn red.
 
-The stair from **C1: Hallix Mausoleum Interior** comes in at the north, and the ten-foot gap in the west wall leads to **C3: Uneven Chamber**. A secret door in the south wall leads to **C9: Clockwork Alcove**. Four wights, once knights and soldiers, guard the room. They know the cultists by sight and let them cross the oval untouched, and they attack everyone else.
+The stair from **C1: Hallix Mausoleum Interior** comes in at the north, and the ten-foot gap in the west wall leads to **C3: Uneven Chamber**. A secret door in the south wall leads to **C9: Clockwork Alcove**. Four wights, once knights and soldiers, guard the room. They know the cultists by sight and let them cross the room untouched, and they attack everyone else.
 
 > [!hazard]**The Wight Guards**
 >

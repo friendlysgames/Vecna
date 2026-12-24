@@ -16,7 +16,7 @@ When a character comes to the door, read the following aloud:
 If the padlock is opened or the door is forced, read the following aloud:
 
 > [!readaloud]
-> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. At one end of the shelf, leaving room for company, sits a woman with her back straight and her ankles crossed, like a guest in someone else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
+> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. At one end of the shelf, leaving room for company, sits a woman with her back straight and her ankles crossed. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
 >
 > > "You can go back and tell him no. It was no yesterday, it'll be no tomorrow, and you might bring some water while you're about it."
 >

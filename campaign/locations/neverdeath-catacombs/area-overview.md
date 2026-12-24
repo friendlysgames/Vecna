@@ -62,7 +62,7 @@ The Waterclock Guild's pipes carry water through C7 to C12 and C14 to C15, and t
 
 The cell's four mages each carry a ring of four iron keys, one tagged with each captive's surname. Oxtu has his in **C14: Common Room**, Hannel and Algra have theirs in **C16: Subleader Quarters**, and Kendri Nex wears hers in **C26**. The padlocks are all alike, so any key on any ring opens any cell. A character who works at a padlock and makes a successful DC 18 Dexterity (Thieves' Tools) check opens it with no key. The stone around the door of C5 can also be pulled out of the wall, as that page describes.
 
-A prisoner whose padlock is open is **freed** from that moment, whatever the party does next. The key ring is the first loot the party is likely to take, and the tags tell any reader that the cell means all four prisoners for tonight.
+A prisoner whose padlock is open is **freed** from that moment, whatever the party does next. The key ring is the first loot the party is likely to take, and the four tags show that all four prisoners are meant for tonight.
 
 ### The Secret Passages
 

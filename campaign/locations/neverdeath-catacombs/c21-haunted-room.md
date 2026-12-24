@@ -33,6 +33,6 @@ When a character opens the door, read the following aloud:
 
 > [!gamemaster]**What the Event Changes**
 >
-> The cultists disturbed the wraiths weeks ago and got out with a sandal fewer than they went in with, which is why the door is marked. Creatures the party left alive stay where they were in the **Home Again** Event.
+> The cultists disturbed the wraiths weeks ago and marked the door afterward. One of them lost a sandal getting out. Creatures the party left alive stay where they were in the **Home Again** Event.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

@@ -91,7 +91,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 >
 > **At the start of combat:**
 >
-> - If the water elemental ran here from C7, the fight began at the end of that one and he is on his feet. Otherwise he takes the first action against whoever struck first.
+> - If the water elemental fled to him from C7, he has come out to C7 and the fight is there, around the fountain. Otherwise he takes the first action against whoever struck first.
 > - He uses his Water Jet on the group nearest the bench, to push the party away from the table and the parts.
 >
 > **Over the course of combat:**
