@@ -34,7 +34,7 @@ Valeria leaves the chapter with the old draft.
 | 4 | **The Waterclock Halls** | C1 to C25 | The dungeon, open in any order. Three prisoners, three secrets, Shanzezim, Jerot |
 | 5 | **The Sacrifice Gallery** | C26 | Kendri's ritual, Eldon in the cage. The ritual breaks, and Ritsi dies |
 | 6 | **What the Eye Saw** | Between worlds | The vision. Vecna's Link for Anya, Daelilah and Rudolph. Secrets can now be spent |
-| 7 | **The Grave Pit** | Evernight | Twelve ghouls, Eldon, and Ritsi's body |
+| 7 | **The Grave Pit** | Evernight | Five ghouls, and Eldon |
 | 8 | **The Corpse Market** | Evernight | Escher's price, and Morana |
 | 9 | **The Tomb of the Exiles** | B1 to B6 | The four spawn, Newmy, the Dolindars. Morana's Link |
 | 10 | **Home Again** | Neverwinter | Who lived and who died, the Lord Protector's thanks, Level 11 |
@@ -47,7 +47,7 @@ Events 1 to 3 and 5 to 10 run in order. Event 4 is open, with no clock until the
 
 - **Agreed beforehand.** The event opens by telling the DM to settle it with Ritsi's player before the session. The text describes only what the nothics and the rift do.
 - **The moment:** when the ritual breaks, the surviving nothics turn on the nearest hero and drag Ritsi down as the floor gives way. If none are left alive, the rift spits out the ones it has already swallowed **(new)**.
-- **Her body** falls into Evernight with the others and lies in a coffin beside them **(new)**. This is why there's a grave to bury her in.
+- **Her body** stays in the gallery beneath Neverdeath Graveyard, and the party gets it back after returning from Evernight (corrected by the user after approval).
 - **If someone tries to bring her back,** the spell finds nobody willing to return **(new)**. She has gone somewhere, and the mist at her funeral answers it. No check, and no blame on the caster.
 - **If Ritsi's player keeps her,** a short passage lets her live. Morana still joins, and Chapter 1.5 is skipped.
 

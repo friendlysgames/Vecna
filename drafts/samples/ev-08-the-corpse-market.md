@@ -15,9 +15,9 @@
 >
 > Morana is at her father's booth from the first moment, so before you read anything in this Event, turn to her player, tell them where Morana is standing and that the broker is her father, and ask what Morana does as the party walks up. Return to her player after every line Escher speaks about her or about the Wild Cards. The text decides nothing for her.
 >
-> #### Eldon and Ritsi
+> #### Ritsi
 >
-> Eldon carries Ritsi's body wrapped in his robe and will not set her down, and her death was agreed with her player before the session.
+> Ritsi died in the Sacrifice Gallery as the rift opened, and her body is still there, beneath Neverdeath Graveyard. The party recovers it in the **Home Again** Event.
 >
 > #### The Four Assistants
 >
@@ -30,7 +30,7 @@ Eldon has said that a market probably lies east of the graveyard, and with the g
 > [!readaloud]
 > East of the pit the graveyard thins into leaning headstones and cracked paths, and ash drifts down through a fog the color of old tin. Ahead, past the last row of graves, torchlight smears orange across the murk, and a low hum of voices carries over a wall. Somewhere behind you something wails, long and thin, and does not come closer.
 >
-> Eldon walks at the back in his shirtsleeves, carrying Ritsi in both arms wrapped in his gray robe, and a limp tail hangs from one end of the bundle.
+> Eldon walks at the back, brushing grave dirt from his sleeves and looking over his shoulder.
 
 ### The Market
 
@@ -68,14 +68,14 @@ Hand the scene to Morana's player now, as described in the DM's Summary. When yo
 >
 > > "Living souls in the Corpse Market. How *deliciously* unusual. I am Escher, purveyor of information, keeper of secrets, and your best hope of finding what you seek. For a price, of course. Everything in Evernight has a price."
 
-Escher notices the bundle in Eldon's arms a moment later. Read the following aloud:
+If Ritsi died in the gallery, Escher smells her blood on the party a moment later. Read the following aloud:
 
 > [!readaloud]
-> Escher's arms stop halfway through their flourish as his eyes find the gray bundle in Eldon's arms and the tail that hangs from it. He sets down the pen and lets his arms fall, and when he speaks his voice is low and plain.
+> Escher's arms stop halfway through their flourish, and his nostrils flare. He looks at the dark stains on your clothes, then at each of you in turn, as though he were counting. He lets his arms fall, and when he speaks his voice is low and plain.
 >
-> > "Forgive me. I didn't see that you were carrying someone. I'm sorry." He waits a moment. "The bench at the back is yours for as long as you want it, and nobody here will charge you or trouble you for it."
+> > "Forgive me. There's blood on you that belongs to none of you, and it's fresh. I'm sorry." He waits a moment. "The bench at the back is yours for as long as you want it, and nobody here will charge you or trouble you for it."
 >
-> Then he picks up the pen again, and a little of the old manner returns with it.
+> Then he shoots his frayed cuffs, and a little of the old manner returns.
 >
 > > "Business, when you're ready, and not before."
 
@@ -312,11 +312,6 @@ Return to Morana's player. If she is leaving with the party, she walks out with 
 ### Short Rest
 
 A Short Rest is possible on the back bench, and it costs nothing. There is no Long Rest in the Corpse Market, and none in Evernight until the Dolindar tomb. The pact holds throughout, so while the party rests, Escher's assistants stay behind the counter and Escher returns to his ledger.
-
-Eldon will not set Ritsi down and sits at the end of the bench with her across his lap. If anyone offers to take her, read the following aloud:
-
-> [!readaloud]
-> > "I'd rather keep her with me, if it's all the same. I wouldn't like to set her down in a place like this."
 
 ### Concluding the Event
 

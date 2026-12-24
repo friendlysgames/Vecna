@@ -238,7 +238,7 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
   - **The rift takes the whole party** once any of them has entered the hall, wherever the others are in the catacombs. It reaches for the people who disturbed the working **(new)**.
   - **Eldon is never drained and never harmed,** whichever way the rite ends.
   - **There is no cost for letting it run.** Breaking the rite and letting it tear open end in the same rift, and no outcome records which.
-- **Ritsi's death (plan, user ruling).** The nothics maul her to death as the rift opens. If the party killed every nothic, the rift throws back the ones it has swallowed, and those do it **(new)**. The text states no thought, word or action of hers. Her body falls into Evernight with the others and lies in a coffin beside them **(new)**. It is not recovered in this room, and her coffin appears in Event 7.
+- **Ritsi's death (plan, user ruling).** The nothics maul her to death as the rift opens. If the party killed every nothic, the rift throws back the ones it has swallowed, and those do it **(new)**. The text states no thought, word or action of hers. The rift takes only the living, so her body stays where she fell in C26, and the party gets it back in Event 10 (user ruling). *Revivify* is out of reach from Evernight.
 - **Kendri.** If she is alive when the rite breaks, she stays behind among the freed nothics and is never seen again (NPC 07).
 - **Hazards:** the nothics' Rotting Gaze, Kendri's spells (the builder sets the numbers, Bloody), the galleries (section 8).
 - **Outcomes:** Ritsi Lost (or Ritsi Kept).
@@ -260,13 +260,12 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
 
 ### Event 7: The Grave Pit
 
-- **Scenes:** The Pit; Eldon; Ritsi's Coffin.
+- **Scenes:** The Pit; Eldon.
 - **Where:** the grave pit in Evernight's graveyard, ten feet deep.
-- **Readaloud beats:** waking in open coffins in a pit; ash cloud and sulfur; the ghouls' shouts above; Eldon's coffin nailed shut; Ritsi's coffin beside them; Eldon's speech.
+- **Readaloud beats:** waking in open coffins in a pit; ash cloud and sulfur; the ghouls' shouts above; Eldon's coffin nailed shut; Eldon's speech.
 - **Social and qna:** Eldon (fixed Evernight speech from NPC 02, opening with the brushing of grave dirt from his robes). Topics: Where are we? How do we get home? What is a Crevice of Dusk? What was the vision? (he writes it down in order, and keeps whatever the party confides). If **Notebook Kept** is marked, he is delighted and writes each rescuer's name on the first page. If not, he pats his robes for it at every pause and writes on a map's back.
 - **The ghouls (module, fixed).** Five ghouls circle the rim, built for three characters. Their number is hidden until a character climbs out. They spread around the rim and drag paralyzed victims away. After half are down, the rest turn cautious and hit and run. Climbing out is DC 10 Athletics (old draft). Going down needs none. Eldon kicks free of his coffin after one minute, and helps at the pit once, with a spell he has left (NPC 02 gives both lines). He is an NPC the DM runs. Ritsi's player waits for Morana, so the DM keeps the pit to about ten minutes.
-- **Ritsi's coffin (plan).** A plain coffin lies beside theirs with her body in it. **If someone tries to bring her back**, the spell finds nobody willing to return (new). No check and no blame on the caster. This holds for any revival or resurrection spell. *Speak with Dead* gets silence. The mist answers it at her funeral in Chapter 1.5. The 2024 rules let a soul refuse, so no spell restores her. `rules-lookup` confirms each spell's wording before drafting.
-- **The body home (new).** Her body always comes home. Eldon wraps her in his outer robe, carries her and will not put her down. No outcome records it, and the party cannot leave her behind. Chapter 1.5 always has a body to bury unless Ritsi is kept.
+- **Ritsi is not here (user ruling).** Her body stayed in the gallery beneath Neverdeath. If a character asks, Eldon says that the rift took the living and left her where she fell, and that they will go back for her.
 - **Exploration.** The graveyard has no other encounter. Howls and cries through the fog warn the party off exploring. The market is the only lead (module).
 - **Rests (proposed).** A Short Rest is possible at the pit rim once the ghouls are down. There is no Long Rest in Evernight until the tomb (Event 9, B2).
 - **Hazards:** the five ghouls (section 8).
@@ -337,7 +336,7 @@ If her player sets nothing, Escher treats the silence as hers: Parting Silent.
 - **Where:** B1 to B6.
 - **Readaloud beats:** the portico's swept floor and pillar carvings; the stair down; the hall and the slabs; Newmy's greeting; the broken coffins; the vault's six pedestals; the tile door; the bladed floor; the coffin; the crossing.
 - **The four spawn at B1 (plan).** They catch up when the party reaches the door and attack as the party stands outside it. They approach along the walls and the roof by Spider Climb, and they hunt in pairs **(new)**: two attack and two hold the roof, and the roof pair flees into the fog when the first pair falls. Fought in pairs it is a Bruising fight. All four at once would be Overwhelming. Escher learns of it (fixed). They say nothing to the point.
-- **The flower (new).** The portico's planter has one flower missing, which Newmy took while the party was occupied outside. As Eldon carries Ritsi past her, she lays it in the wrappings, unseen. It is the flower on the grave in Chapter 1.5.
+- **The flower (new).** Eldon asks Newmy for one flower from the portico's planter, for Ritsi, and she gives it to him. He carries it home, and it is the flower on the grave in Chapter 1.5.
 - **Social and qna:** Newmy (fixed greeting and three phrases from NPC 10; "Fights make terrible messes"). Topics: Who are you? (contract "as long as the tomb stands"); Who were the Dolindars? (lonely scholars who could not leave); What is below? ("puzzle buttons" and the unrestful); Can we rest? (yes, if boots are wiped: a **Long Rest** in B2 after the B1 fight, with Newmy keeping watch **(new)**). She flees or hides if a fight starts. Her nook is the easternmost slab in the hall's south wall.
 - **Eldon.** He confirms the crevice at B6, reads the carved words aloud, and gives hints at B5 from a safe distance. Fixed hint ladder (old draft): after the first failed push, "The Dolindars were obsessed with their isolation."; after the second, "The words themselves are clues."; after the third, "They were alone here. Could that be the key?" He never triggers the trap.
 - **Exploration.** The puzzle is solved by pushing A, L, O, N, E in that order (ALONE: A in Dolindar, L in World, O in To, N in No, E in Return). Picking the lock (DC 16 Dexterity, old draft) has the same effect and needs no tile touched. A wrong push resets the tiles and each creature in B5 makes a Charisma save (DC 16, 22 psychic damage, half on a success, old draft).
@@ -358,7 +357,7 @@ If her player sets nothing, Escher treats the silence as hers: Parting Silent.
 - **The prisoners (plan).** Each of the three has two versions:
   - **Freed.** Indrina: her secret, at her estate if the party named Neverember (section 4); introductions to the great houses if the party was kind; no word of thanks without a reproach. Sarcelle: her magic returns over weeks, and she offers divinations. Umberto: 200 gp to each character, and he offers to buy any Vecna text the party took.
   - **Lost.** The watch finds the cell open and the prisoner dead, murdered by the cell before it scattered. Neverember blames the watch in public and never the party. Nothing says what any character thinks.
-- **Ritsi (new).** Eldon carries her out of the nameless tomb in his outer robe and will not put her down. Chapter 1.5 has her body to bury, unless Ritsi is kept.
+- **Ritsi (user ruling).** Her body lies in C26 where she fell. The gallery is empty: the cultists have fled and the nothics have scattered. If the party goes down for her, they carry her out. If nobody does, the watch brings her up that evening at Eldon's request, covered with his robe **(new)**. **If someone tries to bring her back**, the spell finds nobody willing to return **(new)**, with no check and no blame on the caster. This holds for every spell that returns the dead, and *Speak with Dead* gets silence. The 2024 rules let a spirit refuse. Chapter 1.5 always has her body to bury, unless Ritsi is kept.
 - **Eldon.** He is always home. He offers copies of his notes on the Crevices of Dusk and buys *Out of the Endless Prison* for 500 gp, if the party took it.
 - **Neverember's thanks.** He gives each character a furnished house, thanks them in front of his advisers, pays the expenses, and gives a letter of introduction to the great houses if the party was courteous and brought the four home alive. If hostile: polite and formal in company, curt alone, no letter. The houses stand either way.
 - **Neverember lies (plan).** If the party brings Indrina's accusation to him, he dismisses it with the fixed line (NPC 01). He is lying. He invites Indrina to a private audience and offers patronage and a public commission. He never threatens her and never mentions the genealogists. **Claim Raised** is marked.
@@ -400,7 +399,7 @@ Names are written once and reused verbatim. An outcome appears only where a late
 
 Notes:
 
-- **No outcome** is made for Ritsi's body or the flower. Eldon always carries her home, and Newmy always lays the flower. Chapter 1.5 reads Ritsi Lost.
+- **No outcome** is made for Ritsi's body or the flower. Her body always comes up from C26 in Event 10, and Eldon always brings the flower. Chapter 1.5 reads Ritsi Lost.
 - **No outcome** is made for Shanzezim, Raina, the wights, the barlguras or the market's pact, because no later event reads them. Creatures the party left alive simply stay.
 - **Escher's night with Amanya** always happens, so it has no outcome. Chapter 5 can assume Daelilah knows.
 - **No outcome** is made for the spawn. Escher learns of the attack (fixed), and no page reads more.
@@ -537,7 +536,7 @@ All files carry the module's code. Sizes and exits are read from the printed map
 | B5 | `b05-puzzle-door.md` | 15 x 10 | ALONE |
 | B6 | `b06-matriarchs-chamber.md` | 35 x 40 | Kevetta, the crevice |
 
-**B1 Portico.** Exits: a small stone house whose unlocked door is in its east wall, under the portico (15 x 20), with a spiral stair inside down 20 feet to B2. Who: Escher's four spawn, in pairs (Event 9). New description shows: swept stone, pillars carved with interlocking circles, one gap in the flowers in a small planter (the flower Newmy took), the word DOLINDAR over the door. The inscription reads "Here Rest Those Who Could Never Go Home" (old draft).
+**B1 Portico.** Exits: a small stone house whose unlocked door is in its east wall, under the portico (15 x 20), with a spiral stair inside down 20 feet to B2. Who: Escher's four spawn, in pairs (Event 9). New description shows: swept stone, pillars carved with interlocking circles, a small planter of pale flowers (Eldon asks for one), the word DOLINDAR over the door. The inscription reads "Here Rest Those Who Could Never Go Home" (old draft).
 
 **B2 Hall.** Exits: the spiral stair at the west end, from B1; at the east end, a door north (stairs up to B3) and a door south (stairs to B4). B5 is reached only through B3 or B4. Ten alcoves sit behind slabs, five north and five south. Who: Newmy. Her nook is the easternmost slab in the south wall, with no coffin behind it, and holds rags, a broom, a cracked mirror, a comb and a locket with her husband's portrait. Slabs along the walls hide only dust and bone (DC 12 Strength, old draft). Use: a Long Rest. Items: none.
 
@@ -653,7 +652,7 @@ Numbers come from `encounter-builder` and the fight decisions. Bruising by defau
 | "The characters have time to set up an ambush" at the flood | The cultists arrive Surprised, shouting, at C7, then split to C8 and C12 |
 | "Ringing the bells wrongly alerts them" | A chalked card gives the patterns |
 | The nothics and the rift "may" take Ritsi | The nothics maul her to death as the rift opens. Agreed beforehand. No saves |
-| Her body | Eldon wraps her in his outer robe and carries her home. No outcome |
+| Her body | It stays in C26. The party carries it out in Event 10, or the watch does that evening. No outcome |
 | Why the rite is still going after a Long Rest | Kendri starts the stanzas again from the beginning whenever the chant falters |
 | "Whether he is lying is for you to decide" (Neverember) | He is lying |
 | "Jerot may recur" | He never appears again |
@@ -681,7 +680,7 @@ Numbers come from `encounter-builder` and the fight decisions. Bruising by defau
 - **Anya.** Court Wizard to Neverember and Hyalma's daughter. The Forbidden Text is untouched. If she says "Ritual of Remaking" in Jerot's hearing, his pen stops and he asks where she read it. Umberto repeats the phrase twice and asks the same. Information only (DM 18). She is Neverember's channel to the party, and he files any confession of the Text as a debt she owes.
 - **Daelilah.** The Sunsword draws the wights and wraiths. Escher's teasing is her thread in Event 8, and it is the chapter's lightest beat. The Survivor's Debt is untouched and the stranger is never named.
 - **Rudolph.** The Infernal Contract is untouched. DM 18 asks for chances to plan: the flood plan, the entry plan and the cell order serve him. His mother is the "elf" in Escher's lines.
-- **Ritsi.** A tabaxi sorcerer from a Barovian orphanage. The nothics maul her to death as the rift opens in Event 5. The text states no word, thought or act of hers. Eldon carries her home, and Chapter 1.5 is where the table grieves. Her player waits through the pit until Morana arrives.
+- **Ritsi.** A tabaxi sorcerer from a Barovian orphanage. The nothics maul her to death as the rift opens in Event 5. The text states no word, thought or act of hers. Her body is recovered from C26 in Event 10, and Chapter 1.5 is where the table grieves. Her player waits through the pit until Morana arrives.
 - **Morana.** Present from the first beat of Event 8. Her father is Escher. Her Link comes at B6 and she shares the vision. No secret. Her player decides every choice.
 - **Kas.** Nothing in Chapter 1 touches him except Umberto's account, which names no Mordenkainen.
 
@@ -727,7 +726,7 @@ Start -> Event 01 The Lord Protector's Summons
             warnings W1 to W6; three prisoners; Shanzezim; Jerot; Order Seen
       -> Event 05 The Sacrifice Gallery  (C26; the count starts when a character steps in; tears open at round 6; Ritsi Lost)
       -> Event 06 What the Eye Saw  (Link Gained)
-      -> Event 07 The Grave Pit  (Eldon; Ritsi's coffin)
+      -> Event 07 The Grave Pit  (Eldon)
       -> Event 08 The Corpse Market  (Morana; Escher; price; parting)
       -> Event 09 The Tomb of the Exiles  (B1 to B6; Long Rest in B2; Morana Linked)
       -> Event 10 Home Again  (who lived; thanks; the order; Level 11)
@@ -760,7 +759,7 @@ User rulings are recorded first.
 | 8 | Jerot has a standard 2024 stat block and never appears again |
 | 9 | The clock in C26: the count starts when anyone steps into the hall, and at the end of round 6 the untried rite tears open by itself (Vecna's order says so). The result is the same rift. No door seals, Eldon is never harmed, and the rift takes the whole party, wherever they are in the catacombs **(new)** |
 | 10 | Letting the rite run costs nothing, so there are no Offering outcomes. The rift is the only result |
-| 11 | Ritsi's body always comes home: Eldon wraps her in his outer robe and carries her, and will not put her down. No outcome records it. Newmy lays a flower from the portico's planter in the wrappings, unseen, and it is the flower on the grave in Chapter 1.5 **(new)** |
+| 11 | Ritsi's body stays in C26 when the rift takes the party, and they get it back after returning from Evernight (user ruling). If nobody goes down for it, the watch brings it up that evening **(new)**. Eldon asks Newmy for a flower, and it is the one on the grave in Chapter 1.5 **(new)** |
 | 12 | The nothics maul Ritsi to death as the rift opens. If the party killed every nothic, the rift throws back the ones it has swallowed, and those do it |
 | 13 | B3 holds two Lost Sorrowsworn, as the published adventure does. The old draft's Lonely was an error. Kevetta in B6 is a Lonely Sorrowsworn. Sorrowsworn have no 2024 statistics, so the latest published ones are used |
 | 14 | Escher's spawn want to win his favor with a gift of dead travelers, and they hunt in pairs |
