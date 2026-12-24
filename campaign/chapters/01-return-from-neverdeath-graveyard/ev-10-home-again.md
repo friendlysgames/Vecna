@@ -117,7 +117,12 @@ She listens to any answer. If she has not yet given her vision, and the party ne
 >
 > > "He was just sitting there in the dark. The Whispered One. He's all dried up, he's like something you'd find behind a wall. And there were these lights coming in from everywhere, thousands of them, and I thought they were beautiful. And then one went right past my ear, and it was talking. It was somebody's secret. They all were, every one of them was something somebody swore they'd never tell. And he was catching them, and he was plaiting them together, like you'd do hair. He wasn't in any hurry. And then he got to the end and he screamed. I thought he was hurt. He wasn't, he was happy. And everything just... bent. The floor bent. I couldn't think what my own name was. It all went toward him."
 
-If the party mocked or pressed her and no character tells her of the shared vision, she says, "You think I'm mad. Fine," and leaves, and the secret is not learned. If she gave her vision already, she doesn't repeat it. If a character then tells her that the party saw it too, she says, "So it wasn't only me. Good. I mean, it isn't good." Unless she has walked out, she looks at Anya longest before she goes. Read the following aloud:
+In the other cases:
+
+- **She already gave it in the cell.** She doesn't repeat it. If a character tells her that the party saw it too, she says, "So it wasn't only me. Good. I mean, it isn't good."
+- **The party mocked or pressed her, and no character tells her of the shared vision.** She says, "You think I'm mad. Fine," and leaves. The secret is not learned, and her visit ends there.
+
+Unless she has walked out, she looks at Anya longest before she goes. Read the following aloud:
 
 > [!readaloud]
 > > "You'll dream about it again. I'm sorry." She tucks the paper into her sleeve. "My magic's coming back, a bit more every day. When there's enough of it I could look ahead for you, if you want. I'm usually right, but not always."
@@ -187,7 +192,7 @@ If **Ritsi Kept** is marked, read the following aloud instead:
 >
 > > "I thought I'd asked for four. No, no, I'm not complaining. What's your name, my lady? The clerk needs it for the deed."
 
-Any character who gives it is thanked. If none does, the clerk writes "a friend of Lady Stonepond" and the deed is hers. She receives a house, a key and 500 gp for expenses, like each character who hasn't yet taken that purse.
+If a character gives Morana's name, Neverember thanks them. If none does, the clerk writes "a friend of Lady Stonepond" and the deed is hers. She receives a house, a key and 500 gp for expenses, like each character who hasn't yet taken that purse.
 
 #### The Report
 
