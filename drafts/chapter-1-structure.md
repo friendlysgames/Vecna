@@ -1,5 +1,7 @@
 # Chapter 1 Structuring Document: Return from Neverdeath Graveyard
 
+> **Wording:** the finished pages have new descriptions and dialogue throughout. This blueprint still governs events, numbers and outcomes. Where it quotes a line, a letter or a secret, the finished page's wording wins.
+
 Working document for the DM. It is a blueprint, not chapter text: no read-aloud, no stat blocks, no encounter numbers, and no check numbers beyond the ones the old draft already carried. It specifies every future file of the Chapter 1 chapter journal and its two location journals, then lists everyone who speaks. Nothing here is written to a campaign page. `drafts/plans/chapter-1-plan.md` governs; where this document goes beyond it, the line carries a tag.
 
 ---

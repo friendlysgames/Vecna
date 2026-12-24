@@ -40,14 +40,14 @@ The captive in the iron cage above her ritual is **Eldon Keyward**, a priest of 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 1, the ritual:** The ritual has run for nearly three hours when the party reaches the sacrifice gallery. Kendri stands on the western gallery with her arms spread, leading the chant, and the cage with Eldon in it hangs above the floor. She keeps chanting through the party's arrival and speaks only to dismiss them.
-> - **First scene:** Let the chanting carry the opening and give her no more than a sentence. She does not look at the party. If a character calls up to her or pleads for Eldon, she answers with one of her dismissals and nothing else, and she never explains the rite to an enemy.
+> - **Chapter 1, the ritual:** The ritual has run for nearly three hours when the party reaches the sacrifice gallery. Kendri stands on the western gallery with her arms spread, leading the chant, and the cage with Eldon in it hangs above the floor. She keeps chanting through the party's arrival and speaks only to dismiss them, once to each question and never twice.
+> - **First scene:** Let the chanting carry the opening and give her no more than a sentence. She does not look at the party. If a character calls up to her or pleads for Eldon, she answers with one of her dismissals and nothing else, and she never explains the rite to an enemy. To a character who calls up to her she says "You are speaking over the rite, interloper. Be silent and let it finish." To one who pleads for Eldon she says "There is no man in that cage. There is only the offering, and it is spoken for." To one who offers her a way out she says "You have nothing I need, interloper. Go back through the door you came by." To one who threatens her she says "Say it to the guards, interloper. I am occupied."
 > - **Chapter 1, the fight:** She does not parley, flee or surrender. She opens with defensive magic, then bombards clusters of enemies, and she spends her nothics freely, even catching them in her own spells. If she is pressed she drops from the western gallery to the floor and keeps casting. The ritual ends if she is killed or reduced to 0 hit points, if any fanatic on the eastern gallery is killed or silenced, or if the party opens or dislodges the cage.
 > - **The keys:** She carries the keys to all four prisoner cells.
 > - **Kindness and hostility:** Neither changes her. A character who offers her a way out, or who threatens her, receives the same cold dismissal, and the only response she ever gives to violence is more violence. She is the one enemy in the chapter who cannot be talked down and does not pretend to be listening.
-> - **When it ends:** When the ritual is disrupted, reality tears open and the party and Eldon fall through a Crevice of Dusk into **Evernight**. The Link that Anya, Daelilah and Rudolph gain from the ritual is described under **Vecna's Link**. If she is still alive when it breaks, she stays behind among the freed nothics and is not seen again.
+> - **When it ends:** When the ritual is disrupted, reality tears open and the party and Eldon fall through a Crevice of Dusk into **Evernight**. The Link that Anya, Daelilah and Rudolph gain from the ritual is described under **Vecna's Link**. If she is still alive when it breaks, her arms come down at last and her fingers go on counting for a moment after the rest of her has stopped. She says "I had it. I had the last word of it in my mouth." She stays behind among the freed nothics and is not seen again.
 > - **The party's secrets:** She treats every secret as an offering, and the people who carry them as vessels. If a character speaks of a secret in her hearing, she does not turn her head, but the chant steadies for a line, as though she were counting them. It changes nothing she does.
-> - **The tell:** Her arms stay spread while she talks, and she resumes the chant in the middle of a sentence. Her chant is also a gauge. When the party touches any of the three things that end the rite, it stutters for half a beat, and she answers the stutter with an order to the guards.
+> - **The tell:** Her arms stay spread while she talks, and she resumes the chant in the middle of a sentence. Her chant is also a gauge. When the party touches any of the three things that end the rite, it stutters for half a beat, and she answers the stutter with an order to the guards, "Guards. Take that one."
 
 ## Roleplaying
 
@@ -63,15 +63,15 @@ The captive in the iron cage above her ritual is **Eldon Keyward**, a priest of 
 - **Sound:** Level, carrying and formal, the voice of someone used to being heard above a chant. It never rises with anger. It slows and sharpens, and it drops to a hush on the name of the Whispered One, with the beat of the chant under every sentence.
 - **Sentence shape:** Short, complete declaratives of about 10 to 14 words, orders and verdicts, with no contractions. She says a thing and then says it again in different words, like a liturgy, and she rarely asks a question. She does not let a sentence trail off, except when the chant takes her back mid-line.
 - **Word choice:** Ceremonial. "The rite", "the work", "the offering", "the Whispered One". She calls intruders "interlopers", never "heroes" or "adventurers", and the nothics "the guards". She names things by their place in the ritual, so the captive in the cage is "the offering".
-- **Swearing:** *Triggered · Plain · Phrase.* She does not swear until the ritual breaks, and then it comes short and cold: "Damn you." She curses the thing they have done, never them as people, and only once.
+- **Swearing:** *Never · n/a · n/a.* She does not swear, even when the ritual breaks. Her loss comes out as the last words of the working: "I had it. I had the last word of it in my mouth."
 - **Personality in speech:** Pride shows in "I have given my life to this." Contempt shows in not looking at or naming the person she addresses. Devotion makes her voice drop to a hush when she names the Whispered One. She never answers a threat, only dismisses it, and under pressure she says less and gives more orders.
 - **Quirks:** She resumes the chant in the middle of a sentence. Her arms stay spread while she talks.
 - **Signature phrases:** "The rite does not wait." "Stand aside." "It is nearly done." Use each at most once or twice.
 - **Never:** She never stops for a stranger, pleads, bargains, or admits the rite could fail. She never shows concern for her guards or for the offering, and she never explains the ritual to an enemy.
-- **Fixed lines:** None. In the chapter she speaks only to dismiss, in a few short lines over the chant, and the voice has to fit that and the sight of a tall, proud woman in elaborate robes leading the chant with her arms spread.
+- **Fixed lines:** Her four dismissals, the order at each stutter and the line at the break are spoken as written in the DM Notes. In the chapter she speaks only to dismiss, in a few short lines over the chant, and the voice has to fit that and the sight of a tall, proud woman in silver-stitched robes leading the chant with her arms spread.
 - **Sample lines:**
-  - *Greeting:* "Stand where you are. The rite does not pause for you, and neither will I."
-  - *Business:* "Every secret in that cage is an offering. When it is complete, the Whispered One will have it all."
-  - *Dismissing:* "Interlopers do not speak in this hall. They stand aside or they are removed."
-  - *Under pressure:* "Hold them. If the guards fall, they fall. The rite must reach its end."
-  - *Ritual breaks:* "No. Not now, not when it was so close. Damn you."
+  - *Greeting:* "You are speaking over the rite, interloper. Be silent and let it finish."
+  - *Business:* "There is no man in that cage. There is only the offering, and it is spoken for."
+  - *Dismissing:* "Say it to the guards, interloper. I am occupied."
+  - *Under pressure:* "Guards. Take that one."
+  - *Ritual breaks:* "I had it. I had the last word of it in my mouth."
