@@ -42,7 +42,7 @@ Eldon has said that a market probably lies east of the graveyard. With the ghoul
 > A stretch of the graveyard wall has fallen, and iron gates stand open in the gaps. Beyond them, rows of stalls run under awnings of rotted canvas, lit by torches on poles and lanterns hung in the fog. The crowd is undead of every kind, with skeletons in good coats counting coins, zombies carrying baskets and ghouls in aprons calling from behind their tables. A few vampires in fine clothes walk slowly through the middle, and the crowd steps aside for each of them.
 
 > [!readaloud]
-> The sound is an ordinary market's, with vendors calling prices, coins clinking on boards, a cart wheel squealing on the cobbles and a cleaver thumping on wood. The haggling is oddly gentle, because nobody in the crowd has breath to waste on shouting. Somewhere a crier is calling, "Shrouds, two for a copper, pre-owned and pre-stained."
+> The sound is an ordinary market's, with vendors calling prices, coins clinking on boards, a cart wheel squealing on the cobbles and a cleaver thumping on wood. The haggling is oddly gentle, because nobody in the crowd has breath to waste on shouting. Somewhere a crier is calling, "Shrouds, two for a copper, hardly worn."
 
 > [!readaloud]
 > At the nearest stall a ghoul in a spotless white apron stands behind a marble slab, setting out cuts of pale meat with the care of a jeweler. A board above him reads "Fresh Today. Died Peaceful." A zombie with no jaw points at a cut, and the ghoul smiles with every tooth he has.
@@ -98,7 +98,7 @@ If nobody has asked Escher about the way home within a minute, Eldon asks him po
 >
 > - The market, Evernight and its pacts.
 > - His price for the way home.
-> - His family, to which he answers only that they will meet her.
+> - His family, about which he says only "You'll meet her."
 > - His past, only if pressed.
 > - The Wild Cards, with a question about Amanya first.
 >
@@ -122,11 +122,11 @@ When Escher hears the name Amanyova, or sees the Sunsword's hilt, or when he ask
 >
 > His voice flattens, and he counts on his fingers.
 >
-> > "No, no, not gold, what would I do with gold? You've got three choices. You can tell me a secret, a real one, something none of you's ever told anybody. Or you can tell me about the Wild Cards. Where they are, how they're doing, if they're all... how they're doing. Or you can owe me a favor, and I'll tell you now what it is, so nobody can say I tricked them."
+> > "No, no, not gold, what would I do with gold? You've got three choices. You can tell me a secret, a real one, something none of you's ever told anybody. Or you can tell me about the Wild Cards. Where they are, how they're doing, if they're all... how they're doing. Or you can owe me a favor, and I'll tell you now what it is, so nobody can say I tricked them. If you ever find out what became of Strahd, you come back here and tell me. That's all it is."
 
-> [!qna]**Who are the Dolindars?**
+> [!qna]**Where is it?**
 >
-> > "They were scholars. They got thrown out of wherever it was they came from, and they spent the rest of their lives studying gates, and they never got through a single one. It's sad, really. Where they're buried, now, that's the bit you pay for."
+> > "It's in a tomb. The family were scholars, they got thrown out of wherever it was they came from, and they spent the rest of their lives studying gates and never got through a single one. It's sad, really. Which tomb, now, that's the bit you pay for."
 
 > [!qna]**Is there anyone else here?**
 >

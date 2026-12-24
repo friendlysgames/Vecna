@@ -42,7 +42,7 @@ The fanatics are in the middle of a quarrel. Read the following aloud:
 >
 > They use the statistics of **Cultist Fanatics**. They have been shelving for days, and each has a system and expects the other three to adopt it. They notice the party when a character steps into the opening, speaks or casts a spell. Until then the argument goes on, and a character who listens hears the quarrel above in full.
 >
-> A character who takes the side of one of the four by name and makes a successful DC 15 Charisma (Persuasion) check holds the whole room's attention for one minute. The fanatics and ghouls are Surprised when the fight starts in that minute and have Disadvantage on their Initiative rolls. If the check fails, the four turn on the speaker, and the fight begins.
+> A character who takes the side of one of the four systems and makes a successful DC 15 Charisma (Persuasion) check holds the whole room's attention for one minute. The fanatics and ghouls are Surprised when the fight starts in that minute and have Disadvantage on their Initiative rolls. If the check fails, the four turn on the speaker, and the fight begins.
 
 > [!hazard]**The Library Fight**
 >

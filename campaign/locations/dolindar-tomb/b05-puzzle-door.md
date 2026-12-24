@@ -3,7 +3,7 @@
 > [!readaloud]
 > A narrow room ends in a wall of small square tiles that runs from the floor to the ceiling and hides whatever door lies behind it. Each tile has one letter cut into it, and the letters run in lines across the wall as a verse. Most of them are shallow and worn smooth. Five whole words are cut far deeper than the rest, and in front of the wall the floor has two shallow dents in it, about the width of a pair of knees.
 
-B5 measures 15 feet by 10 feet. The door in its north wall leads by stair to **B3: Lost Dolindars**, and the door in its south wall leads by stair to **B4: Vault**. The tile door in the east wall opens onto **B6: Matriarch's Chamber**. A plain brass keyhole sits in the stone at waist height under the lowest line of tiles.
+B5 measures 15 feet by 10 feet. The door in its north wall leads by stair to **B3: Lost Dolindars**, and the door in its south wall leads by stair to **B4: Vault**. The tile door in the east wall opens onto **B6: Matriarch's Chamber**. A plain brass keyhole sits among the tiles at waist height.
 
 > [!exploration]**The Verse**
 >

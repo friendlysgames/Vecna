@@ -14,7 +14,7 @@
 >
 > #### Ritsi's Player
 >
-> If **Ritsi Lost** is marked, her player has no character in the fall. Ritsi's body lies in C26, and nothing in this Event is hers. Use the wait to ask her player for Morana's answers to two questions, where Morana is in her father's house and what she is doing when the door opens. **The Corpse Market** Event needs both, and **The Grave Pit** Event, which comes first, lasts about ten minutes of play.
+> If **Ritsi Lost** is marked, her player has no character in the fall. Ritsi's body lies in C26, and nothing in this Event is hers. Use the wait to ask her player two questions about Morana: where she is in her father's house, and what she is doing when the door opens. **The Corpse Market** Event needs both, and **The Grave Pit** Event, which comes first, lasts about ten minutes of play.
 >
 > If **Ritsi Kept** is marked, Ritsi shares the vision, and her player chooses how the Link shows like the others. In **The Web**, read "the four of you" in place of "the three of you" and "four loose strands" in place of "three loose strands".
 

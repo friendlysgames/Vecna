@@ -100,7 +100,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 >
 > - She uses an area spell from her statistics whenever two characters stand within its reach, even if a nothic stands there as well.
 > - If a character comes within 5 feet of her, she uses Misty Step to put the drop between them, and she keeps casting from the floor.
-> - She never flees, parleys or surrenders. Her only words in the fight are the order she gives at each stutter, below.
+> - She never flees, parleys or surrenders. Apart from her answers in **The Officiant**, her only words in the fight are the order she gives at each stutter, below.
 >
 > #### The Nothics
 >
@@ -149,7 +149,7 @@ Round 6:
 When the rite breaks, or when round 6 ends, the rest of this Event runs in order: the break, the Link, **Ritsi**, the rift. If the rite breaks by the party's act, read the following aloud:
 
 > [!readaloud]
-> The chant stops with no breath left in it, and six hoarse throats go quiet together. The lantern flames, which have been lying flat, stand up straight.
+> The chant stops with no breath left in it, and the hoarse voices go quiet together. Every lantern flame stands up straight.
 
 If the rite tears open at the end of round 6, read the following aloud instead:
 
@@ -199,7 +199,7 @@ Mark **Ritsi Lost**. Her body stays in C26. The rift takes only the living, and 
 
 ### The Fall
 
-The rift takes the whole party, wherever each character stands, and it takes Eldon with them. Read the following aloud:
+The rift takes the whole party, wherever each character stands, and it takes Eldon with them. If **Ritsi Kept** is marked, leave out the words about the stone where Ritsi lies. Read the following aloud:
 
 > [!readaloud]
 > The crack under the cage widens into a hole with no bottom, and the floor under each of you drops away in the same moment. The cage door swings open and the elf falls out of it with his robe flapping. Most of the fanatics' platform holds, and so does the stone where Ritsi lies. Everything else goes into the dark.

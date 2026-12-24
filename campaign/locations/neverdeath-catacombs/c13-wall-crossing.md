@@ -26,6 +26,6 @@ The room is 15 feet by 10 feet and lit, and nobody is here. A door at the east e
 >
 > **If C14 is alert,** Oxtu and his fanatics are not Surprised. They stand on the open floor facing the foot of the landing stair with their weapons drawn, Oxtu behind them, and the fight is the one in **C14: Common Room** with the cultists ready.
 >
-> **If the party rings the smallest bell once or the middle bell twice,** it reaches the landing in C14 with no alarm raised, and Oxtu does not stop his lecture.
+> **If the party rings the smallest bell once or the middle bell twice,** they reach the landing in C14 with no alarm raised, and Oxtu does not stop his lecture.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

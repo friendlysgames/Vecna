@@ -81,7 +81,7 @@ Four bells hang in **C13: Wall Crossing**, and what they do is set out there. A 
 
 ### The Chant and the Six Warnings
 
-A low chant moves through the stone from the moment the party reaches the west door of C13. It rises as the party goes west, and now and then it stops and begins again from its first line. Nobody underground can tell the hour, and nothing in the catacombs gives the party a count of how long the rite has run. Kendri starts the stanzas again from the beginning whenever the chant falters, so a party that leaves, sleeps and returns finds the rite where it was. Jerot's papers in **C25** and the slate in **C14** both say "Tonight", so the answer is on the page whichever the party reads first.
+A low chant moves through the stone from the moment the party reaches the west door of C13. It rises as the party goes west, and now and then it stops and begins again from its first line. Nobody underground can tell the hour, and nothing in the catacombs gives the party a count of how long the rite has run. Kendri starts the stanzas again from the beginning whenever the chant falters, so a party that leaves, sleeps and returns finds the rite where it was. Jerot's papers in **C25** and the slate in **C14** both say "Tonight", so the party learns that the rite is tonight whichever it reads first.
 
 Six warnings stand on the main route, one at each place the party must pass.
 

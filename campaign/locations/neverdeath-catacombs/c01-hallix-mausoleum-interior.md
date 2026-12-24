@@ -27,6 +27,6 @@ A freed prisoner who is told to wait, or who is left alone, comes here when the 
 
 ### Home Again: Event-Conditional Section
 
-When the party returns, the cult has already passed through. A crowd has gone through here at a run, and the clean path has spread from wall to wall. A shoe lies on the stair where its owner lost it and did not come back for it. Any creature the party left alive in the wight fight stays where it was left.
+When the party returns, the cult has already passed through. A crowd has gone through here at a run, and the clean path has spread from wall to wall. A hat lies on the stair, trodden flat. Any creature the party left alive in the wight fight stays where it was left.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

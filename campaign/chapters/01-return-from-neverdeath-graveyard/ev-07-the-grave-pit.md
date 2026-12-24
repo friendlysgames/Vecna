@@ -126,7 +126,7 @@ If the party heads in any direction but east, the cries press in and drive it ba
 
 ### If Ritsi Lives
 
-If her player kept her, Ritsi wakes in a coffin among the others and the party is four characters. Use six ghouls instead of five. The third ghoul's fall still sends the rest into hit and run. Ritsi's player takes part in the fight, and the Short Rest and Eldon's speech go as written. The party is five characters from **The Corpse Market** Event on.
+If her player kept her, Ritsi wakes in a coffin among the others and the party is four characters. Use six ghouls instead of five. When you read aloud, say six ghouls in place of five, and three still standing in place of two. The third ghoul's fall still sends the rest into hit and run. Ritsi's player takes part in the fight, and the Short Rest and Eldon's speech go as written. The party is five characters from **The Corpse Market** Event on.
 
 > [!gamemaster]**Next Steps**
 >

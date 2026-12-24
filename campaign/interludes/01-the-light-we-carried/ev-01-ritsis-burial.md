@@ -68,7 +68,7 @@ Eldon is always here. Each of the other three prisoners is here if the party fre
 If **Indrina Freed** is marked, read the following aloud:
 
 > [!readaloud]
-> Indrina Lamsensettle stands at the end of the plot in black silk, with her hair pinned up and her throat bare. Her butler, Cornelius, waits a pace behind her holding a black umbrella that the sky has no use for. She has not turned her head since the party came, and her eyes are on the marker.
+> Indrina Lamsensettle stands at the end of the plot in black silk, with her hair pinned up and her throat bare. Her butler, Cornelius, waits a pace behind her holding a furled black umbrella. She has not turned her head since the party came, and her eyes are on the marker.
 
 If **Indrina Freed** is not marked, read the following aloud:
 

@@ -112,14 +112,14 @@ She tells the secret the next day at her estate, in the **Home Again** Event, on
 
 #### After the Secret
 
-If the party freed her, she thanks them with a reproach.
+If the party freed her, read the following aloud when she steps out of the cell, whichever route applies:
 
 > [!readaloud]
 > Indrina draws the scarf down from her face and looks at the open door and then at you.
 >
-> > "You took your time, all of you. Thank you. I mean it. Now get me out of here before I say something nice."
+> > "You took your time, all of you. Thank you. I mean it. Now get me out of here."
 
-If the party mocked her scarf, bullied her or left her to find her own way, she says "Thank you," once and coldly, and tells them nothing further. A party that was kind earns her introductions to the great houses in the **Home Again** Event.
+If the party mocked her scarf, bullied her or left her to find her own way, she says "Thank you," once and coldly, and tells them nothing further, then or later. A party that was kind earns her introductions to the great houses in the **Home Again** Event.
 
 If she is freed, she walks to **C1** when the way is clear and waits there. She refuses to go near **C26**. If the party asks, she leaves by the surface door and goes home.
 
