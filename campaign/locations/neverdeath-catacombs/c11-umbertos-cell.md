@@ -1,85 +1,94 @@
 # C11: Umberto's Cell
 
 > [!readaloud]
-> The door in the southwest corner of the fountain room is shut with a heavy iron padlock. Beyond it you hear water dripping, and under the drip a faint, miserable groan.
+> Someone is talking on the far side of this door. It's a hoarse little voice, and it's telling somebody at great length about a draft. Nobody answers it. The padlock is the size of a fist, and a tin bowl has been shoved halfway out through the gap at the bottom, still full, with a skin on it.
 
-The padlock is the newest object in **C7: Fountain Room**. The cell behind it is 15 feet by 10 feet and has no other door. Umberto Noblin is the only occupant, and he hears the party at the lock.
+Umberto Noblin is alone in there and has been for four nights. The cell is 15 feet by 10 feet, and the padlocked door to the southwest corner of **C7: Fountain Room** is the only way in or out. He hears anyone who touches the lock, and he stops talking.
 
 > [!exploration]**The Padlock**
 >
-> The door can be opened in any of three ways.
+> Any of these opens the door:
 >
-> - **Keys:** Any one of the four keys carried by Oxtu, Hannel, Algra and Kendri opens the padlock.
-> - **Lock:** Any character who works at the padlock and makes a successful DC 18 Dexterity (Thieves' Tools) check opens it.
-> - **Burst:** Shanzezim, if he is friendly, or the water elemental of C7, if it has become indifferent to the party, will burst the door off its hinges when asked. The elemental understands only Aquan.
+> - **A key.** Any key from the rings carried by Oxtu, Hannel, Algra and Kendri fits.
+> - **A pick.** A character who works at the padlock and makes a successful DC 18 Dexterity (Thieves' Tools) check opens it.
+> - **A favor.** Shanzezim of C10, if he is friendly, or the water elemental of C7, if it has become indifferent, tears the door off its hinges when a character asks. The elemental understands only Aquan.
 >
-> Mark **Umberto Freed** as soon as the padlock is open or the door is down. He is free from that moment, whatever the party does next.
+> Mark **Umberto Freed** the moment the lock is open or the door is down. It stays marked whatever the party does next.
 
-When the door is open, read the following aloud:
+When the door opens, read the following aloud:
 
 > [!readaloud]
-> Water leaks down the walls of a cramped cell and pools around a rusted drain in the floor. A sodden mattress lies in one corner, and a small gray-bearded gnome sits on it wrapped to the chin in a soaked blanket. He looks up at your light with wide eyes.
+> The whole back wall is weeping, and the water has worn itself a channel to a drain in the corner. An elderly gnome has dragged his mattress to the only dry patch in the room, which is a little smaller than the mattress. He sits in the exact middle of it with his knees up and a gray blanket pulled over his head like a hood, and a beard to match pokes out underneath. On the wall beside him somebody has painted a staring eye, and somebody else has corrected it in chalk, with an arrow and the word "LEFT."
 >
-> > "You're not them. Are you... are you here to rescue me?"
+> > "If that's the soup, you can take it away again. If it isn't the soup, then... oh. Oh, I say. You aren't them at all."
 
-> [!social]**The Fussy Scholar**
+> [!social]**The Corrector**
 >
-> Umberto Noblin (Lawful Neutral, Gnome, he/him) :: A dejected, fussy historian of dark gods who knows more about Vecna and Kas than any other living scholar.
+> Umberto Noblin (Lawful Neutral, Gnome, he/him) :: A cold, wet, indignant historian who knows more about Vecna than anyone else alive and won't say so on an empty stomach.
 >
-> Umberto uses the statistics of a **Mage** with no Spellcasting trait, takes no part in a fight and complains from behind the nearest character. He tugs the wet blanket tight before every complaint and lifts one finger before every correction. His complaints come in short, breathless runs. His scholarship comes in long, careful sentences, and the shift between the two is the thing to play. When the talk turns to Vecna he stops complaining in the middle of a sentence.
+> There are two Umbertos, and most of the fun is in the change from one to the other. The first complains in short, breathless bursts and hitches the blanket up before each one. The second appears when somebody has been kind to him and put food in his hands. He forgets the blanket, holds up a finger and starts explaining, slowly and beautifully, and he is worth listening to.
 >
-> A party that is brusque or threatening gets the complaints and the plain facts and nothing more, and he flinches from the nearest weapon, until a character is gentle with him. He cannot be bullied into his research, because it is the one thing he is proud of.
+> If the party bullies him, he shrinks from the nearest weapon and answers what he's asked, but nobody meets the second Umberto until a character is gentle with him. His research is the one thing he is proud of, and he'd sooner be hit than have it dragged out of him.
+>
+> He has the statistics of a **Mage** without the Spellcasting trait. In a fight he gets behind whoever is widest and tells them what they're doing wrong. He has never heard of the Wizards Three.
 >
 > Conversation topics Umberto is willing to discuss include:
 >
-> - How he was taken and how he is held.
-> - What the cult wants and who leads it.
+> - The conditions, which are a disgrace.
+> - The night he was taken.
+> - The people holding him, and what they're after.
 > - The other prisoners.
-> - Vecna and Kas, but only once he has been freed and fed.
-> - His supper and his state.
->
-> He has never heard of the Wizards Three.
+> - Vecna and Kas, once he is out and has eaten.
 
-> [!qna]**How are you?**
+> [!qna]**Are you hurt?**
 >
-> He tugs the blanket tighter.
+> He hitches up the blanket.
 >
-> > "This blanket has been wet for days. The cell is wet, the food is wet, and I'm fairly sure the bread was never anything else. Oh dear, oh dear. And another thing, nobody has once asked whether I'd like a chair."
+> > "I'm damp. I have been damp since they shut that door. I asked for a chair, and do you know what they brought me? They brought me a second bucket. Oh dear, oh dear. And the bread bounces."
 
-> [!qna]**Who took you?**
+> [!qna]**How did they get you?**
 >
-> > "Cloaked people, four nights ago, and a pair of great red-furred apes. They walked straight into my study and out again with me. I left the front door unlocked, if you must know, and it has been bothering me ever since."
+> > "Through the front door. I'd left it on the latch. Forty years I've lectured people about the followers of dark gods, and I left it on the latch. There were some fellows in cloaks, and two enormous red apes, and one of the apes put its foot through my chair. It was a very good chair."
 
-> [!qna]**What do they want?**
+> [!qna]**What do they want with you?**
 >
-> > "They serve Vecna. They're planning a ritual, and from what I overheard they mean to take the secrets out of their prisoners. I do beg your pardon, but that isn't quite what they call it. They talk about a harvest."
+> > "What I know. They don't put it as nicely as that. They say 'harvest.' There's a rite, and it's tonight, I believe, because they've stopped bothering with the soup. They serve Vecna, and they do it with dreadful scholarship. Did you see the eye? It's the left one he lost. It's always been the left."
 
-> [!qna]**Who leads them?**
+> [!qna]**Who is in charge?**
 >
-> > "A man named Jerot Galgin. I've shared a table with him at the House of Knowledge, and he was cold and perfectly civil and not in the least dangerous. I was wrong, as it turns out."
+> > "Jerot Galgin. I know him! He's passed me the salt at the House of Knowledge. He's a dry sort of man, a bit cold, and he had some quite sound things to say about burial customs. I remember thinking he was wasted on that table."
 
-> [!qna]**Who else is here?**
+> [!qna]**Who else have they got?**
 >
-> > "At least three others, I think. I saw them led past my door, a wild-haired woman, a very haughty noble and a scholarly elf. I've spoken to none of them. They didn't look as though they'd been offered supper either."
+> He counts on his fingers.
+>
+> > "Three went past my door. There was a young woman with a great deal of hair who told the guard what he'd be having for supper. There was a lady who I'm fairly sure was in a play I walked out of. And there was a tall elf, very polite, who said sorry to the wall when they pushed him into it."
 
-> [!qna]**Vecna?**
+> [!qna]**What do you know about Vecna?**
 >
-> He stops mid-complaint and lifts one finger, then lowers it.
+> The finger goes up. He looks at it, and at the bowl by the door, and puts it down again.
 >
-> > "Most of what's written about Vecna is wrong, I'm afraid, and the rest contradicts itself. I've spent years sorting the one from the other. But, ah, I do wonder whether there is anything to eat?"
+> > "More than I'd care to go into on that soup."
 >
-> If the party is not yet ready to feed him, he says nothing more on the matter.
+> He says no more about it until he is out and fed.
 
-> [!exploration]**The Meal**
+> [!exploration]**Supper**
 >
-> No check is needed. If the party has freed him and then gives him a meal, rations included, he sets down the blanket and becomes the scholar within a minute, and he tells his account of Vecna and Kas in one piece. If it is magical food, such as the result of *Create Food and Water* or *Heroes' Feast*, he eats it with open delight and says, "Oh, that is a proper meal. Thank you. Now, you were asking about Kas. Do sit, this part is rather long."
+> Any food will do, and no check is needed. Once the door is open and somebody has given him something to eat, he clears every crumb, wipes his fingers on the driest corner of the blanket, and tells the whole story at once. If the food is magical, from *Create Food and Water*, *Heroes' Feast* or anything of the kind, he shuts his eyes for the first mouthful and says, "Oh, it's *hot*. My dear fellow. Sit down, sit down, I'm going to tell you about Kas."
 >
-> A character who sits with him while he eats gets the same change. He tells it once, in order, and stops only to correct a question. When he is done, read the following aloud:
+> If someone passes him food while the door is still locked, he thanks them warmly and holds firm: "That's the nicest thing that has happened to me in this room. Get me out of it, and I'll tell you something worth the bread."
+
+When he has eaten, read the following aloud:
 
 > [!readaloud]
-> Umberto sets his bowl down and lifts one finger. His voice slows and warms, and his free hand sketches the shape of a tower in the air.
+> The blanket slides off his shoulders and he doesn't notice. He sits up straight, one finger in the air, and the croak goes out of his voice.
 >
-> > "Vecna was a mortal lich who ascended to godhood through necromancy and forbidden knowledge. He believes *secrets* are the building blocks of reality. Kas was his lieutenant, a vampire and master swordsman, and the sword Vecna forged for him whispered treachery. Their battle destroyed Vecna's tower and left only his hand and eye. But neither was truly destroyed. Their hatred burns as hot as ever."
+> > "Start with the man, because everyone forgets there was one. Vecna was a wizard who didn't care to die, so he became a lich, and then he didn't care to be merely a lich. He got himself made a god, and he did it by reading things that had been hidden on purpose. That's where he took up his great notion. He thinks the world is held together by what nobody will say aloud. Pull out enough secrets, and you can take it apart."
+
+> [!readaloud]
+> He takes the crust out of the bowl, looks it over, and sets it on the mattress in front of him to be Kas.
+>
+> > "Now, Kas. Kas was his right hand, a vampire, and the best swordsman living or otherwise. Vecna forged him a sword as a reward, and the sword talked. It told him he was working for the wrong man. He agreed with it. They fought, and the tower came down on the pair of them, and what got dug out was one hand and one eye. There every book on my shelves stops. I don't believe it stopped. I've eleven reasons in a drawer at home, and they come to this. They both walked away, and neither has forgiven the other an inch."
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -87,39 +96,33 @@ When the door is open, read the following aloud:
 >
 > If it is the first secret the party has learned:
 >
-> - Confirm it and read **Explaining the Power of Secrets to Players** in the DM Guide aloud.
-> - Add that the party cannot spend a secret until the Link arrives in the **What the Eye Saw** Event, so it stays on the list until then.
+> - Read **Explaining the Power of Secrets to Players** in the DM Guide aloud.
+> - Add that the party can't spend a secret until the **What the Eye Saw** Event, so it stays on the list until then.
+
+> [!exploration]**Where His Knowledge Stops**
 >
-> If he has not been freed, he takes any food passed through the door, thanks the party with real feeling, and says, "Once I'm out, my dear fellow, I'll tell you everything." He tells nothing before the lock is open.
+> If a character asks who has faced Kas since the tower fell, Umberto can't name anyone. The records simply lose him, and he takes this as a personal insult. If a character says "Ritual of Remaking," he murmurs it twice, asks where they read it, and admits that he has never seen the phrase in his life.
 
-> [!exploration]**What He Does Not Know**
->
-> No check is needed. If a character asks whether anyone has stood against Kas since the tower fell, Umberto names nobody and says only that Kas fades from the records afterward, which he finds maddening. If a character says "Ritual of Remaking," he repeats it twice under his breath and asks where it was read. He has never met the phrase and can say nothing about it.
+### Getting Him Out
 
-### Once He Is Free
-
-If the party brings him out to C7, or opens the door and walks on without him, he follows a minute later, blanket and all. Read the following aloud if anyone is there to hear it:
+If the party leads him out of the cell, or opens it and walks on without him, he follows as far as the fountain. Read the following aloud if anyone is there to hear it:
 
 > [!readaloud]
-> Umberto climbs off the mattress with the blanket held around his shoulders and peers out at the fountain room, then at the dripping nozzles. He tugs the blanket tighter before he speaks.
+> The gnome comes out with the blanket trailing behind him, gets as far as the falling water, and looks up into it with loathing.
 >
-> > "I'll wait near the way out, if you don't mind. Somewhere drier, and rather further from the apes."
+> > "Indoors. They've got it raining *indoors*. I shall be by the front door, if anybody wants me, and I'll thank you not to send the apes."
 
-He goes to C1 when the way there is clear and waits. If the party asks him to, or takes him there, he goes out by the surface door and home to his townhouse in the City Core. He never goes west of C3.
+He goes to **C1** when the way there is clear and sits on the stair. If a character asks him to go home, he goes, out by the surface door and back to the City Core. Nothing persuades him any deeper into the catacombs. If he was never fed, he still hasn't told his story, and he tells it over his own supper in the **Home Again** Event.
 
-If nobody feeds him in the catacombs, he keeps his account to himself. He tells it in the **Home Again** Event at his own supper, once he is home.
+### If Nobody Opens the Door
 
-### If the Door Is Never Opened
+He is still in there when the rite breaks. The cultists kill him on their way out, as they kill everyone still under lock and key, and his history of Vecna and Kas dies with him.
 
-If the padlock is still shut when the rite breaks, the fleeing cultists kill him in his cell, along with every other prisoner who is still locked up, and nothing in this room changes until then.
-
-### After the Rite Has Broken
-
-The cult has scattered by the time the party returns to the catacombs. If Umberto was freed, the cell is empty. If he was not, read the following aloud:
+If the party comes back afterward, a freed Umberto has left an empty room. If he was never freed, read the following aloud:
 
 > [!readaloud]
-> The padlock hangs open from its hasp and the door stands ajar. The soaked blanket lies over the mattress, and beneath it a small shape lies on its side with its face to the wall, not moving.
+> The padlock is off and the door is wide open. The bowl has been kicked across the floor. The old gnome lies on his dry patch with the blanket over him, and his chalk has rolled into the drain. He had got a good way along the wall with it. There are eleven numbered lines, very small and very neat, and the water has already taken the first six.
 
-His secret is lost, and the **Home Again** Event covers what Neverember's people report and what the party is owed.
+The five that are left can be read, but they are references to books and page numbers, and they teach the party no secret. The **Home Again** Event covers what the watch reports.
 
 For the full sequence, refer to **The Waterclock Halls** Event.
