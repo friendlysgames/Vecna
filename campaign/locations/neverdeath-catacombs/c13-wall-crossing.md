@@ -3,7 +3,7 @@
 > [!readaloud]
 > A steep stair brings you into a low passage cut straight through the thick wall that divides the two graveyards, with a ceiling only eight feet high and fresh tool marks on every face of the stone. A single lantern hangs from a hook, and its light shows four tarnished brass bells on leather cords across the middle of the room, each a little larger than the one before. An eye in a withered hand is etched on the largest. A white card is chalked and pinned to the wall beneath them.
 >
-> The stair at the west end drops away into a warmer light, and a low chant comes up it through the stone.
+> The stair at the west end drops away into a warmer light.
 
 The room is 15 feet by 10 feet and lit, and nobody is here. A door at the east end, with stairs climbing up, leads to the balcony of **C3: Uneven Chamber**, and a door at the west end, with stairs descending, leads to **C14: Common Room**. The room has no way up to the surface.
 
