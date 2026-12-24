@@ -18,11 +18,11 @@ If the padlock is opened or the door is forced, read the following aloud:
 > [!readaloud]
 > Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. In the exact middle of the shelf sits a woman with her back straight and her ankles crossed, like a guest in someone else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
 >
-> > "Tell your master he's had my answer six nights running, and it hasn't improved with rehearsal."
+> > "You can go back and tell him no. It was no yesterday, it'll be no tomorrow, and you might bring some water while you're about it."
 >
 > She looks properly now, and starts at your feet.
 >
-> > "No. Your boots are wrong. Who in the Hells are you?"
+> > "You're not one of them. They've all got the same boots. Who in the Hells are you?"
 
 > [!social]**The Actor in the Cell**
 >
@@ -43,39 +43,39 @@ If the padlock is opened or the door is forced, read the following aloud:
 >
 > She waits, with her eyes on whoever speaks first.
 >
-> > "We'll have the important part first. I was brought here by somebody's people. Whose are you?"
+> > "Wait. Before anything else, who sent you? Whose people are you?"
 
 If a character answers that the party serves Lord Neverember, go to **Her Secret, the Second Route**. If a character gives any other answer, or none, go to **Her Secret, the First Route**.
 
 > [!qna]**Who took you?**
 >
-> > "Two red apes the size of wardrobes. They came in through the window of my bedroom and carried me out over the sill like a rolled carpet. I have sat in this stinking hole six nights."
+> > "Apes. I'm not joking. There were two of them, great red things, they came in at my bedroom window and one of them picked me up and put me under its arm. I've been six nights in this stinking hole, and nobody's told me a thing."
 
 > [!qna]**What did they ask you?**
 >
-> > "The same question, every day, in the same words and at the same hour. 'What secrets have you discovered?' I've answered it with silence, and I'd say the silence is the best performance I've given."
+> > "What secrets I've found out. That's all it ever is. They come in, they ask me, I don't answer, they go away. I don't think they even know what they're looking for."
 
 > [!qna]**Who is the leader?**
 >
 > She touches her throat before she answers.
 >
-> > "He came once. He's as thin as a taper, with beautiful manners, and he looked at me as though he were wondering what to write on the label. I've the strangest feeling I was seated beside him at a supper and made my excuses."
+> > "He's only been in once. Thin man, very cold, very nice manners. He walked round me like I was a horse. I know I've met him. I think I sat next to him at something, and I can't for the life of me remember what he's called."
 
 > [!qna]**The other prisoners?**
 >
-> > "I've only heard them. There's a man who weeps, very quietly, and then begs somebody's pardon for it. And there's a woman who argued with a guard for an hour and won. I couldn't tell you a single name. Nobody introduces one, down here."
+> > "I've heard them, I haven't seen them. There's a man who cries at night, and he keeps saying sorry for it. There's a woman, too, she gave one of the guards such a talking-to that I nearly clapped. I don't know who they are."
 
 > [!qna]**Can you walk?**
 >
 > She stands up from the shelf with the scarf still over her face.
 >
-> > "I have walked across stages with a fever and a broken heel. Take that thing off the door and let me look at you in a proper light."
+> > "Of course I can walk. Give me your hand. No, I'm fine, it's only my foot's gone to sleep. Is that thing off the door?"
 
 > [!qna]**The scarf?**
 >
 > She touches it once.
 >
-> > "It's one of nine. There are nine hooks beside my bed, and on the night they took me there were eight scarves on them. I would like to see all nine hung up again."
+> > "It's silk. I had it on when they took me, and it's the only thing between me and that smell. Don't you dare tell me it's ruined. I know it's ruined."
 
 ### Her Secret
 
@@ -88,7 +88,7 @@ If no character has named Neverember, and the party has freed her and given her 
 > [!readaloud]
 > Indrina washes her face and hands and lets the scarf fall to her shoulders. She takes a long breath of air that smells of something besides the cell, then looks at each of you in turn, and her voice drops.
 >
-> > "Our Lord Protector rules on the strength of a grandfather. Nasher Alagondar, the last true lord of Neverwinter, whose blood he says he carries. He doesn't. There isn't a drop. Somebody was paid to write that branch onto the tree, and I've found the man's ledger, and three genealogists who'll swear to it. He's a Waterdhavian with a very good coat."
+> > "It's Neverember. He says he's Nasher Alagondar's blood. That's his whole claim, that's the only reason he's sitting in that chair, and it isn't true. I found the man who was paid to forge the family tree. He'd kept a ledger, the idiot, he'd written it all down. I've got that, and I've got three genealogists who'll swear to it. I haven't told anyone. I haven't even told Cornelius."
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -106,7 +106,7 @@ If a character has named Neverember as the party's employer, Indrina says nothin
 > [!readaloud]
 > Indrina's mouth goes tight, and she lifts her chin.
 >
-> > "Ask me again after I've slept in my own bed. I give nothing to his lordship's people on an empty stomach."
+> > "Not now. Ask me when I've been home, and had a bath, and slept. I'm not saying anything down here to anyone who works for him."
 
 She tells the secret the next day at her estate, in the **Home Again** Event, only if she is home safely and the party tells her what the cult was. The same holds if she is freed and no character gives her a way to wash.
 
@@ -117,7 +117,7 @@ If the party freed her, she thanks them with a reproach.
 > [!readaloud]
 > Indrina draws the scarf down from her face and looks at the open door and then at you.
 >
-> > "That took a great deal longer than it would have on my stage. Still, I'm out, and I'll remember who held the door."
+> > "You took your time, all of you. Thank you. I mean it. Now get me out of here before I say something nice."
 
 If the party mocked her scarf, bullied her or left her to find her own way, she says "Thank you," once and coldly, and tells them nothing further. A party that was kind earns her introductions to the great houses in the **Home Again** Event.
 

@@ -20,7 +20,7 @@ When the door opens, read the following aloud:
 > [!readaloud]
 > The whole back wall is weeping, and the water has worn itself a channel to a drain in the corner. An elderly gnome has dragged his mattress to the only dry patch in the room, which is a little smaller than the mattress. He sits in the exact middle of it with his knees up and a gray blanket pulled over his head like a hood, and a beard to match pokes out underneath. On the wall beside him the cult has painted a staring eye, and he has corrected it in chalk, with an arrow and the word "LEFT."
 >
-> > "If that's the soup, you can take it away again. If it isn't the soup, then... oh. Oh, I say. You aren't them at all."
+> > "I don't want the soup. You can take it back, I didn't eat the last one either. I want a... oh. Oh, you're not them. Who are you? Are you here to let me out?"
 
 > [!social]**The Corrector**
 >
@@ -44,51 +44,51 @@ When the door opens, read the following aloud:
 >
 > He hitches up the blanket.
 >
-> > "I'm damp. I have been damp since they shut that door. I asked for a chair, and do you know what they brought me? They brought me a second bucket. Oh dear, oh dear. And the bread bounces."
+> > "I'm wet. It's coming down the wall, look at it, it's been doing that for four days. I asked them for a chair, and they gave me another bucket. And the bread's like a brick, and I've got a bad tooth. Oh dear, oh dear. I'm sorry. You did ask."
 
 > [!qna]**How did they get you?**
 >
-> > "Through the front door. I'd left it on the latch. Forty years I've lectured people about the followers of dark gods, and I left it on the latch. There were some fellows in cloaks, and two enormous red apes, and one of the apes put its foot through my chair. It was a very good chair."
+> > "The front door, I'm sorry to say. I don't lock it, people bring books back at all hours. There were men in cloaks, three or four of them, and these... well, apes, I suppose, red ones. One of them stepped on my chair, and I remember I was about to say something about it, and then I was outside."
 
 > [!qna]**What do they want with you?**
 >
-> > "What I know. They don't put it as nicely as that. They say 'harvest.' There's a rite, and it's tonight, I believe, because they've stopped bothering with the soup. They serve Vecna, and they do it with dreadful scholarship. Did you see the eye? It's the left one he lost. It's always been the left."
+> > "They want what's in our heads. They've got some rite or other for getting it out, and I think it's tonight, because nobody's been round with the soup. 'Harvest,' that's what they call it. They're Vecna's lot. And they don't know the first thing about him. Look at that eye! He lost the left one. I told them so, and the man said it didn't matter."
 
 > [!qna]**Who is in charge?**
 >
-> > "Jerot Galgin. I know him! He's passed me the salt at the House of Knowledge. He's a dry sort of man, a bit cold, and he had some quite sound things to say about burial customs. I remember thinking he was wasted on that table."
+> > "It's Jerot Galgin. I *know* him, that's the awful thing. I've had dinner with him at the House of Knowledge. He's a cold sort of man, but I thought, well, he's shy, he's a scholar. We talked about burial customs. I thought he was interested in burial customs!"
 
 > [!qna]**Who else have they got?**
 >
 > He counts on his fingers.
 >
-> > "Three went past my door. There was a young woman with a great deal of hair who told the guard what he'd be having for supper. There was a lady who I'm fairly sure was in a play I walked out of. And there was a tall elf, very polite, who said sorry to the wall when they pushed him into it."
+> > "I saw three of them go by. There was a young woman with a lot of hair, and she was shouting. There was another lady, very grand, I'm sure I've seen her on the stage. And a tall fellow, an elf, he walked into the wall and he apologized to it. I hope they're all right. Have you seen them? You haven't seen them."
 
 > [!qna]**What do you know about Vecna?**
 >
 > The finger goes up. He looks at it, and at the bowl by the door, and puts it down again.
 >
-> > "More than I'd care to go into on that soup."
+> > "Oh, a great deal. I just... I'm sorry, I can't think. I've not eaten."
 >
 > He says no more about it until he is out and fed.
 
 > [!exploration]**Supper**
 >
-> Any food will do, and no check is needed. Once the door is open and a character has given him something to eat, he clears every crumb, wipes his fingers on the driest corner of the blanket, and tells the whole story at once. If the food is magical, from *Create Food and Water*, *Heroes' Feast* or anything of the kind, he shuts his eyes for the first mouthful and says, "Oh, it's *hot*. My dear fellow. Sit down, sit down, I'm going to tell you about Kas."
+> Any food will do, and no check is needed. Once the door is open and a character has given him something to eat, he clears every crumb, wipes his fingers on the driest corner of the blanket, and tells the whole story at once. If the food is magical, from *Create Food and Water*, *Heroes' Feast* or anything of the kind, he shuts his eyes for the first mouthful and says, "Oh, it's *hot*. Oh, thank you. My dear fellow. Now, sit down, sit down, you were asking me about Vecna."
 >
-> If a character passes him food while the door is still locked, he thanks them warmly and holds firm: "That's the nicest thing that has happened to me in this room. Get me out of it, and I'll tell you something worth the bread."
+> If a character passes him food while the door is still locked, he thanks them warmly and holds firm: "Thank you. That's kind, that's very kind. Get me out of here and I'll tell you something I've never told anybody, I swear it."
 
 When he has eaten, read the following aloud:
 
 > [!readaloud]
 > The blanket slides off his shoulders and he doesn't notice. He sits up straight, one finger in the air, and the croak goes out of his voice.
 >
-> > "Start with the man, because everyone forgets there was one. Vecna was a wizard who didn't care to die, so he became a lich, and then he didn't care to be merely a lich. He got himself made a god, and he did it by reading things that had been hidden on purpose. That's where he took up his great notion. He thinks the world is held together by what nobody will say aloud. Pull out enough secrets, and you can take it apart."
+> > "Well, he was a man to start with. People forget that. He was a wizard, and he didn't want to die, so he made himself a lich, and you'd think that would have been enough for anybody. It wasn't. He went after godhood, and he got it, and he did it by digging up things that had been buried on purpose. That's what you need to understand about him. He thinks secrets are what the world's made of. If you got hold of enough of them, you could pull the whole thing down and put up another one."
 
 > [!readaloud]
 > He takes the crust out of the bowl, looks it over, and sets it on the mattress in front of him to be Kas.
 >
-> > "Now, Kas. Kas was his right hand, a vampire, and the best swordsman living or otherwise. Vecna forged him a sword as a reward, and the sword talked. It told him he was working for the wrong man. He agreed with it. They fought, and the tower came down on the pair of them, and what got dug out was one hand and one eye. There every book on my shelves stops. I don't believe it stopped. I've eleven reasons in a drawer at home, and they come to this. They both walked away, and neither has forgiven the other an inch."
+> > "Now, Kas. Where was I? Kas was his right hand. He was a vampire, and he was a swordsman, the best there's ever been. Vecna had a sword made for him, as a reward, and the sword talked. It told him he ought to be the one giving the orders. So he turned on Vecna, and they fought, and it brought the tower down, and all anybody found of Vecna was a hand and an eye. And that's where the books stop, every one of them. But I don't think either of them died. I think they both got out of there, and they still hate each other. I can't prove it. I've got a whole drawer full of notes, and I can't prove it."
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -110,7 +110,7 @@ If the party leads him out of the cell, or opens it and walks on without him, he
 > [!readaloud]
 > The gnome comes out with the blanket trailing behind him, gets as far as the falling water, and looks up into it with loathing.
 >
-> > "Indoors. They've got it raining *indoors*. I shall be by the front door, if anybody wants me, and I'll thank you not to send the apes."
+> > "It's raining. It's raining *indoors*, why is it raining indoors? No, never mind, I don't want to know. I'll go and wait by the door. You won't leave without telling me? Good. Mind those apes."
 
 He goes to **C1** when the way there is clear and sits on the stair. If a character asks him to go home, he goes, out by the surface door and back to the City Core. Nothing persuades him any deeper into the catacombs. If he was never fed, he still hasn't told his story, and he tells it over his own supper in the **Home Again** Event.
 

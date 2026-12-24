@@ -40,11 +40,11 @@ For one exchange he tries the cover of a scholar. Read the following aloud:
 > [!readaloud]
 > The pen stops. The man at the desk looks up with polite interest and squares the nearest pile with two fingers.
 >
-> > "Mind the papers, please. It has taken me all week to get them to agree with one another. If you've come about the noise, I'm told it will stop tonight."
+> > "One moment, please. Mind those papers by your foot, they're in order. If this is about the noise, I've been told it'll be over tonight."
 >
 > He lays the pen down parallel to the page and folds his hands.
 >
-> > "I am a scholar, lately of Waterdeep, and I borrow the quiet of this hall to answer my correspondence. Whatever it is you were told, I expect we can settle it without trouble to either of us. May I ask who sent you?"
+> > "I'm not sure what you've been told. I'm a scholar, I'm down from Waterdeep, and I rent this room because it's quiet, or it was. I've nothing to do with the rest of them. Is there somebody I should be speaking to about this? Who sent you?"
 
 Maszundrin does nothing during this exchange. If a character answers the question or asks another, the cover holds until one of the following happens:
 
@@ -58,11 +58,11 @@ When the cover breaks, read the following aloud:
 > [!readaloud]
 > Jerot sets the pen down without a sound. He stays in his chair, and his voice becomes slower and more exact.
 >
-> > "I see. Then we should be precise about who has been invited. Maszundrin, our visitors have brought something with them."
+> > "I see. Well, that's a pity, I was nearly finished. Maszundrin. They've got something for you."
 >
 > The creature at his side hauls itself upright and trains its eye on you.
 >
-> > "Secrets. They carry secrets. Let me see. Let me see them."
+> > "Secrets? They have secrets? Let me see. Let me see them."
 
 The fight begins, and Jerot steps back toward the north wall.
 
@@ -70,17 +70,17 @@ The fight begins, and Jerot steps back toward the north wall.
 >
 > The pen taps the desk once.
 >
-> > "A report on a working that is going well. The only open question is scale, and I've given that a good deal of thought."
+> > "It's a report. It's going well, since you ask. We know it works. I just don't know how large we can make it."
 
 > [!qna]**Where are the prisoners?**
 >
-> > "I keep no prisoners. I have guests, and they are looked after. If you wish to inquire, you may ask them yourselves."
+> > "There aren't any prisoners. Four people are staying with us, and they've been fed. You can ask them, if you like."
 
 > [!qna]**The Ritual of Remaking?**
 >
 > If a character says the name in his hearing, the pen stops for the only time in the scene.
 >
-> > "That is not a phrase in circulation. Where did you read it?"
+> > "Where did you read that?"
 >
 > If the character answers, he writes the answer down without looking up. The answer changes nothing.
 
@@ -99,7 +99,7 @@ If a character shows contempt for him, Jerot becomes slower and more exact inste
 >
 > > "Open. Open for me. Let me see what you keep."
 >
-> If he is Bloodied, he says "You break the one who reads to me," and fights on. He and the Ghouls fight to the death and cover Jerot's retreat.
+> If he is Bloodied, he says "You hurt him, and he reads to me," and fights on. He and the Ghouls fight to the death and cover Jerot's retreat.
 >
 > #### Jerot
 > At the start of combat, Jerot stays at range behind Maszundrin and casts at the nearest character.
@@ -127,7 +127,7 @@ When he is conscious and bound, he bargains at once. Read the following aloud:
 > [!readaloud]
 > Jerot looks at each of you in turn. His voice is as level as it was across the desk.
 >
-> > "You'll want to kill me, and I'd ask you to be practical instead. I can give you four cities where people like me meet, which are Waterdeep, Luskan, Baldur's Gate and Silverymoon. I can give you the ferryman and the bookbinder who carry the letters. I can give you dates. I would need paper, and one hand free."
+> > "All right. You want to kill me, I understand that, but let's be sensible for a moment. I know where we meet. Waterdeep, Luskan, Baldur's Gate, Silverymoon. I know who carries the letters, there's a ferryman and there's a bookbinder. I can give you dates. I'll write it all down, if somebody will untie one of my hands."
 
 Every name is true, but none of it points to where the cells' harvest goes after it leaves them, because no cell knows. The ferryman works at Luskan and the bookbinder at Baldur's Gate. If the party leaves him unbound or unwatched long enough to write a note, the note goes out and changes nothing the party will meet later. After the rite, Neverember's watch takes him into the holes in the **Home Again** Event.
 
@@ -138,7 +138,7 @@ If Algra has come through the passage, Jerot is alert. He doesn't attempt the co
 > [!readaloud]
 > The man at the desk is already on his feet when the door opens, with his pen laid across the papers and his hands folded. The nothic stands in front of him, and the two ghouls have taken their places on either side of the desk. A woman in dark robes slips past him toward the west door.
 >
-> > "I had word that you were coming, though I hoped for later. The papers stay where they are, please."
+> > "I was told you were coming. I'd hoped to have a little longer. Don't touch the papers, please."
 
 Algra goes out by the west door and up the corridor to the surface, and the party does not meet her again. The fight begins at once, with the same creatures and tactics as above, and neither Jerot nor Maszundrin is Surprised.
 
@@ -149,7 +149,7 @@ Algra goes out by the west door and up the corridor to the surface, and the part
 > The papers on the desk are Jerot's own research notes. If Jerot is dead or taken, a character who reads them learns the following:
 >
 > - The test on Raina Kairls, with the result recorded.
-> - The plan for tonight's rite, with the four prisoners' names and the line, "Should the chant falter, the rite is begun again from the first stanza. It is complete only when all four are done."
+> - The plan for tonight's rite, with the four prisoners' names and the line, "If the chant falters, begin again from the first stanza. It is not finished until all four are done."
 > - The state of the victims after the rite, described as husk-like.
 > - A section on harvesting secrets on a far larger scale.
 >

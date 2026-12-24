@@ -11,7 +11,7 @@ The room is 15 feet by 10 feet and lit, and nobody is here. A door at the east e
 >
 > The card is written in plain Common by a tired instructor for new cultists, who keep forgetting:
 >
-> > "BELLS. Small bell, once: a servant of the Eye. Middle bell, twice: a Tooth of Vecna. Great bell, three times: the Thought of Vecna, and if you are not Jerot, put your hand down. Ring your pattern once, on arrival. Do NOT touch the cracked one. Brother Pell, this means you."
+> > "BELLS. Small one, ring it once, you're a servant of the Eye. Middle one, twice, that's a Tooth of Vecna. The big one is three rings and it's for the Thought of Vecna ONLY. You are not him. Ring when you arrive. Leave the cracked one alone. PELL."
 >
 > The fourth bell is cracked, and it gives only a flat clack. Any character who reads the card knows the patterns without a check.
 

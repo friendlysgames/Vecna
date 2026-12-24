@@ -23,16 +23,16 @@ The clock runs fast on purpose, because Neverember believes meetings end sooner 
 > [!readaloud]
 > He puts the cup down on the Chasm, more or less, and comes around the table with both hands out toward Anya.
 >
-> > "Lady Stonepond. Good. You've saved me from a third hour of maps. I've lost four people, and I don't mean soldiers. Somebody has been lifting the city's cleverest citizens out of their own beds, and my watch can tell me everything about it except who, how and why. You keep better company than I do for this sort of thing. I'd like to borrow it."
+> > "Lady Stonepond, thank the gods. Come in, come in. I've got four people missing, taken out of their own beds, and the watch has given me nothing. They tell me none of the doors were broken. I said, well, somebody got in. You know the sort of people who deal with this and I don't, so I'm asking you."
 >
-> He looks along the line of you, slowly, the way another man might look along a wine rack.
+> He looks along the line of you, and counts under his breath.
 >
-> > "And you've brought it with you. Splendid. Humor an old man before we start. If I had one door in this city I could never open, which of you would I send, and what would you do to the door?"
+> > "And these are the Academy people? Good. I ought to know who I'm talking to. What is it you all do? I don't need your names, my clerk's got the names."
 
-If a player answers, Neverember hears it out with real enjoyment and says, "I have several doors like that." If nobody answers, he moves on. Read the following aloud:
+If a player answers, Neverember listens to the whole of it, nods and says, "That'll be useful, I should think." If nobody answers, he moves on. Read the following aloud:
 
 > [!readaloud]
-> > "Discreet. Better still. Then sit, if you can find a chair without a map on it, and I'll tell you who's gone."
+> > "Never mind, it'll come up. Sit down, all of you. Move the maps if they're in your way."
 
 > [!social]**The Lord Protector**
 >
@@ -53,25 +53,25 @@ If a player answers, Neverember hears it out with real enjoyment and says, "I ha
 
 > [!qna]**Who is missing?**
 >
-> He takes four walnuts from a bowl and sets them on the map, one to a district.
+> He looks for them on the map as he talks, and puts a walnut on each house to hold his place.
 >
-> > "The whole city will be chewing on this by the end of the tenday, so I'll have it straight before they do. Eldon Keyward, up by the harbor. He's an elf, he studies the planes, and I'm told he says sorry to furniture. Indrina Lamsensettle, in the Enclave. You'll have seen her on a stage, or been seated next to her and wished you hadn't said that. Sarcelle Malinosh, in Blacklake, not yet thirty. She's a sorcerer who studies the Outer Planes, and her neighbors find her restful. And Umberto Noblin, just around the corner from the good bookshops. He's a gnome in his sixties, and he has written more about wicked gods than their priests have."
+> > "It'll be all over the city by the end of the tenday. I've had two people ask me about Indrina at dinner. Indrina Lamsensettle, that is, the actress, she lives in the Enclave. She was the first. Then there's Eldon Keyward, up by the harbor, an elf, he studies the planes. Harmless man. Sarcelle Malinosh in Blacklake, she's a sorcerer, she can't be thirty yet, and that's the planes again. And Umberto Noblin, the historian. He's a gnome, he must be past sixty. He writes about gods. The bad ones, mostly."
 
 > [!qna]**When did it start?**
 >
-> > "Six nights ago, and they went one after another, always at night and always from home. There were no broken doors. Nobody has written to me asking for money, which I'd have preferred, because I know what to do about money. There are no bodies either. I go to sleep on that thought. You're welcome to share it."
+> > "Six nights ago, and then one after another. It's always at night and it's always at home. Nobody's asked me for money. I was waiting for that, to tell you the truth, I'd have paid it. There aren't any bodies either, so they could be alive. I hope they're alive."
 
 > [!qna]**What do the four have in common?**
 >
-> > "They're all cleverer than my captain of the watch. Beyond that, nothing. I don't believe any two of them have ever sat down to dinner together. If you turn up a thread, pull it."
+> > "Nothing that I can find. They didn't know each other. I had the watch ask the servants, and the neighbors, and... no. They're all clever, if that's anything."
 
 > [!qna]**Why send for us?**
 >
-> > "If a man steals a horse, I send the watch. The watch found four empty beds and tidied them. So I wrote to your Academy and asked for whoever they'd be sorriest to lose."
+> > "Because the watch has had six days, and I don't think another six would help them. Your Academy hunts things. I don't know that this is a thing, it might only be men. But I'd sooner send for you and be wrong."
 
 > [!qna]**How quiet do you want this?**
 >
-> > "I'll shout the ending from the roof of the Hall of Justice. It's the middle I'd rather not hear about. If something has to be broken, break it, and tell me it was like that when you arrived."
+> > "Get them home, that comes first. After that I'd rather it didn't turn into a story. People bar their doors, and then they stop coming to market, and then I've got the guilds in here shouting at me. So if you have to break something down there, break it. I don't need to hear about it."
 
 ### What the Priests Know
 
@@ -80,14 +80,14 @@ The priests have been waiting for their turn. The eldest does the talking, and t
 > [!readaloud]
 > The eldest priest hasn't looked up from the map since you came in. She does now. Four lengths of red thread run across the city from four pins, and all of them end under her fingertip.
 >
-> > "We tried *Locate Creature*. We tried scrying. We did it for each of the four, and we did it twice, because I didn't care for the answer. It's Hallix Mausoleum, in Neverdeath Graveyard, every time. Then there's a sort of whirling dark, and then there's nothing at all. I've been looking through walls for forty years, and that one looked back."
+> > "We tried *Locate Creature* and we tried scrying, on all four of them. It goes to Hallix Mausoleum, in Neverdeath Graveyard, and then it goes dark. It sort of turns. I did the whole thing again, because I thought I'd made a mistake. I hadn't. I've never seen a ward do that."
 
 > [!readaloud]
-> > "Tell them about the cloaks," says the youngest. The eldest doesn't, so he does. "There are people going in and out of the graveyard after dark. It's been two weeks now. The watch went and stood there for a night and saw an owl. And I went round to all four houses, on my own time, and there's necromancy at every one. There's only a breath of it. I couldn't follow it as far as the gate."
+> > "Tell them about the cloaks," says the youngest. The eldest doesn't, so he does. "There are people going in and out of the graveyard at night, in cloaks. It's been two weeks now. The watch sent a man to look, and he said he didn't see anybody. And I went round the houses, all four of them, and there's been necromancy done there, but it's so faint I lost it before the end of the street. I did try."
 
 > [!qna]**What is Hallix?**
 >
-> > "It's a tomb, and not a large one. The family were all in the city when Mount Hotenow went up, sixty-six years ago, so there was nobody left to visit it. I had to look up how to spell it."
+> > "It's just a tomb. The family died when Mount Hotenow went up, that's sixty-six years ago, so there's nobody left to visit it. I'd never even heard of it before this week."
 
 > [!exploration]**What a Court Wizard Knows**
 >
@@ -104,17 +104,17 @@ The priests have been waiting for their turn. The eldest does the talking, and t
 > [!readaloud]
 > A clerk has been standing by the door with a tray for so long that his arms have begun to shake. Neverember finally notices him, and four fat purses come down on the table among the walnuts.
 >
-> > "Five hundred each, for boots and bribes, and I don't want receipts. That's for today. When my four are home and whoever took them is in front of a magistrate, you'll each have a house. I mean a proper one, with chairs in it and neighbors who don't throw things."
+> > "That's five hundred each, for whatever you need. Take it, it's yours. And if you bring my four home, and you bring me whoever did this, there's a house in it for every one of you. Furnished. It's a decent street, I know the man who built it."
 >
 > He picks up his cup, finds it empty, and looks at it with mild reproach.
 >
-> > "I know what I'm asking. I'd go down there myself, but I'm eighty-eight, and I'd only be a fifth thing for you to look for."
+> > "I know it's a lot to ask. I'm eighty-eight. Twenty years ago I'd have come with you, whatever my guards said about it."
 
 > [!qna]**What exactly is on offer?**
 >
-> > "A house apiece, furnished, on a street you'd be glad to give as your address. The gold is yours when you pick it up. The deeds are yours when my people are safe and theirs aren't. I've broken a good many things in my time, but nobody has ever caught me breaking a bargain."
+> > "The gold's for now, do what you like with it. The houses are for after, when everybody's home and I've got somebody to put in front of a magistrate. One each, with beds in. I'm not going to haggle with you over it, if that's the worry."
 
-If the party takes the purses, or says nothing about the offer, the clerk gives each character 500 gp. If the party refuses, Neverember pushes the purses an inch closer with one finger and says, "Then they can hold the map down. The houses are still yours to earn." Any character who takes a purse later is paid in full. Whichever way it goes, the offer stands and the Event ends the same.
+If the party takes the purses, or says nothing about the offer, the clerk gives each character 500 gp. If the party refuses, Neverember leaves the purses on the table and says, "Well, they're there if you change your mind. So are the houses." Any character who takes a purse later is paid in full. Whichever way it goes, the offer stands and the Event ends the same.
 
 ### Concluding the Event
 

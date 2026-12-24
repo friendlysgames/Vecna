@@ -54,7 +54,7 @@ If a character asks Eldon about the flower, read the following aloud:
 > [!readaloud]
 > Eldon's eyes go to the flower and then back to the candle in his jar.
 >
-> > "Oh. I'd rather not say, if that's all right. It's just, I... sorry."
+> > "Oh. I'd rather not say, if that's all right. Sorry."
 
 If the character asks again, Eldon says nothing and brushes at his sleeves.
 
@@ -115,11 +115,11 @@ Brother Corvel stands at the head of the plot. The clerk's note named him, and h
 
 > [!qna]**Who sent for you?**
 >
-> > "A clerk came to the temple yesterday and gave me her name and the hour. I didn't ask who wanted it."
+> > "A clerk came to the temple yesterday. I got her name from him, and what time to be here. I didn't ask who was paying."
 
 > [!qna]**Did you know her?**
 >
-> > "No. I know where she came from, and I know what the clerk wrote down."
+> > "No. I'd have liked to. I know where she came from, and the clerk told me a bit."
 
 > [!qna]**Why do the young die?**
 >
@@ -129,7 +129,7 @@ Brother Corvel stands at the head of the plot. The clerk's note named him, and h
 
 > [!qna]**What do we do now?**
 >
-> > "Eat something, and sleep if you can. I'd stay near each other today."
+> > "Go and eat something. Get some sleep, if you can. And don't go off on your own today, any of you."
 
 ### At the Graveside
 
@@ -147,38 +147,38 @@ When Morana's player has answered and the party is gathered, Corvel begins. He s
 > [!readaloud]
 > Brother Corvel looks at each of you in turn, and waits, and then he begins.
 >
-> > "I never met Ritsi Asteria, so I won't stand here and tell you who she was. You know that, and I don't.
+> > "I never met Ritsi Asteria, so I won't stand here and tell you who she was. You knew her. I'd have liked to.
 > >
-> > "I do know where she came from. I was a boy in Barovia myself, and I've buried children from that orphanage. Most of the ones who get out learn to keep their heads down, and I've never blamed one of them for it. Ritsi put herself between strangers and the thing that was coming for them, and I'm told she could laugh while she did it. I've been a priest a long time, and I could count the people like that on my fingers."
+> > "I know where she came from, though. I was a boy in Barovia myself, and I've buried children out of that orphanage. The ones who get away, mostly they keep their heads down afterward, and I don't blame them, I'd do the same. Ritsi didn't. She got in between strangers and whatever was coming for them, and I'm told she'd be laughing while she did it. I've been a priest a long time, and I haven't met many like that."
 
 > [!readaloud]
 > He touches the sun-disc carved below her name.
 >
-> > "Where I was born, the sun hardly showed. We'd have weeks of gray, and then one morning there'd be a strip of gold over the hills, and everybody came out and stood in the road to look at it. Nobody had earned it. We'd been no better that week than the week before. It came up because that's what it does. I think she was like that. The world wasn't warm to her first. She was warm anyway."
+> > "We hardly ever saw the sun, where I was born. It'd be gray for weeks. And then one morning you'd get a bit of gold over the hills, just a strip of it, and everybody came out and stood in the road to look. We hadn't done anything to deserve it. We'd been no better that week than the week before. It came up anyway. I think she must have been a bit like that. The world hadn't been very warm to her, and she was warm anyway."
 
 > [!readaloud]
 > The corner of his mouth lifts.
 >
-> > "She was a sorcerer, too, and magic like hers is weather. You can't plan around it. You stand next to it and see what you get. I'd guess that whenever it all went sideways, you could look round and there she'd be, laughing."
+> > "She was a sorcerer, too, and that sort of magic, it's like weather. You can't plan for it. You just stand next to it and see what happens. And I'd guess that when it all went wrong you could look round, and there she'd be, laughing her head off."
 
 > [!readaloud]
 > He looks down at the turned earth.
 >
-> > "She left no estate, and there's no grand family name for me to read out. Everything she had, she went out and found for herself. She found her friends, and a fair amount of trouble, and she gave kindness away like somebody with a full cellar. It wasn't full. It never is, for any of us. But I can't think of a better way to empty one."
+> > "She didn't leave any money, and there isn't a family name for me to read out. What she had, she went and found. She found her friends. She found a fair bit of trouble, from what I hear. And she was kind to people, and she went on being kind to them, as if there was no end to it. There's always an end to it. But I don't think she kept any back for herself, and I can't think what else you'd do with it."
 
 > [!readaloud]
 > His voice drops.
 >
-> > "The Morninglord doesn't ask anybody to look away from this. Grief is the same love people had for her when she was alive. It's heavier now, because she isn't here to carry her end of it. She's gone, and that's real. What she left with you is real too, and you get to keep it.
+> > "The Morninglord doesn't ask anybody to look away from this. It hurts because people loved her, and they still do, and she isn't here. That's all grief is, as far as I've ever been able to tell. She's gone. But whatever she left you with, that's yours, and nobody's going to come and ask for it back.
 > >
-> > "So we give her to the dawn. It'll be over that wall in a minute, whether we're ready or not. It comes up on people who never asked for it, and on people who don't think they deserve it, and on people standing in a cold graveyard trying to find the words. I'm one of those this morning.
+> > "So we'll give her to the dawn now. It'll be over that wall in a minute, whether we're ready or not. It comes up for people who never asked for it, and for people who don't think they ought to have it. And for people standing about in a cold graveyard trying to think what to say. That's me, this morning.
 > >
 > > "Ritsi Asteria. She was loved. She was known. She will be remembered."
 
 > [!readaloud]
 > He bows his head.
 >
-> > "If anyone wants to say something, this is her time. Take as long as you need. I'm not going anywhere."
+> > "If anybody wants to say something, now's the time. There's no hurry. I'm not going anywhere."
 
 ### The Time to Speak
 
@@ -193,7 +193,7 @@ If nobody speaks and a full minute passes at the table, read the following aloud
 > [!readaloud]
 > Corvel waits with his head bowed, and the only sounds are the rooks on the vault roofs and the candle hissing in Eldon's jar. After a long while he lifts his head.
 >
-> > "That's all right, nobody has to say anything. We'll stand here a while."
+> > "That's all right, nobody has to say anything. We'll just stand here a bit."
 
 ### The Mist
 
@@ -225,7 +225,7 @@ If a character calls after Corvel or goes to the gate, he stops and turns, and t
 >
 > He stops at the gate with one hand on the post.
 >
-> > "I don't know. There was a lot of mist where I grew up, and it didn't frighten me. I can't tell you more than that."
+> > "I don't know. We used to get a lot of it, where I grew up. I wasn't frightened of it, just now. That's all I can tell you."
 
 Eldon waits until the table moves. The prisoners who lived leave one at a time. Nobody asks the party to leave, and it may stay at the grave as long as it likes.
 

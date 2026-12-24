@@ -9,7 +9,7 @@ C18 measures 10 feet by 15 feet, and nobody is here. Its only door is in the nor
 >
 > A character who searches between the folds of the blankets finds a leather notebook of extraplanar notes. Mark **Notebook Kept** when a character takes it. Its last entry, dated the day before Eldon vanished, reads:
 >
-> > "Twelve this month. I have never logged more than four. Either the wall between here and there is wearing out, or somebody on the far side has hold of it and is pulling. There was a man at my gate again tonight. He doesn't do anything. He only stands."
+> > "That's twelve this month. I've never had more than four. Either it's getting thin between here and there, or somebody's pulling at it from the other side. That man was outside my gate again tonight. He doesn't do anything. I wish he'd do something."
 >
 > The strokes on the wall count the nights Eldon spent here. They stop at five because the cult moved him tonight.
 

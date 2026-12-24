@@ -25,7 +25,7 @@ When the party reaches the cell at the end of the passage, read the following al
 > [!readaloud]
 > The cell is an old crypt, fifteen feet by ten, with a stone coffin open along the far wall. Its lid leans against the stone beside it, and the whole face of the lid is covered in chalk, in three columns of tally marks. The coffin is heaped with gray blankets, and a tangle of black hair rises above the rim, followed by a pale face. A plate by the wall holds two heels of bread. The woman looks at each of you in turn and her lips move.
 >
-> > "One, two, three... no. The ones who bring the bread come in twos. You're not bread."
+> > "One, two, three... you're not the bread. There's two of them when it's the bread. Who are you?"
 
 > [!social]**The Oracle in the Coffin**
 >
@@ -35,10 +35,10 @@ When the party reaches the cell at the end of the passage, read the following al
 >
 > Her predictions come as two flat statements in the future tense, and she doesn't explain them. After each one she corrects herself with "No, that's... sorry." One escapes her after each of the first four questions she answers, in this order:
 >
-> 1. "The thread under you will hum. Someone far off will feel it."
-> 2. "Somebody will hold a door for you. You'll want it shut again."
-> 3. "You will ask me this twice. The second time, I'll say less."
-> 4. "You'll go lower before you go home. Watch the one beside you."
+> 1. "There's something tied to you. It's going to pull."
+> 2. "Somebody's going to hold a door for you. You'll wish they hadn't."
+> 3. "You're going to ask me that again. I won't want to say."
+> 4. "You're going a long way down before you get home. Stay next to each other."
 >
 > Conversation topics Sarcelle is willing to discuss include:
 >
@@ -54,29 +54,29 @@ When the party reaches the cell at the end of the passage, read the following al
 >
 > She tugs a blanket higher and looks past your shoulder before she answers.
 >
-> > "Sarcelle Malinosh, from Blacklake, third floor. I read about the Outer Planes, and I price odd things for people who can't tell a charm from a doorstop. Four nights ago some cloaked people took my wards apart like knitting. I think they enjoyed it."
+> > "Sarcelle. Sarcelle Malinosh, I live in Blacklake, over the candle shop. I study the planes. I sell a few charms, too, but mostly I study. They came four nights ago. I had wards up, good ones, and they just walked in. I hit one of them, I think. I hope I did."
 
 > [!qna]**What do they want?**
 >
-> > "To know where the planes touch. They ask me every day, very politely, and they write the answer down, and the next day they ask again. There's a ritual coming. I hear the chanting through the stone, and it doesn't stop even when they eat. They serve the Whispered One and the Maimed Lord. Both of those names are Vecna."
+> > "They want to know where the planes touch. They ask me every day, and I tell them, and they write it down, and then they come back and ask me again. And there's some kind of ritual. You can hear them chanting, can't you? It never stops. They're Vecna's. They call him the Whispered One, or the Maimed Lord, but it's him."
 
 > [!qna]**Who leads them?**
 >
-> > "Jerot Galgin. He's tall, thin and very clean for a man who lives underground. He asks his questions the way you'd pin a beetle to a card, and he thanks me every time. I wish he would stop."
+> > "His name's Jerot Galgin. He's tall, he's very thin. He's so *clean*, I don't know how he does it down here. He's always polite. He says thank you when I've finished, and I hate it, I'd rather he hit me."
 
 > [!qna]**Who else is here?**
 >
-> > "Three more. When they open my door I can see across the big room, and I've watched three people dragged through it, in the dust and the lamplight. I never got names. They were moving, so they were alive, and I'd look for them soon."
+> > "There's three more, that I've seen. You can see right across that big room when they open the door. They were dragging them. I don't know who they were, but they were alive, they were kicking. You should go and look for them. You should go now."
 
 > [!qna]**Your magic?**
 >
-> > "I went to the Far Realm to ask where wild magic comes from. I never got an answer, and I left most of myself behind on the way. It's coming back by the inch, and I'm terrible at waiting."
+> > "It's gone. I went to the Far Realm, I wanted to find out where wild magic comes from, and it... I came back, but not all of it came back with me. It's getting better. It's just slow."
 
 > [!qna]**Can you walk?**
 >
 > She puts a hand on the rim and swings out of the coffin, blanket first, and stands with her other hand flat against the wall.
 >
-> > "Yes, if nobody hurries me. Take me up to the street. I know every alley in Blacklake, and none of them is down here."
+> > "I think so. Don't rush me. I want to go home, I want to go up to the street. I'll be fine once I'm in the street."
 
 > [!exploration]**What Troubles Her**
 >
@@ -90,15 +90,15 @@ When the party reaches the cell at the end of the passage, read the following al
 > [!readaloud]
 > The dreaminess drops out of Sarcelle's face, and she looks at you instead of past you.
 >
-> > "Shit. It's back. Don't talk, just listen."
+> > "Oh, shit. It's coming back. Don't talk, just listen."
 >
 > She grips the blanket in both fists and speaks fast and low.
 >
-> > "He was sitting in the dark, and there was so much of it. The Whispered One. Dry as an old root. And the lights were coming in to him from everywhere, thousands, like moths, and I thought, how pretty. Then one went by my ear, and it was talking. They all were. Every one was a thing somebody had sworn never to say. He took them out of the air and he plaited them, over and under, over and under, very patient. And when he tied off the end he screamed. He was happy. That's what the scream was. And everything I was standing on, the floor, the year, my own name, it all bent toward him."
+> > "He was just sitting there in the dark. The Whispered One. He's all dried up, he's like something you'd find behind a wall. And there were these lights coming in from everywhere, thousands of them, and I thought they were beautiful. And then one went right past my ear, and it was talking. It was somebody's secret. They all were, every one of them was something somebody swore they'd never tell. And he was catching them, and he was plaiting them together, like you'd do hair. He wasn't in any hurry. And then he got to the end and he screamed. I thought he was hurt. He wasn't, he was happy. And everything just... bent. The floor bent. I couldn't think what my own name was. It all went toward him."
 >
 > She presses the heel of her hand to her forehead and keeps it there.
 >
-> > "Please don't ask for it again. I'll only get it wrong."
+> > "Don't ask me to say it again. Please."
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -122,7 +122,7 @@ If the party brings her out to C3, or opens the door and walks on without her, s
 > [!readaloud]
 > Sarcelle comes out into the big room, stops to look back along the passage, and then pulls the blanket around her shoulders.
 >
-> > "I'll wait by the stairs, where it's cold and nobody counts me. Come and tell me when it's over."
+> > "I'll be up by the stairs. There's nobody watching me up there. You'll come and tell me, won't you? When it's done?"
 
 She goes to C1 when the way there is clear and waits. If the party asks her to, or takes her there, she goes out by the surface door and home to her apartment in Blacklake. She doesn't go west of C3.
 

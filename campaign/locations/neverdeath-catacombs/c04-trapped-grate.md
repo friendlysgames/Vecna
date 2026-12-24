@@ -18,6 +18,6 @@ The door stands at the end of a 5-foot stub off **C3: Uneven Chamber**, and the 
 
 > [!exploration]**The Papers**
 >
-> The papers are a plan for taking Indrina Lamsensettle from her estate. They include a map, her daily schedule and the routes her servants walk. A note in the margin reads: "Do not leave her for last. What she has on the Lord Protector is worth the other three."
+> The papers are a plan for taking Indrina Lamsensettle from her estate. They include a map, her daily schedule and the routes her servants walk. A note in the margin reads: "Don't leave her till last. What she's got on the Lord Protector is worth the other three put together."
 
 For the full sequence, refer to **The Waterclock Halls** Event.

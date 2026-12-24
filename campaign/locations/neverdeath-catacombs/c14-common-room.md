@@ -15,14 +15,14 @@ When the party opens the west door of C13 and stands on the landing, read the fo
 >
 > Three robed cultists stand in a row in the middle of the floor, and the one at the end has crumbs down his front. A tall man in ornate vestments paces in front of them with his hands clasped behind him. The chant you have been following is clear in here, a low voice that rises through the stone, stops, and starts over.
 >
-> > "A prisoner is a jar. You do not chat with a jar. You do not feed a jar cheese, Brother Pell, yes, I heard about the cheese. You take the lid off, you empty it, and you put it back on the shelf with its manners intact."
+> > "They're not your friends. How many times do I have to say it? It's a prisoner. You don't talk to it, you don't ask it how it slept, and you don't bring it *cheese*, Brother Pell. Yes, I know about the cheese. Everybody knows about the cheese."
 
 If the party stays on the landing and listens, the lecture goes on. Read the following aloud:
 
 > [!readaloud]
 > The tall man stops at the end of his row and lifts one finger, and the cultists straighten.
 >
-> > "Four tonight. The first is on the hook already, and the Thought tells me the other three follow in their order. Your work is the keys, the chant and the doors. Keep those, say nothing of the rest, and you'll be remembered kindly. Is that understood?"
+> > "We've got four of them tonight. The first one's already up there, and then it's the other three, one after another, and the Thought of Vecna wants it done without any trouble from us. So you watch the keys, and you watch the doors, and nobody talks to anybody. Is that clear? Pell?"
 >
 > The three answer together, "Yes, Tooth," and the one with the crumbs is half a beat behind.
 
@@ -41,9 +41,9 @@ If the party comes down the stairs openly, or Oxtu has seen the landing, read th
 > [!readaloud]
 > Oxtu stops in mid-stride and looks up at the landing with his chin raised.
 >
-> > "That is a stair for people who rang the bells. I heard no bells and I have heard no name. Whose are you?"
+> > "You didn't ring. Everybody rings. Who are you? Who sent you down here?"
 
-If no character answers within a round, or one answers with anything but a bluff, he says "Then you've come down the wrong stairs," and the fight begins.
+If no character answers within a round, or one answers with anything but a bluff, he says "Right. Wrong answer," and the fight begins.
 
 ### If Someone Bluffs
 
@@ -52,7 +52,7 @@ Any character who claims to belong to the cell and makes a successful DC 15 Char
 > [!readaloud]
 > Oxtu walks a slow circle around the speaker and stops with his mouth turned down.
 >
-> > "A recruit, and an unwashed one. Well, the Whispered One uses what he is given. Drink at the font, so I know where you stand, and then go and make yourself useful to the librarians. They're short of people who can lift."
+> > "Nobody told me there'd be a new one. Nobody tells me anything. All right, have a drink out of that, and if you're still standing up you can go and help in the library. They've been putting those books away for a week, and I swear there's more of them now."
 
 The font is an unholy shrine. A character who drinks from it and isn't a devotee of Vecna must succeed on a DC 17 Constitution saving throw or have the Poisoned condition for 1 hour.
 
@@ -67,7 +67,7 @@ If the party attacks before Oxtu has seen the landing, he and his fanatics are S
 > [!readaloud]
 > Oxtu whirls around with the key ring clanking against his hip, and his face goes white and then red.
 >
-> > "Brothers, to me! Keep one or two of them breathing, and I don't care what you do with the rest!"
+> > "Get them! Leave one of them alive if you can, I don't care which!"
 
 > [!exploration]**The Slate Board**
 >
@@ -105,7 +105,7 @@ Read the following aloud when Hannel arrives:
 > [!readaloud]
 > The west door bangs open. An elf in a rumpled robe stands in it with a string of small yellow teeth at his throat and one boot unlaced. He looks at the slate, at the bodies and then at you, and he lifts a hand.
 >
-> > "Oxtu has wanted a louder hall since the spring. I did tell him who would come."
+> > "Oxtu, what in the Hells is all the... oh."
 
 **Treasure.** Oxtu carries 85 gp, a silver unholy symbol worth 50 gp and the key ring. One fanatic wears a gold ring worth 25 gp, and another carries a *Potion of Greater Healing*.
 

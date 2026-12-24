@@ -24,7 +24,7 @@
 >
 > Around you lies a floor of broken boxes, tilted every way, in a pit with raw clay sides and a rim about ten feet above. Above the rim, many throats are making a sound like wet sacks dragged over gravel. Beside you one coffin is still nailed shut, and a fist is knocking on its lid from inside.
 >
-> > "Hello? Sorry. Sorry, lid, I'm not blaming you. Is somebody there? I seem to have been put in a box."
+> > "Hello? Is somebody there? I think I'm in a... it's a coffin, isn't it. Oh, gods. I'm going to kick it. Sorry. Hello?"
 
 > [!hazard]**The Pit**
 >
@@ -76,7 +76,7 @@ If the coffin is still nailed when the last ghoul falls, Eldon kicks it open whe
 > [!readaloud]
 > The lid cracks off its last nail and a thin elf in gray robes sits up in the splintered box. He holds the lid at arm's length and looks it over before he sets it down on the clay.
 >
-> > "Thank you, lid. Truly. You did your best." He clambers over the side and slaps at his knees, and then at his elbows, and then gives it up. "Right. This is Evernight. I've read about it, and I'd hoped to leave it at that. Think of Neverwinter's reflection in a pond, if everyone in the pond were dead. We fell through a Crevice of Dusk, which is a crack between the two, and it will have healed over behind us. They do. So we need another one, and it has to be the kind that stays open. We could look for weeks and be eaten on the first night. But the reflection's quite faithful, you see. At home there's a market just east of the graveyard, so I'd wager there's one here, and somebody in a market always knows the way to things. Only, please, let's be careful. Let's be very careful."
+> > "I've broken it. Sorry." He clambers over the side and slaps at his knees, and then at his elbows, and then gives it up. "All right. So this is Evernight. It's in the Shadowfell, and it's the same city as ours, only everything in it's dead. I've read about it. I never wanted to come. We fell through a Crevice of Dusk, that's a sort of crack between the two, and they close up behind you, so we can't go back the way we came. We need another one, a stable one, and there aren't many. We could be looking for weeks, and I don't think we'd last weeks. But it is the same city. So if there's a market east of the graveyard at home, there ought to be one here, and somebody there might know where to look. They'd be dead as well, I suppose. So we should be careful. Please. Very careful."
 
 ### The Notebook
 
@@ -85,7 +85,7 @@ If **Notebook Kept** is marked, a character is carrying Eldon's notebook from th
 > [!readaloud]
 > Eldon slaps his hip where a pocket should be, then his other hip, and then his chest. He stops and stares at the book in your hand.
 >
-> > "That's, ah. That's mine. It's the only one there is, and I'm afraid it's the only me there is as well. May I have it?"
+> > "That's mine. That's my notebook, where did you... can I have it? Please? There's only the one."
 
 - If the character hands it over, he holds it against his chest for a moment, then starts writing at once. He records Evernight and the pit, and on the first page he lists each rescuer's name.
 - If the character keeps it, he asks once more at the next rest and then lets it go. He writes on a strip of coffin lining.
@@ -100,19 +100,19 @@ If **Notebook Kept** is not marked, he pats himself for it at every pause and wr
 >
 > He pauses, draws a breath and goes more slowly.
 >
-> > "A split between Neverwinter and the Shadowfell, so far as I can tell. I've been counting them in the city for years. They open without a word of warning, and then they shut, and I would give a great deal to know the reason for either."
+> > "It's a crack, between Neverwinter and the Shadowfell. They open up, and then they close again. I've been keeping a list of them for years. I don't know why they happen. I've got a few ideas, but I wouldn't swear to any of them."
 
 > [!qna]**What was the vision?**
 >
 > If the party describes it, he asks them to go back to the beginning and tell it in order, and he writes it down as they speak.
 >
-> > "So there are cults on every plane. They take people, they trade what they've learned, and someone sits in the middle weaving it together. Thank you. It's safe with me, and nobody else will hear it."
+> > "Slow down, I'm writing. So there were lots of cults, not only ours. They get people to give up what they know, and it all goes to him, and he's making something out of it. Did you see what? No. No, all right. I won't tell anybody. I'll put it with the rest."
 
 > [!qna]**Where is Ritsi?**
 >
 > His pencil stops.
 >
-> > "I think the rift carried only the living. She stayed where she fell, in the hall, and I'm sorry. I'm so sorry. We will go back for her. I've said so, and I mean it."
+> > "I think it only took people who were alive. So she'd have been left there, where she fell. I'm sorry. We'll go back for her. We will, as soon as we're out of here. I promise."
 
 ### The Short Rest
 

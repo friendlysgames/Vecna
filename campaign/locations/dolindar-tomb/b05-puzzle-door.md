@@ -42,17 +42,17 @@ When the fifth correct tile is pressed or the lock is opened, read the following
 Eldon stays on the stair outside the door the party used, so the trap never reaches him, and he reads the verse from there. After the first wrong push, read the following aloud:
 
 > [!readaloud]
-> > "Everything in this place is about being shut away, isn't it? That much I'm fairly sure of."
+> > "It's all about being shut in, this place. Have you noticed? Everything's about being shut in."
 
 After the second wrong push, read the following aloud:
 
 > [!readaloud]
-> > "I think the words are the clue. Not the whole verse, the five that are cut deeper."
+> > "Look at the words. Some of them are cut deeper than the others. There's five of them, I think it's only those five."
 
 After the third wrong push, read the following aloud:
 
 > [!readaloud]
-> > "Five words, five letters. They were alone in here, weren't they? Is that a word you can spell?"
+> > "One letter out of each, that'd be five letters. What were they? They were... well, they were on their own down here, weren't they?"
 
 If a character asks him sooner, he gives the next hint in the order above. If the party spends a secret on a Moment of Clarity here, the hint is that the five deep words give five letters, and the letters spell how the Dolindars lived.
 

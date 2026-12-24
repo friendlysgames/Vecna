@@ -6,7 +6,7 @@
 The portico measures 15 feet by 20 feet and fronts the house. The door is in the house's east wall, under the portico, and it is unlocked. Inside it a spiral stair drops 20 feet to **B2: Hall**. The pillars stand at the corners of the porch, and the roof is flat stone about 12 feet up.
 
 > [!readaloud]
-> The slate reads, "Boots, please. The floor does show. So sorry for the trouble. N." Under the name over the door a smaller line is cut: "Here lie the Dolindar, who could not go home."
+> The slate reads, "Please take off your boots. The floor shows everything. Sorry to be a trouble. N." Under the name over the door a smaller line is cut: "Here lie the Dolindar, who could not go home."
 
 > [!exploration]**The Rings**
 >
@@ -25,7 +25,7 @@ When the attack starts, read the following aloud:
 > [!readaloud]
 > Something light lands on the roof edge above you, and then something else. Four pale figures in gray waistcoats are crouched along the lip of the roof with their fingers hooked over it. Two of them walk down the pillars headfirst, and one still has a folding stool under its arm. It sets the stool on the step before it does anything else. The other two stay flat against the roof and watch.
 >
-> > "Evening, travelers. Hold still, please. It's quicker for everyone."
+> > "Evening. It's you lot, isn't it? Hold still, it'll be quicker."
 
 > [!hazard]**The Assistants**
 >
@@ -39,7 +39,7 @@ When the attack starts, read the following aloud:
 > - Whoever is standing at the door.
 > - The nearest character who has not been hit yet.
 >
-> They fight until both are destroyed. They speak as they fight and say nothing that matters. If a character asks who sent them, one answers, "Nobody. That's what makes it a gift." If a character says Escher's name, one answers, "He'll be so surprised." When the first of them falls, the other says, "He was only just promoted, you know."
+> They fight until both are destroyed. They speak as they fight and say nothing that matters. If a character asks who sent them, one answers, "Nobody. It's a surprise." If a character says Escher's name, one answers, "He's going to be so pleased." When the first of them falls, the other says, "You killed him! He'd only just started!"
 >
 > #### The Roof Pair
 > The other two stay on the roof and take no part while the first pair is alive. When both of the first pair are destroyed, the roof pair run over the back of the house into the fog and do not return. Escher learns of the attack.

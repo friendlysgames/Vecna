@@ -219,14 +219,27 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 
 **What real speech does.** People start before they know the end of the sentence. They correct themselves, repeat a word, leave a thought unfinished, ask something back, and talk about the practical thing instead of the painful one. Most lines are unremarkable, and that's what makes the one good line land. Allow **one** memorable line to a character in a scene, and give it to them in the middle, not at the end.
 
+**The register (user ruling): *Game of Thrones* and the D&D movie, not *The Lord of the Rings*.** AI falls into the voice of fantasy novels, and fantasy characters are allowed to sound a little like that, so the line is easy to miss.
+
+| Aim for | Avoid: the novel voice | Avoid: too modern |
+|---|---|---|
+| Plain, blunt words. Contractions for nearly everyone | Portent and polished sayings: "Everything in Evernight has a price." | "Okay", "guys", "no worries", "that's on me" |
+| Class shows in the words: a lord hedges and hosts, a watchman reports, a dwarf landlord grunts | Everybody measured, wry and unhurried | Office and therapy talk: "process", "closure", "logistics", "reach out" |
+| Swearing, insults and complaints about food, feet and money | "Tis", "mayhaps", "naught", inverted sentences | Pop-culture jokes and winks at the table |
+| Bickering, talking over each other, getting the wrong end of the stick | Villains who explain their philosophy courteously | Clock-time and brand-like phrases |
+| Humor that comes from the situation | Humor that comes from a well-made line | Sarcasm as a default setting |
+
+A little anachronism is fine, because it's fantasy and not period drama. If a line would work in a tavern scene on screen, said by an actor at full speed, it's right.
+
 **Checks, in order:**
 
 1. Cover the name. Could anyone else in the chapter say this?
 2. Read it aloud at the speed of talk. Cut whatever sounds like a caption.
-3. Look at the last sentence of every speech. If more than about one in five is a short closer, rewrite.
-4. Run `python3 .claude/skills/vecna-voice/scripts/speechcheck.py <files>`.
+3. Look at the last sentence of every speech. Ordinary talk often ends short ("It's only my foot's gone to sleep."). Rewrite the ones that end on something **clever**.
+4. Check that the cure hasn't become the new tell. A cast that all fumbles, apologizes and says "no, wait" is as false as one that's all witty. Fumbling belongs to the nervous (Eldon, Newmy). A lord, a guard, a cultist and a genie each stumble differently, or don't.
+5. Run `python3 .claude/skills/vecna-voice/scripts/speechcheck.py <files>`.
 
-Lines the user has approved word for word are exempt. So are a character whose profile makes them a performer (Escher), and one who has only a few words (Kevetta).
+No character is exempt. A performer like Escher is allowed his flourishes, but they have to sound like a vain man enjoying himself in the moment, with ordinary talk between them. Kevetta has only four words, and they stay.
 
 ### qna answers
 The question is a terse fragment ("Your trade?", "About the Link?"). The answer is an optional physical beat, then the NPC's words, usually 2–5 sentences. Tags describe something visible:

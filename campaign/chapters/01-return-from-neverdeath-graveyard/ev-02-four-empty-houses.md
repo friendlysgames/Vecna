@@ -26,7 +26,7 @@ Eldon Keyward lives in a tall, narrow townhouse near the harbor, in a district o
 > [!exploration]**Eldon's Desk**
 >
 > - **No check:** Any character who opens the shallow drawer finds a scrap of paper folded small and tucked under the blotting sheets. It is in Eldon's hand and reads: "Hallix. The old guild tunnels. No. No, no, no."
-> - **The study:** Any character who goes through his papers and makes a successful DC 12 Intelligence (Investigation) check finds a bundle of notes on planar intersections and Crevices of Dusk, tied with string. One page is marked with a ribbon and reads: "Twice what I had last year, and the year isn't over. They're bunching up toward the east."
+> - **The study:** Any character who goes through his papers and makes a successful DC 12 Intelligence (Investigation) check finds a bundle of notes on planar intersections and Crevices of Dusk, tied with string. One page is marked with a ribbon and reads: "Twice as many as last year, and we're not through the year yet. More of them to the east. Why the east?"
 > - **The bedroom:** Any character who examines the unmade bed and makes a successful DC 14 Wisdom (Perception) check finds a faint smell of rot in an otherwise clean room. A character proficient in Arcana recognizes it as residue from necrotic magic.
 > - **The House of Knowledge:** Any character who spends an hour in the House's records and makes a successful DC 13 Intelligence (Investigation) check learns that Eldon recently borrowed books on necromancy and the worship of dark gods, Vecna among them. That is an odd shelf for a student of the planes.
 
@@ -34,9 +34,9 @@ Mrs. Tammerly lives next door and keeps an eye on the street from her front wind
 
 > [!exploration]**Mrs. Tammerly**
 >
-> Mrs. Tammerly is a round, talkative widow who is knitting something enormous and gray. Any character who talks with her and makes a successful DC 10 Charisma (Persuasion) check hears her account. On a failure she says only "Tall. Ask somebody else," and closes the shutter. Another character can try again.
+> Mrs. Tammerly is a round, talkative widow who is knitting something enormous and gray. Any character who talks with her and makes a successful DC 10 Charisma (Persuasion) check hears her account. On a failure she says only "He was tall, dear," and closes the shutter. Another character can try again.
 >
-> > "Tall as a lamppost and about as chatty, dear. He was at Mr. Keyward's gate the whole evening, in long dark robes, and I put the kettle on twice and he hadn't moved a toe. It was bitter out. Even the cat came in. I did think it was very rude, standing there like that."
+> > "He was ever so tall. He had long dark robes on, right down to the ground, and he just stood there at Mr. Keyward's gate. I'd gone up to bed, and I came down again for my shawl, and he was still there. I thought, well, he's waiting for somebody. I should have gone out to him, shouldn't I? I had my slippers on."
 
 ### The Estate in the Protector's Enclave
 
@@ -50,8 +50,8 @@ Indrina Lamsensettle lives in a walled estate among the old families of the Prot
 
 > [!exploration]**Indrina's Rooms**
 >
-> - **No check:** Any character who searches the writing desk finds an unsigned letter among her correspondence: "Madam. You have been asking for old papers at the wrong desks. We know which desks. Put it down, or be put away with it." An eye is drawn in a withered palm where a signature would go. Any character who studies the drawing and makes a successful DC 12 Intelligence (Religion) check recognizes the symbol of Vecna.
-> - **The mattress:** Any character who searches the bed and makes a successful DC 14 Intelligence (Investigation) check finds a leather journal under the mattress. Earlier pages mention damning evidence against the Lord Protector's claim to rule but never say what it is. The last page reads: "I have him. I have the whole pretty lie, signed and witnessed, and there isn't a soul in this city I'd trust to hold it for an afternoon."
+> - **No check:** Any character who searches the writing desk finds an unsigned letter among her correspondence: "Madam. You have been asking questions about old papers. We know who you asked, and we know what they told you. Stop now, or you will be stopped." An eye is drawn in a withered palm where a signature would go. Any character who studies the drawing and makes a successful DC 12 Intelligence (Religion) check recognizes the symbol of Vecna.
+> - **The mattress:** Any character who searches the bed and makes a successful DC 14 Intelligence (Investigation) check finds a leather journal under the mattress. Earlier pages mention damning evidence against the Lord Protector's claim to rule but never say what it is. The last page reads: "It's a lie, all of it, and I have it in writing now. I don't know who to tell. I don't know which of them are his."
 > - **The window:** Any character who examines the sill and makes a successful DC 13 Wisdom (Perception) check finds deep claw gouges in the stone. A character proficient in Arcana or Religion recognizes them as the marks of a **Barlgura**.
 > - **Magic:** Any character who casts *Detect Magic* near the window, or makes a successful DC 15 Intelligence (Arcana) check, finds the lingering aura of a conjuration on the sill.
 >
@@ -59,9 +59,9 @@ Indrina Lamsensettle lives in a walled estate among the old families of the Prot
 
 > [!exploration]**Cornelius**
 >
-> The head butler, Cornelius, is a gray, stooped man who dusts the glass of a framed review that is already clean. Any character who talks with him and makes a successful DC 12 Charisma (Persuasion) check hears his account. On a failure, he says only "Madam's affairs are Madam's" and moves on to the next frame.
+> The head butler, Cornelius, is a gray, stooped man who dusts the glass of a framed review that is already clean. Any character who talks with him and makes a successful DC 12 Charisma (Persuasion) check hears his account. On a failure, he says only "I couldn't discuss Madam's affairs" and moves on to the next frame.
 >
-> > "Madam stopped dining in the evenings. She canceled twice, and she'd glance behind her in her own front hall. She told me somebody was following her. I said it was likely Perrin, the new maid, who does tend to walk behind people. I would give a year's wages to have that sentence back."
+> > "She hadn't been herself. She canceled two dinners, and she kept looking behind her, here, in her own hall. She said somebody was following her. And I said it was probably Perrin, that's the new maid, Perrin's got a way of walking up on people. That's what I told her. I told her it was Perrin."
 
 ### The Apartment in Blacklake
 
@@ -75,18 +75,18 @@ Sarcelle Malinosh rents an apartment in the Blacklake District, above a chandler
 
 > [!exploration]**Sarcelle's Rooms**
 >
-> - **No check:** Any character who looks at the dagger and the map sees that Hallix Mausoleum is one of the ringed places. The margin note reads: "Lights here 3 nights of 5. Nobody buries people at that hour. GO AND LOOK."
+> - **No check:** Any character who looks at the dagger and the map sees that Hallix Mausoleum is one of the ringed places. The margin note reads: "Lights again, 3 nights out of 5. Who buries people at that hour? GO AND LOOK."
 > - **The scorch marks:** Any character who examines them and makes a successful DC 12 Intelligence (Arcana) check sees that several quick spells made them, probably defensive. She was fighting more than one attacker.
-> - **The grimoire:** Any character who sifts through the papers and makes a successful DC 15 Intelligence (Investigation) check finds her grimoire. The last entry is dated two days before she vanished: "Same dream. The dead hand, picking bright threads out of people as if it were cleaning fish. I thought the threads were light. I got close enough tonight to read one. It was something a woman in Luskan had never told her husband."
+> - **The grimoire:** Any character who sifts through the papers and makes a successful DC 15 Intelligence (Investigation) check finds her grimoire. The last entry is dated two days before she vanished: "Same dream again. The withered hand. It's pulling something bright out of people, out of their chests, and I always thought it was light. It isn't. I got close to one tonight and it was words. It was about somebody's husband in Luskan. I don't know anybody in Luskan."
 > - **Magic:** Any character who casts *Detect Magic*, or makes a successful DC 14 Intelligence (Arcana) check, learns that necromancy was used on her.
 >
 > A party that takes the grimoire can give it back to her, as **C5: Sarcelle's Cell** describes.
 
 > [!exploration]**Torbin Ironfoot**
 >
-> Torbin Ironfoot, the landlord, is a broad, gray-bearded dwarf who lives behind the shop on the ground floor. He is stirring a pot of tallow with a fireplace poker, and he has not put it down since the night she was taken. Any character who talks with him and makes a successful DC 10 Charisma (Persuasion) check hears his account. On a failure he grunts "Heard it. Didn't see it" and turns back to the pot.
+> Torbin Ironfoot, the landlord, is a broad, gray-bearded dwarf who lives behind the shop on the ground floor. He is stirring a pot of tallow with a fireplace poker, and he has not put it down since the night she was taken. Any character who talks with him and makes a successful DC 10 Charisma (Persuasion) check hears his account. On a failure he grunts "Didn't see anything" and turns back to the pot.
 >
-> > "Shouting and smashing, and then nothing. I came up with this. Door was open, room was empty. Nine years she's paid me on the first. Never once heard her raise her voice."
+> > "There was shouting, and something got smashed, and then it all stopped. So I came up with this. Door's open, nobody in. She's been here nine years and I've not had a noise out of her, and she pays on the first. I haven't touched anything in there. I don't know if I'm supposed to."
 
 ### The Townhouse in the City Core
 
@@ -100,8 +100,8 @@ Umberto Noblin lives in a cozy townhouse in the City Core, among the bookshops a
 
 > [!exploration]**Umberto's Desk**
 >
-> - **No check:** Any character who searches the desk finds a note and a partial map in the open drawer. The note reads: "They've noticed me noticing. If I'm late to anything, and I am never late, look under Hallix. The old Waterclock tunnels. Map enclosed. Bring boots." The map shows the guild's old halls running from Hallix Mausoleum to the water works, and it shows none of the cult's own rooms. If the party takes the note and the map, mark **Umberto's Map**.
-> - **The study:** Any character who goes through the papers and makes a successful DC 13 Intelligence (Investigation) check finds his notes on the old enmity between Vecna and Kas. One note in the margin reads: "Everyone says it ended at the tower. Everyone is copying from the same man, and he wasn't there."
+> - **No check:** Any character who searches the desk finds a note and a partial map in the open drawer. The note reads: "If you are reading this then I am late for something, and I am not late for things. Look under Hallix. They are using the old Waterclock tunnels. I have put in a map, it isn't complete. I think they know that I know. It is wet down there, take boots." The map shows the guild's old halls running from Hallix Mausoleum to the water works, and it shows none of the cult's own rooms. If the party takes the note and the map, mark **Umberto's Map**.
+> - **The study:** Any character who goes through the papers and makes a successful DC 13 Intelligence (Investigation) check finds his notes on the old enmity between Vecna and Kas. One note in the margin reads: "Every account stops at the tower. But they've all copied it from the same account. Was anybody actually there?"
 > - **The books:** Any character who looks over the fallen books and makes a successful DC 12 Intelligence (Arcana or Religion) check finds a rare text on Vecna's cults, bookmarked at a passage about rituals that harvest secrets from unwilling victims. It says that anyone who has read deeply about the cult's master will be taken for what they know.
 > - **The House of Knowledge:** Any character who spends an hour in the House's records and makes a successful DC 15 Intelligence (History or Religion) check learns that Umberto spent months reading restricted texts and kept asking for books on rituals that steal secrets.
 
@@ -109,7 +109,7 @@ Umberto Noblin lives in a cozy townhouse in the City Core, among the bookshops a
 >
 > Jasper Goodbarrel, the halfling next door, sits on a stool in his doorway with a pipe, and the stool raises him just above the sill. Any character who talks with him and makes a successful DC 14 Charisma (Persuasion) check hears his account. On a failure he says only "Can't say" and goes inside.
 >
-> > "Hooded folk, standing across the road, three or four nights running, with their faces turned up at Umberto's windows. I took them for pilgrims and counted them twice. Pilgrims sing, you know, or at least they cough. Not one of these made a sound."
+> > "There were people over the road in hoods. Three nights, it was. Might have been four. They stood there looking up at his windows, and I thought they were pilgrims, because we do get pilgrims. I nearly took them out some soup. They never said a word to each other, that's what I kept thinking about after."
 
 ### Pulling the Threads
 
