@@ -3,7 +3,7 @@
 > [!gamemaster]
 >
 > #### Requirements
-> None. This is the campaign's first chapter. The party are graduates of Van Richten's Academy of Monster Hunters, and they come to Neverwinter on Lord Neverember's letter. Morana Belasco joins in **The Corpse Market** Event.
+> None, since this is the campaign's first chapter. The party are graduates of Van Richten's Academy of Monster Hunters, and they come to Neverwinter on Lord Neverember's letter. Morana Belasco joins in **The Corpse Market** Event.
 >
 > #### Level
 > *Chapter 1 is played at Level 10. The party reaches Level 11 at the chapter's close.*
@@ -27,9 +27,9 @@ Jerot Galgin is the younger son of an old Neverwinter family, and he worships Ve
 
 Jerot tested the rite on one of his own. Raina Kairls meant to sell the cell out and was found out first, and she walks the corridor now as a husk, which is what the rite leaves of a person.
 
-Vecna's written order to the cell lies on Jerot's desk. It says that the working is untried at this scale and that its first offering must be the best within reach. It says nothing about the rite tearing open. That follows from the working being untried: if nobody stops it, it tears open by itself once the party is in the hall.
+Vecna's written order to the cell lies on Jerot's desk. It says that the working is untried at this scale and that its first offering must be the best within reach. It says nothing about the rite tearing open, but the working is untried, and if nobody stops it, it tears open by itself once the party is in the hall.
 
-Four people were taken, each for a secret they carry. Indrina Lamsensettle was taken six nights ago, Eldon Keyward five nights ago, and Sarcelle Malinosh and Umberto Noblin four nights ago. Eldon is the first offering and hangs in a cage over the hall, but the rite never finishes, so nothing is taken from him. Jerot's papers and the slate in the common room set all four for tonight. Nobody underground can tell the hour, and the text never gives the party a count. Kendri begins the stanzas again from the beginning whenever the chant falters, so a party that leaves to take a Long Rest returns to a rite that is still going.
+Four people were taken, each for a secret they carry. Indrina Lamsensettle was taken six nights ago, Eldon Keyward five nights ago, and Sarcelle Malinosh and Umberto Noblin four nights ago. Eldon is the first offering and hangs in a cage over the hall, but the rite never finishes, so nothing is taken from him. Jerot's papers and the slate in the common room set all four for tonight. Nobody underground can tell the hour, and the party gets no count of the time left. Kendri begins the stanzas again from the beginning whenever the chant falters, so a party that leaves to take a Long Rest returns to a rite that is still going.
 
 Lord Neverember wants the matter ended quietly. He has written to the Academy for its best graduates and offered each of them a house. He lies about his descent from Lord Nasher Alagondar, and one of the four captives, Indrina, holds the proof. She believes he arranged her kidnapping, and he knows nothing of the cult.
 

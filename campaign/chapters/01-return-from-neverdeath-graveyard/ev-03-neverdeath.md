@@ -19,7 +19,7 @@ Neverdeath Graveyard spreads over several square miles along the city's eastern 
 >
 > A little way off, a zombie in a rotted burial shroud stands between two crypts with its arms hanging. A pair of skeletons walk a slow circuit around a monument, and none of them turns toward you.
 
-The dead keep their distance and do not pursue the party. If a character attacks one, it is destroyed within two rounds, and nothing comes of it. The party gains nothing from the fight.
+The dead keep their distance and do not pursue the party. If a character attacks one, it is destroyed within two rounds, and the party gains nothing from the fight.
 
 > [!readaloud]
 > Hallix Mausoleum stands in the shadow of two far grander tombs, one with fluted columns and the other with a row of carved angels. It is a squat block of gray granite, about fifteen feet high, with no carving at all except a single word cut above the doors. The ground in front of it is bare. Every other path in sight is half green with weeds, but the way to Hallix has been trodden flat.
@@ -37,7 +37,7 @@ The mausoleum's double doors face north. Read the following aloud when the party
 > - **The lock:** Any character who examines the padlock and makes a successful DC 10 Intelligence (Investigation) check sees that it was broken within the past two weeks, and that the doors were sealed for decades before that. A character who misses the check learns the same from the trodden path, which shows how much traffic the door has had.
 > - **Magic:** Any character who casts *Detect Magic* near the doors feels an aura of necromancy behind them, strongest toward the rear of the tomb.
 
-Noise outside the doors has a cost below.
+Noise outside the doors can draw the wights up from the lower tomb.
 
 > [!hazard]**The Wights Listen**
 >
