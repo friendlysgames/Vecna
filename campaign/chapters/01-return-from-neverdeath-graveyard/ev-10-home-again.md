@@ -60,20 +60,20 @@ Eldon gives his gray robe to the watch sergeant to cover her, and the watch goes
 
 #### Where She Lies
 
-Eldon has Ritsi laid in the shrine of Deneir in the Sea Ward, where he serves, and she stays there until Chapter 1.5, and he keeps the flower.
+Eldon has Ritsi laid in the shrine of Deneir in the Sea Ward, where he serves, and she stays there until Chapter 1.5. He keeps the flower.
 
 > [!exploration]**If a Spell Would Return Her**
 >
-> A spell that returns the dead finds nobody willing to return, whenever it is cast and by whomever. This holds for *Revivify*, *Raise Dead*, *Resurrection*, *True Resurrection* and *Wish*. No check is made and the caster is not to blame, the slot and any components are not spent, and *Speak with Dead* gets silence.
+> A spell that returns the dead finds nobody willing to return, whenever it is cast and by whomever. This holds for *Revivify*, *Raise Dead*, *Resurrection*, *True Resurrection* and *Wish*. No check is made, the caster is not to blame, and the slot and any components are not spent. *Speak with Dead* gets silence.
 
 When a character casts one, read the following aloud:
 
 > [!readaloud]
-> The words end, and nothing takes hold of the magic they called up, and Ritsi lies exactly as she did.
+> The words end, and nothing takes hold of the magic they called up. Ritsi lies exactly as she did.
 
 ### Who Came Home
 
-Every freed prisoner is home, and Umberto's note arrives on the first evening, Sarcelle comes to the party's door on the second morning, and Indrina and Eldon receive the party that morning. Run the visits in the order the party chooses. A visit the party skips loses only what it carries, as each says.
+Every freed prisoner is home. Umberto's note arrives on the first evening, Sarcelle comes to the party's door on the second morning, and Indrina and Eldon receive the party that morning. Run the visits in the order the party chooses. A visit the party skips loses only what it carries, as each says.
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -169,7 +169,7 @@ A clerk of the villa comes for the party at midday on the second day. If the par
 
 #### A Fifth Guest
 
-Neverember wrote for four graduates and counts five, treats Morana as one more asset arrived with the Court Wizard's party and asks nothing of her except her name. Read the following aloud:
+Neverember wrote for four graduates and counts five. He treats Morana as one more asset arrived with the Court Wizard's party and asks nothing of her except her name. Read the following aloud:
 
 > [!readaloud]
 > His eyes rest on Morana, and the smile does not change.
@@ -195,7 +195,7 @@ Then give each line that applies:
 - **Raina:** "A woman named Raina Kairls was in the corridor, alive, with no mind left in her. A temple of Oghma has taken her in." Skip this if the party killed her.
 - **His family:** "His family still believes he's in Waterdeep. They won't hear otherwise until your wizards have read what he left."
 
-For each prisoner who is not freed, the watch found the cell open and the prisoner dead, killed by the cell before it scattered. The captain names each one, and Neverember turns on him but never blames the party. Read the following aloud:
+For each prisoner who is not freed, the watch found the cell open and the prisoner dead, killed by the cell before it scattered. The captain names each one, and Neverember turns on him. He never blames the party. Read the following aloud:
 
 > [!readaloud]
 > Neverember's smile thins, and he turns on the captain without raising his voice.
@@ -257,7 +257,7 @@ If **Order Seen** is marked, nobody shows the sheet. If it is not, a wizard of t
 > > 3. It follows that the offering is the most valuable secret the cell can take.
 > > Let it stand.
 >
-> The word "tested" is struck through, and "untried" is written beside it in the same hand. Vecna wrote the order, and no outcome is marked.
+> The word "tested" is struck through, and "untried" is written beside it in the same hand. Vecna wrote it. No outcome is marked.
 
 ### Level Up
 
