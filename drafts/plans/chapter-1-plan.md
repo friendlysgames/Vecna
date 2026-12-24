@@ -53,7 +53,7 @@ Events 1 to 3 and 5 to 10 run in order. Event 4 is open, with no clock until the
 
 ### Morana (Events 8 and 9)
 
-- She is with Escher at the market when the party finds him, and her player takes part from that moment.
+- She is at Escher's house, not his booth. He invites the party home for a Short Rest, and her player takes part from the moment the door opens. If the party declines, he has her brought to the booth. He makes her play the violin, and he is cruel in words only.
 - The text gives Escher's words and offers. How she leaves, and whether they quarrel, is her player's to decide, with an Escher line for each: a farewell, an argument, silence, or slipping away.
 - She gains the Link when she steps into the stable crevice in B6. She shares the vision the others had, and her player chooses how it shows.
 
