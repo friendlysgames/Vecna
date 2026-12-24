@@ -1,4 +1,4 @@
-# Kevetta Dolindar, two-phase boss (draft for approval)
+# Kevetta Dolindar, two-phase boss (approved; the finished version is in B6: Matriarch's Chamber)
 
 Kevetta was the matriarch of an exiled family of portal scholars. She has been alone in this room for so long that all she knows how to do is take hold of whoever comes in and not let go.
 

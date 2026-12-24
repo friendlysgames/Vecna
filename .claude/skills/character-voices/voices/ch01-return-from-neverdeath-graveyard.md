@@ -1,6 +1,6 @@
 # Voices: Chapter 1, Return from Neverdeath Graveyard
 
-Status: approved by the user (session 5). Built from the NPC profiles in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt`. Sample lines show a voice and are never facts. Ten voices for the Neverwinter prisoners, the cell and the Corpse Market.
+Status: approved by the user (session 5). Built from the NPC profiles in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt`. Sample lines show a voice and are never facts. Eleven voices for the Neverwinter prisoners, the cell, the Corpse Market and the Dolindar tomb.
 
 ## Lord Dagult Neverember
 
@@ -278,9 +278,9 @@ The voice below fits all three: balanced sentences, a flourish up front, "my dea
 Built from the profile only (Resonance, Emotions, Motivations, Inspirations, Persona, Morale, Relationships). Inspirations: Moaning Myrtle, less morose and more focused on her job.
 
 **Fixed lines (Chapter 1 draft, canon):**
-- "Oh dear! Visitors! I do apologize, I didn't hear you. You're not grave robbers, are you? The Dolindars were such lonely people. They deserve to rest in peace."
+- "Oh! Oh, there are people. With feet. I do apologize for staring, I don't see feet very often. You haven't come to carry anything off, have you? The family would mind, and they do mind so politely."
 - Her phrases: "Oh dear," "I do apologize," "If it's not too much trouble."
-- She avoids fighting because "fights make terrible messes."
+- She hates fighting because of the mess, and says so once: "Oh no, not on the slabs. Please. Think of the polish."
 
 The voice below fits all of these: short, broken, apologetic, built on the three phrases.
 
@@ -293,13 +293,39 @@ The voice below fits all of these: short, broken, apologetic, built on the three
 - **Signature phrases:** "Oh dear." "I do apologize." "If it's not too much trouble."
 - **Never:** She never raises her voice, never threatens anyone, and never speaks ill of the Dolindars. She never says that she wants her contract to end.
 - **Sample lines:**
-  - *Greeting:* "Oh dear! Visitors! I do apologize, I didn't hear you. You're not grave robbers, are you? The Dolindars were such lonely people. They deserve to rest in peace."
-  - *Business:* "If it's not too much trouble, would you mind wiping your boots? The floor, you see. It does show."
-  - *Compliment:* "Oh! You noticed? Thank you. Nobody notices. I do try, you know, though it's only dust."
-  - *The contract:* "They paid me ever so much, all at once. I couldn't rest if I tried. It says as long as the tomb stands, and it does stand."
-  - *The deeper tomb:* "Oh, I don't go down there. They aren't resting right, you see, and I'd rather not disturb them."
-  - *Under pressure:* "Oh no, oh no. Please, not in here. Fights make terrible messes."
+  - *Greeting:* "Oh! Oh, there are people. With feet. I do apologize for staring, I don't see feet very often. You haven't come to carry anything off, have you? The family would mind, and they do mind so politely."
+  - *Business:* "Oh, please do. If it's not too much trouble, the boots by the stair, in a row. I'll keep watch, I'm very good at it. I never get tired, you see. It's one of the few advantages."
+  - *Compliment:* "Oh! Do you really think so? I do the slabs with a little rag and a great deal of patience. Nobody has said so in, well. Ever, I think."
+  - *The contract:* "It's all in the contract, you see. It says 'as long as the tomb stands,' and I'm afraid I didn't read much past 'several lifetimes of wages.' Oh dear. I do wish I had."
+  - *The deeper tomb:* "After that is the matriarch's room, Madam Kevetta's, and I don't go near it. I hear something scrape over there, some days, like a rake on a path."
+  - *Under pressure:* "Oh no, not on the slabs. Please. Think of the polish."
 
 **Contrast with the others in this chapter.** Newmy is the shortest and softest voice of the three, with apologies before every point. Shanzezim is slow, formal and long. Escher is ornate, quick and priced. None of the three shares a scene.
 
 **Left out:** none.
+
+## Kevetta Dolindar
+
+*A cracked voice with four words in it, each one pushed out alone and each one meaning exactly what it says.*
+
+Built from the approved boss design (no separate NPC profile). Resonance: pity and dread, a grief that has to be crossed. Emotions: a loneliness so old it has become a reflex, no anger. Motivations: to keep hold of whoever comes in, and to keep the door company. Inspirations: Miss Havisham, a vigil kept so long it became the whole person.
+
+**Fixed lines (canon):** "Stay." as a hook lands. "Cold." when somebody gets free. "Nolan." and "Evisha." only at the end, or when a character says one of them first. She says nothing else, ever.
+
+- **Sound:** Dry, cracked and very slow, the voice of someone who has not used it in a long time. Each word comes out by itself, with a gap after it long enough to be sure it was heard.
+- **Sentence shape:** One word at a time, with a full stop after each and nothing joined. She never makes a sentence, and she never answers a question with one.
+- **Word choice:** Those four words and no others.
+- **Swearing:** *Never · n/a · n/a.*
+- **Personality in speech:** "Stay." is a plea more than an order. "Cold." carries the loss of the warmth she had. The names are the softest words she has.
+- **Quirks:** The scrape of her hooks on the stone between words, and a thin keening that stops when somebody is close to her.
+- **Signature phrases:** "Stay." "Cold." "Nolan." "Evisha."
+- **Never:** She never says another word, never raises her voice, never threatens anyone and never speaks to a character who is not in her reach.
+- **Sample lines:**
+  - *As a hook lands:* "Stay."
+  - *When someone gets free:* "Cold."
+  - *When a character says a name to her:* "Nolan."
+  - *At the end:* "Nolan. Evisha."
+
+**Contrast with the others in this chapter.** Kevetta is the only voice that is a single word at a time. Newmy apologizes in broken sentences about the same tomb, and Kevetta uses no sentences at all. The two never share a scene.
+
+**Left out:** every other word. Nothing about what Nolan and Evisha were to her is written, and the voice implies none.
