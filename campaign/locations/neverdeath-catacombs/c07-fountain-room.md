@@ -21,7 +21,7 @@ While the nozzles run, the rain gives Disadvantage on Wisdom (Perception) checks
 > The elemental speaks only Aquan, and the weirds follow its lead. The weirds lie hidden in the water until someone comes near the ledge, and the elemental rises from the basin when the party enters.
 >
 > - **If a character speaks Aquan** and shows respect, by keeping back from the ledge and saying that the party stands against the cult, the elemental becomes indifferent and gives the three facts below. The weirds settle.
-> - **If no character speaks Aquan,** the elemental cannot understand the party, though it watches. A party that stays more than 10 feet from the ledge with weapons lowered is left alone, and none of the three attacks it. It learns none of the facts. A character who steps within 10 feet of the ledge, enters the water or attacks any of the three starts the fight below.
+> - **If no character speaks Aquan,** the elemental cannot understand the party, though it watches. A party that stays more than 10 feet from the ledge with weapons lowered is left alone, and none of the three attacks it. The party learns none of the facts. A character who steps within 10 feet of the ledge, enters the water or attacks any of the three starts the fight below.
 
 > [!qna]**What does it say?**
 >
