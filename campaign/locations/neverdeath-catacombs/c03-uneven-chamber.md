@@ -10,7 +10,7 @@ The room is 35 feet wide and 45 feet long and is dark. The gap in the east wall 
 > This is the first of the six warnings. The padlock on the middle door is clean iron with no rust, set in a hasp whose bolts are bright, in a wall where every other surface is gray with dust. The doors on either side have no lock at all.
 >
 > - A character who looks at the padlock and the dust around it sees that someone fitted it recently and keeps the door shut on purpose.
-> - Every route to C13 and the rest of the catacombs crosses this room, so the padlock is seen by any party that goes on.
+> - Every route to C13 and the rest of the catacombs crosses this room, so any party that goes on sees the padlock.
 >
 > The door and what lies behind it are described under **C5: Sarcelle's Cell**.
 

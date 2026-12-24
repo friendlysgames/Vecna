@@ -3,7 +3,7 @@
 > [!readaloud]
 > Stone shelves line the walls of this small storeroom, and crates are stacked along the far wall under the sharp smell of lamp oil. Coils of rope hang from pegs, and boxes and bags sit in tidy rows, each with its label turned outward.
 
-The door in the north wall of **C3: Uneven Chamber** is the only way in. The room is 15 feet by 10 feet and dark. Nobody is here, and a Short Rest is possible.
+The door in the north wall of **C3: Uneven Chamber** is the only way in, and the room is 15 feet by 10 feet and dark. Nobody is here, and a Short Rest is possible.
 
 > [!exploration]**The Stores**
 >

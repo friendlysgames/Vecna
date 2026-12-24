@@ -2,7 +2,7 @@
 
 > [!gamemaster]**Area Map Context**
 >
-> The catacombs run beneath both halves of Neverdeath Graveyard and hold 26 areas, C1 to C26. The party enters through the double doors of **C1: Hallix Mausoleum Interior** in the **Neverdeath** Event and explores them in **The Waterclock Halls** Event, which covers C1 to C25. The **The Sacrifice Gallery** Event takes place in **C26: Sacrifice Gallery**. The party comes back to the empty tunnels in the **Home Again** Event.
+> The catacombs run beneath both halves of Neverdeath Graveyard and hold 26 areas, C1 to C26. The party enters through the double doors of **C1: Hallix Mausoleum Interior** in the **Neverdeath** Event and explores them in **The Waterclock Halls** Event, which covers C1 to C25. **The Sacrifice Gallery** Event takes place in **C26: Sacrifice Gallery**. The party comes back to the empty tunnels in the **Home Again** Event.
 >
 > One square on the map is 5 feet and north is up. The main route runs C1, C2, C3, C13, C14, the stair north to C23 and the door of C26. C14 is the only link between the east and west halves. The south wing hangs off C3 through the opening to C7, and the north wing hangs off C23. There is no way up to the surface except the double doors of C1.
 

@@ -18,7 +18,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 > His attitude changes as follows:
 >
 > - **Hostile.** He answers only what the party asks directly and gives nothing more.
-> - **Indifferent.** A character tells him the party is here to stop the cult. He answers every question below except the pipes.
+> - **Indifferent.** A character tells him the party is here to stop the cult, and he then answers every question below except the pipes.
 > - **Friendly.** A character treats him with respect, by sitting at the bench or asking about the clock, and gives him news of the world above, such as who rules Neverwinter, what wars are being fought or what goods cost. He then answers every question and gives the advice about the pipes. He asks the party to come back and tell him how the cultists fared.
 >
 > Conversation topics Shanzezim is willing to discuss include:
@@ -79,7 +79,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 
 > [!exploration]**The Flywheel**
 >
-> A gold-colored flywheel the size of a fist lies at the end of the bench. It fits no part of his clock. When anyone asks about it, in any attitude except a fight, he sets it in their hand and tells them to keep it. It has the properties of a *Stone of Good Luck*.
+> A gold-colored flywheel the size of a fist lies at the end of the bench and fits no part of his clock. When anyone asks about it, in any attitude except a fight, he sets it in their hand and tells them to keep it. It has the properties of a *Stone of Good Luck*.
 
 > [!hazard]**If the Party Fights Him**
 >
@@ -87,7 +87,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 >
 > **At the start of combat:**
 >
-> - If the water elemental ran here from C7, the fight began at the end of that one and he is already on his feet. Otherwise he takes the first action against whoever struck first.
+> - If the water elemental ran here from C7, the fight began at the end of that one and he is on his feet. Otherwise he takes the first action against whoever struck first.
 > - He uses his Water Jet on the group nearest the bench, so that the party is pushed away from the table and the parts.
 >
 > **Over the course of combat:**
@@ -101,7 +101,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 >
 > > "Enough. I yield. Spare me, and I will tell you everything the old pipes can do."
 >
-> He then keeps his word to the letter. He gives everything a friendly Shanzezim gives, including the flywheel and the explanation of the wheels. If the party strikes him again after he yields, he fights on until he is destroyed and tells them nothing.
+> He then keeps his word to the letter and gives everything a friendly Shanzezim gives, including the flywheel and the explanation of the wheels. If the party strikes him again after he yields, he fights on until he is destroyed and tells them nothing.
 
 ### Home Again: Event-Conditional Section
 
