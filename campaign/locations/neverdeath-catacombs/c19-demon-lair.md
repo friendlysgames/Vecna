@@ -45,6 +45,6 @@ The barlguras scratch out the names of the dead for pleasure. The cultists use t
 
 > [!gamemaster]**What the Event Changes**
 >
-> The prisoner in **C20** is reached through the passage in the west wall. A party that has not cleared this room can enter C20 by the secret way from **C22**. Creatures the party left alive stay where they were in the **Home Again** Event.
+> The prisoner in **C20** is reached through the passage in the west wall. A party that hasn't cleared this room can enter C20 by the secret way from **C22**. Creatures the party left alive stay where they were in the **Home Again** Event.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

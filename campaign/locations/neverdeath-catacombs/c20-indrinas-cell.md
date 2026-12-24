@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Cell Behind the Lair**
 >
-> C20 measures 15 feet by 15 feet. Its only door opens into **C19: Demon Lair**, at the end of a short passage in C19's west wall. A slab in the southwest corner, hidden on the inside, slides aside onto a very short hall that ends at the north wall of **C22: Latrine**. So the cell is reached through the lair, or by the secret way from C22.
+> C20 measures 15 feet by 15 feet. Its only door opens into **C19: Demon Lair**, at the end of a short passage in C19's west wall. A slab in the southwest corner, hidden on the inside, slides aside onto a short hall that ends at the north wall of **C22: Latrine**.
 >
 > - **Who is here:** Indrina Lamsensettle, with the statistics of a **Noble**, unarmed and unarmored.
 > - **Lock:** The padlock opens with any of the four keys, or with a successful DC 18 Dexterity (Thieves' Tools) check. The key tagged *Lamsensettle* is on the ring in **C14** and on Hannel, Algra and Kendri.
@@ -16,11 +16,11 @@ When a character comes to the door, read the following aloud:
 If the padlock is opened or the door is forced, read the following aloud:
 
 > [!readaloud]
-> The crypt inside is low and close, with a straw mattress laid on a stone shelf along the far wall. A woman sits on it with her knees drawn up. Her gown was once fine and is torn at the hem, her hair is pinned in a knot that has come half down, and a silk scarf is wound tight across her nose and mouth. Her eyes are red-rimmed and very steady, and she looks at the open door before she looks at you.
+> The crypt inside is low and close, with a straw mattress laid on a stone shelf along the far wall. A woman sits on it with her knees drawn up. Her gown was once fine and is torn at the hem, her hair is pinned in a knot that has come half down, and a silk scarf is wound tight across her nose and mouth. Her eyes are red-rimmed and steady, and she looks at the open door before she looks at you.
 >
 > > "If you're here to drag me to another 'interview' with your sneering master, you can tell him I have nothing more to say."
 >
-> She adjusts the scarf and pauses the way an actor waits for a house to settle.
+> She adjusts the scarf and waits a moment before she goes on.
 >
 > > "Wait. You're not them, are you?"
 
@@ -77,7 +77,7 @@ Indrina holds proof that Lord Neverember is not descended from Lord Nasher Alago
 
 #### The First Route
 
-If no character has named Neverember, and the party has freed her and given her a way to clean herself and mask the smell of the cell, she tells it before the party leaves the catacombs. The party gives her a way when a character gives her water from a waterskin or from the basin in **C15**, and anything that smells clean, such as a sachet, scented soap, perfume or a *Prestidigitation* cantrip that gives her a scent. No check is needed. Read the following aloud:
+If no character has named Neverember, and the party has freed her and given her a way to clean herself and mask the smell of the cell, she tells it before the party leaves the catacombs. The party gives her a way when a character gives her water from a waterskin or from the basin in **C15**, and anything that smells clean, such as a sachet, scented soap, perfume or a *Prestidigitation* cantrip that scents her. No check is needed. Read the following aloud:
 
 > [!readaloud]
 > Indrina washes her face and hands, lets the scarf fall to her shoulders, and draws a long breath of air that smells of something other than the cell. She looks at each of you in turn, and her voice drops.
@@ -98,7 +98,7 @@ If no character has named Neverember, and the party has freed her and given her 
 If a character has named Neverember as the party's employer, Indrina says nothing of the secret in the cell or on the road out. Read the following aloud when she is asked about it:
 
 > [!readaloud]
-> Indrina's face closes like a door, and she lifts her chin.
+> Indrina's mouth sets, and she lifts her chin.
 >
 > > "Come back when I've slept."
 
@@ -106,7 +106,7 @@ She tells the secret the next day at her estate, in the **Home Again** Event, on
 
 #### After the Secret
 
-If the party freed her, she thanks them as a reproach.
+If the party freed her, she thanks them with a reproach.
 
 > [!readaloud]
 > Indrina lifts the scarf from her face and looks at the open door and then at you.

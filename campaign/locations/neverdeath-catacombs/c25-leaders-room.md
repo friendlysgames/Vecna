@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Thought of Vecna**
 >
-> C25 measures 20 feet by 20 feet. A door in its west wall opens onto the west arm of **C23: Corridor**. A tapestry in the north wall hides a secret door, and behind it a 10-foot passage leads to **C16: Subleader Quarters**.
+> C25 measures 20 feet by 20 feet, and a door in its west wall opens onto the west arm of **C23: Corridor**. A tapestry in the north wall hides a secret door, and behind it a 10-foot passage leads to **C16: Subleader Quarters**.
 >
 > - **Who is here:** Jerot Galgin, Maszundrin and two Ghouls Jerot raised.
 > - **Jerot's statistics:** He uses the **Mage** statistics with two swaps. He casts *Blight* in place of *Fireball* (2/Day, level 4 version) and *Vampiric Touch* in place of *Cone of Cold* (1/Day, level 5 version).
@@ -22,7 +22,7 @@ When a character opens the west door, read the following aloud:
 >
 > Jerot Galgin (Neutral Evil, Human, he/him) :: The Thought of Vecna, a courteous aristocrat who treats every visitor as a subject.
 >
-> Jerot keeps writing while he speaks and looks up only when something interests him. He taps the pen once on the desk for each point of an argument. When he lies, his sentences grow longer and smoother. He talks over Maszundrin as if it were furniture and never raises his voice, swears or confesses fear.
+> Jerot keeps writing while he speaks and looks up only when something interests him. He taps the pen once on the desk for each point of an argument, and when he lies his sentences grow longer and smoother. He talks over Maszundrin without looking at it and never raises his voice, swears or confesses fear.
 >
 > Conversation topics Jerot is willing to discuss include:
 >
@@ -56,7 +56,7 @@ If the party says nothing, he waits a moment, takes up the pen and goes back to 
 When the cover breaks, read the following aloud:
 
 > [!readaloud]
-> Jerot lays the pen down very gently. He doesn't rise, and his voice grows slower and exact.
+> Jerot lays the pen down gently. He doesn't rise, and his voice grows slower and exact.
 >
 > > "That is a pity. Let us be precise, then. Maszundrin."
 >
@@ -114,7 +114,7 @@ If a character shows contempt for him, Jerot becomes slower and more exact inste
 > - A character is standing at the tapestry door or in the passage and holds it shut.
 > - A spell or effect holds him, such as *Hold Person* or *Web*.
 >
-> If none of them stops him, he is gone and never appears again. Mark **Jerot Fled**. The party can't catch him once he is in the passage.
+> If none of them stops him, he is gone and never appears again, and the party can't catch him once he is in the passage. Mark **Jerot Fled**.
 >
 > The battle ends when Maszundrin and the Ghouls are dead and Jerot is dead, taken or gone.
 
@@ -129,18 +129,18 @@ When he is conscious and bound, he bargains at once. Read the following aloud:
 >
 > > "You have taken this room. You have not taken anything else. Let me live, and I will give you names. First, the cities where the cells meet, which are Waterdeep, Luskan, Baldur's Gate and Silverymoon. Second, the carriers who pass the orders from hand to hand, a ferryman at Luskan and a bookbinder in Baldur's Gate. Third, the dates on which each cell reports. I'll gladly write all of it down."
 
-Every name is true. None of it points to where the cells' harvest goes after it leaves them, because no cell knows. If the party leaves him unbound or unwatched long enough to write a note, the note goes out and changes nothing the party will meet later. After the rite, Neverember's watch takes him into the holes in the **Home Again** Event.
+Every name is true, but none of it points to where the cells' harvest goes after it leaves them, because no cell knows. If the party leaves him unbound or unwatched long enough to write a note, the note goes out and changes nothing the party will meet later. After the rite, Neverember's watch takes him into the holes in the **Home Again** Event.
 
 ### If Algra Warned Him
 
 If Algra has come through the passage, Jerot is alert. He doesn't attempt the cover. Read the following aloud:
 
 > [!readaloud]
-> The man at the desk is standing when the door opens, with the pen laid across the papers and his hands folded. The nothic is in front of him, the two ghouls stand on either side of the desk, and a woman in dark robes is already passing him on her way toward the west door.
+> The man at the desk is standing when the door opens, with the pen laid across the papers and his hands folded. The nothic is in front of him, the two ghouls stand on either side of the desk, and a woman in dark robes is passing him on her way toward the west door.
 >
 > > "I was told to expect visitors. Please don't touch the papers."
 
-Algra goes out by the west door and up the corridor to the surface. The party does not meet her again. The fight begins at once, with the same creatures and tactics as above, and neither Jerot nor Maszundrin is Surprised.
+Algra goes out by the west door and up the corridor to the surface, and the party does not meet her again. The fight begins at once, with the same creatures and tactics as above, and neither Jerot nor Maszundrin is Surprised.
 
 ### The Papers and the Desk
 
@@ -171,7 +171,7 @@ Algra goes out by the west door and up the corridor to the surface. The party do
 
 > [!exploration]**The Desk and the Spellbook**
 >
-> The desk holds Jerot's spellbook. It contains *Animate Dead*, *Create Undead*, *Finger of Death* and *Speak with Dead*.
+> The desk holds Jerot's spellbook, which contains *Animate Dead*, *Create Undead*, *Finger of Death* and *Speak with Dead*.
 >
 > A drawer in the desk is locked. Any character who works the lock and makes a successful DC 15 Dexterity (Thieves' Tools) check opens it. Inside are 350 gp, a platinum unholy symbol worth 250 gp, a *Spell Scroll of Circle of Death*, a *Potion of Greater Healing* and a black pearl worth 500 gp.
 
@@ -183,7 +183,7 @@ Algra goes out by the west door and up the corridor to the surface. The party do
 
 > [!gamemaster]**What the Event Changes**
 >
-> If the rite breaks and the party never entered C25, Jerot hears the chant stop, takes his papers, leaves the order on the desk and goes by the tapestry door with Maszundrin. The ghouls wander off. Mark **Jerot Fled**. The room stands empty, and only the order lies on the desk in the **Home Again** Event.
+> If the rite breaks and the party never entered C25, Jerot hears the chant stop, takes his papers, leaves the order on the desk and goes by the tapestry door with Maszundrin, and the ghouls wander off. Mark **Jerot Fled**. The room stands empty, and only the order lies on the desk in the **Home Again** Event.
 >
 > If the party did enter, creatures it left alive stay where they were.
 

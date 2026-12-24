@@ -2,11 +2,11 @@
 
 > [!gamemaster]**Two Versions**
 >
-> C16 measures 15 feet by 25 feet. Its only open door is in the east wall and leads to **C14: Common Room**. A secret door in the south wall opens on a 10-foot passage to **C25**. There is no door to C23.
+> C16 measures 15 feet by 25 feet, and its only open door is in the east wall and leads to **C14: Common Room**. A secret door in the south wall opens on a 10-foot passage to **C25**, and there is no door to C23.
 >
-> The room is read in one of two ways, depending on what has happened in **C14**.
+> The room has two versions, depending on what has happened in **C14**.
 >
-> - **Quiet:** Nobody has fought in C14. Hannel and Algra are asleep on their cots. Read **The Sleepers**.
+> - **Quiet:** Nobody has fought in C14, so Hannel and Algra are asleep on their cots. Read **The Sleepers**.
 > - **Loud:** A fight has taken place in C14. Hannel went to C14 at the start of round 3 and Algra went to C25 by the secret passage, so C16 is empty. Read **The Empty Cots**.
 
 ### The Sleepers
@@ -14,7 +14,7 @@
 If the party opens the door while the mages sleep, read the following aloud:
 
 > [!readaloud]
-> Four narrow cots stand against the north wall under a row of wall niches, and the skulls and bones that once filled the niches are heaped in a corner to make room for folded robes and candle stubs. An elf and a human woman lie on two of the cots in dark robes with their boots on, and each wears a necklace of small yellow teeth. The elf breathes slowly through his open mouth, and the woman has an arm thrown over her face.
+> Four narrow cots stand against the north wall under a row of niches. The skulls and bones that once filled the niches are heaped in a corner, and folded robes and candle stubs sit in their place. An elf and a human woman lie on two of the cots in dark robes with their boots on. Each wears a necklace of small yellow teeth. The elf breathes slowly through his open mouth, and the woman has an arm thrown over her face.
 
 > [!social]**The Sleeping Mages**
 >
@@ -55,7 +55,7 @@ If a fight in C14 woke the mages, read the following aloud as the party enters:
 > [!readaloud]
 > The four cots against the north wall stand empty, and two of them have their blankets thrown back. A candle stub still smokes on a niche shelf, and a burial urn in the south wall has been turned halfway round on its base. The skulls and bones heaped in the corner have been kicked over, and the floor beside the cots is crossed with boot prints.
 
-Nobody is here. The urn, the secret door and the passage to C25 are as above, and the door stands open. Hannel and Algra are where the **C14** and **C25** pages put them. Hannel's spellbook lies on his cot, and the party can take it. The ring, the scroll and the gold are on the mages themselves.
+Nobody is here, and the urn, the secret door and the passage to C25 are as above. The door stands open, and Hannel and Algra are where the **C14** and **C25** pages put them. Hannel's spellbook lies on his cot, and the party can take it. The ring, the scroll and the gold are on the mages themselves.
 
 > [!gamemaster]**Jerot's Flight**
 >

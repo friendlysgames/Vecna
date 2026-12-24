@@ -10,7 +10,7 @@
 > - **C21**, a door in the south side, marked with a red X.
 > - **C22**, a door in the west end.
 >
-> The west arm turns south at that end. Along it are four open crypts, **C24**, on the west side, a door east into **C25**, and at the south end the door of **C26**. **C20** has no door onto the corridor.
+> The west arm turns south at that end. Along it, the four open crypts of **C24** line the west side, a door leads east into **C25**, and the door of **C26** stands at the south end. **C20** has no door onto the corridor.
 >
 > - **Who is here:** Raina Kairls, with the statistics of a **Zombie** and the nature of a living Humanoid.
 > - **Rules from the area:** noise, the chant and rests are in **Neverdeath Catacombs: Area Overview**.
@@ -24,9 +24,9 @@ When a character reaches the foot of the stair from C14 and looks along the pass
 >
 > Raina is a cultist who was caught planning to betray the cell. Jerot drained her mind as a test and left her in the corridors as a warning. She walks the whole of C23 and goes into no room.
 >
-> Any character who looks at her and makes a successful DC 12 Wisdom (Medicine) check finds that she is warm and breathing and her pulse is steady. She is alive, and nothing is left behind her eyes.
+> Any character who looks at her and makes a successful DC 12 Wisdom (Medicine) check finds that she is warm and breathing and her pulse is steady. She is alive, but her mind is gone, and no spell restores it.
 >
-> No spell restores her mind. She does not speak, and the only sound she makes is a low moan when someone touches her.
+> She does not speak, and the only sound she makes is a low moan when someone touches her.
 >
 > She doesn't attack a character in cult robes or wearing Vecna's symbol. If a character attacks her, she defends herself blindly with her hands and fights until she falls.
 
@@ -45,7 +45,7 @@ Nothing here gives the hours the party has left.
 
 > [!gamemaster]**The Warnings in C23**
 >
-> Raina is the fifth warning on the main route. She shows what the rite leaves of a person. The slate and the niches are the sixth, and they show that the chant is near its last stanza. The door opens into **C26**, where **The Sacrifice Gallery** Event begins when a character steps in.
+> Raina is the fifth warning on the main route and shows what the rite leaves of a person. The slate and the niches are the sixth, and they show that the chant is near its last stanza. The door opens into **C26**, where **The Sacrifice Gallery** Event begins when a character steps in.
 
 If the party goes on, the hall is described in **C26: Sacrifice Gallery** and the fight is in **The Sacrifice Gallery** Event.
 
