@@ -35,7 +35,7 @@ Kas has been cultivating her guilt and her sense of obligation since before the 
 **Half-Elf Monk (Astral Self).** Rudolph is the son of Dae Goltorah, an original Wild Card and the current Academy Headmistress, and of Ismark Kolyanovich.
 
 - **Personality:** Rudolph is cocky and confident in presentation. Underneath, he wants to be a moral, strategic hero of the common folk, in the mold of his parents. He believes in tactics and is uncomfortable with chaos, and the campaign puts him in the middle of it for eleven chapters.
-- **Relationships:** He is Daelilah's cousin and a close childhood friend to Anya and Daelilah. After graduation he travels with Morana as her companion.
+- **Relationships:** He is Daelilah's cousin and a close childhood friend to Anya and Daelilah. From Chapter 1 on he travels with Morana as her companion.
 - **Assigned secret:** Rudolph holds **The Infernal Contract**. To prove himself, or to gain an advantage he believed he needed, he made a deal with a devil, and he has not paid. The contract is outstanding and the debt has not been forgotten. The campaign files name the devil only in Chapter 8, where Oganath, who made the deal, keeps the contract, and do not name the terms or the advantage he wanted, so you set them. The **Secret Explanations** page covers how to use the secret.
 - **Campaign arc:** His wish for strategic control is undercut by a vulnerability he has managed and dreaded for years. In Chapter 8, The Dragon Queen's Pride, set in Avernus, the contract is called in, because the Nine Hells do not forget.
 
