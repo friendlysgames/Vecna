@@ -19,7 +19,7 @@ Working document for the DM. It is a blueprint, not chapter text: no read-aloud,
 | Prisoners "may" die; Jerot "may" recur | Unfreed prisoners die, with six warnings; Jerot never appears again | User ruling |
 | Eldon, Escher and the market with no Morana | Morana is at Escher's booth from the first beat | User ruling |
 | Escher an elf, with an open "favor" | Escher is a human vampire spawn; the favor is fixed | Facts sheet and plan |
-| Vision and Link in the ritual's last line | Event 6 is its own scene; Morana gains her Link at B6 | User ruling |
+| Vision and Link in the ritual's last line | The Link comes in the gallery (Event 5) and Event 6 is the vision, its own scene; Morana gains her Link at B6 | User ruling |
 | "Loose Ends" for the DM to decide | Event 10 fixes every result and feeds Chapter 1.5, 2 and 5 | Zero-prep |
 
 Events 1 to 3 and 5 to 10 run in order. Event 4 is open, and its clock starts only when the party enters C26.
@@ -43,7 +43,7 @@ Checks are written as who does what to learn what. Numbers are left to drafting 
 | Topic | Decision |
 |---|---|
 | Version | The best version of the chapter, not a record of your table's |
-| Party | Anya, Daelilah, Rudolph and Ritsi in Neverwinter, then Morana. Fights are built for four |
+| Party | Anya, Daelilah, Rudolph and Ritsi in Neverwinter, then Morana. Fights are built for four, and the pit (Event 7, built for three) is the one exception |
 | Ritsi | A tabaxi sorcerer from a Barovian orphanage. The nothics maul her to death as the rift opens, and she is not revived because her player is changing characters |
 | Morana's Link | She gains it at B6 |
 | Unfreed prisoners | They die. The text warns first |
@@ -60,8 +60,8 @@ Checks are written as who does what to learn what. Numbers are left to drafting 
 | A1 | **The party** is four characters at every fight except Event 7. Ritsi dies in Event 5 and Morana joins in Event 8, so Event 7 is built for Anya, Daelilah and Rudolph, and Events 8 to 10 for Anya, Daelilah, Rudolph and Morana. Ritsi's player waits through the pit, which is short: the DM keeps it to about ten minutes of play. Eldon is an NPC the DM runs |
 | A2 | **Level.** The party starts at Level 10 and reaches Level 11 in Event 10. The old draft's lower-level table is dropped |
 | A3 | **No clock until C26.** In the fiction the rite is a long working that Kendri paces by the chant, and nobody underground can tell the hour. The text never gives the party a count. A party that takes a Long Rest and returns finds the rite still going, because Kendri starts the stanzas again from the beginning whenever the chant falters **(new)**. Section 2 (Event 5) fixes what happens once the party is inside (proposed) |
-| A4 | **Rests.** Section 2 (Event 4, Event 7, Event 8, Event 9) says where a Short or Long Rest is possible |
-| A5 | **Freed means safe.** A prisoner who is unlocked is never hunted by the cult, wherever they are when the rite ends (proposed). Only the ones still locked up die |
+| A4 | **Rests.** One rule. A Short Rest is possible in C1, C2 (after the wights), C3, C6, C15, C24 and any cleared room with a shut door. A Long Rest is possible only in C1 or outside the catacombs, at any time before someone enters C26, however far the party has gone. None west of C13. Section 2 (Event 4, Event 7, Event 8, Event 9) holds the same rule and adds the Evernight rests |
+| A5 | **Freed means safe, and home.** A prisoner who is unlocked is never hunted by the cult. When the rift opens the tunnels shake, and any freed prisoner waiting in C1 leaves by the surface door before the cultists flee past **(new)**. Every freed prisoner is home by Event 10. Only the ones still locked up die |
 | A6 | **The Link** is narrated as a sensation. It carries the blessing from the old draft and the two DM Guide functions, and no other rule |
 | A7 | **No Evernight keyed rooms.** Events 7 and 8 carry their own scene text. The Evernight place page serves as lore |
 | A8 | **Names for the neighbors** (Mrs. Tammerly, Torbin Ironfoot) come from the old draft and have no NPC entry. They are one-scene speakers (section 7), and so are Oxtu, the priests, the water elemental and Maszundrin: lines in the chapter text, no NPC entry |
@@ -84,8 +84,8 @@ Title: `# Chapter 1: Return from Neverdeath Graveyard`. One `[!gamemaster]` bloc
 - **Requirements.** None. This is the campaign's first chapter. The party are graduates of Van Richten's Academy in Neverwinter, summoned by the Lord Protector's letter. Morana joins in Event 8.
 - **Level.** Played at Level 10. The party reaches Level 11 at the close.
 - **General or Threat.** No general. The threat is the Neverwinter cell of the Vecnan cult under Jerot Galgin and Kendri Nex, whose rite strips a captive's secrets and passes them to Vecna.
-- **Table.** Four characters. Every fight is built for four.
-- **Vecna's Link.** Anya, Daelilah and Rudolph gain it in Event 6, when the rite breaks, with the blessing the old draft gives (advantage on Wisdom (Insight) checks, and *See Invisibility* once per Long Rest). Morana gains hers at B6 in Event 9. The Link guides and bypasses protections and gains no other rule.
+- **Table.** Four characters. Every fight is built for four, except the pit in Event 7, which is built for three.
+- **Vecna's Link.** Anya, Daelilah and Rudolph gain it in the gallery at the moment the rite breaks (Event 5), still in Neverwinter, and the vision follows during the fall (Event 6). The blessing is the one the old draft gives (advantage on Wisdom (Insight) checks, and *See Invisibility* once per Long Rest). Morana gains hers at B6 in Event 9. The Link guides and bypasses protections and gains no other rule.
 - **Power of Secrets.** Three secrets (section 4): Indrina's, Sarcelle's and Umberto's. DM Guide 15's explanation is read at the first one. Secrets can be spent only from Event 6 on. Escher's price can be a secret, which still counts as held.
 - **Content note.** Kidnapping and captivity, a drained cult victim kept as a warning, a player character's death, and loneliness and grief in the tomb. The Session 0 content note covers the table.
 
@@ -93,10 +93,10 @@ Title: `# Chapter 1: Return from Neverdeath Graveyard`. One `[!gamemaster]` bloc
 
 1. **The cell.** Jerot Galgin, a younger son of an old Neverwinter family, worships Vecna and leads a cell that moved weeks ago into the Waterclock Guild's tunnels beneath Hallix Mausoleum. His family believes he is in Waterdeep.
 2. **The test.** He tested the rite on one of his own, Raina Kairls, who was caught planning to betray the cell. She walks the corridor as a husk.
-3. **The order.** Vecna's written order to the cell says the working is untried at this scale and that its first offering must be the best within reach. Because it is untried, the rite tears open by itself if nobody stops it. The order lies on Jerot's desk. The text is `105-vecna.md:99`.
-4. **The four.** Indrina was taken six nights ago, Eldon five, Sarcelle and Umberto four. Each was chosen for a secret. Kendri is rehearsing the rite on Eldon, and Jerot's papers and the slate in C14 set all four for tonight. Whenever the chant falters she starts the stanzas again from the beginning **(new)**.
+3. **The order.** Vecna's written order to the cell says the working is untried at this scale and that its first offering must be the best within reach. It says nothing of the rite tearing open. That follows from the working being untried: if nobody stops it, it tears open by itself. The order lies on Jerot's desk. The text is `105-vecna.md:99`.
+4. **The four.** Indrina was taken six nights ago, Eldon five, Sarcelle and Umberto four. Each was chosen for a secret. Eldon is the first offering, but the rite never finishes, so nothing is taken from him. Jerot's papers and the slate in C14 set all four for tonight. Whenever the chant falters she starts the stanzas again from the beginning **(new)**.
 5. **Neverember.** He wants it quiet. He has written to the Academy for its best graduates and offered each a house.
-6. **The rift.** When the rite breaks, or tears open by itself at the end of round 6, a latent planar rift drops the whole party into Evernight once any of them has entered the hall, wherever the others are in the catacombs. The party's Link comes from that moment.
+6. **The rift.** When the rite breaks, or tears open by itself at the end of round 6, a latent planar rift drops the whole party into Evernight once any of them has entered the hall, wherever the others are in the catacombs. The party's Link takes hold in the gallery at that moment, and the vision follows during the fall.
 7. **The way home.** The only stable Crevice of Dusk is in the Dolindar tomb, which Escher sells.
 
 ### Involved Characters (bold name, faction in parentheses, one-line role)
@@ -139,14 +139,14 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
 
 - **Scenes (H3):** The Villa; The Offer.
 - **Where:** Neverember's modest villa, an audience chamber with guards and three priests of Oghma.
-- **Trigger and staging (plan, new).** Neverember has already written to the Academy for its best graduates, so the party stands in the chamber together on his letter. He breaks off his talk when they enter and speaks the summons to Anya as his Court Wizard, then asks each character what they do best. The text says nothing of how any character reached the villa.
+- **Trigger and staging (plan, new).** Neverember has already written to the Academy for its best graduates, so the party stands in the chamber together on his letter. He breaks off his talk when they enter and speaks the summons to Anya as his Court Wizard, then asks each character what they do best. If a player answers, he remarks on it; if nobody does, he moves on to the four names. The text says nothing of how any character reached the villa.
 - **Readaloud beats:** the chamber and the guards; Neverember breaking off his talk; the fixed summons speech; the four names; the priests' report; the offer.
-- **Social and qna:** Neverember (fixed summons speech from NPC 01, spoken as written). Topics: Who is missing? (the four, each with a line of description); How long? ("the past six days", at night, no forced entry, no ransom); What do the priests know? (every trail ends at Hallix Mausoleum, and something blocks sight inside it); What do you offer? (a furnished house each, and 500 gp each for expenses now, old draft); Do the victims know each other? (no); What do you want kept quiet? (as little noise as possible, and he does not ask how). He asks each character what they do best. The player answers freely, and nothing in the text says what.
+- **Social and qna:** Neverember (fixed summons speech from NPC 01, spoken as written). Topics: Who is missing? (the four, each with a line of description); How long? ("the past six days", at night, no forced entry, no ransom); What do the priests know? (every trail ends at Hallix Mausoleum, and something blocks sight inside it); What do you offer? (a furnished house each, and 500 gp each for expenses now, old draft); Do the victims know each other? (no); What do you want kept quiet? (as little noise as possible, and he does not ask how). He asks each character what they do best. If a player answers, he remarks on it; if nobody does, he moves on to the four names. The text does not say what any character answers.
 - **The priests.** Three priests of Oghma answer as a group: the divinations return a swirling dark on Hallix Mausoleum; cloaked figures have been seen in the graveyard at night for two weeks; faint necrotic traces near the victims' homes.
 - **Exploration.** Anya's player gets a handout of what a Court Wizard knows (no check): Neverdeath is one of the Sword Coast's largest cemeteries; Hallix Mausoleum is a modest tomb in the shadow of bigger ones, whose family died in the eruption of Mount Hotenow sixty-six years ago; the Main and Pauper's Graveyards are divided by a wall; the dead stir more often lately; legends speak of guild catacombs below.
 - **Hazards, Secrets, Outcomes:** none.
 - **Next Steps:** Event 2. A party that skips the houses goes straight to Event 3.
-- **Link:** none. The Link comes in Event 6.
+- **Link:** none. The Link comes in Event 5.
 - **Overview / Summary:** "Neverember asks the party to find four citizens taken from their homes." / "Lord Neverember has lost four citizens in six days. The priests of Oghma trace them all to Hallix Mausoleum. He offers each of us a house."
 
 ### Event 2: Four Empty Houses
@@ -210,18 +210,18 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
 
 - **Prisoners (plan, proposed).** Indrina is in C20 (six nights), Sarcelle in C5 and Umberto in C11 (four nights each). Eldon is in the cage in C26 (five). Each lock takes any of four keys (Oxtu, Hannel, Algra, Kendri), the lock-pick DC 18 (old draft), and C5 can also be pulled free (DC 17 Strength, old draft). A prisoner who is unlocked is **freed**.
   - **A freed prisoner waits where the party leaves them.** They go to C1 on their own when the route is clear, and out the surface door if the party asks. A prisoner never goes past C14 and refuses to enter C26 (proposed).
-  - **Freed means safe (A5).** The cultists scatter through C1 and the surface and do not stop for anyone who is not locked up.
+  - **Freed means safe, and home (A5).** The cultists scatter through C1 and the surface and do not stop for anyone who is not locked up. When the rift opens the tunnels shake, and any freed prisoner waiting in C1 leaves by the surface door before the cultists flee past **(new)**. A freed prisoner left elsewhere goes to C1 and out the same way (proposed). Every freed prisoner is home by Event 10.
   - **Locked-up prisoners die when the rite ends** (user ruling). Their cells show it in Event 10.
-- **Secrets.** Three, in section 4. DM Guide 15 is read at the first one. Until the Link arrives in Event 6 the party keeps secrets and cannot spend them.
+- **Secrets.** Three, in section 4. DM Guide 15 is read at the first one. Until the vision in Event 6 the party keeps secrets and cannot spend them.
 - **The flood (module, fixed).** If the party sets both wheels (C8 and C12) to maximum, C14 and C15 flood. After 10 minutes the floor there is difficult terrain. Five minutes later Oxtu, his three fanatics and C17's two ghouls arrive at C7 shouting about teaching the elementals a lesson, and then split to C8 and C12 (proposed). A party waiting at either wheel takes the first round: the cultists are Surprised (Disadvantage on Initiative, 2024). C14 and C15 are then empty. C16's mages stay asleep.
 - **Noise (old draft, fixed; counts per the fight decisions).** A loud fight in C14 wakes C16's mages. Hannel alone joins at the start of round 3. Algra goes by the secret passage to warn Jerot, so C25 is alert but gains no creature. A fight in C17 sends one fanatic through the bookshelf to C19, and one barlgura answers at the start of round 4, never both. If one barlgura has already come, C19 holds one.
-- **Jerot.** He is in C25 with Maszundrin and two ghouls he raised **(new)**. Fixed: he stays at range, tries the cover of a scholar consulting in Waterdeep for one exchange, and drops it when a character names the Thought of Vecna or studies the tapestries. When the fight turns he retreats by the secret door to C16 and flees (proposed trigger: Bloodied, 2024). Stop conditions for his flight: he reaches 0 hit points; a character holds the tapestry door; or a spell or effect holds him. If none holds, he is gone and never appears again. If he is **taken alive**, he bargains and gives the names of cities and contacts, all true and none useful. The watch takes him into the holes (proposed), and he is not seen again. A note he writes if left unwatched goes out and changes nothing.
+- **Jerot.** He is in C25 with Maszundrin and two ghouls he raised **(new)**. Fixed: he stays at range, tries the cover of a scholar consulting in Waterdeep for one exchange, and drops it when a character names the Thought of Vecna or studies the tapestries. When the fight turns he retreats by the secret door to C16 and flees (proposed trigger: Bloodied, 2024). He takes his own research notes with him and leaves Vecna's order on the desk **(new)**. Stop conditions for his flight: he reaches 0 hit points; a character holds the tapestry door; or a spell or effect holds him. If none holds, he is gone and never appears again, and **Jerot Fled** is marked. If he dies, neither outcome is marked. If he is **taken alive**, he bargains and gives the names of cities and contacts, all true and none useful. The watch takes him into the holes (proposed), he is not seen again, and **Jerot Taken** is marked. If the rite ends with the party never having met him, **Jerot Fled** is marked then. A note he writes if left unwatched goes out and changes nothing.
 - **Order Seen.** A character who searches Jerot's desk finds Vecna's order to the cell, with "tested" struck and "untried" beside it (`105-vecna.md:99`). It is not written here.
-- **Rests (proposed).** A Short Rest is possible in C1, C2 (after the wights), C3, C6, C15, C24 and any cleared cell with the door shut. A Long Rest is possible anywhere before C14, and in C1 or outside the catacombs. From C14 on the chant never stops and the doors are never quiet, so no Long Rest. A party that leaves and returns finds the rite where it was, and the fixed answer above says why (A3).
+- **Rests (proposed).** A Short Rest is possible in C1, C2 (after the wights), C3, C6, C15, C24 and any cleared room with a shut door. A Long Rest is possible only in C1 or outside the catacombs, at any time before someone enters C26, however far the party has gone. None west of C13. A party that leaves and returns finds the rite where it was, and the fixed answer above says why (A3).
 - **Hazards:** the grate trap (C4), the pipes and flood, the wight guards, the library's ghouls, the wraiths, the barlguras (section 8).
 - **Outcomes:** Umberto's Map (read), Flooded, Notebook Kept, Indrina Freed, Sarcelle Freed, Umberto Freed, Order Seen, Jerot Taken, Jerot Fled.
 - **Next Steps:** Event 5 when the party enters C26.
-- **Link:** none. The Link comes later.
+- **Link:** none. The Link comes in Event 5.
 - **Overview / Summary:** "The party searches the old guild tunnels for the four prisoners." / "Under Hallix we found the Waterclock Guild's old halls, a cult living in them, and a chant that grew louder with every room."
 
 ### Event 5: The Sacrifice Gallery
@@ -230,32 +230,33 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
 - **Where:** C26. The door from C23 is in the hall's north wall and opens onto the west gallery, Kendri's own. Two stairs lead down from it to the floor, and two more rise to the east gallery. The cage hangs over the middle of the floor, nearer the east gallery.
 - **Before the session (plan).** The event opens with a `[!gamemaster]` instruction to settle Ritsi's death with her player. The text describes only what the nothics and the rift do. A short alternate passage lets her live, Morana still joins, and Chapter 1.5 is skipped.
 - **Readaloud beats:** the vast hall and the two galleries; six chanting fanatics on the east gallery; the cage hanging twenty feet up with Eldon in it; Kendri on the west gallery with four nothics; the chant stopping, or reaching its last stanza; the floor going; the fall.
-- **Social and qna:** Kendri (fixed lines from NPC 07: greeting, dismissal, "Interlopers do not speak in this hall", and the ritual-breaks line). She speaks only to dismiss. Eldon grips the bars and watches in silence.
+- **Social and qna:** Kendri gives a few short dismissals, written in the chapter text in her NPC 07 voice (the entry has no fixed lines), and at the break her one curse from the entry. She speaks only to dismiss. Eldon grips the bars and watches in silence.
 - **Stop conditions (module, fixed).** The rite breaks when any one is true: Kendri is at 0 hit points; any fanatic on the east gallery is killed or silenced; the cage is opened or dislodged.
-- **The clock (new, fixed).** If none is met by the end of round 6, the rite tears open by itself, because the working is untried at this scale (Vecna's order to the cell says so). The result is the same rift, so nothing stalls.
+- **The clock (new, fixed).** If none is met by the end of round 6, the rite tears open by itself, because the working is untried at this scale. Vecna's order to the cell says only that the working is untried; the tearing follows from that and is not written in it. The result is the same rift, so nothing stalls.
   - **Peeking from the door is free.** The count starts when anyone steps into the hall.
   - **No door seals.** A character may step back out, and the count runs on.
   - **The rift takes the whole party** once any of them has entered the hall, wherever the others are in the catacombs. It reaches for the people who disturbed the working **(new)**.
-  - **Eldon is never drained and never harmed,** whichever way the rite ends.
+  - **Eldon is the first offering, but the rite never finishes,** so nothing is taken from him and he is never harmed, whichever way the rite ends.
   - **There is no cost for letting it run.** Breaking the rite and letting it tear open end in the same rift, and no outcome records which.
-- **Ritsi's death (plan, user ruling).** The nothics maul her to death as the rift opens. If the party killed every nothic, the rift throws back the ones it has swallowed, and those do it **(new)**. The text states no thought, word or action of hers. The rift takes only the living, so her body stays where she fell in C26, and the party gets it back in Event 10 (user ruling). *Revivify* is out of reach from Evernight.
+- **Ritsi's death (plan, user ruling).** The nothics maul her to death as the rift opens. If the party killed every nothic, two more nothics, drawn by the working, climb out of the rift as it opens and maul her **(new)**. The text states no thought, word or action of hers. The rift takes only the living, so her body stays where she fell in C26, and the party gets it back in Event 10 (user ruling). *Revivify* is out of reach from Evernight.
 - **Kendri.** If she is alive when the rite breaks, she stays behind among the freed nothics and is never seen again (NPC 07).
 - **Hazards:** the nothics' Rotting Gaze, Kendri's spells (the builder sets the numbers, Bloody), the galleries (section 8).
-- **Outcomes:** Ritsi Lost (or Ritsi Kept).
+- **Outcomes:** Ritsi Lost (or Ritsi Kept), Link Gained. **Jerot Fled** is also marked here if the party never met him.
 - **Next Steps:** Event 6.
-- **Link:** the Link arrives in Event 6.
-- **Overview / Summary:** "The party faces Kendri and the rite in the gallery." / "We stood in the Sacrifice Gallery when the rite ended. The floor opened, and the nothics mauled Ritsi to death as it did."
+- **The Link (plan, user ruling).** At the moment the rite breaks, in the gallery and still in Neverwinter, Anya, Daelilah and Rudolph gain Vecna's Link. The blessing is stated in a `[!gamemaster]` block here. Ritsi is mauled as the rift opens and is not carried through; she gains it only if kept (Event 6). **Link Gained** is marked.
+- **Link:** slot L1 begins here and finishes in Event 6.
+- **Overview / Summary:** "The party faces Kendri and the rite in the gallery." / "We stood in the Sacrifice Gallery when the rite ended. The Link took hold of us, the floor opened, and the nothics mauled Ritsi to death as it did."
 
 ### Event 6: What the Eye Saw
 
 - **Scenes:** The Dark Between; The Link.
 - **Where:** between worlds, as the party falls.
 - **Readaloud beats:** the dark; the vision of cults across the planes snatching people and passing their secrets to a withered figure who weaves them into a web; the Eye turning; the first sense of the Link. Written new and apart from the published vision.
-- **The Link (plan, user ruling).** Anya, Daelilah and Rudolph gain Vecna's Link. If Ritsi is kept, she gains it too. Each player chooses how it shows (a smell, a sound at Vecna's name, a phantom ache in a hand or eye). Eldon sees nothing.
+- **The Link (plan, user ruling).** Anya, Daelilah and Rudolph gained Vecna's Link in the gallery at the moment the rite broke (Event 5), still in Neverwinter. The vision follows during the fall, with the first sense of the pull. If Ritsi is kept, she gains it too. Each player chooses how it shows (a smell, a sound at Vecna's name, a phantom ache in a hand or eye). Eldon sees nothing.
 - **Secrets.** From this event the party can spend a secret, once per chapter (DM 14). The DM Guide 14 effects stand.
-- **Social, Hazards, Outcomes:** the Link blessing is stated in a `[!gamemaster]` block. **Link Gained** is marked.
+- **Social, Hazards, Outcomes:** none. The Link blessing and **Link Gained** are in Event 5.
 - **Next Steps:** Event 7.
-- **Link:** slot L1 (section 10).
+- **Link:** slot L1 finishes here (section 10).
 - **Overview / Summary:** "The party falls through the dark and sees a vision of Vecna." / "We fell through the dark and saw Vecna weaving stolen secrets into a web. Now we feel a pull we cannot name."
 
 ### Event 7: The Grave Pit
@@ -264,7 +265,7 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
 - **Where:** the grave pit in Evernight's graveyard, ten feet deep.
 - **Readaloud beats:** waking in open coffins in a pit; ash cloud and sulfur; the ghouls' shouts above; Eldon's coffin nailed shut; Eldon's speech.
 - **Social and qna:** Eldon (fixed Evernight speech from NPC 02, opening with the brushing of grave dirt from his robes). Topics: Where are we? How do we get home? What is a Crevice of Dusk? What was the vision? (he writes it down in order, and keeps whatever the party confides). If **Notebook Kept** is marked, he is delighted and writes each rescuer's name on the first page. If not, he pats his robes for it at every pause and writes on a map's back.
-- **The ghouls (module, fixed).** Five ghouls circle the rim, built for three characters. Their number is hidden until a character climbs out. They spread around the rim and drag paralyzed victims away. After half are down, the rest turn cautious and hit and run. Climbing out is DC 10 Athletics (old draft). Going down needs none. Eldon kicks free of his coffin after one minute, and helps at the pit once, with a spell he has left (NPC 02 gives both lines). He is an NPC the DM runs. Ritsi's player waits for Morana, so the DM keeps the pit to about ten minutes.
+- **The ghouls (module, fixed).** Five ghouls circle the rim, built for three characters. The pit is the one exception to "built for four". Their number is hidden until a character climbs out. They spread around the rim and drag paralyzed victims away. After half are down, the rest turn cautious and hit and run. Climbing out is DC 10 Athletics (old draft). Going down needs none. Eldon kicks free of his coffin after one minute, and helps at the pit once, with a spell he has left (NPC 02 gives both lines). He is an NPC the DM runs. Ritsi's player waits for Morana, so the DM keeps the pit to about ten minutes.
 - **Ritsi is not here (user ruling).** Her body stayed in the gallery beneath Neverdeath. If a character asks, Eldon says that the rift took the living and left her where she fell, and that they will go back for her.
 - **Exploration.** The graveyard has no other encounter. Howls and cries through the fog warn the party off exploring. The market is the only lead (module).
 - **Rests (proposed).** A Short Rest is possible at the pit rim once the ghouls are down. There is no Long Rest in Evernight until the tomb (Event 9, B2).
@@ -286,14 +287,14 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
   - What is your price? (below)
   - Who is she? (Morana: "my daughter"; he does not elaborate)
   - Can we rest here? A Short Rest at the back bench costs nothing (proposed). There is no Long Rest.
-  - What do you know of the Wild Cards? He asks after Amanya first.
+  - What do you know of the Wild Cards? He asks after Amanya first, and he jabs about how they abandoned him.
 - **The pact (proposed).** A character who strikes in the market finds the blow stopped. Nothing starts a fight here.
 - **Eldon.** He distrusts Escher ("too pleased with himself") and says so once. He asks the fixed question and keeps out of the bargaining.
 - **Escher's price (plan).** One of three, chosen by the players:
   1. **A secret.** One character tells him a secret. He keeps it and it still counts as held for Chapter 11 **(new)**. It may be a character secret or one learned in play, and not one already spent.
   2. **News of the Wild Cards.** Where they are and what became of them. He asks after Amanya first. The page lists only what the party's families supply (the Academy's Dean and Headmistress, and Amanya and Ireena), and invents nothing.
   3. **A favor.** If the party ever learns what became of Strahd, it tells him **(new)**.
-  He never refuses to bargain over which, and he never takes gold.
+  He never refuses to bargain over which, and he never takes gold. The free bench is the only gift he gives.
 
 **Escher and Daelilah's father (plan).**
 
@@ -355,16 +356,21 @@ If her player sets nothing, Escher treats the silence as hers: Parting Silent.
 - **Readaloud beats:** the nameless tomb in the Pauper's Graveyard; the watch's report of the catacombs; Neverember's thanks; each prisoner's scene.
 - **The catacombs (module, fixed).** While the party was gone the cultists left through C1 and the surface, taking loose treasure and anything the party did not take. Creatures the party left alive stay where they were. The cell never returns.
 - **The prisoners (plan).** Each of the three has two versions:
-  - **Freed.** Indrina: her secret, at her estate if the party named Neverember (section 4); introductions to the great houses if the party was kind; no word of thanks without a reproach. Sarcelle: her magic returns over weeks, and she offers divinations. Umberto: 200 gp to each character, and he offers to buy any Vecna text the party took.
+  - **Freed.** Every freed prisoner is home (Event 4). Indrina: the next day at her estate she tells her secret, if she is home safely and the party tells her what the cult was, whether or not it ever named Neverember (section 4). If the party does not tell her, she says nothing more and the secret is not learned. Introductions to the great houses if the party was kind; no word of thanks without a reproach. Sarcelle: if she has not yet given her vision, she seeks the party out to ask what became of the ritual and tells it then (section 4); her magic returns over weeks, and she offers divinations. Umberto: he is home, so he pays 200 gp to each character, and he offers to buy any Vecna text the party took.
   - **Lost.** The watch finds the cell open and the prisoner dead, murdered by the cell before it scattered. Neverember blames the watch in public and never the party. Nothing says what any character thinks.
 - **Ritsi (user ruling).** Her body lies in C26 where she fell. The gallery is empty: the cultists have fled and the nothics have scattered. If the party goes down for her, they carry her out. If nobody does, the watch brings her up that evening at Eldon's request, covered with his robe **(new)**. **If someone tries to bring her back**, the spell finds nobody willing to return **(new)**, with no check and no blame on the caster. This holds for every spell that returns the dead, and *Speak with Dead* gets silence. The 2024 rules let a spirit refuse. Chapter 1.5 always has her body to bury, unless Ritsi is kept.
 - **Eldon.** He is always home. He offers copies of his notes on the Crevices of Dusk and buys *Out of the Endless Prison* for 500 gp, if the party took it.
-- **Neverember's thanks.** He gives each character a furnished house, thanks them in front of his advisers, pays the expenses, and gives a letter of introduction to the great houses if the party was courteous and brought the four home alive. If hostile: polite and formal in company, curt alone, no letter. The houses stand either way.
+- **Neverember's thanks.** He gives each character a furnished house, thanks them in front of his advisers and pays the expenses. He gives a letter of introduction to the great houses only if the party was courteous and all four came home. Otherwise there is no letter, whatever the reason. If the party was hostile, he is polite and formal in company and curt alone. The houses stand either way.
 - **Neverember lies (plan).** If the party brings Indrina's accusation to him, he dismisses it with the fixed line (NPC 01). He is lying. He invites Indrina to a private audience and offers patronage and a public commission. He never threatens her and never mentions the genealogists. **Claim Raised** is marked.
-- **Jerot (plan, fixed).** A family that believed him in Waterdeep will not believe otherwise until Neverember's wizards have read his papers. If the party never met him, the room is empty when the watch arrives. He never appears again.
+- **Jerot (plan, fixed).** A family that believed him in Waterdeep will not believe otherwise until Neverember's wizards have read what he left. He never appears again. The outcome marked in Event 4 or 5 is read here, one line each (proposed):
+  - **Jerot Taken:** Neverember's people report that he sits in the holes, still bargaining with the names of cities and contacts, all true and none of them useful.
+  - **Jerot Fled:** Neverember's people report that C25's desk holds only Vecna's order, that his own research notes are gone, and that nobody has found where he went. If the party never met him, the room is otherwise empty when the watch arrives.
+  - If he died, neither is marked, and the people report the body.
 - **The order (plan, new).** If **Order Seen** is not marked, Neverember's wizards show the party Vecna's order to the cell, recovered from Jerot's desk. The text is `105-vecna.md:99`.
-- **Rewards (old draft).** Rescued families give gold (section 13, Decided 15). Umberto's 200 gp each if freed. Treasure per room.
-- **Secrets.** Indrina's, Sarcelle's and Umberto's fallbacks fire here (section 4).
+- **Raina (section 13, Decided 17).** The watch finds her in C23, and a temple of Oghma takes her in.
+- **C25.** If the party never entered it, Maszundrin went with Jerot and the two ghouls wandered off, so the room is empty and only Vecna's order lies on the desk.
+- **Rewards (old draft).** Rescue gold (section 13, Decided 15), 2,250 gp for each of the four who comes home, Eldon included: Eldon 2,250 gp always, and 2,250 gp for each freed prisoner. Neverember hands it over on behalf of the families. Umberto's 200 gp each, if he was freed. Treasure per room.
+- **Secrets.** Indrina's, Sarcelle's and Umberto's fallbacks fire here for any freed holder who has not yet told it (section 4).
 - **Level Up.** The party reaches Level 11. The Link is quiet and points nowhere until the Wizards Three's *Wish* finds it in Chapter 2, because its guidance starts only after the first general is located (slot L3).
 - **Next Steps:** `#### Level Up`. If **Ritsi Lost** is marked, Chapter 1.5, The Light We Carried. If **Ritsi Kept** is marked, Chapter 2, The Wizards Three.
 - **Link:** slot L3.
@@ -381,15 +387,15 @@ Names are written once and reused verbatim. An outcome appears only where a late
 | Umberto's Map | 2 | The party takes Umberto's note and partial map | 4 (the C1 to C3 route and the water works) |
 | Flooded | 4 | Both wheels are at maximum | 4 (C7, C14, C15, C17) |
 | Notebook Kept | 4 | The party keeps Eldon's notebook from C18 | 7, Chapter 1.5 Event 2 |
-| Indrina Freed | 4 | Indrina is unlocked | 5, 10, Chapter 1.5 Event 1 |
-| Sarcelle Freed | 4 | Sarcelle is unlocked | 5, 10, Chapter 1.5 Event 1 |
-| Umberto Freed | 4 | Umberto is unlocked | 5, 10, Chapter 1.5 Event 1, Chapter 2 |
+| Indrina Freed | 4 | Indrina is unlocked | 10, Chapter 1.5 Event 1 |
+| Sarcelle Freed | 4 | Sarcelle is unlocked | 10, Chapter 1.5 Event 1 |
+| Umberto Freed | 4 | Umberto is unlocked | 10, Chapter 1.5 Event 1 |
 | Order Seen | 4 | A character reads Vecna's order in C25 | 10 |
-| Jerot Taken | 4 or 5 | Jerot is alive and in the party's hands | 10 |
-| Jerot Fled | 4 or 5 | Jerot is alive and free when the rite breaks | 10 |
+| Jerot Taken | 4 | Jerot is alive and in the party's hands | 10 (one line on what Neverember's people report) |
+| Jerot Fled | 4 (and 5, when the rite breaks with him never met) | Jerot is alive and free when the rite breaks, or the party never met him | 10 (one line on what Neverember's people report) |
 | Ritsi Lost | 5 | The rite ends with Ritsi in the hall (it breaks, or tears open by itself) | 6, 7, 10, Chapter 1.5, Chapter 2 |
 | Ritsi Kept | 5 | Ritsi's player keeps her | 6, 10, Chapter 2 |
-| Link Gained | 6 | Anya, Daelilah and Rudolph gain the Link | 9, 10, Chapter 2 |
+| Link Gained | 5 | Anya, Daelilah and Rudolph gain the Link in the gallery at the moment the rite breaks | 6, 9, 10, Chapter 2 |
 | Secret Paid | 8 | The price is a secret | Chapter 11 count |
 | Wild Cards Told | 8 | The price is news of the Wild Cards | Chapter 5 |
 | Favor Owed | 8 | The price is the favor | Chapter 5 (the Sending to Escher) |
@@ -400,6 +406,7 @@ Names are written once and reused verbatim. An outcome appears only where a late
 Notes:
 
 - **No outcome** is made for Ritsi's body or the flower. Her body always comes up from C26 in Event 10, and Eldon always brings the flower. Chapter 1.5 reads Ritsi Lost.
+- **The three Freed outcomes** are read only by Event 10 and Chapter 1.5.
 - **No outcome** is made for Shanzezim, Raina, the wights, the barlguras or the market's pact, because no later event reads them. Creatures the party left alive simply stay.
 - **Escher's night with Amanya** always happens, so it has no outcome. Chapter 5 can assume Daelilah knows.
 - **No outcome** is made for the spawn. Escher learns of the attack (fixed), and no page reads more.
@@ -408,20 +415,21 @@ Notes:
 
 ## 4. Secrets registry
 
-Rule source: DM 14. The party hears "You have learned a powerful secret." when a character learns one, and keeps a running list. The first one triggers DM 15's read-aloud, with one DM addition: until the Link arrives in Event 6, the party keeps and cannot spend (section 13, Decided 16). If the holder dies, **the secret is lost**. A secret given to Escher still counts as held.
+Rule source: DM 14. The party hears "You have learned a powerful secret." when a character learns one, and keeps a running list. The first one triggers DM 15's read-aloud, with one DM addition: until the vision in Event 6, the party keeps and cannot spend (section 13, Decided 16). If the holder dies before telling it, the secret can't be learned. A secret given to Escher still counts as held.
 
 | Secret | Exact wording (DM text, from the approved entry) | Gate | Event | Fallback inside the chapter | Moment of Clarity answer |
 |---|---|---|---|---|---|
-| Indrina's (C20) | "He isn't descended from Nasher Alagondar. It's all a fabrication. I have the testimony of genealogists, documents that would destroy his claim to rule." (NPC 03) | The party frees her and does not name Neverember as their employer, and lets her wash and mask the smell. No check | 4 | If the party names Neverember, she says "Come back when I've slept." In Event 10 she tells them at her estate, if the party brought her home safely and told her what the cult was. If she was not freed, the secret is lost | A hint only: Neverember has never let a rival claim come to a hearing, and would buy silence before winning an argument |
-| Sarcelle's (C5) | "I saw him. The Whispered One. A withered figure hovering in a void of absolute dark. Glowing wisps spiraled inward, but they weren't light. They were secrets, the hidden truths of countless beings. He wove them together like threads on a loom, and then he screamed in triumph, and the energy exploded outward. I felt reality bend." (NPC 04) | A character who reads her closely and asks, or the party earns her trust. No check | 4 | A party that mocks or presses her hears it in Event 10, after she has recovered and the party tells her the shared vision | A hint only: the cell's harvest does not stay in Neverwinter, and whatever Kendri takes tonight leaves tonight |
-| Umberto's (C11) | "Vecna was a mortal lich who ascended to godhood through necromancy and forbidden knowledge. He believes *secrets* are the building blocks of reality. Kas was his lieutenant, a vampire and master swordsman, and the sword Vecna forged for him whispered treachery. Their battle destroyed Vecna's tower and left only his hand and eye. But neither was truly destroyed. Their hatred burns as hot as ever." (NPC 05) | The party frees him and gives him a meal, magical food best. No check | 4 | If nobody feeds him in the catacombs, he tells it in Event 10 at his own supper once escorted home. If he was not freed, the secret is lost | A hint only: Kas fades from the records after the tower, and what is not recorded is not necessarily gone |
+| Indrina's (C20) | "He isn't descended from Nasher Alagondar. It's all a fabrication. I have the testimony of genealogists, documents that would destroy his claim to rule." (NPC 03) | The party frees her and does not name Neverember as their employer, and lets her wash and mask the smell. No check | 4 | If the party names Neverember, she says "Come back when I've slept." In Event 10, the next day at her estate, she tells them, if she is home safely and the party tells her what the cult was, whether or not it ever named Neverember. If she was not freed, the secret can't be learned | A hint only: Neverember has never let a rival claim come to a hearing, and would buy silence before winning an argument |
+| Sarcelle's (C5) | "I saw him. The Whispered One. A withered figure hovering in a void of absolute dark. Glowing wisps spiraled inward, but they weren't light. They were secrets, the hidden truths of countless beings. He wove them together like threads on a loom, and then he screamed in triumph, and the energy exploded outward. I felt reality bend." (NPC 04) | A character who reads her closely and asks, or the party earns her trust. No check | 4 | Any freed Sarcelle who has not given her vision gives it in Event 10: she seeks the party out to ask what became of the ritual (NPC 04) and tells it then. If she was not freed, the secret can't be learned | A hint only: the cell's harvest does not stay in Neverwinter, and whatever Kendri takes tonight leaves tonight |
+| Umberto's (C11) | "Vecna was a mortal lich who ascended to godhood through necromancy and forbidden knowledge. He believes *secrets* are the building blocks of reality. Kas was his lieutenant, a vampire and master swordsman, and the sword Vecna forged for him whispered treachery. Their battle destroyed Vecna's tower and left only his hand and eye. But neither was truly destroyed. Their hatred burns as hot as ever." (NPC 05) | The party frees him and gives him a meal, magical food best. No check | 4 | If nobody feeds him in the catacombs, he tells it in Event 10 at his own supper, since he is home. If he was not freed, the secret can't be learned | A hint only: Kas fades from the records after the tower, and what is not recorded is not necessarily gone |
 
 Notes:
 
 - **Reachability.** Each secret is reachable from a freed holder and from Event 10. A party that frees nobody learns none.
 - **Spending** follows DM 14: one spend per chapter, from Event 6. A secret given to Escher is not spent.
 - **No secret names Kas as Mordenkainen.** Umberto's account has no word of Mordenkainen (NPC 05).
-- **Escher's price.** If the price is a secret, it may be a character secret or one learned in play. It counts as held either way (DM 14).
+- **Escher's price.** If the price is a secret, it may be a personal one or one the party learned in play, as long as it isn't spent. It counts as held either way (DM 14).
+- **DM 15's "leg of your journey"** means a chapter.
 
 ---
 
@@ -444,7 +452,7 @@ All files carry the module's code. Sizes and exits are read from the printed map
 
 | Code | File | Size | Use |
 |---|---|---|---|
-| C1 | `c01-hallix-mausoleum-interior.md` | 20 x 20 | Arrival, safe rest, prisoner shelter |
+| C1 | `c01-hallix-mausoleum-interior.md` | 20 x 20 | Arrival, Short or Long Rest, prisoner shelter |
 | C2 | `c02-lower-mausoleum.md` | 30 x 30 | Four wights; secret way to C9 |
 | C3 | `c03-uneven-chamber.md` | 35 x 45 | Hub; W1 |
 | C4 | `c04-trapped-grate.md` | 10 x 10 | Trap and Indrina's plan papers |
@@ -471,7 +479,7 @@ All files carry the module's code. Sizes and exits are read from the printed map
 | C25 | `c25-leaders-room.md` | 20 x 20 | Jerot, the order |
 | C26 | `c26-sacrifice-gallery.md` | 85 x 40 | The rite |
 
-**C1 Hallix Mausoleum Interior.** Exits: the double doors in the north wall to the surface, and the wide stair in the south down to C2. Who: nobody in Event 3. In Event 4 the wights wait here only if the party made noise outside. Freed prisoners wait here (A5). Event 10: the cult passed through; empty. Use: arrival, rest, shelter. New description shows: six coffins broken open and gnawed by ghouls, a worn path of boot prints in the dust, the stair. Items: a silver locket, 50 gp, in one coffin. Check: a character who studies the gnaw marks and succeeds on Wisdom (Medicine) (DC 12, old draft) names ghoul feeding. Hallix died sixty-six years ago.
+**C1 Hallix Mausoleum Interior.** Exits: the double doors in the north wall to the surface, and the wide stair in the south down to C2. Who: nobody in Event 3. In Event 4 the wights wait here only if the party made noise outside. Freed prisoners wait here (A5), and leave by the surface door when the tunnels shake. Event 10: the cult passed through; empty. Use: arrival, rest, shelter. New description shows: six coffins broken open and gnawed by ghouls, a worn path of boot prints in the dust, the stair. Items: a silver locket, 50 gp, in one coffin. Check: a character who studies the gnaw marks and succeeds on Wisdom (Medicine) (DC 12, old draft) names ghoul feeding. Hallix died sixty-six years ago.
 
 **C2 Lower Mausoleum.** Exits: the stair in from C1 at the north; a 10-foot broken gap in the west wall to C3; a secret door in the south wall, behind the easternmost of three coffins there, with a 20-foot passage south to C9 (DC 18 Intelligence or Wisdom, old draft). Who: four wights, who ignore cultists and attack everyone else, and pursue to C1 but not beyond. Event 10: any left alive stay. Use: first fight. New description shows: coffin shelves, four armored dead walking a circuit, the fallen west wall. Items: four wool cloaks (10 gp each), two wide hats (5 gp each) and a *Potion of Invisibility* in an open coffin.
 
@@ -515,11 +523,11 @@ All files carry the module's code. Sizes and exits are read from the printed map
 
 **C22 Latrine.** Exits: a door in its east wall onto the west end of C23's north arm; the secret way to C20 (a stone in its north wall, DC 15 Investigation, old draft). Who: nobody. A creature that enters must make a DC 12 Constitution save or be poisoned for a minute (old draft). Use: the smell, and a back way to Indrina.
 
-**C23 Corridor.** Exits: the north arm runs west from C17's open end, past C18 (door north), the stair from C14 (south side), C19 (door north) and C21 (door south), to C22 (door west). The west arm turns south past the four open crypts of C24 (west side) and C25 (door east) to the door of C26. C20 has no door onto it. Who: Raina Kairls, a husk in cult robes, who ignores anyone dressed as a cultist and defends herself if attacked. Event 10: she is still here (section 13, Decided 17). Use: W5, W6.
+**C23 Corridor.** Exits: the north arm runs west from C17's open end, past C18 (door north), the stair from C14 (south side), C19 (door north) and C21 (door south), to C22 (door west). The west arm turns south past the four open crypts of C24 (west side) and C25 (door east) to the door of C26. C20 has no door onto it. Who: Raina Kairls, a husk in cult robes, who ignores anyone dressed as a cultist and defends herself if attacked. Event 10: the watch finds her here, and a temple of Oghma takes her in (section 13, Decided 17). Use: W5, W6.
 
 **C24 Empty Crypts.** Exits: four crypts, each with a 5-foot opening onto the west side of C23's west arm. Who: nobody. (new) The published text gives only "empty". New description shows: four small crypts, scrape marks where coffins were dragged out, nothing left. Items: none.
 
-**C25 Leader's Room.** Exits: a door west to C23; a secret tapestry door in the north wall (DC 10 Perception, old draft) to a 10-foot passage to C16. Who: Jerot Galgin, Maszundrin and two ghouls Jerot raised **(new)**, until the rite ends. If the party reaches C26 first, he hears the chant stop, takes the papers that matter and leaves by the tapestry door, and the room is empty when the party returns (Jerot Fled). Use: the order, Jerot's papers, and the last fight. New description shows: a bed with real linens, candles and books, a cluttered desk, tapestries of the dead feasting. Papers: the test on Raina, the plan for the four for tonight, the victims' state, a section on Crevices of Dusk (DC 14 Investigation, old draft). Items (old draft): his spellbook (*Animate Dead*, *Create Undead*, *Finger of Death*, *Speak with Dead*); a locked drawer (DC 15 Dexterity with thieves' tools) with 350 gp, a platinum unholy symbol (250 gp), a scroll of *Circle of Death*, a *Potion of Greater Healing*, a black pearl (500 gp); Vecna's order.
+**C25 Leader's Room.** Exits: a door west to C23; a secret tapestry door in the north wall (DC 10 Perception, old draft) to a 10-foot passage to C16. Who: Jerot Galgin, Maszundrin and two ghouls Jerot raised **(new)**, until the rite ends. If the party never entered C25, Jerot hears the chant stop, takes his own research notes, leaves Vecna's order on the desk and goes by the tapestry door with Maszundrin, and the two ghouls wander off (Jerot Fled). Event 10: the room is empty and only the order lies on the desk. If the party did enter, creatures it left alive stay. Use: the order, Jerot's papers, and the last fight. New description shows: a bed with real linens, candles and books, a cluttered desk, tapestries of the dead feasting. Papers: the test on Raina, the plan for the four for tonight, the victims' state, a section on Crevices of Dusk (DC 14 Investigation, old draft). Items (old draft): his spellbook (*Animate Dead*, *Create Undead*, *Finger of Death*, *Speak with Dead*); a locked drawer (DC 15 Dexterity with thieves' tools) with 350 gp, a platinum unholy symbol (250 gp), a scroll of *Circle of Death*, a *Potion of Greater Healing*, a black pearl (500 gp); Vecna's order.
 
 **C26 Sacrifice Gallery.** Exits: the door from C23 in the north wall, which opens onto the west gallery (Kendri's own); no other, and no door seals. Two stairs lead down from the west gallery to the floor and two more rise to the east gallery. Who: Kendri, four nothics, six fanatics, Eldon. Event 5 only. Event 10: empty and collapsed. Use: the rite. New description shows: a high hall, two galleries, a lower floor, a hanging cage, the chanting. The floor is 10 feet below the galleries. Climbing a gallery costs 10 feet of movement (old draft). The cage hangs 20 feet up on a chain over the middle of the floor, nearer the east gallery, and is latched, not locked. Climbing the chain is DC 13 Athletics (old draft). Items: none.
 
@@ -575,8 +583,8 @@ Treasure stays as the old draft gave it (plan). `treasure-plan.md` begins after 
 | Nameplates (75 gp each) | B3 | Take | Gold |
 | Vault: 2,200 gp, helmet 280 gp, *Driftglobe*, *Necklace of Adaptation*, book 500 gp, snow globe 350 gp | B4 | Take | Gold and items |
 | Houses (one each), 500 gp each expenses | Event 1 and 10 | Neverember | Reward |
-| Umberto's 200 gp each; Eldon's 500 gp for the book | Event 10 | If freed or if the book is taken | Reward |
-| Rescue gold | Event 10 | Rescued families | Section 13, Decided 15 |
+| Umberto's 200 gp each; Eldon's 500 gp for the book | Event 10 | If Umberto was freed (he is home) or if the book is taken | Reward |
+| Rescue gold, 2,250 gp for each of the four who comes home, Eldon included | Event 10 | Eldon always; each freed prisoner | Section 13, Decided 15 |
 
 ---
 
@@ -595,7 +603,7 @@ The cast is whoever actually speaks. **Entry** means an NPC entry in `campaign/s
 | 7 | Umberto Noblin | 4, 10 | Complaints, history | 05 | Approved |
 | 8 | Jerot Galgin | 4 | Cover story, bargaining | 06 | Approved |
 | 9 | Maszundrin | 4 | A few lines in Common (a nothic who learned the tongue) | none | Lines in the chapter text |
-| 10 | Kendri Nex | 5 | Dismissals, the last line | 07 | Approved |
+| 10 | Kendri Nex | 5 | A few short dismissals, and one curse at the break | 07 | Approved |
 | 11 | Oxtu | 4 | The lecture | none | Lines in the chapter text |
 | 12 | The water elemental | 4 | Three facts, in Aquan | none | Lines in the chapter text |
 | 13 | Shanzezim | 4 | Greeting, the pipes | 08 | Approved |
@@ -651,13 +659,13 @@ Numbers come from `encounter-builder` and the fight decisions. Bruising by defau
 | "Wights may investigate" | Noise outside brings them to C1. Otherwise they stay in C2 |
 | "The characters have time to set up an ambush" at the flood | The cultists arrive Surprised, shouting, at C7, then split to C8 and C12 |
 | "Ringing the bells wrongly alerts them" | A chalked card gives the patterns |
-| The nothics and the rift "may" take Ritsi | The nothics maul her to death as the rift opens. Agreed beforehand. No saves |
+| The nothics and the rift "may" take Ritsi | The nothics maul her to death as the rift opens. If every nothic is dead, two more climb out of the rift and do it. Agreed beforehand. No saves |
 | Her body | It stays in C26. The party carries it out in Event 10, or the watch does that evening. No outcome |
 | Why the rite is still going after a Long Rest | Kendri starts the stanzas again from the beginning whenever the chant falters |
 | "Whether he is lying is for you to decide" (Neverember) | He is lying |
 | "Jerot may recur" | He never appears again |
 | "If the party struggles, you may steer them" | No other encounter in Evernight. Howls warn the party off |
-| "Escher may offer help as a gift" | No gift. The price is the exchange |
+| "Escher may offer help as a gift" | The free bench is the only gift, and he jabs about being abandoned. The price is the exchange |
 | "Escher can recur" | The favor is fixed: tell him what became of Strahd |
 | "They feel less threatened than invited" at the crevice | Cut |
 | "They now know the cults span the multiverse" | The vision shows it. The text names no Ritual |
@@ -688,7 +696,7 @@ Numbers come from `encounter-builder` and the fight decisions. Bruising by defau
 
 | Slot | Event | What it must carry |
 |---|---|---|
-| L1 | 6 | The vision of the cults and the Eye, and the first pull |
+| L1 | 5 and 6 | Event 5: the Link takes hold in the gallery as the rite breaks, still in Neverwinter. Event 6: the vision of the cults and the Eye, and the first pull |
 | L2 | 9 | Morana's crossing: the same vision, her own manifestation |
 | L3 | 10 | Level Up: the pull settles and goes quiet. It points nowhere until the Wizards Three's *Wish* finds it in Chapter 2, because guidance starts only after the first general is located |
 
@@ -724,8 +732,8 @@ Start -> Event 01 The Lord Protector's Summons
       -> Event 04 The Waterclock Halls  (C1 to C25, open order, no clock)
             main route: C1 > C2 > C3 > C13 > C14 > C23 > last door
             warnings W1 to W6; three prisoners; Shanzezim; Jerot; Order Seen
-      -> Event 05 The Sacrifice Gallery  (C26; the count starts when a character steps in; tears open at round 6; Ritsi Lost)
-      -> Event 06 What the Eye Saw  (Link Gained)
+      -> Event 05 The Sacrifice Gallery  (C26; the count starts when a character steps in; tears open at round 6; Ritsi Lost; Link Gained as the rite breaks)
+      -> Event 06 What the Eye Saw  (the vision, during the fall)
       -> Event 07 The Grave Pit  (Eldon)
       -> Event 08 The Corpse Market  (Morana; Escher; price; parting)
       -> Event 09 The Tomb of the Exiles  (B1 to B6; Long Rest in B2; Morana Linked)
@@ -735,9 +743,9 @@ Start -> Event 01 The Lord Protector's Summons
 
 ### The three traces
 
-- **Everyone freed.** All three prisoners are unlocked, the secrets are learned or fall back to Event 10, Eldon is in the cage. Event 10 plays three freed versions. Reaches Level 11 with every result fixed.
-- **Nobody freed.** The party goes C14, C23, C26 and never opens a cell. Nothing is learned, no secret is held. Event 10 plays three lost versions. Neverember blames the watch. The rescue gold falls to the survivors (Decided 15).
-- **Jerot never met.** The party never enters C25. He leaves by the tapestry door when the rite breaks, and the wizards show Vecna's order in Event 10. He never appears again.
+- **Everyone freed.** All three prisoners are unlocked and wait in C1 or are sent there. When the rift opens the tunnels shake and each leaves by the surface door, so all three are home. The secrets are learned in the catacombs or fall back to Event 10 (Indrina the next day at her estate once the party tells her what the cult was; Sarcelle seeks the party out; Umberto at his supper). Eldon is in the cage. Event 10 plays three freed versions, pays 2,250 gp for each of the four, gives the letter if the party was courteous, and reads one Jerot line. Reaches Level 11 with every result fixed.
+- **Nobody freed.** The party goes C14, C23, C26 and never opens a cell. Nothing is learned, no secret is held. Event 10 plays three lost versions. Neverember blames the watch. Eldon is home and his 2,250 gp is the only rescue gold. No letter, because not all four came home. Raina is found in C23 and taken in by Oghma. Jerot Fled is marked, and the wizards show the order.
+- **Jerot never met.** The party never enters C25. When the rite breaks he takes his own research notes, leaves Vecna's order on the desk and goes by the tapestry door with Maszundrin, and the ghouls wander off. **Jerot Fled** is marked at Event 5. Event 10 reads its one line, the room is empty, and the wizards show the order from the desk. He never appears again.
 
 ---
 
@@ -757,20 +765,20 @@ User rulings are recorded first.
 | 6 | Escher and Amanya as in the plan |
 | 7 | All 26 rooms stay; any without a description get one |
 | 8 | Jerot has a standard 2024 stat block and never appears again |
-| 9 | The clock in C26: the count starts when anyone steps into the hall, and at the end of round 6 the untried rite tears open by itself (Vecna's order says so). The result is the same rift. No door seals, Eldon is never harmed, and the rift takes the whole party, wherever they are in the catacombs **(new)** |
+| 9 | The clock in C26: the count starts when anyone steps into the hall, and at the end of round 6 the untried rite tears open by itself (Vecna's order says only that the working is untried; the tearing follows from that). The result is the same rift. No door seals, Eldon is never harmed, and the rift takes the whole party, wherever they are in the catacombs **(new)** |
 | 10 | Letting the rite run costs nothing, so there are no Offering outcomes. The rift is the only result |
 | 11 | Ritsi's body stays in C26 when the rift takes the party, and they get it back after returning from Evernight (user ruling). If nobody goes down for it, the watch brings it up that evening **(new)**. Eldon asks Newmy for a flower, and it is the one on the grave in Chapter 1.5 **(new)** |
-| 12 | The nothics maul Ritsi to death as the rift opens. If the party killed every nothic, the rift throws back the ones it has swallowed, and those do it |
+| 12 | The nothics maul Ritsi to death as the rift opens. If the party killed every nothic, two more nothics, drawn by the working, climb out of the rift as it opens and maul her **(new)** |
 | 13 | B3 holds two Lost Sorrowsworn, as the published adventure does. The old draft's Lonely was an error. Kevetta in B6 is a Lonely Sorrowsworn. Sorrowsworn have no 2024 statistics, so the latest published ones are used |
 | 14 | Escher's spawn want to win his favor with a gift of dead travelers, and they hunt in pairs |
-| 15 | Rescue gold: 2,250 gp per rescued family, Eldon's always, so rushing the cells costs gold |
+| 15 | Rescue gold: 2,250 gp for each of the four who comes home, Eldon included (his always), so rushing the cells costs gold. Neverember's letter needs a courteous party and all four home |
 | 16 | DM Guide 15's read-aloud gets one DM sentence: the party keeps secrets and cannot spend them until Event 6 |
 | 17 | Raina Kairls cannot be restored. A temple of Oghma takes her in at Event 10 |
 | 18 | Escher's "news of the Wild Cards" lists only what the DM Guide gives about Hyalma, Dae, Amanya and Ireena |
 | 19 | Morana leaves Evernight. Session 0 settles that her player does not have her stay |
 | 20 | One-scene speakers (Oxtu, the priests, the neighbors, Cornelius, the water elemental, Maszundrin, the spawn) get lines in the chapter text and no NPC entry, as in Chapters 4 to 6. Mrs. Tammerly and Torbin Ironfoot stay |
 | 21 | Slot L3: the Link is quiet and points nowhere until the Wizards Three's *Wish* finds it in Chapter 2, because guidance starts after the first general is located |
-| 22 | The fight counts in section 8, and the rests: a Long Rest before C26 is allowed, and a Long Rest in B2 after the B1 fight with Newmy keeping watch **(new)** |
+| 22 | The fight counts in section 8, and the rests (A4): a Long Rest only in C1 or outside the catacombs, at any time before someone enters C26, and a Long Rest in B2 after the B1 fight with Newmy keeping watch **(new)** |
 | 23 | Kendri starts the stanzas again from the beginning whenever the chant falters, so the rite is still going after a Long Rest **(new)** |
 | 24 | Every door, size and position in section 5 is read from the printed maps. There are no inferred exits |
 

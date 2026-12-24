@@ -46,7 +46,7 @@ Events 1 to 3 and 5 to 10 run in order. Event 4 is open, with no clock until the
 ### Ritsi's death (Event 5)
 
 - **Agreed beforehand.** The event opens by telling the DM to settle it with Ritsi's player before the session. The text describes only what the nothics and the rift do.
-- **The moment:** when the ritual breaks, the surviving nothics turn on the nearest hero and drag Ritsi down as the floor gives way. If none are left alive, the rift spits out the ones it has already swallowed **(new)**.
+- **The moment:** when the ritual breaks, the surviving nothics turn on the nearest hero and drag Ritsi down as the floor gives way. If none are left alive, two more nothics, drawn by the working, climb out of the rift as it opens and maul her **(new)**.
 - **Her body** stays in the gallery beneath Neverdeath Graveyard, and the party gets it back after returning from Evernight (corrected by the user after approval).
 - **If someone tries to bring her back,** the spell finds nobody willing to return **(new)**. She has gone somewhere, and the mist at her funeral answers it. No check, and no blame on the caster.
 - **If Ritsi's player keeps her,** a short passage lets her live. Morana still joins, and Chapter 1.5 is skipped.
