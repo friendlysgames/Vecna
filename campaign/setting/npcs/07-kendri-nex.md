@@ -68,7 +68,7 @@ The captive in the iron cage above her ritual is **Eldon Keyward**, a priest of 
 - **Quirks:** She resumes the chant in the middle of a sentence. Her arms stay spread while she talks.
 - **Signature phrases:** "The rite does not wait." "Stand aside." "It is nearly done." Use each at most once or twice.
 - **Never:** She never stops for a stranger, pleads, bargains, or admits the rite could fail. She never shows concern for her guards or for the offering, and she never explains the ritual to an enemy.
-- **Fixed lines:** None. She has no speech in the chapter, only the sight of a tall, proud woman in elaborate robes leading the chant with her arms spread, and the voice has to fit that.
+- **Fixed lines:** None. In the chapter she speaks only to dismiss, in a few short lines over the chant, and the voice has to fit that and the sight of a tall, proud woman in elaborate robes leading the chant with her arms spread.
 - **Sample lines:**
   - *Greeting:* "Stand where you are. The rite does not pause for you, and neither will I."
   - *Business:* "Every secret in that cage is an offering. When it is complete, the Whispered One will have it all."
