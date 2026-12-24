@@ -1,7 +1,7 @@
 # C12: West Pressure Room
 
 > [!readaloud]
-> Pipes climb the north wall and disappear into the stone above, joined by gears and cogs to three brass wheels green with age. Water moves behind the wall with a low, steady sound.
+> Somebody spent a great many shifts in here. He scratched a mark in the wall for each one and gave up a little short of three hundred. His apron is still on its nail by the door, so stiff with grease that it has kept the shape of his belly. Below it, three brass wheels as green as limes are set in a tangle of gears, and the pipes above them go up the north wall and hum.
 
 The room is 10 feet by 15 feet and dark, and nobody is here. A door in the south wall opens onto a passage that runs to **C7: Fountain Room**.
 

@@ -1,35 +1,37 @@
 # C7: Fountain Room
 
 > [!readaloud]
-> Rusted pipes run along the walls and across the ceiling, and water falls from their nozzles in a steady rain that patters on the floor. A stone basin fills the middle of the room, ringed by a wide ledge, and its surface ripples although nothing touches it. In the southwest corner a door stands shut behind a padlock much newer than the stone around it.
+> It is raining in here. The water comes down through rows of little brass roses set in the pipes overhead, and it drums on the stone and runs off along channels cut to carry it. This was a room for guests once. There's a wide round basin in the middle, with a ledge to sit on.
+>
+> Something in the basin has just turned over, the way a sleeper does, and the ripples are still slapping at the rim. Several of the pipes have been kicked out of shape. In the southwest corner, behind all that water, is a door with a padlock on it.
 
-If the pipes in **C8: East Pressure Room** are set to minimum, the nozzles are dry. Read the following aloud instead of the first sentence:
+If the pipes in **C8: East Pressure Room** are set to minimum, the nozzles are dry. Read the following aloud instead of the first two sentences:
 
 > [!readaloud]
-> Rusted pipes run along the walls and across the ceiling, and drops of water gather at the dry nozzles and fall one at a time.
+> Somebody has turned off the rain. Rows of little brass roses hang from the pipes overhead, and each one is letting go of its last few drops.
 
-The room is 35 feet square and dark. The opening in the north leads to **C3: Uneven Chamber**. At the north end of the east wall a door leads to **C8: East Pressure Room**, and at the south end of the east wall a short stair and a door lead to **C10: Improvised Workshop**. A passage and door at the south end of the west wall lead to **C12: West Pressure Room**. The padlocked door in the southwest corner leads south to **C11: Umberto's Cell**, and the basin is 25 feet deep.
+The room is 35 feet square and dark. The opening in the north leads to **C3: Uneven Chamber**. At the north end of the east wall a door leads to **C8: East Pressure Room**, and at the south end of the east wall a short stair and a door lead to **C10: Improvised Workshop**. A passage and door at the south end of the west wall lead to **C12: West Pressure Room**. The padlocked door in the southwest corner leads south to **C11: Umberto's Cell**. The basin is 25 feet deep.
 
-The rain gives Disadvantage on Wisdom (Perception) checks that rely on hearing, while the nozzles run. The pipes themselves are described in **The Pipes** in the area overview.
+While the nozzles run, the rain gives Disadvantage on Wisdom (Perception) checks that rely on hearing. **The Pipes** in the area overview describes the pipes themselves.
 
 > [!social]**The Keepers of the Basin**
 >
-> A water elemental and two water weirds live in the basin. The Waterclock Guild bound them, and they stayed for the perpetual rain. The cult bullies them, and they hate it, so they are hostile to everyone except the cultists, whom they tolerate out of fear. All three stay within 10 feet of the basin.
+> A water elemental and two water weirds live in the basin. The Waterclock Guild bound them here, and they stayed on for the endless rain. The cult kicks the pipes and laughs at them, and they hate it, so they are hostile to everyone except the cultists, whom they tolerate out of fear. All three stay within 10 feet of the basin.
 >
-> The elemental speaks Aquan and nothing else, and the weirds follow its lead. The weirds lie hidden in the water until someone nears the ledge, and the elemental rises from the basin when the party enters.
+> The elemental speaks only Aquan, and the weirds follow its lead. The weirds lie hidden in the water until someone comes near the ledge, and the elemental rises from the basin when the party enters.
 >
 > - **If a character speaks Aquan** and shows respect, by keeping back from the ledge and saying that the party stands against the cult, the elemental becomes indifferent and gives the three facts below. The weirds settle.
-> - **If nobody speaks Aquan,** the elemental cannot understand the party. It still watches. A party that stays more than 10 feet from the ledge with weapons lowered is left alone, and none of the three attacks it. It learns none of the facts. A character who steps within 10 feet of the ledge, enters the water or attacks any of the three starts the fight below.
+> - **If nobody speaks Aquan,** the elemental cannot understand the party, though it watches. A party that stays more than 10 feet from the ledge with weapons lowered is left alone, and none of the three attacks it. It learns none of the facts. A character who steps within 10 feet of the ledge, enters the water or attacks any of the three starts the fight below.
 
 > [!qna]**What does it say?**
 >
-> A voice like pouring water rises from the basin, and the elemental speaks in Aquan. A character who speaks Aquan hears:
+> The water in the basin stands up, and it talks like a jug being poured. A character who speaks Aquan hears:
 >
-> > "The ones who worship the hand and the eye have fouled these halls for weeks. They kick the pipes and they laugh at us. Do you stand against them?"
+> > "Feet, and feet, and feet. The ones with the painted hands have feet as well. They came some weeks ago, and they put them through our pipes, to hear us cry out. Are yours the same kind?"
 
 > [!qna]**Who else is here?**
 >
-> > "One lives east of here, past the stair, with the fish's eyes and the silk. He is old and alone, and he mends clocks. A small one is locked in the corner behind the iron, in the room to the southwest. The hand and eye keep him there."
+> > "Up the little stair is the old one, who is made of sea. He mends a thing that ticks, and he is sad, and he does not come down. In the corner is a small dry one. The painted hands shut him in there and made him wet. We have tried singing to him. He bangs on the door."
 
 > [!hazard]**The Fountain Guardians**
 >
@@ -37,12 +39,12 @@ The rain gives Disadvantage on Wisdom (Perception) checks that rely on hearing, 
 >
 > **At the start of combat:**
 >
-> - The two weirds strike first, from the water at the ledge's edge. A weird that hits pulls its target toward the basin and restrains it.
+> - The two weirds strike first, from the water at the edge of the ledge. A weird that hits pulls its target toward the basin and restrains it.
 > - The elemental rises and engulfs a spellcaster or a character in heavy armor, preferring one who is not already restrained.
 >
 > **Over the course of combat:**
 >
-> - Entering the basin requires swimming. A weird is invisible while it is in water, so the weirds fight from beneath the surface and strike any character in the water.
+> - Entering the basin requires swimming. A weird is invisible while it is in water, so the weirds fight from beneath the surface and strike any character who is in the water.
 > - The three stay within 10 feet of the basin and never chase a character past that distance.
 > - When the elemental is Bloodied, it flees through the drain at the bottom of the basin and into the pipes. Any surviving weirds sink to the bottom and stop fighting.
 >
@@ -52,10 +54,10 @@ The rain gives Disadvantage on Wisdom (Perception) checks that rely on hearing, 
 
 > [!exploration]**The Bracelet**
 >
-> A silver bracelet with a row of tiny diamonds lies on the basin floor, worth 150 gp. A character who swims down and makes a successful DC 12 Dexterity (Sleight of Hand) check lifts it from the silt. If the weirds are still in the basin when a character tries for it, they attack that character.
+> A silver bracelet set with a row of tiny diamonds lies on the floor of the basin, worth 150 gp. A character who swims down and makes a successful DC 12 Dexterity (Sleight of Hand) check lifts it out of the silt. If the weirds are still in the basin when a character tries for it, they attack that character.
 
 ### The Waterclock Halls: Event-Conditional Section
 
-If **Flooded** is marked, Oxtu, his three fanatics and the two ghouls from C17 arrive here shouting about teaching the elementals a lesson, then split to C8 and C12, as **The Flood** in the area overview sets out. The elemental and the weirds stay in the basin and do not fight the cultists.
+If **Flooded** is marked, Oxtu, his three fanatics and the two ghouls from C17 arrive here, shouting about teaching the elementals a lesson, and then split to C8 and C12, as **The Flood** in the area overview sets out. The elemental and the weirds stay in the basin and do not fight the cultists.
 
 For the full sequence, refer to **The Waterclock Halls** Event.
