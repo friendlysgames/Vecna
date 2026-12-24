@@ -22,12 +22,12 @@
 
 ### The Door
 
-The door of C26 is in the north wall, and it opens onto the west gallery, Kendri's own. **C26: Sacrifice Gallery** describes the hall, the cage and the way across.
+The door of C26 is in the north wall and opens onto the west gallery, which is Kendri's own. **C26: Sacrifice Gallery** describes the hall, the cage and the way across.
 
 A character who opens the door a hand's width and watches from the threshold starts nothing. Nobody in the hall reacts, and the count has not begun. Read the following aloud:
 
 > [!readaloud]
-> The iron door swings inward a hand's width, and the chant comes through the gap as one deep voice with others layered under it. Yellow lamplight lies across a stone floor that ends in a rail a few paces on. At the rail stands a tall woman in robes stitched with silver thread, with her back to you and both arms spread wide.
+> Through the gap comes a chant worn down to a rasp, the same phrase over and over with no pause between the repeats. Lamplight shows a stone floor that stops at an iron rail. A tall woman in silver-stitched robes stands at the rail with her back to the door and her arms held straight out to either side, and her fingers tick off the beats against the air, one after another, and begin again.
 
 The count begins when any character steps onto the gallery. No door in the hall seals, so a character can step back out at any time, but the count runs on. If every character steps out, the count still runs, and at the end of round 6 the rift takes the party from wherever it stands.
 
@@ -36,36 +36,36 @@ The count begins when any character steps onto the gallery. No door in the hall 
 When a character steps onto the gallery, read the opening in **C26: Sacrifice Gallery** first. Then read the following aloud:
 
 > [!readaloud]
-> The woman at the rail does not turn. Four gray creatures with knobbed skin and a single huge eye each crouch near her, two at the head of each stair leading down, and every eye swings to you. Across the floor, on the far platform, six robed figures stand shoulder to shoulder at the rail with their hoods back and their hands raised. They chant with her in one rhythm, and sweat runs down their faces.
+> The woman at the rail does not turn her head. Four lean creatures with pitted gray skin crouch at the stair heads, two to a stair, and the single yellow eye of each swings toward you. On the far platform six robed figures stand along the rail with their hoods down and their arms raised. Their lips are split and their voices are mostly breath, and two of them have knotted their sleeves to the rail's iron uprights to keep their arms up. One of them is only mouthing the words.
 
 > [!readaloud]
-> A chain as thick as a wrist runs down from the dark of the vault, and a round cage of black bars hangs from it over the floor. The elf inside is middle-aged, gray at the temples, in a priest's robe with a torn gold hem and a silver candle over an eye on a cord at his neck. His hands are white around the bars, and he looks at you and says nothing. The chain creaks as the cage turns a little.
+> The cage over the floor hangs on a chain made of links the size of a fist. The elf inside is graying at the temples, and his priest's robe has a torn gold hem. On a cord at his neck is a pendant showing a silver candle above an open eye. He holds two bars and looks straight at you, and the cage drifts a quarter turn on its chain and drifts back.
 
 > [!social]**The Officiant**
 >
-> Kendri Nex (Neutral Evil, she/her) :: A proud ritualist who finishes the work of her life and dismisses everyone who interrupts it.
+> Kendri Nex (Neutral Evil, she/her) :: A proud ritualist who is finishing the work of her life and treats every interruption as an insult to it.
 >
-> Kendri keeps her arms spread while she speaks and resumes the chant in the middle of a sentence. She does not look at the party, does not parley and does not explain the rite to an enemy. She speaks only to dismiss, and she says each line once. She uses the statistics of a **Mage**.
+> Kendri keeps her arms spread while she talks and picks the chant up again in the middle of a sentence. She never looks at the party, never parleys and never explains the rite to an enemy. She speaks only to dismiss, and she gives each line once. She uses the statistics of a **Mage**.
 >
-> A character who calls up to her, pleads for Eldon, offers her a way out or threatens her receives the line below that fits, and nothing else.
+> A character who calls up to her, pleads for Eldon, offers her a way out or threatens her gets the line below that fits, and nothing more.
 
 > [!qna]**A character calls up to her**
 >
-> The chant stops for the length of one sentence and then picks up again where it left off.
+> The chant drops out for the length of one sentence and then resumes where it broke off.
 >
-> > "Stand where you are. The rite does not pause for you, and neither will I."
+> > "You are speaking over the rite, interloper. Be silent and let it finish."
 
 > [!qna]**A character pleads for Eldon**
 >
-> > "The offering is not yours to ask for. It is nearly done."
+> > "There is no man in that cage. There is only the offering, and it is spoken for."
 
 > [!qna]**A character offers her a way out**
 >
-> > "Interlopers do not speak in this hall. They stand aside or they are removed."
+> > "You have nothing I need, interloper. Go back through the door you came by."
 
 > [!qna]**A character threatens her**
 >
-> > "The rite does not wait. Stand aside."
+> > "Say it to the guards, interloper. I am occupied."
 
 ### The Count
 
@@ -108,7 +108,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 >
 > #### The Stutter
 >
-> The chant stutters for half a beat on the first attack made against Kendri, and whenever a character comes within 10 feet of the cage or of a fanatic. At each stutter Kendri says "Guards. Hold them." and all four nothics turn on the character who caused it until another stutter turns them elsewhere.
+> The chant stutters for half a beat on the first attack made against Kendri, and whenever a character comes within 10 feet of the cage or of a fanatic. At each stutter Kendri says "Guards. Take that one." and all four nothics turn on the character who caused it until another stutter turns them elsewhere.
 >
 > #### Reaching the Far Side
 >
@@ -117,58 +117,58 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 At the start of each round, read that round's line aloud. Round 1:
 
 > [!readaloud]
-> The chant settles into its stanza, and every lantern flame along the walls leans a little toward the cage.
+> The cage hangs dead still on its chain, with no sway left in it at all.
 
 Round 2:
 
 > [!readaloud]
-> The shadows of the galleries lengthen across the floor and gather under the cage, and the chain overhead gives one long creak.
+> The cage begins to turn on its chain, one slow circle, and the chain creaks at the same point on every turn.
 
 Round 3:
 
 > [!readaloud]
-> A second tone rises beneath the chant, too low to be a voice, and loose grit hops on the stone.
+> The turns come faster, and the bars give off a hum a little below the pitch of the chant.
 
 Round 4:
 
 > [!readaloud]
-> The lantern flames turn the pale gray of ash, and the air above the floor ripples.
+> Frost grows along the bars and the chain, and the lantern flames on both walls lie flat toward the cage.
 
 Round 5:
 
 > [!readaloud]
-> A thin black line splits the floor beneath the cage and breathes out cold air that smells of ash and sulfur.
+> The cage spins hard enough to fling frost from its bars, and a black seam opens in the floor directly underneath it.
 
 Round 6:
 
 > [!readaloud]
-> The line spreads across the stone in a jagged web, the chain begins to sing, and the chant climbs to a note it cannot hold.
+> The seam runs out across the stone in every direction, the chain rings like a struck bell, and the chant climbs to a note that the six hoarse throats cannot hold.
 
 ### The Break
 
 When the rite breaks, or when round 6 ends, the rest of this Event runs in order: the break, the Link, **Ritsi**, the rift. If the rite breaks by the party's act, read the following aloud:
 
 > [!readaloud]
-> The chant stops in the middle of a word, and the silence rings in the vault. Every lantern flame jumps and stands straight.
+> The chant stops with no breath left in it, and six hoarse throats go quiet together. The lantern flames, which have been lying flat, stand up straight.
 
 If the rite tears open at the end of round 6, read the following aloud instead:
 
 > [!readaloud]
-> The chant breaks upward into a ragged shriek, and a crack runs the whole length of the floor with a sound like a mast splitting.
+> The chant gives out in a scream, and a crack splits the whole length of the floor with the noise of a tree coming down.
 
 If Kendri is still on her feet, read the following aloud in either case:
 
 > [!readaloud]
-> Kendri's arms drop to her sides, and she stares across the hall at the cage.
+> The arms of the woman at the rail come down at last, and her fingers go on counting for a moment after the rest of her has stopped.
 >
-> > "No. Not now, not when it was so close. Damn you."
+> > "I had it. I had the last word of it in my mouth."
 
 ### The Link
 
 Anya, Daelilah and Rudolph gain Vecna's Link at this moment, still in Neverwinter. Read the following aloud:
 
 > [!readaloud]
-> A line of cold runs across the hall from the cage and pulls taut, and the lantern flames bend along it. It touches Anya, then Daelilah, then Rudolph, and holds each one for a breath.
+> A thin line of frost draws itself across the air from the cage, and the lantern flames bow along its length. The line crosses to Anya, then to Daelilah, then to Rudolph, and rests on each of them for a breath before it lets go.
 
 If any of the three is elsewhere in the catacombs, the line goes through the wall and finds them there. Tell that player so.
 
@@ -188,12 +188,12 @@ Ritsi dies as the rift opens. If she is not in the hall when the rite ends, the 
 If at least one nothic is alive, read the following aloud:
 
 > [!readaloud]
-> The nothics do not wait for the floor to give. Gray bodies close on Ritsi from three sides, and their huge eyes turn on her together. She goes down on the stone under them, and the claws do not stop until she lies still.
+> The nothics turn on Ritsi together. Their claws take her to the floor, and they work until she is dead.
 
 If every nothic is dead, two climb out of the crack in the floor instead. Read the following aloud:
 
 > [!readaloud]
-> Two gray creatures haul themselves up out of the crack, dripping with ash and cold air, and their huge eyes find Ritsi at once. They cross the stone to her together, and the claws do not stop until she lies still.
+> Two nothics climb out of the crack in the floor and go to Ritsi. Their claws take her down, and they work until she is dead.
 
 Mark **Ritsi Lost**. Her body stays in C26. The rift takes only the living, and no spell that returns the dead can bring her back from Evernight.
 
@@ -202,7 +202,7 @@ Mark **Ritsi Lost**. Her body stays in C26. The rift takes only the living, and 
 The rift takes the whole party, wherever each character stands, and it takes Eldon with them. Read the following aloud:
 
 > [!readaloud]
-> The crack under the cage opens into a pit without a floor, and the stone beneath every one of you is gone in the same instant. The cage door bursts outward and the elf falls from it with his robe flapping. None of the robed figures falls. The stone under Ritsi does not open, and the dark takes everyone else.
+> The crack under the cage widens into a hole with no bottom, and the floor under each of you drops away in the same moment. The cage door swings open and the elf falls out of it with his robe flapping. The fanatics' platform stays solid, and so does the stone where Ritsi lies. Everything else goes into the dark.
 
 Go to **What the Eye Saw** Event.
 
@@ -211,9 +211,9 @@ Go to **What the Eye Saw** Event.
 If her player chose to keep Ritsi, read the following aloud in place of **Ritsi**:
 
 > [!readaloud]
-> Gray bodies close on Ritsi and bear her down onto the stone, and the claws rise and fall. Then the floor opens, and the dark takes her with the rest.
+> The nothics bear Ritsi to the floor, and their claws start in on her. Then the floor opens under her, and she goes into the dark with the rest.
 
-If every nothic is dead, the gray bodies are the two that climb out of the crack. The nothics reduce Ritsi to 1 hit point, and the rift takes her with the party. Mark **Ritsi Kept**. She gains the Link in **What the Eye Saw** Event, Morana still joins, and the party is five characters from **The Corpse Market** Event on. End the Summary below at "the floor opened."
+If every nothic is dead, the nothics here are the two that climb out of the crack. They reduce Ritsi to 1 hit point, and the rift takes her with the party. Mark **Ritsi Kept**. She gains the Link in **What the Eye Saw** Event, Morana still joins, and the party is five characters from **The Corpse Market** Event on. End the Summary below at "the floor opened."
 
 ### Kendri and the Fanatics
 

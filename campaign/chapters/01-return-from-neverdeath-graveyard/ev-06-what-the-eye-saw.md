@@ -23,31 +23,31 @@
 The party falls for as long as the table needs, and nothing in the dark can be touched or fought. Read the following aloud:
 
 > [!readaloud]
-> The dark has no wind in it and no floor, and the light of the hall shrinks overhead to a single bright point and goes out. Eldon tumbles beside you with his robe tangled around his knees and his eyes open on nothing. He grips the air with both hands and says no word.
+> There is no wind in the dark and nothing underfoot. The light of the hall shrinks to a coin overhead, tilts, and is gone. The elf from the cage turns slowly beside you with his eyes wide and his mouth shut, and one hand is still curled around a bar that is no longer there.
 
 ### The Web
 
 Read the following aloud:
 
 > [!readaloud]
-> Lights come on below you, one after another, until there are hundreds, each as small as a window seen from a hilltop. Each is a place, and among them are a harbor town, a tent in a desert, the deck of a ship and a quarry gone white with frost. In every one of them robed people stand in a ring around one bound figure and chant in the voice you have just left.
+> Far below, small fires come up out of the black, a few at first and then a crowd, and each one is a room with people in it. There is a bell tower, a ferry in fog, a plowed field under torches and a ship's hold lit by a single lantern. In every room a ring of chanters stands around a bound captive, all of them chanting the words of the hall you fell from.
 
 > [!readaloud]
-> From each captive's open mouth a ribbon of pale writing unrolls and drifts upward, lines of words in a hundred hands, the things that person never told anyone. The ribbons rise out of the rooms and slide through the dark together toward one place.
+> The captives' mouths are shut. From each chest a thread is drawn out like yarn off a spindle, with writing running along it in a hundred different hands, each letter small as a stitch. The threads climb away from the rooms, every one of them toward the same place.
 
 > [!readaloud]
-> A net hangs across the dark, wider than any city, and at its center sits a figure of dry gray skin and old bone. It takes each ribbon from the air and ties it into the net with its fingers, knot by knot, and the net grows as you watch. Above the figure a great eye opens in the strands and turns slowly in its socket. Its gaze crosses the three of you and goes on without stopping.
+> They meet at a loom as wide as a country, strung across the dark. A gaunt gray figure sits at it, all bone and dry hide, and passes the threads over and under with long fingers while the cloth grows by a hand's breadth and then another. Overhead an eye opens, bigger than the loom, and its light slides across the cloth like a lamp carried down a corridor. It passes over the three of you and keeps going.
 
 > [!readaloud]
-> A single thread of pale light slips loose from the net and runs down to each of you, no thicker than a hair. The rooms fade, and the net with them, and the thread stays taut as the air thickens around you and begins to smell of ash.
+> At the edge of the cloth three loose strands pay out, one toward each of you, and stop a finger's width from your chest. The rooms go dark, and then the loom, and the strands stay where they are while the dark begins to thin.
 
 ### The Link
 
 The dark thins on the last line of the vision. Turn to each of the three players who gained the Link in **The Sacrifice Gallery** Event, and to Ritsi's player if **Ritsi Kept** is marked, and ask how the Link shows for that character. The Link is a sensation, and each player decides which:
 
-- A smell that is not in the room.
+- A scent that nothing nearby is giving off.
 - A sound that only that character hears whenever Vecna's name is spoken.
-- A faint ache in a hand or an eye that is not injured.
+- A dull pain in a hand or an eye that carries no injury.
 
 Do not choose for anyone or say what a character feels, and write each answer down. A player who does not answer has no manifestation yet, and the Link works as the blessing in **The Sacrifice Gallery** Event describes. The Link points nowhere yet, and none of the vision names a place.
 
@@ -69,4 +69,4 @@ The party falls through the dark and sees a vision of Vecna.
 
 ## Summary
 
-We fell through the dark and saw Vecna weaving stolen secrets into a web. Three of us came out of it carrying his Link.
+We fell through the dark and saw Vecna at a loom, weaving with stolen secrets. Three of us came out of it carrying his Link.
