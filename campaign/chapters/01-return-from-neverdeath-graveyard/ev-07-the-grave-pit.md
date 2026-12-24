@@ -11,7 +11,7 @@
 >
 > #### The Table
 >
-> The fight is built for three characters, Anya, Daelilah and Rudolph. Keep it to about ten minutes of play, because Ritsi's player waits for Morana's arrival in **The Corpse Market** Event. Eldon is run by you and takes no part in the fight beyond one spell.
+> The fight is built for three characters, Anya, Daelilah and Rudolph. Keep it to about ten minutes of play, because Ritsi's player waits for Morana's arrival in **The Corpse Market** Event. You run Eldon, and he takes no part in the fight beyond one spell.
 >
 > #### Ritsi
 >
@@ -20,113 +20,113 @@
 ### The Pit
 
 > [!readaloud]
-> Cold wakes you first, a damp cold that smells of turned earth and sulfur. You are lying in a coffin with its lid shoved aside, at the bottom of a wide pit with raw clay walls. More coffins lie jumbled around you, some split and some half buried. Ten feet up, the rim cuts a ragged line across a purple sky, and gray ash drifts down over it like snow.
+> Your face is an inch from a plank, and the plank is wet. You lie on your back in a coffin that is slightly too short, with your knees bent against one end and a wad of old straw under your head that still holds somebody else's shape. The lid has slid halfway off your legs and leaves a slot of purple sky overhead. Ash drops through the slot and settles on your lips, dry and bitter, and it does not melt. Your breath hangs in front of you and stays there a long time before it fades.
 >
-> Shouts come from above, hoarse and hungry, with the scrape of claws on stone. Close by, one coffin is still nailed shut, and something inside it thumps against the lid.
+> Around you lies a floor of broken boxes, tilted every way, in a pit with raw clay sides and a rim about ten feet above. Above the rim, many throats are making a sound like wet sacks dragged over gravel. Beside you one coffin is still nailed shut, and a fist is knocking on its lid from inside.
 >
-> > "Hello? Hello? Is anyone there? Please, I'm fairly sure I'm in a box."
+> > "Hello? Sorry. Sorry, lid, I'm not blaming you. Is somebody there? I seem to have been put in a box."
 
 > [!hazard]**The Pit**
 >
-> The pit is 10 feet deep, and the floor of jumbled coffins is difficult terrain. A character who climbs the clay walls and makes a successful DC 10 Strength (Athletics) check reaches the rim. On a failure, the character slides back to the floor and takes no damage. Going down needs no check.
+> The pit is 10 feet deep, and the heaped coffins on its floor make difficult terrain. A character who climbs the clay wall and succeeds on a DC 10 Strength (Athletics) check reaches the rim. On a failure the character slips back to the floor and takes no damage. Climbing down needs no check.
 >
-> A character in the pit has half cover against attacks and spells from the rim. Ghouls on the rim have Advantage on melee attacks against any character climbing or standing at the rim.
+> A character on the pit floor has half cover against attacks and spells made from the rim. Ghouls on the rim have Advantage on melee attacks against any character who is climbing or standing at the rim.
 
 ### Eldon's Coffin
 
-The voice in the coffin is Eldon Keyward. He is out of the fight and can't open the lid himself.
+The voice belongs to Eldon Keyward. He takes no part in the fight, and he can't lift the lid from inside.
 
-- If a character spends an action to pry the lid up, with a tool, a weapon or magic, no check is needed and Eldon climbs out.
-- If nobody does, he kicks the lid free at the end of the tenth round, one minute after the fight begins. If the party has not fought by then, he kicks free one minute after the party wakes.
-- Once he is out, Eldon casts *Cure Wounds* once on the most wounded character, even in the middle of the fight. He has no other spell left. Then he crouches against the pit wall and stays there.
+- If a character spends an action to lever the lid up, with a tool, a weapon or magic, no check is needed and Eldon climbs out.
+- If nobody does, he kicks the lid loose at the end of the tenth round, a minute after the fight starts. If the party hasn't fought by then, he kicks loose a minute after the party wakes.
+- Once he is out, Eldon casts *Cure Wounds* once on the most wounded character, even mid-fight. He has no other spell left. Afterward he crouches against the pit wall and stays there.
 
 ### The Ghouls
 
-Five **ghouls** stand around the rim. The party can't see how many until someone looks over the edge. If a character first looks over the rim, read the following aloud:
+Five **ghouls** prowl the rim. Nobody in the pit can count them until a character looks over the edge. When a character first looks, read the following aloud:
 
 > [!readaloud]
-> Gaunt ghouls pace around the edge of the pit, five of them, with long black nails and jaws that hang open. They have been calling to one another in wet, croaking voices, and the calls stop when they see you. One crouches at the very lip with its head cocked, and the others begin to spread out around the rim.
+> Five ghouls stand along the edge, thin as rakes, their knuckles brushing the clay. Their nails are black and as long as spoons. They have been calling to one another across the pit in a language of clicks and gurgles, and all five stop together. The nearest drops onto all fours at the lip and leans out over you, sniffing. The others step apart to take the rest of the rim.
 
 > [!hazard]**The Grave Pit Ghouls**
 >
-> - **Round 1.** The ghouls spread evenly around the rim. They attack only characters at the rim and do not jump into the pit while any character down there is still standing.
-> - **Paralysis.** A ghoul that paralyzes a character at the rim spends its next move dragging that character 15 feet from the edge and keeps clawing it. The paralysis ends as the stat block says, and the dragged character is no longer at the rim.
-> - **Hit and run.** When the third ghoul falls, the last two back away from the rim, circle at 30 feet and rush in to strike a character at the rim before backing off again. They never flee.
-> - **Waiting below.** If the party stays in the pit, the ghouls hold the rim until Eldon is free. From then on, one ghoul jumps into the pit at the start of each round until all five are down, and they fight on the pit floor without Advantage.
+> - **Round 1.** The ghouls space themselves around the rim and attack only characters standing at it. None of them jumps down while a character in the pit is still on their feet.
+> - **Paralysis.** A ghoul that paralyzes a character at the rim uses its next move to haul that character 15 feet from the edge, and it keeps clawing at them there. The paralysis ends as the stat block says, and the dragged character is no longer at the rim.
+> - **Hit and run.** When the third ghoul falls, the last two retreat from the rim, wait at 30 feet and then rush in to strike a character at the rim before backing away again. They never flee.
+> - **Waiting below.** If the party stays in the pit, the ghouls hold the rim until Eldon is free. After that, one ghoul jumps down at the start of each round until all five are dead, and on the pit floor they have no Advantage.
 
 When the third ghoul falls, read the following aloud:
 
 > [!readaloud]
-> The two ghouls left on the rim stop trading blows and back into the ash, snarling low. They circle at the edge of your sight and then dart in, one at a time, to rake and drop back.
+> The two ghouls still standing give up the rim and slide backward into the ash until you can see only their pale outlines. Then one of them comes out of the murk at a run, rakes and is gone, and the second one does the same from the other side.
 
 When the last ghoul falls, read the following aloud:
 
 > [!readaloud]
-> The shouting stops as ash settles over the rim and the bodies, and the only sound left is a scratching from somewhere in the fog that comes no closer.
+> The wet croaking dies away. Ash goes on falling onto the bodies at the rim, and far off in the fog something scrapes along a wall and keeps its distance.
 
 If the coffin is still nailed, read the following aloud:
 
 > [!readaloud]
-> In the pit, the thumping starts again from the nailed coffin, weaker now.
+> The knocking from the nailed coffin begins again, slower than before.
 
 ### Eldon
 
-If the coffin is still nailed when the last ghoul falls, Eldon kicks free when the minute ends, or sooner if a character opens it. Once he is out and the fight is over, read the following aloud:
+If the coffin is still nailed when the last ghoul falls, Eldon kicks it open when the minute ends, or earlier if a character opens it. When he is out and the fight is over, read the following aloud:
 
 > [!readaloud]
-> A bookish elf in torn gray robes sits up in the broken coffin, blinks at the sky and climbs out, brushing grave dirt from his sleeves with both hands.
+> The lid cracks off its last nail and a thin elf in gray robes sits up in the splintered box. He holds the lid at arm's length and looks it over before he sets it down on the clay.
 >
-> > "This is very bad, but not surprising. Neverwinter has cracks between our world and the Shadowfell, called Crevices of Dusk. We're in Evernight, an evil echo of Neverwinter populated by Undead. The crevice we came through has surely closed, and we need a stable one to get home. Finding one could take days or weeks. We shouldn't wander an undead-infested city hoping to stumble across a gateway. There's a market east of Neverwinter's graveyard, so likely one east of this graveyard too. Markets mean information brokers. But we need to be very careful."
+> > "Thank you, lid. Truly. You did your best." He clambers over the side and slaps at his knees, and then at his elbows, and then gives it up. "Right. This is Evernight. I've read about it, and I'd hoped to leave it at that. Think of Neverwinter's reflection in a pond, if everyone in the pond were dead. We fell through a Crevice of Dusk, which is a crack between the two, and it will have healed over behind us. They do. So we need another one, and it has to be the kind that stays open. We could look for weeks and be eaten on the first night. But the reflection's quite faithful, you see. At home there's a market just east of the graveyard, so I'd wager there's one here, and somebody in a market always knows the way to things. Only, please, let's be careful. Let's be very careful."
 
 ### The Notebook
 
-If **Notebook Kept** is marked, a character holds Eldon's notebook from the cell. Read the following aloud:
+If **Notebook Kept** is marked, a character is carrying Eldon's notebook from the cell. Read the following aloud:
 
 > [!readaloud]
-> Eldon pats his robes at the hip, stops, and looks at the notebook in your hands.
+> Eldon slaps his hip where a pocket should be, then his other hip, and then his chest. He stops and stares at the book in your hand.
 >
-> > "Oh. Oh, thank you. That's my life's work, and there's only the one copy. May I?"
+> > "That's, ah. That's mine. It's the only one there is, and I'm afraid it's the only me there is as well. May I have it?"
 
-- If the character gives it to him, he takes it with both hands and writes at once, adding notes on Evernight and the pit, and writes the name of each rescuer on the first page.
-- If the character keeps it, he asks once more at the next rest and then lets it be. He writes on a scrap torn from a coffin lining.
+- If the character hands it over, he holds it against his chest for a moment, then starts writing at once. He records Evernight and the pit, and on the first page he lists each rescuer's name.
+- If the character keeps it, he asks once more at the next rest and then lets it go. He writes on a strip of coffin lining.
 
-If **Notebook Kept** is not marked, he pats his robes for it at every pause and writes on the back of a map, or on a scrap of coffin lining.
+If **Notebook Kept** is not marked, he pats himself for it at every pause and writes on the back of a map or on strips of coffin lining.
 
 > [!social]**Eldon Keyward**
 >
-> Eldon is flustered and grateful and thanks each rescuer in turn. His voice drops to a murmur whenever Vecna's name is spoken. He answers anything the party asks, and he sets down the party's confidences without ever repeating them.
+> Eldon is rattled and very grateful, and he thanks each rescuer separately. He drops to a murmur whenever someone says Vecna's name. He answers anything the party asks him. He writes down what the party confides and repeats none of it.
 
 > [!qna]**What is a Crevice of Dusk?**
 >
-> He takes a breath and slows down.
+> He pauses, draws a breath and goes more slowly.
 >
-> > "It's a crack between Neverwinter and the Shadowfell, as far as I can tell. I've catalogued the ones in the city for years. They open without warning and close again, and I'd very much like to know why."
+> > "A split between Neverwinter and the Shadowfell, so far as I can tell. I've been counting them in the city for years. They open without a word of warning, and then they shut, and I would give a great deal to know the reason for either."
 
 > [!qna]**What was the vision?**
 >
-> If the party tells him about it, he asks to have it in order and writes it down.
+> If the party describes it, he asks them to go back to the beginning and tell it in order, and he writes it down as they speak.
 >
-> > "Cults on every plane, taking people and passing on what they know, and a figure weaving it all together. Thank you. I'll keep it, and I'll tell no one."
+> > "So there are cults on every plane. They take people, they trade what they've learned, and someone sits in the middle weaving it together. Thank you. It's safe with me, and nobody else will hear it."
 
 > [!qna]**Where is Ritsi?**
 >
-> His hands stop moving.
+> His pencil stops.
 >
-> > "The rift took only the living, as far as I can tell, and she was left where she fell, in the hall. I'm so sorry. We'll go back for her, I give you my word."
+> > "I think the rift carried only the living. She stayed where she fell, in the hall, and I'm sorry. I'm so sorry. We will go back for her. I've said so, and I mean it."
 
 ### The Short Rest
 
-The party can take a Short Rest at the rim once the ghouls are down. There is no Long Rest in Evernight until the Dolindar tomb. The rule is in **Rests** in the chapter overview. The ghouls' bodies stay where they fell, and nothing disturbs the party.
+The party can take a Short Rest at the rim once the ghouls are down. Evernight allows no Long Rest until the Dolindar tomb, and **Rests** in the chapter overview gives the rule. The ghoul bodies lie where they fell, and nothing comes to trouble the party.
 
 ### The Walk Out
 
-Howls and cries drift through the fog on every side, and each one sounds nearer than the last. Eldon says the market east of the graveyard is the only lead they have, and he asks to walk at the back.
+Howls and wails come through the fog from every side, and each sounds closer than the one before. Eldon says that a market east of the graveyard is the only lead the party has, and he asks to walk at the back.
 
-If the party goes any direction except east, the cries close in and turn the party back toward the market within a few minutes. The graveyard holds no other encounter. If the party starts east, run **The Corpse Market**.
+If the party heads in any direction but east, the cries press in and drive it back toward the market within a few minutes. The graveyard holds no other encounter. If the party starts east, run **The Corpse Market**.
 
 ### If Ritsi Lives
 
-If her player kept her, Ritsi wakes in a coffin beside the others, and the party is four characters. Use six ghouls instead of five, and the third ghoul's fall still turns the rest to hit and run. Ritsi's player plays through the fight, and the Short Rest and Eldon's speech go as above. The party is five characters from **The Corpse Market** Event on.
+If her player kept her, Ritsi wakes in a coffin among the others and the party is four characters. Use six ghouls instead of five. The third ghoul's fall still sends the rest into hit and run. Ritsi's player takes part in the fight, and the Short Rest and Eldon's speech go as written. The party is five characters from **The Corpse Market** Event on.
 
 > [!gamemaster]**Next Steps**
 >
