@@ -29,7 +29,7 @@ The clock runs fast on purpose, because Neverember believes meetings end sooner 
 >
 > > "And these are the Academy people? Good. I ought to know who I'm talking to. What is it you all do? I don't need your names, my clerk's got the names."
 
-If a player answers, Neverember listens to the whole of it, nods and says, "That'll be useful, I should think." If nobody answers, he moves on. Read the following aloud:
+If a player answers, Neverember listens to the whole of it, nods and says, "That'll be useful, I should think. Sit down, all of you." If nobody answers, read the following aloud instead:
 
 > [!readaloud]
 > > "Never mind, it'll come up. Sit down, all of you. Move the maps if they're in your way."
