@@ -73,7 +73,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 >
 > **Creatures:** Kendri Nex (**Mage**), four **Nothics** and six **Cultist Fanatics**, who are noncombatants. Eldon Keyward hangs in the cage and takes no damage from anything in this Event.
 >
-> Roll Initiative when the first character steps onto the west gallery. That round is round 1. The fanatics roll no Initiative and take no actions.
+> Roll Initiative when the first character steps onto the west gallery, and call that round 1. The fanatics roll no Initiative and take no actions.
 >
 > #### Where Everyone Stands
 >
@@ -179,7 +179,7 @@ If any of the three is elsewhere in the catacombs, the line goes through the wal
 > - **Insight.** The character has Advantage on Wisdom (Insight) checks.
 > - **See Invisibility.** The character can take the Magic action to cast *See Invisibility* without expending a spell slot. Once the character does, they can't do so again until they finish a Long Rest.
 >
-> **What the Eye Saw** Event asks each player how the Link shows. Do not ask here. Ritsi, if she is kept, gains the Link in that Event.
+> **What the Eye Saw** Event asks each player how the Link shows, so do not ask here. Ritsi, if she is kept, gains the Link in that Event.
 
 ### Ritsi
 
@@ -219,7 +219,7 @@ If every nothic is dead, the gray bodies are the two that climb out of the crack
 
 Kendri, if she is alive, stays behind among the freed nothics and is never seen again. If she was felled, her body and her ring of four keys stay in the hall. Nothing in C26 can be taken before the rift opens.
 
-The fanatics scatter when the chant breaks. They run for the surface and kill every prisoner still locked up on the way, as **Prisoners Who Are Not Freed** in **Neverdeath Catacombs: Area Overview** describes. If the party never met Jerot, he takes his own notes, leaves Vecna's order on his desk and goes by the tapestry door, and the cell never returns.
+The fanatics scatter when the chant breaks and run for the surface, killing every prisoner still locked up on the way, as **Prisoners Who Are Not Freed** in **Neverdeath Catacombs: Area Overview** describes. If the party never met Jerot, he takes his own notes, leaves Vecna's order on his desk and goes by the tapestry door, and the cell never returns.
 
 ### Concluding the Event
 

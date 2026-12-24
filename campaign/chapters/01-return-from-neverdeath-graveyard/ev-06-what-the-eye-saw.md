@@ -10,11 +10,11 @@
 >
 > #### Eldon
 >
-> Eldon falls with the party and sees none of it. The vision belongs to the characters who hold the Link. He asks what they saw in **The Grave Pit** Event, and he writes it down in order.
+> Eldon falls with the party and sees none of the vision, which belongs to the characters who hold the Link. He asks what they saw in **The Grave Pit** Event, and he writes it down in order.
 >
 > #### Ritsi's Player
 >
-> If **Ritsi Lost** is marked, her player has no character in the fall. Ritsi's body lies in C26, and nothing in this Event is hers. Use the wait to ask her player for Morana's answers to two questions: where Morana is in her father's house, and what she is doing when the door opens. **The Corpse Market** Event needs both. **The Grave Pit** Event, which comes first, lasts about ten minutes of play.
+> If **Ritsi Lost** is marked, her player has no character in the fall. Ritsi's body lies in C26, and nothing in this Event is hers. Use the wait to ask her player for Morana's answers to two questions, where Morana is in her father's house and what she is doing when the door opens. **The Corpse Market** Event needs both, and **The Grave Pit** Event, which comes first, lasts about ten minutes of play.
 >
 > If **Ritsi Kept** is marked, Ritsi shares the vision, and her player chooses how the Link shows like the others. Read "the four of you" in place of "the three of you" in **The Web**.
 
@@ -30,7 +30,7 @@ The party falls for as long as the table needs, and nothing in the dark can be t
 Read the following aloud:
 
 > [!readaloud]
-> Lights come on below you, one after another, until there are hundreds, each as small as a window seen from a hilltop. Each is a room. A harbor town, a tent in a desert, the deck of a ship, a quarry gone white with frost. In every room robed people stand in a ring around one bound figure and chant in the voice you have just left.
+> Lights come on below you, one after another, until there are hundreds, each as small as a window seen from a hilltop. Each is a place, and among them are a harbor town, a tent in a desert, the deck of a ship and a quarry gone white with frost. In every one of them robed people stand in a ring around one bound figure and chant in the voice you have just left.
 
 > [!readaloud]
 > From each captive's open mouth a ribbon of pale writing unrolls and drifts upward, lines of words in a hundred hands, the things that person never told anyone. The ribbons rise out of the rooms and slide through the dark together toward one place.
@@ -49,7 +49,7 @@ The dark thins on the last line of the vision. Turn to each of the three players
 - A sound that only that character hears whenever Vecna's name is spoken.
 - A faint ache in a hand or an eye that is not injured.
 
-Do not choose for anyone, and do not say what a character feels. Write each answer down. A player who does not answer has no manifestation yet, and the Link works as the blessing in **The Sacrifice Gallery** Event describes. The Link points nowhere yet, and none of the vision names a place.
+Do not choose for anyone or say what a character feels, and write each answer down. A player who does not answer has no manifestation yet, and the Link works as the blessing in **The Sacrifice Gallery** Event describes. The Link points nowhere yet, and none of the vision names a place.
 
 ### Secrets
 
@@ -61,7 +61,7 @@ Do not choose for anyone, and do not say what a character feels. Write each answ
 
 > [!gamemaster]**Next Steps**
 >
-> The party lands in Evernight. Proceed to **The Grave Pit** Event.
+> Proceed to **The Grave Pit** Event, where the party lands in Evernight.
 
 ## Overview
 
