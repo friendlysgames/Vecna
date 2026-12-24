@@ -18,14 +18,6 @@ MD2HTML_PATH = ".claude/skills/foundry-journal/scripts/md2html.py"
 # viewer path puts the page in its own "Planning" journal, which the template
 # sorts after the ordered root sections.
 EXTRA_PAGES = {
-    "drafts/samples/ev-08-the-corpse-market.md": (
-        "planning/01-sample-the-corpse-market.md",
-        "Sample: The Corpse Market (for review)",
-    ),
-    "drafts/samples/c05-sarcelles-cell.md": (
-        "planning/02-sample-c5-sarcelles-cell.md",
-        "Sample: C5, Sarcelle's Cell (for review)",
-    ),
     "drafts/chapter-1-structure.md": (
         "planning/03-chapter-1-structure.md",
         "Chapter 1 structure (planning draft)",
