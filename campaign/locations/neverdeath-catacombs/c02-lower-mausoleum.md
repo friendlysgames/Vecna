@@ -11,7 +11,7 @@ The stair from **C1: Hallix Mausoleum Interior** comes in at the north, and the 
 >
 > **At the start of combat:**
 >
-> - The wights stand in a loose square, one in each quarter of the room. The party's light has already shown them, so none is Surprised.
+> - The wights stand in a loose square, one in each quarter of the room. The party's light shows them, so none is Surprised.
 > - Two wights go to the front-line characters and hold them in place. The other two cross the floor to any spellcaster, and to any character who uses radiant damage or carries the Sunsword, which they attack first. They pass between the coffins and the party's line rather than through it.
 >
 > **Over the course of combat:**

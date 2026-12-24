@@ -72,7 +72,7 @@ When the door is open, read the following aloud:
 
 > [!exploration]**The Meal**
 >
-> No check is needed. If the party has freed him and then gives him a meal, he sets down the blanket and becomes the scholar within a minute, and he tells his account of Vecna and Kas in one piece. Any meal serves, and rations do. If it is magical food, such as the result of *Create Food and Water* or *Heroes' Feast*, he eats it with open delight and says, "Oh, that is a proper meal. Thank you. Now, you were asking about Kas. Do sit, this part is rather long."
+> No check is needed. If the party has freed him and then gives him a meal, rations included, he sets down the blanket and becomes the scholar within a minute, and he tells his account of Vecna and Kas in one piece. If it is magical food, such as the result of *Create Food and Water* or *Heroes' Feast*, he eats it with open delight and says, "Oh, that is a proper meal. Thank you. Now, you were asking about Kas. Do sit, this part is rather long."
 >
 > A character who sits with him while he eats gets the same change. He tells it once, in order, and stops only to correct a question. When he is done, read the following aloud:
 
@@ -94,7 +94,7 @@ When the door is open, read the following aloud:
 
 > [!exploration]**What He Does Not Know**
 >
-> No check is needed. If a character asks whether anyone has stood against Kas since the tower fell, Umberto names nobody and says only that Kas fades from the records afterward, which he finds maddening. He does not know the Wizards Three. If a character says "Ritual of Remaking," he repeats it twice under his breath and asks where it was read. He has never met the phrase and can say nothing about it.
+> No check is needed. If a character asks whether anyone has stood against Kas since the tower fell, Umberto names nobody and says only that Kas fades from the records afterward, which he finds maddening. If a character says "Ritual of Remaking," he repeats it twice under his breath and asks where it was read. He has never met the phrase and can say nothing about it.
 
 ### Once He Is Free
 
@@ -120,6 +120,6 @@ The cult has scattered by the time the party returns to the catacombs. If Umbert
 > [!readaloud]
 > The padlock hangs open from its hasp and the door stands ajar. The soaked blanket lies over the mattress, and beneath it a small shape lies on its side with its face to the wall, not moving.
 
-His secret is lost. The **Home Again** Event covers what Neverember's people report and what the party is owed.
+His secret is lost, and the **Home Again** Event covers what Neverember's people report and what the party is owed.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

@@ -3,7 +3,7 @@
 > [!readaloud]
 > Pipes climb the north wall and disappear into the stone above, joined by gears and cogs to three brass wheels green with age. Water moves behind the wall with a low, steady sound.
 
-The room is 10 feet by 15 feet and dark. A door in the south wall opens onto a passage that runs to **C7: Fountain Room**. Nobody is here.
+The room is 10 feet by 15 feet and dark, and nobody is here. A door in the south wall opens onto a passage that runs to **C7: Fountain Room**.
 
 > [!exploration]**The Wheels**
 >

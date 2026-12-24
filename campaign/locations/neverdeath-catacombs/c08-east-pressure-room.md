@@ -3,7 +3,7 @@
 > [!readaloud]
 > Pipes come down the south wall and vanish into the stone near the ceiling, and a mass of gears and cogs connects them to four hand-turned brass wheels. Green patina covers every wheel, and the symbols that once labeled them have worn away. Somewhere behind the wall, water is moving in the pipes.
 
-The room is 20 feet by 15 feet and dark. A door in the west wall leads to **C7: Fountain Room**, and a door at the north end of the east wall leads to **C9: Clockwork Alcove**. Nobody is here.
+The room is 20 feet by 15 feet and dark, and nobody is here. A door in the west wall leads to **C7: Fountain Room**, and a door at the north end of the east wall leads to **C9: Clockwork Alcove**.
 
 > [!exploration]**The Wheels**
 >

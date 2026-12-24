@@ -8,7 +8,7 @@ If the pipes in **C8: East Pressure Room** are set to minimum, the nozzles are d
 > [!readaloud]
 > Rusted pipes run along the walls and across the ceiling, and drops of water gather at the dry nozzles and fall one at a time.
 
-The room is 35 feet square and dark. The opening in the north leads to **C3: Uneven Chamber**. At the north end of the east wall a door leads to **C8: East Pressure Room**, and at the south end of the east wall a short stair and a door lead to **C10: Improvised Workshop**. A passage and door at the south end of the west wall lead to **C12: West Pressure Room**. The padlocked door in the southwest corner leads south to **C11: Umberto's Cell**. The basin is 25 feet deep.
+The room is 35 feet square and dark. The opening in the north leads to **C3: Uneven Chamber**. At the north end of the east wall a door leads to **C8: East Pressure Room**, and at the south end of the east wall a short stair and a door lead to **C10: Improvised Workshop**. A passage and door at the south end of the west wall lead to **C12: West Pressure Room**. The padlocked door in the southwest corner leads south to **C11: Umberto's Cell**, and the basin is 25 feet deep.
 
 The rain gives Disadvantage on Wisdom (Perception) checks that rely on hearing, while the nozzles run. The pipes themselves are described in **The Pipes** in the area overview.
 
@@ -52,7 +52,7 @@ The rain gives Disadvantage on Wisdom (Perception) checks that rely on hearing, 
 
 > [!exploration]**The Bracelet**
 >
-> A silver bracelet with a row of tiny diamonds lies on the basin floor, worth 150 gp. A character who swims down and makes a successful DC 12 Dexterity (Sleight of Hand) check lifts it from the silt. A character who tries it while the weirds are still in the basin is attacked by them.
+> A silver bracelet with a row of tiny diamonds lies on the basin floor, worth 150 gp. A character who swims down and makes a successful DC 12 Dexterity (Sleight of Hand) check lifts it from the silt. If the weirds are still in the basin when a character tries for it, they attack that character.
 
 ### The Waterclock Halls: Event-Conditional Section
 
