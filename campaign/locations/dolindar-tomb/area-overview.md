@@ -4,7 +4,7 @@
 >
 > The Dolindar tomb stands in the part of Evernight's graveyard that matches Neverwinter's Pauper's Graveyard, and it holds six areas, B1 to B6. The party reaches it in **The Tomb of the Exiles** Event on Escher's directions, and it leaves through the crevice in **B6: Matriarch's Chamber** for **Home Again**.
 >
-> One square on the map is 5 feet and north is up. **B1: Portico** stands at ground level, and the spiral stair inside it drops 20 feet to **B2: Hall**. B3 stands a few feet higher, up a short stair, B4 lies a few feet lower, down another, and B5 and B6 are on the hall's level. From B2 two routes reach **B5: Puzzle Door**, one through **B3: Lost Dolindars** and one through **B4: Vault**, and the tile door in B5's east wall opens onto B6. The party can skip B3 completely, and nothing in B4 is needed to pass B5.
+> One square on the map is 5 feet and north is up. **B1: Portico** stands at ground level, and the spiral stair inside it drops 20 feet to **B2: Hall**. B3 and B4 each stand a few feet higher, up a short stair, and B5 and B6 are on the hall's level. From B2 two routes reach **B5: Puzzle Door**, one through **B3: Lost Dolindars** and one through **B4: Vault**, and the tile door in B5's east wall opens onto B6. The party can skip B3 completely, and nothing in B4 is needed to pass B5.
 
 ## Gameplay Details
 
