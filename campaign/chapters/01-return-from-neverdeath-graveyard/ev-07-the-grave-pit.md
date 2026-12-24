@@ -45,7 +45,7 @@ The voice in the coffin is Eldon Keyward. He is out of the fight and can't open 
 Five **ghouls** stand around the rim. The party can't see how many until someone looks over the edge. If a character first looks over the rim, read the following aloud:
 
 > [!readaloud]
-> Gaunt gray ghouls pace around the edge of the pit, five of them, with long black nails and jaws that hang open. They have been calling to one another in wet, croaking voices, and the croaking stops when they see you. One crouches at the very lip with its head cocked, and the others begin to spread out around the rim.
+> Gaunt ghouls pace around the edge of the pit, five of them, with long black nails and jaws that hang open. They have been calling to one another in wet, croaking voices, and the calls stop when they see you. One crouches at the very lip with its head cocked, and the others begin to spread out around the rim.
 
 > [!hazard]**The Grave Pit Ghouls**
 >
@@ -62,19 +62,19 @@ When the third ghoul falls, read the following aloud:
 When the last ghoul falls, read the following aloud:
 
 > [!readaloud]
-> The shouting stops. Ash settles over the rim and over the bodies, and the only sound left is a scratching from somewhere in the fog that comes no closer.
+> The shouting stops as ash settles over the rim and the bodies, and the only sound left is a scratching from somewhere in the fog that comes no closer.
 
 If the coffin is still nailed, read the following aloud:
 
 > [!readaloud]
-> In the pit, the thumping starts again, weaker now.
+> In the pit, the thumping starts again from the nailed coffin, weaker now.
 
 ### Eldon
 
-If the coffin is still nailed when the last ghoul falls, he kicks free when the minute ends, or sooner if a character opens it. Once he is out and the fight is over, read the following aloud:
+If the coffin is still nailed when the last ghoul falls, Eldon kicks free when the minute ends, or sooner if a character opens it. Once he is out and the fight is over, read the following aloud:
 
 > [!readaloud]
-> A bookish elf in torn gray robes sits up in the broken coffin, blinking at the sky. He climbs out, brushing grave dirt from his sleeves with both hands.
+> A bookish elf in torn gray robes sits up in the broken coffin, blinks at the sky and climbs out, brushing grave dirt from his sleeves with both hands.
 >
 > > "This is very bad, but not surprising. Neverwinter has cracks between our world and the Shadowfell, called Crevices of Dusk. We're in Evernight, an evil echo of Neverwinter populated by Undead. The crevice we came through has surely closed, and we need a stable one to get home. Finding one could take days or weeks. We shouldn't wander an undead-infested city hoping to stumble across a gateway. There's a market east of Neverwinter's graveyard, so likely one east of this graveyard too. Markets mean information brokers. But we need to be very careful."
 
@@ -87,7 +87,7 @@ If **Notebook Kept** is marked, a character holds Eldon's notebook from the cell
 >
 > > "Oh. Oh, thank you. That's my life's work, and there's only the one copy. May I?"
 
-- If the character gives it to him, he is delighted. He writes at once, adding notes on Evernight and the pit, and writes the name of each rescuer on the first page.
+- If the character gives it to him, he takes it with both hands and writes at once, adding notes on Evernight and the pit, and writes the name of each rescuer on the first page.
 - If the character keeps it, he asks once more at the next rest and then lets it be. He writes on a scrap torn from a coffin lining.
 
 If **Notebook Kept** is not marked, he pats his robes for it at every pause and writes on the back of a map, or on a scrap of coffin lining.
@@ -122,7 +122,7 @@ The party can take a Short Rest at the rim once the ghouls are down. There is no
 
 Howls and cries drift through the fog on every side, and each one sounds nearer than the last. Eldon says the market east of the graveyard is the only lead they have, and he asks to walk at the back.
 
-If the party goes any direction except east, the cries close in and turn it back toward the market within a few minutes. The graveyard holds no other encounter. If the party starts east, run **The Corpse Market**.
+If the party goes any direction except east, the cries close in and turn the party back toward the market within a few minutes. The graveyard holds no other encounter. If the party starts east, run **The Corpse Market**.
 
 ### If Ritsi Lives
 
@@ -130,7 +130,7 @@ If her player kept her, Ritsi wakes in a coffin beside the others, and the party
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **The Corpse Market** Event, where Eldon walks at the back and the market's pact holds every blade.
+> Proceed to **The Corpse Market** Event, where Eldon walks at the back and the market's pact stops every attack.
 
 ## Overview
 
