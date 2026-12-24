@@ -2,54 +2,54 @@
 
 > [!gamemaster]**The Library**
 >
-> C17 measures 20 feet by 40 feet. Its southwest corner is open to the north arm of **C23: Corridor**, with no door. A secret bookshelf in the west wall, at the north end, swings out on a 25-foot passage west to the northeast corner of **C19: Demon Lair**, and C17 has no door to C14.
+> C17 measures 20 feet by 40 feet. Its southwest corner is open to the north arm of **C23: Corridor**, with no door. A secret bookshelf in the west wall, at the north end, swings out on a 25-foot passage west to the northeast corner of **C19: Demon Lair**. C17 has no door to C14.
 >
 > - **Who is here:** four Cultist Fanatics and two Ghouls. If **Flooded** is marked, the ghouls are gone.
-> - **Terrain:** The floor heaves in ridges and is difficult terrain. The shelves give half cover.
+> - **Terrain:** The floor buckles into ridges and is difficult terrain. The shelves give half cover.
 > - **Rules from the area:** noise, the call to C19 and secret passages are in **Neverdeath Catacombs: Area Overview**.
 
 When a character comes to the open southwest corner, read the following aloud:
 
 > [!readaloud]
-> Low shelves lean in every direction across a floor that has buckled into ridges, and books lie stacked on the ridges and in the aisles between them. Four robed cultists stand in the middle with armfuls of volumes, all talking at once, and two gray hunched ghouls with long black claws move among the shelves. Each ghoul takes a book from a shelf, sniffs it, and slides it onto another.
+> You hear them before you see them, four people having the same argument at once. The floor of this long room has come up in waves, and the bookshelves ride it like boats, tilted every way, with more books on the ground than on the shelves. Four cultists stand in the thick of it with their arms full.
 >
-> A stone coffin carved like a great open book stands against the north wall, and a line of letters is cut into its lid.
+> Two ghouls are helping. One of them takes down a book, sniffs the spine, gives it a small lick, and files it with great care somewhere else. Against the north wall is a stone coffin in the shape of an open book, and somebody is using it to hold the ones they can't agree on.
 
 > [!exploration]**The Coffin**
 >
-> The letters on the coffin read "Ayren Griffynstone, Scholar and Keeper of Lore." The coffin is sealed and holds only bones.
+> The letters read "Ayren Griffynstone, Scholar and Keeper of Lore." The coffin is sealed and holds only bones.
 
-The fanatics are in the middle of a dispute. Read the following aloud:
+The fanatics are in the middle of a quarrel. Read the following aloud:
 
 > [!readaloud]
-> > "By author. It's a library. Ayren Griffynstone would have wanted it by author."
+> > "Spine color. It's the only thing you can check from across the room, and I'm tired of walking across the room."
 >
 > A second fanatic drops a book on the nearest ridge.
 >
-> > "Ayren Griffynstone is a corpse in a box. He wants nothing. By subject, and the Eye and the Hand go on the top shelf."
+> > "Height, so the shelves look tidy. If the Thought walks in, he won't read a word. He'll look at the line along the top."
 >
-> A third waves a scroll case at them both.
+> A third, hugging a scroll case, shakes his head at both of them.
 >
-> > "By how much the Whispered One would like them. He reads the ones about himself first."
+> > "By embarrassment. Whatever he'd least like a visitor to find goes at the back, and the rest can fend for itself."
 >
-> The fourth points at a ghoul, which is dragging a thick book by one corner.
+> The fourth points at a ghoul that is dragging a fat volume by one corner.
 >
-> > "The ghouls have a system, and I say we use it. The only thing wrong with it is that they eat the covers."
+> > "The ghouls put them in order of taste, and I'll say this for it, they're consistent. They also chew the covers, so I'm not ready to back it."
 
 > [!social]**The Library Fanatics**
 >
-> Four Cultist Fanatics (Chaotic Evil) :: Four cultists who can't agree on a single thing and are happiest when arguing.
+> Four Cultist Fanatics (Chaotic Evil) :: Four cultists who can't agree on anything and are happiest when they're arguing.
 >
-> They use the statistics of **Cultist Fanatics**. They have been at the shelving for days, and each has a system and expects the others to adopt it. They notice the party when a character steps into the opening, speaks or casts a spell. Until then, the argument continues and a character who listens hears the dispute above in full.
+> They use the statistics of **Cultist Fanatics**. They have been shelving for days, and each has a system and expects the other three to adopt it. They notice the party when a character steps into the opening, speaks or casts a spell. Until then the argument goes on, and a character who listens hears the quarrel above in full.
 >
-> Any character who takes the side of one of the four by name and makes a successful DC 15 Charisma (Persuasion) check holds the whole room's attention for one minute. The fanatics and ghouls are Surprised when the fight starts in that minute and have Disadvantage on their Initiative rolls. If the check fails, the four turn on the speaker, and the fight begins.
+> A character who takes the side of one of the four by name and makes a successful DC 15 Charisma (Persuasion) check holds the whole room's attention for one minute. The fanatics and ghouls are Surprised when the fight starts in that minute and have Disadvantage on their Initiative rolls. If the check fails, the four turn on the speaker, and the fight begins.
 
 > [!hazard]**The Library Fight**
 >
 > **Creatures:** Four **Cultist Fanatics** and two **Ghouls**.
 >
 > #### The Fanatics and the Ghouls
-> At the start of combat, the ghouls rush the nearest character and the fanatics keep behind the ridges, using the shelves as cover.
+> At the start of combat, the ghouls rush the nearest character, and the fanatics stay behind the ridges and use the shelves as cover.
 >
 > Over the course of combat, the fanatics will prioritize:
 > - Hold Person on a character who has drawn a ghoul's attention, once each.
@@ -58,15 +58,15 @@ The fanatics are in the middle of a dispute. Read the following aloud:
 >
 > The ghouls will prioritize the nearest character and the one who has been paralyzed.
 >
-> **Terrain.** Any character who pulls on a shelf and makes a successful DC 13 Strength (Athletics) check topples it, dealing 7 (2d6) bludgeoning damage to each creature in a 10-foot line.
+> **Terrain.** A character who pulls on a shelf and makes a successful DC 13 Strength (Athletics) check topples it, dealing 7 (2d6) bludgeoning damage to each creature in a 10-foot line.
 >
-> **Reinforcement.** At the start of round 2, one fanatic runs to the secret bookshelf at the north end of the west wall and goes through it, shouting "Demons! To me!" At the start of round 4, one **Barlgura** from **C19** comes through the passage and joins the fight. Only one comes, never both, and **C19** then holds one Barlgura.
+> **Reinforcement.** At the start of round 2, one fanatic runs to the secret bookshelf at the north end of the west wall and goes through it, shouting "The red ones! Get the red ones!" At the start of round 4, one **Barlgura** from **C19** comes through the passage and joins the fight. Only one comes, never both, and **C19** then holds one Barlgura.
 >
 > The battle ends when the fanatics and ghouls are dead or the party leaves the room. The cultists do not follow into the corridor.
 
 > [!exploration]**The Secret Bookshelf**
 >
-> Any character who examines the shelves along the west wall, at the north end, and makes a successful DC 15 Intelligence (Investigation) check finds a shelf on hidden hinges. Pulling it open reveals the 25-foot passage to C19. All the cultists know it, and the barlguras don't.
+> A character who examines the shelves along the west wall, at the north end, and makes a successful DC 15 Intelligence (Investigation) check finds a shelf on hidden hinges. Pulling it open shows the 25-foot passage to C19. Every cultist knows about it, and the barlguras don't.
 
 > [!exploration]**The Books**
 >

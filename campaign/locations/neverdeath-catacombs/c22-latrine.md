@@ -1,17 +1,17 @@
 # C22: Latrine
 
 > [!readaloud]
-> The smell comes out of the open doorway and fills the corridor, thick and sour enough to make the eyes water. Inside, a square room ten feet across is taken up by a deep pit, with a few rotting boards laid across it as a walkway. It drops away into darkness below the boards, and flies crawl along the edge.
+> The stink reaches you at the end of the corridor, and by the doorway it is strong enough to make your eyes run. A deep pit fills the whole square of the room, ten feet across, with a walkway of gray boards laid over it. Below the boards there is only darkness, and flies walk in lines along the edge. A strip of slate nailed to the doorframe says, in chalk, "ONE AT A TIME. The boards are not rated."
 
-C22 measures 10 feet by 10 feet. Its only open door is in its east wall and opens on the west end of **C23: Corridor**'s north arm, and a secret way in the north wall leads to **C20: Indrina's Cell**.
+C22 measures 10 feet by 10 feet. Its only open door is in its east wall and opens on the west end of **C23: Corridor**'s north arm. A secret way in the north wall leads to **C20: Indrina's Cell**.
 
 > [!hazard]**The Smell**
 >
-> Any creature that enters the room must succeed on a DC 12 Constitution saving throw or have the Poisoned condition for 1 minute. A poisoned creature repeats the save at the end of each of its turns and ends the condition on a success.
+> A creature that enters the room must succeed on a DC 12 Constitution saving throw or have the Poisoned condition for 1 minute. A poisoned creature repeats the save at the end of each of its turns and ends the condition on a success.
 
 > [!exploration]**The Secret Stone**
 >
-> Any character who examines the north wall and makes a successful DC 15 Intelligence (Investigation) check finds a stone scratched with a rough eye and withered hand. Pressing it opens a short hall to the southwest corner of C20, where a slab slides aside.
+> A character who examines the north wall and makes a successful DC 15 Intelligence (Investigation) check finds a stone with a rough eye and withered hand scratched into it. Pressing it opens a short hall to the southwest corner of C20, where a slab slides aside.
 >
 > The cultists use this hall to waft the latrine's smell into Indrina's cell, and all of them know it.
 

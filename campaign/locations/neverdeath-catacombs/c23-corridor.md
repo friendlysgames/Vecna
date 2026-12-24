@@ -18,13 +18,15 @@
 When a character reaches the foot of the stair from C14 and looks along the passage, read the following aloud:
 
 > [!readaloud]
-> The passage is narrow and low, with lanterns hung at every second pace and doors set in the stone on both sides. The chant is louder here, a low voice that stops and begins again from the first line. A figure in a gray cult robe shuffles toward you along the wall, one hand trailing on the stone. Her head hangs to one side, her mouth is slack and her eyes follow nothing.
+> A woman in a gray cult robe is walking toward you down a passage barely wide enough for two. She doesn't hurry, and she doesn't look up. One hand trails along the wall, and it has rubbed a pale stripe into the stone at the height of her hip, lantern after lantern, past every door, for as far as you can see. When she comes to a door frame she steps around it. Her lips are a little open. Her eyes cross your faces and go on to the wall behind you.
+>
+> The chant is louder here than it was below. It breaks off in the middle of a word, goes back, and begins again.
 
 > [!exploration]**Raina Kairls**
 >
 > Raina is a cultist who was caught planning to betray the cell. Jerot drained her mind as a test and left her in the corridors as a warning. She walks the whole of C23 and goes into no room.
 >
-> Any character who looks at her and makes a successful DC 12 Wisdom (Medicine) check finds that she is warm and breathing and her pulse is steady. She is alive, but her mind is gone, and no spell restores it.
+> A character who looks at her and makes a successful DC 12 Wisdom (Medicine) check finds that she is warm and breathing and her pulse is steady. She is alive, but her mind is gone, and no spell restores it.
 >
 > She does not speak, and the only sound she makes is a low moan when someone touches her.
 >
@@ -37,9 +39,9 @@ If the party kills her, nothing else in the corridor changes. If the party leave
 When a character reaches the south end of the west arm, read the following aloud:
 
 > [!readaloud]
-> An iron door stands at the end of the passage, and the chant comes through it as a single voice. A slate leans against the wall beside it, with a line of chalk in plain Common. Four small niches are cut into the wall above the slate, each with a candle stub on a dish. Three of the candles have burned down to pools of wax, and the fourth gutters low.
+> The passage ends at an iron door, and the voice is just on the other side of it. Four niches have been cut into the wall here, with a candle in each, and somebody meant it to look solemn. They must have run out of dishes, because the candles are standing on kitchen saucers, and none of the saucers match. Three of the candles are out. The fourth is a blue bead of flame, swimming in its own wax.
 >
-> The slate reads, "The last stanza. Do not break the chant."
+> A slate is propped on the floor underneath, with a line of chalk on it in plain Common.
 
 Nothing here gives the hours the party has left.
 

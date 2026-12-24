@@ -11,65 +11,71 @@
 When a character comes to the door, read the following aloud:
 
 > [!readaloud]
-> A heavy new padlock hangs from an iron hasp on the door, and the iron is bright where the stone around it is gray with age. A foul, sour smell seeps under the door, and behind it a woman's voice mutters in short sharp bursts.
+> There's a great deal of iron on this door, and all of it is new. The smell coming out from under it belongs to a drain. On the other side a woman is practicing a speech. She tries it angry, and then she tries it bored, and then she goes back and does the last line bored again.
 
 If the padlock is opened or the door is forced, read the following aloud:
 
 > [!readaloud]
-> The crypt inside is low and close, with a straw mattress laid on a stone shelf along the far wall. A woman sits on it with her knees drawn up. Her gown was once fine and is torn at the hem, her hair is pinned in a knot that has come half down, and a silk scarf is wound tight across her nose and mouth. Her eyes are red-rimmed and steady, and she looks at the open door before she looks at you.
+> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. In the exact middle of the shelf sits a woman with her back straight and her ankles crossed, the way people sit in somebody else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
 >
-> > "If you're here to drag me to another 'interview' with your sneering master, you can tell him I have nothing more to say."
+> > "Tell your master he's had my answer six nights running, and it hasn't improved with rehearsal."
 >
-> She adjusts the scarf and waits a moment before she goes on.
+> She looks properly now, and starts at your feet.
 >
-> > "Wait. You're not them, are you?"
+> > "No. Your boots are wrong. Who in the Hells are you?"
 
 > [!social]**The Actor in the Cell**
 >
-> Indrina Lamsensettle (Lawful Neutral, Human, she/her) :: A haughty actor of Neverwinter's great houses who believes the Lord Protector had her taken.
+> Indrina Lamsensettle (Lawful Neutral, Human, she/her) :: A proud actor from Neverwinter's great houses who believes the Lord Protector had her taken.
 >
-> She studies each character in turn, and her first real question is "Whose people are you?" She adjusts her scarf before she answers anything that matters and touches her throat when she hears a threat. She never begs, never admits she is afraid and never gives a stranger Neverember's name.
+> She studies each character in turn, and her first real question is whose people they are She adjusts her scarf before she answers anything that matters, and she touches her throat when she hears a threat. She never begs, never admits she is afraid and never gives a stranger Neverember's name.
 >
 > Conversation topics Indrina is willing to discuss include:
 >
 > - Who took her, and how.
 > - What the cultists asked her.
 > - The other prisoners.
-> - What she would do once she is out.
+> - What she means to do once she is out.
 >
-> She knows nothing of Vecna and believes every voice that questioned her serves Neverember.
+> She knows nothing of Vecna and believes every voice that has questioned her serves Neverember.
 
 > [!qna]**Whose people are you?**
 >
 > She waits, with her eyes on whoever speaks first.
 >
-> > "Whose people are you? I will have a name, and I will know whether it's one I've heard."
+> > "We'll have the important part first. I was brought here by somebody's people. Whose are you?"
 
 If a character answers that the party serves Lord Neverember, go to **Her Secret, the Second Route**. If a character gives any other answer, or none, go to **Her Secret, the First Route**.
 
 > [!qna]**Who took you?**
 >
-> > "Hideous red-furred apes. They came through my bedroom window in the dark and took me out of it. I have sat in this stinking hole for six nights."
+> > "Two red apes the size of wardrobes. They came in through the window of my bedroom and carried me out over the sill like a rolled carpet. I have sat in this stinking hole six nights."
 
 > [!qna]**What did they ask you?**
 >
-> > "What secrets I've discovered. They ask it every day, in the same words, as though I'd been rehearsed. I've answered none of them."
+> > "The same question, every day, in the same words and at the same hour. 'What secrets have you discovered?' I've answered it with silence, and I'd say the silence is the best performance I've given."
 
 > [!qna]**Who is the leader?**
 >
 > She touches her throat before she answers.
 >
-> > "A gaunt, cold man who looked at me like a specimen. He came once and said nothing I'd care to repeat. I've the feeling I have dined across a table from him and never learned his name."
+> > "He came once. He's as thin as a taper, with beautiful manners, and he looked at me as though he were wondering what to write on the label. I've the strangest feeling I was seated beside him at a supper and made my excuses."
 
 > [!qna]**The other prisoners?**
 >
-> > "I've heard them. A man weeping, once, and a woman who argued with the guards. I've seen none of them, and I don't know their names."
+> > "I've only heard them. There's a man who weeps, very quietly, and then begs somebody's pardon for it. And there's a woman who argued with a guard for an hour and won. I couldn't tell you a single name. Nobody introduces one, down here."
 
 > [!qna]**Can you walk?**
 >
-> She rises from the shelf with the scarf still over her face.
+> She stands up from the shelf with the scarf still over her face.
 >
-> > "Of course I can walk. I've walked on worse stages than this. Take that thing off the door and let me look at you properly."
+> > "I have walked across stages with a fever and a broken heel. Take that thing off the door and let me look at you in a proper light."
+
+> [!qna]**The scarf?**
+>
+> She touches it once.
+>
+> > "It's one of nine. There are nine hooks beside my bed, and on the night they took me there were eight scarves on them. I would like to see all nine hung up again."
 
 ### Her Secret
 
@@ -80,9 +86,9 @@ Indrina holds proof that Lord Neverember is not descended from Lord Nasher Alago
 If no character has named Neverember, and the party has freed her and given her a way to clean herself and mask the smell of the cell, she tells it before the party leaves the catacombs. The party gives her a way when a character gives her water from a waterskin or from the basin in **C15**, and anything that smells clean, such as a sachet, scented soap, perfume or a *Prestidigitation* cantrip that scents her. No check is needed. Read the following aloud:
 
 > [!readaloud]
-> Indrina washes her face and hands, lets the scarf fall to her shoulders, and draws a long breath of air that smells of something other than the cell. She looks at each of you in turn, and her voice drops.
+> Indrina washes her face and hands and lets the scarf fall to her shoulders. She takes a long breath of air that smells of something besides the cell, then looks at each of you in turn, and her voice drops.
 >
-> > "He isn't descended from Nasher Alagondar. It's all a fabrication. I have the testimony of genealogists, documents that would destroy his claim to rule."
+> > "Our Lord Protector rules on the strength of a grandfather. Nasher Alagondar, the last true lord of Neverwinter, whose blood he says he carries. He doesn't. There isn't a drop. Somebody was paid to write that branch onto the tree, and I've found the man's ledger, and three genealogists who'll swear to it. He's a Waterdhavian with a very good coat."
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -98,9 +104,9 @@ If no character has named Neverember, and the party has freed her and given her 
 If a character has named Neverember as the party's employer, Indrina says nothing of the secret in the cell or on the road out. Read the following aloud when she is asked about it:
 
 > [!readaloud]
-> Indrina's mouth sets, and she lifts her chin.
+> Indrina's mouth goes tight, and she lifts her chin.
 >
-> > "Come back when I've slept."
+> > "Ask me again after I've slept in my own bed. I give nothing to his lordship's people on an empty stomach."
 
 She tells the secret the next day at her estate, in the **Home Again** Event, only if she is home safely and the party tells her what the cult was. The same holds if she is freed and nobody gives her a way to wash.
 
@@ -109,9 +115,9 @@ She tells the secret the next day at her estate, in the **Home Again** Event, on
 If the party freed her, she thanks them with a reproach.
 
 > [!readaloud]
-> Indrina lifts the scarf from her face and looks at the open door and then at you.
+> Indrina draws the scarf down from her face and looks at the open door and then at you.
 >
-> > "You took your time. Still, I'm out, and I remember who opened the door."
+> > "That took a great deal longer than it would have on my stage. Still, I'm out, and I'll remember who held the door."
 
 If the party mocked her scarf, bullied her or left her to find her own way, she says "Thank you," once and coldly, and tells them nothing further. A party that was kind earns her introductions to the great houses in the **Home Again** Event.
 
@@ -126,8 +132,8 @@ If she is freed, she walks to **C1** when the way is clear and waits there. She 
 If she was not freed and the party returns after the rite, read the following aloud:
 
 > [!readaloud]
-> The padlock hangs open from its hasp, and the crypt is quiet. The straw mattress lies on its shelf with a silk scarf draped over its edge, and the woman who wore it lies still beneath it with her face to the wall.
+> The door is standing open, and nobody is rehearsing. A green silk scarf has been laid over the edge of the mattress, folded once. The woman who wore it is lying behind it with her face to the wall.
 
-**Secret Hall.** A character who searches the cell's southwest corner and makes a successful DC 18 Wisdom (Perception) check finds the slab. Indrina doesn't know it exists, and the cultists use it from **C22** to waft the latrine's smell into her cell.
+**Secret Hall.** A character who searches the cell's southwest corner and makes a successful DC 18 Wisdom (Perception) check finds the slab. Indrina doesn't know it exists. The cultists use it from **C22** to waft the latrine's smell into her cell.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Kidnappers' Den**
 >
-> C19 measures 15 feet by 25 feet. The door in its south wall opens onto the north arm of **C23: Corridor**. A passage in the west wall leads to the padlocked door of **C20: Indrina's Cell**, and C20 can be reached only through this room or by the secret way from **C22**. A nameplate on the east side swings aside to a 25-foot passage to the northeast corner of **C17: Library**, but nothing about it is known to the barlguras.
+> C19 measures 15 feet by 25 feet. The door in its south wall opens onto the north arm of **C23: Corridor**. A passage in the west wall leads to the padlocked door of **C20: Indrina's Cell**, and C20 can be reached only through this room or by the secret way from **C22**. A nameplate on the east side swings aside onto a 25-foot passage to the northeast corner of **C17: Library**, and the barlguras know nothing of it.
 >
 > - **Who is here:** two Barlguras if C17 has not called one away, or one Barlgura if it has.
 > - **Rules from the area:** the call from C17 and the secret passages are in **Neverdeath Catacombs: Area Overview**.
@@ -10,14 +10,14 @@
 When a character opens the south door, read the following aloud:
 
 > [!readaloud]
-> A rank smell of wet fur and old blood rolls out of the doorway. The walls inside are studded from floor to ceiling with small metal plates, each stamped with a name, and long claw gouges have torn through many of them. Metal shavings crunch on the floor.
+> The smell gets to the door before you do, like a wet dog that has been dead for some time. A whole clan was buried in here once. Little metal nameplates cover the walls from the floor to the ceiling, hundreds of them, and about half have been clawed until there's nothing left to read. The shavings lie in drifts.
 >
-> Two huge red-furred creatures, built like apes but with tusked faces, crouch in the middle of the room and turn their heads toward you together. Each has arms that reach below its knees and hooked claws as long as daggers. One of them bares its teeth and begins to bounce on its feet.
+> Two huge red-furred things are sitting in the shavings, shaped like apes, with tusks. One is following the letters of a nameplate with a claw as long as a dagger, sounding them out under its breath. It gets to the end of the name and scratches it out. Then it looks up, sees you, and nudges the other one.
 
 If a Barlgura has already answered the call from C17, only one is here. Read the first paragraph, then read the following aloud in place of the second:
 
 > [!readaloud]
-> A single huge red-furred creature, built like an ape but with a tusked face, crouches in the middle of the room and turns its head toward you. Its arms reach below its knees, and its hooked claws are as long as daggers. It bares its teeth and begins to bounce on its feet.
+> A huge red-furred thing is sitting in the shavings, shaped like an ape, with tusks. It is following the letters of a nameplate with a claw as long as a dagger, sounding them out under its breath. It gets to the end of the name and scratches it out. Then it looks up, sees you, and goes to nudge somebody beside it who isn't there.
 
 > [!hazard]**The Barlgura Enforcers**
 >
@@ -37,11 +37,11 @@ If a Barlgura has already answered the call from C17, only one is here. Read the
 
 > [!exploration]**The Nameplates**
 >
-> Any character who examines the plates and makes a successful DC 14 Intelligence (Investigation) check finds that the one marked "Valandra Silvermoon" is solid silver and worth 30 gp.
+> A character who examines the plates and makes a successful DC 14 Intelligence (Investigation) check finds that the one marked "Valandra Silvermoon" is solid silver and worth 30 gp.
 >
-> Any character who studies the plates by the east wall and makes a successful DC 17 Wisdom (Perception) check finds that the plate marked "Thomir Ashborn" turns on a hidden hinge. Pushing it opens a 25-foot passage to C17.
+> A character who studies the plates along the east wall and makes a successful DC 17 Wisdom (Perception) check finds that the plate marked "Thomir Ashborn" turns on a hidden hinge. Pushing it opens a 25-foot passage to C17.
 
-The barlguras scratch out the names of the dead for pleasure. The cultists use the passage to C17, and the barlguras don't know it exists.
+The barlguras gouge out the names of the dead for fun. The cultists use the passage to C17, and the barlguras don't know it exists.
 
 > [!gamemaster]**What the Event Changes**
 >
