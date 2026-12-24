@@ -22,6 +22,10 @@ The rooms have no set order. **Neverdeath Catacombs** holds each room's layout, 
 - **The north wing** leaves C23. In it lie the library, Eldon's empty cell, the demons' lair with Indrina's cell, the haunted room, the latrine, the empty crypts and Jerot's room.
 - **The side rooms** are C4 to C6 on the north wall of C3, and C15 and C16 off C14.
 
+### Umberto's Map
+
+If **Umberto's Map** is marked, the party knows the old guild's part of the halls before it goes in. Show the players how C1 to C3 and C7 to C12 connect, with C8 and C12 labeled as the rooms that hold the water wheels. The map shows no cult room, no secret passage and nothing west of C3's blue-eye door. Without it, the players learn the halls room by room.
+
 ### The Way Down
 
 When the party first goes down the stair in C1, read the following aloud:
