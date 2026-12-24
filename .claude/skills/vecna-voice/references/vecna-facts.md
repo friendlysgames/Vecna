@@ -358,6 +358,27 @@ The plan is `drafts/plans/chapter-1-plan.md`. The user approved every row of its
 - **Interlude folders.** `campaign/interludes/01-the-light-we-carried/` is Chapter 1.5, and 02 to 07 are the six Sigil Interludes in play order (The Debt Collector, The Stolen Technique, The Vanishing Guest, The Missing Fence, The Forbidden Translation, The Stolen Voice).
 - **Treasure.** Krysocol's curse and the shop stock are approved as written, and so is the Light property on the Blade of the Redeemed. Chapter 1's treasure stays as drafted.
 
+## Chapter 2 (user rulings, session 10)
+
+The plan is `drafts/plans/chapter-2-plan.md`. The user approved every row of its rulings table and every item it marks **(new)**.
+
+- **Version.** Chapter 2 is the best version of the chapter, not a record of the user's table. Valeria is out here too.
+- **Web's Edge is a caper.** Bluffing and sneaking work until somebody slips, and the horror is saved for the last hall. By CR 2.0 four level 11 characters can afford two Bruising fights and Ker-arach in one day, so every other room can be talked, tricked or sneaked past. Every page that has a fight carries a note for five characters, in case Ritsi was kept.
+- **The silk (new).** Threads of Ker-arach's silk run through every room and hum when somebody lies. The cult uses them to catch spies, so its own liars have given up lying and talk in careful half-truths. The threads can't hear the party, because Vecna's Link is a blind spot in his defenses. In the last hall (W12) Ker-arach is close enough to hear them too, as its entry says. This is why the wizards can't send anybody else.
+- **Suspicion, alarm, caught, rest (new).** The first slip in a room makes its people watch, and the second raises the alarm. The rooms answer the alarm in a fixed order. Anyone beaten outside W12 wakes up in the cells beside Gertrude, with their gear in the chest outside. The portal stays open, so the party can sleep in Sigil, but the cult finds what they left behind and the disguise is no use the next day.
+- **Who wants what (new).** Makubli and Torkner can't stand each other, and each thinks the party was sent to check up on the other. Grottenelle needs somebody to hold the candles. Fernitha, an erinyes, handles the paperwork because she gets a share of every soul that converts, and she can tell that Rudolph has signed something. She says so to him alone. Three grimlock servants are making supper. The priestesses are away in Menzoberranzan until the attack, so nobody can vouch for anyone.
+- **Feeding time (new).** The cult feeds prisoners to Ker-arach, so a disguised party can sign Gertrude out and walk her into the last hall in chains that aren't locked.
+- **The mining camp** is settled inside Web's Edge. It's saved if the war council is stopped in any way (beaten, robbed of its plans or turned on itself), or if Gertrude gets away to warn it. Otherwise it falls. The party never goes there. In Event 7 a sack of salt and a note from Rockzanna arrive, or only the news **(new)**.
+- **Ker-arach** has two phases and stays simple and brutal, close to the published spiderdragon. In phase 1 it hunts from the web. In phase 2 the stolen secrets pour back and drag it by its own strands. **Ylellith** is probably dead by then, and if she isn't, she flees, as her entry says.
+- **Two powerful secrets.** Gertrude's, and Raina Kairls's. Raina's is the one voice still talking when the last strand goes: she was selling the cult to a man in gloves who gave no name and only wanted to know which night the rite was. The man is Kas, and it explains how he knew where the Link would come from. It proves nothing before Chapter 9. Jerot's papers in C25 say that Raina had a buyer and that the rite took everything she knew about him **(new)**.
+- **Kas** gives one tell in Chapter 2, the collar. His room holds a bed made like a soldier's and real spellbooks. The old draft's coded journal and pendant are cut, because nothing may prove who he is.
+- **The *Chime of Exile* and the generals (new).** A general who fails the save against banishing magic loses the phase it's in and stays. This matches the ruling for Kas. Ker-arach is a Monstrosity, so the Chime only sends it away for up to a minute.
+- **The shelf.** Alustriel lends each character one item from a fixed shelf of eight, two suited to each. Four are the *Ring of Spell Storing*, *Plate Armor +1*, *Amulet of Health* and a *Cloak of Displacement*.
+- **Sigil** opens in Chapter 3. In Chapter 2 the party sees the city once, from the doorstep.
+- **The *Sending Stone* (new).** A priestess in Menzoberranzan holds the other half. In Event 7 it speaks for the first time: "Report." Chapter 10 pays it off (`drafts/treasure-plan.md`, section 10).
+- **Events.** 1 The Answer to a Wish, 2 The Map Table, 3 A Night in the Sanctum, 4 Eight Letters, 5 The Spider Queen Smiles on You, 6 The Resonance Weaver, 7 A Sack of Salt. The *Wish* brings the party's gear with them **(new)**. If the party refuses the hunt, Alustriel sends them home and the offer stands **(new)**.
+- **Skills (user ruling).** Load `boss-design` and the monster skills before building any boss.
+
 ## Open gaps (do not resolve silently)
 
 - The original Strahd profiles ("in the previous document") are lost and are not recovered; both Strahds are written fresh in session 5. Kas's Chapter 9 and Chapter 10 roles are folded into his single profile. Velgar Vera (Chapter 9) has no profile yet.
