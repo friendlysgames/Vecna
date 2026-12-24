@@ -138,4 +138,4 @@ The party wakes in a grave pit in Evernight and fights the ghouls that circle it
 
 ## Summary
 
-We woke in a pit in the Shadowfell's Evernight, with ghouls above. Eldon says the way home is a stable Crevice of Dusk, and the market to the east may sell it.
+We woke in a pit in the Shadowfell's Evernight, with ghouls above. Eldon says the way home is a stable Crevice of Dusk, and somebody at the market to the east may know where one is.
