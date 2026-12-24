@@ -32,7 +32,7 @@
 The party's days have no structure. Ask each player what their character does with the first morning, and let the answers run in any order. If the table has nothing in mind, offer the scenes below one at a time. Read the following aloud:
 
 > [!readaloud]
-> A baker on the corner has propped his door open with a sack of flour, and the smell of the first loaves drifts down the street. Two watchmen are arguing over whose turn it is to buy the tea. Nobody on the street knows what happened under the graveyard, and the morning goes on as if it were any other.
+> A baker on the corner has propped his door open with a sack of flour, and the smell of the first loaves drifts down the street. Two watchmen are arguing over whose turn it is to buy the tea. Nobody on the street knows what happened under the graveyard.
 
 ### Callers
 
@@ -83,7 +83,7 @@ The five keys from the Lord Protector's thanks open five houses in one terrace i
 >
 > > Amended: deceased. Held in her name until instructed otherwise. No instruction has been given.
 
-Whatever the party does with the third house is theirs to decide. Nobody comes to claim it, and the clerk never asks for the key. If nothing is done, it stays furnished and shut, and the key hangs on a hook in the nearest hall. Anything the party leaves inside stays there, and Ritsi's player may put something of hers in it if they wish.
+Whatever the party does with the third house is theirs to decide. Nobody comes to claim it, and the clerk never asks for the key. If nothing is done, it stays furnished and shut, and the key hangs on a hook inside the door of the next house. Anything the party leaves inside stays there, and Ritsi's player may put something of hers in it if they wish.
 
 ### A Drink at the Back Table
 

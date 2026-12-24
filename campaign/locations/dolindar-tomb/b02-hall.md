@@ -81,7 +81,7 @@ A Long Rest is possible here, and Newmy keeps watch while the party takes it. If
 When the party settles, read the following aloud:
 
 > [!readaloud]
-> Newmy takes the foot of the stair with the broom across her knees, and the tapping from behind the north door goes on at the same slow pace. She sweeps a small circle around the nearest sleeper, then a small circle around the next. The scrape of the broom is the only other sound in the hall until you wake.
+> Newmy settles at the foot of the stair, and the tapping from behind the north door goes on at the same slow pace. She sweeps a small circle around the nearest sleeper, then a small circle around the next. The scrape of the broom is the only other sound in the hall until you wake.
 
 ### The Flower
 
@@ -96,7 +96,7 @@ Eldon asks Newmy for a flower before the party leaves the hall, during the rest 
 >
 > > "Oh. Oh, yes. You wait there, I know which one."
 
-She goes up the stair and returns a few minutes later with one flower held in both hands. Read the following aloud:
+She goes up the stair and returns a few minutes later with one flower. Read the following aloud:
 
 > [!readaloud]
 > The flower is the palest in the row, with every petal whole and no ash on it. Newmy holds it out with both hands and her eyes down.

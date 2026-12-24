@@ -27,7 +27,7 @@ When a character stands in the doorway and looks in, read the following aloud:
 >
 > Kevetta Dolindar (Neutral Evil, Lonely Sorrowsworn, she/her) :: A bound matriarch with four words left, who has been alone so long that all she knows is how to take hold of whoever comes in.
 >
-> She cannot be reasoned with, and she does not answer a question. She says "Stay." as a hook lands, "Cold." when a held creature gets free, and "Nolan." and "Evisha." only at the end or after a character says one of those names to her. Between words her hooks scrape on the stone and a thin keening runs under the sound. The keening stops when a creature is close to her.
+> She cannot be reasoned with, and she does not answer a question. She says "Stay." as a hook lands, "Cold." when a held creature gets free or when the necklace is held out to her in phase 1, and "Nolan." and "Evisha." only at the end or after a character says one of those names to her. Between words her hooks scrape on the stone and a thin keening runs under the sound. The keening stops when a creature is close to her.
 >
 > She will not leave her platform until she is beaten, and then she will not leave the room.
 

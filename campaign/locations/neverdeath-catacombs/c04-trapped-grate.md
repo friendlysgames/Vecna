@@ -14,7 +14,7 @@ The door stands at the end of a 5-foot stub off **C3: Uneven Chamber**, and the 
 
 > [!exploration]**The Harp**
 >
-> A character who tilts the harp up through the gaps and makes a successful DC 18 Dexterity (Sleight of Hand) check brings it out without touching the grate. A character who fails by 5 or more drops it with a loud clang, and the harp stays in the pit. It is worth 2,500 gp. An Elvish inscription on the frame reads "To Melody, with Love."
+> A character who tilts the harp up through the gaps, with the hooked broom handle or something like it, and makes a successful DC 18 Dexterity (Sleight of Hand) check brings it out without touching the grate. A character who fails by 5 or more drops it with a loud clang, and the harp stays in the pit. It is worth 2,500 gp. An Elvish inscription on the frame reads "To Melody, with Love."
 
 > [!exploration]**The Papers**
 >

@@ -103,7 +103,7 @@ If the party attacks before Oxtu has seen the landing, he and his fanatics are S
 Read the following aloud when Hannel arrives:
 
 > [!readaloud]
-> The west door bangs open. An elf in a rumpled robe stands in it with a string of small yellow teeth at his throat and one boot unlaced. He looks at the slate, at the bodies and then at you, and he lifts a hand.
+> The west door bangs open. An elf in a rumpled robe stands in it with a string of small yellow teeth at his throat and one boot unlaced. He looks at the slate, at the state of the room and then at you, and he lifts a hand.
 >
 > > "Oxtu, what in the Hells is all the... oh."
 

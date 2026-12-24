@@ -6,7 +6,7 @@
 
 ***Freed means safe, locked means dead.*** The prisoners follow one rule that the table can see from the first cell. A prisoner whose padlock is open is never touched again, and a prisoner still locked up dies when the rite breaks. Six warnings sit on the one route the party must walk, so a party that skips the cells has still seen the warnings.
 
-***A clock that cannot be missed or abused.*** Nothing is timed until a character steps into C26. After that the rite runs six rounds, whatever the party does. The party can explore without pressure and take a Long Rest, and the rite is still going when it returns. Once a character steps in, the six rounds make the hall tense.
+***A clock that cannot be missed or abused.*** Nothing is timed until a character steps into C26. After that the rite runs six rounds, whatever the party does. The party can explore without pressure and take a Long Rest, and the rite is still going when it returns.
 
 ***Four things the chapter hands over.*** The party gains Vecna's Link, learns the Power of Secrets from the first secret it hears, loses Ritsi, and gains Morana. Each has its own scene, so none is lost behind the others.
 

@@ -11,7 +11,7 @@
 >
 > #### Morana
 >
-> Morana has never seen Neverwinter. When the party walks out into daylight, describe the graveyard as everyone sees it, then turn to her player. **The Lord Protector's Thanks** covers how Neverember receives a fifth person.
+> Morana has never seen Neverwinter. When the party walks out into daylight, describe the graveyard as everyone sees it, then turn to her player. **The Lord Protector's Thanks** covers how Neverember receives her.
 >
 > #### What This Event Reads
 >
@@ -27,7 +27,7 @@ The crevice lets out into a nameless tomb in the Pauper's Graveyard in the middl
 > [!readaloud]
 > Warm air hits first, and it is full of the smell of cut grass. You stand inside a stone box barely wider than a wagon, with a rusted iron door standing open and sunlight lying in a long stripe across the flagstones. Letters have been chiseled over the doorway, deep and square: "Home Again, To Rest Forever." Past the door a dirt path runs between low gray headstones, packed so tight that the grass has given up between them. Beyond the headstones rises a high wall. A rook shouts from one of the stones, and somewhere over the wall a cart goes by.
 >
-> Eldon stops on the threshold and puts a palm flat on the door frame. He does not say anything to it, and then he does.
+> Eldon stops on the threshold and puts a palm flat on the door frame.
 >
 > > "Thank you." He turns to look along the path. "This is the Pauper's Graveyard. I know that wall. That's the Main Graveyard on the other side of it, and Hallix. We're home. I think we're actually home."
 
@@ -110,14 +110,14 @@ If **Sarcelle Freed** is marked, she finds the party on the second morning, wher
 >
 > > "The watch told me you were here. I counted how many of you went down, and I counted how many came back up, and it's wrong, isn't it? It's not the same. Did they finish it? What they were doing. Please say they didn't."
 
-She listens to any answer. If she has not yet given her vision, she gives it now, unless the party mocked her predictions or pressed her to explain them in the cell. In that case she gives it only after a character tells her about the vision they shared. Read the following aloud:
+She listens to any answer. If she has not yet given her vision, and the party neither mocked her predictions nor pressed her to explain them in the cell, she gives it now. If the party did either, she gives it only after a character tells her about the vision they shared. When she gives it, read the following aloud:
 
 > [!readaloud]
 > Sarcelle's eyes come off the doorpost. She goes along the party one face at a time, and her voice gets lower.
 >
 > > "He was just sitting there in the dark. The Whispered One. He's all dried up, he's like something you'd find behind a wall. And there were these lights coming in from everywhere, thousands of them, and I thought they were beautiful. And then one went right past my ear, and it was talking. It was somebody's secret. They all were, every one of them was something somebody swore they'd never tell. And he was catching them, and he was plaiting them together, like you'd do hair. He wasn't in any hurry. And then he got to the end and he screamed. I thought he was hurt. He wasn't, he was happy. And everything just... bent. The floor bent. I couldn't think what my own name was. It all went toward him."
 
-If the party mocked or pressed her and no character tells her of the shared vision, she says, "You think I'm mad. Fine," and leaves, and the secret is not learned. If she gave her vision already, she says, "So it wasn't only me. Good. I mean, it isn't good." In every case she looks at Anya longest before she goes. Read the following aloud:
+If the party mocked or pressed her and no character tells her of the shared vision, she says, "You think I'm mad. Fine," and leaves, and the secret is not learned. If she gave her vision already, she says, "So it wasn't only me. Good. I mean, it isn't good." Unless she has walked out, she looks at Anya longest before she goes. Read the following aloud:
 
 > [!readaloud]
 > > "You'll dream about it again. I'm sorry." She tucks the paper into her sleeve. "My magic's coming back, a bit more every day. When there's enough of it I could look ahead for you, if you want. I'm usually right, but not always."
@@ -133,7 +133,7 @@ The estate in the Protector's Enclave is as the party left it in **Four Empty Ho
 
 She writes to the great houses that evening, and their doors open to the party from then on. What else she says depends on the cell.
 
-If she told the secret in the catacombs, she adds what she holds on the genealogists. Three of them would swear to it, and Neverember's pedigree has never once stood up in a hearing.
+If she told the secret in the catacombs, she adds what she holds on the genealogists. Three of them would swear to it.
 
 If she did not tell it, either because a character named Neverember as the party's employer or because nobody gave her a way to wash, she asks what the cult was. If a character tells her it served Vecna and wanted her secrets, she accepts that Neverember did not take her, and she tells the party anyway. Read the following aloud:
 
@@ -156,7 +156,7 @@ Eldon's townhouse in the Sea Ward is full of books and star charts. At the door 
 >
 > > "These are my notes on the Crevices. I copied them all out again so that you could read them. They won't help with, you know. With any of what we saw. But it's what I've got. Thank you for coming to get me. I'd stopped thinking anybody would."
 
-If any character took *Out of the Endless Prison* from the Dolindar vault, he adds, "If you've got that book, the one on Carceri, I'd like to buy it off you. Would five hundred be all right? I've been looking for that book for years." He pays 500 gp for it at once.
+If any character took *Out of the Endless Prison* from the Dolindar vault, he adds, "If you've got that book, the one on Carceri, I'd like to buy it off you. Would five hundred be all right? I've been looking for that book for years." If a character sells it to him, he pays the 500 gp at once.
 
 ### The Lord Protector's Thanks
 
@@ -171,9 +171,16 @@ A villa clerk comes for the party at midday on the second day. If the party does
 >
 > Neverember is at his most gracious, because this is a public thanks with priests looking on. He leaves his cup on the table until a hard question comes, and then he picks it up. A character who watches him answer an accusation and succeeds on a DC 15 Wisdom (Insight) check sees him touch his medallion, refill the cup and speak about Indrina's ordeal and never about the claim. He is lying, and nothing the party can learn from him proves it.
 
-#### A Fifth Guest
+#### A Face He Doesn't Know
 
-Neverember wrote for four graduates and counts five. He treats Morana as one more asset that arrived with the Court Wizard's party, and he asks nothing of her except her name. Read the following aloud:
+Neverember wrote for four graduates, and Morana isn't one of them. He asks nothing of her except her name. If **Ritsi Lost** is marked, read the following aloud:
+
+> [!readaloud]
+> Neverember counts you, the way he did the first time, and stops at Morana. The smile goes.
+>
+> > "I'm told you lost one of yours down there. I'm sorry. My clerk's found a place for her in the Main Graveyard, he'll send you word about it tonight, and there's nothing to pay." He turns to Morana. "And we haven't met. What's your name, my lady? The clerk needs it for the deed."
+
+If **Ritsi Kept** is marked, read the following aloud instead:
 
 > [!readaloud]
 > His eyes settle on Morana, and his smile stays exactly where it was.
@@ -193,7 +200,7 @@ The captain of the watch gives the report. Read the following aloud:
 
 Then give each line that applies:
 
-- **Jerot Taken:** "We've got Galgin in the holes, my lord, and he won't shut up. He's given us cities, he's given us names. We've looked into it, and it's all true, and it's no bloody use to anybody."
+- **Jerot Taken:** "We've got Galgin in the holes, my lord, and he won't shut up. He keeps giving us names. We've looked into it, and it's all true, and it's no bloody use to anybody."
 - **Jerot Fled:** "Galgin got away. There was one page of orders on his desk, and that's all there was. He took the rest with him." If the party never met him, add "The room was empty when we got there. The bed was made."
 - **Jerot dead:** "Galgin's dead, my lord. We brought him up. Your wizards have got his papers."
 - **Raina:** "There was a woman down there, just walking up and down. Raina Kairls, her name is. She isn't hurt, but there's... she's not in there. One of the temples of Oghma came and took her." Skip this if the party killed her.
@@ -214,7 +221,7 @@ Then Neverember turns on the captain. He never blames the party. Read the follow
 
 #### The Thanks
 
-Neverember hands over the deeds and keys of a furnished house for each character, whatever the report said. He had promised them only if everyone came home and the cult was caught. If that didn't happen, he doesn't bring it up, because the city is watching what he gives. He pays 2,250 gp to the party for each of the four who came home, Eldon always among them, and nothing is paid for anyone who did not. Read the following aloud:
+Neverember hands over the deeds and keys of a furnished house for each character, whatever the report said. He had promised them only if everyone came home and the cult was caught. If that didn't happen, he doesn't bring it up, because the city is watching what he gives. He pays 2,250 gp to the party for each captive who came home, Eldon always among them, and nothing is paid for anyone who did not. Read the following aloud:
 
 > [!readaloud]
 > He picks up a key, turns it so the priests can see it catch the light, and sets it in the nearest palm.

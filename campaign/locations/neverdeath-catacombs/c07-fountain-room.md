@@ -48,7 +48,7 @@ While the nozzles run, the rain gives Disadvantage on Wisdom (Perception) checks
 > - The three stay within 10 feet of the basin and never chase a character past that distance.
 > - When the elemental is Bloodied, it flees through the drain at the bottom of the basin and into the pipes. Any surviving weirds sink to the bottom and stop fighting.
 >
-> **Reinforcement:** The elemental comes out of the pipes in **C10: Improvised Workshop**. At the start of the next round Shanzezim comes through the door at the south end of the east wall, hostile, and attacks the party at once. The rest of his fight is set out in C10.
+> **Reinforcement:** When the elemental flees, it comes out of the pipes in **C10: Improvised Workshop** and goes to Shanzezim. At the start of the next round Shanzezim comes through the door at the south end of the east wall, hostile, and attacks the party at once. The rest of his fight is set out in C10.
 >
 > **The fight ends** when both weirds are destroyed or gone and the elemental has retreated or been destroyed, or when Shanzezim has stopped fighting.
 

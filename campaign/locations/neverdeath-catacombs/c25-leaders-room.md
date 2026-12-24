@@ -66,6 +66,8 @@ When the cover breaks, read the following aloud:
 
 The fight begins, and Jerot steps back toward the north wall.
 
+While the cover holds, he answers questions as follows.
+
 > [!qna]**What are you writing?**
 >
 > The pen taps the desk once.
@@ -159,7 +161,7 @@ Algra goes out by the west door and up the corridor to the surface, and the part
 
 > [!exploration]**The Order**
 >
-> One sheet lies apart from the piles, under no bone. It is written in a small, neat hand in dark ink with wide margins, and it carries no signature. A character who reads it marks **Order Seen**. The sheet reads:
+> One sheet lies apart from the piles, under no bone. It is written in a small, neat hand in dark ink with wide margins, and it carries no signature. When a character reads it, mark **Order Seen**. The sheet reads:
 >
 > > To the cell.
 > > 1. The working is ~~tested~~ untried at the scale now intended.
