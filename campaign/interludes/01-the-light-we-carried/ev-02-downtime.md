@@ -45,14 +45,14 @@ If **Claim Raised** is marked, read the following aloud:
 > [!readaloud]
 > Cornelius stands on the step with a folded note held in both gloved hands, and he waits until it has been taken before he bows. The paper is heavy and cream-colored, and the note reads:
 >
-> > "You told him. I know because his lordship's footman was in my drawing room this morning offering me his patronage and a public commission. He never once said the word genealogist. I shall answer when I know what I want. I am still waiting to hear what his hand did."
+> > "You told him. I know because his lordship's footman was in my drawing room this morning offering me his patronage and a public commission, and he never once said the word genealogist. I shall answer when I know what I want, and I am still waiting to hear what his hand did."
 
 If **Claim Raised** is not marked, read the following aloud instead:
 
 > [!readaloud]
 > Cornelius stands on the step with a folded note held in both gloved hands, and he waits until it has been taken before he bows. The paper is heavy and cream-colored, and the note reads:
 >
-> > "I wrote to the great houses the evening you came, and their doors should be open to you now. I have not heard what his lordship's hand did. Please tell me."
+> > "I wrote to the great houses the evening you came, and their doors should be open to you now. I have not yet heard what his lordship's hand did, and I would be obliged if you would tell me."
 
 If a character gives Cornelius an answer about the hand, he carries it back and nothing more comes of it. If nobody does, he bows again and goes.
 
@@ -61,7 +61,7 @@ If **Sarcelle Freed** is marked, a note is pushed under the door of the nearest 
 > [!readaloud]
 > The note is a torn half-page ruled in three columns headed "Yes", "No" and "Not Yet", with tally marks in all three. Under them, in a small, cramped hand, are two lines:
 >
-> > "I said it would rain at noon, and it did. That's one back. I counted at the grave too. I'm sorry about the number."
+> > "I said it would rain at noon, and it did, so that's one back. I counted at the grave too, and I'm sorry it came out one short."
 
 ### The Row
 
@@ -96,7 +96,7 @@ On the evening after the burial, a footman brings a note from Umberto. Read the 
 > [!readaloud]
 > The footman holds out a folded sheet, and the note reads:
 >
-> > "Not supper this time, a drink. The back table of the tavern by the House of Knowledge, when the lamps are lit. I shall be early. U. Noblin."
+> > "Not supper this time, just a drink, at the back table of the tavern by the House of Knowledge when the lamps are lit. I shall be there early. U. Noblin."
 
 If the party goes, read the following aloud:
 
@@ -108,7 +108,7 @@ If the party goes, read the following aloud:
 > [!readaloud]
 > He takes a small inkwell from his coat and sets it beside a sheet of paper, and not a drop spills. He picks up his pen and does not use it.
 >
-> > "I never met her, so I don't know what to put. Could somebody tell me one thing about her that actually happened? I'll write it as you say it and put your name under it. I keep a book of people who've done me a service. I haven't had to write 'deceased' in it before."
+> > "I didn't know her, so I don't know what to put. Could somebody tell me one thing about her that actually happened? I keep a book of people who've done me a service, you see, and I haven't had to write 'deceased' in it before. I'll write it as you say it and put your name under it."
 
 If a character tells him something, read the following aloud:
 
@@ -129,7 +129,7 @@ Umberto does not speak of Vecna or Kas here, whether or not he told his account 
 > [!readaloud]
 > He lifts one finger, and then puts it down.
 >
-> > "Not tonight. Please."
+> > "Not tonight, please. I'd rather just... not tonight."
 
 The conversation can run as long as the table likes. Umberto pays for everything and complains about the bill. No secret is learned.
 
@@ -145,14 +145,14 @@ On the evening after the burial, Jasper Goodbarrel finds the party at the row. H
 > [!readaloud]
 > He takes the pipe out of his mouth and looks at it.
 >
-> > "Did he go quick? That's all I wanted to ask."
+> > "I wanted to ask something. Did he go quick?"
 
 The watch's report says the cell killed Umberto before it scattered, and nothing says how long it took. Whatever a character tells Jasper, he takes as given. If nobody answers, read the following aloud:
 
 > [!readaloud]
 > Jasper puts the pipe back between his teeth and nods slowly.
 >
-> > "Can't say either."
+> > "No, I don't suppose anyone can say."
 
 He stays as long as anyone sits with him. He asks nothing else, and he leaves the key on the step if nobody takes it.
 
@@ -163,7 +163,7 @@ Whenever the table is ready for a visitor, Eldon calls at the row. Read the foll
 > [!readaloud]
 > Eldon stands at the nearest door with a stack of paper tied in green ribbon held flat against his chest. A paper tag on the top sheet says "Copies. Handle gently." He clears his throat before he speaks.
 >
-> > "These are the Crevice notes, copied out. One set for each house. Most of it won't help you, I'm afraid. The first page is something else. I'd like you to read it first, please."
+> > "These are the Crevice notes, copied out, one set for each house, though most of it won't help you, I'm afraid. The first page is something else, and I'd like you to read it first, please."
 
 > [!exploration]**The Added Page**
 >
@@ -182,14 +182,14 @@ What Eldon holds depends on **Notebook Kept**.
 > [!readaloud]
 > Eldon opens the notebook to its first page and turns it so it can be read.
 >
-> > "I checked the names on this page twice. Hers is there."
+> > "I went over the names on this page twice, because I wasn't sure I'd, ah. Hers is there, though."
 
 - If **Notebook Kept** is marked and a character still carries the notebook, Eldon does not ask for it. Read the following aloud:
 
 > [!readaloud]
 > Eldon's eyes go to the leather book that the character carries, and then away from it.
 >
-> > "You can keep the little book, if you like. It's all in the copies now."
+> > "You can keep the little book, if you like, since it's all in the copies now."
 
 - If **Notebook Kept** is not marked, the copies come from the strips of coffin lining and the map backs he wrote on in Evernight, and from memory. The added page is still at the front.
 
@@ -209,7 +209,7 @@ Before you begin, remind her player in one line how she left her father in **The
 Then read the following aloud:
 
 > [!readaloud]
-> Evening comes down on the row, and a lamplighter works his way along the street with a long pole, stopping at each post. He says "Evening" to everyone he passes and expects nothing back. The lamps come on behind him one by one, a warm yellow, and at the end of the street the river is water, and it smells of fish and tar.
+> Evening comes down on the row, and a lamplighter works his way along the street with a long pole, stopping at each post. He says "Evening" to everyone he passes and expects nothing back. The lamps come on behind him one by one, a warm yellow, and at the end of the street the river is plain water that smells of fish and tar.
 
 Ask her player what Morana does. If her player has her follow the sound of music, read the following aloud:
 
