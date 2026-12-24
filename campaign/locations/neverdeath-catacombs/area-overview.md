@@ -66,7 +66,7 @@ A prisoner whose padlock is open is **freed** from that moment, whatever the par
 
 ### The Secret Passages
 
-Four hidden ways link rooms that the doors do not. The cultists use the passages between C16 and C25 and between C17 and C19. They do not use the other two, and neither do the wights or the barlguras.
+Four hidden ways link rooms that the doors do not. The cultists use the passages between C16 and C25 and between C17 and C19. They also know the short one between C22 and C20, and use it to waft the latrine's smell into Indrina's cell. Nobody but the party ever finds the one between C2 and C9, and the wights and barlguras use none of them.
 
 | Between | Length | Where it begins | How it is found |
 |---|---|---|---|
