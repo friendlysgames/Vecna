@@ -137,4 +137,4 @@ The party searches the four empty homes.
 
 ## Summary
 
-Each home held something the watch missed, Eldon's warning, Sarcelle's map and Umberto's tunnels all point at Hallix, and the threat Indrina was sent is signed with a withered hand.
+Each home held something the watch missed. Eldon's warning, Sarcelle's map and Umberto's tunnels all point at Hallix, and the threat Indrina was sent is signed with a withered hand.

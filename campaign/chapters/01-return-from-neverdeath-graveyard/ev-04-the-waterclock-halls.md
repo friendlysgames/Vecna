@@ -17,7 +17,7 @@
 The rooms have no set order. **Neverdeath Catacombs** holds each room's layout, creatures, checks, treasure and rite-driven changes. This Event sets the rules that cover the halls as a whole.
 
 - **No clock.** Below ground the hour can't be told, and the rooms keep no count. The chant can stumble, and when it does Kendri begins the stanzas over from the top. A party that climbs out for a Long Rest finds the rite exactly where it left it. **Neverdeath Catacombs: Area Overview** gives the rest rules.
-- **The main route** is C1, C2, C3 and C13 to C14, then the stair north to C23 and the passage along it to the door of C26. Everything east of C14 and everything west of it connects only through C14.
+- **The main route** is C1, C2, C3 and C13 to C14, then the stair north to C23 and the passage along it to the door of C26. The halls east of C14 and the halls west of it connect only through C14.
 - **The south wing** leaves C3 by the opening to C7. Behind it are the fountain room, the pressure rooms, Shanzezim's workshop and Umberto's cell. Cultists come this way to feed the prisoner and to push the elementals about, and for nothing else.
 - **The north wing** leaves C23. In it lie the library, Eldon's empty cell, the demons' lair with Indrina's cell, the haunted room, the latrine, the empty crypts and Jerot's room.
 - **The side rooms** are C4 to C6 on the north wall of C3, and C15 and C16 off C14.

@@ -16,7 +16,7 @@ When a character comes to the door, read the following aloud:
 If the padlock is opened or the door is forced, read the following aloud:
 
 > [!readaloud]
-> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. In the exact middle of the shelf sits a woman with her back straight and her ankles crossed, like a guest in someone else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
+> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. At one end of the shelf, leaving room for company, sits a woman with her back straight and her ankles crossed, like a guest in someone else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
 >
 > > "You can go back and tell him no. It was no yesterday, it'll be no tomorrow, and you might bring some water while you're about it."
 >
@@ -86,7 +86,7 @@ Indrina holds proof that Lord Neverember is not descended from Lord Nasher Alago
 If no character has named Neverember, and the party has freed her and given her a way to clean herself and mask the smell of the cell, she tells it before the party leaves the catacombs. The party gives her a way when a character gives her water from a waterskin or from the basin in **C15**, and anything that smells clean, such as a sachet, scented soap, perfume or a *Prestidigitation* cantrip that scents her. No check is needed. Read the following aloud:
 
 > [!readaloud]
-> Indrina washes her face and hands and lets the scarf fall to her shoulders. She takes a long breath of air that smells of something besides the cell, then looks at each of you in turn, and her voice drops.
+> Indrina washes her face and hands and lets the scarf fall to her shoulders. She takes a long breath of air that smells of something besides the cell, then checks the door, and her voice drops.
 >
 > > "It's Neverember. He says he's Nasher Alagondar's blood. That's his whole claim, that's the only reason he's sitting in that chair, and it isn't true. I found the man who was paid to forge the family tree. He'd kept a ledger, the idiot, he'd written it all down. I've got that, and I've got three genealogists who'll swear to it. I haven't told anyone. I haven't even told Cornelius."
 
@@ -132,7 +132,7 @@ If she is freed, she walks to **C1** when the way is clear and waits there. She 
 If she was not freed and the party returns after the rite, read the following aloud:
 
 > [!readaloud]
-> The door is standing open, and nobody is rehearsing. A green silk scarf has been laid over the edge of the mattress, folded once. The woman who wore it is lying behind it with her face to the wall.
+> The door is standing open, and nobody is rehearsing. A green silk scarf has been laid over the edge of the mattress, folded once. The woman who wore it is lying behind it, and her shoes are together on the floor.
 
 **Secret Hall.** A character who searches the cell's southwest corner and makes a successful DC 18 Wisdom (Perception) check finds the slab. Indrina doesn't know it exists. The cultists use it from **C22** to waft the latrine's smell into her cell.
 

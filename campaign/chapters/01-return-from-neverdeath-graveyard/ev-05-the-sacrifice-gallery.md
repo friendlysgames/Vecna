@@ -57,7 +57,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 
 > [!qna]**A character pleads for Eldon**
 >
-> > "That isn't a man anymore. That's the offering, and it's nearly done."
+> > "He's the offering now, and it's nearly done."
 
 > [!qna]**A character offers her a way out**
 >
@@ -65,7 +65,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 
 > [!qna]**A character threatens her**
 >
-> > "Tell the guards. I'm busy."
+> > "Guards, see to that one. I'm busy."
 
 ### The Count
 
@@ -117,7 +117,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 At the start of each round, read that round's line aloud. Round 1:
 
 > [!readaloud]
-> The cage hangs dead still on its chain, with no sway left in it at all.
+> The cage stops drifting and hangs dead still on its chain.
 
 Round 2:
 
