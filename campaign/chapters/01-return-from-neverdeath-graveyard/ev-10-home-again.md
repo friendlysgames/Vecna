@@ -204,7 +204,7 @@ For each prisoner who is not freed, the watch found the cell open and the prison
 
 #### The Thanks
 
-Neverember hands over the deeds and keys of a furnished house for each character, whatever the report said. He pays 2,250 gp to the party for each of the four who came home, Eldon always among them, and nothing is paid for anyone who did not. Read the following aloud:
+Neverember hands over the deeds and keys of a furnished house for each character, whatever the report said. He had promised them only if everyone came home and the cult was caught. If that didn't happen, he doesn't bring it up, because the city is watching what he gives. He pays 2,250 gp to the party for each of the four who came home, Eldon always among them, and nothing is paid for anyone who did not. Read the following aloud:
 
 > [!readaloud]
 > He picks up a key, turns it so the priests can see it catch the light, and sets it in the nearest palm.

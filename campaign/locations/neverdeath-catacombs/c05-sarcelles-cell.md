@@ -111,6 +111,10 @@ When the party reaches the cell at the end of the passage, read the following al
 
 If the party mocks her predictions or presses her to explain them, she retreats into riddles and withholds the vision in the cell. She gives it in the **Home Again** Event instead, once she is freed, home and recovered, and the party tells her about the vision they shared. If she is never freed, the secret is lost.
 
+> [!exploration]**The Grimoire**
+>
+> If a character gives Sarcelle the grimoire from her apartment, she turns straight to the last page, reads it and tears it out. She folds the page into the lid of the coffin and keeps the book. She can't cast from it until her magic returns. It counts as neither mocking nor pressing her, and nothing changes if nobody brings it.
+
 ### Once She Is Free
 
 If the party brings her out to C3, or opens the door and walks on without her, she climbs out by herself a minute later. Read the following aloud if anyone is there to hear it:

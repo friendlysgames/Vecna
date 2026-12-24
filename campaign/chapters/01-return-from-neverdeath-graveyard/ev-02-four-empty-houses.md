@@ -80,7 +80,7 @@ Sarcelle Malinosh rents an apartment in the Blacklake District, above a chandler
 > - **The grimoire:** Any character who sifts through the papers and makes a successful DC 15 Intelligence (Investigation) check finds her grimoire. The last entry is dated two days before she vanished: "Same dream. The dead hand, picking bright threads out of people as if it were cleaning fish. I thought the threads were light. I got close enough tonight to read one. It was something a woman in Luskan had never told her husband."
 > - **Magic:** Any character who casts *Detect Magic*, or makes a successful DC 14 Intelligence (Arcana) check, learns that necromancy was used on her.
 >
-> A party that takes the grimoire carries it, and **C5: Sarcelle's Cell** describes what it does there.
+> A party that takes the grimoire can give it back to her, as **C5: Sarcelle's Cell** describes.
 
 > [!exploration]**Torbin Ironfoot**
 >
