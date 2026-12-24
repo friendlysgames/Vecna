@@ -202,7 +202,7 @@ Mark **Ritsi Lost**. Her body stays in C26. The rift takes only the living, and 
 The rift takes the whole party, wherever each character stands, and it takes Eldon with them. Read the following aloud:
 
 > [!readaloud]
-> The crack under the cage widens into a hole with no bottom, and the floor under each of you drops away in the same moment. The cage door swings open and the elf falls out of it with his robe flapping. The fanatics' platform stays solid, and so does the stone where Ritsi lies. Everything else goes into the dark.
+> The crack under the cage widens into a hole with no bottom, and the floor under each of you drops away in the same moment. The cage door swings open and the elf falls out of it with his robe flapping. Most of the fanatics' platform holds, and so does the stone where Ritsi lies. Everything else goes into the dark.
 
 Go to **What the Eye Saw** Event.
 
@@ -213,11 +213,11 @@ If her player chose to keep Ritsi, read the following aloud in place of **Ritsi*
 > [!readaloud]
 > The nothics bear Ritsi to the floor, and their claws start in on her. Then the floor opens under her, and she goes into the dark with the rest.
 
-If every nothic is dead, the nothics here are the two that climb out of the crack. They reduce Ritsi to 1 hit point, and the rift takes her with the party. Mark **Ritsi Kept**. She gains the Link in **What the Eye Saw** Event, Morana still joins, and the party is five characters from **The Corpse Market** Event on. End the Summary below at "the floor opened."
+Whether any nothic is still alive or two climb out of the crack, they reduce Ritsi to 1 hit point, and the rift takes her with the party. Mark **Ritsi Kept**. She gains the Link in **What the Eye Saw** Event, Morana still joins, and the party is five characters from **The Corpse Market** Event on. End the Summary below at "the floor opened."
 
 ### Kendri and the Fanatics
 
-Kendri, if she is alive, stays behind among the freed nothics and is never seen again. If she was felled, her body and her ring of four keys stay in the hall. Nothing in C26 can be taken before the rift opens.
+Kendri, if she is alive, stays behind among the nothics and is never seen again. If she was felled, her body and her ring of four keys stay in the hall. Nothing in C26 can be taken before the rift opens.
 
 The fanatics scatter when the chant breaks and run for the surface, killing every prisoner still locked up on the way, as **Prisoners Who Are Not Freed** in **Neverdeath Catacombs: Area Overview** describes. If the party never met Jerot, he takes his own notes, leaves Vecna's order on his desk and goes by the tapestry door, and the cell never returns.
 

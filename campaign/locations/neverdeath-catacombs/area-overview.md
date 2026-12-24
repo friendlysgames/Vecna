@@ -54,7 +54,7 @@ The Waterclock Guild's pipes carry water through C7 to C12 and C14 to C15, and t
 > When both rooms are at maximum, mark **Flooded** at once. The basins in C14 and C15 overflow.
 >
 > - **After 10 minutes,** the floors of C14 and C15 are difficult terrain for the rest of the chapter.
-> - **Five minutes after that,** Oxtu, his three fanatics and the two ghouls of C17 arrive in C7 shouting about teaching the elementals a lesson. They find the nozzles running and then split. Oxtu and two fanatics go to C8, and the third fanatic and the two ghouls go to C12. They stand guard at the wheels and leave the settings as they are.
+> - **Five minutes after that,** whoever is still alive of Oxtu, his three fanatics and the two ghouls of C17 arrives in C7, shouting about teaching the elementals a lesson. If none of them is alive, nobody comes. They find the nozzles running and then split. Oxtu and two fanatics go to C8, and the third fanatic and the two ghouls go to C12. They stand guard at the wheels and leave the settings as they are.
 > - **If a character is waiting at either wheel room,** the cultists who arrive there are Surprised and have Disadvantage on their Initiative rolls. The party takes the first round.
 > - **Afterward,** C14 and C15 are empty, C17 holds only its four fanatics, and C16's mages stay asleep unless something else wakes them. Oxtu's key ring goes with Oxtu.
 

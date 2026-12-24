@@ -75,7 +75,7 @@ EVENT 1  The Lord Protector's Summons
 
 ### Event 1 to Event 3: The Houses
 
-- **Visit all four, some or none.** Each home holds one clue that needs no check, and every clue points at Hallix.
+- **Visit all four, some or none.** Each home holds one clue that needs no check, and every clue points at Hallix or at the cult.
 - **Skip them all.** The party goes straight from Event 1 to Event 3 without Umberto's Map, and nothing else in the chapter changes.
 - **Nothing stalls.** The priests of Oghma give Hallix in Event 1, so no home is needed to find the way.
 
@@ -137,12 +137,12 @@ EVENT 1  The Lord Protector's Summons
 | Order Seen | Event 4, a character reads the order in C25 | Event 10 |
 | Jerot Taken | Event 4, Jerot is in the party's hands | Event 10 |
 | Jerot Fled | Event 4, or Event 5 if he was never met | Event 10 |
-| Link Gained | Event 5, as the rite ends | Events 6, 9 and 10, Chapter 2 |
+| Link Gained | Event 5, as the rite ends | Event 6, Chapter 2 |
 | Ritsi Lost | Event 5, or earlier if she falls in the fight | Events 6, 7 and 10, Chapter 1.5, Chapter 2 |
 | Ritsi Kept | Event 5, her player keeps her | Events 6, 9 and 10, Chapter 2 |
 | Secret Paid | Event 8, the price is a secret | The Chapter 11 count |
 | Wild Cards Told | Event 8, the price is news of the Wild Cards | Chapter 5 |
 | Favor Owed | Event 8, the price is the favor | Chapter 5 |
 | Parting Said, Parting Quarrel, Parting Silent, Parting Slipped | Event 8, how Morana leaves | Chapter 1.5 Event 2, Chapter 5 |
-| Morana Linked | Event 9, Morana crosses the crevice | Event 10, Chapter 2 |
+| Morana Linked | Event 9, Morana crosses the crevice | Chapter 2 |
 | Claim Raised | Event 10, a character brings the accusation | Chapter 1.5 Event 2 |

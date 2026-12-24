@@ -156,7 +156,7 @@ She does not follow anyone out of the room. If she is holding a character, she k
 
 ## The Crevice
 
-The crevice opens whichever way the fight ends. Read the following aloud:
+The crevice shows as soon as phase 2 begins, and it stays open whether Kevetta is spared or destroyed. A party that runs in phase 1 has not opened it yet and has to come back. Read the following aloud:
 
 > [!readaloud]
 > The crevice is a split in the stone as thin as a hand, running the length of the coffin and a stride beyond it at each end. Silver-purple light stands up out of it in a low sheet. At its edge the air is warm, and it smells of cut grass.
@@ -182,7 +182,7 @@ Read the following aloud to Morana's player alone:
 > [!readaloud]
 > The light goes out of the room, and there is no wind in the dark and nothing under your feet. Far below, small fires come up out of the black, and each one is a room with a ring of chanters standing round a bound captive. Threads of writing run up out of the captives' chests toward a loom as wide as a country, where a gaunt gray figure passes them over and under with long fingers. An eye opens overhead, bigger than the loom, and its light slides across the cloth, and over you, and on. A loose strand pays out from the edge of the weaving and stops a finger's width from your chest.
 
-Ask her player how the Link shows, and offer the three choices from **What the Eye Saw**: a scent that nothing nearby is giving off, a sound that only she hears whenever Vecna's name is spoken, or a dull pain in a hand or an eye that carries no injury. Do not choose for her or say what she feels. If her player does not answer, she has no manifestation yet. She has the Link's blessing as **The Sacrifice Gallery** Event describes it, and the Link points nowhere yet.
+Ask her player how the Link shows, and offer the three choices from **What the Eye Saw**: a scent that nothing nearby is giving off, a sound that only she hears whenever Vecna's name is spoken, or a dull pain in a left hand or a left eye that carries no injury. Do not choose for her or say what she feels. If her player does not answer, she has no manifestation yet. She has the Link's blessing as **The Sacrifice Gallery** Event describes it, and the Link points nowhere yet.
 
 ### The Tomb of the Exiles: Event-Conditional Section
 

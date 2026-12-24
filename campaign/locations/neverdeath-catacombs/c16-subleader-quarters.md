@@ -57,7 +57,7 @@ If a fight in C14 woke the mages, read the following aloud as the party enters:
 > [!readaloud]
 > The people who slept in here left at a run. Two of the four cots have their blankets on the floor, and mint lozenges crunch underfoot. A candle on one of the shelves hasn't finished smoking. In the south wall an urn has been turned halfway round, and beside it a slice of the wall stands open on a narrow black passage.
 
-The room is empty. The urn, the secret door and the passage to C25 work as described above. The door stands open, and Hannel and Algra are where **C14** and **C25** put them. Hannel's spellbook lies on his cot, and the party can take it. The ring, the scroll and the gold are on the mages themselves.
+The room is empty. The urn, the secret door and the passage to C25 work as described above. The door stands open, and Hannel and Algra are where **C14** and **C25** put them. Hannel's spellbook lies on his cot, and the party can take it. Hannel has the 120 gp on him. Algra has the ring and the scroll with her, and they are lost if she gets away.
 
 > [!gamemaster]**Jerot's Flight**
 >
