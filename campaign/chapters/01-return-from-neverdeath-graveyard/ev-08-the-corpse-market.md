@@ -73,7 +73,7 @@ A hand-lettered sign hangs at the back of the market above a booth, under a lant
 If Ritsi died in the gallery, Escher smells her blood on the party a moment later. Read the following aloud:
 
 > [!readaloud]
-> Escher's arms stop halfway through their flourish, and his nostrils flare. He looks at the dark stains on your clothes, then at each of you in turn, as though he were counting. He lets his arms fall, and when he speaks his voice is low and plain.
+> Escher's arms stop halfway through their flourish, and his nostrils flare. He looks at the dark stains on your clothes, then at your faces, as though he were counting. He lets his arms fall, and when he speaks his voice is low and plain.
 >
 > > "Oh. That's fresh, isn't it. And it isn't any of yours. I shouldn't have... I'm sorry. I'm very sorry." He waits a moment. "I've got a house near here. There's a fire, and somewhere to sit. You can come and stay as long as you like, and I won't charge you for it."
 >
@@ -173,7 +173,7 @@ He takes it for an old family joke and asks about it, and any answer tells him w
 >
 > His smile slips, and then it comes back much wider.
 >
-> > "He didn't say? He never told *anyone*? Not even your *mother*? Oh, that's... I'm a secret. I'm somebody's *secret*. I think I need to sit down."
+> > "He didn't say? He never told anyone? Not even your *mother*? Oh, that's... I'm a secret. I'm somebody's *secret*. I think I need to sit down."
 
 Then he says, to nobody in particular, "Such a gentle man. Everybody says so. Well. Not *that* gentle."
 
@@ -191,7 +191,7 @@ If her player answers, Escher has a reply for each kind of answer:
 
 > [!qna]**She jokes back**
 >
-> > "Oh, she *is* his. That's very good, that is. I'm having that."
+> > "Oh, she's his, all right. That's very good, that is. I'm having that."
 
 > [!qna]**She says nothing**
 >
@@ -317,7 +317,7 @@ If the check fails, run the three stops below in order, each as its own beat. Es
 > [!readaloud]
 > The slow movement begins, and on the third note of the ninth bar the bow slips. Escher lifts one hand, and the music stops.
 >
-> > "Stop. Stop, stop. The ninth bar, the third note, that was flat. Did you not hear that?" He tilts his head as if he were listening for an answer. "You didn't. No, of course you didn't. Again."
+> > "Stop. Stop, stop. The ninth bar, the third note, that was flat. Did you not hear that?" He tilts his head and waits. "You didn't. No, of course you didn't. Again."
 
 Pause here and look to Morana's player. If she plays the bar again, read the next beat. If she doesn't, Escher takes the violin from her and the lesson ends.
 
@@ -342,7 +342,7 @@ Pause again. If she plays it a third time, read the last beat. If she doesn't, E
 The lesson ends after the third stop, or sooner if Morana's player has her put the violin down, or if anyone steps in. If anyone steps in, use the replies in **If a Character Steps In**. However it ends, read the following aloud and go to **The Price**:
 
 > [!readaloud]
-> Escher wipes the neck and strings with a white cloth from his sleeve, slowly, as though they had been dirtied. He hangs the violin on its hook.
+> Escher wipes the neck and strings slowly with a white cloth from his sleeve. He hangs the violin on its hook.
 >
 > > "That'll do. Sit down, Morana. No, over there. Let's get to business."
 
@@ -361,7 +361,7 @@ If a character steps in at any stop, Escher answers once and the lesson ends. Hi
 
 > [!qna]**A character is angry**
 >
-> > "Don't you shout at me in my own house. She's my daughter. You've known her for what, an hour? You don't know what I've put into her. Fine. *Fine*, we'll stop. It's ruined now anyway."
+> > "Don't you shout at me in my own house. She's my daughter. You've known her for what, an hour? You don't know what I've put into her. Fine, we'll stop. It's ruined now anyway."
 
 > [!qna]**A character defends her**
 >
@@ -386,7 +386,7 @@ Escher sits at a small table under the stairs, opens a ledger bound in cracked g
 > [!readaloud]
 > > "Right. So it's a secret, or it's the Wild Cards, or it's the favor. Which one? Speak up, Morana writes it all down."
 
-The party chooses one price, Escher never refuses to bargain over which, and he never takes gold. If you haven't used the first return of the Amanya joke, add it while the party decides. Mark the outcome when the price is paid.
+The party chooses one price. Escher takes any of the three and never takes gold. If you haven't used the first return of the Amanya joke, add it while the party decides. Mark the outcome when the price is paid.
 
 > [!gamemaster]**The Three Prices**
 >

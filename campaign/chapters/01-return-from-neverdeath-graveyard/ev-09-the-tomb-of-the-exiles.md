@@ -37,7 +37,7 @@ When the party reaches the porch, run **B1: Portico**. The assistants attack at 
 
 The spiral stair inside the house leads to **B2: Hall**, where Newmy lives. She hides while the fight lasts, and then she greets the party in the hall. Run her scene there.
 
-The tomb has one place to rest. A Long Rest is possible only in B2, with Newmy keeping watch, and the party can take it at any time. There is no Long Rest in Evernight except here. Eldon asks Newmy for a flower in this scene, and he keeps it. It is the flower on Ritsi's grave in **The Light We Carried**, and it comes home with him.
+The only Long Rest in Evernight is here in B2, with Newmy keeping watch, and the party can take it at any time. Eldon asks Newmy for a flower in this scene, and he keeps it. It is the flower on Ritsi's grave in **The Light We Carried**, and it comes home with him.
 
 ### The Lost
 

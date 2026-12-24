@@ -125,7 +125,7 @@ If a character reduces Jerot to 0 hit points with a melee attack and chooses to 
 When he is conscious and bound, he bargains at once. Read the following aloud:
 
 > [!readaloud]
-> Jerot looks at each of you in turn. His voice is as level as it was across the desk.
+> Jerot looks from one of you to the next until he finds whoever is nearest to being in charge. His voice is as level as it was across the desk.
 >
 > > "All right. You want to kill me, I understand that, but let's be sensible for a moment. I know where we meet. Waterdeep, Luskan, Baldur's Gate, Silverymoon. I know who carries the letters, there's a ferryman and there's a bookbinder. I can give you dates. I'll write it all down, if somebody will untie one of my hands."
 

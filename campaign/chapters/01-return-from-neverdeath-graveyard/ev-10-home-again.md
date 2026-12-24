@@ -93,7 +93,11 @@ If he told his account in the catacombs, the supper is only thanks. If he did no
 > [!readaloud]
 > Umberto pushes his bowl aside and lifts a finger. He draws the tower in the air with the other hand, a thin stroke upward, and the croak leaves his voice.
 >
-> > "Well, he was a man to start with. People forget that. He was a wizard, and he didn't want to die, so he made himself a lich, and you'd think that would have been enough for anybody. It wasn't. He went after godhood, and he got it, and he did it by digging up things that had been buried on purpose. That's what you need to understand about him. He thinks secrets are what the world's made of. If you got hold of enough of them, you could pull the whole thing down and put up another one. Now, Kas. Where was I? Kas was his right hand. He was a vampire, and he was a swordsman, the best there's ever been. Vecna had a sword made for him, as a reward, and the sword talked. It told him he ought to be the one giving the orders. So he turned on Vecna, and they fought, and it brought the tower down, and all anybody found of Vecna was a hand and an eye. And that's where the books stop, every one of them. But I don't think either of them died. I think they both got out of there, and they still hate each other. I can't prove it. I've got a whole drawer full of notes, and I can't prove it."
+> > "Well, he was a man to start with. People forget that. He was a wizard, and he didn't want to die, so he made himself a lich, and you'd think that would have been enough for anybody. It wasn't. He went after godhood, and he got it, and he did it by digging up things that had been buried on purpose. That's what you need to understand about him. He thinks secrets are what the world's made of. If you got hold of enough of them, you could pull the whole thing down and put up another one."
+>
+> He gets up to see to the pot, and comes back without having seen to it.
+>
+> > "Now, Kas. Where was I? Kas was his right hand. He was a vampire, and he was a swordsman, the best there's ever been. Vecna had a sword made for him, as a reward, and the sword talked. It told him he ought to be the one giving the orders. So he turned on Vecna, and they fought, and it brought the tower down, and all anybody found of Vecna was a hand and an eye. And that's where the books stop, every one of them. But I don't think either of them died. I think they both got out of there, and they still hate each other. I can't prove it. I've got a whole drawer full of notes, and I can't prove it."
 
 Whether or not he told it tonight, he pays each character who came 200 gp out of a drawer in his study. If any character took the illuminated book on the Eye and the Hand from **C17: Library**, he buys it at its worth, 450 gp.
 
@@ -113,10 +117,10 @@ She listens to any answer. If she has not yet given her vision, she gives it now
 >
 > > "He was just sitting there in the dark. The Whispered One. He's all dried up, he's like something you'd find behind a wall. And there were these lights coming in from everywhere, thousands of them, and I thought they were beautiful. And then one went right past my ear, and it was talking. It was somebody's secret. They all were, every one of them was something somebody swore they'd never tell. And he was catching them, and he was plaiting them together, like you'd do hair. He wasn't in any hurry. And then he got to the end and he screamed. I thought he was hurt. He wasn't, he was happy. And everything just... bent. The floor bent. I couldn't think what my own name was. It all went toward him."
 
-If the party mocked or pressed her and no character tells her of the shared vision, she says, "You think I'm mad. Fine," and leaves, and the secret is not learned. If she gave her vision already, she says, "So it wasn't only me. Good. I mean, it isn't good," In every case she looks at Anya longest before she goes. Read the following aloud:
+If the party mocked or pressed her and no character tells her of the shared vision, she says, "You think I'm mad. Fine," and leaves, and the secret is not learned. If she gave her vision already, she says, "So it wasn't only me. Good. I mean, it isn't good." In every case she looks at Anya longest before she goes. Read the following aloud:
 
 > [!readaloud]
-> > "You'll dream about it again. I'm sorry." She tucks the paper into her sleeve. "My magic's coming back, a bit more every day. When there's enough of it I could look ahead for you, if you want. I'm usually right. I'm not always right."
+> > "You'll dream about it again. I'm sorry." She tucks the paper into her sleeve. "My magic's coming back, a bit more every day. When there's enough of it I could look ahead for you, if you want. I'm usually right, but not always."
 
 #### Indrina
 
@@ -289,4 +293,4 @@ The party returns to Neverwinter with news of the cult.
 
 ## Summary
 
-We came home through the Dolindars' crevice. Lord Neverember thanks us, the houses are ours, and the cult has scattered.
+We came home through the Dolindars' crevice. Lord Neverember thanked us, the houses are ours, and the cult has scattered.

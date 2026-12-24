@@ -101,7 +101,7 @@ On the evening after the burial, a footman brings a note from Umberto. Read the 
 If the party goes, read the following aloud:
 
 > [!readaloud]
-> The tavern is long and low, and its back table stands under the only lamp that does not smoke. Umberto Noblin sits in the exact middle of the bench with a cup of hot milk in front of him and his coat folded beside him. He has moved the salt twice. When the party comes in he stands as far as his knees allow.
+> The tavern is long and low, and its back table stands under the only lamp that does not smoke. Umberto Noblin sits bolt upright on the bench with a cup of hot milk in front of him and his coat folded beside him. He has moved the salt twice. When the party comes in he stands as far as his knees allow.
 >
 > > "There you are. Sit, sit. I sent the first jug back, it was cold. This one's all right. I had something I wanted to say to you, and I had it all worked out on the way here, and it's gone. Oh dear."
 
@@ -152,7 +152,7 @@ The watch's report says the cell killed Umberto before it scattered, and nothing
 > [!readaloud]
 > Jasper puts the pipe back between his teeth and nods slowly.
 >
-> > "No. No, I don't suppose anybody would know."
+> > "No. I don't suppose anybody would know."
 
 He stays as long as anyone sits with him. He asks nothing else, and he leaves the key on the step if nobody takes it.
 

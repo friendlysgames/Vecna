@@ -36,7 +36,7 @@ Read the following aloud:
 > The captives' mouths are shut. From each chest a thread is drawn out like yarn off a spindle, with writing running along it in a hundred different hands, each letter small as a stitch. The threads climb away from the rooms, every one of them toward the same place.
 
 > [!readaloud]
-> They meet at a loom as wide as a country, strung across the dark. A gaunt gray figure sits at it, all bone and dry hide, and passes the threads over and under with long fingers while the cloth grows by a hand's breadth and then another. Overhead an eye opens, bigger than the loom, and its light slides across the cloth like a lamp carried down a corridor. It passes over the three of you and keeps going.
+> They meet at a loom as wide as a country, strung across the dark. A gaunt gray figure sits at it, all bone and dry hide, and passes the threads over and under with long fingers while the cloth grows by a hand's breadth and then another. Overhead an eye opens, bigger than the loom, and its light slides across the cloth. It passes over the three of you and keeps going.
 
 > [!readaloud]
 > At the edge of the cloth three loose strands pay out, one toward each of you, and stop a finger's width from your chest. The rooms go dark, and then the loom, and the strands stay where they are while the dark begins to thin.

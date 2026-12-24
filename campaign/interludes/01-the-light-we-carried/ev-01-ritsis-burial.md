@@ -115,7 +115,7 @@ Brother Corvel stands at the head of the plot. The clerk's note named him, and h
 
 > [!qna]**Who sent for you?**
 >
-> > "A clerk came to the temple yesterday. I got her name from him, and what time to be here. I didn't ask who was paying."
+> > "One of the lord's clerks came to the temple yesterday, and he gave me her name and what time to be here. I didn't ask who was paying."
 
 > [!qna]**Did you know her?**
 >
