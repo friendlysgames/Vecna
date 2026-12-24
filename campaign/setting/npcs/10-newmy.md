@@ -47,6 +47,7 @@ Her contract holds her in place, because she cannot rest until the tomb falls an
 > - **If a fight starts:** She flees to her nook or hides. She never fights, and she casts *Prestidigitation* at will to clean. If Escher's assistants attack at the portico, she hides until it is over and then cleans up after everyone, the dead included.
 > - **If the party is rude:** She goes quiet and withdraws into her nook, and tells them nothing. If the party is kind, she walks them to the stair, wishes them a safe journey home, and asks them to wipe their boots on the way out.
 > - **Her nook:** She is distressed if anything in it is disturbed. If a character picks up the locket, she says "Please" once, in a voice that does not carry, and does not repeat it.
+> - **The flower:** As Eldon carries Ritsi's body past her, she lays a flower from the portico's planter in its wrappings, unseen.
 > - **After Chapter 1:** She stays, and the tomb stands. She asks nothing of the party and keeps the tomb swept for whoever comes next.
 > - **The party's secrets:** She asks nobody for one. If a character confides one to her, she promises to tell no one and means it, because the only people she could tell are the Dolindars, who are not resting right.
 > - **The tell:** She wipes at a speck as she talks, and she drifts a few inches off the floor when she is flustered.
