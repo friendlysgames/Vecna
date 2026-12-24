@@ -13,7 +13,7 @@
 >
 > #### Morana
 >
-> Morana is at her father's booth from the first moment, so before you read anything in this Event, turn to her player, tell them where Morana is standing and that the broker is her father, and ask what Morana does as the party walks up. Return to her player after every line Escher speaks about her or about the Wild Cards. The text decides nothing for her.
+> Morana is at her father's booth from the first moment, so before you read anything in this Event, turn to her player, tell them where Morana is standing and that the broker is her father, and ask what Morana does as the party walks up. Return to her player after every line Escher speaks about her or about the Wild Cards, because the text decides nothing for her.
 >
 > #### Ritsi
 >
@@ -21,7 +21,7 @@
 >
 > #### The Four Assistants
 >
-> Four vampire spawn work at the booth as Escher's assistants, and they plan to kill the party to win his favor, though Escher does not know. They know nothing about the Wild Cards. The pact stops them in the market, so they carry crates, fetch stools and say nothing important, and when the party leaves they follow along the walls to the Dolindar tomb, where the **Tomb of the Exiles** Event picks them up.
+> Four vampire spawn work at the booth as Escher's assistants, and they plan to kill the party to win his favor, though Escher does not know. They know nothing about the Wild Cards, and the pact stops them in the market, so they carry crates, fetch stools and say nothing important. When the party leaves, they follow along the walls to the Dolindar tomb, where the **Tomb of the Exiles** Event picks them up.
 
 ### The Walk In
 
@@ -51,20 +51,20 @@ Eldon has said that a market probably lies east of the graveyard, and with the g
 >
 > The old pacts among the vampire lords bind everything inside the market's walls, but they end at the gates and do not follow anyone out.
 >
-> Any attack, spell or other effect that would harm or restrain a creature inside the walls fails. The weapon stops a hand's width from its target, or the spell dies at the caster's fingertips. The attacker loses the action, Bonus Action or Reaction it used, but spends no spell slot. Nobody is hurt or punished, because the market simply refuses it.
+> Any attack, spell or other effect that would harm or restrain a creature inside the walls fails. The weapon stops a hand's width from its target, or the spell dies at the caster's fingertips. The attacker loses the action, Bonus Action or Reaction it used, but spends no spell slot. Nobody is hurt or punished, because the market refuses it.
 >
-> Harmless magic, theft, insults and bargaining all work normally. This applies to the party, to Escher's assistants and to everyone else.
+> The pact applies to the party, to Escher's assistants and to everyone else, while harmless magic, theft, insults and bargaining all work normally.
 
 A hand-lettered sign hangs at the back of the market above a booth, under a lantern burning a milk-white flame. It reads "Escher Belasco, Information and Intelligence. Inquire Within."
 
 ### Escher's Booth
 
-Hand the scene to Morana's player now, as described in the DM's Summary. When you are ready, read the following aloud:
+Hand the scene to Morana's player now, as described in the DM's Summary. When you're ready, read the following aloud:
 
 > [!readaloud]
 > The booth is a wide counter under a canvas awning, stacked with ledgers and half-burnt candles. Four pale assistants in gray waistcoats move about it, two of them carrying a crate between them. At the far end of the counter stands a young woman, close enough to hear every word.
 >
-> A lean man comes around the counter with his arms spreading wide. His long coat is worn thin at the cuffs, and the silk cravat at his throat has seen better decades.
+> A lean man comes around the counter with his arms spreading wide. His long coat is worn thin at the cuffs, the silk cravat at his throat has seen better decades, and he holds a pen like a conductor's baton.
 >
 > > "Living souls in the Corpse Market. How *deliciously* unusual. I am Escher, purveyor of information, keeper of secrets, and your best hope of finding what you seek. For a price, of course. Everything in Evernight has a price."
 
@@ -79,7 +79,7 @@ If Ritsi died in the gallery, Escher smells her blood on the party a moment late
 >
 > > "Business, when you're ready, and not before."
 
-Eldon leans toward the nearest character and speaks quietly, and if nobody has asked Escher about the way home within a minute, Eldon asks him politely whether he knows of a stable Crevice.
+Eldon leans toward the nearest character and speaks quietly. If nobody has asked Escher about the way home within a minute, Eldon asks him politely whether he knows of a stable Crevice.
 
 > [!readaloud]
 > > "I'd rather we kept our voices down. He's a great deal too pleased with himself, as far as I can tell, and I'd very much like to be wrong."
@@ -88,7 +88,7 @@ Eldon leans toward the nearest character and speaks quietly, and if nobody has a
 >
 > Escher Belasco (Neutral Evil, Human vampire spawn, he/him) :: A theatrical, bitter information broker who sells secrets and never takes gold.
 >
-> Escher is having the best evening he has had in years. He spreads his arms when he says his own name, fingers his frayed cuff when he thinks, and speaks to the crowd as if it were a house. When talk turns to price his voice goes flat and exact. He performs harder when Morana is in earshot, and he never looks directly at her for long.
+> Escher is having the best evening he has had in years. He spreads his arms when he says his own name, fingers his frayed cuff when he thinks, and addresses the crowd like an audience. When talk turns to price his voice goes flat and exact. He performs harder when Morana is in earshot, and he never looks directly at her for long.
 >
 > Conversation topics Escher is willing to discuss include:
 >
@@ -98,11 +98,11 @@ Eldon leans toward the nearest character and speaks quietly, and if nobody has a
 > - His past, only if pressed.
 > - The Wild Cards, with a question about Amanya first.
 >
-> He will not take gold, will not raise his voice in the market and will not say anything kind about Strahd.
+> He won't take gold, won't raise his voice in the market and won't say anything kind about Strahd.
 >
 > Any character who watches him while he talks about the price and makes a successful DC 15 Wisdom (Insight) check notices that he asks about the Wild Cards more often than a broker's curiosity explains.
 
-When Escher hears the name Amanyova, or sees the Sunsword's hilt, or when he asks for the party's names and Daelilah has not yet given hers, run **Escher and Amanya** below, then return here.
+When Escher hears the name Amanyova, or sees the Sunsword's hilt, or when he asks for the party's names and Daelilah hasn't yet given hers, run **Escher and Amanya** below, then return here.
 
 > [!qna]**What is this place?**
 >
@@ -154,11 +154,11 @@ The party chooses one price, Escher never refuses to bargain over which, and he 
 >
 > #### A Secret
 >
-> One character whispers a secret to Escher. It can be a character secret (The Forbidden Text, The Survivor's Debt, The Infernal Contract) or a secret learned in play, but not one the party has already spent. He listens, says "I shall keep it. I keep everything," and repeats it to no one. He does not perform while a character secret is told. The secret still counts as held toward Chapter 11, because it was not spent. Mark **Secret Paid**. If nobody has a secret to give, he moves on to the other two prices.
+> One character can whisper a secret to Escher. It can be a character secret (The Forbidden Text, The Survivor's Debt, The Infernal Contract) or a secret learned in play, but not one the party has already spent. He listens, says "I shall keep it. I keep everything," and repeats it to no one. He doesn't perform while a character secret is told. The secret still counts as held toward Chapter 11 because it was not spent, so mark **Secret Paid**. If nobody has a secret to give, he moves on to the other two prices.
 >
 > #### News of the Wild Cards
 >
-> The party tells him where the Wild Cards are and how they have fared, and he asks after Amanya first. The party can truthfully supply the following:
+> If the party tells him where the Wild Cards are and how they have fared, he asks after Amanya first. The party can truthfully supply the following:
 >
 > - Amanya, Ireena, Ismark, Dae and Hyalma are all alive and all at Van Richten's Academy of Monster Hunters.
 > - The Academy stands in Argynvostholt, the former fortress of the Order of the Silver Dragon, in Barovia. Barovia has rejoined Toril and Faerûn.
@@ -168,11 +168,11 @@ The party chooses one price, Escher never refuses to bargain over which, and he 
 > - Hyalma is Anya's father. Amanya and Ireena are Daelilah's parents. Dae and Ismark are Rudolph's.
 > - They are proud of the party and worried for it.
 >
-> The party knows no more of Strahd than that he fell, so they cannot give Escher his end, and he does not ask. Mark **Wild Cards Told**.
+> Mark **Wild Cards Told** once they have told him. The party knows no more of Strahd than that he fell, so they cannot give Escher his end, and he doesn't ask.
 >
 > #### A Favor
 >
-> If the party ever learns what became of Strahd, it comes back and tells him. He writes the promise in his ledger and reads it back to them, and nothing binds it but the ledger. Mark **Favor Owed**.
+> The favor is a promise that if the party ever learns what became of Strahd, it will come back and tell him. He writes the promise in his ledger and reads it back to them, and nothing binds it but the ledger, so mark **Favor Owed** when they agree.
 
 ### Escher and Amanya
 
@@ -223,7 +223,7 @@ If her player answers, Escher has a reply for each kind of answer:
 
 > [!qna]**She laughs**
 >
-> He claps once, delighted, and the crowd turns to look.
+> He claps once, and the crowd turns to look.
 >
 > > "A laugh! From a paladin, in the Corpse Market! I'd have paid for that. Consider the news of the Wild Cards enough between us, whatever I asked of you."
 
@@ -242,7 +242,7 @@ If any character asks him earnestly about the night or about Amanya, with no jok
 
 #### Where the Joke Returns
 
-He returns to it three times and then stops, because he knows when to leave a stage and is quite aware that the story is the best thing he owns. Never use more than these.
+He returns to the joke three times and then stops, because he knows when to leave a stage and the story is the best thing he owns, so never use more than these three.
 
 > [!gamemaster]**The Three Returns**
 >
@@ -250,7 +250,7 @@ He returns to it three times and then stops, because he knows when to leave a st
 > - **As he gives directions.** "Follow those directions exactly, my dear. Your father gave them just so, and I never once got lost."
 > - **As the party leaves.** "Do give him my love. He'll know which kind."
 >
-> If any return has already been used up by the party's questions, skip to the next. Further lines in the same vein, for any spare beat:
+> If the party's questions have already used up any return, skip to the next. Any of the following can stand in for one of the three:
 >
 > - "Warm hands, your father. Very sure of themselves."
 > - "He asked for so little, and I found I had so much to give."
@@ -302,7 +302,7 @@ After the price is paid, Escher gives the way home. Read the following aloud:
 >
 > > "The Dolindar tomb. You passed near it on your way here. It lies in the part of the graveyard that matches Neverwinter's Pauper's Graveyard. Look for the one house in the whole graveyard with a clean doorstep. The crevice is below, in the matriarch's burial chamber. The Dolindars never found a use for it, and their misery lingers. The housekeeper is a ghost called Newmy, and she troubles no one who is polite. Wipe your boots."
 
-Add the second return of the Amanya joke here, if it has not been spent. When the party turns to go, add the third. Then read the following aloud:
+Add the second return of the Amanya joke here, if you haven't used it. When the party turns to go, add the third. Then read the following aloud:
 
 > [!readaloud]
 > As you head for the gate, the four assistants look up from their work, one after another, and then go back to their crates.
@@ -328,7 +328,7 @@ The party leaves the market with directions to the Dolindar tomb, and Escher's f
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **The Tomb of the Exiles** Event. The four assistants catch up with the party at the tomb's door and attack there. Morana gains Vecna's Link in that Event, when she steps into the stable crevice.
+> Proceed to **The Tomb of the Exiles** Event, where the four assistants catch up with the party at the tomb's door and attack. Morana gains Vecna's Link in that Event, when she steps into the stable crevice.
 
 ## Overview
 

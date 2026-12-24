@@ -3,7 +3,7 @@
 > [!readaloud]
 > The middle one of the three doors in the north wall is shut, and a heavy padlock hangs from an iron hasp across it. The iron is clean and dark, with no rust and no dust, while the door and the stone around it are gray with both.
 
-The padlock is the newest object in C3, and behind the door a passage 5 feet wide runs 20 feet north to the cell, which measures 15 feet by 10 feet. Sarcelle Malinosh is the only occupant, and she hears the party working at the door long before she sees anyone.
+The padlock is the newest object in C3. Behind the door, a passage 5 feet wide runs 20 feet north to the cell, which measures 15 feet by 10 feet. Sarcelle Malinosh is the only occupant, and she hears the party working at the door long before she sees anyone.
 
 > [!exploration]**The Padlock**
 >
@@ -11,9 +11,9 @@ The padlock is the newest object in C3, and behind the door a passage 5 feet wid
 >
 > - **Keys:** Any one of the four keys carried by Oxtu, Hannel, Algra and Kendri opens the padlock.
 > - **Lock:** Any character who works at the padlock and makes a successful DC 18 Dexterity (Thieves' Tools) check opens it.
-> - **Force:** The stone around this door was badly set. Any character who pulls at the door and makes a successful DC 17 Strength (Athletics) check drags the door and its frame out of the wall in one piece.
+> - **Force:** The stone around this door is badly set. Any character who pulls at the door and makes a successful DC 17 Strength (Athletics) check drags the door and its frame out of the wall in one piece.
 >
-> Mark **Sarcelle Freed** as soon as the padlock is open or the door is out of the wall, and she is free from that moment whatever the party does next.
+> Mark **Sarcelle Freed** as soon as the padlock is open or the door is out of the wall. She is free from that moment, whatever the party does next.
 
 If the door is opened, read the following aloud:
 
@@ -23,7 +23,7 @@ If the door is opened, read the following aloud:
 When the party reaches the cell at the end of the passage, read the following aloud:
 
 > [!readaloud]
-> The cell is an old crypt, fifteen feet by ten, with a stone coffin lying open along the far wall and its lid leaned against the stone beside it. The coffin is heaped with gray blankets, and a tangle of black hair lifts above the rim, and below it a pale face appears, with eyes that move from your light to your hands and then to your faces.
+> The cell is an old crypt, fifteen feet by ten, with a stone coffin lying open along the far wall and its lid leaning against the stone beside it. The coffin is heaped with gray blankets. A tangle of black hair lifts above the rim, and below it a pale face appears, its eyes moving from your light to your hands and then to your faces.
 >
 > > "You're not them," she rasps. "Thank the gods, you're not them."
 
@@ -31,9 +31,9 @@ When the party reaches the cell at the end of the passage, read the following al
 >
 > Sarcelle Malinosh (Neutral, Human, she/her) :: A wild-magic sorcerer whose magic was stripped, who answers plain questions with predictions.
 >
-> Sarcelle sits cross-legged in her blankets and stares at a point just past the shoulder of whoever is speaking. She uses the statistics of a **Mage** with no Spellcasting trait until her magic returns, and she takes no part in a fight and stays in the coffin if one starts.
+> Sarcelle sits cross-legged in her blankets and stares at a point just past the shoulder of whoever is speaking. She uses the statistics of a **Mage** with no Spellcasting trait until her magic returns. She takes no part in a fight and stays in the coffin if one starts.
 >
-> Her predictions come as two flat statements, and she does not explain them. When one escapes she corrects herself with "No, that's... sorry." Use these in order, one each time the scene wants one:
+> Her predictions come as two flat statements, and she doesn't explain them. When one escapes she corrects herself with "No, that's... sorry." One escapes her after each of the first four questions she answers, in this order:
 >
 > 1. "A web is being woven, and you are standing in one of its threads."
 > 2. "Someone will open a door for you, and you'll wish it had stayed shut."
@@ -48,7 +48,7 @@ When the party reaches the cell at the end of the passage, read the following al
 > - Her lost magic.
 > - Getting out.
 >
-> She does not ask about anyone's private business, and she forgets what she is told as fast as she hears it.
+> She doesn't ask about anyone's private business, and she forgets what she's told as fast as she hears it.
 
 > [!qna]**Who are you?**
 >
@@ -80,7 +80,10 @@ When the party reaches the cell at the end of the passage, read the following al
 
 > [!exploration]**What Troubles Her**
 >
-> Any character who studies Sarcelle closely and asks what troubles her beyond the cell sees her stop mid-breath and look at them directly for the first time, and no check is needed. The same happens if the party has listened to two of her predictions without mocking them or pressing her to explain.
+> No check is needed. In either of these cases, Sarcelle stops mid-breath and looks directly at the party for the first time:
+>
+> - A character studies her closely and asks what troubles her beyond the cell.
+> - The party has listened to two of her predictions without mocking them or pressing her to explain.
 >
 > When it happens, read the following aloud.
 
@@ -95,11 +98,14 @@ When the party reaches the cell at the end of the passage, read the following al
 
 > [!gamemaster]**A Powerful Secret**
 >
-> Tell the player of the character who asked, "You have learned a powerful secret." Name it flatly and add it to the party's list as **Sarcelle's vision of the Whispered One weaving stolen secrets**.
+> Tell the players, "You have learned a powerful secret." Name it flatly and add it to the party's list as **Sarcelle's vision of the Whispered One weaving stolen secrets**.
 >
-> If it is the first secret the party has learned, confirm it and read **Explaining the Power of Secrets to Players** in the DM Guide aloud, and add that the party cannot spend a secret until the Link arrives in the **What the Eye Saw** Event, so it stays on the list until then.
+> If it is the first secret the party has learned:
+>
+> - Confirm it and read **Explaining the Power of Secrets to Players** in the DM Guide aloud.
+> - Add that the party cannot spend a secret until the Link arrives in the **What the Eye Saw** Event, so it stays on the list until then.
 
-If the party mocks her predictions or presses her to explain them, she retreats into riddles and withholds the vision in the cell, giving it instead in the **Home Again** Event once she is freed, home and recovered, and the party tells her about the vision they shared. If she is never freed, the secret is lost.
+If the party mocks her predictions or presses her to explain them, she retreats into riddles and withholds the vision in the cell. She gives it in the **Home Again** Event instead, once she is freed, home and recovered, and the party tells her about the vision they shared. If she is never freed, the secret is lost.
 
 ### Once She Is Free
 
@@ -110,11 +116,11 @@ If the party brings her out to C3, or opens the door and walks on without her, s
 >
 > > "I'll wait near the way out, where it's quiet."
 
-She goes to C1 when the way there is clear and waits. If the party asks her to, or takes her there, she goes out by the surface door and home to her apartment in Blacklake. She does not go west of C3.
+She goes to C1 when the way there is clear and waits. If the party asks her to, or takes her there, she goes out by the surface door and home to her apartment in Blacklake. She doesn't go west of C3.
 
 ### If the Door Is Never Opened
 
-If the padlock is still shut when the rite breaks, the fleeing cultists kill her in her cell, along with every other prisoner who is still locked up. Nothing in this room changes until then.
+If the padlock is still shut when the rite breaks, the fleeing cultists kill her in her cell, along with every other prisoner who is still locked up, and nothing in this room changes until then.
 
 ### After the Rite Has Broken
 
@@ -123,7 +129,7 @@ The cult has scattered by the time the party returns to the catacombs, and it ne
 If Sarcelle was freed, the cell is empty. If she was not, read the following aloud:
 
 > [!readaloud]
-> The padlock hangs open from its hasp, and the passage beyond is quiet. In the crypt the blankets lie heaped in the coffin as before, and Sarcelle lies among them with her face turned to the wall and does not move.
+> The padlock hangs open from its hasp, and the passage beyond is quiet. In the crypt the blankets are heaped in the coffin as before, and Sarcelle lies among them with her face turned to the wall, not moving.
 
 Her secret is lost, and her grimoire, if the party took it from her apartment in the **Four Empty Houses** Event, still holds her last written entry. The **Home Again** Event covers what the watch reports and what Neverember says.
 
