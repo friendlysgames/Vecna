@@ -13,7 +13,7 @@ When a character comes to the open southwest corner, read the following aloud:
 > [!readaloud]
 > You hear them before you see them, four people having the same argument at once. The floor of this long room has come up in waves, and the bookshelves ride it like boats, tilted every way, with more books on the ground than on the shelves. Four cultists stand in the thick of it with their arms full.
 >
-> Two ghouls are helping. One of them takes down a book, sniffs the spine, gives it a small lick, and files it with great care somewhere else. Against the north wall is a stone coffin in the shape of an open book, and somebody is using it to hold the ones they can't agree on.
+> Two ghouls are helping. One of them takes down a book, sniffs the spine, gives it a small lick, and files it with great care somewhere else. Against the north wall is a stone coffin in the shape of an open book, and the cultists stack the ones they can't agree on along its lid.
 
 > [!exploration]**The Coffin**
 >

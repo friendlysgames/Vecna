@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Hall**
 >
-> C26 is the hall where the rite is worked, and it measures 85 feet by 40 feet. The fight and the creatures' tactics belong to **The Sacrifice Gallery** Event, and this page describes only the room.
+> C26 is the hall where the rite is worked, and it measures 85 feet by 40 feet. The fight and the creatures' tactics are in **The Sacrifice Gallery** Event.
 >
 > - **Exits:** The door from **C23** is in the north wall and opens onto the west gallery. There is no other exit. No door in the hall seals, so a character can step back out at any time.
 > - **Light:** Lanterns burn along the walls, giving bright light with dim light 20 feet beyond.
@@ -46,8 +46,8 @@ The hall holds the people at work in **The Sacrifice Gallery** Event: Kendri Nex
 
 ### After the Rite Breaks
 
-The party returns from Evernight to an empty hall. The cultists have fled, the nothics have scattered, and the chant has stopped. The cage hangs open on its chain with nobody in it. The lanterns are still burning, and part of the east gallery has fallen in. Ritsi's body lies where she fell in **The Sacrifice Gallery** Event, and nothing else in the hall can be taken.
+The party returns from Evernight to an empty hall. The cultists have fled, the nothics have scattered, and the chant has stopped. The cage hangs open on its chain, empty. The lanterns are still burning, and part of the east gallery has fallen in. Ritsi's body lies where she fell in **The Sacrifice Gallery** Event, and nothing else in the hall can be taken.
 
-If a character goes down for Ritsi's body, the party carries her out. If nobody does, the watch brings her up that evening in the **Home Again** Event.
+If a character goes down for Ritsi's body, the party carries her out. If no character does, the watch brings her up that evening in the **Home Again** Event.
 
 There is no treasure here.

@@ -1,7 +1,7 @@
 # C6: Supply Room
 
 > [!readaloud]
-> This narrow storeroom smells of lamp oil. Shelves of stone run along the walls, stacked with crates and sacks, and coils of rope hang from pegs by the door. Everything in sight has been lined up, squared off and labeled. Above the door, in neat chalk capitals, a board reads "COUNT IT OUT. COUNT IT BACK." Underneath, in a different hand, somebody has added "or what, Oxtu?"
+> This narrow storeroom smells of lamp oil. Shelves of stone run along the walls, stacked with crates and sacks, and coils of rope hang from pegs by the door. Everything in sight has been lined up, squared off and labeled. Above the door, in neat chalk capitals, a board reads "COUNT IT OUT. COUNT IT BACK." Underneath, in a different hand, a second line adds "or what, Oxtu?"
 
 The door in the north wall of **C3: Uneven Chamber** is the only way in. The room is 15 feet by 10 feet and dark. Nobody is here, and a Short Rest is possible.
 
@@ -14,6 +14,6 @@ The door in the north wall of **C3: Uneven Chamber** is the only way in. The roo
 > Four stoppered bottles stand among the stores, and each wears the same tag in the same round hand: "Healing. Sign out with Oxtu."
 >
 > - A character who searches the shelves and makes a successful DC 13 Intelligence (Investigation) check finds two *Potions of Healing* among the boxes.
-> - Two *Potions of Poison* wearing the same tag are hidden behind a flour sack. A character who studies the bottles and makes a successful DC 15 Intelligence (Arcana) or Wisdom (Medicine) check can tell which are which. If nobody does, the first tagged potion a character drinks is a *Potion of Poison*.
+> - Two *Potions of Poison* wearing the same tag are hidden behind a flour sack. A character who studies the bottles and makes a successful DC 15 Intelligence (Arcana) or Wisdom (Medicine) check can tell which are which. If no character does, the first tagged potion a character drinks is a *Potion of Poison*.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

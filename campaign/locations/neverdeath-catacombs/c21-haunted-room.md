@@ -1,7 +1,7 @@
 # C21: Haunted Room
 
 > [!readaloud]
-> Somebody has painted an X across this door from corner to corner, and by the color and the way it has run, they didn't use paint. A single sandal lies on the threshold with its strap snapped. There's a skin of frost on the stone around the frame. Behind the door something is singing one very high note, and it doesn't stop for breath.
+> An X has been painted across this door from corner to corner, and by the color and the way it has run, it isn't paint. A single sandal lies on the threshold with its strap snapped. There's a skin of frost on the stone around the frame. Behind the door something is singing one high note, and it doesn't stop for breath.
 
 C21 measures 15 feet by 10 feet, and its only door, in the south side of **C23: Corridor**, isn't locked. A party that never opens the door never fights the wraiths.
 
@@ -19,7 +19,7 @@ When a character opens the door, read the following aloud:
 > **Creatures:** two **Wraiths**, bound to the urns and unable to leave the room.
 >
 > #### The Wraiths
-> At the start of combat, the Wraiths rise on either side of the door and attack the nearest character wearing cult robes or Vecna's symbol. If nobody does, they attack the character with the fewest hit points.
+> At the start of combat, the Wraiths rise on either side of the door and attack the nearest character wearing cult robes or Vecna's symbol. If no character does, they attack the character with the fewest hit points.
 >
 > Over the course of combat, the Wraiths will prioritize:
 > - A character in cult robes or with Vecna's symbol, over any other target.

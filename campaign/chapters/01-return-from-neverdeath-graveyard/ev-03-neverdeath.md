@@ -15,9 +15,9 @@
 Neverdeath Graveyard covers several square miles along the eastern edge of the city. A path leads from the gate through the Main Graveyard to Hallix, which stands close to the wall that divides it from the Pauper's Graveyard.
 
 > [!readaloud]
-> A notice on the gatepost says that the grounds are closed at dusk. Somebody has struck out "closed" and written "unwise." Inside, the rich have been trying to outdo each other for three hundred years. There are tombs with domes and tombs with columns, and one is built like a ship with a stone crew. Roots have got under all of it, and the whole grand avenue leans a little to the left.
+> A notice on the gatepost says that the grounds are closed at dusk, but "closed" has been struck out and "unwise" written over it. Inside, the rich have been trying to outdo each other for three hundred years. There are tombs with domes and tombs with columns, and one is built like a ship with a stone crew. Roots have got under all of it, and the whole grand avenue leans a little to the left.
 >
-> A dead man in a shroud is standing at the first crossing with his arms at his sides, like someone who has forgotten what he came in for. Farther on, two skeletons are walking around and around an obelisk. They've worn a ring in the turf. Neither they nor the dead man turn as you go by.
+> A dead man in a shroud is standing at the first crossing with his arms at his sides, like someone who has forgotten what he came in for. Farther on, two skeletons are walking around and around an obelisk. They've worn a ring in the turf. Neither they nor the dead man turns as you go by.
 
 They keep their distance and pursue nobody. If a character attacks one of them, it is destroyed within two rounds, and the party gains nothing from the fight.
 
@@ -29,7 +29,7 @@ They keep their distance and pursue nobody. If a character attacks one of them, 
 The double doors face north. Read the following aloud when the party reaches them:
 
 > [!readaloud]
-> Whoever used these iron doors last didn't bother to shut them, and there's a gap you could get a hand into. The chain still hangs from one of the handles, brown with rust. The padlock has been kicked into the nettles with its shackle snapped. The mud on the step has kept a boot print, and another on top of that, and another, some with the toes pointing in and some with the toes pointing out.
+> The iron doors aren't quite shut, and there's a gap you could get a hand into. The chain still hangs from one of the handles, brown with rust. The padlock has been kicked into the nettles with its shackle snapped. The mud on the step has kept a boot print, and another on top of that, and another, some with the toes pointing in and some with the toes pointing out.
 
 > [!exploration]**Reading the Door**
 >
@@ -59,4 +59,4 @@ The party reaches Hallix Mausoleum and finds its door broken.
 
 ## Summary
 
-Somebody broke the lock on Hallix Mausoleum not two weeks ago, and they've been coming and going ever since. We went in.
+The lock on Hallix Mausoleum was broken not two weeks ago, and people have been coming and going ever since. We went in.

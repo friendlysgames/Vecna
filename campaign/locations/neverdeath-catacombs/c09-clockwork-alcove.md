@@ -1,7 +1,7 @@
 # C9: Clockwork Alcove
 
 > [!readaloud]
-> This is where the guild put the things it was going to fix. Pipes lean in bundles all the way round the bend of the room, and cogs have been wedged into every crack in the walls, big ones, small ones and several with half their teeth gone. None of them touches another. A bat moved into one of them, some time ago, and it's still there, folded up very neatly, and quite dead.
+> This is where the guild put the things it was going to fix. Pipes lean in bundles all the way round the bend of the room, and cogs have been wedged into every crack in the walls, big ones, small ones and several with half their teeth gone. None of them touches another. A bat moved into one of them, some time ago, and it's still there, folded up neatly, and quite dead.
 
 The room is 15 feet by 10 feet, L-shaped and dark, and a door in the west wall leads to **C8: East Pressure Room**. Nobody is here. Nothing is of value, because the machinery is beyond repair and does nothing.
 

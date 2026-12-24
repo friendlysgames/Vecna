@@ -1,7 +1,7 @@
 # C11: Umberto's Cell
 
 > [!readaloud]
-> Someone is talking on the far side of this door. It's a hoarse little voice, and it's telling somebody at great length about a draft. Nobody answers it. The padlock is the size of a fist, and a tin bowl has been shoved halfway out through the gap at the bottom, still full, with a skin on it.
+> A hoarse little voice is talking on the far side of this door, telling someone at great length about a draft. No one answers it. The padlock is the size of a fist, and a tin bowl has been shoved halfway out through the gap at the bottom, still full, with a skin on it.
 
 Umberto Noblin is alone in there and has been for four nights. The cell is 15 feet by 10 feet, and the padlocked door to the southwest corner of **C7: Fountain Room** is the only way in or out. He hears anyone who touches the lock, and he stops talking.
 
@@ -18,7 +18,7 @@ Umberto Noblin is alone in there and has been for four nights. The cell is 15 fe
 When the door opens, read the following aloud:
 
 > [!readaloud]
-> The whole back wall is weeping, and the water has worn itself a channel to a drain in the corner. An elderly gnome has dragged his mattress to the only dry patch in the room, which is a little smaller than the mattress. He sits in the exact middle of it with his knees up and a gray blanket pulled over his head like a hood, and a beard to match pokes out underneath. On the wall beside him somebody has painted a staring eye, and somebody else has corrected it in chalk, with an arrow and the word "LEFT."
+> The whole back wall is weeping, and the water has worn itself a channel to a drain in the corner. An elderly gnome has dragged his mattress to the only dry patch in the room, which is a little smaller than the mattress. He sits in the exact middle of it with his knees up and a gray blanket pulled over his head like a hood, and a beard to match pokes out underneath. On the wall beside him the cult has painted a staring eye, and he has corrected it in chalk, with an arrow and the word "LEFT."
 >
 > > "If that's the soup, you can take it away again. If it isn't the soup, then... oh. Oh, I say. You aren't them at all."
 
@@ -26,9 +26,9 @@ When the door opens, read the following aloud:
 >
 > Umberto Noblin (Lawful Neutral, Gnome, he/him) :: A cold, wet, indignant historian who knows more about Vecna than anyone else alive and won't say so on an empty stomach.
 >
-> There are two Umbertos, and most of the fun is in the change from one to the other. The first complains in short, breathless bursts and hitches the blanket up before each one. The second appears when somebody has been kind to him and put food in his hands. He forgets the blanket, holds up a finger and starts explaining, slowly and beautifully, and he is worth listening to.
+> There are two Umbertos, and most of the fun is in the change from one to the other. The first complains in short, breathless bursts and hitches the blanket up before each one. The second appears once he has been shown kindness and given food. He forgets the blanket, holds up a finger and starts explaining, slowly and beautifully, and he is worth listening to.
 >
-> If the party bullies him, he shrinks from the nearest weapon and answers what he's asked, but nobody meets the second Umberto until a character is gentle with him. His research is the one thing he is proud of, and he'd sooner be hit than have it dragged out of him.
+> If the party bullies him, he shrinks from the nearest weapon and answers what he's asked, but the second Umberto never appears until a character is gentle with him. His research is the one thing he is proud of, and he'd sooner be hit than have it dragged out of him.
 >
 > He has the statistics of a **Mage** without the Spellcasting trait. In a fight he gets behind whoever is widest and tells them what they're doing wrong. He has never heard of the Wizards Three.
 >
@@ -74,9 +74,9 @@ When the door opens, read the following aloud:
 
 > [!exploration]**Supper**
 >
-> Any food will do, and no check is needed. Once the door is open and somebody has given him something to eat, he clears every crumb, wipes his fingers on the driest corner of the blanket, and tells the whole story at once. If the food is magical, from *Create Food and Water*, *Heroes' Feast* or anything of the kind, he shuts his eyes for the first mouthful and says, "Oh, it's *hot*. My dear fellow. Sit down, sit down, I'm going to tell you about Kas."
+> Any food will do, and no check is needed. Once the door is open and a character has given him something to eat, he clears every crumb, wipes his fingers on the driest corner of the blanket, and tells the whole story at once. If the food is magical, from *Create Food and Water*, *Heroes' Feast* or anything of the kind, he shuts his eyes for the first mouthful and says, "Oh, it's *hot*. My dear fellow. Sit down, sit down, I'm going to tell you about Kas."
 >
-> If someone passes him food while the door is still locked, he thanks them warmly and holds firm: "That's the nicest thing that has happened to me in this room. Get me out of it, and I'll tell you something worth the bread."
+> If a character passes him food while the door is still locked, he thanks them warmly and holds firm: "That's the nicest thing that has happened to me in this room. Get me out of it, and I'll tell you something worth the bread."
 
 When he has eaten, read the following aloud:
 
@@ -121,7 +121,7 @@ He is still in there when the rite breaks. The cultists kill him on their way ou
 If the party comes back afterward, a freed Umberto has left an empty room. If he was never freed, read the following aloud:
 
 > [!readaloud]
-> The padlock is off and the door is wide open. The bowl has been kicked across the floor. The old gnome lies on his dry patch with the blanket over him, and his chalk has rolled into the drain. He had got a good way along the wall with it. There are eleven numbered lines, very small and very neat, and the water has already taken the first six.
+> The padlock is off and the door is wide open. The bowl has been kicked across the floor. The old gnome lies on his dry patch with the blanket over him, and his chalk has rolled into the drain. He had got a good way along the wall with it. There are eleven numbered lines, small and neat, and the water has already taken the first six.
 
 The five that are left can be read, but they are references to books and page numbers, and they teach the party no secret. The **Home Again** Event covers what the watch reports.
 
