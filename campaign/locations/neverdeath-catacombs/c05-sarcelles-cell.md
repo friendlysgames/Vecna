@@ -113,7 +113,7 @@ If the party mocks her predictions or presses her to explain them, she retreats 
 
 > [!exploration]**The Grimoire**
 >
-> If a character gives Sarcelle the grimoire from her apartment, she turns straight to the last page, reads it and tears it out. She folds the page into the lid of the coffin and keeps the book. She can't cast from it until her magic returns. It counts as neither mocking nor pressing her, and nothing changes if nobody brings it.
+> If a character gives Sarcelle the grimoire from her apartment, she turns straight to the last page, reads it and tears it out. She tucks the page under the coffin lid and keeps the book. She can't cast from it until her magic returns. It counts as neither mocking nor pressing her, and nothing changes if nobody brings it.
 
 ### Once She Is Free
 

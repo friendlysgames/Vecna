@@ -27,7 +27,7 @@ While the nozzles run, the rain gives Disadvantage on Wisdom (Perception) checks
 >
 > The water in the basin stands up, and it talks like a jug being poured. A character who speaks Aquan hears:
 >
-> > "You have feet. The ones with the hand on their clothes have feet, and they kick with them. They kick our pipes because we scream. They have been here for weeks. Are you with them?"
+> > "There are some with a hand on their clothes. They kick our pipes, because we scream. They have been here for weeks. Are you with them?"
 
 > [!qna]**Who else is here?**
 >

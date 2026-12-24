@@ -16,7 +16,7 @@ B4 measures 25 feet by 15 feet. Two stairs rise through its north wall. The west
 > - ***Out of the Endless Prison*.** It is a tall book bound in black cloth, a scholar's study of Carceri. A collector would pay 500 gp for it.
 > - **A snow globe.** A tiny walled city stands inside it with steam rising off a river, and snow falls when it is turned. Any character who has lived in or visited Neverwinter recognizes the city. It is worth 350 gp.
 
-If **Eldon** is with the party, he reads the title of the book aloud and asks to hold it. He tells the party that he has hunted for a copy for years, and that he will buy it in Neverwinter if a character takes it. The **Home Again** Event pays him.
+If **Eldon** is with the party, he reads the title of the book aloud and asks to hold it. He tells the party that he has hunted for a copy for years, and that he will buy it in Neverwinter if a character takes it. The **Home Again** Event covers the sale.
 
 > [!gamemaster]**The Necklace**
 >

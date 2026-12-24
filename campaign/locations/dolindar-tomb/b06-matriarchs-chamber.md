@@ -87,7 +87,7 @@ Eldon waits in B5 against the wall beside the door, out of her sight, and does n
 > The hook always takes the farthest creature she can see. A character who is already beside her is dragged nowhere, so staying close to her means crossing no blades. A character who reaches the lever and lowers the blades ends the damage from crossing them, and a drag from the west wall then costs nothing. The lever's user draws her Swat reaction, as does any character who hits her within 10 feet.
 >
 > #### Phase 2
-> She uses Charge to reach the middle of the party, and then she swings with all four arms at everyone in reach, each at a different creature. She never picks a target and never holds back. She stops defending herself, and her AC is 13 instead of 16.
+> She uses Charge to reach the middle of the party, and then she swings with all four arms at everyone in reach, each at a different creature. She never holds back. She stops defending herself, and her AC is 13 instead of 16.
 >
 > #### Names
 > If a character says "Nolan" or "Evisha" to her in either phase, she says the same name back once, and the fight goes on as before.
@@ -168,7 +168,7 @@ Eldon comes in from B5 once the fight is over. Read the following aloud:
 > [!readaloud]
 > Eldon crouches at the edge of the light and holds his hand out to the warmth. He watches the crevice for a while before he speaks.
 >
-> > "This is it. It isn't moving, do you see? The other ones shake at the edges. This one's just... open. We can go home. Hold on, there's writing over the door. 'Kevetta Dolindar waits here for the door to open.'" He stops, and begins again more softly. "Oh. Oh, that's awful. Would you give me a minute? I want to write that down."
+> > "This is it. It isn't moving, do you see? The other ones shake at the edges. This one's just... open. We can go home. Hold on, there's writing over the door. 'Kevetta Dolindar waits here for the door to open.'" He stops, and begins again more softly. "Oh, that's awful. Would you give me a minute? I want to write that down."
 
 ### Morana's Link
 

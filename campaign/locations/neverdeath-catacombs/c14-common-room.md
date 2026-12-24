@@ -56,7 +56,7 @@ Any character who claims to belong to the cell and makes a successful DC 15 Char
 
 The font is an unholy shrine. A character who drinks from it and isn't a devotee of Vecna must succeed on a DC 17 Constitution saving throw or have the Poisoned condition for 1 hour.
 
-- If the character refuses or is poisoned, or if the check fails, Oxtu says "Seize them," and the fight begins.
+- If the character refuses or is poisoned, or if the Deception check failed, Oxtu says "Seize them," and the fight begins.
 - If the character drinks and isn't poisoned, Oxtu waves the party toward the north door, and the fanatics go back to their places.
 - If anyone in the party draws a weapon or casts a spell while in the room, the fight begins.
 

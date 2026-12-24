@@ -16,7 +16,7 @@ When a character opens the west door, read the following aloud:
 > [!readaloud]
 > After all that stone, here is a bedroom. It has a rug, and white sheets turned down at the corner, and good wax candles among the books beside the bed. A gaunt man in gray is writing at a heavy desk. His papers are sorted into piles, and every pile has a finger bone on top to hold it flat. He raises one of his own fingers without lifting his head, the way you'd ask a child to wait, and goes on to the end of the sentence.
 >
-> The tapestries are fine work. They show gray people eating other people. A ghoul stands in the corner on each side of the desk, as still as furniture. By the man's chair, where another man might keep a dog, crouches a lumpish gray thing with one enormous eye, and the eye has been on you since the door moved.
+> The tapestries are fine work. They show gray people eating other people. A ghoul stands in the corner on each side of the desk. By the man's chair, where another man might keep a dog, crouches a lumpish gray thing with one enormous eye, and the eye has been on you since the door moved.
 
 > [!social]**The Scholar at the Desk**
 >
@@ -136,7 +136,7 @@ Every name is true, but none of it points to where the cells' harvest goes after
 If Algra has come through the passage, Jerot is alert. He doesn't attempt the cover. Read the following aloud:
 
 > [!readaloud]
-> The man at the desk is already on his feet when the door opens, with his pen laid across the papers and his hands folded. The nothic stands in front of him, and the two ghouls have taken their places on either side of the desk. A woman in dark robes slips past him toward the west door.
+> The man at the desk is already on his feet when the door opens, with his pen laid across the papers and his hands folded. The nothic stands in front of him, and the two ghouls have taken their places on either side of the desk. A woman in dark robes is edging along the wall toward the door you came in by.
 >
 > > "I was told you were coming. I'd hoped to have a little longer. Don't touch the papers, please."
 
