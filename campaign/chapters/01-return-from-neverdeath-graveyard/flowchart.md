@@ -97,7 +97,7 @@ EVENT 1  The Lord Protector's Summons
 - **Ritsi Kept.** Her player has chosen to keep her. The nothics bring her down to 1 hit point, the rift takes her with the party, and Chapter 1.5 is skipped. Event 9 runs for five characters.
 - **Ritsi falls earlier.** If she dies in the fight, mark Ritsi Lost and skip her scene.
 
-### Event 7 to Event 8: The Market
+### Event 8: The Market
 
 - **Escher's house or the booth.** If the party accepts or follows, the price, the violin and the parting happen at his house. If it refuses, his ledger, violin and daughter are brought to the booth.
 - **The violin.** Morana's player decides whether she plays. A success earns "Adequate." A failure runs up to three stops. A refusal makes Escher play the bar himself. A line set at Session 0 skips the scene.
@@ -139,7 +139,7 @@ EVENT 1  The Lord Protector's Summons
 | Jerot Fled | Event 4, or Event 5 if he was never met | Event 10 |
 | Link Gained | Event 5, as the rite ends | Event 6, Chapter 2 |
 | Ritsi Lost | Event 5, or earlier if she falls in the fight | Events 6, 7 and 10, Chapter 1.5, Chapter 2 |
-| Ritsi Kept | Event 5, her player keeps her | Events 6, 9 and 10, Chapter 2 |
+| Ritsi Kept | Event 5, her player keeps her | Events 6, 7, 9 and 10, Chapter 2 |
 | Secret Paid | Event 8, the price is a secret | The Chapter 11 count |
 | Wild Cards Told | Event 8, the price is news of the Wild Cards | Chapter 5 |
 | Favor Owed | Event 8, the price is the favor | Chapter 5 |

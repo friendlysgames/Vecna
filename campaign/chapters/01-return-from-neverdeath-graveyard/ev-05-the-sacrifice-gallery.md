@@ -228,7 +228,7 @@ The fanatics scatter when the chant breaks and run for the surface, killing ever
 > Mark each outcome that occurs. Later events read them.
 >
 > - **Ritsi Lost**: Ritsi dies in this Event. Read by **What the Eye Saw**, **The Grave Pit**, **Home Again**, Chapter 1.5 and Chapter 2.
-> - **Ritsi Kept**: her player keeps her. Read by **What the Eye Saw**, **Home Again** and Chapter 2.
+> - **Ritsi Kept**: her player keeps her. Read by **What the Eye Saw**, **The Grave Pit**, **The Tomb of the Exiles**, **Home Again** and Chapter 2.
 > - **Link Gained**: Anya, Daelilah and Rudolph gain the Link as the rite ends. Read by **What the Eye Saw**, **The Tomb of the Exiles**, **Home Again** and Chapter 2.
 > - **Jerot Fled**: also marked here if the party never met him.
 
