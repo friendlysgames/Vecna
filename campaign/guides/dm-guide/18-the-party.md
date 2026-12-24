@@ -56,7 +56,7 @@ The campaign files give Kas no hold on Morana and do not say how the two relate,
 
 All four characters carry some thread to Strahd's world, which is why Chapter 5 should feel personal to the whole table. Daelilah's thread is blood and legacy. Morana's is her father's service to Strahd. Anya's secret traces back to the Amber Temple in Barovia, and her father is one of the heroes who destroyed Strahd. The campaign files say only that the others are tied in through the events of Chapter 1, so we have written nothing more.
 
-All four hold Vecna's Link, Morana included. It guides the party to each general and lets them bypass the protections around them, as described on **Vecna's Link**.
+All four hold Vecna's Link, Morana included. The other three gain it in Neverwinter, and she gains hers by stepping into the stable crevice in the Dolindar tomb, at the end of Chapter 1, when she shares the vision they had. It guides the party to each general and lets them bypass the protections around them, as described on **Vecna's Link**.
 
 Three of the four characters hold a secret: The Forbidden Text, The Survivor's Debt, and The Infernal Contract. Morana holds none, but she can learn and hold secrets in play, and she benefits fully from any secret the party spends. The rules are on **The Power of Secrets**.
 

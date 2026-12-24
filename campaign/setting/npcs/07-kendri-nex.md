@@ -45,7 +45,7 @@ The captive in the iron cage above her ritual is **Eldon Keyward**, a priest of 
 > - **Chapter 1, the fight:** She does not parley, flee or surrender. She opens with defensive magic, then bombards clusters of enemies, and she spends her nothics freely, even catching them in her own spells. If she is pressed she drops from the western gallery to the floor and keeps casting. The ritual ends if she is killed or reduced to 0 hit points, if any fanatic on the eastern gallery is killed or silenced, or if the party opens or dislodges the cage.
 > - **The keys:** She carries the keys to all four prisoner cells.
 > - **Kindness and hostility:** Neither changes her. A character who offers her a way out, or who threatens her, receives the same cold dismissal, and the only response she ever gives to violence is more violence. She is the one enemy in the chapter who cannot be talked down and does not pretend to be listening.
-> - **When it ends:** When the ritual is disrupted, reality tears open and the party and Eldon fall through a Crevice of Dusk into **Evernight**. The Link the party gains from the ritual is described under **Vecna's Link**. If she is still alive when it breaks, she stays behind among the freed nothics and is not seen again.
+> - **When it ends:** When the ritual is disrupted, reality tears open and the party and Eldon fall through a Crevice of Dusk into **Evernight**. The Link that Anya, Daelilah and Rudolph gain from the ritual is described under **Vecna's Link**. If she is still alive when it breaks, she stays behind among the freed nothics and is not seen again.
 > - **The party's secrets:** She treats every secret as an offering, and the people who carry them as vessels. If a character speaks of a secret in her hearing, she does not turn her head, but the chant steadies for a line, as though she were counting them. It changes nothing she does.
 > - **The tell:** Her arms stay spread while she talks, and she resumes the chant in the middle of a sentence. Her chant is also a gauge. When the party touches any of the three things that end the rite, it stutters for half a beat, and she answers the stutter with an order to the guards.
 
@@ -58,7 +58,7 @@ The captive in the iron cage above her ritual is **Eldon Keyward**, a priest of 
 
 ## Voice
 
-*A cold, formal officiant who speaks in short rulings over the sound of her own chanting and does not wait for an answer.*
+*A cold, formal officiant who speaks in short verdicts over the sound of her own chanting and does not wait for an answer.*
 
 - **Sound:** Level, carrying and formal, the voice of someone used to being heard above a chant. It never rises with anger. It slows and sharpens, and it drops to a hush on the name of the Whispered One, with the beat of the chant under every sentence.
 - **Sentence shape:** Short, complete declaratives of about 10 to 14 words, orders and verdicts, with no contractions. She says a thing and then says it again in different words, like a liturgy, and she rarely asks a question. She does not let a sentence trail off, except when the chant takes her back mid-line.

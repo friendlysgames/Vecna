@@ -461,9 +461,7 @@ She copies *Spell Scrolls* to order **(new)**, any spell on the 2024 lists.
 
 ## 11. For you to decide
 
-1. **Krysocol's curse (Chapter 8).** The item can't be taken off without *Remove Curse*. The write-up also turns a wearer into a lemure for good, and the plan drops that. Confirm.
-2. **The Light property on the Blade of the Redeemed (Chapter 5).** It lets Daelilah fight with the Blade and the Sunsword together, as Amanya did. Approve it, or drop it.
-3. **The shop stock and prices (section 9).** Check that the stock and the prices look right.
+Nothing is open.
 
 ---
 
