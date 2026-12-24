@@ -2,13 +2,13 @@
 
 ## What the Chapter Is For
 
-***A first chapter with no general.*** The party meets Vecna's methods before it meets his generals. The cult harvests secrets from captives, and the vision in the fall shows the same harvest on every plane. The chapter has no general, so the table learns what the campaign is about and what its choices cost before any boss asks anything of it.
+***A first chapter with no general.*** The party meets Vecna's methods before it meets his generals. The cult harvests secrets from captives, and the vision in the fall shows the same harvest on every plane. The table learns what the campaign is about and what its choices cost before any general appears.
 
-***Freed means safe, locked means dead.*** The prisoners follow one rule that the table can see from the first cell. A prisoner whose padlock is open is never touched again, and a prisoner still locked up dies when the rite breaks. Six warnings sit on the one route the party must walk, so a party that skips the cells has seen what it is skipping.
+***Freed means safe, locked means dead.*** The prisoners follow one rule that the table can see from the first cell. A prisoner whose padlock is open is never touched again, and a prisoner still locked up dies when the rite breaks. Six warnings sit on the one route the party must walk, so a party that skips the cells has still seen the warnings.
 
-***A clock that cannot be missed or abused.*** Nothing is timed until a character steps into C26. After that the rite runs six rounds, whatever the party does. This lets the party explore with no pressure, take a Long Rest and still return to a rite that is going, and then makes the hall the tense scene it should be.
+***A clock that cannot be missed or abused.*** Nothing is timed until a character steps into C26. After that the rite runs six rounds, whatever the party does. The party can explore without pressure and take a Long Rest, and the rite is still going when it returns. Once a character steps in, the six rounds make the hall tense.
 
-***Four things the chapter hands over.*** The party gains Vecna's Link, learns the Power of Secrets from the first secret it hears, loses Ritsi, and gains Morana. Each has its own scene, and none shares a scene with another, so none is lost behind the rest.
+***Four things the chapter hands over.*** The party gains Vecna's Link, learns the Power of Secrets from the first secret it hears, loses Ritsi, and gains Morana. Each has its own scene, so none is lost behind the others.
 
 ## Pacing by Session
 
@@ -43,7 +43,7 @@ A table that wants three sessions can merge Sessions 3 and 4 by cutting as the n
 - **The count in C26,** and the rule that no door seals.
 - **The first secret's explanation,** read aloud from the DM Guide.
 - **The vision and the choice of how the Link shows.** Event 6 is short and holds the only moment the table names its own Link.
-- **Escher's price and the directions.** Without them nobody goes home.
+- **Escher's price and the directions.** Without them the party has no way home.
 - **Morana's arrival and the Link at the crevice.**
 - **Event 10's Level Up,** and the rule that no spell returns Ritsi.
 
@@ -59,7 +59,7 @@ The chapter is built for four. The pit is built for three, and the pages already
 
 ***Ritsi.*** **Ritsi Lost** sends the party to Chapter 1.5 for her burial. The flower on her grave is the one Eldon asked Newmy for. **Ritsi Kept** skips Chapter 1.5, and the party stays at five.
 
-***The Link.*** The Link is in place, and it points nowhere. Its guidance begins in Chapter 2, after the Wizards Three locate the first general.
+***The Link.*** The Link is in place but gives no direction yet. Its guidance begins in Chapter 2, after the Wizards Three locate the first general.
 
 ***Secrets.*** The three prisoners' secrets are the first the party learns. Secrets kept count toward the table in Chapter 11, and a secret paid to Escher still counts as kept. Umberto's account of Vecna and Kas names no Mordenkainen.
 
