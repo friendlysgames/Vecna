@@ -17,7 +17,7 @@ Working document for the DM. It is a blueprint, not chapter text: no read-aloud,
 | Four homes with a Key Clue behind a DC 15 check | Event 2: one clue per home needs no check | Nothing can stall (plan) |
 | Rooms C1 to C26 with boxed text close to the book | All 26 stay. Boxed text is new | Public repository (plan) |
 | Prisoners "may" die; Jerot "may" recur | Unfreed prisoners die, with six warnings; Jerot never appears again | User ruling |
-| Eldon, Escher and the market with no Morana | Morana is at Escher's booth from the first beat | User ruling |
+| Eldon, Escher and the market with no Morana | Escher meets the party alone at his booth. Morana is at his house, and the party meets her there | User ruling |
 | Escher an elf, with an open "favor" | Escher is a human vampire spawn; the favor is fixed | Facts sheet and plan |
 | Vision and Link in the ritual's last line | The Link comes in the gallery (Event 5) and Event 6 is the vision, its own scene; Morana gains her Link at B6 | User ruling |
 | "Loose Ends" for the DM to decide | Event 10 fixes every result and feeds Chapter 1.5, 2 and 5 | Zero-prep |
@@ -276,17 +276,17 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
 
 ### Event 8: The Corpse Market
 
-- **Scenes:** The Market; Escher's Booth; The Price; The Directions.
-- **Where:** the Corpse Market, east of Evernight's graveyard.
-- **Readaloud beats:** the market: gaps in the graveyard wall, torchlight, shrouds and stalls, undead haggling; Escher's greeting; Morana at the booth's end; the price; the reveal; the parting.
-- **Morana (plan, user ruling).** She is at Escher's booth from the first beat. The DM turns to her player at once and asks what Morana does. The text decides nothing for her. She hears everything.
-- **The four spawn (plan).** Escher's four assistants attend his booth. They want to kill the party to win his favor, Escher does not know, and they know nothing of the Wild Cards. They have served him for years without thanks. They plan to bring him a gift of dead travelers (proposed motive). They say nothing important and follow the party out after the directions.
+- **Scenes:** The Market; Escher's Booth; Escher and Amanya; The Invitation; Escher's House; The Short Rest; The Violin; The Price; The Directions; Morana's Leaving.
+- **Where:** the Corpse Market, east of Evernight's graveyard, and Escher's house at the end of a lane behind the booth.
+- **Readaloud beats:** the market: gaps in the graveyard wall, torchlight, shrouds and stalls, undead haggling; Escher's greeting at the booth; the invitation; the house; the violin; the price; the reveal; the parting.
+- **Morana (plan, user ruling).** She is not at the booth. She is in her father's house when the party arrives, and he has brought guests home without warning. Before the door is read, the DM tells her player where Morana is and asks what she is doing as the door opens. The text decides nothing for her, and the DM returns to her player after each line Escher speaks about her or about the Wild Cards. She hears the Amanya returns at the house for the first time.
+- **The four spawn (plan).** Escher's four assistants attend his booth. They want to kill the party to win his favor, Escher does not know, and they know nothing of the Wild Cards. They have served him for years without thanks. They plan to bring him a gift of dead travelers (proposed motive). They say nothing important. At the house they wait on the step, held by his word as host, and follow the party out after the directions.
 - **Social and qna:** Escher (fixed lines from NPC 09: his greeting, his account of Evernight and his answer about the way home). Topics:
   - What is this place? Fixed line: neutral ground, bound by pacts, violence forbidden.
   - How do we get home? Fixed line: he deals in secrets.
   - What is your price? (below)
-  - Who is she? (Morana: "my daughter"; he does not elaborate)
-  - Can we rest here? A Short Rest at the back bench costs nothing (proposed). There is no Long Rest.
+  - Is there anyone else here? "You'll meet her." (his daughter, at the house; he does not elaborate)
+  - Can we rest here? Not in the market. His house has a fire and chairs, and a Short Rest there costs nothing (proposed). No bed, and no Long Rest.
   - What do you know of the Wild Cards? He asks after Amanya first, and he jabs about how they abandoned him.
 - **The pact (proposed).** A character who strikes in the market finds the blow stopped. Nothing starts a fight here.
 - **Eldon.** He distrusts Escher ("too pleased with himself") and says so once. He asks the fixed question and keeps out of the bargaining.
@@ -294,11 +294,14 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
   1. **A secret.** One character tells him a secret. He keeps it and it still counts as held for Chapter 11 **(new)**. It may be a character secret or one learned in play, and not one already spent.
   2. **News of the Wild Cards.** Where they are and what became of them. He asks after Amanya first. The page lists only what the party's families supply (the Academy's Dean and Headmistress, and Amanya and Ireena), and invents nothing.
   3. **A favor.** If the party ever learns what became of Strahd, it tells him **(new)**.
-  He never refuses to bargain over which, and he never takes gold. The free bench is the only gift he gives.
+  He never refuses to bargain over which, and he never takes gold. The price is named at the booth. It is settled at his house, and the hospitality of the house is the only gift he gives.
+- **The invitation (user ruling).** Escher meets the party alone at his booth, teases Daelilah there, then invites everyone to his home for the Short Rest. If the party accepts or follows, it goes to the house. If the party declines, he sends an assistant for his ledger, his violin and his daughter, and the price, the violin and the parting all happen at the booth under the pact, with the party on stools.
+- **The violin (user ruling).** At the house, once the party has sat, Escher makes Morana play the slow movement for his guests. Her player decides whether she plays and makes a DC 20 Charisma (Performance) check. The check blocks and changes nothing mechanical. On a success he says "Adequate." and nothing more. On a failure he runs up to three humiliating stops, each pausing for her player, and takes the violin from her after the third or sooner if she puts it down. If she refuses, he plays the bar himself without a flaw. If a character steps in, he answers once and ends it. He is cruel in words only, and never touches her. The DM checks Session 0 lines with her player before the session, and skips the scene if a line is set.
+- **The assistants.** At the house they wait on the step.
 
 **Escher and Daelilah's father (plan).**
 
-- **The trigger.** He hears Amanyova or sees the Sunsword. If neither comes up, he remarks that she has her father's jaw. It always happens.
+- **The trigger.** He hears Amanyova or sees the Sunsword. If neither comes up, he remarks that she has her father's jaw. It always happens, at the booth.
 - **How he plays it.** He is having the best evening he has had in years. He never says it crudely, and each line is a compliment to Amanya aimed at the whole market. Nothing is described, and none leaves doubt about who was in charge. He is proud of it.
 - **Sample lines, for your approval:**
   - "Amanyova. *Amanyova.* Oh, my dear. I knew your father. Briefly, and then rather thoroughly."
@@ -307,13 +310,13 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
   - "Such a gentle man. Such a *firm* one."
   - "Do give him my love. He'll know which kind."
 - **The discovery.** He assumes it is an old family joke. Partway through he works out that Amanya never told anyone: "He never said? To *anyone*? Not the tortle, not the elf, not your *mother*? Oh, I have been a *secret*. I'm so flattered I could breathe." (Hyalma, Anya's father, is a tortle. Dae Goltorah, Rudolph's mother, is an elf.)
-- **It keeps coming back:** once in the bargaining, once as he gives directions, once as the party leaves. Then he stops.
+- **It keeps coming back:** at his house, once in the bargaining, once as he gives directions, once as the party leaves. Then he stops.
 - **If Daelilah's player answers,** he has a reply for each (proposed): anger, disbelief, a joke in return, stony silence. If she laughs, he is delighted and takes something off his price: news of the Wild Cards becomes enough by itself, whatever he asked.
 - **If someone asks seriously,** he drops it for one sentence: "He was kind to me, on a night when nobody was." Then he goes back to being awful.
-- **Morana** hears all of it. The text leaves her reaction to her player.
+- **Morana** hears the three returns at the house, and the DM looks to her player after each. The text leaves her reaction to her player.
 - It is not a powerful secret and does not count toward Chapter 11. In Chapter 5 the party meets Amanya and Ireena in the Academy courtyard, and that chapter has a passage for what happens if someone raises it.
 
-**How Morana leaves (plan).** Her player decides how, and Escher answers whichever she chooses. Sample lines (proposed, for approval):
+**How Morana leaves (plan).** Her player decides how, and Escher answers whichever she chooses, at his door (or at the booth if the party declined the house). Sample lines (proposed, for approval):
 
 | She does | Escher says | Outcome |
 |---|---|---|
@@ -322,14 +325,14 @@ Off the main route the warnings repeat: Eldon's open, empty cell (C18); Sarcelle
 | Says nothing | He fingers his cuff, turns a page of his ledger, and goes on as if nobody had spoken | Parting Silent |
 | Slips away unseen | Later, to the nearest customer: "I never had a daughter. I had an audience." | Parting Slipped |
 
-If her player sets nothing, Escher treats the silence as hers: Parting Silent.
+If her player sets nothing, Escher treats the silence as hers: Parting Silent. If she takes the violin when she leaves, Escher sees it and says nothing.
 
 - **The reveal.** After the price, he names the Dolindar tomb: in the matriarch's chamber, in the part of Evernight's graveyard that matches Neverwinter's Pauper's Graveyard. The party passed near it. The Dolindars were exiles who studied gates they could never use, and their misery lingers.
 - **Hazards:** none. **Secrets:** a price may spend one. **Outcomes:** Secret Paid, Wild Cards Told or Favor Owed; one of the four Parting outcomes.
-- **Rests:** Short Rest only (above).
+- **Rests:** Short Rest only, in Escher's house (above).
 - **Next Steps:** Event 9.
 - **Link:** none.
-- **Overview / Summary:** "The party finds a broker who sells the way home." / "Escher sells directions for secrets, not gold. We paid his price and learned the stable Crevice is in the Dolindar tomb."
+- **Overview / Summary:** "The party finds a broker who sells the way home." / "Escher sells directions for secrets, not gold. He took us to his house to rest, where we met his daughter Morana. We paid his price and learned the stable Crevice is in the Dolindar tomb."
 
 ### Event 9: The Tomb of the Exiles
 
@@ -607,7 +610,7 @@ The cast is whoever actually speaks. **Entry** means an NPC entry in `campaign/s
 | 11 | Oxtu | 4 | The lecture | none | Lines in the chapter text |
 | 12 | The water elemental | 4 | Three facts, in Aquan | none | Lines in the chapter text |
 | 13 | Shanzezim | 4 | Greeting, the pipes | 08 | Approved |
-| 14 | Escher Belasco | 8 | The price, the night, the parting | 09 | Approved |
+| 14 | Escher Belasco | 8 | The price, the night, the violin, the parting | 09 | Approved |
 | 15 | The four vampire spawn | 8, 9 | Group lines | none | Lines in the chapter text |
 | 16 | Newmy | 9 | Greeting, the Dolindars | 10 | Approved |
 | 17 | Morana Belasco | 8 to 10 | Player character. No lines | none | Player |
@@ -665,7 +668,7 @@ Numbers come from `encounter-builder` and the fight decisions. Bruising by defau
 | "Whether he is lying is for you to decide" (Neverember) | He is lying |
 | "Jerot may recur" | He never appears again |
 | "If the party struggles, you may steer them" | No other encounter in Evernight. Howls warn the party off |
-| "Escher may offer help as a gift" | The free bench is the only gift, and he jabs about being abandoned. The price is the exchange |
+| "Escher may offer help as a gift" | The hospitality of his house is the only gift, and he jabs about being abandoned. The price is the exchange |
 | "Escher can recur" | The favor is fixed: tell him what became of Strahd |
 | "They feel less threatened than invited" at the crevice | Cut |
 | "They now know the cults span the multiverse" | The vision shows it. The text names no Ritual |
@@ -689,7 +692,7 @@ Numbers come from `encounter-builder` and the fight decisions. Bruising by defau
 - **Daelilah.** The Sunsword draws the wights and wraiths. Escher's teasing is her thread in Event 8, and it is the chapter's lightest beat. The Survivor's Debt is untouched and the stranger is never named.
 - **Rudolph.** The Infernal Contract is untouched. DM 18 asks for chances to plan: the flood plan, the entry plan and the cell order serve him. His mother is the "elf" in Escher's lines.
 - **Ritsi.** A tabaxi sorcerer from a Barovian orphanage. The nothics maul her to death as the rift opens in Event 5. The text states no word, thought or act of hers. Her body is recovered from C26 in Event 10, and Chapter 1.5 is where the table grieves. Her player waits through the pit until Morana arrives.
-- **Morana.** Present from the first beat of Event 8. Her father is Escher. Her Link comes at B6 and she shares the vision. No secret. Her player decides every choice.
+- **Morana.** Met at Escher's house in Event 8, where he makes her play the violin. Her father is Escher. Her Link comes at B6 and she shares the vision. No secret. Her player decides every choice.
 - **Kas.** Nothing in Chapter 1 touches him except Umberto's account, which names no Mordenkainen.
 
 ### Link slots (no text written)
@@ -712,7 +715,7 @@ Each note answers: what was wrong, what replaced it, what it accomplishes. Writt
 2. **No clock until the last door.** The old chapter had none and told the DM to improvise. Replaced by an unmeasured night and a six-round clock in C26, after which the untried rite tears open by itself. Accomplishes: freedom to explore and tension at the end.
 3. **Unfreed prisoners die.** Replaced "may". Accomplishes: weight.
 4. **Ritsi's death.** Agreed beforehand and fixed in the rift. Accomplishes: a death with consent, and a funeral in Chapter 1.5.
-5. **Morana from the first beat.** Replaced an NPC-only market scene. Accomplishes: her player's agency over how she leaves.
+5. **Morana at her father's house.** Replaced an NPC-only market scene. Accomplishes: her player's agency over how she leaves, and a first look at the house she is leaving.
 6. **Escher and Amanya.** The only comedy in the chapter, delivered by a bitter man having his best evening in years. Accomplishes: a Daelilah beat that costs nothing in secrets.
 7. **The four spawn.** Replaced "assistants who follow". Accomplishes: a motive that needs no knowledge of the Wild Cards.
 8. **Exact secrets.** Replaced three DC checks with the approved entries. Accomplishes: wording the table can rely on.
@@ -735,7 +738,7 @@ Start -> Event 01 The Lord Protector's Summons
       -> Event 05 The Sacrifice Gallery  (C26; the count starts when a character steps in; tears open at round 6; Ritsi Lost; Link Gained as the rite breaks)
       -> Event 06 What the Eye Saw  (the vision, during the fall)
       -> Event 07 The Grave Pit  (Eldon)
-      -> Event 08 The Corpse Market  (Morana; Escher; price; parting)
+      -> Event 08 The Corpse Market  (Escher at the booth; invitation; his house, Morana, the violin; price; parting)
       -> Event 09 The Tomb of the Exiles  (B1 to B6; Long Rest in B2; Morana Linked)
       -> Event 10 Home Again  (who lived; thanks; the order; Level 11)
       -> Chapter 1.5 (if Ritsi Lost) or Chapter 2
@@ -762,7 +765,7 @@ User rulings are recorded first.
 | 3 | Morana gains her Link at B6 |
 | 4 | Unfreed prisoners die, after warnings |
 | 5 | The four spawn want to kill the party and know nothing of the Wild Cards |
-| 6 | Escher and Amanya as in the plan |
+| 6 | Escher and Amanya as in the plan. The first scene is at the booth, and the three returns are at his house |
 | 7 | All 26 rooms stay; any without a description get one |
 | 8 | Jerot has a standard 2024 stat block and never appears again |
 | 9 | The clock in C26: the count starts when anyone steps into the hall, and at the end of round 6 the untried rite tears open by itself (Vecna's order says only that the working is untried; the tearing follows from that). The result is the same rift. No door seals, Eldon is never harmed, and the rift takes the whole party, wherever they are in the catacombs **(new)** |
@@ -781,6 +784,7 @@ User rulings are recorded first.
 | 22 | The fight counts in section 8, and the rests (A4): a Long Rest only in C1 or outside the catacombs, at any time before someone enters C26, and a Long Rest in B2 after the B1 fight with Newmy keeping watch **(new)** |
 | 23 | Kendri starts the stanzas again from the beginning whenever the chant falters, so the rite is still going after a Long Rest **(new)** |
 | 24 | Every door, size and position in section 5 is read from the printed maps. There are no inferred exits |
+| 25 | Escher meets the party alone at his booth, teases Daelilah there, then invites everyone to his home for the Short Rest. Morana is at the house, and the party meets her there. He makes her play the violin (DC 20 Charisma (Performance)): "Adequate." on a success, up to three humiliating stops on a failure, and he plays the bar himself if she refuses. He is cruel in words only. If the party declines, he has the ledger, violin and Morana brought to the booth. Price, directions and partings happen at his house. If she takes the violin when she leaves, he sees it and says nothing. The assistants wait on the step |
 
 ### Open
 
