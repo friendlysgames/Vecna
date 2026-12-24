@@ -5,6 +5,8 @@ on:
     branches: [main, master, claude/new-session-vrhhwr]
     paths:
       - "campaign/**"
+      - "drafts/samples/**"
+      - "drafts/chapter-1-structure.md"
       - "drafts/chapter-5-structure.md"
       - "drafts/chapter-6-structure.md"
       - "drafts/chapter-4-structure.md"
