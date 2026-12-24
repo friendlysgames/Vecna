@@ -16,7 +16,7 @@ When a character opens the west door, read the following aloud:
 > [!readaloud]
 > After all that stone, here is a bedroom. It has a rug, and white sheets turned down at the corner, and good wax candles among the books beside the bed. A gaunt man in gray is writing at a heavy desk. His papers are sorted into piles, and every pile has a finger bone on top to hold it flat. He raises one of his own fingers without lifting his head, the way you'd ask a child to wait, and goes on to the end of the sentence.
 >
-> The tapestries are very fine. They show gray people eating other people. A ghoul stands in the corner on each side of the desk, as still as furniture. By the man's chair, where somebody else might keep a dog, crouches a lumpish gray thing with one enormous eye, and the eye has been on you since the door moved.
+> The tapestries are fine work. They show gray people eating other people. A ghoul stands in the corner on each side of the desk, as still as furniture. By the man's chair, where another man might keep a dog, crouches a lumpish gray thing with one enormous eye, and the eye has been on you since the door moved.
 
 > [!social]**The Scholar at the Desk**
 >

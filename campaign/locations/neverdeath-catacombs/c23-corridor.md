@@ -39,7 +39,7 @@ If the party kills her, nothing else in the corridor changes. If the party leave
 When a character reaches the south end of the west arm, read the following aloud:
 
 > [!readaloud]
-> The passage ends at an iron door, and the voice is just on the other side of it. Four niches have been cut into the wall here, with a candle in each, and somebody meant it to look solemn. They must have run out of dishes, because the candles are standing on kitchen saucers, and none of the saucers match. Three of the candles are out. The fourth is a blue bead of flame, swimming in its own wax.
+> The passage ends at an iron door, and the voice is just on the other side of it. Four niches have been cut into the wall here, with a candle in each, and the effect was meant to be solemn. The cultists must have run out of dishes, because the candles are standing on kitchen saucers, and none of the saucers match. Three of the candles are out. The fourth is a blue bead of flame, swimming in its own wax.
 >
 > A slate is propped on the floor underneath, with a line of chalk on it in plain Common.
 

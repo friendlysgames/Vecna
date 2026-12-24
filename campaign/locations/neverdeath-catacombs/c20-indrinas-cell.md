@@ -16,7 +16,7 @@ When a character comes to the door, read the following aloud:
 If the padlock is opened or the door is forced, read the following aloud:
 
 > [!readaloud]
-> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. In the exact middle of the shelf sits a woman with her back straight and her ankles crossed, the way people sit in somebody else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
+> Everything in here that could be made respectable has been. The straw mattress is squared to the edge of its stone shelf, and a loose slab has been stood in front of the bucket. In the exact middle of the shelf sits a woman with her back straight and her ankles crossed, like a guest in someone else's good chair. Her gown is torn at the hem, and her hair is losing an argument with its pins. She has wound a green silk scarf over her nose and mouth, and above it her eyes are red and don't blink.
 >
 > > "Tell your master he's had my answer six nights running, and it hasn't improved with rehearsal."
 >
@@ -28,7 +28,7 @@ If the padlock is opened or the door is forced, read the following aloud:
 >
 > Indrina Lamsensettle (Lawful Neutral, Human, she/her) :: A proud actor from Neverwinter's great houses who believes the Lord Protector had her taken.
 >
-> She studies each character in turn, and her first real question is whose people they are She adjusts her scarf before she answers anything that matters, and she touches her throat when she hears a threat. She never begs, never admits she is afraid and never gives a stranger Neverember's name.
+> She studies each character in turn, and her first real question is whose people they are. She adjusts her scarf before she answers anything that matters, and she touches her throat when she hears a threat. She never begs, never admits she is afraid and never gives a stranger Neverember's name.
 >
 > Conversation topics Indrina is willing to discuss include:
 >
@@ -108,7 +108,7 @@ If a character has named Neverember as the party's employer, Indrina says nothin
 >
 > > "Ask me again after I've slept in my own bed. I give nothing to his lordship's people on an empty stomach."
 
-She tells the secret the next day at her estate, in the **Home Again** Event, only if she is home safely and the party tells her what the cult was. The same holds if she is freed and nobody gives her a way to wash.
+She tells the secret the next day at her estate, in the **Home Again** Event, only if she is home safely and the party tells her what the cult was. The same holds if she is freed and no character gives her a way to wash.
 
 #### After the Secret
 

@@ -17,12 +17,12 @@
 >
 > - **Ritsi Lost** runs **Ritsi**. **Ritsi Kept** skips it, and the party is five characters.
 > - **Indrina Freed**, **Sarcelle Freed** and **Umberto Freed** each run a visit in **Who Came Home**. A prisoner who is not freed is dead, and the watch says so in **The Lord Protector's Thanks**.
-> - **Jerot Taken** and **Jerot Fled** give one line each in that report. If neither is marked, Jerot died, and the report gives his body.
+> - **Jerot Taken** and **Jerot Fled** give one line each in that report. If neither is marked, Jerot died, and the report says his body was found.
 > - **Order Seen** decides whether **The Order** is shown.
 
 ### The Nameless Tomb
 
-The crevice lets out into a nameless tomb in the Pauper's Graveyard in the middle of the afternoon on the first day, and nobody is about. Read the following aloud:
+The crevice lets out into a nameless tomb in the Pauper's Graveyard in the middle of the afternoon on the first day, and the graveyard is empty. Read the following aloud:
 
 > [!readaloud]
 > Warm air hits first, and it is full of the smell of cut grass. You stand inside a stone box barely wider than a wagon, with a rusted iron door standing open and sunlight lying in a long stripe across the flagstones. Letters have been chiseled over the doorway, deep and square: "Home Again, To Rest Forever." Past the door a dirt path runs between low gray headstones, packed so tight that the grass has given up between them. Beyond the headstones rises a high wall. A rook shouts from one of the stones, and somewhere over the wall a cart goes by.
@@ -84,7 +84,7 @@ Every freed prisoner is home. Umberto's note comes on the first evening, Sarcell
 If **Umberto Freed** is marked, a footman delivers a note on the first evening asking the party to supper at Umberto's townhouse in the City Core. If the party doesn't go, the footman comes back with 200 gp for each character, and any account Umberto still holds stays untold. If the party goes, read the following aloud:
 
 > [!readaloud]
-> The overturned chair in the sitting room is back on its legs. Somebody has pushed the books on the study floor into a pile and put a plate on top. In the kitchen, a bright stove has a new pot on it, and the table is set for as many as can fit. Umberto opens the door in a dry coat with his beard brushed and a napkin tucked into his collar already.
+> The overturned chair in the sitting room is back on its legs. The books from the study floor have been pushed into a pile with a plate on top. In the kitchen, a bright stove has a new pot on it, and the table is set for as many as can fit. Umberto opens the door in a dry coat with his beard brushed and a napkin tucked into his collar already.
 >
 > > "Ten minutes early, and I don't mind it. I have not been late for anything in forty years, and I have not been this hungry in my life. Come in, come in. There's soup, and it's *hot*, and I have views on it."
 
@@ -113,7 +113,7 @@ She listens to any answer. If she has not yet given her vision, she gives it now
 >
 > > "He was sitting in the dark, and there was so much of it. The Whispered One. Dry as an old root. And the lights were coming in to him from everywhere, thousands, like moths, and I thought, how pretty. Then one went by my ear, and it was talking. They all were. Every one was a thing somebody had sworn never to say. He took them out of the air and he plaited them, over and under, over and under, very patient. And when he tied off the end he screamed. He was happy. That's what the scream was. And everything I was standing on, the floor, the year, my own name, it all bent toward him."
 
-If the party mocked or pressed her and nobody tells her of the shared vision, she says, "Then come back when you've decided to believe me," and leaves, and the secret is not learned. If she gave her vision already, she says, "Good. Then I'm one of four and not one of one." In every case she looks at Anya longest before she goes. Read the following aloud:
+If the party mocked or pressed her and no character tells her of the shared vision, she says, "Then come back when you've decided to believe me," and leaves, and the secret is not learned. If she gave her vision already, she says, "Good. Then I'm one of four and not one of one." In every case she looks at Anya longest before she goes. Read the following aloud:
 
 > [!readaloud]
 > > "It will come back to you, the dream." She tucks the paper into her sleeve. "Some of my magic is returning, a hair each day. When there's enough, I'll look ahead for you, if you ask."
@@ -138,7 +138,7 @@ If she did not tell it, either because a character named Neverember as the party
 >
 > > "Our Lord Protector rules on the strength of a grandfather. Nasher Alagondar, the last true lord of Neverwinter, whose blood he says he carries. He doesn't. There isn't a drop. Somebody was paid to write that branch onto the tree, and I've found the man's ledger, and three genealogists who'll swear to it. He's a Waterdhavian with a very good coat."
 
-If nobody tells her what the cult was, she says only, "Tell his lordship I know whose door the apes came through," and the secret is not learned. In every case she ends the visit with a request. Read the following aloud:
+If no character tells her what the cult was, she says only, "Tell his lordship I know whose door the apes came through," and the secret is not learned. In every case she ends the visit with a request. Read the following aloud:
 
 > [!readaloud]
 > > "He will feed you before he feeds me. When you've told him what I know, watch his hand, and tell me whether it goes to the cup."
@@ -159,7 +159,7 @@ If any character took *Out of the Endless Prison* from the Dolindar vault, he ad
 A villa clerk comes for the party at midday on the second day. If the party doesn't come, the clerk carries the deeds, keys, purses and rescue gold to its lodging. There is no audience, no letter and no **Claim Raised**, and **The Order** is shown at the same door. If the party comes, read the following aloud:
 
 > [!readaloud]
-> The audience chamber still has its cold hearth and its map table, though someone has cleared the maps and put out a long table of deeds, keys and fat leather purses. Guards line the walls. Three priests of Oghma stand with a captain of the watch behind Neverember, who crosses the floor to you with both hands out.
+> The audience chamber still has its cold hearth and its map table, though the maps are gone and a long table holds deeds, keys and fat leather purses. Guards line the walls. Three priests of Oghma stand with a captain of the watch behind Neverember, who crosses the floor to you with both hands out.
 >
 > > "My friends. Forgive the audience. I want it said in front of my advisers, so that no one can claim later it wasn't. The city is in your debt, and I would sooner pay it badly now than well never."
 
@@ -176,7 +176,7 @@ Neverember wrote for four graduates and counts five. He treats Morana as one mor
 >
 > > "I sent for four and the Academy has sent me five, which is a pleasant sort of error. Madam, your name, if you'd be so kind? The clerk can't write a deed without one."
 
-Whoever gives it is thanked. If nobody does, the clerk writes "a friend of Lady Stonepond" and the deed is hers. She receives a house, a key and 500 gp for expenses, like each character who hasn't yet taken that purse.
+Any character who gives it is thanked. If none does, the clerk writes "a friend of Lady Stonepond" and the deed is hers. She receives a house, a key and 500 gp for expenses, like each character who hasn't yet taken that purse.
 
 #### The Report
 
@@ -228,7 +228,7 @@ A character who tells him that Indrina says his descent from Nasher Alagondar is
 >
 > > "Six days in the dark would put stranger ideas than that in anyone's head. I've been called a fraud by dukes, my friends, and once by a high priest in his cups. None of them ever turned up with the paperwork."
 
-He then turns back to the people who were taken, stays pleasant and keeps the houses. A character who insults him, or who presses the question of his descent after this answer, is hostile.
+He then turns back to the people who were taken, stays pleasant and honors the houses. A character who insults him, or who presses the question of his descent after this answer, is hostile.
 
 > [!qna]**A character is hostile**
 >
@@ -240,7 +240,7 @@ From then on he calls them "the Academy's graduates," polite and formal in compa
 
 ### The Order
 
-If **Order Seen** is marked, nobody shows the sheet. If it is not, a wizard of the villa steps forward when the thanks are done. Read the following aloud:
+If **Order Seen** is marked, the sheet is not shown. If it is not, a wizard of the villa steps forward when the thanks are done. Read the following aloud:
 
 > [!readaloud]
 > A wizard in gray, his fingertips black with ink, comes forward holding one sheet by its edges.

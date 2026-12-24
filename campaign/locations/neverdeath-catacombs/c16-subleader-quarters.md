@@ -6,7 +6,7 @@
 >
 > The room has two versions, depending on what has happened in **C14**.
 >
-> - **Quiet:** Nobody has fought in C14, so Hannel and Algra are asleep on their cots. Read **The Sleepers**.
+> - **Quiet:** No fight has taken place in C14, so Hannel and Algra are asleep on their cots. Read **The Sleepers**.
 > - **Loud:** A fight has taken place in C14. Hannel went to C14 at the start of round 3 and Algra went to C25 by the secret passage, so C16 is empty. Read **The Empty Cots**.
 
 ### The Sleepers
@@ -14,7 +14,7 @@
 If the party opens the door while the mages sleep, read the following aloud:
 
 > [!readaloud]
-> Somebody in here snores like a kettle coming to the boil. This was a burial room, and the living have moved in on top of it. Robes are folded in the niches where the bones used to go, along with a pair of spectacles and a tin of mint lozenges, and the bones have been pushed into a corner under a blanket.
+> Something in here snores like a kettle coming to the boil. This was a burial room, and the living have moved in on top of it. Robes are folded in the niches where the bones used to go, along with a pair of spectacles and a tin of mint lozenges, and the bones have been pushed into a corner under a blanket.
 >
 > There are four cots along the north wall. The snoring comes from an elf on his back with his mouth wide open. In the next cot a human woman sleeps with one boot in her hand, and there's a heel-shaped dent in the plaster above the elf's head. Both of them have gone to bed in their robes, and each wears a string of small yellow teeth.
 
@@ -55,9 +55,9 @@ If the mages wake and Algra reaches **C25**, Jerot is alert when the party arriv
 If a fight in C14 woke the mages, read the following aloud as the party enters:
 
 > [!readaloud]
-> Whoever slept in here left at a run. Two of the four cots have their blankets on the floor, and mint lozenges crunch underfoot. A candle on one of the shelves hasn't finished smoking. In the south wall an urn has been turned halfway round, and beside it a slice of the wall stands open on a narrow black passage.
+> The people who slept in here left at a run. Two of the four cots have their blankets on the floor, and mint lozenges crunch underfoot. A candle on one of the shelves hasn't finished smoking. In the south wall an urn has been turned halfway round, and beside it a slice of the wall stands open on a narrow black passage.
 
-Nobody is here. The urn, the secret door and the passage to C25 work as described above. The door stands open, and Hannel and Algra are where the **C14** and **C25** pages put them. Hannel's spellbook lies on his cot, and the party can take it. The ring, the scroll and the gold are on the mages themselves.
+The room is empty. The urn, the secret door and the passage to C25 work as described above. The door stands open, and Hannel and Algra are where **C14** and **C25** put them. Hannel's spellbook lies on his cot, and the party can take it. The ring, the scroll and the gold are on the mages themselves.
 
 > [!gamemaster]**Jerot's Flight**
 >

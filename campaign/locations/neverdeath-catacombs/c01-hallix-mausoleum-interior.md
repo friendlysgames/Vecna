@@ -1,7 +1,7 @@
 # C1: Hallix Mausoleum Interior
 
 > [!readaloud]
-> The light from the doorway gets as far as the first coffin. There are six of them, three down each side, and somebody has levered off every lid without much care for where it landed. The dust in here is thick enough to lose a coin in, except for one path trodden clean through the middle. It goes straight to a stair at the back, and down.
+> The light from the doorway gets as far as the first coffin. There are six of them, three down each side, and every lid has been levered off without much care for where it landed. The dust in here is thick enough to lose a coin in, except for one path trodden clean through the middle. It goes straight to a stair at the back, and down.
 
 The double doors in the north wall open onto the surface, and the wide stair in the south wall goes down to **C2: Lower Mausoleum**. The room is dark and empty, unless the party made noise outside the mausoleum or has freed a prisoner.
 
@@ -21,12 +21,12 @@ If the party made loud noise or cast visible spells outside the mausoleum, the f
 
 The wights attack at once. The fight is the one described in **C2: Lower Mausoleum**, and it begins here. They follow no farther than this room.
 
-This room is the party's refuge. A Short Rest is possible here at any time, and so is a Long Rest, at any time before someone enters **C26: Sacrifice Gallery**.
+This room is the party's refuge. A Short Rest is possible here at any time, and so is a Long Rest, until someone enters **C26: Sacrifice Gallery**.
 
 A freed prisoner who is told to wait, or who is left alone, comes here when the way is clear and waits near the stair. If the party asks, the prisoner leaves by the surface door and goes home. If the tunnels shake when the rite breaks, a prisoner waiting here goes out by that door before the cultists flee through it.
 
 ### Home Again: Event-Conditional Section
 
-When the party returns, the cult has already passed through. A crowd has gone through here at a run, and the clean path has spread from wall to wall. Somebody lost a shoe on the stair and did not come back for it. Any creature the party left alive in the wight fight stays where it was left.
+When the party returns, the cult has already passed through. A crowd has gone through here at a run, and the clean path has spread from wall to wall. A shoe lies on the stair where its owner lost it and did not come back for it. Any creature the party left alive in the wight fight stays where it was left.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

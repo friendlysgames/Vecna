@@ -11,7 +11,7 @@
 When the party opens the west door of C13 and stands on the landing, read the following aloud:
 
 > [!readaloud]
-> The room below is long, warm and lit like a dinner party, with a lantern on an iron bracket every few paces. Benches and tables run in rows down the floor, and tapestries of an eye in a withered hand hang between the lamps. At the east end of the south wall a stone font like a small shrine fills slowly from a pipe. On the nearest table you can see a loaf with one bite out of it, a tipped mug, and a wedge of cheese on a plate by itself.
+> The room below is long, warm and lit like a dinner party, with a lantern on an iron bracket every few paces. Benches and tables run in rows down the floor, and tapestries of an eye in a withered hand hang between the lamps. At the east end of the south wall a stone font in the shape of a small shrine fills slowly from a pipe. On the nearest table sit a loaf with one bite out of it, a tipped mug, and a wedge of cheese on a plate by itself.
 >
 > Three robed cultists stand in a row in the middle of the floor, and the one at the end has crumbs down his front. A tall man in ornate vestments paces in front of them with his hands clasped behind him. The chant you have been following is clear in here, a low voice that rises through the stone, stops, and starts over.
 >

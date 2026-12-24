@@ -3,12 +3,12 @@
 > [!readaloud]
 > It is raining in here. The water comes down through rows of little brass roses set in the pipes overhead, and it drums on the stone and runs off along channels cut to carry it. This was a room for guests once. There's a wide round basin in the middle, with a ledge to sit on.
 >
-> Something in the basin has just turned over, the way a sleeper does, and the ripples are still slapping at the rim. Several of the pipes have been kicked out of shape. In the southwest corner, behind all that water, is a door with a padlock on it.
+> Something in the basin has just turned over like a sleeper, and the ripples are still slapping at the rim. Several of the pipes have been kicked out of shape. In the southwest corner, behind all that water, is a door with a padlock on it.
 
 If the pipes in **C8: East Pressure Room** are set to minimum, the nozzles are dry. Read the following aloud instead of the first two sentences:
 
 > [!readaloud]
-> Somebody has turned off the rain. Rows of little brass roses hang from the pipes overhead, and each one is letting go of its last few drops.
+> The rain has stopped. Rows of little brass roses hang from the pipes overhead, and each one is letting go of its last few drops.
 
 The room is 35 feet square and dark. The opening in the north leads to **C3: Uneven Chamber**. At the north end of the east wall a door leads to **C8: East Pressure Room**, and at the south end of the east wall a short stair and a door lead to **C10: Improvised Workshop**. A passage and door at the south end of the west wall lead to **C12: West Pressure Room**. The padlocked door in the southwest corner leads south to **C11: Umberto's Cell**. The basin is 25 feet deep.
 
@@ -21,7 +21,7 @@ While the nozzles run, the rain gives Disadvantage on Wisdom (Perception) checks
 > The elemental speaks only Aquan, and the weirds follow its lead. The weirds lie hidden in the water until someone comes near the ledge, and the elemental rises from the basin when the party enters.
 >
 > - **If a character speaks Aquan** and shows respect, by keeping back from the ledge and saying that the party stands against the cult, the elemental becomes indifferent and gives the three facts below. The weirds settle.
-> - **If nobody speaks Aquan,** the elemental cannot understand the party, though it watches. A party that stays more than 10 feet from the ledge with weapons lowered is left alone, and none of the three attacks it. It learns none of the facts. A character who steps within 10 feet of the ledge, enters the water or attacks any of the three starts the fight below.
+> - **If no character speaks Aquan,** the elemental cannot understand the party, though it watches. A party that stays more than 10 feet from the ledge with weapons lowered is left alone, and none of the three attacks it. It learns none of the facts. A character who steps within 10 feet of the ledge, enters the water or attacks any of the three starts the fight below.
 
 > [!qna]**What does it say?**
 >

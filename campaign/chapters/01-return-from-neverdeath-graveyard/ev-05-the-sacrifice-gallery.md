@@ -24,7 +24,7 @@
 
 The door of C26 is in the north wall and opens onto the west gallery, which is Kendri's own. **C26: Sacrifice Gallery** describes the hall, the cage and the way across.
 
-A character who opens the door a hand's width and watches from the threshold starts nothing. Nobody in the hall reacts, and the count has not begun. Read the following aloud:
+A character who opens the door a hand's width and watches from the threshold starts nothing. The hall does not react, and the count has not begun. Read the following aloud:
 
 > [!readaloud]
 > Through the gap comes a chant worn down to a rasp, the same phrase over and over with no pause between the repeats. Lamplight shows a stone floor that stops at an iron rail. A tall woman in silver-stitched robes stands at the rail with her back to the door and her arms held straight out to either side, and her fingers tick off the beats against the air, one after another, and begin again.

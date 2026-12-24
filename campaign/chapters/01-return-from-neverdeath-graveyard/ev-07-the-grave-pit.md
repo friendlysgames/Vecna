@@ -34,18 +34,18 @@
 
 ### Eldon's Coffin
 
-The voice belongs to Eldon Keyward. He takes no part in the fight, and he can't lift the lid from inside.
+The voice belongs to Eldon Keyward, who can't lift the lid from inside.
 
 - If a character spends an action to lever the lid up, with a tool, a weapon or magic, no check is needed and Eldon climbs out.
-- If nobody does, he kicks the lid loose at the end of the tenth round, a minute after the fight starts. If the party hasn't fought by then, he kicks loose a minute after the party wakes.
+- If no character does, he kicks the lid loose at the end of the tenth round, a minute after the fight starts. If the party hasn't fought by then, he kicks loose a minute after the party wakes.
 - Once he is out, Eldon casts *Cure Wounds* once on the most wounded character, even mid-fight. He has no other spell left. Afterward he crouches against the pit wall and stays there.
 
 ### The Ghouls
 
-Five **ghouls** prowl the rim. Nobody in the pit can count them until a character looks over the edge. When a character first looks, read the following aloud:
+Five **ghouls** prowl the rim. The party can't count them from the pit until a character looks over the edge. When a character first looks, read the following aloud:
 
 > [!readaloud]
-> Five ghouls stand along the edge, thin as rakes, their knuckles brushing the clay. Their nails are black and as long as spoons. They have been calling to one another across the pit in a language of clicks and gurgles, and all five stop together. The nearest drops onto all fours at the lip and leans out over you, sniffing. The others step apart to take the rest of the rim.
+> Five ghouls stand along the edge, thin as fence posts, their knuckles brushing the clay. Their nails are black and as long as spoons. They have been calling to one another across the pit in a language of clicks and gurgles, and all five stop together. The nearest drops onto all fours at the lip and leans out over you, sniffing. The others step apart to take the rest of the rim.
 
 > [!hazard]**The Grave Pit Ghouls**
 >
@@ -94,7 +94,7 @@ If **Notebook Kept** is not marked, he pats himself for it at every pause and wr
 
 > [!social]**Eldon Keyward**
 >
-> Eldon is rattled and very grateful, and he thanks each rescuer separately. He drops to a murmur whenever someone says Vecna's name. He answers anything the party asks him. He writes down what the party confides and repeats none of it.
+> Eldon is rattled and grateful, and he thanks each rescuer separately. He drops to a murmur whenever someone says Vecna's name. He answers anything the party asks him. He writes down what the party confides and repeats none of it.
 
 > [!qna]**What is a Crevice of Dusk?**
 >

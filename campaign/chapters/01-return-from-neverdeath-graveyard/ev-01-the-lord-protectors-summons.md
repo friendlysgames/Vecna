@@ -83,7 +83,7 @@ The priests have been waiting for their turn. The eldest does the talking, and t
 > > "We tried *Locate Creature*. We tried scrying. We did it for each of the four, and we did it twice, because I didn't care for the answer. It's Hallix Mausoleum, in Neverdeath Graveyard, every time. Then there's a sort of whirling dark, and then there's nothing at all. I've been looking through walls for forty years, and that one looked back."
 
 > [!readaloud]
-> > "Tell them about the cloaks," says the youngest. She doesn't, so he does. "There are people going in and out of the graveyard after dark. It's been two weeks now. The watch went and stood there for a night and saw an owl. And I went round to all four houses, on my own time, and there's necromancy at every one. There's only a breath of it. I couldn't follow it as far as the gate."
+> > "Tell them about the cloaks," says the youngest. The eldest doesn't, so he does. "There are people going in and out of the graveyard after dark. It's been two weeks now. The watch went and stood there for a night and saw an owl. And I went round to all four houses, on my own time, and there's necromancy at every one. There's only a breath of it. I couldn't follow it as far as the gate."
 
 > [!qna]**What is Hallix?**
 >

@@ -1,7 +1,7 @@
 # C18: Vacant Cell
 
 > [!readaloud]
-> The cell is ten feet wide and fifteen deep. An iron padlock hangs open from the hasp on the outside of the door. Two gray blankets lie in the far corner, folded square and stacked with their edges matched, and a wooden bucket stands upside down in front of them with a clean ring on its base where a cup or an inkwell once stood. On the wall beside it somebody has scratched five upright strokes in a row, evenly spaced, with the last one cut a little deeper than the rest.
+> The cell is ten feet wide and fifteen deep. An iron padlock hangs open from the hasp on the outside of the door. Two gray blankets lie in the far corner, folded square and stacked with their edges matched, and a wooden bucket stands upside down in front of them with a clean ring on its base where a cup or an inkwell once stood. On the wall beside it are scratched five upright strokes in a row, evenly spaced, with the last one cut a little deeper than the rest.
 
 C18 measures 10 feet by 15 feet, and nobody is here. Its only door is in the north side of **C23: Corridor**, and it stands open. Eldon Keyward was held here before the cult took him to the cage in **C26**, and the open padlock shows that the cell has been emptied for tonight's work.
 
