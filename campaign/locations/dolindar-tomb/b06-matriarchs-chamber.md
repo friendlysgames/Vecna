@@ -13,7 +13,7 @@ When a character stands in the doorway and looks in, read the following aloud:
 > - **The blades.** They fill the room east of the strip, corners included, and run 20 feet to the platform.
 > - **The platform.** It stands one step above the blades, against the middle of the east wall, 10 feet deep and 20 feet wide. The coffin stands on it. Moving up onto it costs no more than a normal step.
 > - **The lever.** An iron handle in a slot in the floor stands behind the coffin, against the east wall. A creature beside it can lower the blades or raise them as a Utilize action.
-> - **The coffin and the crevice.** The crevice lies under the coffin, and it shows only after the lid splits, when the stone opens along the whole length of the lid and 5 feet past it at each end. While Kevetta is in phase 1, the lid does not move for anybody, whatever a character does to it.
+> - **The coffin and the crevice.** The crevice lies under the coffin, and it shows only after the lid splits, when the stone opens along the whole length of the lid and 5 feet past it at each end. While Kevetta is in phase 1, the lid does not move, whatever a character does to it.
 > - **Alone.** The Help action does nothing here, as everywhere in the tomb.
 > - **The lintel.** Over the inside of the west door, cut in the stone, is a line that a character in the room can read once the fight is over: "Kevetta Dolindar waits here for the door to open."
 
@@ -27,11 +27,11 @@ When a character stands in the doorway and looks in, read the following aloud:
 >
 > Kevetta Dolindar (Neutral Evil, Lonely Sorrowsworn, she/her) :: A bound matriarch with four words left, who has been alone so long that all she knows is how to take hold of whoever comes in.
 >
-> She cannot be reasoned with, and she does not answer a question. She says "Stay." as a hook lands, "Cold." when somebody gets free, and "Nolan." and "Evisha." only at the end or after a character says one of those names to her. Between words her hooks scrape on the stone and a thin keening runs under the sound. The keening stops when somebody is close to her.
+> She cannot be reasoned with, and she does not answer a question. She says "Stay." as a hook lands, "Cold." when a held creature gets free, and "Nolan." and "Evisha." only at the end or after a character says one of those names to her. Between words her hooks scrape on the stone and a thin keening runs under the sound. The keening stops when a creature is close to her.
 >
 > She will not leave her platform until she is beaten, and then she will not leave the room.
 
-If a character stands in the doorway or steps into the room, Kevetta sees every creature in it. If the party opens the door and does nothing, she does the same, and the first hook goes to the character farthest from her. If the door is shut again, she goes back to scraping, and nothing in the tomb changes while the party waits.
+If a character stands in the doorway or steps into the room, Kevetta sees every creature in it. If the party opens the door and does nothing, she still sees every creature in the room, and the first hook goes to the character farthest from her. If the door is shut again, she goes back to scraping, and nothing in the tomb changes while the party waits.
 
 ## The Fight
 
@@ -100,7 +100,7 @@ Eldon waits in B5 against the wall beside the door, out of her sight, and does n
 When a hook is thrown and hits, read the following aloud:
 
 > [!readaloud]
-> The scraping stops and the keening stops with it. The long face comes slowly round and finds the doorway, and a hook crosses the room faster than anything that size should move. It sinks into the character farthest from the platform, and the arm behind it pulls back like a winch. A voice like a dry hinge pushes out one word.
+> The scraping stops and the keening stops with it. The long face comes slowly round and finds the doorway, and a hook is across the room before you see it leave. It sinks into the character farthest from the platform, and the arm behind it hauls back. A voice like a dry hinge pushes out one word.
 >
 > > "Stay."
 
@@ -127,8 +127,8 @@ When she reaches 0 Hit Points in phase 1, every condition on her ends, and anyon
 
 > [!exploration]**The Necklace**
 >
-> - **In phase 2,** any character within 30 feet who holds out the *Necklace of Adaptation* from **B4: Vault** as a Magic or Utilize action stops her at once. No check is made. She takes it in one hook, very carefully, walks back to her coffin and climbs in, and the light closes over her. The fight is over. She keeps the necklace.
-> - **In phase 1,** a character who holds it out turns her head toward it. She says "Cold." and attacks as before. The necklace is not used up.
+> - **In phase 2,** any character within 30 feet who holds out the *Necklace of Adaptation* from **B4: Vault** as a Magic or Utilize action stops her at once. No check is made. She takes it in one hook, gently, walks back to her coffin and climbs in, and the light closes over her. The fight is over. She keeps the necklace.
+> - **In phase 1,** she turns her head toward a necklace held out to her, says "Cold." and attacks as before. The necklace is not used up.
 > - **Anything else** from the vault, and her family's nameplates from **B3: Lost Dolindars**, gets no answer.
 > - **A Moment of Clarity.** If the party spends a secret on one here, the hint is that the gift made for the woman on the platform is in the vault.
 
@@ -152,7 +152,7 @@ When she reaches 0 Hit Points in phase 2, the fight is over. The crevice stays o
 
 ## If the Party Runs
 
-She does not follow anyone out of the room. If she is holding somebody, she keeps crushing them until they get free. She stays in the phase she was in, with the Hit Points she had left, and she regains all of them when the party finishes a Long Rest.
+She does not follow anyone out of the room. If she is holding a character, she keeps crushing that character until they get free. She stays in the phase she was in, with the Hit Points she had left, and she regains all of them when the party finishes a Long Rest.
 
 ## The Crevice
 
@@ -166,7 +166,7 @@ A character who steps into the light at either end of the crevice arrives in the
 Eldon comes in from B5 once the fight is over. Read the following aloud:
 
 > [!readaloud]
-> Eldon crouches at the edge of the light and holds his hand out to the warmth. He watches the edge of the crevice for a while before he speaks.
+> Eldon crouches at the edge of the light and holds his hand out to the warmth. He watches the crevice for a while before he speaks.
 >
 > > "It's steady. See how the edge doesn't breathe in and out the way the others did? This is the stable one, I'm nearly certain. And there's writing over the door. May I read it? 'Kevetta Dolindar waits here for the door to open.'" He stops, and begins again more softly. "I'd like to copy that down properly, if there's a minute."
 

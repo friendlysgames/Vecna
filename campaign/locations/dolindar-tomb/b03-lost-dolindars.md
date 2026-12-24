@@ -9,12 +9,12 @@ Two **Lost Sorrowsworn** are here, Evisha at the east wall and Nolan crouched in
 
 > [!exploration]**The East Wall**
 >
-> Any character who presses an ear to the east wall hears, very faint and a long way off, a scrape that answers each set of taps. It comes from beyond **B5**, from **B6: Matriarch's Chamber**.
+> Any character who presses an ear to the east wall hears, faint and a long way off, a scrape that answers each set of taps. It comes from beyond **B5**, from **B6: Matriarch's Chamber**.
 
 When Evisha attacks, read the following aloud:
 
 > [!readaloud]
-> The tapping stops in the middle of a count. The figure turns its head all the way round before the rest of it follows, and a shriek tears out of it that you feel in your teeth. It crosses the room faster than the rubble should allow.
+> The tapping stops in the middle of a count. The figure turns its head all the way round before the rest of it follows, and a shriek tears out of it that you feel in your teeth. It crosses the room over the rubble without slowing.
 
 > [!hazard]**The Lost Dolindars**
 >

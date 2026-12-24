@@ -3,7 +3,7 @@
 > [!readaloud]
 > The spiral stair lets out at the west end of a long hall that smells of beeswax and cold stone. Five stone slabs stand in the north wall and five in the south, each one set in its own alcove and polished until it throws your light back at you. A name is cut into every slab, and every name has been rubbed almost smooth. At the far end two doors stand in the east wall, one to the north and one to the south. From behind the north door comes a faint, patient tapping, three knocks and a pause, three knocks and a pause.
 
-The hall measures 60 feet by 20 feet. The slabs close ten alcoves, and the nine that hold anything hold only dust and old bone. A character who shoves a slab aside with a successful DC 12 Strength check sees that and nothing more. The easternmost slab in the south wall has no coffin behind it, and a scrap of parchment is pinned to it at head height that reads "Newmy's Room" in a very neat hand. The north door opens on a stair up to **B3: Lost Dolindars**, and the south door opens on a stair to **B4: Vault**.
+The hall measures 60 feet by 20 feet. The slabs close ten alcoves, and the nine that hold anything hold only dust and old bone. A character who shoves a slab aside with a successful DC 12 Strength check sees that and nothing more. The easternmost slab in the south wall has no coffin behind it, and a scrap of parchment pinned to it at head height reads "Newmy's Room" in a neat hand. The north door opens on a stair up to **B3: Lost Dolindars**, and the south door opens on a stair to **B4: Vault**.
 
 Newmy comes out of her slab when the party has been in the hall for a minute, or sooner if anyone speaks above a murmur. Read the following aloud:
 

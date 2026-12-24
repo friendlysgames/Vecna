@@ -1,7 +1,7 @@
 # B1: Portico
 
 > [!readaloud]
-> Every other doorstep in this stretch of the graveyard is choked with weeds, and this one has been swept down to the grain. Four short pillars hold up the roof of a small square house, and the flagstones between them are bare. Ash lies in a neat heap in each corner of the porch and nowhere else. Rings are cut into the pillars, each linked through the next, and a long stone planter by the step holds a row of pale flowers. A slate leans in the soil with two lines of careful handwriting, and above the door a name is cut in letters a foot high.
+> Every other doorstep in this stretch of the graveyard is choked with weeds, and this one has been swept down to the grain. Four short pillars hold up the roof of a small square house, and the flagstones between them are bare. Ash lies in a neat heap in each corner of the porch and nowhere else. Rings are cut into the pillars, each linked through the next, and a long stone planter by the step holds a row of pale flowers. A slate leans in the soil with two lines of careful handwriting, and above the door the name DOLINDAR is cut in letters a foot high.
 
 The portico measures 15 feet by 20 feet and fronts the house. The door is in the house's east wall, under the portico, and it is unlocked. Inside it a spiral stair drops 20 feet to **B2: Hall**. The pillars stand at the corners of the porch, and the roof is flat stone about 12 feet up.
 
@@ -10,7 +10,7 @@ The portico measures 15 feet by 20 feet and fronts the house. The door is in the
 
 > [!exploration]**The Rings**
 >
-> Any character who studies the pillars and makes a successful DC 13 Intelligence (Arcana) check recognizes the linked rings as a gate diagram, a chart of worlds joined by doors. Every ring is closed, and the whole chart was drawn by somebody who studied nothing else.
+> Any character who studies the pillars and makes a successful DC 13 Intelligence (Arcana) check recognizes the linked rings as a gate diagram, a chart of worlds joined by doors. Every ring is closed, and the whole chart was drawn by a scholar who studied nothing else.
 
 The flowers in the planter are pale, five-petaled and unremarkable, and they grow in gray ash-soil in a place where the sun never shines. They are worth nothing. **Eldon** asks **Newmy** for one in **B2: Hall**, and the planter is where she goes to fetch it.
 
@@ -23,7 +23,7 @@ Characters with a Passive Perception score of 15 or higher notice four pale shap
 When the attack starts, read the following aloud:
 
 > [!readaloud]
-> Something light lands on the roof edge above you, and then something else. Four pale figures in gray waistcoats are crouched along the lip of the roof with their fingers hooked over it. Two of them come down the pillars headfirst, as easily as a person comes down a stair, and one still has a folding stool under its arm. It sets the stool on the step before it does anything else. The other two stay flat against the roof and watch.
+> Something light lands on the roof edge above you, and then something else. Four pale figures in gray waistcoats are crouched along the lip of the roof with their fingers hooked over it. Two of them walk down the pillars headfirst, and one still has a folding stool under its arm. It sets the stool on the step before it does anything else. The other two stay flat against the roof and watch.
 >
 > > "Evening, travelers. Hold still, please. It's quicker for everyone."
 
