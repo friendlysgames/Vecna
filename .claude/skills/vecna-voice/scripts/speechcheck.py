@@ -45,7 +45,7 @@ def main():
     print(f"neat lists          {pct(sum(bool(TRIPLE.search(q)) for _, q in speeches))}   target under 15%")
     print(f"break off or fumble {pct(sum(bool(BROKEN.search(q)) for _, q in speeches))}   target over 25%")
     text = " ".join(q for _, q in speeches)
-    habits = {w: len(re.findall(rf"\\b{w}\\b", text, re.I)) for w in ("sorry", "you know", "I think", "never", "nobody", "somebody")}
+    habits = {w: len(re.findall(rf"\b{w}\b", text, re.I)) for w in ("sorry", "you know", "I think", "never", "nobody", "somebody")}
     print("habits              " + ", ".join(f"{k} {v}" for k, v in habits.items()))
     if verbose:
         for f, q in closers:
