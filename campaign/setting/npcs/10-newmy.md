@@ -42,7 +42,7 @@ Her contract holds her in place, because she cannot rest until the tomb falls an
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 1, the first scene:** She appears through the blank slab in the hall, takes the party for grave robbers and begs them not to be. If they are kind, she tells them that the Dolindars paid her enormous wages up front and that she cannot rest until her contract is complete, and she asks them to mind the floor.
+> - **Chapter 1, the first scene:** She appears through the blank slab in the hall, is startled by the party's feet and asks whether they have come to carry anything off. If they are kind, she tells them that the Dolindars paid her enormous wages up front and that she cannot rest until her contract is complete, and she asks them to mind the floor.
 > - **What she knows:** The Dolindars were lonely, scholarly people who could not leave, though she never knew why. Deeper in are "puzzle buttons" she has never dared to touch, and she does not know the answer to them. The Dolindars buried deeper "aren't resting right", and she has not gone that way in years.
 > - **If a fight starts:** She flees to her nook or hides. She never fights, and she casts *Prestidigitation* at will to clean. If Escher's assistants attack at the portico, she hides until it is over and then cleans up after everyone, the dead included.
 > - **If the party is rude:** She goes quiet and withdraws into her nook, and tells them nothing. If the party is kind, she walks them to the stair, wishes them a safe journey home, and asks them to wipe their boots on the way out.
@@ -73,9 +73,9 @@ Her contract holds her in place, because she cannot rest until the tomb falls an
 - **Signature phrases:** "Oh dear." "I do apologize." "If it's not too much trouble."
 - **Never:** She never raises her voice, never threatens anyone, and never speaks ill of the Dolindars. She never says that she wants her contract to end.
 - **Sample lines:**
-  - *Greeting:* "Oh dear! Visitors! I do apologize, I didn't hear you. You're not grave robbers, are you? The Dolindars were such lonely people. They deserve to rest in peace."
-  - *Business:* "If it's not too much trouble, would you mind wiping your boots? The floor, you see. It does show."
-  - *Compliment:* "Oh! You noticed? Thank you. Nobody notices. I do try, you know, though it's only dust."
-  - *The contract:* "They paid me ever so much, all at once. I couldn't rest if I tried. It says as long as the tomb stands, and it does stand."
-  - *The deeper tomb:* "Oh, I don't go down there. They aren't resting right, you see, and I'd rather not disturb them."
-  - *Under pressure:* "Oh no, oh no. Please, not in here. Fights make terrible messes."
+  - *Greeting:* "Oh! Oh, there are people. With feet. I do apologize for staring, I don't see feet very often. You haven't come to carry anything off, have you? The family would mind, and they do mind so politely."
+  - *Business:* "Oh, please do. If it's not too much trouble, the boots by the stair, in a row. I'll keep watch, I'm very good at it. I never get tired, you see. It's one of the few advantages."
+  - *Compliment:* "Oh! Do you really think so? I do the slabs with a little rag and a great deal of patience. Nobody has said so in, well. Ever, I think."
+  - *The contract:* "It's all in the contract, you see. It says 'as long as the tomb stands,' and I'm afraid I didn't read much past 'several lifetimes of wages.' Oh dear. I do wish I had."
+  - *The deeper tomb:* "After that is the matriarch's room, Madam Kevetta's, and I don't go near it. I hear something scrape over there, some days, like a rake on a path."
+  - *Under pressure:* "Oh no, not on the slabs. Please. Think of the polish."
