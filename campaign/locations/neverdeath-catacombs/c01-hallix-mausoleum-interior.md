@@ -17,7 +17,7 @@ The double doors in the north wall open onto the surface, and the wide stair in 
 If the party made loud noise or cast visible spells outside the mausoleum, the four wights of **C2: Lower Mausoleum** have climbed the stair and are waiting inside the doors. If the party was quiet, they stay in C2. When the doors open on waiting wights, read the following aloud:
 
 > [!readaloud]
-> Somebody is home. Four soldiers in black armor stand in a line across the tomb, two strides from the doors, and rust sifts down off them in the draft. None of them is breathing. Then all four heads tilt to the same angle, and their eyes light up, dull and red.
+> Somebody is home. Four soldiers in black armor stand in a line across the tomb, two strides from the doors, and rust sifts down off them in the draft. None of them is breathing. Then all four heads tilt to the same angle, and their eyes begin to glow, a dull red.
 
 The wights attack at once. The fight is the one described in **C2: Lower Mausoleum**, and it begins here. They follow no farther than this room.
 

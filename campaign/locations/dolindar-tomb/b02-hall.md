@@ -109,7 +109,7 @@ Eldon keeps the flower and carries it home. It is the flower on the grave in **T
 
 ### The Way On
 
-The tapping behind the north door comes from **B3: Lost Dolindars**, and the south door leads to **B4: Vault**. Both routes reach **B5: Puzzle Door**. If the party asks Newmy which way to go, she says, "I'd go by the south door. It's quieter,"
+The tapping behind the north door comes from **B3: Lost Dolindars**, and the south door leads to **B4: Vault**. Both routes reach **B5: Puzzle Door**. If the party asks Newmy which way to go, she says, "I'd go by the south door. It's quieter."
 
 ### The Tomb of the Exiles: Event-Conditional Section
 

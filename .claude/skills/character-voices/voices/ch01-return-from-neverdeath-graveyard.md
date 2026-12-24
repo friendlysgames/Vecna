@@ -180,7 +180,7 @@ Built from the NPC profile: Resonance (the face of the enemy's mundane operation
   - *Business:* "It's a report. It's going well, since you ask. We know it works. I just don't know how large we can make it."
   - *Lying:* "I'm not sure what you've been told. I'm a scholar, I'm down from Waterdeep, and I rent this room because it's quiet, or it was. I've nothing to do with the rest of them. Is there somebody I should be speaking to about this? Who sent you?"
   - *Cover broken:* "I see. Well, that's a pity, I was nearly finished. Maszundrin. They've got something for you."
-  - *Under pressure (bargaining):* "All right. You want to kill me, I understand that, but let's be sensible for a moment. I know where we meet. Waterdeep, Luskan, Baldur's Gate, Silverymoon. I know who carries the letters, there's a ferryman and there's a bookbinder. I can give you dates. I'll write it all down, if somebody will untie one of my hands."
+  - *Under pressure (bargaining):* "All right. You want to kill me, I understand that, but let's be sensible for a moment. I know where we meet. There's Waterdeep, and Luskan, and there's a house in Baldur's Gate, and one in Silverymoon. I know who carries the letters, it's a ferryman and a bookbinder. I can tell you when. I'll write it all down, if somebody will untie one of my hands."
 
 **How he differs from the others in this batch:** He and **Kendri Nex** may share a scene. Jerot speaks in short, level, polite sentences (6 to 22 words), uses contractions, answers questions and then bargains, and never swears. Kendri speaks in a few blunt lines (4 to 9 words), gives each once, never answers a question and never swears. **Umberto Noblin** is the opposite pole: rushed, apologetic, in love with his own subject.
 

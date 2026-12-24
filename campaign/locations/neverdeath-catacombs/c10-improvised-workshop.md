@@ -55,7 +55,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 >
 > > "Ah. Yes, I can tell you about the pipes. There are two rooms of wheels, one on each side of the fountain. If you open one of them all the way, nothing happens. The guild built it so. But if you open both, then the water comes up through the floor over there, where those men eat. They will be very wet, and they will come down here to see who did it. I will draw it for you. Where did I put the chalk?"
 >
-> If the party says yes, he draws the wheels for them on the back of a gear plate. They are then understood in 10 minutes with no check, as **The Pipes** in the area overview sets out. He gives this answer only when he is friendly, or when he has surrendered.
+> If the party lets him, he draws the wheels for them on the back of a gear plate. They are then understood in 10 minutes with no check, as **The Pipes** in the area overview sets out. He gives this answer only when he is friendly, or when he has surrendered.
 
 > [!qna]**The guild?**
 >

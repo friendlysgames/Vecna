@@ -16,7 +16,7 @@ When a character opens the west door, read the following aloud:
 > [!readaloud]
 > After all that stone, here is a bedroom. It has a rug, and white sheets turned down at the corner, and good wax candles among the books beside the bed. A gaunt man in gray is writing at a heavy desk. His papers are sorted into piles, and every pile has a finger bone on top to hold it flat. He raises one of his own fingers without lifting his head, the way you'd ask a child to wait, and goes on to the end of the sentence.
 >
-> The tapestries are fine work. They show gray people eating other people. A ghoul stands in the corner on each side of the desk. By the man's chair, where another man might keep a dog, crouches a lumpish gray thing with one enormous eye, and the eye has been on you since the door moved.
+> The tapestries are fine work. They show gray people eating other people. A ghoul stands in the corner on each side of the desk. By the man's chair crouches a lumpish gray thing with one enormous eye, and the eye has been on you since the door moved.
 
 > [!social]**The Scholar at the Desk**
 >
@@ -129,7 +129,7 @@ When he is conscious and bound, he bargains at once. Read the following aloud:
 > [!readaloud]
 > Jerot looks from one of you to the next until he finds whoever is nearest to being in charge. His voice is as level as it was across the desk.
 >
-> > "All right. You want to kill me, I understand that, but let's be sensible for a moment. I know where we meet. Waterdeep, Luskan, Baldur's Gate, Silverymoon. I know who carries the letters, there's a ferryman and there's a bookbinder. I can give you dates. I'll write it all down, if somebody will untie one of my hands."
+> > "All right. You want to kill me, I understand that, but let's be sensible for a moment. I know where we meet. There's Waterdeep, and Luskan, and there's a house in Baldur's Gate, and one in Silverymoon. I know who carries the letters, it's a ferryman and a bookbinder. I can tell you when. I'll write it all down, if somebody will untie one of my hands."
 
 Every name is true, but none of it points to where the cells' harvest goes after it leaves them, because no cell knows. The ferryman works at Luskan and the bookbinder at Baldur's Gate. If the party leaves him unbound or unwatched long enough to write a note, the note goes out and changes nothing the party will meet later. After the rite, Neverember's watch takes him into the holes in the **Home Again** Event.
 

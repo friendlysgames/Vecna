@@ -3,7 +3,7 @@
 > [!readaloud]
 > You've come out inside a wall. It's the big one that divides the two graveyards, and a passage has been hacked through the thickness of it, with the chippings left on the floor. The ceiling is eight feet up and still has the pick marks in it.
 >
-> A lantern hangs from a hook. Beyond it, four brass bells hang on leather straps across the way. There's a small one, a middling one and a great one, and then another off by itself with a crack down its side. The great bell has an eye engraved on it, in the palm of a withered hand. Under them hangs a white card, and its last line has been gone over twice in chalk. At the far end, a stair goes down toward lamplight.
+> A lantern hangs from a hook. Beyond it, four brass bells are strung on leather straps across the way. There's a small one, a middling one and a great one, and then another off by itself with a crack down its side. The great bell has an eye engraved on it, in the palm of a withered hand. Under them hangs a white card, and its last line has been gone over twice in chalk. At the far end, a stair goes down toward lamplight.
 
 The room is 15 feet by 10 feet and lit, and nobody is here. A door at the east end, with stairs climbing up, leads to the balcony of **C3: Uneven Chamber**. A door at the west end, with stairs descending, leads to **C14: Common Room**. The room has no way up to the surface.
 
@@ -11,7 +11,7 @@ The room is 15 feet by 10 feet and lit, and nobody is here. A door at the east e
 >
 > The card is written in plain Common by a tired instructor for new cultists, who keep forgetting:
 >
-> > "BELLS. Small one, ring it once, you're a servant of the Eye. Middle one, twice, that's a Tooth of Vecna. The big one is three rings and it's for the Thought of Vecna ONLY. You are not him. Ring when you arrive. Leave the cracked one alone. PELL."
+> > "BELLS. Small one, ring it once, you're a servant of the Eye. Middle one, twice, that's a Tooth of Vecna. The big one is three rings and it's for the Thought of Vecna ONLY. You are not him. Ring when you arrive. Leave the cracked one alone. PELL, THIS MEANS YOU."
 >
 > The fourth bell is cracked, and it gives only a flat clack. Any character who reads the card knows the patterns without a check.
 
