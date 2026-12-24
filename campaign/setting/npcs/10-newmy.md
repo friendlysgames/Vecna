@@ -42,12 +42,13 @@ Her contract holds her in place, because she cannot rest until the tomb falls an
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 1, the first scene:** She appears through the blank slab in the hall, is startled by the party's feet and asks whether they have come to carry anything off. If they are kind, she tells them that the Dolindars paid her enormous wages up front and that she cannot rest until her contract is complete, and she asks them to mind the floor.
-> - **What she knows:** The Dolindars were lonely, scholarly people who could not leave, though she never knew why. Deeper in are "puzzle buttons" she has never dared to touch, and she does not know the answer to them. The Dolindars buried deeper "aren't resting right", and she has not gone that way in years.
-> - **If a fight starts:** She flees to her nook or hides. She never fights, and she casts *Prestidigitation* at will to clean. If Escher's assistants attack at the portico, she hides until it is over and then cleans up after everyone, the dead included.
+> - **Chapter 1, the first scene:** She comes out of the blank slab in the hall with her broom, startled by the party's feet: "Oh! Oh, no, it's people. You've got feet! I'm sorry, I don't mean to stare, it's only that you've got them on the floor. You're not here to steal anything, are you? Only I'd have to ask you not to." If they are kind, she tells them "I'm Newmy. I clean. I look after the place, I mean, it's my job, I signed for it. They paid me the whole lot at the start, and it says I stay as long as the tomb stands. Oh dear. I thought that meant till I got old." She asks the party to put its boots by the stairs and offers to keep watch for a Long Rest: "Yes! Yes, of course you can, you look terrible. I'm sorry. I mean you look tired. If you could just put the boots by the stairs? I'll sit up. I don't sleep, so it's no trouble."
+> - **What she knows:** The Dolindars were scholars, "ever so polite", who studied gates and never went anywhere. Of the rooms below she says "There's the family's things, and there's a door with buttons on it, I've never touched it. And then it's Madam Kevetta's room. I don't go down there. I can hear her sometimes, she sort of scrapes. And there's the other two, they tap. I just turn up the sweeping, if I'm honest." She knows nothing of the answer to the door. About the vault she says "It's what they packed. For if they ever got to leave. I don't go in, it isn't mine," and she says Master Nolan made a necklace for Madam so she could breathe, wherever they ended up.
+> - **Neverwinter:** If a character mentions it, she goes still: "That's where I'm from. Is it... do they still have a man come round for the lamps? In the evenings, with the pole? No, it doesn't matter. I just wondered." If a character asks about the locket she shows a thin man with a lamplighter's pole: "He did our street. He used to do ours last, so he could stop for his supper."
+> - **If a fight starts:** She flees to her nook or hides. She never fights, and she casts *Prestidigitation* at will to clean. If a character draws a weapon in the hall she says "Oh, no, please, not in here! I've just done the floor!" and goes. If Escher's assistants attack at the portico, she hides until it is over and then cleans up after everyone, the dead included. Afterward she says "I heard shouting. I don't like shouting. I went and hid, I'm sorry, I should have come up. Is it very bad? Is it in the flowers?"
 > - **If the party is rude:** She goes quiet and withdraws into her nook, and tells them nothing. If the party is kind, she walks them to the stair, wishes them a safe journey home, and asks them to wipe their boots on the way out.
 > - **Her nook:** She is distressed if anything in it is disturbed. If a character picks up the locket, she says "Please" once, in a voice that does not carry, and does not repeat it.
-> - **The flower:** **Eldon Keyward** asks her for one flower from the portico's planter, for Ritsi, who died before the party reached Evernight. She gives him the best of them and apologizes that it isn't more.
+> - **The flower:** **Eldon Keyward** asks her for one flower from the portico's planter, for Ritsi, who died before the party reached Evernight. She says "Oh. Oh, yes. You wait there, I know which one," and gives him the best of them: "This one's the best of them. They don't grow very well, there isn't any sun. I'm sorry it's not bigger."
 > - **After Chapter 1:** She stays, and the tomb stands. She asks nothing of the party and keeps the tomb swept for whoever comes next.
 > - **The party's secrets:** She asks nobody for one. If a character confides one to her, she promises to tell no one and means it, because the only people she could tell are the Dolindars, who are not resting right.
 > - **The tell:** She wipes at a speck as she talks, and she drifts a few inches off the floor when she is flustered.
@@ -63,19 +64,18 @@ Her contract holds her in place, because she cannot rest until the tomb falls an
 
 *A flustered custodian who apologizes first, worries second, and reaches the answer once she is sure nobody is cross.*
 
-- **Fixed lines:** Her greeting, her three phrases and her line about fights keep the wording given below. The voice is built to fit them: short, broken and apologetic.
+- **Fixed lines:** Her greeting and her line about fights keep the wording given below. The voice is built to fit them: short, broken and apologetic.
 - **Sound:** Light, breathy and quick, with a flutter that rises when she is anxious. She trails off mid-thought and goes very quiet when frightened. Talking about the tomb's care steadies her, and she slows down.
-- **Sentence shape:** Short and broken, about 8 words, with apologies stacked up ahead of the point. She interrupts herself with "oh" and a fresh worry, and she often ends a sentence on a question. When she explains the tomb she manages a longer, calmer sentence of about 15 words.
-- **Word choice:** Polite and domestic: "dreadful", "mess", "tidy", "visitors". She says "the Dolindars" far more than "I", and she never uses a strong word.
-- **Swearing:** *Never · n/a · n/a.* Her worst word is "dreadful".
+- **Sentence shape:** Short and broken, about 3 to 14 words, with an apology ahead of the point ("I'm sorry, I don't mean to stare, it's only that..."). She corrects herself ("I'm sorry. I mean you look tired."), stops in the middle of a thought and ends a sentence on a question. When she talks about the tomb she manages longer, plainer sentences of about 20 words.
+- **Word choice:** Domestic and polite: "ever so", "the floor", "the family's things", "Madam Kevetta", "Master Nolan". She says "I'm sorry" and "I mean" more than anything else, and she never uses a strong word.
+- **Swearing:** *Never · n/a · n/a.* The strongest thing she says is "Oh, no, please, not in here!"
 - **Personality in speech:** She apologizes for things that are not her fault. Kindness makes her sentences plainer and warmer, and a compliment lifts her voice at once. She over-explains when she is afraid, and she retreats into worry about the floor when a subject is too much. She speaks of the Dolindars with loyalty and sadness.
 - **Quirks:** She wipes at a speck on the nearest surface as she talks, and she drifts a few inches off the floor when flustered.
-- **Signature phrases:** "Oh dear." "I do apologize." "If it's not too much trouble."
+- **Signature phrases:** "I'm sorry." "Oh dear." "I mean..."
 - **Never:** She never raises her voice, never threatens anyone, and never speaks ill of the Dolindars. She never says that she wants her contract to end.
 - **Sample lines:**
-  - *Greeting:* "Oh! Oh, there are people. With feet. I do apologize for staring, I don't see feet very often. You haven't come to carry anything off, have you? The family would mind, and they do mind so politely."
-  - *Business:* "Oh, please do. If it's not too much trouble, the boots by the stair, in a row. I'll keep watch, I'm very good at it. I never get tired, you see. It's one of the few advantages."
-  - *Compliment:* "Oh! Do you really think so? I do the slabs with a little rag and a great deal of patience. Nobody has said so in, well. Ever, I think."
-  - *The contract:* "It's all in the contract, you see. It says 'as long as the tomb stands,' and I'm afraid I didn't read much past 'several lifetimes of wages.' Oh dear. I do wish I had."
-  - *The deeper tomb:* "After that is the matriarch's room, Madam Kevetta's, and I don't go near it. I hear something scrape over there, some days, like a rake on a path."
-  - *Under pressure:* "Oh no, not on the slabs. Please. Think of the polish."
+  - *Greeting:* "Oh! Oh, no, it's people. You've got feet! I'm sorry, I don't mean to stare, it's only that you've got them on the floor. You're not here to steal anything, are you? Only I'd have to ask you not to."
+  - *Resting:* "Yes! Yes, of course you can, you look terrible. I'm sorry. I mean you look tired. If you could just put the boots by the stairs? I'll sit up. I don't sleep, so it's no trouble."
+  - *Compliment:* "Do you think so? Really? I do them every day, I've got a cloth for it. Nobody's ever said. I mean, there's nobody to say it."
+  - *The contract:* "I'm Newmy. I clean. I look after the place, I mean, it's my job, I signed for it. They paid me the whole lot at the start, and it says I stay as long as the tomb stands. Oh dear. I thought that meant till I got old."
+  - *Under pressure:* "Oh, no, please, not in here! I've just done the floor!"
