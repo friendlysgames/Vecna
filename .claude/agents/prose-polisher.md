@@ -53,7 +53,7 @@ Group findings by severity as defined in the deslop skill:
 - **Medium** — patterns that weaken writing (W3 em-dashes, W7 passive voice, W8 hedging, W11 mechanical transitions, W26 uncontracted forms)
 - **Low** — statistical patterns (W20 "very", W28 repetitive words, W29 sentence length uniformity)
 
-**Exemption:** Quoted character dialogue is fully exempt from W-codes and empty-adverb rules. Formal or idiosyncratic speech inside quotation marks is intentional character voice — do not flag it.
+**Dialogue:** Quoted speech is exempt from the W-codes for grammar, hedging, contractions and empty adverbs, because people talk that way. It is **not** exempt from AI patterns. Check every speech against "Speech that sounds written" in `vecna-voice` section 5: closing buttons, everyone witty in the same way, clipped setup-and-punchline chains, perfect answers, matched pairs, neat lists, polished comparisons. Rewrite what fails in the character's approved voice, keep every fact the line carries, and list each changed line in the report. Leave a line alone only when the brief says it is approved word for word. If the same line appears on several pages or in an NPC entry, report it so that all copies change together.
 
 ---
 
