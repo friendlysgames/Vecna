@@ -168,7 +168,7 @@ Eldon comes in from B5 once the fight is over. Read the following aloud:
 > [!readaloud]
 > Eldon crouches at the edge of the light and holds his hand out to the warmth. He watches the crevice for a while before he speaks.
 >
-> > "It's steady. See how the edge doesn't breathe in and out the way the others did? This is the stable one, I'm nearly certain. And there's writing over the door. May I read it? 'Kevetta Dolindar waits here for the door to open.'" He stops, and begins again more softly. "I'd like to copy that down properly, if there's a minute."
+> > "This is it. It isn't moving, do you see? The other ones shake at the edges. This one's just... open. We can go home. Hold on, there's writing over the door. 'Kevetta Dolindar waits here for the door to open.'" He stops, and begins again more softly. "Oh. Oh, that's awful. Would you give me a minute? I want to write that down."
 
 ### Morana's Link
 

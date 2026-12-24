@@ -22,19 +22,19 @@ When a character comes to the open southwest corner, read the following aloud:
 The fanatics are in the middle of a quarrel. Read the following aloud:
 
 > [!readaloud]
-> > "Spine color. It's the only thing you can check from across the room, and I'm tired of walking across the room."
+> > "It's by color. You look for the red one, it's with the red ones. I don't see what's hard about it."
 >
 > A second fanatic drops a book on the nearest ridge.
 >
-> > "Height, so the shelves look tidy. If the Thought walks in, he won't read a word. He'll look at the line along the top."
+> > "You can't do it by color! Nobody knows what color it is until they've found it! Do it by size, and then at least they won't fall over."
 >
 > A third, hugging a scroll case, shakes his head at both of them.
 >
-> > "By embarrassment. Whatever he'd least like a visitor to find goes at the back, and the rest can fend for itself."
+> > "I'm putting the ones about Vecna at the front, because if he comes in here, that's what he'll look for, and I don't want to be the one standing next to it when he can't find it."
 >
 > The fourth points at a ghoul that is dragging a fat volume by one corner.
 >
-> > "The ghouls put them in order of taste, and I'll say this for it, they're consistent. They also chew the covers, so I'm not ready to back it."
+> > "Has anyone asked the ghouls? No, listen, they've been doing that shelf since yesterday and it looks fine. They do eat some of them."
 
 > [!social]**The Library Fanatics**
 >
@@ -60,7 +60,7 @@ The fanatics are in the middle of a quarrel. Read the following aloud:
 >
 > **Terrain.** A character who pulls on a shelf and makes a successful DC 13 Strength (Athletics) check topples it, dealing 7 (2d6) bludgeoning damage to each creature in a 10-foot line.
 >
-> **Reinforcement.** At the start of round 2, one fanatic runs to the secret bookshelf at the north end of the west wall and goes through it, shouting "The red ones! Get the red ones!" At the start of round 4, one **Barlgura** from **C19** comes through the passage and joins the fight. Only one comes, never both, and **C19** then holds one Barlgura.
+> **Reinforcement.** At the start of round 2, one fanatic runs to the secret bookshelf at the north end of the west wall and goes through it, shouting "Get the apes! Somebody let the apes out!" At the start of round 4, one **Barlgura** from **C19** comes through the passage and joins the fight. Only one comes, never both, and **C19** then holds one Barlgura.
 >
 > The battle ends when the fanatics and ghouls are dead or the party leaves the room. The cultists do not follow into the corridor.
 

@@ -10,7 +10,7 @@ Newmy comes out of her slab when the party has been in the hall for a minute, or
 > [!readaloud]
 > A broom comes out of the slab first, then a pair of small gray hands, and then a translucent woman with frizzy blue hair that drifts around her head as though she were underwater. She stops with half of herself still in the stone and looks at your boots.
 >
-> > "Oh! Oh, there are people. With feet. I do apologize for staring, I don't see feet very often. You haven't come to carry anything off, have you? The family would mind, and they do mind so politely."
+> > "Oh! Oh, no, it's people. You've got feet! I'm sorry, I don't mean to stare, it's only that you've got them on the floor. You're not here to steal anything, are you? Only I'd have to ask you not to."
 
 > [!social]**The Custodian**
 >
@@ -34,49 +34,49 @@ Newmy comes out of her slab when the party has been in the hall for a minute, or
 >
 > She wipes at a speck on the broom handle.
 >
-> > "I'm Newmy, the custodian. It's all in the contract, you see. It says 'as long as the tomb stands,' and I'm afraid I didn't read much past 'several lifetimes of wages.' Oh dear. I do wish I had."
+> > "I'm Newmy. I clean. I look after the place, I mean, it's my job, I signed for it. They paid me the whole lot at the start, and it says I stay as long as the tomb stands. Oh dear. I thought that meant till I got old."
 
 > [!qna]**Who were the Dolindars?**
 >
-> > "Scholars. Very polite, and very thin. They studied doors, you know, doors to everywhere, and not one of them ever went through one. I used to leave the tea out and it was still there in the morning, quite full. Nobody told me why they couldn't. I didn't think it was my place to ask."
+> > "They were scholars. They were ever so polite. They studied gates, you know, for going to other places, and they never went anywhere. I used to put tea out for them and nobody drank it. I didn't like to ask why. You don't, do you?"
 
 > [!qna]**What's below?**
 >
 > She drifts up an inch and has to remind herself to come down.
 >
-> > "The family's things, past the stairs. Then a door with buttons, which I have never pressed, thank you. After that is the matriarch's room, Madam Kevetta's, and I don't go near it. I hear something scrape over there, some days, like a rake on a path. The ones who are unsettled, they're on that side. I do hear them tapping."
+> > "There's the family's things, and there's a door with buttons on it, I've never touched it. And then it's Madam Kevetta's room. I don't go down there. I can hear her sometimes, she sort of scrapes. And there's the other two, they tap. I just turn up the sweeping, if I'm honest."
 
 > [!qna]**What's in the vault?**
 >
-> > "Luggage, I always called it. The family packed it for a journey and never took it. I don't go in. But there's a necklace, a lovely plain one. Master Nolan made it himself and showed it to me, here, in this hall. It was for Madam, he said, so she'd breathe wherever she landed. He was so pleased with it. If it's not too much trouble, I'd rather you didn't scratch the pedestal."
+> > "It's what they packed. For if they ever got to leave. I don't go in, it isn't mine. There's a necklace in there that Master Nolan made for Madam. He came and showed it to me, right here, he was so proud of it. It was so she could breathe, he said, wherever they ended up. You will be careful with it? I mean, if you have to touch it."
 
 > [!qna]**What was that on the step?**
 >
-> > "Oh, those. I heard them from down here, and I don't go up when there's shouting. I hid, I'm afraid. I do apologize. I'll see to the porch afterward. The dead are such a bother to get out of a flower bed."
+> > "I heard shouting. I don't like shouting. I went and hid, I'm sorry, I should have come up. Is it very bad? Is it in the flowers?"
 
 > [!qna]**Neverwinter?**
 >
 > If a character mentions Neverwinter, she goes still for a moment.
 >
-> > "That's where I signed. Do they still light the lamps by hand there, in the evening? With a pole? I only ask because I like to picture it. It doesn't matter. Mind the floor."
+> > "That's where I'm from. Is it... do they still have a man come round for the lamps? In the evenings, with the pole? No, it doesn't matter. I just wondered."
 >
 > Any character who answers her and makes a successful DC 12 Wisdom (Insight) check sees that she is asking after someone and won't say who. If a character asks about the locket, she opens it and shows them a thin man with a lamplighter's pole.
 >
-> > "He lit lamps for a living, and I never once saw him leave a room darker than he found it."
+> > "He did our street. He used to do ours last, so he could stop for his supper."
 
 > [!qna]**Compliment**
 >
 > If a character praises the swept floors or the polished slabs, she floats up half a foot before she notices.
 >
-> > "Oh! Do you really think so? I do the slabs with a little rag and a great deal of patience. Nobody has said so in, well. Ever, I think."
+> > "Do you think so? Really? I do them every day, I've got a cloth for it. Nobody's ever said. I mean, there's nobody to say it."
 
 > [!qna]**Can we rest here?**
 >
-> > "Oh, please do. If it's not too much trouble, the boots by the stair, in a row. I'll keep watch, I'm very good at it. I never get tired, you see. It's one of the few advantages."
+> > "Yes! Yes, of course you can, you look terrible. I'm sorry. I mean you look tired. If you could just put the boots by the stairs? I'll sit up. I don't sleep, so it's no trouble."
 
 ### The Rest
 
-A Long Rest is possible here, and Newmy keeps watch while the party takes it. If nobody mentions resting, Eldon does. If the party leaves its boots on, she says, "Oh. Of course. It's only a floor," and sweeps after every step. Nothing in the tomb comes to the hall during the rest, and nothing about the rest changes if the boots stay on.
+A Long Rest is possible here, and Newmy keeps watch while the party takes it. If nobody mentions resting, Eldon does. If the party leaves its boots on, she says, "Oh. No, that's all right. I'll do it after," and sweeps after every step. Nothing in the tomb comes to the hall during the rest, and nothing about the rest changes if the boots stay on.
 
 When the party settles, read the following aloud:
 
@@ -90,18 +90,18 @@ Eldon asks Newmy for a flower before the party leaves the hall, during the rest 
 > [!readaloud]
 > Eldon waits until she has stopped sweeping, and then he takes a step toward her and keeps his hands where she can see them.
 >
-> > "Forgive me, I know it's an odd thing to ask of a caretaker. There are flowers in the planter at your door. May I take one? Not for me. We lost a friend, and I'd like her to have something that was properly looked after."
+> > "I'm sorry, this is an odd thing to ask you. You've got flowers up there, by the door. Could I have one? It isn't for me. We lost somebody, a friend of ours, and I haven't got anything to give her."
 >
 > Newmy's hair rises off her shoulders.
 >
-> > "Oh. Oh, of course. Which... no, don't tell me, I know the one."
+> > "Oh. Oh, yes. You wait there, I know which one."
 
 She goes up the stair and returns a few minutes later with one flower held in both hands. Read the following aloud:
 
 > [!readaloud]
 > The flower is the palest in the row, with every petal whole and no ash on it. Newmy holds it out with both hands and her eyes down.
 >
-> > "It's the best of them. I'm sorry it isn't more. They don't like the ash, and I do what I can."
+> > "This one's the best of them. They don't grow very well, there isn't any sun. I'm sorry it's not bigger."
 >
 > Eldon takes it with both hands in return, and he tucks it inside his robe.
 
@@ -109,13 +109,13 @@ Eldon keeps the flower and carries it home. It is the flower on the grave in **T
 
 ### The Way On
 
-The tapping behind the north door comes from **B3: Lost Dolindars**, and the south door leads to **B4: Vault**. Both routes reach **B5: Puzzle Door**. If the party asks Newmy which way to go, she says, "I would take the south stair, if I were somebody who went."
+The tapping behind the north door comes from **B3: Lost Dolindars**, and the south door leads to **B4: Vault**. Both routes reach **B5: Puzzle Door**. If the party asks Newmy which way to go, she says, "I'd go the other way, by the south door. It's quieter,"
 
 ### The Tomb of the Exiles: Event-Conditional Section
 
 If the party does nothing in the hall, Newmy hovers at the edge of the light with her broom and sweeps behind them wherever they walk, and she tells them nothing unless they speak first. If a fight starts anywhere in the tomb, she withdraws into her nook until it is over and then cleans up after everyone, the dead included. If a character draws a weapon in the hall itself, she says one thing before she goes.
 
 > [!readaloud]
-> > "Oh no, not on the slabs. Please. Think of the polish."
+> > "Oh, no, please, not in here! I've just done the floor!"
 
 For the full sequence, refer to **The Tomb of the Exiles** Event.

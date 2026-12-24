@@ -45,14 +45,14 @@ If **Claim Raised** is marked, read the following aloud:
 > [!readaloud]
 > Cornelius stands on the step with a folded note held in both gloved hands, and he waits until it has been taken before he bows. The paper is heavy and cream-colored, and the note reads:
 >
-> > "You told him. I know because his lordship's footman was in my drawing room this morning offering me his patronage and a public commission, and he never once said the word genealogist. I shall answer when I know what I want, and I am still waiting to hear what his hand did."
+> > "So you told him. I know you did, because his footman was in my drawing room this morning offering me his patronage, and a public commission, and he never once mentioned my genealogists. I haven't answered yet. I don't know what I want. What did he do with his hands?"
 
 If **Claim Raised** is not marked, read the following aloud instead:
 
 > [!readaloud]
 > Cornelius stands on the step with a folded note held in both gloved hands, and he waits until it has been taken before he bows. The paper is heavy and cream-colored, and the note reads:
 >
-> > "I wrote to the great houses the evening you came, and their doors should be open to you now. I have not yet heard what his lordship's hand did, and I would be obliged if you would tell me."
+> > "I wrote to the great houses the evening you came, so you should find they'll see you. You haven't told me what his lordship did with his hands. I would very much like to know."
 
 If a character gives Cornelius an answer about the hand, he carries it back and nothing more comes of it. If nobody does, he bows again and goes.
 
@@ -61,7 +61,7 @@ If **Sarcelle Freed** is marked, a note is pushed under the door of the nearest 
 > [!readaloud]
 > The note is a torn half-page ruled in three columns headed "Yes", "No" and "Not Yet", with tally marks in all three. Under them, in a small, cramped hand, are two lines:
 >
-> > "I said it would rain at noon, and it did, so that's one back. I counted at the grave too, and I'm sorry it came out one short."
+> > "I said it'd rain at noon, and it did, so that's one back. I counted at the grave. I'm sorry."
 
 ### The Row
 
@@ -96,33 +96,33 @@ On the evening after the burial, a footman brings a note from Umberto. Read the 
 > [!readaloud]
 > The footman holds out a folded sheet, and the note reads:
 >
-> > "Not supper this time, just a drink, at the back table of the tavern by the House of Knowledge when the lamps are lit. I shall be there early. U. Noblin."
+> > "Not supper this time, just a drink. Do you know the tavern by the House of Knowledge? I'll be at the back table when they light the lamps. I'll probably be there before that. U. Noblin."
 
 If the party goes, read the following aloud:
 
 > [!readaloud]
 > The tavern is long and low, and its back table stands under the only lamp that does not smoke. Umberto Noblin sits in the exact middle of the bench with a cup of hot milk in front of him and his coat folded beside him. He has moved the salt twice. When the party comes in he stands as far as his knees allow.
 >
-> > "You found it. Sit, sit. The first jug was warm, so I sent it back, and this one's right. I wanted to say something, and I've forgotten how I meant to put it. Oh dear."
+> > "There you are. Sit, sit. I sent the first jug back, it was cold. This one's all right. I had something I wanted to say to you, and I had it all worked out on the way here, and it's gone. Oh dear."
 
 > [!readaloud]
 > He takes a small inkwell from his coat and sets it beside a sheet of paper, and not a drop spills. He picks up his pen and does not use it.
 >
-> > "I didn't know her, so I don't know what to put. Could somebody tell me one thing about her that actually happened? I keep a book of people who've done me a service, you see, and I haven't had to write 'deceased' in it before. I'll write it as you say it and put your name under it."
+> > "I didn't know her, that's the trouble, so I don't know what to put. Could somebody tell me something she did? Just one thing, it doesn't matter what. I keep a book, you see, of people who've helped me, and I've never had to write that one of them's dead. I'll put it down just how you say it, and I'll put your name."
 
 If a character tells him something, read the following aloud:
 
 > [!readaloud]
 > He writes without looking up, reads the line back word for word and blots it with his sleeve.
 >
-> > "Thank you. I'll give it a page to itself."
+> > "Thank you. I'll give that a page to itself."
 
 If nobody does, read the following aloud:
 
 > [!readaloud]
 > He writes her name and the date, blots it and sets the pen down.
 >
-> > "I'll put 'Details to follow' underneath. Is that all right?"
+> > "I'll leave some room underneath, shall I? For later?"
 
 Umberto does not speak of Vecna or Kas here, whether or not he told his account in **Home Again**. If a character raises them, read the following aloud:
 
@@ -140,19 +140,19 @@ On the evening after the burial, Jasper Goodbarrel finds the party at the row. H
 > [!readaloud]
 > A halfling is waiting at the end of the row with a stool under one arm and an unlit pipe in his teeth. He sets the stool on the pavement outside the nearest door and sits on it, which raises him to about the height of the doorknob.
 >
-> > "Goodbarrel. I live next door to Umberto Noblin. Lived. I've got his key, and nobody to give it to."
+> > "I'm Goodbarrel. I live next door to Umberto Noblin. Lived. I've got his key here, and I don't know who I'm meant to give it to."
 
 > [!readaloud]
 > He takes the pipe out of his mouth and looks at it.
 >
-> > "I wanted to ask something. Did he go quick?"
+> > "Was it quick? They wouldn't tell me."
 
 The watch's report says the cell killed Umberto before it scattered, and nothing says how long it took. Whatever a character tells Jasper, he takes as given. If nobody answers, read the following aloud:
 
 > [!readaloud]
 > Jasper puts the pipe back between his teeth and nods slowly.
 >
-> > "No, I don't suppose anyone can say."
+> > "No. No, I don't suppose anybody would know."
 
 He stays as long as anyone sits with him. He asks nothing else, and he leaves the key on the step if nobody takes it.
 
@@ -163,7 +163,7 @@ Whenever the table is ready for a visitor, Eldon calls at the row. Read the foll
 > [!readaloud]
 > Eldon stands at the nearest door with a stack of paper tied in green ribbon held flat against his chest. A paper tag on the top sheet says "Copies. Handle gently." He clears his throat before he speaks.
 >
-> > "These are the Crevice notes, copied out, one set for each house, though most of it won't help you, I'm afraid. The first page is something else, and I'd like you to read it first, please."
+> > "I've copied out all my notes for you. On the Crevices. I did one for each house. I don't think you'll need most of it. But could you read the first page? It's not about the Crevices. You don't have to do it now."
 
 > [!exploration]**The Added Page**
 >
@@ -182,14 +182,14 @@ What Eldon holds depends on **Notebook Kept**.
 > [!readaloud]
 > Eldon opens the notebook to its first page and turns it so it can be read.
 >
-> > "I went over the names on this page twice, because I wasn't sure I'd, ah. Hers is there, though."
+> > "I checked all the names on this page twice, in case I'd got one wrong. Hers is there. I didn't take it out. I hope that's all right."
 
 - If **Notebook Kept** is marked and a character still carries the notebook, Eldon does not ask for it. Read the following aloud:
 
 > [!readaloud]
 > Eldon's eyes go to the leather book that the character carries, and then away from it.
 >
-> > "You can keep the little book, if you like, since it's all in the copies now."
+> > "You can hang on to the book, if you want. I've copied it all out now."
 
 - If **Notebook Kept** is not marked, the copies come from the strips of coffin lining and the map backs he wrote on in Evernight, and from memory. The added page is still at the front.
 
@@ -201,10 +201,10 @@ Before you begin, remind her player in one line how she left her father in **The
 
 > [!gamemaster]**How She Left**
 >
-> - **Parting Said:** She said a plain farewell, and Escher answered, "Then go, my dear, and do it better than I did. Try to be noticed."
-> - **Parting Quarrel:** She told Escher what she thought of him, and he answered, "*Kept*. You were kept, which is more than anyone did for me. Go and be ungrateful somewhere warm."
+> - **Parting Said:** She said a plain farewell, and Escher answered, "Go on, then. You'll do better than I did, that's not hard. And stand up straight when you play. Make them look at you, Morana. You never make them look."
+> - **Parting Quarrel:** She told Escher what she thought of him, and he answered, "*Kept* you? I kept you fed. I kept you alive in this place, have you any idea what that takes? Nobody ever did that for me. Go on, then. Go and find somebody with a pulse and tell them what a bastard I was."
 > - **Parting Silent:** She said nothing, and Escher turned a page of his ledger and went on with his work.
-> - **Parting Slipped:** She left without Escher seeing. He said to an assistant afterward, in the party's hearing, "I never had a daughter. I had an audience." Whether she heard it is her player's to say.
+> - **Parting Slipped:** She left without Escher seeing. He said to an assistant afterward, in the party's hearing, "Gone, has she? Well. She might have said." Whether she heard it is her player's to say.
 
 Then read the following aloud:
 

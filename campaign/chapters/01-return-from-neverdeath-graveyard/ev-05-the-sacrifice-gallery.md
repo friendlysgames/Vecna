@@ -53,19 +53,19 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 >
 > The chant drops out for the length of one sentence and then resumes where it broke off.
 >
-> > "You are speaking over the rite, interloper. Be silent and let it finish."
+> > "Be quiet. You're talking over the rite."
 
 > [!qna]**A character pleads for Eldon**
 >
-> > "There is no man in that cage. There is only the offering, and it is spoken for."
+> > "That isn't a man anymore. That's the offering, and it's nearly done."
 
 > [!qna]**A character offers her a way out**
 >
-> > "You have nothing I need, interloper. Go back through the door you came by."
+> > "I don't want anything from you. Get out."
 
 > [!qna]**A character threatens her**
 >
-> > "Say it to the guards, interloper. I am occupied."
+> > "Tell the guards. I'm busy."
 
 ### The Count
 
@@ -108,7 +108,7 @@ When a character steps onto the gallery, read the opening in **C26: Sacrifice Ga
 >
 > #### The Stutter
 >
-> The chant stutters for half a beat on the first attack made against Kendri, and whenever a character comes within 10 feet of the cage or of a fanatic. At each stutter Kendri says "Guards. Take that one." and all four nothics turn on the character who caused it until another stutter turns them elsewhere.
+> The chant stutters for half a beat on the first attack made against Kendri, and whenever a character comes within 10 feet of the cage or of a fanatic. At each stutter Kendri says "Guards! That one. Get that one away." and all four nothics turn on the character who caused it until another stutter turns them elsewhere.
 >
 > #### Reaching the Far Side
 >
@@ -161,7 +161,7 @@ If Kendri is still on her feet, read the following aloud in either case:
 > [!readaloud]
 > The arms of the woman at the rail come down at last, and her fingers go on counting for a moment after the rest of her has stopped.
 >
-> > "I had it. I had the last word of it in my mouth."
+> > "No. No, I had it. It was one more line. It was *one more line*."
 
 ### The Link
 

@@ -5,7 +5,7 @@
 >
 > The person putting them in is nearly nine feet tall and blue-green all over. He has a fish's round eyes and a silk robe that is more darning than silk. There's a brass spring balanced on the end of one enormous finger, and he's holding his breath. The spring goes in. He breathes out, and only then does he look at you.
 >
-> > "Another set of boots on my floor. The last ones kicked my springs about and laughed. Do you intend to kick anything, or may I go on with my work?"
+> > "More of you. Well, come in, or go out, but do not stand in the draft, I have small things on the bench. If you have come to kick my pipes, the last ones have already done it."
 
 The stair from **C7: Fountain Room** reaches a door in the northwest corner of this room, which is 25 feet on a side, and that door is the only way in or out. Shanzezim, a marid bound to the catacombs by the Waterclock Guild, works at the bench. The rubble in the southeast corner blocks only empty workshops, and it would take days to clear.
 
@@ -37,53 +37,53 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 >
 > He sets a gear down.
 >
-> > "I am Shanzezim. It is usual to bow, but the ceiling is low, and I excuse you. I was a power in the deep water, and the guild bound me and gave me pipes to mind. The guild is gone. I still have the pipes. And whose boots have I just excused, visitors?"
+> > "I am Shanzezim. I am a marid, I do not know if you have met one. The guild bound me here to look after the pipes, and then the guild left, and nobody told the binding. So I look after the pipes. Who are you?"
 
 > [!qna]**The clock?**
 >
-> > "The apprentices began it. They would ask me how a thing should go, and then they would do it their own way, and I am still finding out how wrong they were. I miss it a great deal. It will strike quite soon. In nine years, I think, or ten. Do you keep a clock?"
+> > "It was the guild's clock. The apprentices were building it when they went. They were not very good, and I have had to take out nearly everything they did, but I liked them. They used to ask me things. It will strike soon. Nine years, perhaps, or ten. Would you like to see the escapement?"
 
 > [!qna]**The cultists?**
 >
 > He puts the gear down harder than he meant to, and looks to see if he has hurt it.
 >
-> > "I said good morning to one of them. He made a sign at me and ran away. They have been here some weeks, and they kick the pipes, because the water cries out and that amuses them. They have shut an old gnome in the corner by the fountain, in the wet, and he coughs all night. Damn them. Forgive me. Is he a friend of yours?"
+> > "They came some weeks ago. I said good morning to one of them and he ran away. They kick the pipes, and it hurts the elementals, and they laugh about it. And they have locked up an old gnome in the corner there, by the fountain, where it is wet. I hear him coughing at night. Damn them. I am sorry, I do not like to swear. Do you know him?"
 
 > [!qna]**The pipes?**
 >
 > He draws himself up until his head touches the ceiling.
 >
-> > "Now, that is a question. There are two rooms of wheels, one on each side of the fountain. Turn one of them to its fullest and nothing happens, which the guild called a safeguard. Turn both, and the water has to go somewhere, and it will go up through the floor of the room where those men eat their supper. They will come down here in a great hurry to see who has done it. Shall I draw it for you?"
+> > "Ah. Yes, I can tell you about the pipes. There are two rooms of wheels, one on each side of the fountain. If you open one of them all the way, nothing happens. The guild built it so. But if you open both, then the water comes up through the floor over there, where those men eat. They will be very wet, and they will come down here to see who did it. I will draw it for you. Where did I put the chalk?"
 >
 > If the party says yes, he draws the wheels for them on the back of a gear plate. They are then understood in 10 minutes with no check, as **The Pipes** in the area overview sets out. He gives this answer only when he is friendly, or when he has surrendered.
 
 > [!qna]**The guild?**
 >
-> > "I came up one evening to ask about a valve. The lamps were lit. There was tea, and it was hot. I sat down to wait, because it is rude to wander about in another person's house. That was a good many years ago, visitors, and now you know as much as I do."
+> > "They were here in the morning. I had a question for them about a valve, and when I came up there was nobody to ask. The lamps were lit, and there was tea. So I waited, because I thought they would come back. I waited for some years. What do people say about it, above? Do they say anything?"
 
 > [!qna]**Your binding?**
 >
 > He turns a small gear over and over before he answers.
 >
-> > "There is a chalk line across the floor of the last gallery. I drew it myself, on the day I went that far and felt something take hold of my name. I have never gone to see what is on the other side of it. Would you?"
+> > "I went as far as the last gallery once. Something took hold of me, not my arm, not anything I could see, and I stopped. I drew a line there with chalk so I would remember where it was. I have not gone back to look at it."
 
 > [!qna]**What about the others?**
 >
-> > "There were others, before these. They stayed for a winter. You may ask me about valves, visitors, or springs, or what oil used to cost."
+> > "There were some others, before. No. I would rather not, if you do not mind."
 
 > [!qna]**The world above?**
 >
 > If the party gives him news, he repeats the last word of it, slowly, and asks for more.
 >
-> > "Begin with bread. What does it cost? Then you may tell me who rules, and who would like to. And do they speak of the guild up there? Somebody must."
+> > "What does bread cost? And who is in charge now, is it still the lord with the beard? No, he will be dead. Tell me about the harbor. Do they remember the guild? They must remember the guild."
 >
 > The true answer is no. He sets a gear down and takes it well.
 >
-> > "No. Well. Then it had better be a very loud clock."
+> > "No. No, I suppose it has been a long time."
 
 > [!exploration]**The Flywheel**
 >
-> A gold-colored flywheel the size of a fist lies at the end of the bench, apart from the rows of parts, and it fits no part of his clock. When anyone asks about it, in any attitude except a fight, he puts it into their hand and tells them to keep it. "I have tried it in every part of that clock. I think it belongs to some other clock, and I would like it to have an outing." It has the properties of a *Stone of Good Luck*.
+> A gold-colored flywheel the size of a fist lies at the end of the bench, apart from the rows of parts, and it fits no part of his clock. When anyone asks about it, in any attitude except a fight, he puts it into their hand and tells them to keep it. "Please take it. I have tried it everywhere, and it does not go in this clock. I do not know why I have kept it." It has the properties of a *Stone of Good Luck*.
 
 > [!hazard]**If the Party Fights Him**
 >
@@ -103,7 +103,7 @@ The stair from **C7: Fountain Room** reaches a door in the northwest corner of t
 >
 > **The fight ends** when he is Bloodied. He sets a gear down and speaks:
 >
-> > "Stop. Stop, you will break the clock. I yield to you. Whatever I know about these pipes is yours, and I ask only that you step away from the bench."
+> > "Stop! Stop, you will break the clock! I yield. I will tell you anything you want to know about the pipes, only come away from the bench. Please."
 >
 > He then keeps his word to the letter and gives everything a friendly Shanzezim gives, including the flywheel and the explanation of the wheels. If the party strikes him again after he yields, he fights on until he is destroyed and tells them nothing.
 

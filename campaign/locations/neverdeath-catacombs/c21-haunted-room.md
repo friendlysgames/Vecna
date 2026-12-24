@@ -12,7 +12,7 @@ When a character opens the door, read the following aloud:
 >
 > The singing stops. On either side of the doorway the ash gets up. It makes itself tall, and then it makes itself hands.
 >
-> > "Eye-wearers. We know your kind. Come in and stay."
+> > "You came back. You broke us, and you came *back*."
 
 > [!hazard]**The Bound Wraiths**
 >

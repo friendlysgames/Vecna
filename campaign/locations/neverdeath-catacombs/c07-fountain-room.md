@@ -27,11 +27,11 @@ While the nozzles run, the rain gives Disadvantage on Wisdom (Perception) checks
 >
 > The water in the basin stands up, and it talks like a jug being poured. A character who speaks Aquan hears:
 >
-> > "Feet, and feet, and feet. The ones with the painted hands have feet as well. They came some weeks ago, and they put them through our pipes, to hear us cry out. Are yours the same kind?"
+> > "You have feet. The ones with the hand on their clothes have feet, and they kick with them. They kick our pipes because we scream. They have been here for weeks. Are you with them?"
 
 > [!qna]**Who else is here?**
 >
-> > "Up the little stair is the old one, who is made of sea. He mends a thing that ticks, and he is sad, and he does not come down. In the corner is a small dry one. The painted hands shut him in there and made him wet. We have tried singing to him. He bangs on the door."
+> > "There is an old one, up the little stair. He is from the sea, like us, only bigger. He mends a clock. He is sad. And there is a small dry one in the corner, where the lock is. They put him in there. We sang to him and he shouted at us."
 
 > [!hazard]**The Fountain Guardians**
 >
