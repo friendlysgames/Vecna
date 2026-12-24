@@ -1,0 +1,20 @@
+# C8: East Pressure Room
+
+> [!readaloud]
+> Pipes come down the south wall and vanish into the stone near the ceiling, and a mass of gears and cogs connects them to four hand-turned brass wheels. Green patina covers every wheel, and the symbols that once labeled them have worn away. Somewhere behind the wall, water is moving in the pipes.
+
+The room is 20 feet by 15 feet and dark. A door in the west wall leads to **C7: Fountain Room**, and a door at the north end of the east wall leads to **C9: Clockwork Alcove**. Nobody is here.
+
+> [!exploration]**The Wheels**
+>
+> The four wheels set the pressure in the pipes of C7, C14 and C15. **The Pipes** in the area overview gives the full rule for learning and setting them. The results from this room are fixed:
+>
+> - A character who works at the wheels understands them after 1 hour, or after 10 minutes with a successful DC 16 Intelligence (Investigation) check, or after 10 minutes if Shanzezim has explained them.
+> - At **minimum**, the nozzles in C7 stop and the room is quiet.
+> - At **maximum**, nothing happens here alone. When the wheels in **C12: West Pressure Room** are also at maximum, mark **Flooded** and run **The Flood**.
+
+### The Waterclock Halls: Event-Conditional Section
+
+If **Flooded** is marked, Oxtu and two fanatics reach this room 15 minutes after the second wheel is set, as **The Flood** describes. A character waiting here takes the first round, because the cultists are Surprised.
+
+For the full sequence, refer to **The Waterclock Halls** Event.
