@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs when the party steps out of the Dolindar crevice into Neverwinter's Pauper's Graveyard. It runs over two days. In this Event, the party can:
+> This Social Event occurs when the party steps out of the Dolindar crevice into Neverwinter's Pauper's Graveyard, and it runs over two days. In this Event, the party can:
 >
 > - Recover Ritsi's body, or ask the watch to do it, and learn that no spell brings her back.
 > - Call on Eldon and on each prisoner it freed, and hear any secret still untold.
@@ -11,7 +11,7 @@
 >
 > #### Morana
 >
-> Morana has never seen Neverwinter. When the party steps into daylight, describe the graveyard as everyone sees it and turn to her player. How Neverember receives a fifth person is in **The Lord Protector's Thanks**.
+> Morana has never seen Neverwinter, so when the party steps into daylight, describe the graveyard as everyone sees it and then turn to her player. **The Lord Protector's Thanks** covers how Neverember receives a fifth person.
 >
 > #### What This Event Reads
 >
@@ -22,12 +22,12 @@
 
 ### The Nameless Tomb
 
-The crevice opens into a nameless tomb in the Pauper's Graveyard. It is mid-afternoon on the first day, and nobody is about. Read the following aloud:
+The crevice opens into a nameless tomb in the Pauper's Graveyard at mid-afternoon on the first day, and nobody is about. Read the following aloud:
 
 > [!readaloud]
-> The cold lets go of you all at once, and you stand in a small stone tomb with an iron door hanging open. Daylight lies across the floor in a thin bar. Over the door, cut deep into the lintel, are the words "Home Again, To Rest Forever." Outside, a path of packed earth runs between plain gray headstones set close together, and a high stone wall stands beyond them. Rooks call from somewhere in the rows, and the air smells of wet grass and chimney smoke.
+> The cold lets go of you all at once, and you stand in a small stone tomb with an iron door hanging open. Daylight lies across the floor in a thin bar, and over the door, cut deep into the lintel, are the words "Home Again, To Rest Forever." Outside, a path of packed earth runs between plain gray headstones set close together, and a high stone wall stands beyond them. Rooks call from somewhere in the rows, and the air smells of wet grass and chimney smoke.
 >
-> Eldon steps into the light and brushes grave dirt from his sleeves.
+> Eldon steps into the light, brushes grave dirt from his sleeves and looks along the path before he speaks.
 >
 > > "That's the Pauper's Graveyard, and that's the wall that divides it from the Main Graveyard. Hallix is on the far side. We're home. I'm fairly sure we're home."
 
@@ -44,10 +44,10 @@ Her body lies in **C26: Sacrifice Gallery**, and the cult and the nothics have g
 
 #### If the Party Goes Down
 
-The way is through **C1: Hallix Mausoleum Interior**, and every hall to C26 is empty except for creatures the party left alive, who stay where it left them. **C26: Sacrifice Gallery** describes the hall. The party is back at the tomb by dusk. Read the following aloud when it reaches her:
+The way is through **C1: Hallix Mausoleum Interior**, and every hall to C26 is empty except for creatures the party left alive, who stay where it left them. **C26: Sacrifice Gallery** describes the hall, and the party is back at the tomb by dusk. Read the following aloud when it reaches her:
 
 > [!readaloud]
-> The hall is silent. The lanterns burn on along the walls, the cage hangs open from its chain, and a stretch of the east gallery has fallen into the floor. Ritsi lies on the stone below the west gallery, where she fell. Eldon walks to her, takes off his torn gray robe and lays it over her.
+> The hall is silent, with the lanterns still burning along the walls, the cage hanging open from its chain and a stretch of the east gallery fallen into the floor. Ritsi lies on the stone below the west gallery, where she fell. Eldon walks to her, takes off his torn gray robe and lays it over her.
 
 If a character lifts her, the robe goes with her. If nobody does, Eldon asks twice, then goes up alone and fetches the watch, and the scene continues as below.
 
@@ -56,24 +56,24 @@ If a character lifts her, the robe goes with her. If nobody does, Eldon asks twi
 Eldon gives his gray robe to the watch sergeant to cover her, and the watch goes down. Read the following aloud at dusk:
 
 > [!readaloud]
-> Four watchmen come in through the graveyard gate with a canvas stretcher between them, and a sergeant walks ahead with a lantern. Eldon's gray robe covers the shape on the stretcher from head to foot. Eldon follows in his shirtsleeves with the flower in his hand, and nobody speaks.
+> Four watchmen come in through the graveyard gate with a canvas stretcher between them, and a sergeant walks ahead with a lantern. Eldon's gray robe covers the shape on the stretcher from head to foot. Eldon follows in his shirtsleeves with the flower in his hand.
 
 #### Where She Lies
 
-Eldon has Ritsi laid in the shrine of Deneir in the Sea Ward, where he serves, and she stays there until Chapter 1.5. He keeps the flower.
+Eldon has Ritsi laid in the shrine of Deneir in the Sea Ward, where he serves, and she stays there until Chapter 1.5, and he keeps the flower.
 
 > [!exploration]**If a Spell Would Return Her**
 >
-> A spell that returns the dead finds nobody willing to return, whenever it is cast and by whomever. This holds for *Revivify*, *Raise Dead*, *Resurrection*, *True Resurrection* and *Wish*. No check is made, the caster is not to blame, and the slot and any components are not spent. *Speak with Dead* gets silence.
+> A spell that returns the dead finds nobody willing to return, whenever it is cast and by whomever. This holds for *Revivify*, *Raise Dead*, *Resurrection*, *True Resurrection* and *Wish*. No check is made and the caster is not to blame, the slot and any components are not spent, and *Speak with Dead* gets silence.
 
 When a character casts one, read the following aloud:
 
 > [!readaloud]
-> The words end, and nothing takes hold of the magic they called up. Ritsi lies exactly as she did.
+> The words end, and nothing takes hold of the magic they called up, and Ritsi lies exactly as she did.
 
 ### Who Came Home
 
-Every freed prisoner is home. Umberto's note arrives on the first evening, Sarcelle comes to the party's door on the second morning, and Indrina and Eldon receive the party that morning. Run the visits in the order the party chooses. A visit the party skips loses only what it carries, as each says.
+Every freed prisoner is home, and Umberto's note arrives on the first evening, Sarcelle comes to the party's door on the second morning, and Indrina and Eldon receive the party that morning. Run the visits in the order the party chooses. A visit the party skips loses only what it carries, as each says.
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -88,10 +88,10 @@ If **Umberto Freed** is marked, a footman brings a note on the first evening tha
 >
 > > "Oh, my dear fellows, come in. Sit, and eat. After the week I've had, I'm frankly not letting anyone leave hungry."
 
-If he told his account in the catacombs, the supper is thanks and nothing more. If he did not, he tells it once the plates are cleared. Read the following aloud:
+If he told his account in the catacombs, the supper is thanks and nothing more, but if he did not, he tells it once the plates are cleared. Read the following aloud:
 
 > [!readaloud]
-> Umberto sets down his spoon and lifts one finger. His voice slows and warms, and his free hand sketches the shape of a tower in the air.
+> Umberto sets down his spoon and lifts one finger, and his voice slows and warms as his free hand sketches the shape of a tower in the air.
 >
 > > "Vecna was a mortal lich who ascended to godhood through necromancy and forbidden knowledge. He believes *secrets* are the building blocks of reality. Kas was his lieutenant, a vampire and master swordsman, and the sword Vecna forged for him whispered treachery. Their battle destroyed Vecna's tower and left only his hand and eye. But neither was truly destroyed. Their hatred burns as hot as ever."
 
@@ -106,7 +106,7 @@ If **Sarcelle Freed** is marked, she finds the party on the second morning, wher
 >
 > > "I asked the watch where you were staying. The working. Did it finish? Tell me it didn't finish."
 
-She listens to any answer. If she has not yet given her vision, she gives it now, unless the party mocked her predictions or pressed her to explain them in the cell. In that case she gives it only after a character tells her about the vision the three of them shared. Read the following aloud:
+She listens to any answer, and if she has not yet given her vision, she gives it now, unless the party mocked her predictions or pressed her to explain them in the cell. In that case she gives it only after a character tells her about the vision the three of them shared. Read the following aloud:
 
 > [!readaloud]
 > Sarcelle stops staring past you and looks at each of you in turn.
@@ -131,10 +131,10 @@ She writes to the great houses that evening, and their doors are open to the par
 
 If she told the secret in the catacombs, she says more about the genealogists. Three of them would testify, and Neverember's pedigree has never stood before a hearing.
 
-If she did not, a character named Neverember as the party's employer or nobody gave her a way to wash. She asks what the cult was. If a character tells her it served Vecna and wanted her secrets, she accepts that Neverember did not take her, and she tells the party anyway. Read the following aloud:
+If she did not tell it, either because a character named Neverember as the party's employer or because nobody gave her a way to wash, she asks what the cult was. If a character tells her it served Vecna and wanted her secrets, she accepts that Neverember did not take her, and she tells the party anyway. Read the following aloud:
 
 > [!readaloud]
-> Indrina touches her throat and pauses, as an actor waits for the house to settle.
+> Indrina touches her throat and pauses before she speaks.
 >
 > > "He isn't descended from Nasher Alagondar. It's all a fabrication. I have the testimony of genealogists, documents that would destroy his claim to rule."
 
@@ -159,31 +159,31 @@ If any character took *Out of the Endless Prison* from the Dolindar vault, he ad
 A clerk of the villa comes for the party at midday on the second day. If the party doesn't come, the clerk carries the deeds, keys, purses and rescue gold to its lodging. There is no audience, no letter and no **Claim Raised**, and **The Order** is shown at the same door. Read the following aloud if the party comes:
 
 > [!readaloud]
-> The audience chamber is as you left it, with the cold hearth and the map table, but a long table now holds deeds, keys and heavy purses. Guards stand along the walls. Three priests of Oghma and a captain of the watch wait behind Neverember, and he crosses the floor to meet you with both hands open.
+> The audience chamber is as you left it, with the cold hearth and the map table, but a long table now holds deeds, keys and heavy purses. Guards stand along the walls, and three priests of Oghma and a captain of the watch wait behind Neverember as he crosses the floor to meet you with both hands open.
 >
 > > "Friends of Neverwinter. I'll say this in front of my advisers, so that it's said. The city owes you a great deal, and I intend to pay what I can."
 
 > [!social]**The Lord Protector, Paying a Debt**
 >
-> Neverember is at his most gracious, because this is a public thanks and the priests are listening. He keeps his cup on the table until a hard question comes, and then he picks it up. Any character who watches him answer an accusation and makes a successful DC 15 Wisdom (Insight) check notices that he touches his medallion, refills the cup and answers about Indrina's ordeal and never about the claim. He is lying. Nothing the party can learn from him proves it.
+> Neverember is at his most gracious, because this is a public thanks and the priests are listening. He keeps his cup on the table until a hard question comes, and then he picks it up. Any character who watches him answer an accusation and makes a successful DC 15 Wisdom (Insight) check notices that he touches his medallion, refills the cup and answers about Indrina's ordeal and never about the claim. He is lying, though nothing the party can learn from him proves it.
 
 #### A Fifth Guest
 
-Neverember wrote for four graduates and counts five. He treats Morana as one more asset arrived with the Court Wizard's party, and he asks nothing of her except her name. Read the following aloud:
+Neverember wrote for four graduates and counts five, treats Morana as one more asset arrived with the Court Wizard's party and asks nothing of her except her name. Read the following aloud:
 
 > [!readaloud]
 > His eyes rest on Morana, and the smile does not change.
 >
 > > "I wrote to the Academy for four, and the Academy has been generous. Madam, may I have your name? The clerk will need it for the deed."
 
-Whoever gives it is thanked. If nobody does, the clerk writes "a friend of Lady Stonepond" and the deed is hers. She receives a house, a key and 500 gp for expenses, like each character who hasn't taken that purse.
+Whoever gives it is thanked, and if nobody does, the clerk writes "a friend of Lady Stonepond" and the deed is hers. She receives a house, a key and 500 gp for expenses, like each character who hasn't taken that purse.
 
 #### The Report
 
 The captain of the watch gives the report. Read the following aloud:
 
 > [!readaloud]
-> The captain steps forward and unrolls a sheet.
+> The captain steps forward, unrolls a sheet and reads from it.
 >
 > > "The watch searched the halls end to end at dawn. The cult has gone, and we've found nobody to question."
 
@@ -195,18 +195,16 @@ Then give each line that applies:
 - **Raina:** "A woman named Raina Kairls was in the corridor, alive, with no mind left in her. A temple of Oghma has taken her in." Skip this if the party killed her.
 - **His family:** "His family still believes he's in Waterdeep. They won't hear otherwise until your wizards have read what he left."
 
-For each prisoner who is not freed, the watch found the cell open and the prisoner dead, killed by the cell before it scattered. The captain names each one, and then Neverember turns on him. Read the following aloud:
+For each prisoner who is not freed, the watch found the cell open and the prisoner dead, killed by the cell before it scattered. The captain names each one, and Neverember turns on him but never blames the party. Read the following aloud:
 
 > [!readaloud]
 > Neverember's smile thins, and he turns on the captain without raising his voice.
 >
 > > "Six days, Captain. The city gave the watch six days, and it found a door. I'll hear tonight how it came to this."
 
-He never blames the party.
-
 #### The Thanks
 
-Neverember hands over the deeds and keys of a furnished house for each character, whatever the report said. He pays 2,250 gp to the party for each of the four who came home, Eldon always among them. Nothing is paid for anyone who did not. Read the following aloud:
+Neverember hands over the deeds and keys of a furnished house for each character, whatever the report said. He pays 2,250 gp to the party for each of the four who came home, Eldon always among them, and nothing is paid for anyone who did not. Read the following aloud:
 
 > [!readaloud]
 > He lifts a key from the table and holds it up so the priests can see it.
@@ -222,11 +220,11 @@ If all four came home and no character insulted him or pressed the question of h
 
 Otherwise he says nothing of a letter, and none comes.
 
-A character who tells him that Indrina says his descent from Nasher Alagondar is false, or that he had her taken, or who hands him her journal from **Four Empty Houses**, brings the accusation, and **Claim Raised** is marked. He doesn't ask where the party learned it.
+A character who tells him that Indrina says his descent from Nasher Alagondar is false, or that he had her taken, or who hands him her journal from **Four Empty Houses**, brings the accusation and **Claim Raised** is marked. He doesn't ask where the party learned it.
 
 > [!qna]**A character brings Indrina's accusation**
 >
-> His hand goes to the medallion.
+> His hand goes to the medallion before he answers.
 >
 > > "The woman has been through a terrible ordeal. Many nobles have made similar claims over the years, and none have been substantiated."
 
@@ -259,15 +257,15 @@ If **Order Seen** is marked, nobody shows the sheet. If it is not, a wizard of t
 > > 3. It follows that the offering is the most valuable secret the cell can take.
 > > Let it stand.
 >
-> The word "tested" is struck through, and "untried" is written beside it in the same hand. Vecna wrote it. No outcome is marked.
+> The word "tested" is struck through, and "untried" is written beside it in the same hand. Vecna wrote the order, and no outcome is marked.
 
 ### Level Up
 
-When the audience ends, or at nightfall on the second day if the party skipped it, each character reaches Level 11. Every character in the party now holds Vecna's Link. Tell the players that it is quiet and points nowhere. It has nothing to guide toward until the Wizards Three locate the first general in Chapter 2.
+When the audience ends, or at nightfall on the second day if the party skipped it, each character reaches Level 11. Every character in the party now holds Vecna's Link. Tell the players that it is quiet and points nowhere, because it has nothing to guide toward until the Wizards Three locate the first general in Chapter 2.
 
 ### Concluding the Event
 
-Every other piece of treasure is on its room page. The cult never returns to the catacombs.
+Every other piece of treasure is on its room page, and the cult never returns to the catacombs.
 
 > [!gamemaster]**Event Outcomes**
 >
