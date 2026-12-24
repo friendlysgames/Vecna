@@ -36,7 +36,7 @@ Sarcelle is one of four notable Neverwinter residents the Vecnan cult took, alon
 
 Her vision ties her to **Vecna** more closely than to any person she knows, and she has told no one of it. The cultists she has heard chanting in the catacombs are preparing a ritual, and her vision has shown her what such rituals feed. The cult that took her is described under **Vecnan Cults**.
 
-In Blacklake she is known as the odd woman in the third-floor apartment, and her landlord and her few neighbors are the only people who noticed she was gone. The watch took their word that her apartment had been ransacked and not much else, and nobody in the city has connected her disappearance with the other three until the party does.
+In Blacklake she is known as the odd woman in the third-floor apartment, and her landlord and her few neighbors are the only people who noticed she was gone. The watch took their word that her apartment had been ransacked and not much else, and the watch had not connected her disappearance with the other three until the priests of Oghma traced all four to Hallix Mausoleum.
 
 > [!gamemaster]**DM Notes**
 >
@@ -47,7 +47,7 @@ In Blacklake she is known as the odd woman in the third-floor apartment, and her
 > - **Her predictions:** Keep them vague and hint at the cosmic scale of the threat, a web of stolen secrets and a ritual to remake everything. They never decide what happens next. Examples are "A web is being woven, and you are standing in one of its threads" and "Someone will open a door for you, and you'll wish it had stayed shut."
 > - **Kind or hostile:** If the party is gentle and patient, she drops the riddles sooner and gives the vision in full before they leave the cell. If they mock the predictions or press her, she retreats into them and the vision comes out only after the party has freed her and she has had time to recover.
 > - **After her rescue:** Her magic returns slowly over the weeks after the party brings her home, because the loss is temporary, and she then offers the party divinations. She seeks out the party when it is safe to ask what became of the ritual, and she is the first person in Neverwinter to say "the Whispered One" without lowering her voice.
-> - **The party's secrets:** Her vision matches the one the whole party shares of Vecna weaving stolen secrets when the cult's ritual breaks, and she wants to hear it. She looks at Anya longer than at the others and says "You'll dream of it again," and she never explains the remark. She does not ask about anyone's private secrets, and she forgets them as fast as she hears them.
+> - **The party's secrets:** Her vision matches the one that Anya, Daelilah and Rudolph share of Vecna weaving stolen secrets when the cult's ritual breaks, and she wants to hear it. She looks at Anya longer than at the others and says "You'll dream of it again," and she never explains the remark. She does not ask about anyone's private secrets, and she forgets them as fast as she hears them.
 > - **The tell:** She stares at a point past the listener's shoulder before she predicts, and she corrects herself with "No, that's... sorry" when a prediction escapes.
 
 ## Roleplaying

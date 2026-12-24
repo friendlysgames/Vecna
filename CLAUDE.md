@@ -21,7 +21,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 ## Campaign Snapshot
 
 - **Levels:** 10 to 20, milestone advancement, one level per chapter.
-- **Premise:** Characters are graduates of Van Richten's Academy of Monster Hunters, except Morana, whom the party meets in the Shadowfell in Chapter 1. A Vecnan ritual in Neverwinter gives them **Vecna's Link**, which guides them to each general and lets them bypass the protections around them.
+- **Premise:** Characters are graduates of Van Richten's Academy of Monster Hunters, except Morana, who joins in Chapter 1 when the party meets her in the Shadowfell and gains the Link there, in the Dolindar tomb. A Vecnan ritual in Neverwinter gives the others **Vecna's Link**, which guides them to each general and lets them bypass the protections around them.
 - **Patrons:** The Wizards Three in Sigil: Alustriel Silverhand, Tasha, and **Kas posing as Mordenkainen** (revealed in Chapter 9).
 - **Central mechanic:** *The Power of Secrets.* Secrets learned in play can be spent for a one-time effect, or kept for a cumulative bonus against Vecna in Chapter 11 (tiers at 6, 12, 17 and 22 kept).
 - **Interludes:** six required Sigil episodes, one in each break from Chapter 3 to 4 through Chapter 8 to 9: The Debt Collector, The Stolen Technique, The Vanishing Guest, The Missing Fence, The Forbidden Translation, The Stolen Voice. They pace the campaign and give no level.
@@ -77,7 +77,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 
 ```
 campaign/chapters/NN-slug/   overview.md, flowchart.md, ev-NN-slug.md, design-notes.md   (one Foundry Journal Entry per chapter)
-campaign/interludes/NN-slug/ same pages as a chapter journal   (one per Interlude, in play order)
+campaign/interludes/NN-slug/ same pages as a chapter journal   (one per Interlude, in play order; 01 is Chapter 1.5, The Light We Carried, and 02 to 07 are the six Sigil Interludes)
 campaign/locations/slug/     area-overview.md and keyed rooms
 campaign/guides/             players-guide/, dm-guide/, secrets tracker
 campaign/setting/            multiverse/, organizations/, places/, npcs/   (lore, faction, place and NPC pages)

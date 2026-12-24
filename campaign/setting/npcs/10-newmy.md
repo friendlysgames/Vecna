@@ -20,7 +20,7 @@ She followed the family into Evernight, where she found the Dolindars to be scho
 
 Her death is not recorded, but she returned as a ghost to fulfill the contract and has stayed on since, sweeping a place that fewer and fewer people have reason to visit. The first thing she remembers of her new condition is the broom in her hand and the surprise that it was still there. She keeps to a nook behind a blank slab in the hall, which she marked with a parchment reading "Newmy's Room" in her neatest hand, and she furnishes it with a few rags, a broom, a cracked mirror, a comb and the locket with her husband's portrait.
 
-The Dolindars died in their turn, and she tended the tomb through their burials and the long quiet that followed. Those laid deepest did not rest properly, and in time two of them rose and began to wander the lower halls in a state that she can only describe as unhappy. She has not gone below the hall in years, but she hears them sometimes, and on those days she sweeps the portico twice, because it is the nearest she can come to a conversation.
+The Dolindars died in their turn, and she tended the tomb through their burials and the long quiet that followed. Those laid deepest did not rest properly, and in time some of them rose and began to wander the lower halls in a state that she can only describe as unhappy. She has not gone below the hall in years, but she hears them sometimes, and on those days she sweeps the portico twice, because it is the nearest she can come to a conversation.
 
 Visitors are rare, and most of them are lost ghouls or the occasional traveler who mistakes the portico for shelter, whom she shoos away with a broom and an apology. She has never been able to decide whether she wants the tomb to stand forever or to fall, and she has never said so aloud to anyone.
 
@@ -34,7 +34,7 @@ Beneath the fluttering lies a sense of duty that has outlasted her life. She spe
 
 ## Connections
 
-The **Dolindars** are her only family in any sense, and her feelings about them are tangled. They were exiles who studied gates, portals and the boundaries between planes, and they could never use what they studied, which she thinks the cruelest fate she can imagine. In life they were lonely and sad, and she believes their sorrow changed them. Those buried deepest do not rest properly, and Newmy keeps well away from them while continuing to maintain the rest of their tomb.
+The **Dolindars** are her only family since her husband's death, and her feelings about them are tangled. They were exiles who studied gates, portals and the boundaries between planes, and they could never use what they studied, which she thinks the cruelest fate she can imagine. In life they were lonely and sad, and she believes their sorrow changed them. Those buried deepest do not rest properly, and Newmy keeps well away from them while continuing to maintain the rest of their tomb.
 
 Her husband is the other relationship she carries, and he is present only as a portrait in a locket. She does not speak of him unless someone asks, and then she speaks of him as a man who left every room slightly warmer than he found it. His stone is the one thing the Dolindars' money bought that she is entirely sure she does not regret.
 

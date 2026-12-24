@@ -22,7 +22,7 @@ Her secret came to her by accident, while she was preparing for a role. A drama 
 
 She gathered documents and the testimony of the genealogists and meant to go public. In the weeks before she vanished she grew nervous, canceled her engagements and told her household she was being followed. She hid a journal under her mattress that records her discovery of damning evidence against Neverember's claim and asks who she can trust with it. An unsigned letter reached her warning that her secrets were not as hidden as she believed and that the eye saw all, with a symbol drawn on it that she did not know. She took it for a threat from the Lord Protector's people.
 
-Not a week ago, hulking red-furred demons broke through her bedroom window and carried her off, and the Vecnan cell beneath Neverdeath Graveyard has held her since. The cult chose her with care, and its notes include a map of her estate and her daily schedule, which is how its demons found her window in the dark. Her captors have kept asking what secrets she has discovered, and she has answered none of the questions. In the cell she dreams of returning to her estate, bathing and dousing herself in perfume. She has never heard the name Vecna in connection with her situation, and she has built a coherent theory of her abduction that is entirely wrong, in which every voice that questions her is a servant of Lord Neverember.
+Not a week ago, hulking red-furred demons carried her off through her bedroom window, and the Vecnan cell beneath Neverdeath Graveyard has held her since. The cult chose her with care, and its notes include a map of her estate and her daily schedule, which is how its demons found her window in the dark. Her captors have kept asking what secrets she has discovered, and she has answered none of the questions. In the cell she dreams of returning to her estate, bathing and dousing herself in perfume. She has never heard the name Vecna in connection with her situation, and she has built a coherent theory of her abduction that is entirely wrong, in which every voice that questions her is a servant of Lord Neverember.
 
 ## Personality
 
@@ -72,7 +72,7 @@ Her small circle, the dresser, the retired director and the loyal Cornelius, are
 - **Quirks:** She adjusts her scarf before she answers anything that matters, and she pauses before a line the way an actor waits for a house to settle.
 - **Signature phrases:** "Whose people are you?" "I'll tell you nothing until I'm out of here." "His lordship."
 - **Never:** She never begs, never thanks anyone without making it a reproach, never admits she is afraid, and never gives Neverember's name to someone she has not tested.
-- **Fixed lines:** The greeting and the secret in the DM Notes are spoken as written. The cult leader's visit is reported in her own words, "a gaunt, cold man who looked at me like a specimen", and is not given as a quotation.
+- **Fixed lines:** The greeting and the secret in the DM Notes are spoken as written. The cult leader's visit is told in her own words, "a gaunt, cold man who looked at me like a specimen", but it is not a fixed line, and she may phrase it as she likes.
 - **Sample lines:**
   - *Greeting:* "Take that thing off the door and let me look at you. Whose people are you?"
   - *Business:* "Get me out of here and clean, and then I'll tell you what I know."
