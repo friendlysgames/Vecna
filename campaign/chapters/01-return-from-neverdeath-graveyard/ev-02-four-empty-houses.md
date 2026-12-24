@@ -34,7 +34,7 @@ A neighbor, Mrs. Tammerly, watches the street from the house next door.
 
 > [!exploration]**Mrs. Tammerly**
 >
-> Any character who speaks to the old woman and makes a successful DC 10 Charisma (Persuasion) check hears her account. On a failure, she says only, "Somebody tall, dear," and shuts her door. Another character can try again.
+> Any character who speaks to the old woman and makes a successful DC 10 Charisma (Persuasion) check hears her account. A failed check gets only "Somebody tall, dear," before she shuts her door, and another character can try again.
 >
 > > "A tall figure in dark robes, dear. He stood at Mr. Keyward's gate for the best part of an hour on the night he went, and in all that time he never once stamped his feet, and it was a cold night. I thought it very rude, to stand so still."
 
@@ -84,7 +84,7 @@ Sarcelle Malinosh rents an apartment in the Blacklake District, above a chandler
 
 > [!exploration]**Torbin Ironfoot**
 >
-> Torbin Ironfoot, the landlord, is a broad, gray-bearded dwarf who lives on the ground floor and holds a poker he never put down. Any character who talks with him and makes a successful DC 10 Charisma (Persuasion) check hears his account. On a failure, he says only, "Noise, then none," and shuts the door.
+> Torbin Ironfoot, the landlord, is a broad, gray-bearded dwarf who lives on the ground floor and holds a poker he never put down. Any character who talks with him and makes a successful DC 10 Charisma (Persuasion) check hears his account. A character who fails hears only "Noise, then none," and the door closes.
 >
 > > "Crashing and shouting, then nothing at all. I came up with the poker, and the door was open and she was gone. Nine years she's paid me on the first of the month, and I never once heard her raise her voice."
 
@@ -107,17 +107,17 @@ Umberto Noblin lives in a cozy townhouse in the City Core, among the bookshops a
 
 > [!exploration]**Jasper Goodbarrel**
 >
-> Jasper Goodbarrel, the halfling next door, stands in his doorway with a pipe of his own, on a stool that lifts his head above the sill. Any character who talks with him and makes a successful DC 14 Charisma (Persuasion) check hears his account. On a failure, he says only, "Odd folk," and goes back inside.
+> Jasper Goodbarrel, the halfling next door, stands in his doorway with a pipe of his own, on a stool that lifts his head above the sill. Any character who talks with him and makes a successful DC 14 Charisma (Persuasion) check hears his account. If the check fails, he offers only "Odd folk" and goes back inside.
 >
 > > "Strange folk in robes, three or four nights running, standing across the road and looking at his windows. I took them for pilgrims at first. Pilgrims sing, though, and these never said a word."
 
 ### Pulling the Threads
 
-If the party can't see why the four homes belong together, any character who recalls the old guild and makes a successful DC 12 Intelligence (History) check knows that the Waterclock Guild vanished beneath Neverwinter decades ago, and nothing has been heard of it since. The priests of Oghma have already told the party that every trail ends at Hallix.
+If the party asks what links the four homes, any character who recalls the old guild and makes a successful DC 12 Intelligence (History) check knows that the Waterclock Guild vanished beneath Neverwinter decades ago, and nothing has been heard of it since.
 
 ### If the Party Skips the Houses
 
-If the party visits only some of the homes, it carries only those clues. If it visits none, it goes to Hallix without Umberto's Map, and nothing else in the chapter changes. Hallix is known from **The Lord Protector's Summons** Event, so no clue is needed to reach it.
+If the party visits only some of the homes, it carries only those clues. If it visits none, it goes to Hallix without Umberto's Map, and nothing else in the chapter changes.
 
 ### Concluding the Event
 
@@ -137,4 +137,4 @@ The party searches the four empty homes.
 
 ## Summary
 
-Each home held a clue the watch missed. Eldon's note, Indrina's threat with a withered hand, Sarcelle's map and Umberto's tunnels all point at Hallix.
+Each home held a clue the watch missed, and Eldon's note, Indrina's threat with a withered hand, Sarcelle's map and Umberto's tunnels all point at Hallix.

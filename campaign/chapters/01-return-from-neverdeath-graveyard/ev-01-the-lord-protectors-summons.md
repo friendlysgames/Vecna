@@ -8,8 +8,6 @@
 > - Learn who has been taken, when, and where every divination ends.
 > - Accept the offer of a furnished house for each character and 500 gp each for expenses.
 > - Ask Neverember and the priests of Oghma what they know.
->
-> The text says nothing of how any character reached the villa.
 
 ### The Villa
 
@@ -129,4 +127,4 @@ Neverember asks the party to find four citizens taken from their homes.
 
 ## Summary
 
-Lord Neverember has lost four citizens in six days. The priests of Oghma trace them all to Hallix Mausoleum. He offers each of us a house.
+Lord Neverember has lost four citizens in six days, and the priests of Oghma trace them all to Hallix Mausoleum. He offers each of us a house.
