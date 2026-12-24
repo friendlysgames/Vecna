@@ -2,59 +2,59 @@
 
 > [!gamemaster]**The Cell's Heart**
 >
-> C14 measures 40 feet by 35 feet and is the only link between the catacombs' east and west halves. Anyone bound for C16, C17, C23 or C26 passes through it. The lanterns burn bright here, and the chant from C26 reaches the room through the stone.
+> C14 measures 40 feet by 35 feet, and every route between the catacombs' east and west halves runs through it. Anyone bound for C16, C17, C23 or C26 has to cross this floor. The lanterns burn bright, and the chant from C26 comes through the stone.
 >
-> - **Exits:** C13 enters on a raised landing against the east wall, with stairs running down along that wall to the floor. A door in the north wall, toward its west end, opens on a stair north to **C23**. A door in the west wall opens on steps down to **C16**. A door in the south wall opens into **C15**. There is no door to C17.
+> - **Exits:** C13 comes in on a raised landing against the east wall, and stairs run down along that wall to the floor. A door in the north wall, near its west end, opens on a stair north to **C23**. A door in the west wall opens on steps down to **C16**. A door in the south wall opens into **C15**. There is no door to C17.
 > - **Who is here:** Oxtu and three Cultist Fanatics, all awake.
 > - **Rules from the area:** The keys, the chant, noise and rests are in **Neverdeath Catacombs: Area Overview**.
 
 When the party opens the west door of C13 and stands on the landing, read the following aloud:
 
 > [!readaloud]
-> Warm lamplight fills a long room below you, with lanterns on iron brackets along every wall. Wooden tables and benches stand in rows, a half-eaten loaf and a tipped mug on the nearest, and tapestries of an eye set in a withered hand hang between the lanterns. In the south wall, at the east end, a stone basin like a small shrine catches a thin stream of water from a pipe.
+> The room below is long, warm and lit like a dinner party, with a lantern on an iron bracket every few paces. Benches and tables run in rows down the floor, and tapestries of an eye in a withered hand hang between the lamps. At the east end of the south wall a stone font like a small shrine fills slowly from a pipe. On the nearest table you can see a loaf with one bite out of it, a tipped mug, and a wedge of cheese on a plate by itself.
 >
-> Three robed figures stand in a half circle near the middle of the floor, facing a tall man in ornate vestments who walks slowly in front of them with his hands behind his back. The chant you have been following sounds clearer here, a low steady voice that rises through the stone and stops and starts again.
+> Three robed cultists stand in a row in the middle of the floor, and the one at the end has crumbs down his front. A tall man in ornate vestments paces in front of them with his hands clasped behind him. The chant you have been following is clear in here, a low voice that rises through the stone, stops, and starts over.
 >
-> > "Pay attention, all of you. The Teeth of Vecna do not ask a prisoner for his secrets. We take them from the soul and let the body keep its manners."
+> > "A prisoner is a jar. You do not chat with a jar. You do not feed a jar cheese, Brother Pell, yes, I heard about the cheese. You take the lid off, you empty it, and you put it back on the shelf with its manners intact."
 
 If the party stays on the landing and listens, the lecture goes on. Read the following aloud:
 
 > [!readaloud]
-> The tall man stops pacing and holds up one finger, and the three robed figures stand straighter.
+> The tall man stops at the end of his row and lifts one finger, and the cultists straighten.
 >
-> > "The Thought of Vecna has given us four vessels tonight, and the first is already begun. When the offering is complete, you will not grieve for what it was. You will envy it, because the Whispered One will know every secret it ever kept. Until then you will keep the keys safe, the chant unbroken and your mouths shut. Is that understood?"
+> > "Four tonight. The first is on the hook already, and the Thought tells me the other three follow in their order. Your work is the keys, the chant and the doors. Keep those, say nothing of the rest, and you'll be remembered kindly. Is that understood?"
 >
-> The three of them answer together, "Yes, Tooth."
+> The three answer together, "Yes, Tooth," and the one with the crumbs is half a beat behind.
 
 > [!social]**The Teeth of Vecna**
 >
-> Oxtu (Neutral Evil, Human, he/him) :: A mage who insists on his title and lectures when no one has asked.
+> Oxtu (Neutral Evil, Human, he/him) :: A mage who insists on his title and lectures whether or not anyone asked.
 >
-> Oxtu uses the statistics of a **Mage**. He is vain, loud and sure that the rank of Tooth makes him Jerot's equal. He carries the cell's key ring at his belt and touches it whenever he mentions the prisoners. The three fanatics with him use the statistics of **Cultist Fanatics** and answer only to him.
+> Oxtu uses the statistics of a **Mage**. He is vain and loud, and he is sure that the rank of Tooth makes him Jerot's equal. The cell's key ring hangs at his belt, and he touches it every time he mentions the prisoners. The three fanatics use the statistics of **Cultist Fanatics** and answer only to him.
 >
-> He does not bargain, and he assumes that anyone who has come this far is an enemy.
+> He does not bargain, and he takes anyone who has come this far for an enemy.
 
 ### If the Party Is Challenged
 
 If the party comes down the stairs openly, or Oxtu has seen the landing, read the following aloud:
 
 > [!readaloud]
-> Oxtu turns on his heel and looks up at the landing with his chin lifted.
+> Oxtu stops in mid-stride and looks up at the landing with his chin raised.
 >
-> > "This hall belongs to the Whispered One. Nobody comes down those stairs without a bell and a name, and I heard neither. Who sent you?"
+> > "That is a stair for people who rang the bells. I heard no bells and I have heard no name. Whose are you?"
 
-If no character answers within a round, or if one answers with anything but a bluff, he says "Then you have walked into the wrong house," and the fight begins.
+If no character answers within a round, or one answers with anything but a bluff, he says "Then you've come down the wrong stairs," and the fight begins.
 
 ### If Someone Bluffs
 
 Any character who claims to belong to the cell and makes a successful DC 15 Charisma (Deception) check convinces Oxtu for the length of one conversation. Read the following aloud:
 
 > [!readaloud]
-> Oxtu looks the speaker up and down, and his mouth turns down at the corners.
+> Oxtu walks a slow circle around the speaker and stops with his mouth turned down.
 >
-> > "A junior, and not a dressed one. Very well. Prove yourself to the Whispered One and drink from the basin. Then go and help the others in the library. They need someone with a spine."
+> > "A recruit, and an unwashed one. Well, the Whispered One uses what he is given. Drink at the font, so I know where you stand, and then go and make yourself useful to the librarians. They're short of people who can lift."
 
-The basin is an unholy shrine. A character who drinks from it and isn't a devotee of Vecna must succeed on a DC 17 Constitution saving throw or have the Poisoned condition for 1 hour.
+The font is an unholy shrine. A character who drinks from it and isn't a devotee of Vecna must succeed on a DC 17 Constitution saving throw or have the Poisoned condition for 1 hour.
 
 - If the character refuses or is poisoned, or if the check fails, Oxtu says "Seize them," and the fight begins.
 - If the character drinks and isn't poisoned, Oxtu waves the party toward the north door, and the fanatics go back to their places.
@@ -65,26 +65,26 @@ The basin is an unholy shrine. A character who drinks from it and isn't a devote
 If the party attacks before Oxtu has seen the landing, he and his fanatics are Surprised and have Disadvantage on their Initiative rolls. They aren't Surprised if the bells in **C13** were rung wrongly or at random. Read the following aloud when the first blow lands:
 
 > [!readaloud]
-> Oxtu spins toward the sound with the key ring jangling at his belt, and his face goes white and then red.
+> Oxtu whirls around with the key ring clanking against his hip, and his face goes white and then red.
 >
-> > "Teeth, to me! Take them alive if you can, and the rest of them dead!"
+> > "Brothers, to me! Keep one or two of them breathing, and I don't care what you do with the rest!"
 
 > [!exploration]**The Slate Board**
 >
-> A slate board as tall as a man hangs on the west wall, between two tapestries. The word "Tonight" is chalked across the top in a neat hand. Beneath it are four names in a column, *Keyward*, *Lamsensettle*, *Malinosh* and *Noblin*. The first has a tick beside it and the word "begun," and next to the tick stands a column of eleven tally marks. The other three have nothing beside them.
+> A slate as tall as a man hangs on the west wall between two tapestries. "TONIGHT" is chalked across the top in square capitals. Under it four names run down a column, *Keyward*, *Lamsensettle*, *Malinosh* and *Noblin*. The first has a tick and the word "begun" beside it, followed by eleven tally marks in a row. The other three have nothing.
 >
-> Any character who reads the slate and the tally learns that the cell has been at the work for a long time and that a single chant has been started again eleven times from its first line. The cell will not stop until the four are done, and none of the four has been finished.
+> Any character who reads the slate and counts the tally learns that the cell has restarted a single chant eleven times from its first line, and that it will not stop until all four names are done. None of the four has been finished.
 
 > [!exploration]**The Key Ring**
 >
-> Oxtu's key ring holds four iron keys, each hung from a bone tag marked with a prisoner's surname: *Keyward*, *Lamsensettle*, *Malinosh* and *Noblin*. Any one of them opens any padlock in the catacombs. Hannel, Algra and Kendri carry rings of the same four.
+> Oxtu's ring holds four iron keys, and each key hangs from a bone tag with a prisoner's surname inked on it: *Keyward*, *Lamsensettle*, *Malinosh* and *Noblin*. Any one of them opens any padlock in the catacombs. Hannel, Algra and Kendri carry rings of the same four.
 
 > [!hazard]**The Common Room Fight**
 >
 > **Creatures:** Oxtu (**Mage**) and three **Cultist Fanatics**.
 >
 > #### Oxtu and the Fanatics
-> At the start of combat, Oxtu calls for the fanatics to hold the floor between the stairs and himself and stays back himself, casting at whoever is nearest to him.
+> At the start of combat, Oxtu orders the fanatics to hold the floor between the stairs and himself. He stays back and casts at whoever is nearest.
 >
 > Over the course of combat, the fanatics will prioritize:
 > - A character who is casting a spell, with Hold Person once each.
@@ -96,16 +96,16 @@ If the party attacks before Oxtu has seen the landing, he and his fanatics are S
 > - Arcane Burst against a character who attacks one of the fanatics.
 > - Misty Step to the far side of the room if a character reaches him in melee.
 >
-> **Reinforcement.** The fight is loud enough to wake **C16**. At the start of round 3, Hannel (**Mage**) comes through the west door and joins the fight, casting from the doorway. Algra goes the other way, by the secret passage to **C25**, to warn Jerot. If the fight is over before then, Hannel still comes through the door and attacks alone. Nothing else arrives.
+> **Reinforcement.** The noise is loud enough to wake **C16**. At the start of round 3, Hannel (**Mage**) comes through the west door and joins the fight, casting from the doorway. Algra goes the other way, by the secret passage to **C25**, to warn Jerot. If the fight is over before then, Hannel still comes through the door and attacks alone. Nothing else arrives.
 >
 > The battle ends when Oxtu and the fanatics are dead or the party leaves by the north door. The cultists do not follow past the top of the landing stairs.
 
 Read the following aloud when Hannel arrives:
 
 > [!readaloud]
-> The west door bangs open, and an elf in dark robes stands in it with a necklace of small yellow teeth around his neck. He looks at the slate, at the fallen, and at you, and raises one hand.
+> The west door bangs open. An elf in a rumpled robe stands in it with a string of small yellow teeth at his throat and one boot unlaced. He looks at the slate, at the bodies and then at you, and he lifts a hand.
 >
-> > "The Thought will hear about this."
+> > "Oxtu has wanted a louder hall since the spring. I did tell him who would come."
 
 **Treasure.** Oxtu carries 85 gp, a silver unholy symbol worth 50 gp and the key ring. One fanatic wears a gold ring worth 25 gp, and another carries a *Potion of Greater Healing*.
 

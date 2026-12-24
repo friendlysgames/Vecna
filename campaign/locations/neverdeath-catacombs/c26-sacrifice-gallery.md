@@ -4,16 +4,16 @@
 >
 > C26 is the hall where the rite is worked, and it measures 85 feet by 40 feet. The fight and the creatures' tactics belong to **The Sacrifice Gallery** Event, and this page describes only the room.
 >
-> - **Exits:** The door from **C23** is in the north wall and opens onto the west gallery, and there is no other exit. No door in the hall seals, so a character can step back out at any time.
+> - **Exits:** The door from **C23** is in the north wall and opens onto the west gallery. There is no other exit. No door in the hall seals, so a character can step back out at any time.
 > - **Light:** Lanterns burn along the walls, giving bright light with dim light 20 feet beyond.
 > - **Rules from the area:** the chant and rests are in **Neverdeath Catacombs: Area Overview**. The six-round count and the rift are in **The Sacrifice Gallery** Event.
 
 When a character opens the door and steps through, read the following aloud:
 
 > [!readaloud]
-> The door opens onto a broad stone platform raised above a great hall, and the chant hits you at once as a single voice that fills the room. The hall is long and high, with a ceiling lost in the shadow of its vault and lanterns burning along both walls. The floor lies ten feet below the platform where you stand, and another platform faces you across the far end.
+> After the passage, this place is as big as a temple, and the chant comes at you from every side of it. You are on a broad stone gallery with a drop of ten feet at its edge. Lanterns run away down both walls to a second gallery at the far end, and the vault goes up past the reach of all of them.
 >
-> Over the middle of the floor, nearer that far platform, a round cage of black iron bars hangs from a long chain. A robed elf stands inside it with both hands closed around the bars.
+> In between, there's a bare floor, and there's the cage. It's round, like something for a songbird, and it hangs on a long chain over the middle of the hall, a little nearer the far side. An elf in a robe is standing in it, holding the bars. He has taken off his shoes and put them side by side.
 
 ### The Galleries and the Floor
 
@@ -46,8 +46,8 @@ The hall holds the people at work in **The Sacrifice Gallery** Event: Kendri Nex
 
 ### After the Rite Breaks
 
-The party returns from Evernight to an empty hall. The cultists have fled and the nothics have scattered, and the chant is gone. The cage hangs open on its chain with nobody in it, and the lanterns burn on, and part of the east gallery has collapsed. Ritsi's body lies where she fell in **The Sacrifice Gallery** Event, and nothing else in the hall can be taken.
+The party returns from Evernight to an empty hall. The cultists have fled, the nothics have scattered, and the chant has stopped. The cage hangs open on its chain with nobody in it. The lanterns are still burning, and part of the east gallery has fallen in. Ritsi's body lies where she fell in **The Sacrifice Gallery** Event, and nothing else in the hall can be taken.
 
-If the party goes down for Ritsi's body, they carry her out. If nobody does, the watch brings her up that evening in the **Home Again** Event.
+If a character goes down for Ritsi's body, the party carries her out. If nobody does, the watch brings her up that evening in the **Home Again** Event.
 
 There is no treasure here.

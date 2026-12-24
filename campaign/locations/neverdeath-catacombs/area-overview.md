@@ -92,7 +92,7 @@ Six warnings stand on the main route, one at each place the party must pass.
 | W3 | **C14** | Oxtu's ring of four keys, each on a tag with a captive's surname |
 | W4 | **C14** to **C23** | The chant, rising with every room west, stopping now and then and beginning again from the first line |
 | W5 | **C23** | Raina Kairls, drained to a husk, shuffling in the corridor |
-| W6 | **C26**'s door | A chalked slate beside the iron door reading "The last stanza. Do not break the chant.", above four candle niches with three burnt out and the fourth guttering |
+| W6 | **C26**'s door | A chalked slate beside the iron door reading "Last stanza. If you must cough, do it out here.", above four candle niches with three burnt out and the fourth guttering |
 
 Off the main route the same news repeats. Eldon's empty cell in **C18**, the plan papers in **C4**, Jerot's papers in **C25**, Indrina's cell, and the prisoners themselves, who describe the others still held, all say that four people are meant for tonight.
 

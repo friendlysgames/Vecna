@@ -1,21 +1,21 @@
 # C18: Vacant Cell
 
 > [!readaloud]
-> The cell is ten feet wide and fifteen deep, with a wooden bucket in one corner and a heap of gray blankets in the other. An iron padlock hangs open from the hasp on the outside of the door. Five short lines are scratched into the wall at the height of a seated man, side by side, and the last is gouged deepest.
+> The cell is ten feet wide and fifteen deep. An iron padlock hangs open from the hasp on the outside of the door. Two gray blankets lie in the far corner, folded square and stacked with their edges matched, and a wooden bucket stands upside down in front of them with a clean ring on its base where a cup or an inkwell once stood. On the wall beside it somebody has scratched five upright strokes in a row, evenly spaced, with the last one cut a little deeper than the rest.
 
-C18 measures 10 feet by 15 feet, and nobody is here. Its only door is in the north side of **C23: Corridor**, and it stands open. Eldon Keyward was held in this cell before the cult took him to the cage in **C26**, and the open padlock means the cell has been emptied for tonight's work.
+C18 measures 10 feet by 15 feet, and nobody is here. Its only door is in the north side of **C23: Corridor**, and it stands open. Eldon Keyward was held here before the cult took him to the cage in **C26**, and the open padlock shows that the cell has been emptied for tonight's work.
 
 > [!exploration]**The Blankets**
 >
-> Any character who searches the blankets finds a leather notebook of extraplanar notes. Mark **Notebook Kept** when a character takes it. Its last entry, dated the day before Eldon vanished, reads:
+> A character who searches between the folds of the blankets finds a leather notebook of extraplanar notes. Mark **Notebook Kept** when a character takes it. Its last entry, dated the day before Eldon vanished, reads:
 >
-> > "The frequency of Crevice appearances has increased dramatically over the past month. Twelve manifestations in Neverwinter alone, three times the normal rate. The barrier between planes is weakening, or something is pulling it thin. I fear I'm being watched."
+> > "Twelve this month. I have never logged more than four. Either the wall between here and there is wearing out, or somebody on the far side has hold of it and is pulling. There was a man at my gate again tonight. He doesn't do anything. He only stands."
 >
-> The scratches tally the nights the prisoner spent here, and the count stops at five because the cult moved him tonight.
+> The strokes on the wall count the nights Eldon spent here. They stop at five because the cult moved him tonight.
 
 > [!gamemaster]**A Warning**
 >
-> C18 shows the party that the cell takes its captives in order, and that Eldon went first, but nothing here gives a number of hours remaining.
+> C18 shows the party that the cell takes its captives in order and that Eldon went first. Nothing here gives a number of hours remaining.
 
 The **Grave Pit** Event shows what the notebook changes for Eldon.
 

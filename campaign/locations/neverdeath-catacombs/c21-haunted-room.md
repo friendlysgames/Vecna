@@ -1,16 +1,18 @@
 # C21: Haunted Room
 
 > [!readaloud]
-> A large red X is painted on the door in dried blood, and the paint has run in long drips down the stone. The stone around the frame is cold enough to bite the fingers, and a thin keening carries through it, rising and falling like wind in a flue.
+> Somebody has painted an X across this door from corner to corner, and by the color and the way it has run, they didn't use paint. A single sandal lies on the threshold with its strap snapped. There's a skin of frost on the stone around the frame. Behind the door something is singing one very high note, and it doesn't stop for breath.
 
 C21 measures 15 feet by 10 feet, and its only door, in the south side of **C23: Corridor**, isn't locked. A party that never opens the door never fights the wraiths.
 
 When a character opens the door, read the following aloud:
 
 > [!readaloud]
-> Funeral urns lie shattered across the floor of a narrow room, and ash and bone dust are heaped against every wall. The air inside is so cold that your breath clouds. Two pale shapes rise out of the dust on either side of the door, tall and ragged, with hollow eyes and long thin hands.
+> Every urn in the room has been smashed. The ashes have all run together over the floor, and there are footprints in them, close together on the way in and very far apart on the way out.
 >
-> > "Vecnans, die!"
+> The singing stops. On either side of the doorway the ash gets up. It makes itself tall, and then it makes itself hands.
+>
+> > "Eye-wearers. We know your kind. Come in and stay."
 
 > [!hazard]**The Bound Wraiths**
 >
@@ -27,10 +29,10 @@ When a character opens the door, read the following aloud:
 
 > [!exploration]**The Ashes**
 >
-> Any character who searches the ashes and makes a successful DC 13 Intelligence (Investigation) check finds a gold ring set with a small ruby, worth 250 gp, that survived inside an urn.
+> A character who searches the ashes and makes a successful DC 13 Intelligence (Investigation) check finds a gold ring set with a small ruby, worth 250 gp, that survived inside an urn.
 
 > [!gamemaster]**What the Event Changes**
 >
-> The cultists disturbed the wraiths weeks ago and barely escaped, which is why the door is marked. Creatures the party left alive stay where they were in the **Home Again** Event.
+> The cultists disturbed the wraiths weeks ago and got out with a sandal fewer than they went in with, which is why the door is marked. Creatures the party left alive stay where they were in the **Home Again** Event.
 
 For the full sequence, refer to **The Waterclock Halls** Event.

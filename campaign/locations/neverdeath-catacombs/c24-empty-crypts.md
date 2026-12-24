@@ -1,7 +1,7 @@
 # C24: Empty Crypts
 
 > [!readaloud]
-> Four small crypts open off the west side of the passage, each a bare stone cell with a low arch for a door. Long pale scrapes run across each floor from the back wall to the arch, where heavy coffins were dragged out, and a little dust lies in the corners. Nothing else is left in any of them.
+> Nobody is buried here anymore. Four little crypts stand open in a row along the west side of the passage, swept bare, with two long scrapes down the middle of each floor where the coffin went out. The lantern light stops a foot or so inside each arch. The chant carries on in, and comes back a little late.
 
 C24 is four crypts, each 10 feet by 10 feet, and each has a 5-foot opening onto the west side of **C23: Corridor**'s west arm. Nobody is here, and there is nothing to find.
 
