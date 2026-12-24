@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Library**
 >
-> C17 measures 20 feet by 40 feet. Its southwest corner is open to the north arm of **C23: Corridor**, with no door. A secret bookshelf in the west wall, at the north end, swings out on a 25-foot passage west to the northeast corner of **C19: Demon Lair**. C17 has no door to C14.
+> C17 measures 20 feet by 40 feet. Its southwest corner is open to the north arm of **C23: Corridor**, with no door. A secret bookshelf in the west wall, at the north end, swings out on a 25-foot passage west to the northeast corner of **C19: Demon Lair**, and C17 has no door to C14.
 >
 > - **Who is here:** four Cultist Fanatics and two Ghouls. If **Flooded** is marked, the ghouls are gone.
 > - **Terrain:** The floor heaves in ridges and is difficult terrain. The shelves give half cover.
@@ -19,7 +19,7 @@ When a character comes to the open southwest corner, read the following aloud:
 >
 > The letters on the coffin read "Ayren Griffynstone, Scholar and Keeper of Lore." The coffin is sealed and holds only bones.
 
-The fanatics are in the middle of a dispute, and read aloud it sounds like this:
+The fanatics are in the middle of a dispute. Read the following aloud:
 
 > [!readaloud]
 > > "By author. It's a library. Ayren Griffynstone would have wanted it by author."
@@ -60,7 +60,7 @@ The fanatics are in the middle of a dispute, and read aloud it sounds like this:
 >
 > **Terrain.** Any character who pulls on a shelf and makes a successful DC 13 Strength (Athletics) check topples it, dealing 7 (2d6) bludgeoning damage to each creature in a 10-foot line.
 >
-> **Reinforcement.** At the start of round 2, one fanatic runs to the secret bookshelf at the north end of the west wall and goes through it, shouting "Demons! To me!" At the start of round 4, one **Barlgura** from **C19** comes through the passage and joins the fight. Only one comes, never both. **C19** then holds one Barlgura.
+> **Reinforcement.** At the start of round 2, one fanatic runs to the secret bookshelf at the north end of the west wall and goes through it, shouting "Demons! To me!" At the start of round 4, one **Barlgura** from **C19** comes through the passage and joins the fight. Only one comes, never both, and **C19** then holds one Barlgura.
 >
 > The battle ends when the fanatics and ghouls are dead or the party leaves the room. The cultists do not follow into the corridor.
 
@@ -74,7 +74,7 @@ The fanatics are in the middle of a dispute, and read aloud it sounds like this:
 >
 > - A fine illuminated book on the Eye and the Hand of Vecna, worth 450 gp.
 > - *Quite Good Verse*, a gold-covered book of poetry worth 200 gp.
-> - A history of Neverwinter. A *Spell Scroll of Greater Invisibility* and a *Spell Scroll of Major Image* lie tucked inside its cover.
+> - A history of Neverwinter, with a *Spell Scroll of Greater Invisibility* and a *Spell Scroll of Major Image* tucked inside its cover.
 
 > [!gamemaster]**What the Event Changes**
 >

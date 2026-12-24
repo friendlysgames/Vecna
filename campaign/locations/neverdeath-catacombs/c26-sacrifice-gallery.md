@@ -2,9 +2,9 @@
 
 > [!gamemaster]**The Hall**
 >
-> C26 is the hall where the rite is worked. It measures 85 feet by 40 feet. The fight and the creatures' tactics belong to **The Sacrifice Gallery** Event, and this page describes only the room.
+> C26 is the hall where the rite is worked, and it measures 85 feet by 40 feet. The fight and the creatures' tactics belong to **The Sacrifice Gallery** Event, and this page describes only the room.
 >
-> - **Exits:** The door from **C23** is in the north wall and opens onto the west gallery. There is no other exit, and no door in the hall seals. A character can step back out at any time.
+> - **Exits:** The door from **C23** is in the north wall and opens onto the west gallery, and there is no other exit. No door in the hall seals, so a character can step back out at any time.
 > - **Light:** Lanterns burn along the walls, giving bright light with dim light 20 feet beyond.
 > - **Rules from the area:** the chant and rests are in **Neverdeath Catacombs: Area Overview**. The six-round count and the rift are in **The Sacrifice Gallery** Event.
 
@@ -17,11 +17,11 @@ When a character opens the door and steps through, read the following aloud:
 
 ### The Galleries and the Floor
 
-The hall has three levels. Each is a fixed feature, whatever happens in the fight.
+The hall has three levels, each a fixed feature whatever happens in the fight.
 
-- **The west gallery.** A raised platform at the west end that spans the hall's width. The door from C23 opens onto it. Two stairs lead down from it to the floor.
-- **The east gallery.** A raised platform at the east end, facing the west one across the floor. Two stairs rise to it from the floor.
-- **The floor.** The floor lies 10 feet below both galleries and runs between them. The cage hangs over its middle, nearer the east gallery.
+- **The west gallery.** A raised platform at the west end that spans the hall's width. The door from C23 opens onto it, and two stairs lead down from it to the floor.
+- **The east gallery.** A raised platform at the east end, facing the west one across the floor, with two stairs rising to it from the floor.
+- **The floor.** The floor lies 10 feet below both galleries and runs between them, and the cage hangs over its middle, nearer the east gallery.
 
 The ceiling is 30 feet above the floor.
 
@@ -34,7 +34,7 @@ The ceiling is 30 feet above the floor.
 
 ### The Cage
 
-The cage hangs 20 feet above the floor on an iron chain as thick as a wrist, which runs up to the vault. The door is latched, not locked, and opening it takes an action from a character who is next to it.
+The cage hangs 20 feet above the floor on an iron chain as thick as a wrist, which runs up to the vault. The door is latched, not locked.
 
 - **Reaching it:** The chain is bolted along the vault and down the north wall. A character who climbs it and makes a successful DC 13 Strength (Athletics) check reaches the cage. A character who flies or hovers reaches it with no check.
 - **Opening it:** The latch comes off in one action from a character at the cage.
@@ -46,7 +46,7 @@ The hall holds the people at work in **The Sacrifice Gallery** Event: Kendri Nex
 
 ### After the Rite Breaks
 
-The party returns from Evernight to an empty hall. The cultists have fled and the nothics have scattered, and the chant is gone. The cage hangs open on its chain with nobody in it, and the lanterns burn on. Part of the east gallery has collapsed. Ritsi's body lies where she fell in **The Sacrifice Gallery** Event, and nothing else in the hall can be taken.
+The party returns from Evernight to an empty hall. The cultists have fled and the nothics have scattered, and the chant is gone. The cage hangs open on its chain with nobody in it, and the lanterns burn on, and part of the east gallery has collapsed. Ritsi's body lies where she fell in **The Sacrifice Gallery** Event, and nothing else in the hall can be taken.
 
 If the party goes down for Ritsi's body, they carry her out. If nobody does, the watch brings her up that evening in the **Home Again** Event.
 

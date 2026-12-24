@@ -5,7 +5,7 @@
 > C14 measures 40 feet by 35 feet and is the only link between the catacombs' east and west halves. Anyone bound for C16, C17, C23 or C26 passes through it. The lanterns burn bright here, and the chant from C26 reaches the room through the stone.
 >
 > - **Exits:** C13 enters on a raised landing against the east wall, with stairs running down along that wall to the floor. A door in the north wall, toward its west end, opens on a stair north to **C23**. A door in the west wall opens on steps down to **C16**. A door in the south wall opens into **C15**. There is no door to C17.
-> - **Who is here:** Oxtu and three Cultist Fanatics. They are awake.
+> - **Who is here:** Oxtu and three Cultist Fanatics, all awake.
 > - **Rules from the area:** The keys, the chant, noise and rests are in **Neverdeath Catacombs: Area Overview**.
 
 When the party opens the west door of C13 and stands on the landing, read the following aloud:
@@ -32,9 +32,7 @@ If the party stays on the landing and listens, the lecture goes on. Read the fol
 >
 > Oxtu uses the statistics of a **Mage**. He is vain, loud and sure that the rank of Tooth makes him Jerot's equal. He carries the cell's key ring at his belt and touches it whenever he mentions the prisoners. The three fanatics with him use the statistics of **Cultist Fanatics** and answer only to him.
 >
-> He doesn't parley, and he believes no stranger who has come this far is lost.
->
-> The party can meet him in three ways, and the lines for each follow.
+> He does not bargain, and he assumes that anyone who has come this far is an enemy.
 
 ### If the Party Is Challenged
 
@@ -56,7 +54,11 @@ Any character who claims to belong to the cell and makes a successful DC 15 Char
 >
 > > "A junior, and not a dressed one. Very well. Prove yourself to the Whispered One and drink from the basin. Then go and help the others in the library. They need someone with a spine."
 
-The basin is an unholy shrine. A character who drinks from it and isn't a devotee of Vecna must succeed on a DC 17 Constitution saving throw or have the Poisoned condition for 1 hour. If the character refuses or is poisoned, or if the check fails, Oxtu says "Seize them," and the fight begins. If the character drinks and isn't poisoned, Oxtu waves the party toward the north door, and the fanatics go back to their places. The fight begins if anyone in the party draws a weapon or casts a spell while in the room.
+The basin is an unholy shrine. A character who drinks from it and isn't a devotee of Vecna must succeed on a DC 17 Constitution saving throw or have the Poisoned condition for 1 hour.
+
+- If the character refuses or is poisoned, or if the check fails, Oxtu says "Seize them," and the fight begins.
+- If the character drinks and isn't poisoned, Oxtu waves the party toward the north door, and the fanatics go back to their places.
+- If anyone in the party draws a weapon or casts a spell while in the room, the fight begins.
 
 ### If the Party Attacks
 
@@ -109,7 +111,7 @@ Read the following aloud when Hannel arrives:
 
 > [!gamemaster]**What the Event Changes**
 >
-> After the fight, C14 is empty. The party can use the stairs north to C23 whether the fight is won or not.
+> After the fight, C14 is empty, and the party can use the stairs north to C23 whether the fight is won or not.
 >
 > The cultists who are alive when the rite breaks scatter through C1 and the surface, and C14 stands empty in the **Home Again** Event.
 

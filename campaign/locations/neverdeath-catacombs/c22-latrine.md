@@ -1,9 +1,9 @@
 # C22: Latrine
 
 > [!readaloud]
-> The smell comes out of the open doorway and fills the corridor, thick and sour enough to make the eyes water. Inside, a square room ten feet across is taken up by a deep pit, with a few rotting boards laid across it as a walkway. The pit drops away into darkness below the boards, and flies crawl along the edge.
+> The smell comes out of the open doorway and fills the corridor, thick and sour enough to make the eyes water. Inside, a square room ten feet across is taken up by a deep pit, with a few rotting boards laid across it as a walkway. It drops away into darkness below the boards, and flies crawl along the edge.
 
-C22 measures 10 feet by 10 feet. Its only open door is in its east wall and opens on the west end of **C23: Corridor**'s north arm. A secret way in the north wall leads to **C20: Indrina's Cell**.
+C22 measures 10 feet by 10 feet. Its only open door is in its east wall and opens on the west end of **C23: Corridor**'s north arm, and a secret way in the north wall leads to **C20: Indrina's Cell**.
 
 > [!hazard]**The Smell**
 >
@@ -11,7 +11,7 @@ C22 measures 10 feet by 10 feet. Its only open door is in its east wall and open
 
 > [!exploration]**The Secret Stone**
 >
-> Any character who examines the north wall and makes a successful DC 15 Intelligence (Investigation) check finds a stone scratched with a rough eye and withered hand. Pressing it opens a very short hall to the southwest corner of C20, where a slab slides aside.
+> Any character who examines the north wall and makes a successful DC 15 Intelligence (Investigation) check finds a stone scratched with a rough eye and withered hand. Pressing it opens a short hall to the southwest corner of C20, where a slab slides aside.
 >
 > The cultists use this hall to waft the latrine's smell into Indrina's cell, and all of them know it.
 

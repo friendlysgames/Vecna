@@ -3,7 +3,7 @@
 > [!readaloud]
 > A large red X is painted on the door in dried blood, and the paint has run in long drips down the stone. The stone around the frame is cold enough to bite the fingers, and a thin keening carries through it, rising and falling like wind in a flue.
 
-C21 measures 15 feet by 10 feet. Its only door is in the south side of **C23: Corridor**. The door isn't locked, and nothing in the corridor stops a character from walking past it. A party that never opens the door never fights the wraiths.
+C21 measures 15 feet by 10 feet, and its only door, in the south side of **C23: Corridor**, isn't locked. A party that never opens the door never fights the wraiths.
 
 When a character opens the door, read the following aloud:
 
@@ -21,9 +21,9 @@ When a character opens the door, read the following aloud:
 >
 > Over the course of combat, the Wraiths will prioritize:
 > - A character in cult robes or with Vecna's symbol, over any other target.
-> - Moving through the walls and floor of C21 to strike from where they can't be reached. They never pass the room's boundary.
+> - Moving through the walls and floor of C21 to strike from where they can't be reached, never passing the room's boundary.
 >
-> The battle ends when both Wraiths are destroyed or the party leaves and closes the door. The Wraiths do not leave the room.
+> The battle ends when both Wraiths are destroyed or the party leaves and closes the door.
 
 > [!exploration]**The Ashes**
 >
