@@ -54,7 +54,7 @@ Try to detect the register of the original and stay within it:
 
 - Core plot events and scene outcomes
 - Character names, places, lore-specific terms
-- Dialogue (unless flagged by the user)
+- What a line of dialogue tells the listener. Its wording can change: see "Speech that sounds written" in `vecna-voice` section 5
 - The author's deliberate stylistic choices (if identifiable)
 
 ## Output Format

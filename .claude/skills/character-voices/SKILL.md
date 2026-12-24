@@ -130,6 +130,7 @@ Every profile uses this shape. Keep each field to one to three lines.
 
 ## How to use a profile when writing dialogue
 
+0. Read "Speech that sounds written" in `vecna-voice` section 5. A line that fits the profile can still sound like AI, and it is the first thing to check.
 1. Open the profile and read the Sound, Sentence shape and Word choice fields.
 2. Write the line in their sentence shape and vocabulary, then check it against Never.
 3. Pick the tag line from Quirks for the readaloud beat before they speak.

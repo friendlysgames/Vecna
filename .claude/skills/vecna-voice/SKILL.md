@@ -201,6 +201,33 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 - **Bold stress is rare.** Use it at most once in an event, where the speaker truly leans on a word.
 - **Keep facts in character.** An NPC who deflects does it in their own words ("You'll be paid. We can sort out the details when the work is done."), never with a clever line.
 
+### Speech that sounds written (user ruling)
+
+**Dialogue can sound like AI too, and it gets the same check as everything else.** The usual fault is a cast in which everyone is dry, quick and quotable in the same way. A speech needs work when it does any of these:
+
+| Tell | What it looks like | What to do |
+|---|---|---|
+| ★ The button | The speech ends on a short, clever line: "It was a very good chair." "Then it had better be a very loud clock." | Stop one line sooner, or let it run on into something ordinary |
+| ★ The shared wit | Swap the speaker's name and nobody notices | Decide who in the scene is funny on purpose. Usually one person, often none. The rest are funny by accident or not at all |
+| Setup and punchline | "The guild is gone. I still have the pipes." Clipped sentences in a chain, each landing | Join them the way a person talks, with "and", "so", "because", and a change of direction |
+| The perfect answer | The exact question, answered in full, in order | Answer late, or partly, or with what's on their mind. Leave something for a follow-up question |
+| The matched pair | "It's yours when mine are safe and theirs aren't." | Say one half |
+| The neat list | "Cities, names, dates." "Who, how and why." | One thing, or a messy list with an afterthought |
+| The polished comparison | A fresh simile in the mouth of a frightened person | Most people reach for a worn one, or none |
+| The charming number | "Eleven reasons in a drawer." "One of nine." | "A few." Exact numbers only where the person would know them |
+| Self-commentary | "I intend to be insufferable about it." | Let them be it |
+
+**What real speech does.** People start before they know the end of the sentence. They correct themselves, repeat a word, leave a thought unfinished, ask something back, and talk about the practical thing instead of the painful one. Most lines are unremarkable, and that's what makes the one good line land. Allow **one** memorable line to a character in a scene, and give it to them in the middle, not at the end.
+
+**Checks, in order:**
+
+1. Cover the name. Could anyone else in the chapter say this?
+2. Read it aloud at the speed of talk. Cut whatever sounds like a caption.
+3. Look at the last sentence of every speech. If more than about one in five is a short closer, rewrite.
+4. Run `python3 .claude/skills/vecna-voice/scripts/speechcheck.py <files>`.
+
+Lines the user has approved word for word are exempt. So are a character whose profile makes them a performer (Escher), and one who has only a few words (Kevetta).
+
 ### qna answers
 The question is a terse fragment ("Your trade?", "About the Link?"). The answer is an optional physical beat, then the NPC's words, usually 2–5 sentences. Tags describe something visible:
 
@@ -351,7 +378,7 @@ Vecna voice:
   Those skills still catch real AI patterns. Their rhythm advice pulls toward the voice the user rejected.
 - `dnd-adventure-text` keeps authority over check, damage and condition notation.
 - `vecna-adventure-style` and `vecna-setting-style` keep authority over zone rules, formulas and entry shapes.
-- Quoted dialogue is character voice. Ellipses, interruptions and contractions stay.
+- Quoted dialogue is character voice: ellipses, interruptions and contractions stay. It is **not** exempt from the check for AI patterns. Section 5, "Speech that sounds written", applies to every line.
 
 ## 10. Process
 
