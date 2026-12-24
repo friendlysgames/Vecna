@@ -1,7 +1,7 @@
 # B4: Vault
 
 > [!readaloud]
-> Six stone pedestals stand in a row down the middle of a long, low room, spaced as evenly as chairs at a table. Dust lies thick over the floor and the walls, and over everything on the pedestals. Each pedestal has the same line cut across its front, "For the day the door opens," and each one holds a single thing, laid out the way a traveler sets out luggage by the door the night before a trip.
+> Six stone pedestals stand in a row down the middle of a long, low room, spaced evenly. Dust lies thick over the floor and the walls, and over everything on the pedestals. Each pedestal has the same line cut across its front, "For the day the door opens," and each one holds a single thing, laid out the way a traveler sets out luggage by the door the night before a trip.
 
 B4 measures 25 feet by 15 feet. Two stairs rise through its north wall. The west one comes up from the south door of **B2: Hall**, and the east one leads to the south door of **B5: Puzzle Door**. Nothing here is trapped or guarded, and nothing in the room is hostile.
 
