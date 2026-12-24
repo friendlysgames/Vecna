@@ -72,7 +72,7 @@ Four hidden ways link rooms that the doors do not. The cultists use the passages
 |---|---|---|---|
 | C2 and C9 | 20 feet | A panel in C2's south wall, behind the easternmost of three coffins | A successful DC 18 Intelligence (Investigation) or Wisdom (Perception) check. In C9, a large cog in the north wall opens it with a successful DC 14 Intelligence (Investigation) check |
 | C16 and C25 | 10 feet | C16's south wall, by an urn in a south niche | A successful DC 15 Wisdom (Perception) check. In C25, a tapestry hangs over the door in the north wall, found with a successful DC 10 Wisdom (Perception) check |
-| C17 and C19 | 25 feet | A bookshelf in C17's west wall, north end, opening onto C19's northeast corner | A successful DC 15 Intelligence (Investigation) check. In C19, a solid silver nameplate swings the other end open with a successful DC 17 Wisdom (Perception) check |
+| C17 and C19 | 25 feet | A bookshelf in C17's west wall, north end, opening onto C19's northeast corner | A successful DC 15 Intelligence (Investigation) check. In C19, the nameplate marked "Thomir Ashborn" swings the other end open with a successful DC 17 Wisdom (Perception) check |
 | C20 and C22 | Very short | A slab in C20's southwest corner | A successful DC 18 Wisdom (Perception) check. In C22, a stone in the north wall opens it with a successful DC 15 Intelligence (Investigation) check |
 
 ### The Bells
@@ -92,7 +92,7 @@ Six warnings stand on the main route, one at each place the party must pass.
 | W3 | **C14** | Oxtu's ring of four keys, each on a tag with a captive's surname |
 | W4 | **C14** to **C23** | The chant, rising with every room west, stopping now and then and beginning again from the first line |
 | W5 | **C23** | Raina Kairls, drained to a husk, shuffling in the corridor |
-| W6 | **C26**'s door | A chalked slate beside the iron doors reading "The last stanza. Do not break the chant.", above four candle niches with three burnt out and the fourth guttering |
+| W6 | **C26**'s door | A chalked slate beside the iron door reading "The last stanza. Do not break the chant.", above four candle niches with three burnt out and the fourth guttering |
 
 Off the main route the same news repeats. Eldon's empty cell in **C18**, the plan papers in **C4**, Jerot's papers in **C25**, Indrina's cell, and the prisoners themselves, who describe the others still held, all say that four people are meant for tonight.
 
