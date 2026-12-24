@@ -25,14 +25,14 @@
 
 ### First Light
 
-The party reaches the plot a few minutes before sunrise. Eldon is already there. The grave lies in the Main Graveyard, where the wealthy are buried, in a gap between two family vaults. Read the following aloud:
+The party reaches the plot a few minutes before sunrise, and Eldon is already there. The grave lies in the Main Graveyard, where the wealthy are buried, in a gap between two family vaults. Read the following aloud:
 
 > [!readaloud]
 > The gate of the Main Graveyard stands open, and the walk beyond it is dark with dew. Family vaults line both sides, shoulder to shoulder, with their bronze doors shut and their surnames cut deep above the lintels. Two of them stand closer together than the builders meant, and the gap between them holds a strip of fresh earth no wider than a bed. A marker stands at its head. Ritsi Asteria's name is cut into the stone in plain square letters, and below the name is a small sun-disc with its rays spaced like the spokes of a wheel. Above the east wall the sky has gone from black to the gray of wet slate.
 
 > [!gamemaster]**The Plot**
 >
-> Lord Neverember's clerk sent word the evening before that a plot in the Main Graveyard had been set aside for Ritsi Asteria, with the Lord Protector's compliments. The note names the plot, the hour and the priest. It does not say who asked for it. If Anya's player says Anya asked, that is how it came about. If nobody says so, Neverember did it unasked, because the city watched a Court Wizard's party lose one of its own in his service and he likes his gratitude to be seen. No bill comes, and nobody mentions the cost.
+> Lord Neverember's clerk sent word the evening before that a plot in the Main Graveyard had been set aside for Ritsi Asteria, with the Lord Protector's compliments. The note names the plot, the hour and the priest. It does not say who asked for it. If Anya's player says Anya asked, that is how it came about. If nobody says so, Neverember did it unasked, because the city watched a Court Wizard's party lose one of its own in his service and he likes his gratitude to be seen. No bill comes.
 >
 > The bearers from the shrine of Deneir brought Ritsi in the dark, and the gravediggers finished before anyone arrived. Eldon's gray robe has covered her since the gallery, and it lies in the grave with her. The sun-disc is the mark of the priest who blessed the plot. Nothing says what Ritsi believed, and her player may say.
 
@@ -54,7 +54,7 @@ If a character asks Eldon about the flower, read the following aloud:
 > [!readaloud]
 > Eldon's eyes go to the flower and then back to the candle in his jar.
 >
-> > "Oh. I'd rather not say, if that's all right. Sorry."
+> > "Oh. I'd rather not say, if that's all right. It's just, I... sorry."
 
 If the character asks again, Eldon says nothing and brushes at his sleeves.
 
@@ -115,11 +115,11 @@ Brother Corvel stands at the head of the plot. The clerk's note named him, and h
 
 > [!qna]**Who sent for you?**
 >
-> > "A clerk came to the temple yesterday. He gave me her name and the hour. I didn't ask who wanted it."
+> > "A clerk came to the temple yesterday and gave me her name and the hour. I didn't ask who wanted it."
 
 > [!qna]**Did you know her?**
 >
-> > "No. I know where she came from, and I know what the clerk wrote down. That's all."
+> > "No. I know where she came from, and I know what the clerk wrote down."
 
 > [!qna]**Why do the young die?**
 >
@@ -129,7 +129,7 @@ Brother Corvel stands at the head of the plot. The clerk's note named him, and h
 
 > [!qna]**What do we do now?**
 >
-> > "Eat something. Sleep, if you can. I'd stay near each other today."
+> > "Eat something, and sleep if you can. I'd stay near each other today."
 
 ### At the Graveside
 
@@ -193,7 +193,7 @@ If nobody speaks and a full minute passes at the table, read the following aloud
 > [!readaloud]
 > Corvel waits with his head bowed, and the only sounds are the rooks on the vault roofs and the candle hissing in Eldon's jar. After a long while he lifts his head.
 >
-> > "That's all right. Nobody has to. We'll stand a while."
+> > "That's all right, nobody has to say anything. We'll stand here a while."
 
 ### The Mist
 
@@ -225,9 +225,9 @@ If a character calls after Corvel or goes to the gate, he stops and turns, and t
 >
 > He stops at the gate with one hand on the post.
 >
-> > "I don't know. There was a lot of mist where I grew up. It didn't frighten me, and that's all I can tell you."
+> > "I don't know. There was a lot of mist where I grew up, and it didn't frighten me. I can't tell you more than that."
 
-Eldon waits until the table moves. The prisoners who lived leave one at a time, and nobody is hurried. Nobody asks the party to leave, and it may stay at the grave as long as it likes.
+Eldon waits until the table moves. The prisoners who lived leave one at a time. Nobody asks the party to leave, and it may stay at the grave as long as it likes.
 
 > [!gamemaster]**Next Steps**
 >

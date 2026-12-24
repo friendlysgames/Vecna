@@ -24,7 +24,7 @@ This chapter is the party's farewell to Ritsi Asteria, a tabaxi sorcerer from a 
 
 Lord Neverember's clerk has set aside a plot for her in the Main Graveyard, in the narrow gap between two family vaults, and has named a priest of Lathander to speak. At first light the party stands there with Eldon and with whichever prisoners lived. The priest never knew her and says so before anything else. When the words are done, the sun comes up with a mist that stops at her grave and goes. Nothing in the campaign explains it.
 
-What follows is open time. The party takes its houses, hears from the people it saved and spends days in a city where nobody wants anything from it. The chapter asks nothing of the table except time.
+What follows is open time. The party takes its houses, hears from the people it saved and spends days in a city where nobody wants anything from it.
 
 ## How the Chapter Runs
 

@@ -30,7 +30,7 @@ He serves **Lathander**, the Morninglord, as a priest in **Neverwinter**. He has
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 1.5, the burial:** He speaks at first light in the Main Graveyard and holds no notes. His sermon is spoken as written in **Ritsi's Burial**. He leaves time for anyone to speak and answers no one unless spoken to. If nobody speaks, he says "That's all right. Nobody has to. We'll stand a while."
+> - **Chapter 1.5, the burial:** He speaks at first light in the Main Graveyard and holds no notes. His sermon is spoken as written in **Ritsi's Burial**. He leaves time for anyone to speak and answers no one unless spoken to. If nobody speaks, he says "That's all right, nobody has to say anything. We'll stand here a while."
 > - **The mist:** When the mist comes and goes he says nothing and nods once. If a character calls after him, he says he doesn't know what it was, that there was a lot of mist where he grew up, and that it did not frighten him.
 > - **Questions:** He answers what he is asked in short plain sentences. He knows nothing of Ritsi beyond her name, her orphanage and what he was told, and he does not say who asked for the plot, because he was never told.
 > - **The young:** Asked why the young die, he says he doesn't know and offers to sit with the person who asks.
