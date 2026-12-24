@@ -5,15 +5,16 @@
 > This Social Event occurs when the party, following Eldon's guess that a market lies east of the graveyard, walks out of the grave pit's district to look for a way home. In this Event, the party can:
 >
 > - Cross the Corpse Market and learn that nobody inside its walls can be harmed.
-> - Meet Escher Belasco, the market's information broker, and Morana, who stands at his booth and is his daughter.
+> - Meet Escher Belasco, the market's information broker, and accept his invitation to rest at his home.
+> - Meet Morana, his daughter, and watch him ask her to play the violin for his guests.
 > - Pay one of three prices for the way home: a secret, news of the Wild Cards, or a favor.
 > - Be teased by Escher about Daelilah's father.
 > - Learn where the stable Crevice of Dusk lies.
-> - Take a Short Rest on the back bench.
+> - Take a Short Rest in Escher's house.
 >
 > #### Morana
 >
-> Morana is at her father's booth from the first moment, so before you read anything in this Event, turn to her player, tell them where Morana is standing and that the broker is her father, and ask what Morana does as the party walks up. Return to her player after every line Escher speaks about her or about the Wild Cards, because the text decides nothing for her.
+> Morana is not in the market. She is in her father's house when the party arrives. Before you read the door aloud in **Escher's House**, turn to her player and tell them where Morana is, that this is her father's house, and that he has brought guests home without warning. Ask what Morana is doing as the door opens. The text decides nothing for her, so return to her player after every line Escher speaks about her or about the Wild Cards.
 >
 > #### Ritsi
 >
@@ -21,7 +22,7 @@
 >
 > #### The Four Assistants
 >
-> Four vampire spawn work at the booth as Escher's assistants, and they plan to kill the party to win his favor, though Escher does not know. They know nothing about the Wild Cards, and the pact stops them in the market, so they carry crates, fetch stools and say nothing important. When the party leaves, they follow along the walls to the Dolindar tomb, where the **Tomb of the Exiles** Event picks them up.
+> Four vampire spawn work at Escher's booth as his assistants, and they plan to kill the party to win his favor, though Escher doesn't know. They know nothing about the Wild Cards. The pact stops them in the market, and Escher's word as host holds them on his doorstep, so they carry crates, fetch stools and say nothing important. When the party leaves, they follow along the walls to the Dolindar tomb, where the **Tomb of the Exiles** Event picks them up.
 
 ### The Walk In
 
@@ -59,10 +60,8 @@ A hand-lettered sign hangs at the back of the market above a booth, under a lant
 
 ### Escher's Booth
 
-Hand the scene to Morana's player now, as described in the DM's Summary. When you're ready, read the following aloud:
-
 > [!readaloud]
-> The booth is a wide counter under a canvas awning, stacked with ledgers and half-burnt candles. Four pale assistants in gray waistcoats move about it, two of them carrying a crate between them. At the far end of the counter stands a young woman, close enough to hear every word.
+> The booth is a wide counter under a canvas awning, stacked with ledgers and half-burnt candles. Four pale assistants in gray waistcoats move about it, two of them carrying a crate between them.
 >
 > A lean man comes around the counter with his arms spreading wide. His long coat is worn thin at the cuffs, the silk cravat at his throat has seen better decades, and he holds a pen like a conductor's baton.
 >
@@ -73,7 +72,7 @@ If Ritsi died in the gallery, Escher smells her blood on the party a moment late
 > [!readaloud]
 > Escher's arms stop halfway through their flourish, and his nostrils flare. He looks at the dark stains on your clothes, then at each of you in turn, as though he were counting. He lets his arms fall, and when he speaks his voice is low and plain.
 >
-> > "Forgive me. There's blood on you that belongs to none of you, and it's fresh. I'm sorry." He waits a moment. "The bench at the back is yours for as long as you want it, and nobody here will charge you or trouble you for it."
+> > "Forgive me. There's blood on you that belongs to none of you, and it's fresh. I'm sorry." He waits a moment. "My house is a short walk from here, and it has a fire and chairs. You're welcome to both for as long as you want them, and nobody will charge you or trouble you for it."
 >
 > Then he shoots his frayed cuffs, and a little of the old manner returns.
 >
@@ -88,13 +87,13 @@ Eldon leans toward the nearest character and speaks quietly. If nobody has asked
 >
 > Escher Belasco (Neutral Evil, Human vampire spawn, he/him) :: A theatrical, bitter information broker who sells secrets and never takes gold.
 >
-> Escher is having the best evening he has had in years. He spreads his arms when he says his own name, fingers his frayed cuff when he thinks, and addresses the crowd like an audience. When talk turns to price his voice goes flat and exact. He performs harder when Morana is in earshot, and he never looks directly at her for long.
+> Escher is having the best evening he has had in years. He spreads his arms when he says his own name, fingers his frayed cuff when he thinks, and addresses the crowd like an audience. When talk turns to price his voice goes flat and exact.
 >
 > Conversation topics Escher is willing to discuss include:
 >
 > - The market, Evernight and its pacts.
 > - His price for the way home.
-> - Morana, briefly. He will not elaborate.
+> - His family, which he answers with one sentence: they will meet her.
 > - His past, only if pressed.
 > - The Wild Cards, with a question about Amanya first.
 >
@@ -124,11 +123,11 @@ When Escher hears the name Amanyova, or sees the Sunsword's hilt, or when he ask
 >
 > > "Exiles, my dear. A family of scholars who studied gates all their lives and never walked through one. That much is free. Where they lie is not."
 
-> [!qna]**Who is she?**
+> [!qna]**Is there anyone else here?**
 >
-> He does not look down the counter when he answers. Return to Morana's player.
+> He does not look up from the ledger when he answers.
 >
-> > "Morana, my daughter. She keeps my accounts, and she is better at it than I am."
+> > "You'll meet her."
 
 > [!qna]**What happened to you?**
 >
@@ -144,39 +143,11 @@ When Escher hears the name Amanyova, or sees the Sunsword's hilt, or when he ask
 
 > [!qna]**Can we rest here?**
 >
-> > "On the back bench, for as long as you like. I charge nothing for the bench, and nobody will lay a finger on you. They can't. A bed, no. Nobody sleeps in the Corpse Market, and nobody would trust you if you did."
-
-### The Price
-
-The party chooses one price, Escher never refuses to bargain over which, and he never takes gold. Mark the outcome when the price is paid.
-
-> [!gamemaster]**The Three Prices**
->
-> #### A Secret
->
-> One character can whisper a secret to Escher. It can be a character secret (The Forbidden Text, The Survivor's Debt, The Infernal Contract) or a secret learned in play, but not one the party has already spent. He listens, says "I shall keep it. I keep everything," and repeats it to no one. He doesn't perform while a character secret is told. The secret still counts as held toward Chapter 11 because it was not spent, so mark **Secret Paid**. If nobody has a secret to give, he moves on to the other two prices.
->
-> #### News of the Wild Cards
->
-> If the party tells him where the Wild Cards are and how they have fared, he asks after Amanya first. The party can truthfully supply the following:
->
-> - Amanya, Ireena, Ismark, Dae and Hyalma are all alive and all at Van Richten's Academy of Monster Hunters.
-> - The Academy stands in Argynvostholt, the former fortress of the Order of the Silver Dragon, in Barovia. Barovia has rejoined Toril and Faerûn.
-> - Hyalma Stonepond is the Dean and Archivist, Dae Goltorah is the Headmistress, Ireena is a professor of history, Ismark is the Master-at-Arms, and Amanya is a warm, encouraging member of the staff.
-> - Ireena and Ismark are twins.
-> - Since Strahd fell, they have raised a new generation of monster hunters, and the party are its graduates.
-> - Hyalma is Anya's father. Amanya and Ireena are Daelilah's parents. Dae and Ismark are Rudolph's.
-> - They are proud of the party and worried for it.
->
-> Mark **Wild Cards Told** once they have told him. The party knows no more of Strahd than that he fell, so they cannot give Escher his end, and he doesn't ask.
->
-> #### A Favor
->
-> The favor is a promise that if the party ever learns what became of Strahd, it will come back and tell him. He writes the promise in his ledger and reads it back to them, and nothing binds it but the ledger, so mark **Favor Owed** when they agree.
+> > "Not in the market, my dear. Nobody sleeps in the Corpse Market, and nobody would trust you if you did. My house has a fire and chairs, and you may sit there as long as you like. A bed, no."
 
 ### Escher and Amanya
 
-Escher's teasing is the chapter's lightest beat, and each line is a compliment to Amanya, aimed at the whole market, that leaves no doubt about who was in charge that night. Escher is proud of it, and it stays innuendo throughout.
+Escher's teasing is the chapter's lightest beat, and each line is a compliment to Amanya, aimed at an audience, that leaves no doubt about who was in charge that night. Escher is proud of it, and it stays innuendo throughout. The main run plays at the booth to the market crowd. Morana hears none of it there, and she hears the three returns at his house for the first time.
 
 Read the matching line when Escher hears the name Amanyova or sees the Sunsword. If neither has come up by the time the party gives its names, he looks at Daelilah and says, "You have your father's jaw," and then continues as below.
 
@@ -227,7 +198,7 @@ If her player answers, Escher has a reply for each kind of answer:
 >
 > > "A laugh! From a paladin, in the Corpse Market! I'd have paid for that. Consider the news of the Wild Cards enough between us, whatever I asked of you."
 
-If she laughs, the party can pay by telling him the news of the Wild Cards, whichever price they chose. Mark **Wild Cards Told** when they do.
+If she laughs, the party can pay by telling him the news of the Wild Cards, whichever price they chose. Mark **Wild Cards Told** when they do. If it happens at his house, he says the same words to the room and the sitting room is the audience.
 
 #### If Someone Asks Him Seriously
 
@@ -242,7 +213,7 @@ If any character asks him earnestly about the night or about Amanya, with no jok
 
 #### Where the Joke Returns
 
-He returns to the joke three times and then stops, because he knows when to leave a stage and the story is the best thing he owns, so never use more than these three.
+He returns to the joke three times at his house and then stops, because he knows when to leave a stage and the story is the best thing he owns, so never use more than these three.
 
 > [!gamemaster]**The Three Returns**
 >
@@ -256,11 +227,192 @@ He returns to the joke three times and then stops, because he knows when to leav
 > - "He asked for so little, and I found I had so much to give."
 > - "I have been bitten by a lord of the undead, and I assure you the evening with your father was the greater occasion."
 
-Morana hears all of it, so look to her player after each line.
+Morana hears these for the first time, so look to her player after each line. Don't say how she takes it.
+
+### The Invitation
+
+Once Escher has named his price, he asks the party to settle it at his home. If he already offered his house over Ritsi's blood, he repeats the offer in a sentence. Otherwise read the following aloud:
+
+> [!readaloud]
+> Escher caps his pen and glances at the lane behind the booth.
+>
+> > "Business of this weight isn't done standing in a lane. My house is a short walk from here. There's a fire, there are chairs, and there is no one listening. Rest as my guests, and we'll settle accounts at my table."
+
+If the party accepts, run **Escher's House**. If the party says nothing, Escher waits a moment and then starts walking, with the assistants carrying the lantern and crates behind him. If the party follows, run **Escher's House**. If it stays, treat that as a refusal.
+
+If the party refuses, read the following aloud:
+
+> [!readaloud]
+> Escher shrugs, and the pen goes back behind his ear.
+>
+> > "As you like. I'll bring the house to you, then." He turns to the nearest assistant. "My ledger, my violin and my daughter. Quickly."
+
+The assistants leave the booth. Turn to Morana's player, tell them that her father has sent for her and a violin case, and ask how she arrives. Run **The Short Rest** and **The Violin** at the booth in place of the house. The booth stands under the pact, so everything below still works, and the party sits on stools while Escher's assistants stay behind the counter. Escher lays the violin in its case instead of hanging it, and he opens the ledger on the counter instead of at his table.
+
+### Escher's House
+
+Hand the scene to Morana's player now, as described in the DM's Summary. When you're ready, read the following aloud:
+
+> [!readaloud]
+> Escher leads you out the back of the market and along a lane of shuttered shopfronts, with the four assistants a few paces behind carrying the lantern. The house stands at the end, a tall narrow building of black brick wedged between two empty ones, and its door is painted a red that has faded to brown. At the step Escher turns to the assistants.
+>
+> > "This is my house, and these are my guests. No one lays a hand on them under my roof. The four of you will wait on the step until they have gone."
+>
+> The assistants set down the crates and stand against the wall. Escher opens the door on a narrow hall lit by a single candle, and past it a sitting room where the fire gives off more smoke than heat. Old playbills yellow on every wall. The chairs sag, the carpet has worn through to the boards, and the wallpaper hangs in long curls. Mirrors in tarnished gilt frames crowd the walls, far too many for such small rooms, and none of them shows Escher as he crosses the floor. Above the mantel a violin hangs on a hook, its varnish bright and its strings tight.
+>
+> > "Welcome to the house of Belasco, such as it is. Sit. The fire won't warm you, but it makes an effort."
+
+Describe Morana only as her player has set her. The house stands outside the market's pact, so it is safe for the party for another reason. Escher is the host, he has said so in front of his assistants, and they obey him and wait on the step. They don't enter, and they don't move against the party until it leaves.
+
+> [!social]**The Host**
+>
+> Escher is at his most theatrical in his own house, because he has an audience of strangers and a daughter. He plays to the guests, he doesn't look at Morana for long, and he performs harder whenever she is in the room. His hospitality is real. It is the only thing he gives away, and he gives it with a flourish.
+
+### The Short Rest
+
+The party can take a Short Rest in the sitting room, and it costs nothing. There is no Long Rest in Evernight until the Dolindar tomb, and Escher offers no bed. While the party rests, the assistants stay on the step and Escher busies himself with his ledger and his guests. Once the party has sat down and Morana's player has said what she does, run **The Violin**.
+
+### The Violin
+
+Escher takes the violin down and presents his daughter to his guests like a turn on a bill. It is an order dressed as an invitation. Read the following aloud:
+
+> [!readaloud]
+> Escher lifts the violin from its hook with both hands, the way a man lifts something asleep, and carries it into the middle of the room. He turns to you with one arm out, like a master of ceremonies.
+>
+> > "My friends, a rest is better with music, and in this house the music is mine to provide. Morana, my dear. The slow movement. Our guests have come a long way, and I'm sure they will be kind."
+>
+> He holds the violin and the bow out to his daughter and waits.
+
+> [!gamemaster]**Before You Run This**
+>
+> Check with Morana's player before the session. This scene is a parent humiliating a grown child, and it is meant to be uncomfortable to watch. Lines and veils from Session 0 apply. If the table has set a line on this, skip the scene: Escher waits, shrugs, hangs the violin on its hook and goes to **The Price**.
+>
+> Keep it to the words below, verbal and exact. Escher never touches Morana, never throws anything and never shouts for long. The cruelty is his precision and his audience.
+>
+> Turn to Morana's player and run the branch that matches what they decide. The check changes nothing mechanical and blocks nothing.
+
+#### She Plays
+
+If her player has Morana play, her player makes a DC 20 Charisma (Performance) check. If it succeeds, read the following aloud:
+
+> [!readaloud]
+> The slow movement opens on one low note, and the phrases climb in steps, each a little higher than the one before. The fire burns straight up for the first time all evening. In the mirrors every candle flame leans the same way, toward the sound, and nothing in the house creaks or ticks until the last note fades.
+>
+> Nobody speaks. Escher lets the silence run until it is uncomfortable, and then he straightens his cuff and looks at the fire.
+>
+> > "Adequate."
+>
+> He turns away and takes his ledger down from the mantel.
+
+"Adequate" is the highest praise Escher gives. He says nothing more about the playing, and he doesn't look at her again. Go to **The Price**.
+
+If the check fails, Escher goes quiet and exact. Run the three stops below in order, each as its own beat, and pause after each one for Morana's player or anyone else to speak.
+
+> [!readaloud]
+> The slow movement begins, and on the third note of the ninth bar the bow slips. Escher lifts one hand, and the music stops.
+>
+> > "Stop. The third note of the ninth bar. It was flat. Not by a great deal, my dear, only by exactly enough that I heard it. Again, from the pickup."
+
+Pause here and look to Morana's player. If she plays the bar again, read the next beat. If she doesn't, Escher takes the violin from her and the lesson ends.
+
+> [!readaloud]
+> This time Escher stops her before the third note. He doesn't raise his voice, and he claps softly to a count.
+>
+> > "No. Tell our guests what you did." He waits, smiling at you and not at her, until the quiet is unbearable. "Then I'll tell them. She rushed it. She has rushed it since she was six years old, and the bow lands like a spoon on a plate. It's a D, my dear. It has been a D every night of your life. Again."
+
+Pause again. If she plays it a third time, read the last beat. If she doesn't, Escher takes the violin from her and the lesson ends.
+
+> [!readaloud]
+> Escher stops her at the first breath of the pickup and turns his back on her to face you.
+>
+> > "At her age I held a taproom of farmers silent with a song I wrote on the walk there. There was no flaw for them to find." He spreads his hands. "I do apologize, my friends. You came for news and were handed an exercise. The fault is mine, for hoping."
+>
+> He turns, lifts the violin out of his daughter's hands and wipes the neck and strings with a white cloth from his sleeve. He hangs it on its hook.
+>
+> > "That will do. To business."
+
+The lesson ends after the third stop, or sooner if Morana's player has her put the violin down, or if anyone steps in. If anyone steps in, use the replies below. If Morana's player has her put the violin down, Escher takes it and wipes it down as above, with the same closing line. In every case, go to **The Price**.
+
+#### She Refuses
+
+If her player has Morana refuse, or says nothing and does nothing, Escher waits a count of five. Then read the following aloud:
+
+> [!readaloud]
+> Escher lowers the arm that held out the violin and tucks it under his chin. He plays the first bar of the slow movement without a flaw, looking at nobody. When the bar ends he lowers the violin, wipes the strings and hangs it on its hook.
+
+He says nothing further about it. Go to **The Price**.
+
+#### If a Character Steps In
+
+If a character steps in at any stop, Escher answers once, the lesson ends, and he goes to **The Price**. The reply depends on what the character does.
+
+> [!qna]**A character is angry**
+>
+> > "Of course you're angry. People often are at a first honest lesson. This is a private matter between a father and his daughter, and you are welcome to watch it. Since the room has lost its taste for it, I'll stop."
+
+> [!qna]**A character defends her**
+>
+> > "Kind of you. Kindness is how a wrong note gets comfortable, and I have watched it ruin better players. But you're my guests, and I'll honor that. We'll leave it there."
+
+> [!qna]**A character makes a joke**
+>
+> He gives one short laugh, and it is real.
+>
+> > "A critic! They never run out. The lesson is adjourned on account of wit, ladies and gentlemen, and I'll take the violin back before it learns your methods."
+
+> [!qna]**A character offers to play instead**
+>
+> > "You, in my house? Well. Play, my dear, and I'll tell you what I think of it." He listens with his eyes closed, then takes the violin back. "Brave of you. I've heard worse from people I liked more."
+
+In each case, Escher takes the violin, wipes it with the cloth from his sleeve and hangs it on its hook.
+
+### The Price
+
+Escher sits at a small table under the stairs, opens a ledger bound in cracked green leather and uncaps his pen. Read the following aloud:
+
+> [!readaloud]
+> > "To the matter, then. A secret, news of the Wild Cards, or the favor. My daughter keeps these accounts, and she is better at it than I am, so choose clearly."
+
+The party chooses one price, Escher never refuses to bargain over which, and he never takes gold. Mark the outcome when the price is paid.
+
+> [!gamemaster]**The Three Prices**
+>
+> #### A Secret
+>
+> One character can whisper a secret to Escher. It can be a personal secret (The Forbidden Text, The Survivor's Debt, The Infernal Contract) or a secret learned in play, as long as it hasn't been spent. He listens, says "I shall keep it. I keep everything," and repeats it to no one. He doesn't perform while a character secret is told. The secret still counts as held toward Chapter 11 because it was not spent, so mark **Secret Paid**. If nobody has a secret to give, he moves on to the other two prices.
+>
+> #### News of the Wild Cards
+>
+> If the party tells him where the Wild Cards are and how they have fared, he asks after Amanya first. The party can truthfully supply the following:
+>
+> - Amanya, Ireena, Ismark, Dae and Hyalma are all alive and all at Van Richten's Academy of Monster Hunters.
+> - The Academy stands in Argynvostholt, the former fortress of the Order of the Silver Dragon, in Barovia. Barovia has rejoined Toril and Faerûn.
+> - Hyalma Stonepond is the Dean and Archivist, Dae Goltorah is the Headmistress, Ireena is a professor of history, Ismark is the Master-at-Arms, and Amanya is a warm, encouraging member of the staff.
+> - Ireena and Ismark are twins.
+> - Since Strahd fell, they have raised a new generation of monster hunters, and the party are its graduates.
+> - Hyalma is Anya's father. Amanya and Ireena are Daelilah's parents. Dae and Ismark are Rudolph's.
+> - They are proud of the party and worried for it.
+>
+> Mark **Wild Cards Told** once they have told him. The party knows no more of Strahd than that he fell, so they cannot give Escher his end, and he doesn't ask.
+>
+> #### A Favor
+>
+> The favor is a promise that if the party ever learns what became of Strahd, it will come back and tell him. He writes the promise in his ledger and reads it back to them, and nothing binds it but the ledger, so mark **Favor Owed** when they agree.
+
+### The Directions
+
+After the price is paid, Escher gives the way home. Read the following aloud:
+
+> [!readaloud]
+> Escher counts out the directions on his fingers, and his voice goes flat and exact.
+>
+> > "The Dolindar tomb. You passed near it on your way here. It lies in the part of the graveyard that matches Neverwinter's Pauper's Graveyard. Look for the one house in the whole graveyard with a clean doorstep. The crevice is below, in the matriarch's burial chamber. The Dolindars never found a use for it, and their misery lingers. The housekeeper is a ghost called Newmy, and she troubles no one who is polite. Wipe your boots."
+
+Add the second return of the Amanya joke here, if you haven't used it. Then return to Morana's player.
 
 ### Morana's Leaving
 
-Run this when the price is paid, or when Morana's player first moves to leave with the party. Her player decides how she goes, and Escher answers whichever she chooses. If her player sets nothing, treat the silence as hers and mark **Parting Silent**.
+Run this when the directions are done, or when Morana's player first moves to leave with the party. It happens at his door, or at the booth if the party refused his house. Her player decides how she goes, and Escher answers whichever she chooses. If her player sets nothing, treat the silence as hers and mark **Parting Silent**.
 
 > [!gamemaster]**Four Partings**
 >
@@ -288,34 +440,23 @@ If she says nothing, read the following aloud:
 > [!readaloud]
 > Escher fingers his cuff, turns a page of the ledger, and goes on with his work as though nobody had spoken.
 
-If she slips away, Escher does not see her go, and later he says to the nearest customer, loudly enough that the party can hear:
+If she slips away, Escher does not see her go, and later he says to the nearest assistant, loudly enough that the party can hear:
 
 > [!readaloud]
 > > "I never had a daughter. I had an audience."
 
-### The Directions
+If Morana takes the violin with her, Escher sees it and says nothing.
 
-After the price is paid, Escher gives the way home. Read the following aloud:
-
-> [!readaloud]
-> Escher counts out the directions on his fingers, and his voice goes flat and exact.
->
-> > "The Dolindar tomb. You passed near it on your way here. It lies in the part of the graveyard that matches Neverwinter's Pauper's Graveyard. Look for the one house in the whole graveyard with a clean doorstep. The crevice is below, in the matriarch's burial chamber. The Dolindars never found a use for it, and their misery lingers. The housekeeper is a ghost called Newmy, and she troubles no one who is polite. Wipe your boots."
-
-Add the second return of the Amanya joke here, if you haven't used it. When the party turns to go, add the third. Then read the following aloud:
+When the party turns to go, add the third return of the Amanya joke, if you haven't used it. Then read the following aloud:
 
 > [!readaloud]
-> As you head for the gate, the four assistants look up from their work, one after another, and then go back to their crates.
+> As you step out onto the lane, the four assistants look up from where they sit on the crates, one after another, and then look down again.
 
 Return to Morana's player. If she is leaving with the party, she walks out with it.
 
-### Short Rest
-
-A Short Rest is possible on the back bench, and it costs nothing. There is no Long Rest in the Corpse Market, and none in Evernight until the Dolindar tomb. The pact holds throughout, so while the party rests, Escher's assistants stay behind the counter and Escher returns to his ledger.
-
 ### Concluding the Event
 
-The party leaves the market with directions to the Dolindar tomb, and Escher's four assistants follow along the walls. Whether Morana walks out with them depends on her player.
+The party leaves with directions to the Dolindar tomb, and Escher's four assistants follow along the walls. Whether Morana walks out with them depends on her player.
 
 > [!gamemaster]**Event Outcomes**
 >
@@ -332,8 +473,8 @@ The party leaves the market with directions to the Dolindar tomb, and Escher's f
 
 ## Overview
 
-The party finds a broker in Evernight's Corpse Market who sells the way home, and meets his daughter.
+The party finds a broker in Evernight's Corpse Market who sells the way home, rests at his house and meets his daughter.
 
 ## Summary
 
-We found the Corpse Market east of the graveyard and a vampire named Escher who sells directions for secrets and never for gold. Morana was at his booth, and he is her father. We paid his price and learned that the stable Crevice of Dusk lies in the Dolindar tomb, behind the one clean doorstep in the graveyard.
+We found the Corpse Market east of the graveyard and a vampire named Escher who sells directions for secrets and never for gold. He took us to his house to rest, where we met his daughter Morana, and he had her play the violin for us. We paid his price and learned that the stable Crevice of Dusk lies in the Dolindar tomb, behind the one clean doorstep in the graveyard.
