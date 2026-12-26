@@ -28,7 +28,7 @@ Ker-arach is a spiderdragon, a dragon's head on a spider's body as long as a bar
 - **Immunities** Charmed (and calming magic, such as *Calm Emotions*, has no effect on it)
 - **Senses** Darkvision 90 ft.; Passive Perception 15
 - **Languages** understands Abyssal, Draconic and Undercommon but never speaks
-- **CR** 8 (XP 3,900; PB +3)
+- **CR** 8 (PB +3)
 
 Each phase has its own 123 Hit Points, and damage doesn't carry over. It can take 2 reactions each round, no more than one per turn. It has **Legendary Resistance (1/Phase)** in each phase.
 
@@ -114,9 +114,9 @@ Conditions on it end. If Ylellith is alive, she turns into a crawl of spiders an
 She fights beside it in phase 1 as a **Yochlol**, with these changes (putting her at about CR 5):
 
 - **Hit Points and attacks.** She has 90 Hit Points and makes one Caustic Lash attack instead of two, because the thing she looks after has eaten one of her arms. She has told nobody.
-- **Spells.** She keeps **At Will:** *Gaseous Form* (self only), *Web*; **1/Day:** *Dominate Person* (Charisma, spell save DC 15). She drops *Detect Thoughts*, since her entry says she cannot read secrets—only the web can.
-- **Reaction — Toxic Escape.** Kept as printed: when hit by an attack roll, she halves the damage to herself and teleports up to 30 feet to an unoccupied space she can see; each creature within 5 feet of the destination makes a DC 15 Constitution saving throw or has the Poisoned condition (and Incapacitated while Poisoned) until the end of its next turn.
-- **First turn and death.** She spends her first turn shrieking the alarm. If she dies outside the Abyss, **Demonic Restoration** dissolves her body and she reforms in the Abyss—she never returns to Web's Edge. She was dead before phase 2 in 40 to 71% of the simulated fights, depending on how much attention the party paid her.
+- **Spells.** She keeps **At Will:** *Gaseous Form* (self only), *Web*; **1/Day:** *Dominate Person* (Charisma, spell save DC 15). She drops *Detect Thoughts*, since her entry says she cannot read secrets, only the web can.
+- **Reaction: Toxic Escape.** Kept as printed: when hit by an attack roll, she halves the damage to herself and teleports up to 30 feet to an unoccupied space she can see; each creature within 5 feet of the destination makes a DC 15 Constitution saving throw or has the Poisoned condition (and Incapacitated while Poisoned) until the end of its next turn.
+- **First turn and death.** She spends her first turn shrieking the alarm. If she dies outside the Abyss, **Demonic Restoration** dissolves her body and she reforms in the Abyss; she never returns to Web's Edge. She was dead before phase 2 in 40 to 71% of the simulated fights, depending on how much attention the party paid her.
 
 ## Loose ends
 
@@ -147,11 +147,11 @@ She fights beside it in phase 1 as a **Yochlol**, with these changes (putting he
 - **Phase 1: In the Web.**
   - *Defensive CR:* 123 HP sits closest to CR 7 (128 avg). Listed AC is 17 (expected for CR 7 is 16); with Magic Resistance (effective +2 AC → 19, +3 over expected), that adds +1 CR. **Defensive CR 8** (further cushioned by 1/Phase Legendary Resistance).
   - *Offensive CR:* Multiattack deals 43 damage (Bite 19 + two Claws 12 each). Turn 2 Spiderling Breath deals 44 (22 × 2 targets assumed). With Feed (19) triggering roughly once in 3 rounds, 3-round average DPR is `(43 + 44 + 43 + 19) / 3` ≈ **50 DPR** → CR 7 row (50 avg, expected +8 to hit, DC 15). Attack bonus **+8** matches CR 7 (+0 adjustment). **Offensive CR 7**.
-  - *Final:* `(8 + 7) / 2 = 7.5` → **CR 8** (XP 3,900; PB +3).
+  - *Final:* `(8 + 7) / 2 = 7.5` → **CR 8** (PB +3).
 - **Phase 2: On Its Strings.**
   - *Defensive CR:* 123 HP plus healing (5 HP × 4 strands = 20 HP/round initially, declining as strands are cut) gives roughly **153 to 163 effective HP** (CR 9 row: 158 avg). AC 15 is 2 below CR 9's expected 17 (−1 CR). **Defensive CR 8** (or 9 counting Magic Resistance).
   - *Offensive CR:* Multiattack deals 43. The Web Screams adds 1d4 (2.5) × strands × 2 targets assumed (20 dmg at 4 strands, 15 at 3), plus Jerked Round / Twitch (12 per reaction Claw). Averaging ~3 strands and 1 reaction gives ~**70 DPR** (CR 10 row: 65 avg, expected +9 to hit); with +8 to hit (−1), that starts at **Offensive CR 9–10** and drops sharply once 2+ strands are cut.
-  - *Final:* Starts slightly above CR 8 and falls below CR 8 once strands go down; **CR 8** across the phase (XP 3,900; PB +3).
+  - *Final:* Starts slightly above CR 8 and falls below CR 8 once strands go down; **CR 8** across the phase (PB +3).
 
 **Encounter balance (CR 2.0, Tier 3).** Party Power is `4 × 62 = 248`. In Tier 3, a CR 8 monster has **70 Power** and CR 5 Ylellith has **45 Power**:
 - **Phase 1:** `70 + 45 = 115` Power → `115 ÷ 248 = 0.464` → `(0.464)² = 21.5%` HP lost (**Bruising**, Day Cost **4**).
@@ -163,4 +163,4 @@ She fights beside it in phase 1 as a **Yochlol**, with these changes (putting he
 ## Open questions for approval
 
 - **Feed (Phase 1 reaction):** Is Ker-arach still "simple and brutal" with roughly fifteen named effects? **Feed** (the bite against anyone ending their turn hanging in the web) is the easiest feature to cut if you want less to track.
-- **Jerked Round (Phase 2 reaction):** Right now it punishes the player who damages a strand—which is the right thing to do. Keep it as the cost of the right answer, or have it answer attacks on the body instead?
+- **Jerked Round (Phase 2 reaction):** Right now it punishes the player who damages a strand, which is the right thing to do. Keep it as the cost of the right answer, or have it answer attacks on the body instead?
