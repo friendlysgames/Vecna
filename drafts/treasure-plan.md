@@ -127,6 +127,18 @@ No other artifact is placed.
 
 "Missed" means the party doesn't reach it, refuses it or loses it.
 
+### Chapter 2: The Wizards Three (level 11 to 12)
+
+Chapter 2's Rare-or-better items are already counted in section 2 and in the "Already held" row of section 6.
+
+- **Alustriel's loan shelf (S3).** Eight fixed items, each with a paper tag in her hand. Each character picks one on loan, and the loans stay with the party for the campaign. Defaults reflected in section 2 are listed first:
+  - Anya: *Ring of Spell Storing* / *Cube of Force*
+  - Daelilah: *Plate Armor +1* / *Arrow-Catching Shield*
+  - Morana: *Amulet of Health* / *Hat of Disguise*
+  - Rudolph: *Cloak of Displacement* / *Slippers of Spider Climbing*
+  - If a character takes the alternative instead, the unchosen default moves to a later chapter.
+- **Web's Edge loot.** *Dagger +2* (W3, Grottenelle), a second *Cloak of Displacement* (W12, largest bone heap), *Ring of Mind Shielding* (W12, largest bone heap), *Sending Stone* (W12, foot of the web; pair in Menzoberranzan), *Spell Scroll of Greater Invisibility* (W2, Torkner), and two *Potions of Superior Healing* (W10, chest). Coins and valuables: 3,800 gp and six 500 gp gems (W12), summoning oils worth 500 gp (W3), trinkets worth 500 gp (W10, trapped desk), and five 50 gp holy symbols (W10, chests).
+
 ### The Debt Collector (level 13)
 
 | Item | Rarity | Attune | Where and from whom | If the party misses it |
@@ -452,6 +464,7 @@ She copies *Spell Scrolls* to order **(new)**, any spell on the 2024 lists.
 
 ## 10. Items they already hold that matter later
 
+- **The *Chime of Exile* and banishing magic on generals.** A general who fails the saving throw against banishing magic loses the phase it is in and stays. Ker-arach is a Monstrosity, so the *Chime of Exile* only sends it away for up to 1 minute, and then it returns.
 - **The Chime of Exile on Kas (Chapter 9 to 10).** By the book it casts *Banishment* at DC 20 once per day, and a target at 50 Hit Points or fewer fails automatically. Kas spends a Legendary Resistance to ignore it. If he has none left in his third phase, the Mists take his soul to Tovag. The Hand and Eye hold his body, and Vecna rises in it as planned. In phases one and two, running out only ends that phase.
 - **The Chime on Vecna (Chapter 11).** It does nothing to him.
 - **Daelilah's *Sending Stone*.** Lolth's army is on the field in Chapter 10, so the drow holding the other stone calls through it there **(new)**.

@@ -150,7 +150,7 @@ Algra goes out by the west door and up the corridor to the surface, and the part
 >
 > The papers on the desk are Jerot's own research notes. If Jerot is dead or taken, a character who reads them learns the following:
 >
-> - The test on Raina Kairls, with the result recorded.
+> - The test on Raina Kairls, with the result recorded. A brief line below it notes that she had an unnamed buyer, and that the rite took everything she knew about him.
 > - The plan for tonight's rite, with the four prisoners' names and the line, "If the chant falters, begin again from the first stanza. It is not finished until all four are done."
 > - The state of the victims after the rite, described as husk-like.
 > - A section on harvesting secrets on a far larger scale.
