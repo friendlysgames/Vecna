@@ -105,7 +105,7 @@ Alustriel leads the way into the parlor (area S2), a wide central space sixty fe
 >
 > Tasha (Chaotic Neutral, she/her) :: A blunt, quick-minded demonologist who says out loud what the other two politely leave unsaid.
 >
-> Tasha is the younger version of herself, before she ever became the Witch Queen of Prismeer, and she keeps that origin to herself. She sits sprawled with her notes and does not look up from them unless a character says something interesting. She suspects nothing about Kas.
+> Tasha is the younger version of herself, before she ever became the Witch Queen of Prismeer, and she does not know it. She sits sprawled with her notes and does not look up from them unless a character says something interesting. She suspects nothing about Kas.
 >
 > Conversation topics Tasha is willing to discuss include:
 >

@@ -233,7 +233,7 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
 | The Ritual | "Mordenkainen" | A working that needs power from every world his generals hold. Cut the generals and the working starves. He corrects the phrasing of any question about it |
 | The generals | Tasha | Each is a node. The wizards found one light, Ker-arach. After that the generals' protections hide the rest, and the Link will guide the party |
 | The web | Tasha | A spiderdragon's silk gathering secrets. She knows no more and says so |
-| The three of them | Each | Alustriel is a Chosen of Mystra. Tasha is the younger Tasha and will not discuss who sent her. "Mordenkainen" is of Oerth and stays brief |
+| The three of them | Each | Alustriel is a Chosen of Mystra. Tasha is the younger Tasha and does not know it. Mordenkainen is of Oerth and stays brief |
 | Removing the Link | Alustriel | Nobody here knows how. She will look, and Event 3's research finds nothing (proposed) |
 | Pay | Alustriel | A home here, the shelf, her thanks. No gold. She says so first, before anyone asks |
 | Lolth's cult | Tasha | The cult worships the Spider Queen, and its priestesses are the ones to fear. She plays a cultist in Event 3 |

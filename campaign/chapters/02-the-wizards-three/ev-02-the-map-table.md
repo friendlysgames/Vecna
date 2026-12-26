@@ -163,7 +163,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Tasha tucks her notes closer to her ribs.
 >
-> > "Tasha. An earlier one than the histories know, and no, I'm not explaining the mechanism."
+> > "Tasha. Demonologist, Baba Yaga's daughter, and no, I'm not reciting my credentials for you."
 >
 > Mordenkainen gives a short nod without leaving the stairs.
 >
