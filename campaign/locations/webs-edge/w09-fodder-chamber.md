@@ -11,7 +11,7 @@
 When the party enters W9 from **W4** or **W12**, read the following aloud:
 
 > [!readaloud]
-> Two heavy timber racks occupy the middle of this dark floor, hung with thick haunches of pale meat and hooked slabs of cavern beast. Raw fat and wet hide sour the air. Along the flagstones below the racks, puddles of grease and dried blood darken the stone between scattered bones and shredded hide. Thin strands of pale silk cross the low ceiling overhead, drifting slightly in the cool draft from the doors.
+> Two heavy timber racks occupy the middle of this dark floor, hung with thick haunches of pale meat and hooked slabs of cavern beast. Raw fat and wet hide sour the air. Along the flagstones below the racks, puddles of grease and dark crusts of dried blood stain the stone between scattered bones and scraps of skin. Thin strands of pale silk cross the low ceiling overhead, drifting slightly in the cool draft from the doors.
 >
 > Four broad, scaly lizards sprawl around the base of the wooden racks, each nearly as long as a draft horse. Their wide flanks rise and fall slowly in the dark, and one flicks a wet tongue toward the nearest hanging leg of meat before settling its chin back onto the cold rock. Double doors stand closed on both the west and east walls.
 

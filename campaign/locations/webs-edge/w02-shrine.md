@@ -13,7 +13,7 @@ When the party enters W2 or pauses at the 10-foot gap from **W1**, read the foll
 > [!readaloud]
 > This narrow stone shrine is dark and smells of cold ash and old iron. Wooden shelves line the west wall, crowded with dented censers, clay jars, and flat metal prayer strips stacked in uneven rows. Thin silk threads run taut across the ceiling just above head height.
 >
-> Two figures kneel on opposite sides of the room, facing each other with their palms pressed flat together in silent mockery of prayer. One is a lean hobgoblin wearing dark oiled leather and a spider pin on his chest. The other is a gray-skinned duergar dwarf in soot-dark robes, with his beard trimmed square and gray. The moment they hear footsteps in the gap, both stop muttering and turn their heads toward you together. The hobgoblin rises first and rests one hand near his belt.
+> Two figures kneel on opposite sides of the room, facing each other with their palms pressed flat together as if praying. One is a lean hobgoblin wearing dark oiled leather and a spider pin on his chest. The other is a gray-skinned duergar dwarf in soot-dark robes, with his beard trimmed square. The moment they hear footsteps in the gap, both stop muttering and turn their heads toward you together. The hobgoblin rises first and rests one hand near his belt.
 >
 > > "The Spider Queen smiles on you. Who sent you down here, and which one of us are you meant to watch?"
 
@@ -74,7 +74,7 @@ The party can handle **W2** in four ways:
 - **Pit them against each other.** Any character who asks pointed questions about old employers, missed fights, or which of them told the priestesses a half-truth can push their grudge past the boiling point with a **DC 15 Charisma (Deception or Persuasion) check**. If the check succeeds, read the following aloud:
 
 > [!readaloud]
-> Torkner pushes himself stiffly to his feet and shakes dust from his knees while Makubli steps neatly out of his path, one hand dropping onto the hilt of his dagger. Neither man speaks a single lie as they shoulder past each other through the open gap into the south end of the long hall.
+> Torkner pushes himself stiffly to his feet and shakes dust from his knees while Makubli steps neatly out of his path, one hand dropping onto the hilt of his dagger. They shoulder past each other through the open gap into the south end of the long hall, and Torkner calls back over his shoulder.
 >
 > > "Outside. Now. Let's settle the counting while the silk can hear it."
 

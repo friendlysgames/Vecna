@@ -65,7 +65,7 @@ From outside in **W5**, **Maaltok** notices the sudden silence right away. The n
 - **Learns who they are:** If Sril realizes the characters are enemies of Lolth, his smile vanishes into a wide shriek as he attacks with reckless abandon, trying to delay them while the alarm spreads. Read the following aloud:
 
 > [!readaloud]
-> Sril scrambles upright, claws at the bars or lunges blindly toward the nearest voice, and screams at the top of his lungs.
+> If Sril is still locked in the cell, he claws at the bars; if freed, he lunges blindly toward the nearest voice. Either way, he screams at the top of his lungs.
 >
 > > "Bad people! Bad people in here! Sril found them! It was Sril who found them!"
 

@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Third Cell**
 >
-> **W6c** is a 10-by-10-foot cell between **W6b** and **W6d**, behind floor-to-ceiling iron bars. It contains a wooden bench and the dead body of **Rothgral**, a bugbear who died of being forgotten. The cell door is locked (DC 15 Dexterity (Thieves' Tools) check, or **Maaltok's** key ring from **W5**).
+> **W6c** is a 10-by-10-foot cell between **W6b** and **W6d**, behind floor-to-ceiling iron bars. It contains a wooden bench and the dead body of **Rothgral**, a bugbear who starved after the cultists forgot about him. The cell door is locked (DC 15 Dexterity (Thieves' Tools) check, or **Maaltok's** key ring from **W5**).
 
 When the party looks through the bars of W6c, read the following aloud:
 

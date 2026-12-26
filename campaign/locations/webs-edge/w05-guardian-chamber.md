@@ -133,7 +133,7 @@ Note that if the party frees Sril Brayspoke from **W6d** and leaves him alone, h
 > - Attacking with Bite and Claws against whichever target stands closest to the southwest doors, keeping his back to **W6** while healthy.
 > - Focusing on any character who tries to grab the keys or open the cell doors.
 >
-> **Retreat.** At **60 Hit Points or fewer**, Maaltok cannot see **W7** from W5, so he uses Teleport to jump into **W11** (or the south end of **W1** if he can see it). From there, he **runs** through **W1** toward **W7** shouting warnings for the war council.
+> **Retreat.** At **60 Hit Points or fewer**, Maaltok tries to warn the war council in **W7**. Because he cannot see **W7** from W5, he uses Teleport to jump into **W11** (or the south end of **W1** if he can see it), then runs through **W1** toward **W7** shouting warnings.
 >
 > The battle ends when Maaltok is killed, escapes out of sight toward **W7**, or the party retreats past **W1**'s outer doors.
 >
