@@ -15,7 +15,7 @@ When the party enters W8 from **W3** or around the rock island from **W7**, read
 >
 > A wide wooden board hangs flush against the middle of the rock island's southern face, divided into three vertical columns. Thin strips of slate hang on iron pegs across all three sections, covered in tidy Undercommon chalk writing. A stub of white chalk rests on the narrow wooden ledge beneath it.
 
-Cultists use W8 as a back passage between the summoning chamber and the Sacred Web Hall. There are no doors between **W3**, W8, and **W7**. Any party moving through here should keep light down and voices low if it has not settled things with the war council.
+Cultists use W8 as a back passage between the summoning chamber and the Sacred Web Hall. There are no doors between **W3**, W8, and **W7**. Any party moving through here should stay dark and keep voices low if it has not settled things with the war council.
 
 > [!gamemaster]**The Silk**
 >

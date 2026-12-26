@@ -7,7 +7,7 @@
 When the party approaches the bars of W6a, read the following aloud:
 
 > [!readaloud]
-> This cell is wider than the others, built for someone larger than a human, though even here she folds herself down under the low ceiling. Iron shackles bite into her thick wrists, and her single pale eye stays fixed on the cold flagstones between her boots. When your footsteps slow near the bars, her chains clink once as she shifts her weight. She speaks to the floor without lifting her head.
+> This cell is wider than the others, built for someone larger than a human, though even here a cyclops woman folds herself down under the low ceiling. Iron shackles bite into her thick wrists, and her single pale eye stays fixed on the cold flagstones between her boots. When your footsteps slow near the bars, her chains clink once as she shifts her weight. She speaks to the floor without lifting her head.
 >
 > > "If it's time, can you just do it? I'd sooner not have the talk first."
 
