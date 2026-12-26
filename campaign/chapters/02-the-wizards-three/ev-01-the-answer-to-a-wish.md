@@ -62,7 +62,7 @@ Alustriel leads the way into the parlor (area S2), a wide central space sixty fe
 >
 > > "How are you bearing up? That took more out of us than I expected."
 >
-> The man tugs once at the stiff collar of his coat before he answers, his gloved hand dropping straight back to his side.
+> The man tugs once at the stiff collar of his cloak before he answers, his gloved hand dropping straight back to his side.
 >
 > > "Well enough. Sit them down and let's begin."
 
