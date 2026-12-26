@@ -21,7 +21,7 @@ Alustriel leads the party back into the workspace (area S3) toward the slanted w
 > [!readaloud]
 > Alustriel stops beside a slanted oak table and steadies herself with one palm against the rim. Set into the wood is a heavy brass disc etched with thin concentric rings, each one marked with tiny symbols and curved lines representing different planes. Near the lower edge, deep in a carved tangle meant for the Underdark, a single white point of light glows steadily.
 >
-> Tasha squeezes past the edge of the workbench with her notes tucked under one elbow, her dark red hair falling forward over her collar as she peers down at the brass. "Mordenkainen" takes the corner closest to the stairs, folding his gloved arms across his plum-lined cloak while he watches the doorway.
+> Tasha squeezes past the edge of the workbench with her notes tucked under one elbow, her dark red hair falling forward over her collar as she peers down at the brass. Mordenkainen takes the corner closest to the stairs, folding his gloved arms across his plum-lined cloak while he watches the doorway.
 >
 > Alustriel glances down at the little spark and then back up at you.
 >
@@ -51,7 +51,7 @@ Once the party has seen the disc respond to them, Alustriel steps back from the 
 The three wizards are in the middle of the same disagreement they have been having for weeks, and the party is standing right across the brass from them. Nobody is delivering a briefing. "Mordenkainen" wants to strike at the Underdark node before Vecna advances another day. Tasha agrees with the strategy, refuses to bet on unmeasured people, and cuts across both of them from her notes. Alustriel will not hurry four strangers into the dark after losing three of her own agents, and she refuses to raise her voice while saying so. Players can cut in at any point.
 
 > [!readaloud]
-> "Mordenkainen" does not glance at you. He taps the glowing Underdark ring once with a gloved knuckle and speaks across the oak to Alustriel.
+> Mordenkainen does not glance at you. He taps the glowing Underdark ring once with a gloved knuckle and speaks across the oak to Alustriel.
 >
 > > "Obviously we can't reach Vecna directly. That leaves the network. You strike at the base, remove one node, and the working loses support. Tomorrow morning, while the disc still gives us the mark."
 >
@@ -59,7 +59,7 @@ The three wizards are in the middle of the same disagreement they have been havi
 >
 > > "Yes, yes, it's a sound strategy. The question is what happens when your strike team hits a spiderdragon in the dark. We paid for a *Wish* and got four strangers with zero field data."
 >
-> "Mordenkainen" exhales slowly through his nose, his voice dropping flatter and brisker.
+> Mordenkainen exhales slowly through his nose, his voice dropping flatter and brisker.
 >
 > > "Damn. No. Listen. You spent three weeks drafting contingencies while three of our own agents disappeared into that warren, Tasha. Clearly the cautious method has failed. If you want to test these people's competence, then do it properly tonight, because tomorrow we move."
 >
@@ -100,7 +100,7 @@ If Anya tells the wizards what she read, read or paraphrase the following:
 >
 > > "Enough coddling, Alustriel. How much did you actually read? The question is whether it names the anchors."
 >
-> "Mordenkainen" reaches across the corner of the table for a blank sheet of parchment and slides it toward Anya with two fingers.
+> Mordenkainen reaches across the corner of the table for a blank sheet of parchment and slides it toward Anya with two fingers.
 >
 > > "Write down every phrase you remember tonight, Anya. Do not omit the lines that seemed nonsensical, because those are usually the key."
 
@@ -109,7 +109,7 @@ If Anya tells the wizards what she read, read or paraphrase the following:
 When the players ask why the wizards cannot send their own people, or once the argument pauses long enough for Alustriel to explain, she points back to the brass disc and the drained *Wish*.
 
 > [!readaloud]
-> "Mordenkainen" taps the etched Underdark ring once with a gloved fingertip before stepping back from the wood.
+> Mordenkainen taps the etched Underdark ring once with a gloved fingertip before stepping back from the wood.
 >
 > > "Because it lights up when you're near it and goes out when you're not. I've been staring at that table for three weeks and it's never once done that for me."
 >
@@ -139,7 +139,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 
 > [!qna]**The Ritual?**
 >
-> "Mordenkainen" interrupts briefly if anyone calls it a spell or a plot, setting two fingers down on the edge of the table.
+> Mordenkainen interrupts briefly if anyone calls it a spell or a plot, setting two fingers down on the edge of the table.
 >
 > > "It's a working, not a parlor trick. It pulls power out of every world those generals are holding down for him. Cut the generals out of it, and the whole working starts to starve. The cultists call it the Ritual of Remaking."
 
@@ -165,7 +165,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > > "Tasha. An earlier one than the histories know, and no, I'm not explaining the mechanism."
 >
-> "Mordenkainen" gives a short nod without leaving the stairs.
+> Mordenkainen gives a short nod without leaving the stairs.
 >
 > > "Mordenkainen, of Oerth. I've dealt with Vecna's kind before."
 
@@ -198,7 +198,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 Once the main questions slow down, "Mordenkainen" turns toward the cabinets lining the east wall and opens one of the higher doors.
 
 > [!readaloud]
-> "Mordenkainen" reaches into a tall cabinet along the east wall and brings out a slender silver chime suspended from a short loop of braided cord. He sets it carefully onto the edge of the workbench and steps back, letting Alustriel pick it up and hold it out toward you.
+> Mordenkainen reaches into a tall cabinet along the east wall and brings out a slender silver chime suspended from a short loop of braided cord. He sets it carefully onto the edge of the workbench and steps back, letting Alustriel pick it up and hold it out toward you.
 >
 > > "Please, take this *Chime of Exile*. I'm afraid it's a single-edged hope, so save it for Vecna himself. If we only get one chance to cast him out, I'd rather it rested in your hands."
 
@@ -229,7 +229,7 @@ If the party refuses and goes home through the dais, nothing stops them. The war
 If the party does nothing and lets the silence hang, read or paraphrase the following:
 
 > [!readaloud]
-> "Mordenkainen" shifts his weight beside the stairs and looks straight at the party.
+> Mordenkainen shifts his weight beside the stairs and looks straight at the party.
 >
 > > "How soon can you leave?"
 >

@@ -96,6 +96,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **What they know (user ruling).** They give the party an extensive library and their knowledge of the places the party visits. They may know nothing about a general, but they may know about the place the party is heading for. They locate only the first general; after that Vecna's Link guides the party. Do not write that they research every general's abilities.
 - **Kas's epithet is "the Betrayer"** (DM 08, DM 09, the bible). "The Destroyer" stays as his second title (user ruling, session 5). NPC entries carry a **Background** section after the intro (user ruling, session 5).
 - **Alustriel's Silverymoon tenure has no stated length.** The files disagree (decades, over a century, centuries). Say only that she was High Mage of Silverymoon.
+- **No quotation marks around Mordenkainen in narrative descriptions** (user ruling). Write bare `Mordenkainen` in `[!readaloud]`, `[!qna]` stage directions, Overviews, Summaries, and narrative prose.
 
 ## Exandria (user rulings)
 
