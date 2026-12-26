@@ -48,24 +48,44 @@ Once the party has seen the disc respond to them, Alustriel steps back from the 
 
 ### The Argument
 
-The briefing is an open disagreement between three tired people who agree on the danger and disagree on how to handle it. Alustriel goes first, Tasha cuts across her, and "Mordenkainen" finishes the exchange with the blunt version.
+The three wizards are not delivering a briefing to the party. They are having the same fight they have been having since the *Wish* went wrong, and the party is standing right in the middle of it. Alustriel refuses to push strangers into the dark because three of her own people never came back. Tasha thinks waiting on sentiment is useless, but she will not send people through a door until she knows what they can survive. "Mordenkainen" wants them moving before Vecna gains another week. Players can cut in at any point.
 
 > [!readaloud]
-> Alustriel looks down at the dark brass disc for a moment before she brings her eyes up to meet yours. Her voice drops lower than it was in the parlor.
+> "Mordenkainen" does not look at you when he speaks. He points one gloved finger at the dark spot on the brass and addresses Alustriel across the rim.
 >
-> > "He's taking everything apart so he can put it back how he'd like it. You, me, Neverwinter. I don't think he'd even bother to keep us as we are. I hate this. I'd go myself, and I can't light a candle tonight. So I'm asking, and you can say no, and I'll still give you breakfast."
+> > "We can't reach him. Fine. He's standing on something, though, isn't he? So we kick it out from under him, one leg at a time. Tomorrow morning, while the light's still there."
 >
-> Before anyone else can speak, Tasha flips a page in her notes and leans one hip against the edge of the table.
+> Alustriel's palm hits the oak rim hard enough to rattle the chalk jar beside her elbow.
 >
-> > "It's all right, as plans go. I'd be happier if I knew what any of them could do. You, what do you do?"
+> > "No. Don't do that. Don't stand here telling me about tomorrow morning like they're a crate of supplies you've already signed for."
 >
-> "Mordenkainen" does not wait for an answer before he uncrosses his arms and rests his gloved knuckles on the top of the table.
+> She turns to Tasha, not to him, her jaw tight.
 >
-> > "We can't touch him. Fine. He's standing on something, though, isn't he? So kick it out from under him. One leg at a time, if we have to."
+> > "He's taking everything apart so he can put it back how he'd like it, and I hate that I can't stop him tonight. I can't light a candle tonight. I already sent three people down there, and I'm not shoving four more out the door before they've even had breakfast."
 >
-> Tasha shoots him a sideways look over her parchment.
+> Tasha flips a page in her notes without looking up at either of them.
 >
-> > "Yes, thank you, because nobody else thought of kicking things. I'm trying to ask whether they're going to survive the first leg."
+> > "Oh, for fuck's sake, stop talking about breakfast. That's not my objection."
+>
+> She taps the inked sheet with a stained knuckle and glances straight at "Mordenkainen."
+>
+> > "Your plan's fine. I don't care how many legs we kick out. I care that we don't know what any of these people can actually do, and you want to drop them on a spiderdragon on the strength of a glowing dot."
+>
+> "Mordenkainen" leans both gloved hands on the table, his voice dropping flat and clipped.
+>
+> > "You're right. Let's hold a tournament. Maybe write Vecna a polite note asking him to stop taking worlds apart while we check their paperwork."
+>
+> Alustriel steps in front of the brass disc, putting herself between the two of them.
+>
+> > "That's enough. Both of you."
+>
+> For a breath, nobody speaks, and only the Neverwinter clock ticks through the arches from the parlor. Then Alustriel rubs the bridge of her nose and looks back over her shoulder at you, the anger draining out of her face.
+>
+> > "I'm sorry. You didn't ask to be pulled into a shouting match. You can walk back through that dais tonight and say no, and nobody here will stop you."
+>
+> Tasha shuts her notebook with a soft thud and tilts her chin toward you, one eyebrow raised.
+>
+> > "Wait until you hear what's actually down there before you say yes, either. Go on. Ask."
 
 > [!gamemaster]**The Name of the Ritual**
 >
