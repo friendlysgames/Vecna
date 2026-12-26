@@ -11,7 +11,7 @@ This room belongs to **Tasha**, who moved in a few weeks before the party arrive
 >
 > Any character who looks through the stacked papers finds Tasha's working notes from the past several weeks. They are written in a fast, cramped hand with ink blots down the margins. A stray dark red hair sits caught inside the crease of one open notebook.
 >
-> - **The North Desk.** These sheets hold dense calculations from the *Wish* casting, cross-checked against half a dozen planar charts. Thick black strokes cross out the lines where the math refused to close. Several margins carry blunt complaints about how little room the plan left for error.
+> - **The North Desk.** These sheets hold dense calculations from the *Wish* casting, cross-checked against half a dozen planar charts. Thick black strokes scratch out the lines that did not add up. Several margins carry blunt complaints about how little room the plan left for error.
 > - **The East Desk.** This surface holds notes about the Underdark, Abyssal politics, and monstrous hybrids. Beside them lie sketches of layered webs and questions about how Lolth's cult runs its safe houses.
 > - **The Traveling Spellbook.** The cloth-wrapped book holds standard wizard spells suited to field work and demonology, written out cleanly without ornament. It has no trap, though Tasha notices at once if someone rearranges the pages.
 

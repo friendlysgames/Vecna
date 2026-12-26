@@ -59,7 +59,7 @@ During **A Night in the Sanctum**, "Mordenkainen" spends time beside the slanted
 >
 > He taps the glowing ring once with the side of a gloved knuckle, leaving the white point steady beneath his hand.
 >
-> > "Count the doors before you count the people. A room full of cultists is manageable if you know where the exits are, and fatal if you find out after someone starts shouting. When you reach the web, burn it down."
+> > "Find the exits first, before you start counting faces. Wait until someone yells and you'll never get out of a room that size, so know which door you're taking on the way in. And when you reach the web, burn it."
 
 ### Event Usage
 
