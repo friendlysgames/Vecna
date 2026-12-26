@@ -65,7 +65,7 @@ The three wizards are in the middle of the same fight they have been having sinc
 >
 > Tasha flips a page in her notes without looking up at either of them.
 >
-> > "Oh, for fuck's sake, stop talking about breakfast. That's not my objection."
+> > "Stop talking about breakfast. That's not my objection."
 >
 > She taps the inked sheet with a stained knuckle and glances straight at "Mordenkainen."
 >
@@ -79,7 +79,7 @@ The three wizards are in the middle of the same fight they have been having sinc
 >
 > > "That's enough. Both of you."
 >
-> For a breath, nobody speaks, and only the Neverwinter clock ticks through the arches from the parlor. Then Alustriel rubs the bridge of her nose and looks back over her shoulder at you, the anger draining out of her face.
+> For a breath, nobody speaks, and only the Neverwinter clock ticks through the arches from the parlor. Then Alustriel lets out a slow breath and looks back over her shoulder at you, the anger draining out of her face.
 >
 > > "I'm sorry. You didn't ask to be pulled into a shouting match. You can walk back through that dais tonight and say no, and nobody here will stop you."
 >
