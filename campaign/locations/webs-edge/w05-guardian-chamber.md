@@ -45,7 +45,7 @@ Maaltok guards the cells because nobody else at Web's Edge wants the job. He onc
 >
 > He taps the flat of the trident against the southwest doors, and the iron keys knock together.
 >
-> > "No chit, no prisoner. Chit has black wax on, and you don't get through that door without one. You got black wax?"
+> > "No chit, no prisoner. Chit has black wax on. You got black wax?"
 
 > [!qna]**Who is in the cells?**
 >
@@ -57,13 +57,13 @@ Maaltok guards the cells because nobody else at Web's Edge wants the job. He onc
 >
 > He snorts hard enough to rattle his tusks and glares down at the floor.
 >
-> > "All day. All day he prays, and he doesn't even stop to breathe. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
+> > "All day. All day he prays. Never stops to breathe. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
 
 > [!qna]**Can we look at the prisoners?**
 >
 > He pauses for a long time, shifting the trident once and listening to the silent threads overhead.
 >
-> > "You got business in there, or you just wasting my time? Nobody comes down here just to look at a cyclops and two stiffs."
+> > "What business? Stop wasting Maaltok's time. Nobody comes down just to look. Big cyclops. Two dead ones. Leave."
 
 ### Getting Past Maaltok
 
@@ -90,7 +90,7 @@ He sets the trident and the iron key ring down on the stone beside the bench and
 > [!readaloud]
 > Maaltok stops pacing and tilts his boar's head toward the iron door. He stands completely still for several breaths, and his lower lip begins to shake.
 >
-> > "You hear that? No. Me neither. Good. I don't care what you did in there, just don't wake him up again."
+> > "You hear that? No. Me neither. Good. Don't care what you did. Don't wake him up."
 
 After that, he looks the other way and unlocks **W6a** (Gertrude's cell) for the party without asking for a chit.
 

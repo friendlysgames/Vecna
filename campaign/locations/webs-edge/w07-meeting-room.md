@@ -51,13 +51,13 @@ The war council has been stuck in this room since yesterday planning a raid on t
 >
 > Bromtok folds his arms across his chest and glances at the nearest strand of silk before he answers.
 >
-> > "We've got two names on that sheet who will unlock the main gate once the lamps go down, and I'm not reading them out loud to strangers who haven't even brought a seal for the room."
+> > "Two names. On that sheet. Gate opens after shift change, right when the lamps drop, assuming nobody botches the timing. And I'm not reading them to strangers with no seal."
 
 > [!qna]**What are your orders?**
 >
 > Shiroktu squints at the party and slides one hand closer to the edge of the table.
 >
-> > "You're either with the priestesses, with the guard, or you've wandered into the wrong room, so pick one and show us something with wax on it."
+> > "Priestesses, guard, or lost. Pick one. And put something with wax on the table before I stop asking."
 
 > [!social]**The Devil with the Paperwork**
 >
