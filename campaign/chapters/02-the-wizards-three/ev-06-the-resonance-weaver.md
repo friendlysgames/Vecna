@@ -62,7 +62,7 @@ As soon as **Ylellith** notices the party, whatever disguise or spider pins they
 If a giant lizard from **W9** is pushed through the double doors under the web, read or paraphrase the following:
 
 > [!readaloud]
-> The heavy lizard scrabbles into the dark beneath the lower cords, its claws clicking loud on the stone. Almost at once, a thick cord directly above it pulls bar-tight, and the scaled shape in the rafters drops straight onto it with a wet crunch.
+> The heavy lizard scrabbles into the dark beneath the lower cords, its claws clicking loud on the stone. Almost at once, a thick cord directly above it pulls bar-tight, and the scaled shape overhead drops straight onto it with a wet crunch.
 
 ### The Weaver
 
@@ -71,12 +71,12 @@ Ker-arach fights in two distinct phases with a full pool of Hit Points in each. 
 When a strand goes tight before Ker-arach drops during Phase 1, read the following aloud:
 
 > [!readaloud]
-> High above the floor, the heavy strand nearest the sound pulls straight and humming as a violin string. A heartbeat later, a thick rope of silk pays out from the center of the web, and the spiderdragon drops down it toward the stone.
+> High above the floor, the heavy strand nearest the sound pulls taut and hums like a violin string. A heartbeat later, a thick rope of silk pays out from the center of the web, and the spiderdragon drops down it toward the stone.
 
 When Ker-arach drops to 0 Hit Points in Phase 1, read the following aloud:
 
 > [!readaloud]
-> The spiderdragon folds its eight legs tightly under its belly and slams flat onto the bone-strewn floor. For a long breath, nothing hums and no cord moves. Then pale white writing flares to life at the wall anchors and races straight down the four thickest strands toward the body. Thousands of overlapping voices burst out of the silk all at once, every one starting in the middle of a sentence. The four heavy cords snap taut, and the dragon's carcass lifts back off the stone a joint at a time, dragged upright like a heavy wooden puppet.
+> The spiderdragon folds its eight legs tightly under its belly and slams flat onto the bone-strewn floor. For a long breath, nothing hums and no cord moves. Then pale white writing flares to life at the wall anchors and races straight down the four thickest strands toward the body. Thousands of overlapping voices burst out of the silk all at once, every one starting in the middle of a sentence. The four heavy cords snap taut, and the dragon's carcass lifts back off the stone a joint at a time, dragged upright like a wooden puppet.
 
 Conditions on Ker-arach end immediately. If **Ylellith** is still alive when Phase 2 starts, she says nothing, melts into a rushing mass of spiders, and vanishes through the stone cracks. She does not return. Ker-arach begins Phase 2 on its next turn with its full Phase 2 Hit Points.
 

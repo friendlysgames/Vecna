@@ -20,10 +20,10 @@
 
 ### Thank the Gods
 
-The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and the Neverwinter mantel clock ticks steadily on its shelf. Alustriel has recovered enough strength to sit up on a curved blue sofa, with a wool shawl over her shoulders. Tasha sits nearby with loose notes. "Mordenkainen" stands by the open archway into **S3: Workspace** with his gloves on.
+The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and the Neverwinter mantel clock ticks steadily on the side table. Alustriel has recovered enough strength to sit up on a curved blue sofa, with a wool shawl over her shoulders. Tasha sits nearby with loose notes. "Mordenkainen" stands by the open archway into **S3: Workspace** with his gloves on.
 
 > [!readaloud]
-> Warm yellow light fills the marble parlor as you step down from the dais. The scent of herbs and steeping tea hangs in the air. On the side table, the brass mantel clock keeps Neverwinter time with a steady tick. Across the garden ferns, Alustriel has pushed herself upright on the curved blue sofa, with a knitted shawl pulled around her shoulders and a steaming cup held loosely in both hands.
+> Warm yellow light fills the marble parlor as you step down from the dais. The scent of herbs and steeping tea hangs in the air. On the side table, the wooden mantel clock keeps Neverwinter time with a steady tick. Across the garden ferns, Alustriel has pushed herself upright on the curved blue sofa, with a knitted shawl pulled around her shoulders and a steaming cup held loosely in both hands.
 >
 > She sets the mug down as soon as she sees you and leans forward on the cushions.
 >
@@ -115,7 +115,7 @@ If a character directly accuses "Mordenkainen" of being the buyer or working wit
 > [!readaloud]
 > Mordenkainen looks back across the table without shifting in his chair, then tilts his head briefly toward Tasha by the fireplace.
 >
-> > "You've known me one evening and you don't like me. Join the queue, it starts with her."
+> > "You've known me a couple of days and you don't like me. Join the queue, it starts with her."
 
 Alustriel hears the accusation without anger. She promises to watch him more closely. Tasha remarks that he is insufferable and rude, though hardly sinister. "Mordenkainen" never attacks, flees, confesses, or holds the accusation against the speaker.
 
@@ -134,7 +134,7 @@ The stone stays open briefly to accept a reply. Use the matching response below:
 
 - **Cultist-style reply or bluff:** the voice pauses, asks them to repeat it once, and goes silent for the night. Mark **STONE ANSWERED**.
 - **Own-voice reply or threat:** the voice makes no reply at all, and the stone turns cold immediately. Mark **STONE ANSWERED**.
-- **No reply:** after a brief hiss of silence, the voice speaks one clipped phrase before the magic fades.
+- **No reply:** after a brief hiss, the voice speaks one clipped phrase before the magic fades.
 
 > [!readaloud]
 > > "I see."

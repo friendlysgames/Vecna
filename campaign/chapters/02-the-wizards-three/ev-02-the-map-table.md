@@ -48,7 +48,7 @@ Once the party has seen the disc respond to them, Alustriel steps back from the 
 
 ### The Argument
 
-The three wizards are not delivering a briefing to the party. They are having the same fight they have been having since the *Wish* went wrong, and the party is standing right in the middle of it. Alustriel refuses to push strangers into the dark because three of her own people never came back. Tasha thinks waiting on sentiment is useless, but she will not send people through a door until she knows what they can survive. "Mordenkainen" wants them moving before Vecna gains another week. Players can cut in at any point.
+The three wizards are in the middle of the same fight they have been having since the *Wish* went wrong, and the party happens to be standing right there. Alustriel refuses to push strangers into the dark because three of her own people never came back. Tasha thinks waiting on sentiment is useless, but she will not send people through a door until she knows what they can survive. "Mordenkainen" wants them moving before Vecna gains another week. Players can cut in at any point.
 
 > [!readaloud]
 > "Mordenkainen" does not look at you when he speaks. He points one gloved finger at the dark spot on the brass and addresses Alustriel across the rim.
@@ -228,7 +228,7 @@ If the party accepts, Alustriel lets out a slow breath and nods once, turning to
 If the party refuses to go, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel nods quietly without arguing and takes a small blue glass doorknob from a pocket inside her pale blue robe. She holds it out across the rim of the slanted table.
+> Alustriel nods without arguing, reaches into a pocket inside her robe, and holds the small blue glass doorknob out across the rim of the slanted table.
 >
 > > "All right. Nobody here is going to force you. Fix this to any door at dusk and turn it, and it'll bring you straight back to the dais when you want to talk again. The offer stands, and the kettle will be on."
 

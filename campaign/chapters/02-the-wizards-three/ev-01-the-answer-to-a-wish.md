@@ -32,7 +32,7 @@ The party lands in the northwest corner of Alustriel's workspace (area S3), a st
 > [!readaloud]
 > The floor drops out from under you, and for a breath you hang in cold, colorless air while your boots scrape against nothing. Then flagstones slam into your heels inside a chalked violet circle about twelve feet across, smelling of burnt cedar and sour iron. Something clatters near your feet and rolls a few inches before coming upright: a small wooden mantel clock, still ticking steadily.
 >
-> Three people are spread across the wide room, and none of them looks ready for company. Beside the violet ring kneels a tall woman with long silver hair and a thin gold circlet. She wears pale blue robes trimmed in gold and blue drops, a carved brown bodice, and keeps a unicorn-headed staff beside her. Across from her, a woman with dark red hair sits flat on the floor against a cabinet, inked sheets scattered over her knees. A crooked black hat rests beside her ragged dark cloak, slate-lavender gown, and wide buckled leather belt. Behind them, a close-shaved man with a sharp brown goatee leans against the east workbench, one gloved hand on the wood. His slate-blue tunic sits beneath a high-collared, plum-lined cloak fastened with two red stones.
+> Three people are spread across the wide room, and none of them looks ready for company. Beside the violet ring kneels a tall woman with long silver hair and a thin gold circlet. She wears pale blue robes trimmed in gold and blue drops over a carved brown bodice, with a unicorn-headed staff resting beside her. Across from her, a woman with dark red hair sits flat on the floor against a cabinet, inked sheets scattered over her knees. A crooked black hat rests beside her ragged dark cloak, slate-lavender gown, and wide buckled leather belt. Behind them, a close-shaved man with a sharp brown goatee leans against the east workbench, one gloved hand on the wood. His slate-blue tunic sits beneath a high-collared, plum-lined cloak fastened with two red stones.
 >
 > The woman on the floor looks down at her notes and sighs loud enough for the pillars to carry it.
 >
@@ -58,7 +58,7 @@ Alustriel leads the way into the parlor (area S2), a wide central space sixty fe
 > [!readaloud]
 > Alustriel walks ahead between the brass rails and lowers herself onto one of the blue sofas with her fingers pressed briefly to her temples. Tasha collects her notes, grumbles something under her breath about wasted ink, and drops into the opposite sofa with her boots tucked under one knee. The man in the high collar follows last, pausing to glance around the wide parlor before setting his back to the marble pillar beside the sofas.
 >
-> Alustriel turns her head toward him as she pours a cup of water, her voice softening with old habit.
+> Alustriel turns her head toward him as she pours a cup of water, her voice softening.
 >
 > > "How are you bearing up? That took more out of us than I expected."
 >
