@@ -21,7 +21,7 @@ Maaltok guards the cells because nobody else at Web's Edge wants the job. He onc
 
 > [!gamemaster]**The Silk**
 >
-> The threads in W5 are part of Ker-arach's web, and they hum like a wet finger on glass whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
+> The threads in W5 are part of Ker-arach's web, and they hum whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
 >
 > Maaltok cannot read and does not trust his own wits. Whenever he doubts a claim, he slaps the nearest thread with the flat of his hand. If it stays silent, he believes whatever he just heard.
 
@@ -133,7 +133,7 @@ Note that if the party frees Sril Brayspoke from **W6d** and leaves him alone, h
 > - Attacking with Bite and Claws against whichever target stands closest to the southwest doors, keeping his back to **W6** while healthy.
 > - Focusing on any character who tries to grab the keys or open the cell doors.
 >
-> **Retreat.** At **60 Hit Points or fewer**, Maaltok cannot see **W7** from W5, so he uses Teleport to jump into **W11** (or the south end of **W1** if he can see it). From there, he **runs** toward **W7** shouting warnings for the war council.
+> **Retreat.** At **60 Hit Points or fewer**, Maaltok cannot see **W7** from W5, so he uses Teleport to jump into **W11** (or the south end of **W1** if he can see it). From there, he **runs** through **W1** toward **W7** shouting warnings for the war council.
 >
 > The battle ends when Maaltok is killed, escapes out of sight toward **W7**, or the party retreats past **W1**'s outer doors.
 >

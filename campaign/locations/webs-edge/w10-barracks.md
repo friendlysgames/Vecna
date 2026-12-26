@@ -11,11 +11,11 @@
 When the party enters W10 from **W11**, read the following aloud:
 
 > [!readaloud]
-> This square stone room is dark and quiet, and it smells strongly of boiled fungus, grease, and damp wool. Four thin bedrolls lie neatly along the west wall, and a fifth sits by itself in the southeast corner, each paired with a small iron-banded chest. Against the east wall stands a dark wooden desk with a latched drawer and dust-free ink bottles along the back edge. Silk threads hang slack across the ceiling joints and down the corners of the room.
+> Four thin bedrolls lie neatly along the west wall of this quiet barracks, and a fifth sits by itself in the southeast corner, each paired with a small iron-banded chest. Boiled fungus, grease, and damp wool hang in the air. Against the east wall stands a dark wooden desk with a latched drawer and dust-free ink bottles along the back edge. Silk threads hang slack across the ceiling joints and down the corners of the room.
 >
 > A narrow gap in the south wall opens onto a smaller dining room, where the scrape of wooden spoons carries softly over low voices. Inside sits a long scrubbed table between a stone kitchen nook on the left and a squat icebox in the far corner. Three broad-shouldered, eyeless figures sit hunched over clay bowls, eating without hurry while one passes a salt dish across the boards.
 
-The grimlocks keep Web's Edge running, hauling water, scraping bones from the foyer, and feeding the lizards in **W9**. They are tired, overworked, and deeply ashamed of **Sril Brayspoke**, who went down to the cells in **W6d** while they kept their heads down and stayed quiet.
+The grimlocks keep Web's Edge running, hauling water, scraping bones from the foyer, and feeding the lizards in **W9**. They are tired, overworked, and deeply ashamed of leaving **Sril Brayspoke** down in the cells in **W6d** while they kept their heads down and stayed quiet.
 
 > [!social]**The Supper Table**
 >

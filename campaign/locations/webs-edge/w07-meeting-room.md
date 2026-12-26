@@ -11,7 +11,7 @@
 When the party enters W7 around either end of the rock island from **W8**, read the following aloud:
 
 > [!readaloud]
-> This long stone chamber smells of damp rock, stale ink, and cold tallow. A heavy wooden table fills the middle of the room, surrounded by eight mismatched chairs and covered with rolled maps and loose sheets of paper. A shallow alcove sits cut into the north wall. Pale threads of silk run from the ceiling down onto the stone island separating this room from the corridor behind you.
+> A heavy wooden table fills the middle of this long chamber, surrounded by eight mismatched chairs and covered with rolled maps and loose sheets of paper. The air holds the smell of damp rock, stale ink, and cold tallow. A shallow alcove sits cut into the north wall. Pale threads of silk run from the ceiling down onto the stone island separating this room from the corridor behind you.
 >
 > Five figures crowd around the table in the dark, leaning over the sheets. A sixth sits apart in the north alcove with a stack of neat ledgers on her knees. An elf woman rests both knuckles on the edge of the table and sweeps her eyes around the faces opposite her before she speaks.
 >
@@ -21,7 +21,7 @@ The war council has been stuck in this room since yesterday planning a raid on t
 
 > [!gamemaster]**The Silk**
 >
-> The threads in W7 are part of Ker-arach's web, and they hum like a wet finger on glass whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
+> The threads in W7 are part of Ker-arach's web, and they hum whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
 >
 > Because the room opens directly onto **W8** and connects straight back to **W3**, voices carry far. A character listening from **W3**'s pentagram or **W4**'s passage can hear the council arguing when the room is quiet.
 
@@ -91,13 +91,13 @@ The war council has been stuck in this room since yesterday planning a raid on t
 There are four ways to break the war council. Any of them marks **COUNCIL BROKEN**, which saves the svirfneblin mining camp from the planned raid.
 
 - **Volunteering to lead the way in.** If a character volunteers to walk in first and lead the attack, the silk stays silent because of Vecna's Link. Jolera lets out a long breath, stops arguing with Bromtok, and gladly hands over the folded plans, the shift-change signal, and the names of the two embedded traitors inside the camp: **Vundrick** and **Molgara**. The council treats the party as **Friendly** until betrayed and expects them to leave on the agreed night.
-- **Stealing or burning the plans.** Any character can try to snatch the plans off the table during a distraction with a DC 15 Dexterity (Sleight of Hand) check, or destroy them with fire or acid. On a failure, Jolera spots the hand and that counts as one mistake. With the plans gone or burned, the council cannot execute the attack and breaks apart in blaming each other.
+- **Stealing or burning the plans.** Any character can try to snatch the plans off the table during a distraction with a DC 15 Dexterity (Sleight of Hand) check, or destroy them with fire or acid. On a failure, Jolera spots the hand and that counts as one mistake. With the plans gone or burned, the council cannot execute the attack and breaks apart blaming each other.
 - **Asking who would sell the others.** If any character asks aloud which member of the council would sell out the rest, every cultist at the table snaps back with a denial, and **every single denial makes the silk hum loudly**. Read the following aloud when it happens:
 
 > [!readaloud]
 > Bromtok slams his palm on the table and says he wouldn't turn on his own sister. Before he finishes, the pale thread above his shoulder gives off a thin, glassy note. Jolera barks out that she's never taken a coin on the side, and another thread rings higher above the alcove. Shiroktu starts to speak, stops halfway through the first word, and shoves her chair back hard against the stone.
 
-After two seconds of shouting, the twins split from Jolera, the grimlocks back toward the rock island, and the council collapses on the spot without starting a fight.
+After two seconds of shouting, the twins split from Jolera, the grimlocks retreat toward the rock island, and the council collapses on the spot without starting a fight.
 
 - **Fighting the council.** Starting a fight breaks the council once the five cultists are defeated or driven off. See **If a Fight Breaks Out** below.
 
