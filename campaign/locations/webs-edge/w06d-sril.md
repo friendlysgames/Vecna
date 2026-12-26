@@ -17,7 +17,7 @@ When the party approaches the bars of W6d, read the following aloud:
 >
 > Sril Brayspoke (Chaotic Evil, Grimlock, he/him) :: A cheerful, blind fanatic who assumes anyone at his cell door represents the Spider Queen.
 >
-> Sril speaks of himself only as "Sril" and never says "I". He drops to his knees, rocks back and forth, plucks at his tattered robe, and ends his thoughts looking for approval. He thanks anyone twice for the smallest kindness and cheerfully refuses to blame Ylellith or the priestesses for anything. When he tries to lie, which he does poorly, he stops rocking.
+> Sril never says "I", speaking of himself in the third person as "Sril" or "he". He drops to his knees, rocks back and forth, plucks at his tattered robe, and ends his thoughts looking for approval. He thanks anyone twice for the smallest kindness and cheerfully refuses to blame Ylellith or the priestesses for anything. When he tries to lie, which he does poorly, he stops rocking.
 >
 > He is easy to pity and impossible to trust. He cannot keep a secret, and anything a character tells him gets repeated proudly to the first cultist he meets.
 >
