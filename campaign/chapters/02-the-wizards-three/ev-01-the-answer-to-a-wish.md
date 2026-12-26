@@ -46,6 +46,18 @@ The party lands in the northwest corner of Alustriel's workspace (area S3), a st
 >
 > > "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
 
+> [!gamemaster]**Anya Recognizes "Mordenkainen"**
+>
+> Pause here and turn to Anya's player before leaving the workspace. She recognizes the close-shaved man by the workbench at once from the day he called on her father, Hyalma, when she was a child. Tell her she knows that face and voice, and remind her of the memory established before the session: *"I do not know. Write to me when you do."*
+>
+> Give her player space to react right away without deciding what Anya says or feels.
+>
+> - **If Anya speaks up, greets him, or mentions her father's study:** "Mordenkainen" turns his full attention to her, his tone warming for her alone. Read the following aloud:
+>
+> > "Hyalma's girl. Yes. You asked too many questions. Don't stop."
+>
+> - **If Anya says nothing or watches him:** He does not bring up the meeting himself. He keeps his gloved hand on the workbench and lets Alustriel move the room to the parlor.
+
 If any character answers that they are hurt, Alustriel checks the wound gently and offers water once they reach the parlor. If nobody answers, she nods and gestures between the marble pillars toward the middle of the room.
 
 > [!readaloud]
