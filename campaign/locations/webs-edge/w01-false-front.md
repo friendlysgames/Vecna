@@ -36,7 +36,7 @@ Any character who presses an ear to one of the shut double doors hears what wait
 > - **DC 13 Wisdom (Medicine) check:** She died from suffocation and strangulation roughly three weeks ago. The silk was shoved into her mouth before she stopped breathing.
 > - **Items:** She carries no weapons, coins, or papers. A small silver-thread star is stitched inside the cuff of her gray coat, matching the mark on Alustriel's other agents in **W12**.
 >
-> If the party brings Dessa Farrow's body back to Sigil, Alustriel buries her personally in **Event 7: A Sack of Salt**. If the party leaves her behind, nobody tells Alustriel, and she asks after Dessa again at supper.
+> If the party brings Dessa Farrow's body back to Sigil, Alustriel buries her personally in **Event 7: A Sack of Salt**. If the party leaves her behind and does not tell Alustriel, she asks after Dessa again at supper.
 
 ### The Trapped Fake Rubies
 
