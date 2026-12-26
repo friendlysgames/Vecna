@@ -69,7 +69,7 @@ The three wizards are in the middle of the same disagreement they have been havi
 >
 > Tasha flips a page with an ink-stained thumb, not looking up at either of them.
 >
-> > "Oh, skip the funeral speech, Alustriel. That's sentiment, and sentiment doesn't keep anyone breathing against a yochlol. It's not a bad plan, Mordenkainen. It just has the structural integrity of a wet paper imp if they don't know what they're walking into."
+> > "Oh, skip the funeral speech, Alustriel. That's sentiment, and sentiment doesn't keep anyone breathing in a Lolthite warren. It's not a bad plan, Mordenkainen. It just has the structural integrity of a wet paper imp if they don't know what they're walking into."
 >
 > Alustriel lifts one hand gently between them, and both stop speaking. Only the wooden clock ticks steadily through the arches from the parlor. Then she turns her head toward you, her voice softening with a short pause before she asks.
 >
