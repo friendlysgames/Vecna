@@ -62,10 +62,10 @@ From outside in **W5**, **Maaltok** notices the sudden silence right away. The n
 ### If Sril Is Freed or Learns the Truth
 
 - **Freed and not stopped:** Sril never stays with the party past the first corridor. He bolts straight for the nearest cultist or priestess to report that he passed his test, bringing **ALARM RAISED** with him without meaning to.
-- **Learns who they are:** If Sril realizes the characters are enemies of Lolth, his smile vanishes into a wide shriek as he attacks with reckless abandon, trying to delay them while the alarm spreads. Read the following aloud:
+- **Learns who they are:** If Sril realizes the characters are enemies of Lolth, his smile vanishes into a wide shriek as he claws at the bars (if locked in) or lunges blindly toward the nearest voice (if freed), trying to delay them while the alarm spreads. Read the following aloud:
 
 > [!readaloud]
-> If Sril is still locked in the cell, he claws at the bars; if freed, he lunges blindly toward the nearest voice. Either way, he screams at the top of his lungs.
+> Sril's grin vanishes, and he screams at the top of his lungs.
 >
 > > "Bad people! Bad people in here! Sril found them! It was Sril who found them!"
 
