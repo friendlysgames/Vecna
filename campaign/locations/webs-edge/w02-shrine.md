@@ -15,7 +15,7 @@ When the party enters W2 or pauses at the 10-foot gap from **W1**, read the foll
 >
 > Two figures kneel on opposite sides of the room, facing each other with their palms pressed flat together as if praying. One is a lean hobgoblin wearing dark oiled leather and a spider pin on his chest. The other is a gray-skinned duergar dwarf in soot-dark robes, with his beard trimmed square. The moment they hear footsteps in the gap, both stop muttering and turn their heads toward you together. The hobgoblin rises first and rests one hand near his belt.
 >
-> > "The Spider Queen smiles on you. Who sent you down here, and which one of us are you meant to watch?"
+> > "The Spider Queen smiles on you. Which of us did they send you to keep an eye on? I only ask so I know who gets the shorter shift."
 
 Makubli and Torkner hate each other deeply and were assigned to this shrine specifically to keep an eye on one another. Because the silk hums whenever someone lies, neither man can risk an open insult that might be called disloyal. Instead, they trade stiff, poisonous truths all day while pretending to pray.
 
@@ -57,13 +57,13 @@ Makubli and Torkner hate each other deeply and were assigned to this shrine spec
 >
 > Makubli glances up at the silk threads before answering carefully.
 >
-> > "They're sitting in Menzoberranzan until the attack starts, and nobody down here has the authority to vouch for anybody else."
+> > "They're waiting in Menzoberranzan until the attack starts. Which leaves us to vouch for ourselves, and I haven't heard anyone here rush to do it for Torkner."
 
 > [!qna]**Will one of you witness a chit for Fernitha?**
 >
 > Torkner grunts and looks toward the east gap leading toward **W5**.
 >
-> > "If signing one sheet gets one of us out of this room for ten minutes, then I'll put my name on the bloody paper, though I won't vouch for what you're carrying."
+> > "Ten minutes out of this room? Fine. I'll sign the bloody paper. Don't expect me to vouch for what you're carrying."
 
 ### Getting Past Makubli and Torkner
 

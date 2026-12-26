@@ -37,7 +37,7 @@ During **A Night in the Sanctum**, Alustriel hosts supper around the oval table 
 >
 > She gestures loosely toward the three blue sofas set near the fireplaces.
 >
-> > "There's a guest room down the east side, off the workspace, though it only has one narrow bed. Take whichever sofas you want up here by the fires. The house is quiet after dark, and nobody is going to bother you."
+> > "I'm afraid the guest room off the workspace only holds one narrow bed, so it won't do for all of you. Please, take whichever sofas you like up here by the fires. The house is quiet after dark, and nobody is going to bother you."
 
 ### A Sack of Salt: Homecoming Supper
 

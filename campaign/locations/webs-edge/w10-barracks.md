@@ -43,13 +43,13 @@ The grimlocks keep Web's Edge running, hauling water, scraping bones from the fo
 >
 > Ott sets his spoon down in his bowl and stares hard at the tabletop.
 >
-> > "Sril, who swept the hall and didn't know better when the wax lady lay down. We should've spoken up before they hauled him off, and none of us said anything."
+> > "Sril. He swept the hall. Thought the wax lady was grease and took a brush to her. We saw them haul him off, and nobody opened their mouth. Not me, anyway."
 
 > [!qna]**Whose desk is that against the east wall?**
 >
 > Blan gestures once with his chin toward the doorway leading back into the barracks.
 >
-> > "Belongs to the priestess who's away in Menzoberranzan, and the drawer is rigged to sting. We leave it alone when we sweep up."
+> > "Absent priestess's. Away in Menzoberranzan. Drawer's rigged to sting, so I sweep past it and keep my hands off."
 
 > [!qna]**How do you deal with the lizards?**
 >

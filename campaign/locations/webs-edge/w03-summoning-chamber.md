@@ -43,7 +43,7 @@ When the party enters W3 from **W1**, **W4**, or **W8**, read the following alou
 >
 > She rolls her eyes and tilts her chin toward the open northeast corner.
 >
-> > "They've been stuck since yesterday. Nobody wants to say they're eager to lead the attack, because the silk rings the moment someone lies about it. Keep your voice down unless you want Jolera sticking her nose in here."
+> > "Stuck since yesterday. Nobody wants to walk in first, and nobody can lie about it with the ear overhead. Lower your voice unless you want Jolera in here too."
 
 > [!qna]**Can we take some of that black wax?**
 >
@@ -55,7 +55,7 @@ When the party enters W3 from **W1**, **W4**, or **W8**, read the following alou
 >
 > She blinks slowly, swaying slightly on her heels.
 >
-> > "Bring the paper over here from Fernitha and I'll scratch my name on the line... just hold a candle for me first, alright?"
+> > "Bring the paper from Fernitha and I'll sign it. Just grab a candle first. I'm not signing a damn thing while my circle sits cold."
 
 ### The Pentagram and the Glabrezu
 

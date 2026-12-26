@@ -66,7 +66,7 @@ When the final strand is cut or burned, or when Ker-arach drops to 0 Hit Points 
 >
 > For several heartbeats the cavern holds only the sound of settling dust. Then a single tired voice speaks out of the slack webbing above you, echoing cleanly across the silent room before it fades.
 >
-> > "I gave him the night of the rite, and that's all he asked me for. He wore gloves and never gave a name."
+> > "...no, he never said who he was and I never asked him twice. He kept his gloves on the whole time, even counting out the money. I'd have sold him the lot, names, tunnels, all of it. He didn't want any of that. He just wanted to know what night."
 
 Every silk thread across Web's Edge goes slack at once. Within the hour, surviving cultists abandon the sanctum in panic. If the war council in **W7** has not been broken, it marches on the mining camp within the hour.
 

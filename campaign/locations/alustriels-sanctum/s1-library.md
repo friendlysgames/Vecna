@@ -42,13 +42,13 @@ During **A Night in the Sanctum**, Tasha waits by the reading table in the north
 >
 > Tasha slides one of the silver spider pins across the reading table and leans back in her red chair.
 >
-> > "You greet them with 'The Spider Queen smiles on you.' When someone says it to you, answer 'And I'm still breathing.' Don't improvise, and don't try to sound clever. Keep it flat, like you say it every day."
+> > "The greeting's 'The Spider Queen smiles on you.' You answer 'And I'm still breathing.' That's it. Don't improvise, don't get clever, and don't look pleased about it. Say it like you're bored of your own voice."
 
 > [!qna]**What are the pins and the card for?**
 >
 > She taps the inked card beside her elbow with one knuckle.
 >
-> > "We pulled those pins off dead cultists. Wear them so people glance past you instead of asking questions. The card's the Undercommon alphabet for any lettering on the doors down there. If you can't see in the dark, catch me before you leave in the morning."
+> > "Those came off dead cultists. Pin them on so nobody looks twice. The card's the Undercommon alphabet, for whatever they scratched on the doors down there. And if you're blind in the dark, find me in the morning before you walk into a wall."
 
 If the party skips this scene during **A Night in the Sanctum**, Tasha hands the four pins and the Undercommon alphabet card to whoever is closest on the morning of **Eight Letters**, and casts *Darkvision* on anyone who lacks it (8-hour duration).
 
