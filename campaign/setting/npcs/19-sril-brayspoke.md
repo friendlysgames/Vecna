@@ -42,7 +42,7 @@ In the first cell lies **Gertrude**, a cyclops who says nothing and has stopped 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the cell:** The party finds him rocking in the corner, muttering prayers in a language they do not know, which are in truth half-remembered rites he learned by ear. If they free him, he drops to his knees and babbles, "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?"
+> - **Chapter 2, the cell:** The party finds him rocking in the corner, muttering prayers in a language they do not know, which are in truth half-remembered rites he learned by ear. When the door opens he beams and says, "Is it finished? Did Sril pass? Oh, he knew it, he said to the wall, he said, any day now."
 > - **Reading him:** A character who reads him well sees that he is still completely devoted to Lolth and will betray the party at the first chance that might earn back his standing.
 > - **Using him:** If the party convinces him they are testing his loyalty or offering him a chance at redemption, he helps eagerly with whatever they ask. He betrays them the moment he learns they are enemies of Lolth.
 > - **If he learns the truth:** He screams for help and attacks with suicidal abandon, accepting any cost that might delay the party while the alarm spreads.
@@ -70,9 +70,10 @@ In the first cell lies **Gertrude**, a cyclops who says nothing and has stopped 
 - **Quirks:** He drops to his knees, rocks back and forth, plucks at his ragged robe and cannot finish a sentence without looking for approval. A readaloud tag that suits him is "Sril wrings his robe in both hands."
 - **Signature phrases:** "Sril is loyal!" "Thank you, thank you!" "...yes?"
 - **Never:** He never says "I", never speaks ill of Lolth, the priestesses or the cult, never blames Ylellith, and never admits that the cultists might truly intend to kill him.
-- **Fixed line:** The greeting below, given when he is freed. The voice is built on it: third person, repeated exclamations, thanks, and a closing plea with "yes?".
+- **Fixed line:** He keeps his "Sril" and his "yes?", with fewer slogans. He is happy, eager and chatty, and that is what is wrong with him.
 - **Sample lines:**
-  - *Greeting:* "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?"
-  - *Business:* "Sril knows the halls. Sril carries things. Sril will do it right this time, yes?"
-  - *Under pressure:* "Intruders! Intruders here! Sril is loyal! Sril is loyal!"
-  - *Of his cell:* "A test, yes. The Queen tests Sril. Sril will pass, yes?"
+  - *When the door opens:* "Is it finished? Did Sril pass? Oh, he knew it, he said to the wall, he said, any day now."
+  - *About the cell:* "It's a lovely cell. There's one a lot worse. Sril's had it."
+  - *About what he did:* "He thought she was a spill. He got the brush. It was a big spill, yes? Anybody would have got the brush."
+  - *Told that silence is part of the test:* "Oh. *Oh.* Oh, that's clever." And then nothing, with both hands over his mouth, beaming.
+  - *When he learns who they are:* "Bad people! Bad people in here! Sril found them! It was Sril who found them!"

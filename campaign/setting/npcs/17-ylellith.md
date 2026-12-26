@@ -44,9 +44,10 @@ The priestesses defer to her and the visiting operatives fear her. She has held 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the hall:** Ylellith stands near the base of Ker-arach's web, watching with her single eye. She recognizes the party as intruders at once, whatever they wear or say, and shrieks the alarm in Abyssal. Characters who understand the language know what she says.
+> - **Chapter 2, the hall:** Ylellith stands near the base of Ker-arach's web, watching with her single eye. She recognizes the party as intruders at once, whatever they wear or say, and spends her first turn shrieking the alarm in Abyssal ("Not in here! Not in here! Who let them in here?"). Characters who understand the language know what she says.
+> - **In combat:** She fights beside Ker-arach in phase 1 as a Yochlol with 90 Hit Points and one Caustic Lash attack instead of two, because Ker-arach ate one of her arms and she has told nobody. She keeps *Gaseous Form* (self only) and *Web* at will, *Dominate Person* (1/day, spell save DC 15), and her **Toxic Escape** reaction. She does not have *Detect Thoughts*, since only the web can read secrets.
 > - **No parley:** She does not bargain, plead or ask questions in the first moments. The longer lines in the Voice section serve only if the party is already restrained and brought before her.
-> - **When the fight turns:** She is more pragmatic than Ker-arach. When she is badly hurt she changes into a swarm of spiders and flees, and she will escape if Ker-arach falls while she is hurt. Once she has escaped she does not return, and the faithful who survive abandon Web's Edge. She is not met again in the campaign.
+> - **When the fight turns:** If she is alive when Ker-arach enters phase 2, she says nothing at all, turns into a crawl of spiders and flees. If she dies outside the Abyss, **Demonic Restoration** dissolves her body and she reforms in the Abyss; either way she never returns to Web's Edge, and the faithful who survive abandon the place. She is not met again in the campaign.
 > - **What she knows:** She knows of the planned attack on the mining operation, which is why she was summoned. She does not know that Ker-arach serves Vecna. She cannot tell the party anything about other generals, and if she is questioned she answers only "The Queen's hall."
 > - **If Sril is with the party:** Her eye goes to him before anyone else, and her first order is that he be silenced. He answers by screaming for help and attacking, as he does whenever he learns the party are intruders.
 > - **The attack on the mine:** With her gone, the war council has nobody of her rank to hold it to a single plan. If the miners are warned, the assault collapses, as the chapter describes.
@@ -72,10 +73,10 @@ The priestesses defer to her and the visiting operatives fear her. She has held 
 - **Quirks:** She watches without blinking, looks at the intruders' hands while she speaks, and touches a strand of the web before she answers. A readaloud tag that suits her is "Her single eye does not leave you."
 - **Signature phrases:** "The Queen's hall." "Be still." "Defiler."
 - **Never:** She never names Vecna, never shows fear, never asks for mercy, and never raises her voice except to sound the alarm.
-- **Fixed line:** "Enemies! Enemies in the sacred hall!", shrieked in Abyssal when she sees the party. The voice is built on it: the same words repeated, naming the offense, the place and the cry.
+- **Fixed line:** She drops the priestly sentences. She is a housekeeper guarding a room nobody else is allowed to enjoy, and she is missing an arm and will not discuss it.
 - **Sample lines:**
-  - *Greeting:* "You have come into the Queen's hall without leave. Be still, and tell me who sent you."
-  - *Business:* "The faithful are of use to her. Ker-arach does not eat them while I keep this hall."
-  - *Under pressure:* "Enemies! Enemies in the sacred hall!"
-  - *The fight turns:* "Hold the web. I will bring the priestesses."
-  - *Of Sril:* "He insulted me before the faithful. He will answer for it."
+  - *Seeing them (shrieked, in Abyssal):* "Not in here! Not in here! Who let them in here?"
+  - *To Ker-arach, while it's up in the web:* "There, there. There, see? Company."
+  - *About the arm:* "That is none of your concern."
+  - *To someone tangled in the web:* "Don't pull at it. You'll only have me up there mending it all night."
+  - *When it turns bad:* She says nothing at all, and goes.
