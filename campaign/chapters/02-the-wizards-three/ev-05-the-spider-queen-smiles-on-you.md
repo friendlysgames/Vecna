@@ -53,7 +53,7 @@ Any cultist outside **W12** will answer the six topics below. They always phrase
 | **The priestesses** | They are in Menzoberranzan until the attack begins. Nobody left here can vouch for anybody else right now. |
 | **The talking rule** | Nobody talks past the bones. **W12** is not a place for conversation. |
 
-The six cultist greetings and answers follow the same discipline. When a cultist greets the party with `"The Spider Queen smiles on you,"` the expected reply is `"And I'm still breathing."` Giving the wrong reply counts as a slip in that room.
+The cultist greeting and answer follow the same discipline. When a cultist greets the party with `"The Spider Queen smiles on you,"` the expected reply is `"And I'm still breathing."` Giving the wrong reply counts as a slip in that room.
 
 > [!qna]**About the silence?**
 >
@@ -163,4 +163,4 @@ The party infiltrates Web's Edge, learns how the cult's silk threads react to li
 
 ## Summary
 
-We stepped through the inner bar into a dark warren split down the middle, where thin silk threads hung along every ceiling and hummed whenever someone lied. Because the threads stayed quiet for us, we worked our way through the cultists' rooms, learned about the stalled attack on the mining camp and the prisoners locked in the cells, and chose our path toward the last hall.
+We stepped through the inner doors into a dark warren split down the middle, where thin silk threads hung along every ceiling and hummed whenever someone lied. Because the threads stayed quiet for us, we worked our way through the cultists' rooms, learned about the stalled attack on the mining camp and the prisoners locked in the cells, and chose our path toward the last hall.

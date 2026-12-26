@@ -229,7 +229,7 @@ Before leaving, the party can search the large mound of bones in the southwest c
 
 ### Concluding the Event
 
-With the Resonance Weaver dead and its web slack across the complex, the cult abandons Web's Edge within the hour. Any character carrying **Dalzira**, **Nomi**, **Plink**, the missing agents' packs, or **Dessa Farrow**'s body from **W1** can bring them back through the sanctum doors to Sigil whenever the party is ready to depart.
+With the Resonance Weaver dead and its web slack across the complex, the cult abandons Web's Edge within the hour. Any character carrying **Dalzira**, **Nomi**, **Plink**, the missing agents' packs, or **Dessa Farrow**'s body from **W1** can bring them back through the outer doors and the dais portal to Sigil whenever the party is ready to depart.
 
 > [!gamemaster]**Event Outcomes**
 >
