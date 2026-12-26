@@ -115,7 +115,7 @@ If a character directly accuses "Mordenkainen" of being the buyer or working wit
 > [!readaloud]
 > Mordenkainen looks back across the table without shifting in his chair, then tilts his head briefly toward Tasha by the fireplace.
 >
-> > "You've known me a couple of days and you don't like me. Join the queue, it starts with her."
+> > "Still on about that? Join the queue, it starts with her."
 
 Alustriel hears the accusation without anger. She promises to watch him more closely. Tasha remarks that he is insufferable and rude, though hardly sinister. "Mordenkainen" never attacks, flees, confesses, or holds the accusation against the speaker.
 

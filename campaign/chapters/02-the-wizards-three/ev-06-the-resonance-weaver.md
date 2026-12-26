@@ -248,4 +248,4 @@ The party enters the Sacred Web Hall to confront Ker-arach, the Resonance Weaver
 
 ## Summary
 
-We crossed the bone heaps into the dark hall beneath Ker-arach's web, where the silk could finally hear us lie. After a brutal fight across the rigging and the four white-lit strands, we brought the spiderdragon down and the whole sanctum went slack behind it. A final voice in the cords told us Raina Kairls had sold the night of the Neverwinter rite to a man in gloves who gave no name. What else did he buy from her, and who holds the other half of the stone we found beneath the web?
+We crossed the bone heaps into the dark hall beneath Ker-arach's web, where the silk could finally hear us lie. After a brutal fight across the rigging and the four white-lit strands, we brought the spiderdragon down and the whole sanctum went slack behind it. A final voice in the cords told us Raina Kairls had sold the night of the Neverwinter rite to a man in gloves who gave no name. Why did he only want the night of the rite, and who holds the other half of the stone we found beneath the web?
