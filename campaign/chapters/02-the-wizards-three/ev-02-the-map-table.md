@@ -48,44 +48,36 @@ Once the party has seen the disc respond to them, Alustriel steps back from the 
 
 ### The Argument
 
-The three wizards are in the middle of the same fight they have been having since the *Wish* went wrong, and the party happens to be standing right there. Alustriel refuses to push strangers into the dark because three of her own people never came back. Tasha thinks waiting on sentiment is useless, but she will not send people through a door until she knows what they can survive. "Mordenkainen" wants them moving before Vecna gains another week. Players can cut in at any point.
+The three wizards are in the middle of the same disagreement they have been having for weeks, and the party is standing right across the brass from them. Nobody is delivering a briefing. "Mordenkainen" wants to strike at the Underdark node before Vecna advances another day. Tasha agrees with the strategy, refuses to bet on unmeasured people, and cuts across both of them from her notes. Alustriel will not hurry four strangers into the dark after losing three of her own agents, and she refuses to raise her voice while saying so. Players can cut in at any point.
 
 > [!readaloud]
-> "Mordenkainen" does not look at you when he speaks. He points one gloved finger at the dark spot on the brass and addresses Alustriel across the rim.
+> "Mordenkainen" does not glance at you. He taps the glowing Underdark ring once with a gloved knuckle and speaks across the oak to Alustriel.
 >
-> > "We can't reach him. Fine. He's standing on something, though, isn't he? So we kick it out from under him, one leg at a time. Tomorrow morning, while the light's still there."
+> > "Obviously we can't reach Vecna directly. That leaves the network. You strike at the base, remove one node, and the working loses support. Tomorrow morning, while the disc still gives us the mark."
 >
-> Alustriel rests her palm flat on the oak rim, keeping her voice level and soft.
+> Tasha keeps her arms crossed and her eyes on her notes, cutting straight across his breath.
 >
-> > "Please, Mordenkainen. They've only just arrived. I can't ask them to walk into the dark before morning."
+> > "Yes, yes, it's a sound strategy. The question is what happens when your strike team hits a spiderdragon in the dark. We paid for a *Wish* and got four strangers with zero field data."
 >
-> She turns to Tasha, lowering her voice further.
+> "Mordenkainen" exhales slowly through his nose, his voice dropping flatter and brisker.
 >
-> > "He's taking everything apart so he can put it back how he'd like it, and I can't light a candle tonight. I already sent three of my own down there. I won't ask four strangers to follow before they've even had breakfast."
+> > "Damn. No. Listen. You spent three weeks drafting contingencies while three of our own agents disappeared into that warren, Tasha. Clearly the cautious method has failed. If you want to test these people's competence, then do it properly tonight, because tomorrow we move."
 >
-> Tasha flips a page in her notes without looking up at either of them.
+> Alustriel rests her fingertips lightly on the cool brass and waits a beat before she speaks, keeping her voice warm and even.
 >
-> > "Stop talking about breakfast. That's not my objection."
+> > "Mordenkainen, please. I'm afraid I can't ask them to walk down there before they've slept, and certainly not before they've heard what killed Corin, Mirri, and Dessa."
 >
-> She taps the inked sheet with a stained knuckle and glances straight at "Mordenkainen."
+> Tasha flips a page with an ink-stained thumb, not looking up at either of them.
 >
-> > "It's not a bad plan, Mordenkainen. The question is whether these people can survive a spiderdragon, and right now we have zero data."
+> > "Oh, skip the funeral speech, Alustriel. That's sentiment, and sentiment doesn't keep anyone breathing against a yochlol. It's not a bad plan, Mordenkainen. It just has the structural integrity of a wet paper imp if they don't know what they're walking into."
 >
-> "Mordenkainen" leans both gloved hands on the table, his voice dropping flat and clipped.
+> Alustriel lifts one hand gently between them, and both stop speaking. Only the wooden clock ticks steadily through the arches from the parlor. Then she turns her head toward you, her voice softening with a short pause before she asks.
 >
-> > "Obviously I'm not suggesting a tournament, Tasha. Vecna finishes a working while we hesitate. If you want to test their competence, then do it properly tonight."
+> > "Peace, both of you. I'm so sorry you had to listen to that. I must ask for a few minutes more, if you'll spare them, so we can explain plainly. And if you'd rather step back through the dais tonight, nobody here will stop you."
 >
-> Alustriel raises one hand gently between them, and both stop speaking.
+> Tasha closes her notebook on one finger and slides her eyes toward you, level and unhurried.
 >
-> > "Peace, both of you. I'm afraid our guests didn't come here to listen to us quarrel."
->
-> For a breath, nobody speaks, and only the Neverwinter clock ticks through the arches from the parlor. Then Alustriel lets out a slow breath and looks back over her shoulder at you, her voice softening.
->
-> > "I'm so sorry you had to hear that. If you'd rather walk back through the dais tonight, I'll understand, and nobody here will stop you."
->
-> Tasha shuts her notebook with a soft thud and tilts her chin toward you, one eyebrow raised.
->
-> > "Wait until you hear what's down there before deciding. Get to the point and ask."
+> > "Decide after you hear what's actually down there. Get to the point and ask."
 
 > [!gamemaster]**The Name of the Ritual**
 >
