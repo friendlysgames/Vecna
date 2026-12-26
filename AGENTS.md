@@ -118,7 +118,7 @@ Antigravity does not auto-load `.claude/agents/*.md`. Delegate using `define_sub
 8. **Dense boxed text & dialogue.** Every beat gets its own `[!readaloud]`. Write NPC speech verbatim. Run `vecna-voice` section 5 ("Speech that sounds written") and `speechcheck.py` on **all** dialogue (Game of Thrones / D&D movie register, not LOTR). Characters may swear inside quotes; the narrator does not.
 9. **Terminology: DM, never GM.** Exempt: `gamemaster` block name, legacy `[GM]` tokens, SRD/source quotations.
 10. **No process talk in campaign pages.** Never mention sources, wikis, rulings, drafts, "this page", or "the remix" under `campaign/`.
-11. **Every document is DM-only except `campaign/guides/players-guide/`.** Player-facing fields (Overview, Summary, read-aloud, qna) never spoil Kas before Chapter 9 or name a general's weakness.
+11. **Every document is DM-only except `campaign/guides/players-guide/`.** Player-facing fields (Overview, Summary, read-aloud, qna) never spoil Kas before Chapter 9 or name a general's weakness. **In narrative descriptions (read-aloud, Q&A stage directions, player-facing prose), never write Mordenkainen with quotation marks.**
 12. **NPC roster rule:** An NPC gets a profile/entry only if they have a speaking role. Player characters (like Eleos) are not NPCs.
 13. **Treasure & Kas's tells:** Read `drafts/treasure-plan.md` and `drafts/kas-timeline.md` before writing any chapter or Interlude.
 14. **Order & gates:** Write chapters in order from Ch. 1 with Interludes between them. Plan before drafting. Get approval on blueprint, boss, voices, and samples before full drafting. Wait to be asked before starting the next chapter.
