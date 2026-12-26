@@ -18,7 +18,7 @@ The first floor shares one continuous level, except for the marble dais in **S2:
 
 ### Illumination
 
-Warm, even light fills every room throughout the sanctum, produced by small fixtures and quiet enchantments in the stonework. Every area sits in bright light during the day. At night, the sleeping rooms and **S7: Guest Room** dim on request, while the common rooms remain softly lit.
+Warm, even light fills every room throughout the sanctum, produced by small fixtures and enchantments in the stonework. Every area sits in bright light during the day. At night, the sleeping rooms and **S7: Guest Room** dim on request, while the common rooms remain softly lit.
 
 ### Terrain
 

@@ -19,13 +19,13 @@ The bedroom belongs to **Alustriel Silverhand** and her wife, **Malaina van Tals
 >
 > There are no clues, magic items, or plot-critical documents in this room. It exists to show the sanctum as a real home shared by two people who care for each other. If a character enters while Alustriel is downstairs in **A Night in the Sanctum**, she does not mind if they came up looking for a spare blanket, though she politely reminds them where **S7: Guest Room** is if they want a place to sleep.
 
-### A Night in the Sanctum: Event-Conditional Section
+### A Night in the Sanctum: Empty Quarters
 
 During **A Night in the Sanctum**, the room is empty while Alustriel hosts supper in **S4: Lounge** and stays with the party in the workspace or parlor. Malaina is in Waterdeep until after the party returns from Web's Edge.
 
 For the full sequence, refer to the **A Night in the Sanctum** Event.
 
-### A Sack of Salt: Event-Conditional Section
+### A Sack of Salt: Private Conversation
 
 During **A Sack of Salt**, Malaina returns from Waterdeep and shares this room with Alustriel. Later on the night of the party's return, the two withdraw here for a private conversation about **Mordenkainen**. A character who stands at the foot of the southwest stair in **S1: Library** and succeeds on a DC 18 Wisdom (Perception) check can catch fragments of what Malaina says through the open stairwell.
 

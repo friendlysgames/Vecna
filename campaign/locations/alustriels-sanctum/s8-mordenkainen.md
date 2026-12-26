@@ -1,7 +1,7 @@
 # S8: Mordenkainen's Quarters
 
 > [!readaloud]
-> The spiral stair climbs two floors from the workspace and ends at a plain oak door fitted with a heavy iron lock. There is no nameplate on the wood and no mark on the frame, only the faint stillness of the upper landing and the warm glow of the hall lamps behind you.
+> The spiral stair climbs two floors from the workspace and ends at a plain oak door fitted with a heavy iron lock. There is no nameplate on the wood and no mark on the frame, and behind you the hall lamps throw warm light across the landing.
 
 S8 measures 20 feet by 20 feet and sits two floors above the northeast corner of **S3: Workspace**. The spiral stair in the southeast corner is the only exit. A small washroom sits in the northwest corner, holding a basin, a pitcher, and a single towel hung squarely on its peg. The oak door at the top of the stair is sealed with *Arcane Lock*.
 
@@ -30,13 +30,13 @@ If a character opens the door and looks inside, read or paraphrase the following
 >
 > The man staying in this room is **Kas**, wearing the *Crown of Lies* to pose as Mordenkainen. Even so, there is **nothing** in S8 that names Kas, hints at undeath, or proves any deception. Do not add coded journals, pendants, letters, or hidden weapons here. The room holds real spellbooks, a soldier's bed, and an orderly desk because Kas maintains his cover carefully and leaves nothing incriminating inside an ally's house.
 >
-> If the party opens the door and enters S8, track that fact privately. The next morning, after the door is left behind or during the farewell at the dais, "Mordenkainen" notices a tiny shift on his desk and mentions it in passing before letting the subject go entirely:
+> If the party opens the door and enters S8, track that fact privately. The next morning, during breakfast or the farewell at the dais, "Mordenkainen" notices a slight shift on his desk and mentions it in passing before dropping the subject:
 >
 > > Somebody moved my inkwell last night. No matter, just keep out of my room.
 >
 > He does not ask who did it, he does not confront anyone, and he says nothing at all if the door stayed shut.
 
-### A Night in the Sanctum: Event-Conditional Section
+### A Night in the Sanctum: Downstairs Evening
 
 During **A Night in the Sanctum**, "Mordenkainen" spends the evening downstairs in **S3: Workspace** by the map table and joins supper in **S4: Lounge**. If the party never tries the door at the top of the northeast stair, he makes no remark about his inkwell the next morning.
 
