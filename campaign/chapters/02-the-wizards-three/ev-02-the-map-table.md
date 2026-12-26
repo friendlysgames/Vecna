@@ -153,7 +153,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Tasha shrugs one shoulder and flips back a page in her notes without finding what she wants.
 >
-> > "Spiderdragon silk. From what our agents reported before going dark, it traps spoken secrets. Anything else requires eyes inside."
+> > "Spiderdragon silk. Our agents knew it was supposed to hold secrets before they went dark. How it caught them the moment they spoke is what we never got back."
 
 > [!qna]**Who are the three of you?**
 >
