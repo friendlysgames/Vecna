@@ -3,7 +3,7 @@
 > [!readaloud]
 > At the top of the grand stair, this wide, eight-sided lounge opens out in warm light from stone fireplaces in the west and east walls. In the middle stands a large oval table inlaid with an eight-pointed star, ringed by chairs for a full household. Two curved purple sofas sit nearby with three long blue sofas and two matching blue armchairs, arranged around the hearths.
 >
-> On the south side, two carved statues of dancers stand against the panelled wall. In the northwest corner, a single closed door leads into a small storeroom, and the grand stair descends along the middle of the north side.
+> On the south side, two carved statues of dancers stand against the paneled wall. In the northwest corner, a single closed door leads into a small storeroom, and the grand stair descends along the middle of the north side.
 
 This eight-sided room measures 75 feet across and 50 feet deep, crowning the top floor of the sanctum directly above **S2: Parlor**. The only ways out are the grand stair descending north to S2 and the single unlocked door in the northwest corner leading into a 15-by-10-foot storeroom stocked with spare linens, candles, stacked plates, and extra firewood.
 
