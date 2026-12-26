@@ -63,7 +63,7 @@ Downstairs in **S3: Workspace**, Alustriel unlocks one of the wall cabinets and 
 > [!readaloud]
 > Alustriel pulls back the latch on a tall wooden cabinet along the east wall, uncovering eight pieces of gear arranged neatly on an open shelf. Each item carries a small paper tag looped with brown twine and marked in careful ink. She steps aside to give you room to look them over, wiping a smudge of chalk from her thumb onto her robe.
 >
-> > "Take one each. I'm calling them loans because that's the polite word for it, though I'm not going to ask for them back. Better they get used down there than sit in a cupboard gathering dust."
+> > "Please, take one each. I'm calling them loans because that's the polite word, though I won't ask for them back. They're meant to be used, not left in a cupboard."
 
 Any character may take any one item from the shelf, regardless of the name written on Alustriel's tag. Loans stay with the party for the rest of the campaign, and she never asks for their return.
 
@@ -81,7 +81,7 @@ Later in the evening, Tasha clears a corner of the reading table in **S1: Librar
 > [!readaloud]
 > Tasha sits crooked in one of the red chairs beside the reading table, her wide black hat tossed flat next to the brass lamp. She pushes four small silver spider pins into a loose line across the wood, then sets a stiff inked card beside them. Her dark red hair falls across one shoulder as she looks up from the card toward you.
 >
-> > "All right, listen up, because I'm only going to say this once tonight. If you walk into that tunnel looking like tourists, you'll be dead before anyone asks your names. Grab a chair."
+> > "Sit down. I'm not repeating this. Walk in there looking ignorant and you'll be dead before the ward finishes humming."
 
 > [!social]**The Blunt Tutor**
 >
@@ -118,7 +118,7 @@ Later in the evening, Tasha clears a corner of the reading table in **S1: Librar
 >
 > She slides the four silver spider pins and the stiff Undercommon card toward the middle of the table.
 >
-> > "We pulled those pins off dead cultists. Wear them so people glance past you instead of asking questions. The card's the Undercommon alphabet for any lettering on the doors down there. If you can't see in the dark, catch me before you leave in the morning and I'll sort it out."
+> > "Off dead cultists. Wear them so nobody looks twice. That's Undercommon on the card for the door signs. If you're blind in the dark, find me at dawn. I won't let you fumble into a wall."
 
 If the party skips this scene, Tasha hands the four silver spider pins and the Undercommon alphabet card to whoever stands closest to the dais on the morning of **Eight Letters**. Either way, before the party steps through the portal that morning, she casts *Darkvision* (8-hour duration) on Anya and any other character who lacks darkvision.
 
@@ -131,7 +131,7 @@ If the party skips this scene, Tasha hands the four silver spider pins and the U
 >
 > As you come around the pillar, he taps the glowing ring once with a knuckle without turning away from the room.
 >
-> > "Good. Have a look at where you're going before you climb into the dark. I've seen enough clever people walk into a room without looking at the back wall first."
+> > "Good. Study the route before you enter. Clearly you should know the exits before you meet whoever's guarding the room."
 
 > [!social]**The Careful Tactician**
 >
@@ -235,7 +235,7 @@ If a character opens the door and looks inside, read or paraphrase the following
 >
 > If the door was opened tonight, "Mordenkainen" notices a slight shift on his desk the next morning and remarks on it once in passing before dropping the subject:
 >
-> > "Somebody moved my inkwell last night. No matter, just keep out of my room."
+> > "Clearly someone moved my inkwell last night. No matter. In future, keep out of my quarters."
 >
 > He does not ask who went inside, and he says nothing at all if the door stayed shut.
 

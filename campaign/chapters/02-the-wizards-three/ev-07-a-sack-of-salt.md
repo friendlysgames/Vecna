@@ -115,7 +115,7 @@ If a character directly accuses "Mordenkainen" of being the buyer or working wit
 > [!readaloud]
 > Mordenkainen looks back across the table without shifting in his chair, then tilts his head briefly toward Tasha by the fireplace.
 >
-> > "Still on about that? Join the queue, it starts with her."
+> > "Again? Clearly my reputation hasn't improved. Join the queue, it starts with her."
 
 Alustriel hears the accusation without anger. She promises to watch him more closely. Tasha remarks that he is insufferable and rude, though hardly sinister. "Mordenkainen" never attacks, flees, confesses, or holds the accusation against the speaker.
 
@@ -177,28 +177,28 @@ If **Version A** applies, read or paraphrase the following:
 > [!readaloud]
 > Alustriel sets a coarse linen sack tied with red twine on the parlor table. Fine grains of white salt spill onto the marble where the knot rubs loose. Beside it rests a folded scrap of parchment written in cramped miners' script.
 >
-> > "Rockzanna writes that the camp is safe, and that the two traitors inside the tunnels were caught in their sleep before shift change. She sent her best salt for our table, and she wanted us to know that Gertrude got home in one piece."
+> > "Good news from the north. Rockzanna writes that the camp is safe, and both traitors were caught before shift change. She sent her best salt for our table, and Gertrude reached home safely."
 
 If **Version B** applies, read or paraphrase the following:
 
 > [!readaloud]
 > Alustriel lowers a tied sack of pale mining salt onto the side table beside a short note folded in thirds.
 >
-> > "The attack never came at all, because two of their foremen packed their tools and slipped out during the night without waiting for the morning bell. The miners don't know who stopped the raid, so they sent a sack of their best salt for whoever kept them alive."
+> > "The raid never came. Two foremen vanished in the night, leaving their tools behind. The miners don't know who spared them, so they sent their best salt in thanks."
 
 If **Version C** applies, read or paraphrase the following:
 
 > [!readaloud]
 > Alustriel sets a dusty linen sack of salt beside the mantel clock and reads the parchment note aloud.
 >
-> > "Gertrude reached them in time to pull the miners back behind the iron gate, and they held the main shaft when the raid hit. Eleven people didn't come back up afterward, so Rockzanna says this salt is what they have to spare, and she thanks you for giving them the warning."
+> > "Gertrude reached them in time, and they held the main shaft behind the iron gate. Eleven didn't come back up. Rockzanna sends what salt they can spare, and her thanks for the warning."
 
 If **Version D** applies, read or paraphrase the following:
 
 > [!readaloud]
 > Alustriel returns from the garden arch carrying a single sheet of oiled paper, with no sack or parcel under her arm.
 >
-> > "A drover reached Silverymoon two days ago with word from the northeast road, and the news isn't good. The camp is gone, and the tunnels were burned out from both ends."
+> > "I'm afraid the news is dark. A drover reached Silverymoon two days ago. The camp is gone, burned out from both ends."
 
 If **Nomi** and **Plink** were cut down alive from the southwest strand in **W12: Sacred Web Hall**, add one line to Version D:
 

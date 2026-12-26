@@ -49,7 +49,7 @@ The party lands in the northwest corner of Alustriel's workspace (area S3), a st
 If any character answers that they are hurt, Alustriel checks the wound gently and offers water once they reach the parlor. If nobody answers, she nods and gestures between the marble pillars toward the middle of the room.
 
 > [!readaloud]
-> > "Good, let's get you off the cold stone. There's bread and water just through there, and proper chairs."
+> > "I'm glad to hear it. Please, come off the cold stone. There's bread, water, and proper chairs just through there."
 
 ### Three Tired Wizards
 
@@ -60,7 +60,7 @@ Alustriel leads the way into the parlor (area S2), a wide central space sixty fe
 >
 > Alustriel turns her head toward him as she pours a cup of water, her voice softening.
 >
-> > "How are you bearing up? That took more out of us than I expected."
+> > "Mordenkainen, how are you bearing up? I'm afraid that took rather more out of us than I expected."
 >
 > The man tugs once at the stiff collar of his cloak before he answers, his gloved hand dropping straight back to his side.
 >
@@ -122,7 +122,7 @@ If nobody answers, or if everyone denies it, read or paraphrase the following:
 > [!readaloud]
 > Tasha does not look up from her parchment, though she lifts one ink-stained finger and points back between the marble pillars toward the workspace.
 >
-> > "You can skip the polite part. Look at the floor."
+> > "Spare us the courtesy. Look at the residual threads on the floor."
 >
 > Four faint violet threads run straight out of the chalked circle, curling around the brass rails and stopping right at the heels of each of your boots. They dim a fraction as you watch them, though they do not snap.
 
@@ -141,29 +141,29 @@ The wizards answer questions directly from the sofas while the four violet threa
 >
 > Alustriel gestures loosely toward the high ceiling and the marble garden at the south end of the room.
 >
-> > "You're in my house in Sigil, which people call the City of Doors because it's full of portals that go almost anywhere if you know the right key. I won't bother you with the city tonight, since you've only just arrived and there's plenty of time later."
+> > "Welcome to Sigil, the City of Doors. Its portals reach nearly anywhere if you hold the right key. I'm afraid the city itself can wait until you've rested."
 
 > [!qna]**What did you do to us?**
 >
 > Tasha taps the edge of her notes against her palm without softening her tone.
 >
-> > "We cast a *Wish* meant to cut Vecna's hold on his own network, except it missed him and hit whatever's attached to you lot instead. It hauled you straight through the middle of the spell, and it was very expensive, so no, we didn't ask for guests either."
+> > "The *Wish* targeted Vecna's network. It missed and latched onto whatever's bound to you. Considerably less useful than what we paid for."
 
 > [!qna]**Can you cast it again?**
 >
 > Alustriel shakes her head once and rubs the bridge of her nose.
 >
-> > "No, not for weeks, and neither can Tasha or Mordenkainen, because that working took everything we had left to spare. That's why we're sitting on sofas instead of standing up straight."
+> > "I'm afraid not, not for weeks. That working drained Tasha, Mordenkainen, and me alike. You'll have to forgive us the sofas."
 
 > [!qna]**Who is he?**
 >
 > Alustriel tilts her head toward the man by the pillar, while Tasha glances over her shoulder at him.
 >
-> > "That's Mordenkainen of Oerth, an old ally who's been working on this problem with us for months."
+> > "That's Mordenkainen of Oerth. He's an old ally, and his preparation has kept us standing through months of this."
 >
 > Tasha snorts lightly into her sleeve.
 >
-> > "And he's reckless, though I suppose you might as well know that now."
+> > "And his methodology's reckless. You'll figure that out soon enough."
 >
 > The man by the pillar does not bother to argue with her, his face staying flat.
 
@@ -171,17 +171,17 @@ The wizards answer questions directly from the sofas while the four violet threa
 >
 > Alustriel blinks down at the small wooden mantel clock, tilting her head as it ticks steadily against the quiet.
 >
-> > "It came with you when the spell pulled you through, and I've never seen it before in my life, so I assume one of you owns it."
+> > "I'm afraid it isn't mine. The spell brought it through with you, so it must belong to one of your party."
 >
 > Tasha leans sideways to squint at the clock face.
 >
-> > "Well, at least it's on time, which is more than I can say for anything else in this room."
+> > "Punctual, at least. Significantly more reliable than a *Wish*."
 
 > [!qna]**Can we go home?**
 >
 > Alustriel points toward the raised oval marble dais in the south garden, surrounded by ferns and flowers.
 >
-> > "Whenever you want, even tonight if you'd rather sleep in your own beds. Nobody here is keeping you prisoner, though I'd like to show you something first if you'll give us ten minutes."
+> > "Whenever you wish, even tonight. Nobody here will keep you against your will. Still, I must ask for ten minutes first, if you'll spare them."
 
 ### Concluding the Event
 
@@ -192,7 +192,7 @@ If the party chooses to go home at once, read or paraphrase the following:
 > [!readaloud]
 > Alustriel nods without argument, rising from the sofa and fetching a small blue glass doorknob from a pocket inside her robe. She holds it out toward you.
 >
-> > "Fix this to any door at dusk and turn it. It'll bring you straight back to the dais when you're ready. The offer stands whenever you want to hear it."
+> > "Please, take this. Fix it to any door at dusk and turn it, and it'll bring you back to the dais whenever you're ready."
 
 The war council's clock in Web's Edge does not start while the party is away. When they return through the dais, this Event replays from **The Question**.
 

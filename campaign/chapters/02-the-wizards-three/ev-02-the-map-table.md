@@ -42,7 +42,7 @@ If nobody steps forward to touch the disc, Tasha waves a hand at them and points
 > [!readaloud]
 > Tasha taps the wooden rim twice with a stained knuckle.
 >
-> > "Go on, it won't bite. We just want to see if it's doing what we think it's doing."
+> > "Touch it. It's a diagnostic disc, not a mimic. I want to confirm the resonance."
 
 Once the party has seen the disc respond to them, Alustriel steps back from the edge and the three wizards start talking about what comes next.
 
@@ -55,13 +55,13 @@ The three wizards are in the middle of the same fight they have been having sinc
 >
 > > "We can't reach him. Fine. He's standing on something, though, isn't he? So we kick it out from under him, one leg at a time. Tomorrow morning, while the light's still there."
 >
-> Alustriel's palm hits the oak rim hard enough to rattle the chalk jar beside her elbow.
+> Alustriel rests her palm flat on the oak rim, keeping her voice level and soft.
 >
-> > "No. Don't do that. Don't stand here telling me about tomorrow morning like they're a crate of supplies you've already signed for."
+> > "Please, Mordenkainen. They've only just arrived. I can't ask them to walk into the dark before morning."
 >
-> She turns to Tasha, not to him, her jaw tight.
+> She turns to Tasha, lowering her voice further.
 >
-> > "He's taking everything apart so he can put it back how he'd like it, and I hate that I can't stop him tonight. I can't light a candle tonight. I already sent three people down there, and I'm not shoving four more out the door before they've even had breakfast."
+> > "He's taking everything apart so he can put it back how he'd like it, and I can't light a candle tonight. I already sent three of my own down there. I won't ask four strangers to follow before they've even had breakfast."
 >
 > Tasha flips a page in her notes without looking up at either of them.
 >
@@ -69,23 +69,23 @@ The three wizards are in the middle of the same fight they have been having sinc
 >
 > She taps the inked sheet with a stained knuckle and glances straight at "Mordenkainen."
 >
-> > "Your plan's fine. I don't care how many legs we kick out. I care that we don't know what any of these people can actually do, and you want to drop them on a spiderdragon on the strength of a glowing dot."
+> > "It's not a bad plan, Mordenkainen. The question is whether these people can survive a spiderdragon, and right now we have zero data."
 >
 > "Mordenkainen" leans both gloved hands on the table, his voice dropping flat and clipped.
 >
-> > "You're right. Let's hold a tournament. Maybe write Vecna a polite note asking him to stop taking worlds apart while we check their paperwork."
+> > "Obviously I'm not suggesting a tournament, Tasha. Vecna finishes a working while we hesitate. If you want to test their competence, then do it properly tonight."
 >
-> Alustriel steps in front of the brass disc, putting herself between the two of them.
+> Alustriel raises one hand gently between them, and both stop speaking.
 >
-> > "That's enough. Both of you."
+> > "Peace, both of you. I'm afraid our guests didn't come here to listen to us quarrel."
 >
-> For a breath, nobody speaks, and only the Neverwinter clock ticks through the arches from the parlor. Then Alustriel lets out a slow breath and looks back over her shoulder at you, the anger draining out of her face.
+> For a breath, nobody speaks, and only the Neverwinter clock ticks through the arches from the parlor. Then Alustriel lets out a slow breath and looks back over her shoulder at you, her voice softening.
 >
-> > "I'm sorry. You didn't ask to be pulled into a shouting match. You can walk back through that dais tonight and say no, and nobody here will stop you."
+> > "I'm so sorry you had to hear that. If you'd rather walk back through the dais tonight, I'll understand, and nobody here will stop you."
 >
 > Tasha shuts her notebook with a soft thud and tilts her chin toward you, one eyebrow raised.
 >
-> > "Wait until you hear what's actually down there before you say yes, either. Go on. Ask."
+> > "Wait until you hear what's down there before deciding. Get to the point and ask."
 
 > [!gamemaster]**The Name of the Ritual**
 >
@@ -102,15 +102,15 @@ If Anya tells the wizards what she read, read or paraphrase the following:
 > [!readaloud]
 > Alustriel sets both hands flat on the edge of the table, her brows drawing together as she looks at Anya.
 >
-> > "How long did you have that book open? You should have put it down the moment you saw what it was. Are you sleeping all right?"
+> > "Anya, I'm afraid I must ask how long you had that book open. Are you sleeping well? Texts like that leave marks."
 >
 > Tasha lets out a sharp laugh and steps closer, ignoring Alustriel's glare.
 >
-> > "Oh, leave her alone, she's fine. How much of it did you get through before you shut it? Was there anything about the anchors?"
+> > "Enough coddling, Alustriel. How much did you actually read? The question is whether it names the anchors."
 >
 > "Mordenkainen" reaches across the corner of the table for a blank sheet of parchment and slides it toward Anya with two fingers.
 >
-> > "Write down every word you remember tonight. Don't skip the bits that looked like nonsense."
+> > "Write down every phrase you remember tonight, Anya. Do not omit the lines that seemed nonsensical, because those are usually the key."
 
 ### Why Us
 
@@ -155,23 +155,23 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Tasha taps the dark spot in the Underdark ring with the butt of her quill.
 >
-> > "Each one is a node feeding the thing. We've only got one light on this disc, and that's a spiderdragon called Ker-arach sitting under the Sword Coast somewhere. After that, the rest of them are hidden behind protections we can't crack. That thing attached to you is going to have to lead you to the next one."
+> > "One light on the disc: Ker-arach, a spiderdragon under the Sword Coast. The rest sit behind wards even we can't break. Your tether's the only map we have."
 
 > [!qna]**The web?**
 >
 > Tasha shrugs one shoulder and flips back a page in her notes without finding what she wants.
 >
-> > "It's made of that spiderdragon's silk, and from what our people sent back before they went quiet, it catches secrets people say out loud. That's honestly all I have. If you want more than that, somebody has to go down there and look."
+> > "Spiderdragon silk. From what our agents reported before going dark, it traps spoken secrets. Anything else requires eyes inside."
 
 > [!qna]**Who are the three of you?**
 >
 > Alustriel folds her hands in front of her, while Tasha glances sideways at the floor.
 >
-> > "I am Alustriel Silverhand, a Chosen of Mystra, and I used to be High Mage of Silverymoon."
+> > "I'm Alustriel Silverhand, a Chosen of Mystra. I served as High Mage of Silverymoon once, though here I'm mostly keeping the kettle on."
 >
 > Tasha tucks her notes closer to her ribs.
 >
-> > "I'm Tasha. I'm the younger version of myself, and no, I'm not going into who sent me or how it works, so save your breath."
+> > "Tasha. An earlier one than the histories know, and no, I'm not explaining the mechanism."
 >
 > "Mordenkainen" gives a short nod without leaving the stairs.
 >
@@ -193,7 +193,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Tasha grimaces and rubs ink off her thumb onto the hem of her sleeve.
 >
-> > "They worship the Spider Queen, and they're convinced this place belongs to her. It's the priestesses you want to watch out for, because they run the place when they're home. Give me a little time tonight and I'll show you how to talk like them without getting stabbed."
+> > "Lolth's faithful. Standard Abyssal hierarchy: ambitious, paranoid, and run by the priestesses when they're home. Give me an hour tonight and I'll teach you enough to pass."
 
 > [!qna]**The nightmares?**
 >
@@ -208,7 +208,7 @@ Once the main questions slow down, "Mordenkainen" turns toward the cabinets lini
 > [!readaloud]
 > "Mordenkainen" reaches into a tall cabinet along the east wall and brings out a slender silver chime suspended from a short loop of braided cord. He sets it carefully onto the edge of the workbench and steps back, letting Alustriel pick it up and hold it out toward you.
 >
-> > "Take this with you. It's called a *Chime of Exile*. Keep it safe, and save it for Vecna when you finally reach the end of this. If we only get one clear chance to throw him out of whatever hole he's hiding in, I want it in your hands."
+> > "Please, take this *Chime of Exile*. I'm afraid it's a single-edged hope, so save it for Vecna himself. If we only get one chance to cast him out, I'd rather it rested in your hands."
 
 > [!exploration]**The Chime of Exile**
 >
