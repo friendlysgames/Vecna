@@ -119,7 +119,7 @@ If Makubli and Torkner open the doors after three wrong tries or after an hour p
 > [!readaloud]
 > The iron doors haul inward with a scraping screech, revealing a dark inner corridor and two armored figures staring straight out into the dead end. A scarred hobgoblin holds a blade down along his thigh while a stout gray-skinned dwarf squints over his shoulder toward the empty tunnel behind you. The hobgoblin speaks first, keeping his voice low.
 >
-> > "That's a long time to stand at a door, so either you're clumsy or you're new and I don't like either."
+> > "That's a long time to stand at a door, so you're either clumsy or new, and I don't like either."
 
 If the party solves the eight signs or picks the lock cleanly, read or paraphrase the following:
 

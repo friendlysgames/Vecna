@@ -26,7 +26,7 @@ The household gathers at the top of the grand stair in **S4: Lounge**, an eight-
 > [!readaloud]
 > Firelight from the two stone hearths warms the wide eight-sided lounge as you reach the top of the grand stair. Around the inlaid oval table, wooden chairs are pulled out for a full household. One chair beside Alustriel stays empty, with no plate set in front of it. Steam rises from a heavy pot of stew beside a platter of sliced bread, cold cheese, and clay cups.
 >
-> Alustriel sits at the head of the table in her pale blue robes, ladling out bowls with steady hands. Across from her, Tasha eats hunched over her plate with her wide black hat hanging off the back of her chair, her dark red hair tucked behind one ear. Beside the hearth side of the table, Mordenkainen keeps his gloves beside his wrist and watches the doorway as you arrive, his cup still half full.
+> Alustriel sits at the head of the table in her pale blue robes, ladling out bowls with steady hands. Across from her, Tasha eats hunched over her plate with her wide black hat hanging off the back of her chair, her dark red hair tucked behind one ear. At the hearth side of the table, Mordenkainen keeps his gloves on and watches the doorway as you arrive, his cup still half full.
 >
 > Alustriel glances up with a tired smile and waves toward the open chairs.
 >
