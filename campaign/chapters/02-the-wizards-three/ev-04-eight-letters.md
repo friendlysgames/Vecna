@@ -30,7 +30,7 @@ Alustriel, Tasha, and "Mordenkainen" wait beside the marble dais at the south en
 > [!readaloud]
 > Morning light fills the parlor, pale across the marble pillars and the garden of ferns around the dais. Alustriel stands at the foot of the curving stairs with her hands clasped loosely before her, while Tasha leans against the brass rail near the workspace holding a folded slip of parchment. Mordenkainen waits a few paces off beside the sunburst platform with his cloak fastened at the collar. As you walk toward them, Alustriel turns from the ferns and steps closer.
 >
-> > "You're awake, good. The portal's set and it'll stay open behind you the whole way down, and nobody on the far side can see it, so if things go bad you just come back up that tunnel and step through."
+> > "Good morning. I'm glad you rested. The portal stays open behind you, unseen from the far side. If the danger grows too great, please come straight back through."
 >
 > Tasha tucks the folded parchment into her belt and waves a hand toward the top of the stairs.
 >
@@ -49,7 +49,7 @@ Before the party climbs the stairs, "Mordenkainen" asks which cover story each c
 > [!readaloud]
 > Mordenkainen taps one gloved finger against the marble banister as you reach the bottom of the stairs.
 >
-> > "Pick a lie and stick to it, because if you mix two of them up in front of the same guard you'll spend the rest of the day answering questions. Which story are you wearing when the door opens?"
+> > "Choose one story and keep to it. Contradictions invite scrutiny, and scrutiny ruins an infiltration. Which cover are you using?"
 
 The party chooses one cover story from the table below before crossing. A cover story cannot be changed until the party finishes a Long Rest.
 

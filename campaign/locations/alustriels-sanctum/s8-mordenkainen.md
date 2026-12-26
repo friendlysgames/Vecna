@@ -32,7 +32,7 @@ If a character opens the door and looks inside, read or paraphrase the following
 >
 > If the party opens the door and enters S8, track that fact privately. The next morning, during breakfast or the farewell at the dais, "Mordenkainen" notices a slight shift on his desk and mentions it in passing before dropping the subject:
 >
-> > Somebody moved my inkwell last night. No matter. Leave my door shut.
+> > Clearly someone moved my inkwell last night. No matter. In future, keep out of my quarters.
 >
 > He does not ask who did it, he does not confront anyone, and he says nothing at all if the door stayed shut.
 
