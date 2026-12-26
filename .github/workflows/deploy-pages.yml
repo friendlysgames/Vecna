@@ -6,6 +6,7 @@ on:
     paths:
       - "campaign/**"
       - "drafts/chapter-1-structure.md"
+      - "drafts/plans/chapter-2-plan.md"
       - "drafts/chapter-2-structure.md"
       - "drafts/ker-arach-boss.md"
       - "drafts/chapter-2-voices.md"

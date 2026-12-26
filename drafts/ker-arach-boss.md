@@ -1,5 +1,7 @@
 # Ker-arach, two-phase boss (for approval)
 
+> **Not ready yet.** `encounter-builder` reviewed this and found faults that aren't fixed. The Challenge Rating is overstated (it comes out at 7 to 8, not 9), and several rules need clearer wording. The list is in `drafts/plans/chapter-2-fight-review.md`. The concept hasn't changed.
+
 Ker-arach is a spiderdragon, a dragon's head on a spider's body as long as a barge. It has spent months strung up in its own web, listening to every secret the cult tells it and passing each one on to Vecna. It isn't clever. It hears something move, and it eats it.
 
 **Difficulty:** Bloody for four level 11 characters. I ran 12,000 simplified fights for each way of playing it, with typical level 11 numbers instead of your players' real sheets. A party that used the tricks below lost 43 to 56% of its hit points over about five rounds and was wiped out in fewer than one fight in 200. A party that ignored them lost 49 to 65% and was wiped out in up to one in 45. Healing isn't counted, so a real table should do better.
