@@ -12,19 +12,19 @@ Alustriel keeps this chamber ready for one visiting scholar, which leaves it tig
 > A character who inspects the room finds ordinary guest supplies prepared with care.
 >
 > - **The Desk.** Clean parchment, fresh black ink, two quills, and plain brown sealing wax sit squared up on the blotter. A small brass lamp beside them can be turned down to dim light for sleep.
-> - **The Chest and Clothes Press.** Both hold only two extra wool blankets, a spare pillow, and two plain linen nightshirts on the middle shelf.
+> - **The Chest and Clothes Press.** Together they hold two extra wool blankets, a spare pillow, and two plain linen nightshirts on the clothes press's middle shelf.
 
 > [!gamemaster]**Resting in the Sanctum**
 >
 > Characters who sleep in S7 or on the sofas in **S4: Lounge** finish a Long Rest without interruption. The sanctum's walls block out the noise of Sigil outside.
 
-### A Night in the Sanctum: Event-Conditional Section
+### A Night in the Sanctum: Lodging
 
 During **A Night in the Sanctum**, Alustriel directs the party to S7 after supper in **S4: Lounge** and points out that the lounge sofas are free for anyone who wants more room. The party can return here for a Long Rest whenever they step back through the dais portal from Web's Edge.
 
 For the full sequence, refer to the **A Night in the Sanctum** Event.
 
-### A Sack of Salt: Event-Conditional Section
+### A Sack of Salt: Four-Day Stay
 
 During **A Sack of Salt**, the party may use S7 and the sofas in **S4: Lounge** during the four days they stay in the sanctum while awaiting news of the mining camp.
 

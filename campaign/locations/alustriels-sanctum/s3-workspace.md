@@ -51,7 +51,7 @@ During **A Night in the Sanctum**, "Mordenkainen" spends time beside the slanted
 >
 > Conversation topics "Mordenkainen" is willing to discuss include:
 >
-> - Routes inside Web's Edge and the value of knowing the exits before the faces.
+> - Routes inside Web's Edge and why you should learn the exits before the cultists' faces.
 > - Why the web has to be burned instead of left standing.
 > - Any practical question Anya raises about wards, magic, or the plan.
 

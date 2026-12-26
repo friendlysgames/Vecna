@@ -41,7 +41,7 @@ During **The Answer to a Wish**, Alustriel leads the party from **S3: Workspace*
 >
 > Keep the narration neutral when he touches his collar. Do not mention a missing pulse, undeath, or Kas.
 >
-> Any character who watches the exchange and succeeds on a DC 16 Wisdom (Insight) check notices that he dislikes being asked how he feels. Characters with Vecna's Link have Advantage on this check. On a failure, he simply reads as tired and impatient.
+> Any character who watches the exchange and succeeds on a DC 16 Wisdom (Insight) check notices that he dislikes being asked how he feels. Characters with Vecna's Link have Advantage on this check. On a failure, he seems tired and impatient.
 >
 > Refer to **The Answer to a Wish** Event for the full dialogue and Alustriel's questions.
 
