@@ -21,7 +21,7 @@ Makubli and Torkner hate each other deeply and were assigned to this shrine spec
 
 > [!gamemaster]**The Silk**
 >
-> The threads in W2 are part of **the Queen's ear**. Whenever someone without **Vecna's Link** lies here, the threads hum like a wet finger drawn around a glass rim. Characters with the Link stay silent when they lie and gain **Advantage on Charisma (Deception) checks** while a thread is in sight.
+> The threads in W2 are part of **the Queen's ear**. Whenever someone without **Vecna's Link** lies here, the threads hum. Characters with the Link stay silent when they lie and gain **Advantage on Charisma (Deception) checks** while a thread is in sight.
 >
 > Both watchers test suspicious claims by slapping the nearest silk thread with an open palm. If it remains silent, they accept the statement as true.
 
@@ -63,7 +63,7 @@ Makubli and Torkner hate each other deeply and were assigned to this shrine spec
 >
 > Torkner grunts and looks toward the east gap leading toward **W5**.
 >
-> > "If signing one sheet gets one of us out of this room for ten minutes, then I'll put my name on the bloody paper, though I won't vouch for what he's carrying."
+> > "If signing one sheet gets one of us out of this room for ten minutes, then I'll put my name on the bloody paper, though I won't vouch for what you're carrying."
 
 ### Getting Past Makubli and Torkner
 

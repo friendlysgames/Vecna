@@ -19,7 +19,7 @@ Cultists use W8 as a back passage between the summoning chamber and the Sacred W
 
 > [!gamemaster]**The Silk**
 >
-> The threads overhead are part of Ker-arach's web, and they hum like a wet finger on glass whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
+> The threads overhead are part of Ker-arach's web, and they hum whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
 
 > [!exploration]**The Mission Board**
 >

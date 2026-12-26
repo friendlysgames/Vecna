@@ -30,12 +30,12 @@ As soon as **Ylellith** spots the party, whatever disguise they wear, she recogn
 > Run **Ker-arach**'s two-phase encounter and **Ylellith**'s complete turn sequence from **The Resonance Weaver** Event. Key adjustments are summarized below.
 >
 > - **Ker-arach (CR 8, PB +3):** Huge Monstrosity, Chaotic Evil. It has 123 Hit Points in **Phase 1: In the Web** and 123 Hit Points in **Phase 2: On Its Strings**. For five characters, use 180 Hit Points per phase and 35 Hit Points per strand. It never speaks, only hisses. It drops toward whatever shook the web last. That includes any **lie spoken out loud** anywhere in this hall, or a giant lizard loosed from **W9**, which fools it once in Phase 1.
-> - **Ylellith (Yochlol, altered):** She fights beside Ker-arach in Phase 1 with **90 Hit Points** and only **one Caustic Lash** attack per turn. Ker-arach ate one of her arms, and she has told nobody. She drops *Detect Thoughts*. She keeps *Gaseous Form* (self only) and *Web* at will, *Dominate Person* (1/day, DC 15), and her **Toxic Escape** reaction (DC 15 Constitution save). If she survives until Phase 2 begins, she says nothing, turns into a crawl of spiders, and flees.
-> - **The Web:** The webbing is Difficult Terrain. Entering the web or starting a turn there requires a **DC 14 Dexterity saving throw**. On a failure, the creature has the **Restrained** condition. Freeing a Restrained creature takes an action and a successful DC 14 Strength (Athletics) check. Dealing 10 Fire or Slashing damage to the silk (AC 13) also frees it. A 5-foot cube of webbing is destroyed by 10 Acid, Fire, or Slashing damage.
+> - **Ylellith (Yochlol, altered):** She fights beside Ker-arach in Phase 1 with **90 Hit Points** and only **one Caustic Lash** attack per turn. Ker-arach ate one of her arms, and she has told nobody. She drops *Detect Thoughts*. She keeps *Gaseous Form* (self only) and *Web* at will, *Dominate Person* (1/day, DC 15), and her **Toxic Escape** reaction (DC 15 Constitution save). If she survives until Phase 2 begins, she says nothing, turns into a swarm of spiders, and flees.
+> - **The Web:** The webbing is Difficult Terrain. Entering the web or starting a turn there requires a **DC 14 Dexterity saving throw**. On a failure, the creature has the **Restrained** condition. Freeing a Restrained creature takes an action and a successful DC 14 Strength (Athletics) check. Dealing 10 Fire or Slashing damage to the silk (AC 13) also frees the creature. A 5-foot cube of webbing is destroyed by 10 Acid, Fire, or Slashing damage.
 > - **The Four Strands (Phase 2):** Northwest, southwest, northeast, and southeast. Each has AC 13, 25 Hit Points, Vulnerability to Fire damage, and Immunity to Poison and Psychic damage. Burning a strand cuts it immediately.
 > - **Feeding Time:** If the party marked **FEEDING TIME**, they choose where they stand. **Ylellith** is Surprised for the first round.
 > - **The Chime of Exile:** If the party rings the *Chime of Exile* and Ker-arach fails its saving throw, it vanishes for up to 1 minute. Banishing magic works the same way. While it is gone, the web does not scream and strands can be cut freely.
-> - **Dropping to 0 Hit Points and retreat:** Ker-arach leaves unconscious creatures alone because food keeps better alive. If the whole party falls, survivors wake two hours later bound in cocoons beside the captives. They are stable at 1 Hit Point with their gear piled below, while Ker-arach sleeps back in Phase 1. If the party flees the hall, it does not follow. It keeps its current phase and remaining Hit Points until the party finishes a Long Rest.
+> - **Dropping to 0 Hit Points and retreat:** Ker-arach leaves unconscious creatures alone because food keeps better alive. If the whole party falls, survivors wake two hours later bound in cocoons beside the captives. They are stable at 1 Hit Point with their gear piled below, while Ker-arach rests overhead in Phase 1. If the party flees the hall, it does not follow. It keeps its current phase and remaining Hit Points until the party finishes a Long Rest.
 
 ### The Three Living Captives
 
@@ -62,11 +62,11 @@ If Dalzira is freed while the hall is quiet, she rubs her cramped wrists and spe
 When the final strand is cut or burned, or when Ker-arach drops to 0 Hit Points in Phase 2, read the following aloud:
 
 > [!readaloud]
-> The spiderdragon drops flat onto the bone-littered stone and stays down, its eight hooked legs curling tight against its belly. Across the hall, the remaining strands lose their tension and sag heavily downward. The cold white writing running along them dims and goes out.
+> The spiderdragon drops flat onto the bone-littered stone and stays down, its eight hooked legs curling tight against its belly. Across the hall, the remaining strands lose their tension and sag heavily downward.
 >
 > For several heartbeats the cavern holds only the sound of settling dust. Then a single tired voice speaks out of the slack webbing above you, echoing cleanly across the silent room before it fades.
 >
-> > "I gave him the night of the rite, and that's all he asked me for, because he wore gloves and never gave a name."
+> > "I gave him the night of the rite, and that's all he asked me for. He wore gloves and never gave a name."
 
 Every silk thread across Web's Edge goes slack at once. Within the hour, surviving cultists abandon the sanctum in panic. If the war council in **W7** has not been broken, it marches on the mining camp within the hour.
 

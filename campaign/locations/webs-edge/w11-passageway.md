@@ -11,7 +11,7 @@
 When the party enters W11 from **W5** or **W10**, read the following aloud:
 
 > [!readaloud]
-> This narrow stone corridor runs fifty feet east toward an open mouth half choked with pale bones. The rough walls are cold to the touch, and the air carries a faint taste like crushed iron and dry dust. Along the ceiling, dozens of thin white silk strands twist together out of the doorways behind you. They braid into a single cable as thick as a human wrist, stretching straight out through the gap ahead.
+> This narrow stone corridor runs fifty feet east toward an open mouth half choked with pale bones. The rough walls are cold to the touch, and the air carries a faint taste like crushed iron and dry dust. Along the ceiling, dozens of thin white silk strands twist together out of the rooms behind you. They braid into a single cable as thick as a human wrist, stretching straight out through the gap ahead.
 >
 > Beyond the mound of bones, the floor drops away into darkness deeper than the passage itself. As you near the eastern edge of the heap, the thick cable vibrates once without a sound, and a sudden heavy pressure settles behind your eyes.
 

@@ -21,7 +21,7 @@ When the party approaches the bars of W6a, read the following aloud:
 >
 > Kindness is the one thing that reaches her. A party that demands information, bargains for her freedom, or threatens to leave her locked up gets only `"Don't ask me that."`, and her secret stays unspoken until someone is gentle with her. Telling her the dead elf's name from **W6b** counts as kindness.
 >
-> **If Daelilah speaks first:** Gertrude's survivor's guilt rhymes with **Daelilah's** own, and Gertrude answers her more readily than anyone else. If Daelilah speaks to her first, Gertrude tells the whole story in one go and does not stop to apologize.
+> **If Daelilah speaks first:** Gertrude shares **Daelilah's** survivor's guilt and answers her more readily than anyone else. If Daelilah speaks to her first, Gertrude tells the whole story in one go and does not stop to apologize.
 >
 > Conversation topics Gertrude is willing to discuss include:
 > - Why she is here and what happened to her caravan.

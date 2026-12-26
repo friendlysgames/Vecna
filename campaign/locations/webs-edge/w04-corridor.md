@@ -1,7 +1,7 @@
 # W4. Corridor
 
 > [!readaloud]
-> This short, empty stone corridor runs twenty-five feet east to west between two heavy sets of double doors. A wide, open passage branches north into darkness, carrying the faint smell of hot candle wax and chalk dust from somewhere up ahead. Pale silk threads run tight along the seam where the walls meet the ceiling, silent and still in the cold air.
+> This short, empty stone corridor runs twenty-five feet east to west between two heavy sets of double doors. A wide, open passage branches north into darkness, carrying the faint smell of hot candle wax and chalk dust from somewhere up ahead. Pale silk threads run tight along the seam where the walls meet the ceiling.
 
 **W4** is a 25-by-10-foot stone junction connecting the **north half** of Web's Edge. It is completely dark, and bringing light into the corridor counts as a **slip**.
 

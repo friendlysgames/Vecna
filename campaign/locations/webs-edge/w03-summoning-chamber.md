@@ -2,7 +2,7 @@
 
 > [!gamemaster]**Grottenelle's Ritual**
 >
-> W3 is a 30-by-45-foot stone chamber entered through a 15-foot passage from **W1**'s northeast double doors. Like the rest of Web's Edge, it is completely dark. Any light brought into the chamber is a **slip**, though the five black summoning candles give off only a dull, grease-scented warmth that barely touches the floor (dim light inside the pentagram).
+> W3 is a 30-by-45-foot stone chamber entered through a 15-foot passage from **W1**'s northeast double doors. Like the rest of Web's Edge, it is completely dark. Any light brought into the chamber is a **slip**. The five black summoning candles sit unlit at the pentagram's points until the ritual begins; once lit, they shed only dim light inside the circle.
 >
 > - **Exits:** A 15-foot passage **west** leads to **W1**'s northeast double doors. A 10-foot-wide, 15-foot-long passage **south** connects straight to **W4**, with a wooden table pushed against its mouth in the southwest corner. The **northeast corner is completely open** to both **W7** and **W8** with **no door**.
 > - **Features:** A chalk pentagram 20 feet across fills the center of the floor. Five black wax candles sit at its five points. Small jars of ritual oil and a heap of black wax shavings rest on the southwest table. Silk threads cross the ceiling overhead.
@@ -11,7 +11,7 @@
 When the party enters W3 from **W1**, **W4**, or **W8**, read the following aloud:
 
 > [!readaloud]
-> This broad stone chamber smells sharply of hot tallow, vinegar, and chalk dust. A pentagram twenty feet across is drawn cleanly across the center of the floor, with five stubby black candles set at its outer points. A scarred wooden table sits in the southwest corner at the mouth of a narrow passage heading south, covered in stoppered glass vials and clumps of shaved black wax. Beyond the open northeast corner, faint voices murmur steadily from somewhere past the turn of the wall.
+> A pentagram twenty feet across is drawn cleanly across the center of this broad chamber's floor, with five stubby black candles set at its outer points. Hot tallow, vinegar, and chalk dust hang sharp in the air. A scarred wooden table sits in the southwest corner at the mouth of a narrow passage heading south, covered in stoppered glass vials and clumps of shaved black wax. Beyond the open northeast corner, faint voices murmur steadily from somewhere past the turn of the wall.
 >
 > A small deep-gnome woman with dark circles under her eyes kneels beside the chalk ring, rubbing both palms over her face. As soon as she hears your boots, she scrambles up and points desperately at the five unlit candles around the diagram.
 >
