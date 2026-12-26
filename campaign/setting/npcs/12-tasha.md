@@ -26,7 +26,7 @@ In the weeks that followed she catalogued the library, rearranged the shelving t
 
 ## Personality
 
-In public Tasha is aloof, sarcastic and dismissive. She appears as a striking woman in her early thirties with sharp features and dark red hair, dressed in black robes adorned with silver runes, and her fingers are often stained with ink from constant note-taking. Her eyes assess everything around her with clinical detachment, and she has little patience for fear, sentiment or hesitation in anyone else. To the few she counts as equals, Alustriel among them, she is a direct and brutally honest strategist. She is rarely seen without a notebook, which she writes in while others talk, and she is known to finish a slow speaker's sentence for him.
+In public Tasha is aloof, sarcastic and dismissive. She appears as a striking woman in her early thirties with sharp features and dark red hair, wearing a crooked black wide-brimmed hat, a ragged dark cloak, a slate-lavender gown and a wide buckled leather belt. Her fingers are stained with ink from constant note-taking. Her eyes assess everything around her with clinical detachment, and she has little patience for fear, sentiment or hesitation in anyone else. To the few she counts as equals, Alustriel among them, she is a direct and brutally honest strategist. She is rarely seen without a notebook, which she writes in while others talk, and she is known to finish a slow speaker's sentence for him.
 
 She is utterly confident in her own abilities and treats danger as a puzzle to be solved, so she faces any threat head-on. When a plan is failing she will cut her losses, and she is known to burn the whole of it down and start over, but she has never fled out of fear. When the group needs a morally gray solution that works, she is the one who proposes it, though she is not cruel for the sake of cruelty. She cares about results and sees no virtue in suffering that serves no purpose, and she believes that stopping Vecna matters more than anyone's feelings. A multiverse ruled by Vecna would bore her and leave no room for her own ambitions, and she would also like to test her power against a worthy opponent.
 
@@ -45,7 +45,7 @@ The Witch Queen of Prismeer is the woman Tasha will become, after a path that pa
 > [!gamemaster]**DM Notes**
 >
 > - **Chapter 2, the first scene:** She is the first to speak when the party appears, annoyed and fascinated. Alustriel quiets her with a raised hand, and she tells Alustriel to get to the point once the explanations begin. She stands with her arms crossed and does not look up from her notes unless a character says something that interests her.
-> - **Chapter 2, the briefing:** She calls "Mordenkainen's" plan sound strategy and doubts that the party is up to it, warning that they will only add to Vecna's body count if they are careless. She gives the party what she knows about spiderdragons in general. They are powerful aberrations created through dark rituals, combining draconic might with arachnid adaptability, and she thinks Ker-arach's psychic web formed from its innate ability and Vecna's empowerment. Her farewell is "Try not to die."
+> - **Chapter 2, the briefing:** She calls "Mordenkainen's" plan sound strategy and doubts that the party is up to it, warning that they will only add to Vecna's body count if they are careless. She gives the party what she knows about spiderdragons in general. They are powerful monstrosities created through dark rituals, combining draconic might with arachnid adaptability, and she thinks Ker-arach's psychic web formed from its innate ability and Vecna's empowerment. Her farewell is "Try not to die."
 > - **Between generals:** She is satisfied once the party has proved itself, and she cross-references the generals named in the party's intelligence with her own research. She volunteers demon lore only when the next place touches the Lower Planes, and she answers any question about demons or the Abyss exactly and briefly. When the party needs a morally gray option, she names it first.
 > - **Her disdain for "Mordenkainen":** It is not suspicion. She thinks him reckless, and she is not wary of what he is. Play it as ordinary contempt, so that it does not hint at Kas. She says her criticisms in front of him, and he lets them pass.
 > - **The Witch Queen:** She is Tasha, not the Witch Queen. Her later deeds are not hers yet, so she does not speak of them or take credit for them, and she turns questions about who sent her aside with a dry remark.
@@ -73,11 +73,13 @@ The Witch Queen of Prismeer is the woman Tasha will become, after a path that pa
 - **Quirks:** She speaks with her arms crossed and does not look up from her notes while she answers. Use the tag once per scene.
 - **Signature phrases:** "Get to the point." "It's not a bad plan." "Try not to die."
 - **Never:** She never reassures, apologizes, says "please", or admits fear. She never calls herself the Witch Queen or speaks of what she will become, and she never speaks well of sentiment.
-- **Fixed lines:** The lines the chapter gives her are spoken as written. They follow one pattern, a verdict first, then a cold reason, then the question that matters. The longest of them lists consequences, and the rest are short and dry.
+- **Fixed lines:** She still insults people, but it comes from impatience and not from a script. She thinks faster than she talks, starts on the next thing halfway through, and swears when she drops something.
 - **Sample lines:**
-  - *Greeting:* "You're back. Good. Tell me what you saw, and skip the part where you felt brave."
-  - *Business:* "Demons bargain. Find out what the thing wants, then decide whether you can afford to give it."
-  - *Under pressure:* "The plan is failing. We cut our losses and try the next one. Nobody needs to be brave about it."
-  - *Respect:* "That was clever. Don't let it go to your head."
-  - *Bored:* "Is there a point to this, or are we just enjoying the sound?"
-  - *On "Mordenkainen":* "He'll overreach. He always does. Fortunately, Alustriel trusts him, and he has the occasional good idea."
+  - *Meeting them:* "No. No, that's not right. We asked for the end of Vecna and it's sent us some people."
+  - *To Alustriel:* "Oh, for fuck's sake, just tell them. They've been yanked across half of creation, they're not going to faint."
+  - *On the plan:* "It's all right, as plans go. I'd be happier if I knew what any of them could do. You, what do you do?"
+  - *On spiderdragons:* "Somebody took a dragon's egg and did something disgusting to it, that's where they come from. It'll bite, it'll spit webs at you, and don't stand in front of the mouth, because the mouth's full of babies."
+  - *Playing a cultist:* "Right, I'm some vicious old bitch who's killed her sister. The Spider Queen smiles on you. No, don't smile back, why would you smile back?"
+  - *On Lolth's people:* "They're not mad, that's what everybody gets wrong. They're ambitious. Think of the worst people you knew at school."
+  - *Goodbye:* "Try not to die. I've only just learned your names. Most of them."
+  - *Praise:* "Good. No, really. Good."

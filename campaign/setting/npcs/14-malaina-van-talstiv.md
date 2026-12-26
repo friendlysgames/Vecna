@@ -46,7 +46,7 @@ Her unease stays a private matter for months, until the day she goes to Velgar V
 >
 > - **Chapter 2, her absence:** She is not in the sanctum when the party arrives, because she is in Waterdeep with her associates, thwarting a scheme against the city. The bedroom she shares with Alustriel is empty, and no one speaks of her beyond Alustriel's passing mention that her wife is away.
 > - **Chapter 2, her return:** She returns while the party debriefs after its first general. She greets the party warmly, tells whoever is dripping on the floor to sit down, and asks them to tell it from the start. She listens intently, sits where she can see the room and the door, and then spends the next few hours watching "Mordenkainen" carefully.
-> - **The overheard talk:** Later she takes Alustriel aside for a private conversation. A party member who is paying attention or actively spying and succeeds on a DC 18 Wisdom (Perception) check can catch fragments: "...something isn't right about him...", "...I've known Mordenkainen for decades, and he's acting...", "...I can't put my finger on it, but my instincts...", "...perhaps I'm being paranoid, but...". Alustriel takes the concerns seriously and promises to watch "Mordenkainen" more closely, but she does not suspect the full truth.
+> - **The overheard talk:** Later she takes Alustriel aside for a private conversation. A party member who is paying attention or actively spying and succeeds on a DC 18 Wisdom (Perception) check can catch fragments: "I don't know, love. Something's not right about him. I've had that man at my table for, what, twenty years? And he's... I don't know. I can't put my finger on it." and, a little later, "Maybe I'm being daft. But I wouldn't have him behind me on a stair." Alustriel takes the concerns seriously and promises to watch "Mordenkainen" more closely, but she does not suspect the full truth.
 > - **What she knows:** Nothing she can name. She noticed his cruel muttering and his angry defensiveness before the party returned, and she raises the feeling only with Alustriel, in private. A party member who asks her directly gets "I don't love it" and "I can't put my finger on it", and nothing more.
 > - **The tells:** She is the one most likely to catch the collar, the stillness and the cruelty in "Mordenkainen's" humor. She does not remark on them. She notices when he goes still while someone is speaking, and when a joke about a casualty comes out too light.
 > - **If the party is kind or hostile:** A party that is kind to her hears stories about the real Mordenkainen, his tea with honey and his talk through dinner, which gives the table a baseline to notice what is different. A party that treats her as only the wife gets courtesy and a meal, and she does not push. If Anya comes to her with doubts, she takes them seriously, tells her to write down what she sees and to say nothing to him, and makes no accusation without proof.
@@ -73,11 +73,11 @@ Her unease stays a private matter for months, until the day she goes to Velgar V
 - **Quirks:** She asks one question more than she needs and watches the answer. She stands where she can see the room and the door. Use the tag once per scene.
 - **Signature phrases:** "Tell me from the start." "I don't love it." "I can't put my finger on it."
 - **Never:** She never accuses anyone without proof, raises her voice to Alustriel, lectures, or brings up her past as an assassin unless she is asked.
-- **Fixed lines:** The four fragments the party can overhear are spoken as written. Each is a plain statement, a grounded reason ("I've known him for decades") and a trailing off where she stops herself, with a self-doubting "but". New lines should keep that pattern.
+- **Fixed lines:** She is plain and grounded, interrupts herself with housekeeping, and never sums anything up. The overheard fragments are spoken as written.
 - **Sample lines:**
-  - *Greeting:* "Welcome back. Sit down, you're dripping on the floor, and tell me from the start."
-  - *Business:* "Who was with you when it happened? And did anyone leave the room right after?"
-  - *Under pressure:* "I can't prove it, love. I just know what a man looks like when he's acting, and I don't love it."
-  - *To the party:* "You did well out there. Eat something before you tell it all again."
-  - *A slip into swearing:* "Shit. Sorry. I didn't mean to say that so loud."
-  - *On the household:* "We've got a good home here. I'd like to keep it that way."
+  - *Coming home:* "Whose boots are these? There's boots all over my hall. Oh, hello. You're them, are you? Has she fed you?"
+  - *Hearing the story:* "Hang on, go back. Who opened the door? No, I know what was behind it, I'm asking who opened it."
+  - *About her old work:* "I killed people for money, and then I stopped. Do you want the last of this pie?"
+  - *Overheard, to Alustriel:* "I don't know, love. Something's not right about him. I've had that man at my table for, what, twenty years? And he's... I don't know. I can't put my finger on it."
+  - *Overheard, a little later:* "Maybe I'm being daft. But I wouldn't have him behind me on a stair."
+  - *Asked straight out by the party:* "I don't love it. That's all I've got, so don't go making anything of it."
