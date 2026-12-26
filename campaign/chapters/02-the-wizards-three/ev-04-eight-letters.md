@@ -36,6 +36,10 @@ Alustriel, Tasha, and "Mordenkainen" wait beside the marble dais at the south en
 >
 > > "Try not to die. I've only just learned your names. Most of them."
 >
+
+If the party skipped **At the Map** in **A Night in the Sanctum**, read or paraphrase the following:
+
+> [!readaloud]
 > Mordenkainen waits until she finishes, then catches your eye as he shifts toward the base of the dais.
 >
 > > "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry. When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
@@ -148,7 +152,7 @@ The carving is a *Magic Mouth* spell. It is wired directly to the silk thread ab
 When any character answers `"Yes"`, read or paraphrase the following:
 
 > [!readaloud]
-> For a long moment the passage stays dead still, and the pale thread overhead doesn't twitch or hum. Then wood grates heavily against iron on the far side of the barrier. The inner doors ease inward into a wider, darker hall, leaving a cool stillness waiting just beyond the stone face.
+> For a long moment the passage stays dead still, and the pale thread overhead doesn't twitch or hum. Then wood grates heavily against iron on the far side of the barrier, and the inner doors ease inward into a wider, darker hall.
 
 ### Concluding the Event
 
