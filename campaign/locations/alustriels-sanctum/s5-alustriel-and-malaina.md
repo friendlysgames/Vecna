@@ -3,7 +3,7 @@
 > [!readaloud]
 > The spiral stair winds up from the library and opens onto a bedroom with wood floors and a thick oval rug. A four-poster bed made up for two stands against the far wall, its blue curtains tied back with brass cord. Beside it sits a desk stacked with letters, a heavy wooden chest, and a closed washroom door in the northwest corner.
 
-One floor above the southwest corner of **S1: Library**, this 20-by-20-foot chamber is unlocked, untrapped, and unguarded. The southeast spiral stair is its only way in or out, and a closed door in the northwest corner opens on a private washroom.
+One floor above the southwest corner of **S1: Library**, this 20-by-20-foot chamber is unlocked, untrapped, and unguarded. The southwest spiral stair is its only way in or out, and a closed door in the northwest corner opens on a private washroom.
 
 **Alustriel Silverhand** shares the bedroom with her wife, **Malaina van Talstiv**, who is away in Waterdeep during the party's first visit. Malaina's half of the bed has its extra quilt folded flat at the foot, and her leather boots sit tucked under the wooden chest.
 

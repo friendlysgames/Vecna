@@ -20,7 +20,7 @@
 
 ### Thank the Gods
 
-The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and the Neverwinter mantel clock ticks on the side table. Alustriel has recovered enough strength to sit up on a curved blue sofa, with a wool shawl over her shoulders. Tasha sits nearby with loose notes. "Mordenkainen" stands by the open archway into **S3: Workspace** with his gloves on.
+The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and the Neverwinter mantel clock ticks on the side table. Alustriel has recovered enough strength to sit up on a curved blue sofa, with a wool shawl over her shoulders. Tasha sits nearby with loose notes. "Mordenkainen" stands by the open colonnade into **S3: Workspace** with his gloves on.
 
 > [!readaloud]
 > Warm yellow light fills the marble parlor as you step down from the dais. The scent of herbs and steeping tea hangs in the air. On the side table, the wooden mantel clock keeps Neverwinter time with a steady tick. Across the garden ferns, Alustriel has pushed herself upright on the curved blue sofa, with a knitted shawl pulled around her shoulders and a steaming cup held loosely in both hands.
@@ -29,7 +29,7 @@ The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and th
 >
 > > "Oh, thank the gods. Sit, sit, let me look at you. No, tell me in a minute. Who's hurt?"
 
-Alustriel checks on every injured party member before asking about Web's Edge or her missing agents. Tasha sets her notes down and pours tea without comment. "Mordenkainen" listens from the archway while the party gives its report.
+Alustriel checks on every injured party member before asking about Web's Edge or her missing agents. Tasha sets her notes down and pours tea without comment. "Mordenkainen" listens from the pillar row while the party gives its report.
 
 If the party says nothing or delays answering, Alustriel fetches bandages and clean water herself. She then asks gently whether they saw Corin Hale, Mirri Tolland, or Dessa Farrow in the tunnels.
 
@@ -64,9 +64,9 @@ That evening, Alustriel's wife, **Malaina van Talstiv**, returns from Waterdeep 
 > [!readaloud]
 > Footsteps climb the grand stair from the parlor, and a heavy satchel thumps onto the floor beside the hearth. A woman in plain dark traveling clothes steps into the firelight, with gray streaking her dark hair and an old scar cutting across one eyebrow. She looks at the mud, then around the table.
 >
-> > "Whose boots are these? There's boots all over my hall. Oh, hello. You're them, are you? Has she fed you?"
+> > "Who tracked mud all over my hall? Wait, that's mine, isn't it. Oh, hello. You're them, are you? Has she fed you?"
 
-Malaina drops her coat over a chair and washes her hands at the sideboard. She insists on serving stew and bread before hearing a word about Web's Edge. Once everyone has a bowl, she takes a chair facing the grand stair and asks for the story from the start.
+Malaina drops her coat over a chair and wipes her hands on a napkin. She insists on serving stew and bread before hearing a word about Web's Edge. Once everyone has a bowl, she takes a chair facing the grand stair and asks for the story from the start.
 
 > [!social]**The Grounded Observer**
 >
@@ -113,7 +113,7 @@ If a character directly accuses "Mordenkainen" of being the buyer or working wit
 > [!readaloud]
 > Mordenkainen nods toward Tasha.
 >
-> > "Again? Ask her. She's been saying it for months."
+> > "Again? Ask her. She's been saying it for weeks."
 
 Alustriel hears the accusation without anger. She promises to watch him more closely. Tasha remarks that he is insufferable and rude, though hardly sinister. "Mordenkainen" never attacks, flees, confesses, or holds the accusation against the speaker.
 
@@ -141,7 +141,7 @@ If the stone is ignored, do not mark **STONE ANSWERED**. In either case, it does
 
 ### The Fragments
 
-Later that night, the lounge lamps go out and the household turns in. Malaina leads Alustriel down into **S5: Alustriel and Malaina's Quarters** above the southwest corner of **S1: Library**. Their low voices carry down the spiral stair for anyone awake below.
+Later that night, the lounge lamps go out and the household turns in. Malaina leads Alustriel down the grand stair, across the library, and up into **S5: Alustriel and Malaina's Quarters** above the southwest corner of **S1: Library**. Their low voices carry down the spiral stair for anyone awake below.
 
 > [!exploration]**Overhearing the Stair**
 >
@@ -157,9 +157,9 @@ On a failure, the character hears only low voices talking over household busines
 
 ### The Fourth Morning
 
-Days two and three pass calmly inside the sanctum. Characters may finish Long Rests in **S7: Guest Room** or on the sofas in **S4: Lounge**. They can read freely in **S1: Library** or spend time in the kitchen with Malaina. If the party does nothing special, time moves straight to the fourth morning.
+Days two and three pass calmly inside the sanctum. Characters may finish Long Rests in **S7: Guest Room** or on the sofas in **S4: Lounge**. They can read freely in **S1: Library** or spend time in the lounge with Malaina. If the party does nothing special, time moves straight to the fourth morning.
 
-After breakfast on the fourth morning, a silver-pinned courier from Silverymoon arrives at the street door in **S2: Parlor**. The dispatch carries news of the svirfneblin mining camp twenty miles northeast of Web's Edge. Check the outcomes marked in **The Spider Queen Smiles on You** and read the matching version below.
+After breakfast on the fourth morning, a prearranged triple knock sounds at the street door in **S2: Parlor**, and Alustriel steps behind the winged statue to unlatch it from inside for a silver-pinned courier from Silverymoon. The dispatch carries news of the svirfneblin mining camp twenty miles northeast of Web's Edge. Check the outcomes marked in **The Spider Queen Smiles on You** and read the matching version below.
 
 | Version | Marked Outcomes | What Arrives |
 |---|---|---|
@@ -173,7 +173,7 @@ Remember the rule for Gertrude. If she was unlocked before the council marched a
 If **Version A** applies, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel sets a coarse linen sack tied with red twine on the parlor table. Fine grains of white salt spill onto the marble where the knot rubs loose. Beside it rests a folded scrap of parchment written in cramped miners' script.
+> Alustriel sets a coarse linen sack tied with red twine on the low wooden parlor table. Fine grains of white salt spill onto the wood where the knot rubs loose. Beside it rests a folded scrap of parchment written in cramped miners' script.
 >
 > > "Good news from the north. Rockzanna writes that the camp is safe, and, well, both traitors were caught before shift change. She sent her best salt for our table, and Gertrude reached home safely."
 
@@ -205,10 +205,10 @@ If **Nomi** and **Plink** were cut down alive from the southwest strand in **W12
 >
 > > "It lists two names at the foot of the page, Nomi and Plink, as the only two who came back out of the dark."
 
-Once the news is shared, Alustriel opens a brass dish on the parlor table and slides four iron keys across the marble. Each key opens the street door behind the winged statue in **S2: Parlor**.
+Once the news is shared, Alustriel opens a brass dish on the parlor table and slides four iron keys across the wood. Each key opens the street door behind the winged statue in **S2: Parlor**.
 
 > [!readaloud]
-> Alustriel pushes four plain iron keys across the marble beside the tea tray, each notched to a heavy warded lock.
+> Alustriel pushes four plain iron keys across the low wooden table beside the tea tray, each notched to a heavy warded lock.
 >
 > > "The door behind the statue is locked from outside, and now you won't have to knock when you come home. That makes this house yours too, I mean, whenever you need a bed or a quiet room, though you'd best wipe your boots before Malaina catches you."
 

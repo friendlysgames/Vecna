@@ -3,7 +3,7 @@
 > [!readaloud]
 > The narrow stair climbs two full floors from the library and lets out into a room buried in paper. Two heavy wooden desks stand along the north and east walls, piled with open notebooks and loose sheets weighted down by uncorked ink bottles and river stones. A narrow bed is shoved into the corner, its blanket twisted aside, near a washroom door in the southwest wall.
 
-Nothing up here is locked or trapped. Tucked two floors above the northwest corner of **S1: Library**, this 20-by-20-foot room has only the southeast spiral stair for an exit, plus a southwest washroom where a bar of cedar soap sits beside a cold-water pitcher.
+Nothing up here is locked or trapped. Tucked two floors above the northwest corner of **S1: Library**, this 20-by-20-foot room has only the northwest spiral stair for an exit, plus a southwest washroom where a bar of cedar soap sits beside a cold-water pitcher.
 
 **Tasha** moved in a few weeks before the party arrived. Using two desks lets her leave one problem spread out while she starts a second beside it. Her few personal belongings sit on the wall beside the bed: a silver mirror, a cloth-wrapped traveling spellbook, and a bundle of dried herbs.
 

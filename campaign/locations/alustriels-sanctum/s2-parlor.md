@@ -35,7 +35,7 @@ Behind the statue of the winged woman against the south wall of the garden stand
 
 ### The Answer to a Wish: The Collar Tell
 
-During **The Answer to a Wish**, Alustriel leads the party from **S3: Workspace** to the blue sofas here for food and water. This scene holds the single tell for Chapter 2: when Alustriel asks "Mordenkainen" how he is bearing up, he tugs once at the stiff collar of his coat before answering.
+During **The Answer to a Wish**, Alustriel leads the party from **S3: Workspace** to the blue sofas here for food and water. This scene holds the single tell for Chapter 2: when Alustriel asks "Mordenkainen" how he is bearing up, he tugs once at the stiff collar of his cloak before answering.
 
 > [!gamemaster]**Checking the Tell**
 >

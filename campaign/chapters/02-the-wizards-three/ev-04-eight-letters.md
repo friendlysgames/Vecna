@@ -21,14 +21,14 @@
 >
 > Tasha may still owe the party her lesson props. If the party skipped her lesson in **A Night in the Sanctum**, she hands the four silver spider pins and the Undercommon alphabet card to whoever stands nearest. She casts *Darkvision* on any character who lacks it, including Anya. The spell lasts 8 hours.
 >
-> Check whether a character opened the door to **S8: Mordenkainen's Quarters** during the night. If so, "Mordenkainen" mentions in passing that somebody moved his inkwell, then drops it. If the door stayed closed, he says nothing.
+> Check whether a character opened the door to **S8: Mordenkainen's Quarters** during the night. If they searched or disturbed the desk, "Mordenkainen" mentions in passing that somebody moved his inkwell, then drops it. If they only opened the door without disturbing the desk, he remarks instead that someone stepped into his quarters last night, then drops it. If the door stayed closed, he says nothing.
 
 ### Farewells
 
 Alustriel, Tasha, and "Mordenkainen" wait beside the marble dais at the south end of **S2: Parlor**. A short flight of curving stairs rises ten feet to the oval platform, framed by ferns, bright flowers, and the statue of a winged woman against the south wall.
 
 > [!readaloud]
-> Morning light fills the parlor, pale across the marble pillars and the garden of ferns around the dais. Alustriel waits at the foot of the curving stairs, Tasha leans on the brass rail with a folded slip of parchment, and Mordenkainen stands beside the sunburst platform. As you walk toward them, Alustriel steps closer.
+> Morning light fills the parlor, pale across the marble pillars and the garden of ferns around the dais. Alustriel waits at the foot of the curving stairs, Tasha leans against the stair balustrade with a folded slip of parchment, and Mordenkainen stands beside the sunburst platform. As you walk toward them, Alustriel steps closer.
 >
 > > "Good morning. I'm glad you rested. The portal stays open behind you, unseen from the far side, so... well, if the danger grows too great, please come straight back through."
 >

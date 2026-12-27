@@ -75,9 +75,9 @@ The following features govern how the party enters, leaves, and prepares inside 
 | **S2: Parlor** | 60 by 65 ft (middle) | Open west to S1 and east to S3 at the gaps around the pillar rows. Grand stair north up to S4. Dais portal in south garden. Street door behind the winged statue |
 | **S3: Workspace** | 30 by 65 ft (east) | Open west to S2 at north and south ends of the pillar row. Spiral stair NE up two floors to S8. Spiral stair SE up one floor to S7 |
 | **S4: Lounge** | 75 by 50 ft (eight-sided, top floor) | Grand stair north down to S2. One door NW to a 15 by 10 ft storeroom |
-| **S5: Alustriel & Malaina** | 20 by 20 ft (one floor up, SW) | Spiral stair SE down to S1 |
-| **S6: Tasha** | 20 by 20 ft (two floors up, NW) | Spiral stair SE down to S1 |
+| **S5: Alustriel & Malaina** | 20 by 20 ft (one floor up, SW) | Spiral stair SW down to S1 |
+| **S6: Tasha** | 20 by 20 ft (two floors up, NW) | Spiral stair NW down to S1 |
 | **S7: Guest Room** | 20 by 20 ft (one floor up, SE) | Spiral stair SE down to S3 |
-| **S8: "Mordenkainen"** | 20 by 20 ft (two floors up, NE) | Spiral stair SE down to S3 (*Arcane Lock*, DC 30) |
+| **S8: "Mordenkainen"** | 20 by 20 ft (two floors up, NE) | Spiral stair NE down to S3 (*Arcane Lock*, DC 30) |
 
 The party arrives here in **The Answer to a Wish** and returns between chapters for the rest of the campaign, using the sanctum as their home base in Sigil. Each chapter and Sigil Interlude covers its own scenes here.
