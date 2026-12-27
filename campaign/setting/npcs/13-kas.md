@@ -49,7 +49,7 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 > [!gamemaster]**DM Notes**
 >
 > - **Chapter 2:** Kas plays the cover in full. When the backlash of the Neverwinter ritual reaches Sigil, he shapes the council's desperate gambit, a *Wish* of unprecedented scope. He knows it will fail to find Vecna and will latch onto the party's **Vecna's Link** instead, and he accepts the failure without surprise, then turns the council to the general hunt. He takes the *Chime of Exile* from one of the sanctum's cabinets, and Alustriel offers it to the party. It fails on Vecna in Chapter 11, because Vecna has no home plane to be sent to.
-> - **The tells:** In Chapter 2 he has only one tell: he tugs at his collar before answering Alustriel's personal question at the first meeting ("Well enough. Sit them down and let's begin."). His room holds a narrow bed made like a soldier's, real spellbooks in order, and a tidy desk, with no coded journal and no pendant; nothing in Chapter 2 proves who he is. In later sanctum visits, use one tell per visit and never two in the same scene: predatory stillness, eagerness for the hunt ("Good" lands a beat too fast after news of a fallen general), cruelty in his humor, and the tug at his collar before a personal question. His other habits, counting the room, sitting by the door, wearing gloves and thanking servants formally, are constant and pass for an old soldier's manners. Malaina notices first, and Anya begins to suspect later, when it matters more.
+> - **The tells:** Use one tell per sanctum visit and never two in the same scene. They are the predatory stillness, the eagerness for the hunt ("Good" lands a beat too fast after news of a fallen general), the cruelty in his humor, and the tug at his collar before a personal question. His other habits, counting the room, sitting by the door, wearing gloves and thanking servants formally, are constant and pass for an old soldier's manners. Malaina notices first, and Anya begins to suspect later, when it matters more.
 > - **The sword:** Kas believes Vecna holds the *Sword of Kas* and plays that belief as fixed. If the party raises the sword before Chapter 9, he asks where they heard it, listens to the end, and steers the talk back to the generals. In Chapter 10 the sword is the manifested secret of the Torment of Kas.
 > - **Narek:** Kas has never planned around his son. If a character names Narek to his face after the reveal, he ends any parley at once and fights to kill the speaker first. He does not explain, deny or bargain. The character who names him has learned a powerful secret, and you tell the player so when it happens.
 > - **The clock:** The Dark Powers released Kas to deliver Vecna into their hands, and the Mists take him back if he fails. As the generals fall and the ritual nears completion, his counsel grows more urgent and the risks he recommends grow larger, because a cautious failure returns him to Tovag just as surely as a bold one.
@@ -75,19 +75,14 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 - **Word choice:** Scholarly and planar. "Obviously" and "clearly" come often, and "students" is a mild slight. He says "that isn't known" and never "I don't know."
 - **Swearing:** *Stingy · Plain · Clipped.* An archmage's irritation, not a soldier's mouth. A "Damn." when his plan is questioned, once in a session at most, so that it lands.
 - **Personality in speech:** Impatience cuts questions short, pride corrects small details, and weariness shows as a long breath before an explanation. He gives the sound reason first, then names the risk as a necessary one. When the cover strains, a sentence stops mid-way while he watches the speaker, "good" lands a beat too fast after news of a fallen general, a joke treats a casualty as a cost, or his hand goes to his collar.
-- **Quirks:** In Chapter 2 his single tell is tugging at his collar once, before answering Alustriel's personal question at the first meeting. He goes still to watch whoever is speaking and exhales through his nose before he explains. If accused, he answers: "You've known me one evening and you don't like me. Join the queue, it starts with her."
+- **Quirks:** He tugs at his collar before answering a personal question, goes still to watch whoever is speaking, and exhales through his nose before he explains.
 - **Signature phrases:** "Obviously." "Yes, yes. Go on." "Then do it properly."
 - **Never:** He never mentions blood, hunger, night or his own past, never raises his voice, and never lets a slow plan stand when a fast one exists. His warmth is kept for Anya.
 - **Sample lines:**
-  - *The tell (after he tugs his collar):* "Well enough. Sit them down and let's begin."
-  - *The plan:* "We can't touch him. Fine. He's standing on something, though, isn't he? So kick it out from under him. One leg at a time, if we have to."
-  - *Why them:* "Because it lights up when you're near it and goes out when you're not. I've been staring at that table for three weeks and it's never once done that for me."
-  - *Practical advice:* "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry."
-  - *On the web:* "When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
-  - *To Anya:* "That's a good question. Everyone else asks me what it does, and you want to know why it stops. Sit down, this'll take a while."
-  - *If Anya mentions meeting him:* "Hyalma's girl. Yes. You asked too many questions. Don't stop."
-  - *About the man in gloves:* "So somebody else wants him dead. Good. I'd like to buy that man a drink."
-  - *If accused:* "You've known me one evening and you don't like me. Join the queue, it starts with her."
+  - *Greeting:* "Sit down. I'll go through this once and in order, so stop me only if you don't follow."
+  - *Business:* "We can't scry him directly. He'd feel it and turn on us before we're ready. So we take the generals instead, one at a time, and every one you remove is something he has to replace."
+  - *Under pressure:* "Yes, I'm sure. I've been through the alternatives, and every one of them is slower. Tell me which step you'd change, and why."
+  - *A slip:* "Another one down. Good. Good. How soon can you reach the next?"
 
 ### As himself (Chapter 9 on)
 

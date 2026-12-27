@@ -6,17 +6,20 @@ Status: approved by the user (session 5). Built from the NPC profiles in `campai
 
 Built from the Alustriel profile in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (Resonance, Emotions, Motivations, Inspirations, Persona, Morale, Relationships). Sample lines show the voice and are not facts. Never lift their details into chapter content.
 
-### Approved lines (Chapter 2)
+### Fixed lines the voice must fit
 
-She keeps her manners and her warmth and loses the speeches. She is a hostess who has run a city. When something is awful she says it quickly, and then asks if anyone has eaten.
+From `drafts/chapter-2-the-wizards-three.md` (lines 391, 402, 404 to 408, 474, 509 to 513, 1180):
 
-- *Meeting them:* "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
-- *Asking about the Link:* "I have to ask you something, and it's an odd thing to ask people who've only just stopped falling. Have any of you had anything to do with Vecna?"
-- *What he's doing:* "He's taking everything apart so he can put it back how he'd like it. You, me, Neverwinter. I don't think he'd even bother to keep us as we are."
-- *Asking them to go:* "I hate this. I'd go myself, and I can't light a candle tonight. So I'm asking, and you can say no, and I'll still give you breakfast."
-- *About the agents:* "Corin Hale. Mirri Tolland. Dessa Farrow, she had a little boy in Everlund. I sent them. If you see anything down there, a ring, anything, I'd like to be able to write to somebody."
-- *Quieting Tasha:* "Peace, Tasha. Let them sit down first."
-- *When they come back:* "Oh, thank the gods. Sit, sit, let me look at you. No, tell me in a minute. Who's hurt?"
+- "Peace, Tasha. Whoever they are, they're here now, and that means something."
+- "Please, forgive the abruptness of your arrival. I am Alustriel Silverhand, and I'm afraid you've just become involved in a matter of cosmic significance."
+- "You're in Sigil, the City of Doors, at the center of the multiverse. This sanctum is my private research facility."
+- "Before I explain further, I must ask: do any of you have any connection to the entity known as Vecna?"
+- "Of course. The Wish couldn't reach Vecna directly, but it found beings connected to him. You're marked by his power, which means you're tied to his fate."
+- "Mordenkainen, I had no idea you'd prepared such a comprehensive contingency. This is excellent work."
+- "I'm sorry to ask this of you. You've been pulled from your lives without warning and thrust into a conflict of cosmic scale."
+- "Thank the gods. You're alive. We felt a disruption in the planar energies. Something significant happened. Tell us everything."
+
+The pattern in them is a courtesy or a thanks first, her own name or the other person's name, an apology for what she asks, and a direct question or statement after it. The voice is built on that pattern.
 
 ### How she differs from the others in the sanctum
 
@@ -42,35 +45,33 @@ She keeps her manners and her warmth and loses the speeches. She is a hostess wh
 - **Signature phrases:** "Peace." "I'm afraid..." "I must ask."
 - **Never:** She never raises her voice, boasts of her power, gives the party orders, or speaks ill of "Mordenkainen". She never asks for a sacrifice she does not name. She never jokes about the dead.
 - **Sample lines:**
-  - *Meeting them:* "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
-  - *Asking about the Link:* "I have to ask you something, and it's an odd thing to ask people who've only just stopped falling. Have any of you had anything to do with Vecna?"
-  - *What he's doing:* "He's taking everything apart so he can put it back how he'd like it. You, me, Neverwinter. I don't think he'd even bother to keep us as we are."
-  - *Asking them to go:* "I hate this. I'd go myself, and I can't light a candle tonight. So I'm asking, and you can say no, and I'll still give you breakfast."
-  - *About the agents:* "Corin Hale. Mirri Tolland. Dessa Farrow, she had a little boy in Everlund. I sent them. If you see anything down there, a ring, anything, I'd like to be able to write to somebody."
-  - *Quieting Tasha:* "Peace, Tasha. Let them sit down first."
-  - *When they come back:* "Oh, thank the gods. Sit, sit, let me look at you. No, tell me in a minute. Who's hurt?"
+  - *Greeting:* "Please, come in and sit. You look tired, and I would rather hear how you are before I ask anything of you."
+  - *Business:* "I can tell you a good deal about the place you're going. About whoever waits there, I'm afraid I know very little."
+  - *Under pressure:* "I understand the doubt, and I share some of it. But waiting for a safer plan only gives him more time."
+  - *To Tasha:* "Peace. Let her finish, and then tell me what you would change."
+  - *On the threat:* "I have seen powers rise and fall for a long time. I have not seen one that frightens me like this."
   - *After the betrayal:* "You sat at my table, and I trusted you. Tell me who you are."
 
 ## Tasha
 
 Built from the Tasha profile in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (Resonance, Emotions, Motivations, Inspirations, Persona, Morale, Relationships). Sample lines show the voice and are not facts. Never lift their details into chapter content.
 
-### Approved lines (Chapter 2)
+### Fixed lines the voice must fit
 
-She still insults people, but it comes from impatience and not from a script. She thinks faster than she talks, starts on the next thing halfway through, and swears when she drops something.
+From `drafts/chapter-2-the-wizards-three.md` (lines 389, 412, 476, 490, 514, 1186):
 
-- *Meeting them:* "No. No, that's not right. We asked for the end of Vecna and it's sent us some people."
-- *To Alustriel:* "Oh, for fuck's sake, just tell them. They've been yanked across half of creation, they're not going to faint."
-- *On the plan:* "It's all right, as plans go. I'd be happier if I knew what any of them could do. You, what do you do?"
-- *On spiderdragons:* "Somebody took a dragon's egg and did something disgusting to it, that's where they come from. It'll bite, it'll spit webs at you, and don't stand in front of the mouth, because the mouth's full of babies."
-- *Playing a cultist:* "Right, I'm some vicious old bitch who's killed her sister. The Spider Queen smiles on you. No, don't smile back, why would you smile back?"
-- *On Lolth's people:* "They're not mad, that's what everybody gets wrong. They're ambitious. Think of the worst people you knew at school."
-- *Goodbye:* "Try not to die. I've only just learned your names. Most of them."
-- *Praise:* "Good. No, really. Good."
+- "You can't be the answer to our Wish."
+- "Get to the point, Alustriel. They need to know what they're up against."
+- "It's not a bad plan. Dismantling a power network from the inside is sound strategy. The question is whether they're up to it."
+- "You'll be facing beings of considerable power, in environments chosen to favor them. If you're not careful, you'll simply be adding to Vecna's body count."
+- "Try not to die. Dead heroes are significantly less useful than live ones."
+- "You've proven you can handle yourselves. Good. The next targets will be more difficult, but you'll be ready."
+
+The pattern in them is a verdict first, then a cold reason, then the question that matters. Her lines are short and dry, and the longest one lists consequences. The voice is built on that.
 
 ### Swearing
 
-The profile gives no swearing habit. The rating below (Casual, Pearls, Phrase) follows from "acerbic", "impatience" and "cynical amusement", and it keeps her apart from Alustriel (Never) and from Kas's cover voice (Stingy, one "Damn.").
+The profile gives no swearing habit. The draft lines have no curses. The rating below (Casual, Pearls, Phrase) follows from "acerbic", "impatience" and "cynical amusement", and it keeps her apart from Alustriel (Never) and from Kas's cover voice (Stingy, one "Damn.").
 
 ---
 
@@ -80,20 +81,18 @@ The profile gives no swearing habit. The rating below (Casual, Pearls, Phrase) f
 - **Sound:** Crisp and brisk, a shade quicker than anyone else in the room. She speeds up when something interests her and goes flat when she is bored. Warmth leaks out only as amusement, and the pitch stays level.
 - **Sentence shape:** Short and clipped, about 10 words on average. Verdicts and orders come in one breath, and she interrupts. When she analyzes a plan, she gives one longer sentence that lists the consequences, in the pattern of her fixed lines. She asks pointed questions and rarely waits for the answer.
 - **Word choice:** Precise and dry. "Significantly", "sound strategy", "the question is", "considerable". She calls a plan "not bad" when she means it is good. She slips demon lore into a sentence as if everyone knew it already. She calls the party "you" until one of them earns a name.
-- **Swearing:** *Casual · Pearls · Phrase.* Plain curses a few times in a conversation, aimed at situations and never at the party's dead. One specific gem now and then, usually drawn from her trade. Examples: "Oh, for fuck's sake, just tell them." "That plan has the structural integrity of a wet paper imp."
+- **Swearing:** *Casual · Pearls · Phrase.* Plain curses a few times in a conversation, aimed at situations and never at the party's dead. One specific gem now and then, usually drawn from her trade. Examples: "Oh, for fuck's sake, Alustriel, just tell them." "That plan has the structural integrity of a wet paper imp."
 - **Personality in speech:** Impatience cuts people off mid-sentence. Intellectual arrogance corrects a plan or a premise before she answers. Cynical amusement turns a danger into a dry joke. Earned respect is a single "Good." with the sarcasm dropped for that one sentence. When a plan fails she says so and moves to the next one. She is never afraid and never says she is.
 - **Quirks:** She speaks with her arms crossed and does not look up from her notes while she answers. Use the tag line once per scene.
 - **Signature phrases:** "Get to the point." "It's not a bad plan." "Try not to die."
 - **Never:** She never reassures, apologizes, says "please", or admits fear. She never calls herself the Witch Queen or speaks of what she will become. She never speaks well of sentiment.
 - **Sample lines:**
-  - *Meeting them:* "No. No, that's not right. We asked for the end of Vecna and it's sent us some people."
-  - *To Alustriel:* "Oh, for fuck's sake, just tell them. They've been yanked across half of creation, they're not going to faint."
-  - *On the plan:* "It's all right, as plans go. I'd be happier if I knew what any of them could do. You, what do you do?"
-  - *On spiderdragons:* "Somebody took a dragon's egg and did something disgusting to it, that's where they come from. It'll bite, it'll spit webs at you, and don't stand in front of the mouth, because the mouth's full of babies."
-  - *Playing a cultist:* "Right, I'm some vicious old bitch who's killed her sister. The Spider Queen smiles on you. No, don't smile back, why would you smile back?"
-  - *On Lolth's people:* "They're not mad, that's what everybody gets wrong. They're ambitious. Think of the worst people you knew at school."
-  - *Goodbye:* "Try not to die. I've only just learned your names. Most of them."
-  - *Praise:* "Good. No, really. Good."
+  - *Greeting:* "You're back. Good. Tell me what you saw, and skip the part where you felt brave."
+  - *Business:* "Demons bargain. Find out what the thing wants, then decide whether you can afford to give it."
+  - *Under pressure:* "The plan is failing. We cut our losses and try the next one. Nobody needs to be brave about it."
+  - *Respect:* "That was clever. Don't let it go to your head."
+  - *Bored:* "Is there a point to this, or are we just enjoying the sound?"
+  - *On "Mordenkainen":* "He'll overreach. He always does. Fortunately, Alustriel trusts him, and he has the occasional good idea."
 
 ## Kas
 
@@ -101,21 +100,10 @@ This pilot covers Kas only, in two registers. Register A is the cover voice as "
 
 Built from the Kas profile in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (Resonance, Emotions, Motivations, Inspirations, Persona, Morale). Sample lines show the voice and are not facts. Never lift their details into chapter content.
 
-### Approved lines (Chapter 2)
-
-Fewer lectures. He is a man who has given a lot of orders and finds explaining them tedious. Everything is short, practical and slightly rude, and he is better company with Anya than with anyone else. Nothing in the lines hints at Kas beyond the one tell.
+### Fixed lines the voice must fit
 
 - Chapter 9, Daelilah (DM 07, line 13): "I saw potential in you when you were nothing but a frightened girl bleeding among the dead. I saved you. Now, help me save the multiverse from a true tyrant." The shape is a measured statement, a flat three-word sentence, then the ask. Register B is built on that shape.
-- Chapter 2 approved lines ("Mordenkainen"):
-  - *The tell (after he tugs his collar):* "Well enough. Sit them down and let's begin."
-  - *The plan:* "We can't touch him. Fine. He's standing on something, though, isn't he? So kick it out from under him. One leg at a time, if we have to."
-  - *Why them:* "Because it lights up when you're near it and goes out when you're not. I've been staring at that table for three weeks and it's never once done that for me."
-  - *Practical advice:* "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry."
-  - *On the web:* "When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
-  - *To Anya:* "That's a good question. Everyone else asks me what it does, and you want to know why it stops. Sit down, this'll take a while."
-  - *If Anya mentions meeting him:* "Hyalma's girl. Yes. You asked too many questions. Don't stop."
-  - *About the man in gloves:* "So somebody else wants him dead. Good. I'd like to buy that man a drink."
-  - *If accused:* "You've known me one evening and you don't like me. Join the queue, it starts with her."
+- Chapter 2 draft, the plan speech: "I feared this outcome." "This is a *Chime of Exile*, capable of banishing even a deity if the circumstances are right. However, Vecna is too powerful to banish in his current state. We must weaken him first by dismantling the infrastructure that sustains his ritual." "Find Web's Edge. Eliminate Ker-arach." "You'll be the heroes of existence itself. How does that sound?" "Excellent work. The psychic network is severed, which means Vecna's ritual is already weaker than it was. We're making progress." Register A fits them: precise, qualified, step by step, with a flash of eagerness in the middle. The gruffness goes into delivery and the lines around them, never into rewording the draft's text.
 
 ### What changes between the registers
 
@@ -124,7 +112,7 @@ Fewer lectures. He is a man who has given a lot of orders and finds explaining t
 | Tempo | Brisk, impatient | Slow, with long pauses |
 | Sentences | About 15 words, lecture-built | 8 to 13 words, flat; one long sentence to persuade |
 | Warmth | Reserved for Anya, otherwise gruff | Dry amusement, or none |
-| Tells | One tell in Chapter 2 (collar); later: stillness, eagerness, cruel jokes, collar | None needed. The collar hangs open |
+| Tells | Stillness, eagerness, cruel jokes, collar | None needed. The collar hangs open |
 | Hatred | Leaks as eagerness | Said outright, and only about Vecna |
 
 The change comes at the Chapter 9 reveal. The gruffness drops in one beat, and the pace slows and levels. Nothing carries over except his intelligence and his contempt.
@@ -139,20 +127,17 @@ The change comes at the Chapter 9 reveal. The gruffness drops in one beat, and t
 - **Word choice:** Scholarly and planar: the network, the node, a strike at the base. "Obviously" and "clearly" come often. "Students" is a mild slight for anyone he does not rate. He says "that isn't known" and never "I don't know." He calls Vecna "Vecna" in a flat voice.
 - **Swearing:** *Stingy · Plain · Clipped.* An archmage's irritation, not a soldier's mouth. A "Damn." when his plan is questioned, once in a session at most, so that it lands. Example: "Damn. No. Listen."
 - **Personality in speech:** Impatience cuts questions short. Intellectual pride corrects small details and mentions his own work and Oerth. Weariness is feigned and shows as a long breath before an explanation. He gives sound, logical advice that pushes the aggressive plan: the reason first, then the risk, named as a necessary one. He does not lie when the truth will serve; he leaves the motive out.
-  - **When the cover strains:** In Chapter 2, use only the collar tell at the first meeting. In later chapters, four tells slip through, one at a time. (1) *Stillness:* a sentence stops mid-way, and he watches the speaker without moving for a beat, then resumes in the same tone. (2) *Eagerness:* after news of a fallen general, "Good" lands a beat too fast, and his next question is how soon, never how well. (3) *Cruel humor:* a dry joke that treats a casualty as a cost, waved off with "I'm only saying what it is." (4) *The collar:* his hand goes to his collar before he answers a personal question or when someone stands close.
-- **Quirks:** In Chapter 2 his single tell is tugging at his collar once before answering Alustriel's personal question. He goes still to watch whoever is speaking, and exhales through his nose before he explains. Use the tag line once per scene.
+  - **When the cover strains:** Four tells slip through, one at a time. (1) *Stillness:* a sentence stops mid-way, and he watches the speaker without moving for a beat, then resumes in the same tone. (2) *Eagerness:* after news of a fallen general, "Good" lands a beat too fast, and his next question is how soon, never how well. (3) *Cruel humor:* a dry joke that treats a casualty as a cost, waved off with "I'm only saying what it is." (4) *The collar:* his hand goes to his collar before he answers a personal question or when someone stands close.
+- **Quirks:** He tugs at his collar before he answers, goes still to watch whoever is speaking, and exhales through his nose before he explains. Use the tag line once per scene.
 - **Signature phrases:** "Obviously." "Yes, yes. Go on." "Then do it properly."
 - **Never:** He never mentions blood, hunger, night or his own past. He never raises his voice or says anything warm about Vecna. He never lets a slow plan stand when a fast one exists. He keeps his warmth for Anya.
 - **Sample lines:**
-  - *The tell (after he tugs his collar):* "Well enough. Sit them down and let's begin."
-  - *The plan:* "We can't touch him. Fine. He's standing on something, though, isn't he? So kick it out from under him. One leg at a time, if we have to."
-  - *Why them:* "Because it lights up when you're near it and goes out when you're not. I've been staring at that table for three weeks and it's never once done that for me."
-  - *Practical advice:* "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry."
-  - *On the web:* "When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
-  - *To Anya:* "That's a good question. Everyone else asks me what it does, and you want to know why it stops. Sit down, this'll take a while."
-  - *If Anya mentions meeting him:* "Hyalma's girl. Yes. You asked too many questions. Don't stop."
-  - *About the man in gloves:* "So somebody else wants him dead. Good. I'd like to buy that man a drink."
-  - *If accused:* "You've known me one evening and you don't like me. Join the queue, it starts with her."
+  - *Greeting:* "Sit down. I'll go through this once and in order, so stop me only if you don't follow."
+  - *Business:* "We can't scry him directly. He'd feel it and turn on us before we're ready. So we take the generals instead, one at a time, and every one you remove is something he has to replace."
+  - *Under pressure:* "Yes, I'm sure. I've been through the alternatives, and every one of them is slower. Tell me which step you'd change, and why."
+  - *A slip (eagerness):* "Another one down. Good. Good. How soon can you reach the next?"
+  - *A slip (cruel humor):* "If one of you had died in there, I'd have counted it a fair price for the map you brought back. I'm glad it wasn't needed."
+  - *To Anya:* "You remember more than most people would. Good. Ask me what you like, and I'll answer properly."
 
 ---
 
@@ -180,16 +165,16 @@ The change comes at the Chapter 9 reveal. The gruffness drops in one beat, and t
 
 Built from the Malaina profile in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` (Resonance, Emotions, Motivations, Inspirations, Persona, Morale, Relationships). Sample lines show the voice and are not facts. Never lift their details into chapter content.
 
-### Approved lines (Chapter 2)
+### Fixed lines the voice must fit
 
-Almost nothing changes. She is a bit looser now, she interrupts herself with housekeeping, and she never sums anything up.
+From `drafts/chapter-2-the-wizards-three.md` (lines 1194 to 1197), the fragments the party can overhear:
 
-- *Coming home:* "Whose boots are these? There's boots all over my hall. Oh, hello. You're them, are you? Has she fed you?"
-- *Hearing the story:* "Hang on, go back. Who opened the door? No, I know what was behind it, I'm asking who opened it."
-- *About her old work:* "I killed people for money, and then I stopped. Do you want the last of this pie?"
-- *Overheard, to Alustriel:* "I don't know, love. Something's not right about him. I've had that man at my table for, what, twenty years? And he's... I don't know. I can't put my finger on it."
-- *Overheard, a little later:* "Maybe I'm being daft. But I wouldn't have him behind me on a stair."
-- *Asked straight out by the party:* "I don't love it. That's all I've got, so don't go making anything of it."
+- "…something isn't right about him…"
+- "…I've known Mordenkainen for decades, and he's acting…"
+- "…I can't put my finger on it, but my instincts…"
+- "…perhaps I'm being paranoid, but…"
+
+The pattern in them is a plain statement, a grounded reason ("I've known him for decades"), and a trailing off where she stops herself, with a self-doubting "but". The voice is built on that. She is plain, low-key and unwilling to claim more than she has.
 
 ### How she differs from the others in the sanctum
 
@@ -215,12 +200,12 @@ Almost nothing changes. She is a bit looser now, she interrupts herself with hou
 - **Signature phrases:** "Tell me from the start." "I don't love it." "I can't put my finger on it."
 - **Never:** She never accuses anyone without proof, raises her voice to Alustriel, lectures, or brings up her past as an assassin unless someone asks.
 - **Sample lines:**
-  - *Coming home:* "Whose boots are these? There's boots all over my hall. Oh, hello. You're them, are you? Has she fed you?"
-  - *Hearing the story:* "Hang on, go back. Who opened the door? No, I know what was behind it, I'm asking who opened it."
-  - *About her old work:* "I killed people for money, and then I stopped. Do you want the last of this pie?"
-  - *Overheard, to Alustriel:* "I don't know, love. Something's not right about him. I've had that man at my table for, what, twenty years? And he's... I don't know. I can't put my finger on it."
-  - *Overheard, a little later:* "Maybe I'm being daft. But I wouldn't have him behind me on a stair."
-  - *Asked straight out by the party:* "I don't love it. That's all I've got, so don't go making anything of it."
+  - *Greeting:* "Welcome back. Sit down, you're dripping on the floor, and tell me from the start."
+  - *Business:* "Who was with you when it happened? And did anyone leave the room right after?"
+  - *Under pressure:* "I can't prove it, love. I just know what a man looks like when he's acting, and I don't love it."
+  - *To the party:* "You did well out there. Eat something before you tell it all again."
+  - *A slip into swearing:* "Shit. Sorry. I didn't mean to say that so loud."
+  - *On the household:* "We've got a good home here. I'd like to keep it that way."
 
 ## Ker-arach
 
@@ -245,16 +230,13 @@ Note for the DM: the psychic static the profile gives it is felt, never heard. D
 - **Signature phrases:** "My fault." "I should have..." "Sorry."
 - **Never:** She never boasts or jokes, never begs for herself, never speaks well of Lolth, never says she can fight until she holds her club, and never blames Rockzanna for the promise.
 - **Sample lines:**
-  - *When they find her:* "If it's time, can you just do it? I'd sooner not have the talk first."
-  - *When she understands:* "You're not them. You're... hang on. You're not with them?"
-  - *Her secret:* "Rocks told me. My friend, Rockzanna. She said there's two of the bosses at the camp that belong to this lot, and they're going to let them in one night and that'll be everybody. And she made me swear. So I didn't say anything. I went back to work. I had three weeks and I just kept going to work."
-  - *About her caravan:* "Nine of us. I can tell you their names if you want. Nobody's asked."
-  - *About the dead elf:* "I say goodnight to him. I don't know what his lot say, so I just say goodnight."
-  - *With her club back:* "All right. That's better. Which way?"
-  - *As the prisoner at feeding time:* "Do I struggle? I could struggle a bit."
-  - *On the cult:* "Fucking spider-worshipers."
+  - *Greeting:* "You're... you're not them. You're not the spider-worshipers. Are you here to... can you really...?"
+  - *Business:* "Rockzanna's one of the miners, northeast of here. They need warning, and I'm the one who should have done it."
+  - *Under pressure:* "Don't ask me that. I can't... Just get me out of this place, and I'll do the rest."
+  - *Hopeful:* "If you give me my club, I'll fight. I've still got that much left in me."
+  - *Defiant:* "Fucking spider-worshipers. They won't get one more person from me."
 
-**Approved note (Chapter 2).** Less broken phrasing. She talks slowly and plainly, like someone who has worked nights for years, and she only comes apart at the one place that hurts. Her size is never the joke.
+**Fixed lines (canon, from the Chapter 2 draft).** "...should have warned them... all dead now... my fault..." (muttering when the party first sees her). "You're... you're not them. You're not the spider-worshipers. Are you here to... can you really...?" (when freed). The confession: "There's a svirfneblin mining operation not far from here, maybe twenty miles northeast, near some old dwarven ruins. My friend Rockzanna works there. She's one of the miners." and "Rockzanna was terrified. She told me but made me swear not to tell anyone else. She thought if the cultists found out she knew, they'd kill her immediately. And I... I kept that promise. I didn't warn anyone." and "Then the cultists attacked our caravan anyway. Everyone died except me. And now those miners, dozens of innocent people, are going to die too, and it's my fault for keeping quiet." The voice fits them: ellipses, self-blame, the trailing hope question.
 
 **Distinct from the other prison voices.** Slower and lower than Sril, who is thin, quick and gushing. Speaks in full self-blaming sentences once she opens up, where Maaltok speaks only in grunting fragments. Uses "I", which neither of the other two do. Apologizes constantly, which Maaltok never does.
 
@@ -271,13 +253,13 @@ Note for the DM: the psychic static the profile gives it is felt, never heard. D
 - **Signature phrases:** "The Queen's hall." "Be still." "Defiler."
 - **Never:** She never names Vecna and never shows that she knows of him, never shows fear, never asks for mercy, and never raises her voice except to sound the alarm.
 - **Sample lines:**
-  - *Seeing them (shrieked, in Abyssal):* "Not in here! Not in here! Who let them in here?"
-  - *To Ker-arach, while it's up in the web:* "There, there. There, see? Company."
-  - *About the arm:* "That is none of your concern."
-  - *To someone tangled in the web:* "Don't pull at it. You'll only have me up there mending it all night."
-  - *When it turns bad:* She says nothing at all, and goes.
+  - *Greeting:* "You have come into the Queen's hall without leave. Be still, and tell me who sent you."
+  - *Business:* "The faithful are of use to her. Ker-arach does not eat them while I keep this hall."
+  - *Under pressure:* "Enemies! Enemies in the sacred hall!"
+  - *The fight turns:* "Hold the web. I will bring the priestesses."
+  - *Of Sril:* "He insulted me before the faithful. He will answer for it."
 
-**Approved note (Chapter 2).** She drops the priestly sentences. She is a housekeeper guarding a room nobody else is allowed to enjoy, and she is missing an arm and will not discuss it.
+**Fixed line (canon).** "Enemies! Enemies in the sacred hall!", shrieked in Abyssal when she sees the party. The voice fits it: the alarm repeats the same phrase and gives the offense, the place and the cry.
 
 **Distinct from Ker-arach and the prison voices.** Ker-arach does not speak. She is formal and exact where Maaltok is flat and clipped. She never swears, where Maaltok does. She is quiet and cold until the alarm, where Sril is shrill throughout.
 
@@ -294,16 +276,13 @@ Note for the DM: the psychic static the profile gives it is felt, never heard. D
 - **Signature phrases:** "What you want?" "My duty." "Spider-thing."
 - **Never:** He never says "please" or "thank you", never explains himself at length, never speaks of Graz'zt with any warmth, and never raises his voice before the fight.
 - **Sample lines:**
-  - *First words:* "What you want? This is prison."
-  - *The rule:* "No chit, no prisoner. Chit has black wax on. You got black wax?"
-  - *The cells:* "That one's cyclops. She's all right. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
-  - *On Sril:* "All day. All day he prays. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
-  - *Offered an arm-wrestle:* "What, now? With you? Oh, yes. Yes, yes, yes. Wait. Let me put down keys."
-  - *Losing:* "Again."
-  - *When Sril goes quiet:* He listens for a while, and his lip starts to shake. "You hear that? No. Me neither."
-  - *A real fight:* "Finally! Finally, you beautiful little bastards!"
+  - *Greeting:* "What you want? Prison is my duty. Maaltok guards. No visitors unless priestess say so."
+  - *Business:* "Big cyclops. Stupid. Won't talk. Will probably feed to spider-thing soon."
+  - *Under pressure:* "Intruders! Intruders in prison! Priestess! Come!"
+  - *Suspicious:* "You show spider sign. No sign, no cell. What you want?"
+  - *Bored:* "Shit. Another day of cells."
 
-**Approved note (Chapter 2).** Still dim, still short sentences, but he is lonely as well as bored, and he has opinions about the job. Broken grammar only where it is funny to say aloud.
+**Fixed lines (canon, from the Chapter 2 draft).** "What you want? Prison is my duty. Maaltok guards. No visitors unless priestess say so." The four prisoner lines, given only when he is fooled or frightened into talking: "Big cyclops. Stupid. Won't talk. Will probably feed to spider-thing soon." "Dead elf. Body starting to smell. Should feed to spider-thing." "Dead bug-thing. Also starting to smell. Should feed to spider-thing." "Failure grimlock. Made priestess angry. Definitely feed to spider-thing." The voice fits them: fragments, dropped articles, "spider-thing", and the repeated "feed".
 
 **Distinct from the prison voices.** Flat and low where Sril is thin and gushing. Fragments with dropped articles, where Gertrude trails off in ellipses and Sril repeats exclamations. He barks demands and never thanks. Sril begs and thanks without stopping. Both refer to themselves by name sometimes, so keep Maaltok to "I" and "my" nearly always, and Sril never to "I".
 
@@ -320,23 +299,11 @@ Note for the DM: the psychic static the profile gives it is felt, never heard. D
 - **Signature phrases:** "Sril is loyal!" "Thank you, thank you!" "...yes?"
 - **Never:** He never says "I", never speaks ill of Lolth, the priestesses or the cult, never blames Ylellith, and never admits that the cultists might truly intend to kill him.
 - **Sample lines:**
-  - *When the door opens:* "Is it finished? Did Sril pass? Oh, he knew it, he said to the wall, he said, any day now."
-  - *About the cell:* "It's a lovely cell. There's one a lot worse. Sril's had it."
-  - *About what he did:* "He thought she was a spill. He got the brush. It was a big spill, yes? Anybody would have got the brush."
-  - *Told that silence is part of the test:* "Oh. *Oh.* Oh, that's clever." And then nothing, with both hands over his mouth, beaming.
-  - *When he learns who they are:* "Bad people! Bad people in here! Sril found them! It was Sril who found them!"
+  - *Greeting:* "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?"
+  - *Business:* "Sril knows the halls. Sril carries things. Sril will do it right this time, yes?"
+  - *Under pressure:* "Intruders! Intruders here! Sril is loyal! Sril is loyal!"
+  - *Of his cell:* "A test, yes. The Queen tests Sril. Sril will pass, yes?"
 
-**Approved note (Chapter 2).** He keeps his "Sril" and his "yes?", with fewer slogans. He is happy, eager and chatty, and that is what is wrong with him.
+**Fixed line (canon, from the Chapter 2 draft).** "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?" The voice is built on it: third person, repeated exclamations, thanks, a closing plea with "yes?".
 
 **Distinct from the prison voices.** High, fast and wheedling where Maaltok is low, slow and flat. Gushing and apologetic, where Maaltok is blunt and never thanks. Never says "I", where Gertrude speaks of nothing else. Exclamations and repeated phrases, where Gertrude trails off in ellipses.
-
-## The passing speakers
-
-These have a scene each and no entry. The silk hums at a lie, so everyone in the building has learned to tell the truth nastily.
-
-- *Makubli, about Torkner:* "I've never seen him run from a fight. I've never seen him at a fight, so I couldn't say."
-- *Torkner, about Makubli:* "He's very loyal. Ask anyone he's worked for. There's a lot of them."
-- *Jolera, asking for someone to go in first:* "Would anyone be honored to lead the way? Anyone? Would anyone be prepared to say they'd be honored?"
-- *Fernitha, with a contract:* "Sign here, here, and there to say you weren't forced. I know. It's just the form."
-- *Fernitha, to Rudolph, low:* "You've signed with somebody already. Don't look round. I can't poach you, so stand over there where I'm not tempted."
-- *Raina Kairls, the last voice in the web:* "...no, he never said who he was and I never asked him twice. He kept his gloves on the whole time, even counting out the money. I'd have sold him the lot, names, tunnels, all of it. He didn't want any of that. He just wanted to know what night."

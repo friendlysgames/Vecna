@@ -66,8 +66,6 @@ The stages are **Quirks** (a difficult man), **Pattern** (the same oddities, aga
 
 Chapter 2 also holds Malaina's private talk with Alustriel. A character who is paying attention, or listening in, can catch pieces of it with a DC 18 Wisdom (Perception) check, as her entry says.
 
-In Chapter 2, Raina Kairls's secret (a man in gloves who gave no name and only wanted to know which night the rite was) points at Kas and proves nothing before Chapter 9. If a character mentions the man in gloves in front of "Mordenkainen", Tasha jokes and asks him to show his gloves. He holds them up and replies: "So somebody else wants him dead. Good. I'd like to buy that man a drink." It is not a tell.
-
 ### Pattern: DC 18
 
 | When | Kind | What happens | Insight |
@@ -171,7 +169,7 @@ He is ready for it. Give the answer for the current stage, then let Alustriel, T
 
 | Stage | He says |
 |---|---|
-| **Quirks** | "You've known me one evening and you don't like me. Join the queue, it starts with her." |
+| **Quirks** | "You've known me an afternoon, and you find me unpleasant. So does everyone. Obviously I must be plotting something." |
 | **Pattern** | "Ask your question, then. The one underneath this one. No? When you have it, come back, and bring evidence. I accept evidence." |
 | **Doubt** | "Damn. Listen. Every general you've killed, I pointed you at. If I served Vecna, I'd be the worst servant he ever had. So tell me whose side you think I'm on." |
 

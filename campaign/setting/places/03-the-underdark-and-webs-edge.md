@@ -36,7 +36,7 @@ The Underdark's natural caverns and passages extend far below the surface, and t
 
 Web's Edge sits in the Underdark, somewhere between **Neverwinter** and the ruins of Hellgate Keep. Magic conceals its exact location, and only Lolth's highest-ranking agents know it exists. It is small and carefully kept, unlike the great drow cities or the crude goblin warrens of the surrounding depths.
 
-Webs stretch through the caverns, where the walls are rough stone and stalactites hang from the ceilings. No natural or magical light shines anywhere inside. A permanent *Nondetection* effect covers the whole complex, so divination magic can't see in from outside or target anyone within. Threads of Ker-arach's silk run through every room and hum when someone lies. The cult calls the threads the Queen's ear, so its operatives speak in careful half-truths. Outside the Sacred Web Hall, **Vecna's Link** is a blind spot that the silk can't hear. The priestesses who run Web's Edge are away in Menzoberranzan until their next attack, so nobody inside can vouch for anyone. **Lolth's Forces** describes the people who hold Web's Edge and the Sacred Web Hall at its heart.
+Webs stretch through the caverns, where the walls are rough stone and stalactites hang from the ceilings. No natural or magical light shines anywhere inside. A permanent *Nondetection* effect covers the whole complex, so divination magic can't see in from outside or target anyone within. **Lolth's Forces** describes the people who hold Web's Edge and the Sacred Web Hall at its heart.
 
 ## In the Hunt
 
