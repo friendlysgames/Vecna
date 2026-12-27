@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs on an ordinary evening after the party's business in Neverwinter is done, when a failed *Wish* pulls the party across the planes into Alustriel's sanctum in Sigil, where three exhausted archmages ask what ties the party to Vecna. In this Event, the party can:
+> This Social Event occurs on an ordinary evening after the party's business in Neverwinter is done, when a failed *Wish* pulls the party across the planes into Alustriel's sanctum in Sigil, where three archmages ask what ties the party to Vecna. In this Event, the party can:
 >
 > - Land in the sanctum and meet Alustriel Silverhand, Tasha and Mordenkainen.
 > - Eat in the parlor and answer, or refuse to answer, Alustriel's question about Vecna.
@@ -17,7 +17,7 @@
 >
 > #### Mordenkainen
 >
-> Mordenkainen is Kas, wearing the *Crown of Lies*. He is not tired, and he leans on the bench because the real archmage would. He gives his one tell of the chapter in the parlor, when he tugs at his collar before answering Alustriel. The collar hides that he has no pulse.
+> Mordenkainen is Kas, wearing the *Crown of Lies*. The failed spell has shaken the other two, and he only acts shaken. He gives his one tell of the chapter in the parlor, when he tugs at his collar before answering Alustriel. The collar hides that he has no pulse.
 >
 > #### The Violet Lines
 >
@@ -34,12 +34,12 @@ Ask each player where their character is this evening and what they are doing, a
 
 The clock is the mantel clock from Anya's house in Neverwinter. It stays in the parlor for the rest of the campaign, and it is the only clock in Sigil that keeps Neverwinter time.
 
-### Three Tired Wizards
+### Three Archmages
 
-The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tasha sits on the floor against a cabinet, and Mordenkainen stands at the workbench. All three have just spent everything they had on the spell. Read the following aloud:
+The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tasha sits on the floor against a cabinet, and Mordenkainen stands at the workbench. The spell has just thrown Alustriel and Tasha off their feet. It has cost one of them a 9th-level spell slot and the three of them nothing else, so the party has landed in front of three archmages with nearly all their power. They have no reason to be afraid of anyone here, and they act like it. Read the following aloud:
 
 > [!readaloud]
-> Brass lamps light a long room of flagstones, with cabinets along the walls and a slanted table in the far corner. A low stone step runs along the foot of a workbench on the east side. Beside the ring kneels a woman with long wavy silver hair, a thin circlet on her brow and a gold staff in her hand, breathing as though she has run up a flight of stairs.
+> Brass lamps light a long room of flagstones, with cabinets along the walls and a slanted table in the far corner. A low stone step runs along the foot of a workbench on the east side. Beside the ring kneels a woman with long wavy silver hair, a thin circlet on her brow and a gold staff in her hand that is still smoking at the tip.
 >
 > Against a cabinet on the floor sits a tall woman with dark red hair under a wide black hat, its tip folded crooked, with a notebook open on her knees. At the workbench stands a bald man with a waxed mustache and a pointed beard, in a long blue tunic with a high collar, one gloved hand on the bench.
 >
@@ -82,11 +82,15 @@ If nobody answers, read the following aloud:
 If a character has drawn a weapon, read the following aloud:
 
 > [!readaloud]
-> The woman on the floor looks at the weapon and goes back to her notebook.
+> The woman on the floor looks at the weapon, and then at the ring.
 >
-> > "What's that for? We've got nothing left."
-> >
-> > "Tasha." Alustriel doesn't look away from you. "You may keep that in your hand if you would rather. Nobody here will try to take it."
+> > "Don't wave that over the circle, it hasn't finished."
+>
+> Alustriel has not moved her staff.
+>
+> > "You may keep that in your hand if you would rather. I would only ask you to step out of the ring first."
+
+If a character attacks, Alustriel puts a *Wall of Force* between them and everybody else, finishes her sentence and lets the wall drop when the weapon does. Nobody in the room hits back.
 
 Alustriel takes up the clock and leads the way through the pillars into **S2: Parlor**. Tasha follows with her notebook, and Mordenkainen comes last. Read the following aloud:
 
@@ -111,9 +115,9 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 
 > [!social]**The Host**
 >
-> Alustriel Silverhand (Chaotic Good, Human, she/her) :: A calm, exhausted host who sees to her guests before she asks them anything.
+> Alustriel Silverhand (Chaotic Good, Human, she/her) :: A calm, courteous host who sees to her guests before she asks them anything.
 >
-> Alustriel has nothing left after the *Wish* and says so, plainly. She sits when the party sits, speaks to everyone in the same courteous voice and finishes her sentences, and she grows quieter and more polite as things get worse. She does not joke, and she does not press a character who stays silent. She will not describe the city beyond its name.
+> Alustriel is one of the most powerful people the party will ever meet, and she has no need to mention it. She sits when the party sits, speaks to everyone in the same courteous voice and finishes her sentences, and she grows quieter and more polite as things get worse. She does not joke, and she does not press a character who stays silent. She will not describe the city beyond its name.
 >
 > Conversation topics Alustriel is willing to discuss include:
 >
@@ -183,9 +187,13 @@ The wizards then answer whatever the party asks, and neither of them presses the
 
 > [!qna]**Can you cast it again?**
 >
-> > "No," says Alustriel. "It will be a month at least before any of us can try."
+> > "We could," says Alustriel. "I don't believe it would end differently."
 > >
-> > "And I'm not going near it till I know what it did," says Tasha.
+> > "It wouldn't. It couldn't see him," says Tasha. "That's what went wrong. You point it at Vecna and there's nothing there, so it took the next thing it could find. Do it again and we'd just get you again."
+
+> [!qna]**Why don't you deal with him yourselves?**
+>
+> > "Because he would see us coming," says Alustriel. "He knows all three of us. I will show you what I mean on the map, after you have eaten."
 
 > [!qna]**Who is he?**
 >
@@ -248,7 +256,7 @@ If the party stays, Alustriel keeps the doorknob in her pocket and gives it, wit
 
 ## Overview
 
-A failed *Wish* pulls the party into a house in Sigil, where three exhausted archmages ask whether any of them has a tie to Vecna.
+A failed *Wish* pulls the party into a house in Sigil, where three archmages ask whether any of them has a tie to Vecna.
 
 ## Summary
 

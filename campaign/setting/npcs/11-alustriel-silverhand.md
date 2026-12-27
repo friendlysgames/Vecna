@@ -24,7 +24,7 @@ Some months before the party's story begins, Alustriel noticed a disturbance in 
 
 She sent summons to Mordenkainen and to Tasha. The Witch Queen of Prismeer answered hers by sending a younger version of herself, taken from the time when she was simply Tasha. This Tasha arrived in Sigil weeks before the party and took a room in the sanctum. A reply in Mordenkainen's name came from Kas, who had intercepted the message, and Alustriel welcomed him as she would have welcomed the real archmage. He was a little gruffer than she remembered, and she put it down to the strain of the times and to a long life in which stubborn people grow more so. His advice against scrying Vecna directly, since the lich would feel it and turn on them, struck her as exactly what the real Mordenkainen would say.
 
-When the backlash of the ritual in Neverwinter reached Sigil, she and Tasha agreed to the gambit that Kas had shaped, a *Wish* of unprecedented scope meant to sever Vecna's hold on his network. Alustriel weighed the cost for most of a night and judged that waiting would cost more. The casting left all three of them exhausted.
+When the backlash of the ritual in Neverwinter reached Sigil, she and Tasha agreed to the gambit that Kas had shaped, a *Wish* of unprecedented scope meant to sever Vecna's hold on his network. Alustriel weighed the cost for most of a night and judged that waiting would cost more. It failed because it could not find Vecna at all. She could cast it again, and she sees no reason to think it would find him a second time.
 
 ## Personality
 

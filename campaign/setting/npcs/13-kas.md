@@ -60,7 +60,7 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 ## Roleplaying
 
 - **Resonance.** The impostor. The players should first see the gruff, slightly arrogant but brilliant archmage Mordenkainen. Subtle off notes in his behavior show the vampire lord beneath: a flash of predatory stillness, an uncharacteristic eagerness for the general hunt, a hint of cruelty in his humor, and a habit of tugging at his collar.
-- **Emotions.** As Mordenkainen, he feels impatience, intellectual pride and feigned exhaustion. As Kas, he feels hatred for Vecna, ambition, cunning and a predator's focus.
+- **Emotions.** As Mordenkainen, he feels impatience, intellectual pride and a feigned weariness with explaining himself. As Kas, he feels hatred for Vecna, ambition, cunning and a predator's focus.
 - **Motivations.** He wants to dismantle Vecna's power base using the party as his weapon. He wants to position himself to usurp Vecna's ritual at the final moment. He wants to achieve ultimate victory over his ancient rival at last.
 - **Inspirations.** Palpatine (Star Wars) for his masterful manipulation from a position of trust. Khan Noonien Singh (Star Trek) for his immense ego and single-minded vendetta.
 

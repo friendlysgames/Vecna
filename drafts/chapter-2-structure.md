@@ -142,7 +142,7 @@ If a table wants more, drop Spider Climb from the shelf's loan and give the *Sli
 
 ### Backstory outline (DM prose)
 
-1. **The Wish.** The ritual in Neverwinter sent a backlash through the multiverse. Alustriel, Tasha and "Mordenkainen" cast a *Wish* of unprecedented scope to cut Vecna's hold on his network. It failed to find him and latched onto the party's Link. All three are drained for weeks, and none can cast it again.
+1. **The Wish.** The ritual in Neverwinter sent a backlash through the multiverse. Alustriel, Tasha and "Mordenkainen" cast a *Wish* of unprecedented scope to cut Vecna's hold on his network. It failed to find him and latched onto the party's Link. It cost them one spell slot. They could cast it again, and it would only find the party again.
 2. **The three.** Alustriel hosts. Tasha is an earlier version of herself and does not know it (user ruling). "Mordenkainen" is Kas under the *Crown of Lies*. He shaped the *Wish* and knew it would find the party, and he turns the council to the hunt (entry 13).
 3. **The generals.** Vecna's generals, each a node in a web of power for the Ritual of Remaking. The wizards found one light on the map table: Ker-arach, in the Underdark. After this, the Link guides the party.
 4. **Web's Edge.** A hidden sanctum of Lolth's cult. The priestesses are in Menzoberranzan until the attack, so nobody can vouch for anybody (facts). Ylellith, a yochlol, runs the place. Ker-arach hangs in the web and listens to every secret the cult speaks aloud, and passes each to Vecna. The cult believes the web is the Queen's gift and does not know whom it serves.
@@ -200,12 +200,12 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
 
 ### Event 1: The Answer to a Wish
 
-- **Scenes (H3):** The Pull; Three Tired Wizards; The Question.
+- **Scenes (H3):** The Pull; Three Archmages; The Question.
 - **Where:** S3, then S2.
 - **Before the session.** The DM asks Anya's player, away from the table, the planted question in `kas-timeline.md` section 4: what did she ask the archmage when he called on her father? The DM uses whatever she answers, and then tells her the archmage's side, which is fixed in the same section.
 - **Trigger and staging (plan, new).** The DM asks each player where their character is this evening and what they are doing, and does not say why. The text decides nothing for any character. Then the *Wish* pulls them, with everything they own, wherever it was. A mantel clock comes too, still ticking: the mantel clock from Anya's house in Neverwinter (proposed). It stays in the parlor for the whole campaign and is the only clock in Sigil that keeps Neverwinter time (proposed).
 - **Beats, in order.**
-  1. The party lands in the violet circle in S3. Alustriel is on one knee beside it. Tasha sits on the floor against a cabinet. "Mordenkainen" stands with a gloved hand on the workbench. All three are exhausted, and he pretends to be.
+  1. The party lands in the violet circle in S3. Alustriel is on one knee beside it. Tasha sits on the floor against a cabinet. "Mordenkainen" stands with a gloved hand on the workbench. The failed spell has thrown the two women off their feet, and he acts shaken too. None of them has lost any power that matters.
   2. Tasha speaks first. She is dismayed at what the *Wish* gave them. She does not look up from her notes unless a character says something that interests her.
   3. Alustriel raises one hand and the room quiets. She gives her name, asks whether anyone is hurt, and leads everybody to S2, where food and water are set out.
   4. **The tell, the only one in the chapter.** In S2 Alustriel asks "Mordenkainen" how he is bearing up. He tugs at his collar first. Then: "Well enough. Sit them down and let's begin." The narration shows the act and comments on nothing.
@@ -221,7 +221,8 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
 |---|---|---|
 | Where are we? | Alustriel: her sanctum in Sigil, the City of Doors. She explains the name once. She does not describe the city. | (entry 11) |
 | What did you do to us? | Tasha: a *Wish* meant to cut Vecna's hold on his network, which found the Link instead. She says it plainly, and that it was expensive | (design) |
-| Can you cast it again? | Alustriel: no, not for weeks, and neither can the others | (entry 11) |
+| Can you cast it again? | Alustriel: they could, and it would end the same way. Tasha: it couldn't see Vecna, so it took the next thing it found | (user ruling) |
+| Why don't you deal with him yourselves? | Alustriel: he knows all three of them and would see them coming. She shows them on the map, in Event 2 | (user ruling) |
 | Who is he? | Alustriel: Mordenkainen of Oerth, an old ally. Tasha adds that he is reckless, in front of him. He lets it pass | (entries 11, 12) |
 | What is the clock? | Alustriel: it came with you. She has no idea whose it is. Tasha says it is on time, which is more than she can say for anything else here | (proposed) |
 | Can we go home? | Yes, tonight, whenever they like | (design) |
@@ -231,7 +232,7 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
 - **Outcomes:** none.
 - **Next Steps:** Event 2.
 - **Link:** slot L4 begins here: the four violet lines.
-- **Overview / Summary:** "The party answers a call it never heard." / "A *Wish* meant for Vecna found us instead. Three exhausted archmages in Sigil asked whether any of us had a tie to him."
+- **Overview / Summary:** "The party answers a call it never heard." / "A *Wish* meant for Vecna found us instead. Three archmages in Sigil asked whether any of us had a tie to him."
 
 ### Event 2: The Map Table
 
@@ -242,7 +243,7 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
   2. **The argument.** Three positions, in this order: Alustriel, who says what he is asking of them and hates asking it. Tasha, who says the plan is sound and the people are unproven. "Mordenkainen", who says that nobody can reach Vecna, so they should take away what he is standing on. They talk over each other. The party can cut in at any point, and each question below has its own short answer.
   3. **The name.** Nobody says "Ritual of Remaking" until Anya's player does. If she never does, "Mordenkainen" gives the name as what the cultists call it.
   4. **If Anya tells what she read.** If her player says what she read in the forbidden text, Alustriel worries for her, Tasha is delighted and asks how much, and "Mordenkainen" asks her to write down every word. Mark **TEXT TOLD**. The text decides nothing for her. Payoff (proposed): in Chapter 9 he thanks her for explaining how it was built.
-  5. **Why us.** The light on the map. The *Wish* has drained the three of them for weeks. They sent three agents to that cult, and all three were caught the first time they opened their mouths. Nobody knows how. Alustriel names them: Corin Hale, Mirri Tolland and Dessa Farrow (proposed).
+  5. **Why us.** It isn't that they're too weak. They're archmages with nearly all their power (user ruling), and the reasons are these. First, the generals are hidden from their magic: the light on the map goes out when the party steps away from it, and one of the wizards standing in that tunnel would find a blank wall. Second, Vecna knows all three of them. If one of them walks up to a general, he learns that the hunt has begun and warns the rest, and nobody has ever heard of the party. Third, they sent three agents to that cult, and all three were caught the first time they opened their mouths. Nobody knows how. Alustriel names them: Corin Hale, Mirri Tolland and Dessa Farrow (proposed).
   6. **The Chime.** "Mordenkainen" takes the *Chime of Exile* from her cabinet. Alustriel offers it to the party and says it is for Vecna, at the end. The party leaves with it (Anya carries it, per `treasure-plan.md`).
   7. **The offer.** Alustriel asks them to go. Pay is a home in the sanctum and the shelf in Event 3, and no gold.
 - **Topics (qna).**
