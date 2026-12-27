@@ -4,7 +4,7 @@
 >
 > This Social Event occurs on an ordinary evening after the party's business in Neverwinter is done, when a failed *Wish* pulls the party across the planes into Alustriel's sanctum in Sigil, where three archmages ask what ties the party to Vecna. In this Event, the party can:
 >
-> - Land in the sanctum and meet Alustriel Silverhand, Tasha and Mordenkainen.
+> - Land in the sanctum and meet Alustriel Silverhand, Tasha and Mordenkainen, whom Anya knows on sight.
 > - Eat in the parlor and answer, or refuse to answer, Alustriel's question about Vecna.
 > - Ask where they are, what was done to them and who the three are.
 > - Go home at once by the dais, with a doorknob that opens the way back.
@@ -41,8 +41,33 @@ The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tas
 > [!readaloud]
 > Brass lamps light a long room of flagstones, with cabinets along the walls and a slanted table in the far corner. A low stone step runs along the foot of a workbench on the east side. Beside the ring kneels a woman with long wavy silver hair, a thin circlet on her brow and a gold staff in her hand that is still smoking at the tip.
 >
-> Against a cabinet on the floor sits a tall woman with dark red hair under a wide black hat, its tip folded crooked, with a notebook open on her knees. At the workbench stands a bald man with a waxed mustache and a pointed beard, in a long blue tunic with a high collar, one gloved hand on the bench.
+> Against a cabinet on the floor sits a tall woman with dark red hair under a wide black hat, its tip folded crooked, with a notebook open on her knees. At the workbench, half turned away, stands a bald man with a waxed mustache and a pointed beard, in a long blue tunic with a high collar, one gloved hand on the bench.
+
+#### Anya Knows Him
+
+Stop here and turn to Anya's player before anybody in the room speaks. Read the following aloud to them, in front of everyone:
+
+> [!readaloud]
+> Anya, you know that man. You were a child the last time you saw him, sitting in your father's study with his cloak still on, and he hasn't aged a day. It's the same mustache, the same earring and the same way of looking at a room as if he had been asked to mark it. That is Mordenkainen of Oerth. He is standing ten feet away from you.
+
+Ask, "What do you do?" and give the player as long as they want. Let her have the scene to herself before the wizards start talking.
+
+If Anya speaks to him or says his name, he turns round, which he does for nobody else in this room. Read the following aloud:
+
+> [!readaloud]
+> The bald man looks her over, and it takes him a moment.
 >
+> > "Hyalma's girl. Yes. You asked too many questions. Don't stop."
+>
+> "Is this her?" says the woman with the staff. She sounds pleased. "You told that story at my table."
+
+He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. Kas knows about the visit only because Alustriel has repeated the story to him. A character who asks Alustriel about it later learns that Mordenkainen told it to her years ago.
+
+If Anya says nothing, he gives no sign that he knows her. The same answer is waiting whenever she brings it up.
+
+When Anya's moment is over, read the following aloud:
+
+> [!readaloud]
 > The woman on the floor stares at you, and then at the woman with the staff.
 >
 > > "What's that? Who are they? Alustriel, what did you do at the end? You changed something."
@@ -55,7 +80,7 @@ The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tas
 >
 > > "Please stay where you are for a moment. My name is Alustriel Silverhand, and this is my home. A spell of ours brought you here by mistake. Is anyone injured?"
 
-Mordenkainen says nothing in this room. He watches the party from the bench and does not move. What happens next depends on the party, so use every passage below that applies.
+Mordenkainen says nothing in this room to anyone but Anya. He stays at the bench with his back half turned. What happens next depends on the party, so use every passage below that applies.
 
 If a character is hurt and says so, read the following aloud:
 
@@ -136,7 +161,7 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 >
 > Mordenkainen (Neutral Evil, Human vampire lord, he/him) :: Kas, wearing the *Crown of Lies*, in the part of an impatient archmage of Oerth.
 >
-> He takes a seat with its back to the wall, counts the room and answers in a few words. He says nothing about himself. He does not mention the meeting in Anya's father's study unless Anya does.
+> He takes a seat with its back to the wall, counts the room and answers in a few words. He says nothing about himself. He does not mention the meeting in Anya's father's study unless Anya speaks to him first, as **Anya Knows Him** describes.
 
 ### The Question
 
@@ -232,12 +257,6 @@ The wizards then answer whatever the party asks, and neither of them presses the
 > Alustriel glances toward the dais.
 >
 > > "Yes. Tonight, if that is what you want. I would ask you to hear us first, but I will not keep you here."
-
-> [!qna]**The meeting in the study?**
->
-> If Anya says that she met him once, when he called on her father, he answers her and no one else.
->
-> > "Hyalma's girl. Yes. You asked too many questions. Don't stop."
 
 ### Going Home
 
