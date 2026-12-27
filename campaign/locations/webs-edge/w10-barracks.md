@@ -35,19 +35,19 @@ The grimlocks keep Web's Edge running, hauling water, scraping bones from the fo
 >
 > Old Nessa pushes an extra wooden bowl forward.
 >
-> > "Fungus stew and lizard trimmings, so it ain't much, but it's hot. Sit down and take a bowl if you're resting, and I'll clear you a dry corner."
+> > "Fungus stew and lizard trimmings, so it ain't much, but it's hot. Sit down, grab a bowl if you're resting, I'll... well, I'll clear you a dry corner."
 
 > [!qna]**Who is locked in the cells?**
 >
 > Ott sets his spoon down.
 >
-> > "Sril. He swept the hall. Thought the wax lady was grease and took a brush to her. We saw them haul him off, and nobody opened their mouth. Not me, anyway."
+> > "Sril. He swept the hall. Thought the wax lady was grease, took a brush to her. We saw them haul him off and nobody said a word. I didn't, anyway, just kept..."
 
 > [!qna]**Whose desk is that against the east wall?**
 >
 > Blan nods back toward the barracks.
 >
-> > "Absent priestess's. Away in Menzoberranzan. Drawer's rigged to sting, so I sweep past it and keep my hands off."
+> > "Absent priestess's, she's away in Menzoberranzan. Drawer's rigged to sting, or, well, something sharp in there, so I just sweep past and keep my hands off."
 
 > [!qna]**How do you deal with the lizards?**
 >

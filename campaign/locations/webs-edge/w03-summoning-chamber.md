@@ -13,7 +13,7 @@
 >
 > A deep-gnome woman with dark circles under her eyes kneels beside the chalk ring, rubbing both palms over her face. When she hears boots, she scrambles up and points at the five unlit candles.
 >
-> > "Oh, good, more hands. Come on, take a candle. I've been awake since yesterday and I can't hold five flames at once."
+> > "Oh, good, more hands. Come on, grab a... no, wait, take a candle, not the oils. I've been awake since yesterday and I can't... I can't hold five flames at once, can I?"
 
 **Grottenelle Stonecutter** is exhausted and desperate to finish her summoning of a **Glabrezu** demon before the war council marches. She does not stop to check papers because the ritual needs five pairs of hands right now. From anywhere inside the pentagram, characters can clearly hear the war council arguing in **W7** around the northeast bend.
 
@@ -33,25 +33,25 @@
 >
 > She trims a stray sliver of wick with her *Dagger +2*.
 >
-> > "A glabrezu, if I ever get five idiots to stand still at the points. The council wants muscle before we move, and nobody in there will spare me a single body."
+> > "A glabrezu, if I ever get five... five bodies to stand still at the points. The council wants muscle before we move, and nobody in there will spare me a single... I mean, they just sit there arguing."
 
 > [!qna]**What is the arguing around the corner?**
 >
 > She nods toward the open northeast corner.
 >
-> > "Stuck since yesterday. Nobody wants to walk in first, and nobody can lie about it with the ear overhead. Lower your voice unless you want Jolera in here too."
+> > "Been stuck since yesterday. Nobody wants to go in first, and nobody can lie about it with the... you know, the ear overhead. Keep it down, or Jolera'll come stomping in here and..."
 
 > [!qna]**Can we take some of that black wax?**
 >
 > She waves a chalk-stained hand toward the southwest table.
 >
-> > "Why, are you short on a seal for one of Fernitha's papers? Take a scrap for the wicks or the chits, just don't spill my oils or I'll skin you."
+> > "What, short on a seal for Fernitha's papers? Look, take a scrap if you need it, wicks or chits, whatever, just... hang on, don't knock the oils over, alright? Don't touch the oils."
 
 > [!qna]**Will you sign a chit as a witness?**
 >
 > She sways on her heels.
 >
-> > "Bring the paper from Fernitha and I'll sign it. Just grab a candle first. I'm not signing a damn thing while my circle sits cold."
+> > "Bring the paper over and I'll sign it. No, wait, grab a candle first, then the paper. I'm not signing a damn thing while my circle just... sits here cold."
 
 ### The Pentagram and the Glabrezu
 

@@ -15,7 +15,7 @@ At the 10-foot gap from **W1**, or on stepping inside:
 >
 > Two figures kneel on opposite sides of the room, facing each other with their palms pressed flat together as if praying. One is a hobgoblin in dark oiled leather with a spider pin on his chest. The other is a gray-skinned duergar in soot-dark robes, his beard trimmed square. Both turn toward the gap when they hear footsteps. The hobgoblin gets up first.
 >
-> > "The Spider Queen smiles on you. Which of us did they send you to watch? Might as well tell me now."
+> > "The Spider Queen smiles on you. Look, which of us did they send you to watch? I mean, it's him, isn't it, or... well, might as well tell me."
 
 Makubli and Torkner hate each other deeply and were assigned to this shrine specifically to keep an eye on one another. Because the silk hums whenever someone lies, neither man can risk an open insult that might be called disloyal. Instead, they trade stiff, poisonous truths all day while pretending to pray.
 
@@ -53,13 +53,13 @@ Makubli and Torkner hate each other deeply and were assigned to this shrine spec
 >
 > Makubli glances up at the silk overhead.
 >
-> > "They're waiting in Menzoberranzan until the attack starts. Which leaves us to vouch for ourselves, and I haven't heard anyone here rush to do it for Torkner."
+> > "They're waiting in Menzoberranzan until the attack starts. So we're left vouching for ourselves, and, well... I haven't heard anyone rushing to speak up for Torkner, anyway."
 
 > [!qna]**Will one of you witness a chit for Fernitha?**
 >
 > Torkner grunts.
 >
-> > "Ten minutes out of this room? Fine. I'll sign the bloody paper. Don't expect me to vouch for what you're carrying."
+> > "Ten minutes out of this room? Fine. Uh, yeah, I'll sign the bloody paper. Just don't expect me to vouch for whatever's in those packs, I'm not... look, I'll sign it."
 
 ### Getting Past Makubli and Torkner
 
