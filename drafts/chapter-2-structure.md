@@ -210,7 +210,8 @@ Every event page ends with `## Overview` and `## Summary`. Scene headings are in
   3. Alustriel raises one hand and the room quiets. She gives her name, asks whether anyone is hurt, and leads everybody to S2, where food and water are set out.
   4. **The tell, the only one in the chapter.** In S2 Alustriel asks "Mordenkainen" how he is bearing up. He tugs at his collar first. Then: "Well enough. Sit them down and let's begin." The narration shows the act and comments on nothing.
   5. **The question.** Alustriel asks whether any of them has a tie to Vecna. If a character says yes, she understands at once. If nobody does, Tasha points at the four thin violet lines still running from the circle to each character, so the wizards learn of the Link either way.
-  6. **Anya's meeting.** "Mordenkainen" does not mention the meeting in her father's study unless Anya does. If she does, he gives the fixed answer in `kas-timeline.md` section 4: he places her as Hyalma's girl, says she asked too many questions and tells her not to stop.
+  6. **Anya knows him on sight** (user ruling). The moment comes straight after the three are described and before anyone speaks. The DM reads what she recognizes to her player and asks what she does.
+     **The meeting.** "Mordenkainen" does not mention the meeting in her father's study unless Anya does. If she does, he gives the fixed answer in `kas-timeline.md` section 4: he places her as Hyalma's girl, says she asked too many questions and tells her not to stop.
   7. The party is told they are free to go home tonight and is shown how: the dais, and the doorknob in Event 2.
 - **Checks.**
   - **Insight DC 16** (Link gives Advantage), on the collar: "Mordenkainen" would rather not be asked how he feels. On a failure the character learns that he is tired and impatient, which is also true.
