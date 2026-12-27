@@ -18,7 +18,7 @@ Umberto Noblin is alone in there and has been for four nights. The cell is 15 fe
 When the door opens, read the following aloud:
 
 > [!readaloud]
-> The whole back wall is weeping, and the water has worn itself a channel to a drain in the corner. An elderly gnome has dragged his mattress to the only dry patch in the room, which is a little smaller than the mattress. He sits in the exact middle of it with his knees up and a gray blanket pulled over his head like a hood, and a beard to match pokes out underneath. On the wall beside him the cult has painted a staring eye, and he has corrected it in chalk, with an arrow and the word "LEFT."
+> The whole back wall is weeping, and the water has worn itself a channel to a drain in the corner. An elderly gnome has dragged his mattress to the only dry patch in the room, which is a little smaller than the mattress. He sits in the exact middle of it with his knees up and a gray blanket pulled over his head like a hood, and he looks out from under it over the top of his spectacles. On the wall beside him the cult has painted a staring eye, and he has corrected it in chalk, with an arrow and the word "LEFT."
 >
 > > "I don't want the soup. You can take it back, I didn't eat the last one either. I want a... oh. You're not them. Who are you? Are you here to let me out?"
 

@@ -26,7 +26,7 @@ She had been wary of "Mordenkainen" from the day he arrived. Alone in a corridor
 
 ## Personality
 
-Malaina appears as a friendly, capable woman of middle years who is comfortable in her own skin, with gray coming into her dark hair, a scar through one eyebrow and the plain dark clothes of someone who expects to have to climb something. She greets strangers warmly and listens to their reports with real attention, and she is a loving and supportive partner to Alustriel in every way that matters to her. She is no cosmic power beside the archmages she lives among, and she does not pretend to be one.
+Malaina appears as a friendly, capable woman of middle years who is comfortable in her own skin. She has dark brown skin, a wide smile and long braids strung with gold beads, shaved close at the sides, and she wears a blue coat over the bracers and strapped boots of someone who expects to have to climb something. She greets strangers warmly and listens to their reports with real attention, and she is a loving and supportive partner to Alustriel in every way that matters to her. She is no cosmic power beside the archmages she lives among, and she does not pretend to be one.
 
 Her adventurer's instincts remain sharp, and she is constantly assessing threats, whether or not anyone has asked her to. Unafraid of conflict, she approaches it with caution and planning and prefers to gather information before she acts. She chooses the chair that faces the door, counts who is sitting beside whom, and notices who leaves a room first. When something does not add up, she watches it for hours before she says a word.
 

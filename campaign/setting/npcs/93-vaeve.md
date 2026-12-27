@@ -3,12 +3,12 @@
 > [!gamemaster]**DM's Summary**
 >
 > - **Role:** A neutral bystander in the war on Carapace Ridge. She waits out the first fight, tells the party what she knows of the three armies and asks them to bring her sister out of the Ruinous Citadel.
-> - **Identity:** A neutral drow mage, she/her, the identical twin of **Naxa**. Silver hair braided back, travel leathers worn pale at the seams.
+> - **Identity:** A neutral drow mage, she/her, the identical twin of **Naxa**. Long white hair worn loose under a circlet with a red stone, black leathers worn pale at the seams.
 > - **Affiliation:** None. She serves no army and no god, and she is loyal to her sister and her enclave alone.
 > - **Featured in:** **The War of Pandesmos** (Chapter 10), **Pandesmos**.
 > - **Stat block:** **Drow Mage**. The chapter that uses her owns the statistics.
 
-Vaeve is a drow mage from a small enclave hidden in the Underdark beneath **Neverwinter**, and she is the more cautious of a pair of identical twins. She came to **Pandesmos** with her sister **Naxa** for magical components of a potency that few planes can supply, and she stayed to win back a family cloak that a thief had carried off to the front. Her silver hair is braided back and her leathers are worn pale at the seams. She carries herself like an envoy who expects every conversation to be a negotiation and has prepared for it. She owes nothing to the vampire who cheated her or to the army that defends the ritual site, and nothing to the Spider Queen whose priestesses drove her forebears into exile. What she wants is her sister alive and the cloak in her hands, and after that a road home.
+Vaeve is a drow mage from a small enclave hidden in the Underdark beneath **Neverwinter**, and she is the more cautious of a pair of identical twins. She came to **Pandesmos** with her sister **Naxa** for magical components of a potency that few planes can supply, and she stayed to win back a family cloak that a thief had carried off to the front. Her long white hair hangs loose under a circlet with a red stone, and her black leathers are worn pale at the seams. She carries herself like an envoy who expects every conversation to be a negotiation and has prepared for it. She owes nothing to the vampire who cheated her or to the army that defends the ritual site, and nothing to the Spider Queen whose priestesses drove her forebears into exile. What she wants is her sister alive and the cloak in her hands, and after that a road home.
 
 ## Background
 

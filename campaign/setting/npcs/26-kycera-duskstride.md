@@ -8,7 +8,7 @@
 > - **Featured in:** **The Lambent Zenith's Last Voyage** (Chapter 3), **The Astral Sea**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Kycera Duskstride is the second mate of the spelljamming galleon *Lambent Zenith*, a tall orc woman with a face marked by old scars, black leather armor and a gold crescent moon tattooed in a ring around her left eye. She was a pirate and an assassin in her early years, and she has spent the years since atoning for them aboard a ship devoted to hope, community and order. Since the *Zenith* broke apart on the corpse of the dead god Havock, she has kept the survivors fed from the galley of the stern section, although hunger does not reach anyone in the timeless Astral Sea. The crew treats her stew as a comfort owed to the living, and she treats the crew as her charge. She is blunt, practical and slow to trust any stranger who asks about the ship's wards, which she helped to design.
+Kycera Duskstride is the second mate of the spelljamming galleon *Lambent Zenith*, a tall, gray-skinned orc woman with loose white hair, a purple embroidered coat gone ragged at the hem and a stained green apron tied over it. She was a pirate and an assassin in her early years, and she has spent the years since atoning for them aboard a ship devoted to hope, community and order. Since the *Zenith* broke apart on the corpse of the dead god Havock, she has kept the survivors fed from the galley of the stern section, although hunger does not reach anyone in the timeless Astral Sea. The crew treats her stew as a comfort owed to the living, and she treats the crew as her charge. She is blunt, practical and slow to trust any stranger who asks about the ship's wards, which she helped to design.
 
 ## Background
 

@@ -28,7 +28,7 @@ When the backlash of the ritual in Neverwinter reached Sigil, she and Tasha agre
 
 ## Personality
 
-Alustriel appears as a tall, graceful woman in her late thirties, with silver hair that seems to shimmer with its own light, and she favors blue robes embroidered with silver stars. She is renowned for her dinner parties, at which she has hosted everyone from merchant princes to exarchs of various deities, and she is known to care for people of no power or influence as warmly as for those who hold both. She greets strangers as friends and makes few demands of them before they have eaten.
+Alustriel appears as a tall, graceful woman in her late thirties, with brown skin and long silver hair that seems to shimmer with its own light. She favors pale blue gowns with long, gold-edged sleeves, and she carries a staff topped with a golden unicorn's head. She is renowned for her dinner parties, at which she has hosted everyone from merchant princes to exarchs of various deities, and she is known to care for people of no power or influence as warmly as for those who hold both. She greets strangers as friends and makes few demands of them before they have eaten.
 
 She is patient and slow to anger, and her serenity holds even then, so that only those who know her well can tell she is upset. When she is roused to action she is terrifyingly powerful, and those who have seen it describe the calm before it as the more alarming part. She prefers to command and to guide, giving others the means to act instead of solving every problem herself. She meets setbacks with resolve and has never been known to despair. When a room grows loud she raises a single hand, the room goes quiet, and she turns to whoever speaks next as though nobody else were waiting.
 
