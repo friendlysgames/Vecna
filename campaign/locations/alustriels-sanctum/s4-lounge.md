@@ -1,9 +1,9 @@
 # S4: Lounge
 
 > [!readaloud]
-> At the top of the grand stair, this wide, eight-sided lounge opens out in warm light from stone fireplaces in the west and east walls. In the middle stands a large oval table inlaid with an eight-pointed star, ringed by chairs for a full household. Two curved purple sofas sit nearby with three long blue sofas and two matching blue armchairs, arranged around the hearths.
+> At the top of the grand stair, this wide, eight-sided lounge opens out in firelight from stone hearths in the west and east walls. In the middle stands a large oval table inlaid with an eight-pointed star, ringed by chairs for a full household. Two curved purple sofas sit nearby with three long blue sofas and two matching blue armchairs, arranged around the hearths.
 >
-> On the south side, two carved statues of dancers stand against the paneled wall. In the northwest corner, a single closed door leads into a small storeroom, and the grand stair descends along the middle of the north side.
+> On the south side, two carved statues of dancers stand against the paneled wall. In the northwest corner, a single closed door leads into a storeroom, and the grand stair descends along the middle of the north side.
 
 This eight-sided room measures 75 feet across and 50 feet deep, crowning the top floor of the sanctum directly above **S2: Parlor**. The only ways out are the grand stair descending north to S2 and the single unlocked door in the northwest corner leading into a 15-by-10-foot storeroom stocked with spare linens, candles, stacked plates, and extra firewood.
 
@@ -19,7 +19,7 @@ During **A Night in the Sanctum**, Alustriel hosts supper around the oval table 
 >
 > Alustriel Silverhand (Chaotic Good, Human, she/her) :: A weary host making sure her guests are fed before sending them underground.
 >
-> Alustriel sits at the head of the oval table in her pale blue robes, ladling stew and passing warm bread while Tasha eats hunched over her plate and "Mordenkainen" keeps his glass half-full. When anyone glances at the empty chair beside her, Alustriel explains that it belongs to her wife, Malaina, who is away in Waterdeep.
+> Alustriel sits at the head of the oval table in pale blue robes, ladling stew and passing bread. Tasha eats hunched over her plate. "Mordenkainen" keeps his glass half-full. If anyone glances at the empty chair beside Alustriel, she explains that it belongs to her wife, Malaina, who is away in Waterdeep.
 >
 > Conversation topics Alustriel is willing to discuss at supper include:
 >
@@ -29,16 +29,14 @@ During **A Night in the Sanctum**, Alustriel hosts supper around the oval table 
 
 > [!qna]**Whose chair is empty?**
 >
-> Alustriel sets the serving spoon down beside the empty wooden chair and gives a small, practiced smile.
+> Alustriel leaves the serving spoon beside the empty chair.
 >
 > > "That's Malaina's place. She's my wife, and she's in Waterdeep for a few days on business of her own, so I left the chair where it belongs. She'll be cross when she gets back and hears she missed the excitement."
 
 > [!qna]**Where should we sleep tonight?**
 >
-> She gestures loosely toward the three blue sofas set near the fireplaces.
->
-> > "I'm afraid the guest room off the workspace only holds one narrow bed, so it won't do for all of you. Please, take whichever sofas you like up here by the fires. The house is quiet after dark, and nobody is going to bother you."
+> > "I'm afraid the guest room off the workspace only holds one narrow bed, so it won't do for all of you. Take whichever sofas you like up here by the fires. Nobody's going to wake you up here."
 
 ### A Sack of Salt: Homecoming Supper
 
-During **A Sack of Salt**, Malaina van Talstiv joins the household around this table for supper on the evening the party returns from Web's Edge. Refer to the **A Sack of Salt** Event for her dialogue and the evening's events.
+During **A Sack of Salt**, Malaina van Talstiv joins the household around this table for supper on the evening the party returns from Web's Edge; her dialogue is in that event.

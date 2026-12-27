@@ -1,15 +1,15 @@
 # S3: Workspace
 
 > [!readaloud]
-> Flagstones replace the polished marble in this east bay, worn smooth around the working areas and faintly dusted with chalk near the northwest corner. There, a violet circle about twelve feet across marks the floor, carrying a lingering scent of burnt cedar and sour iron. A long wooden workbench stretches down the entire east wall, backed by closed cabinets along both the north and east walls.
+> Flagstones replace the polished marble in this east bay, worn smooth around the working areas and dusted with chalk near the northwest corner. There, a violet circle about twelve feet across marks the floor. It still smells of burnt cedar and sour iron. A long wooden workbench stretches down the entire east wall, backed by closed cabinets along both the north and east walls.
 >
-> In the southeast corner stands a slanted drafting table fitted with a wide brass disc engraved with concentric rings. Spiral stairs wind upward from both the northeast and southeast corners. To the west, three thick marble pillars joined by low brass rails frame the view straight into the parlor.
+> In the southeast corner stands a slanted drafting table fitted with a wide brass disc engraved with concentric rings. Spiral stairs wind upward from both the northeast and southeast corners. To the west, the open colonnade gives a clear sightline back into the parlor.
 
 This 30-by-65-foot room is where the Wizards Three work, track threats across the planes, and store loaned equipment. There are no doors on the west side opening into **S2: Parlor**. The northeast spiral stair climbs two floors up to **S8: "Mordenkainen's" Quarters**, while the southeast spiral stair climbs one floor up to **S7: Guest Room**.
 
 ### The Violet Circle
 
-The chalked violet ring in the northwest corner is where Alustriel, Tasha, and "Mordenkainen" cast the *Wish* that went astray and pulled the party straight into Sigil during **The Answer to a Wish**. After that first night, the chalk lines remain scorched faintly into the flagstones, though the ring holds no active magic.
+The chalked violet ring in the northwest corner is where Alustriel, Tasha, and "Mordenkainen" cast the *Wish* that went astray and pulled the party straight into Sigil during **The Answer to a Wish**. After that first night, the chalk lines remain scorched into the flagstones, though the ring holds no active magic.
 
 ### The Map Table
 
@@ -19,12 +19,12 @@ In the southeast corner stands a slanted table holding a large brass disc engrav
 >
 > A single white point of light glows in the Underdark ring of the disc, marking Web's Edge and the general waiting there.
 >
-> - **When a Linked character touches the disc:** The white light brightens sharply, pulsing once before holding steady.
+> - **When a Linked character touches the disc:** The white light flares once, then burns bright.
 > - **When every Linked character steps away:** The light dims and goes dark. It stays dark when only the wizards touch the brass, proving why the party has to take this hunt themselves.
 
 ### The Loan Shelf
 
-Cabinets lining the north and east walls hold Alustriel's working stores, including the *Chime of Exile* (which "Mordenkainen" retrieves during **The Map Table**) and eight magic items set aside on a single open shelf for the party. Each item carries a small paper tag written in Alustriel's neat hand.
+Cabinets lining the north and east walls hold Alustriel's working stores, including the *Chime of Exile* (which "Mordenkainen" retrieves during **The Map Table**) and eight magic items set aside on a single open shelf for the party. Each item carries a paper tag in Alustriel's handwriting.
 
 During **A Night in the Sanctum**, any character may take one item from the shelf on loan. The items stay with the party for the rest of the campaign, and Alustriel does not ask for them back. The shelf remains open until the party leaves for Web's Edge.
 
@@ -41,26 +41,24 @@ During **A Night in the Sanctum**, any character may take one item from the shel
 
 ### A Night in the Sanctum: At the Map
 
-During **A Night in the Sanctum**, "Mordenkainen" spends time beside the slanted map table reviewing routes and exits. Refer to the **A Night in the Sanctum** Event for his advice and the fixed results if anyone tries to test or accuse him.
+During **A Night in the Sanctum**, "Mordenkainen" spends time beside the slanted map table reviewing routes and exits. His advice and the fixed results for testing or accusing him are in **A Night in the Sanctum**.
 
-> [!social]**The Careful Tactician**
+> [!social]**The Soldier's Brief**
 >
 > "Mordenkainen" (Neutral Evil, Human, he/him) :: Kas disguised by the *Crown of Lies*, playing a blunt archmage who treats infiltration like a military problem.
 >
-> He stands with both gloved hands resting on the edge of the slanted table, close-shaved with a sharp brown goatee, wearing his slate-blue tunic beneath the high-collared, plum-lined cloak fastened with two red stones. He speaks plainly about escape routes and stays patient with Anya's questions. Do not add a second tell here; the collar tug in S2 is the only tell in Chapter 2.
+> Close-shaved with a sharp brown goatee, he wears a slate-blue tunic beneath his high-collared, plum-lined cloak fastened with two red stones, both gloved hands resting on the table edge. He talks through escape routes and answers the party's questions without rushing. Do not add a second tell here; the collar tug in S2 is the only tell in Chapter 2.
 >
 > Conversation topics "Mordenkainen" is willing to discuss include:
 >
 > - Routes inside Web's Edge and why you should learn the exits before the cultists' faces.
 > - Why the web has to be burned instead of left standing.
-> - Any practical question Anya raises about wards, magic, or the plan.
+> - Any practical question a character raises about wards, magic, or the plan.
 
 > [!qna]**How should we handle a place like Web's Edge?**
 >
-> He taps the glowing ring once with the side of a gloved knuckle, leaving the white point steady beneath his hand.
->
-> > "Obviously you map the exits before you study the faces. Wait until a room that size starts shouting and you're trapped, so decide which door takes you out on the way in. And when you reach the web, burn all of it."
+> > "Find the exits first. Once a room that size starts shouting, it's too late to figure out which door leads back out, so pick your way out on the way in. Oh, and burn the web when you get to it. All of it."
 
 ### Event Usage
 
-This room hosts the arrival in **The Answer to a Wish**, the full briefing argument in **The Map Table**, the loan shelf and map conversation in **A Night in the Sanctum**, and follow-up reviews during **A Sack of Salt**. Refer to those events for the full sequence.
+This room hosts the arrival in **The Answer to a Wish**, the full briefing argument in **The Map Table**, the loan shelf and map conversation in **A Night in the Sanctum**, and follow-up reviews during **A Sack of Salt** (those event pages carry each scene in order).
