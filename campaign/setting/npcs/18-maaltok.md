@@ -40,10 +40,10 @@ Of the four cells he watches, two hold corpses he has not bothered to move. One 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the cells:** The party finds him pacing before the barred door in the southwest wall, muttering in Abyssal. If they look like cultists, he demands their business and says, "What you want? This is prison." and states the rule: "No chit, no prisoner. Chit has black wax on. You got black wax?"
-> - **If he is fooled or frightened into talking:** He grudgingly accepts the party and tells them about the prisoners: "That one's cyclops. She's all right. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
+> - **Chapter 2, the cells:** The party finds him pacing before the barred door in the southwest wall, muttering in Abyssal. If they look like cultists, he demands their business and says, "What you want? Prison is my duty. Maaltok guards. No visitors unless priestess say so."
+> - **If he is fooled or frightened into talking:** He grudgingly accepts the party and tells them about the prisoners. Cell A: "Big cyclops. Stupid. Won't talk. Will probably feed to spider-thing soon." Cell B: "Dead elf. Body starting to smell. Should feed to spider-thing." Cell C: "Dead bug-thing. Also starting to smell. Should feed to spider-thing." Cell D: "Failure grimlock. Made priestess angry. Definitely feed to spider-thing."
 > - **If he is frightened:** He hands over the key ring and goes back to pacing, and he does not warn anyone, since reporting that he was cowed would cost him more than the keys. He sulks, mutters "Shit," and says no more.
-> - **If the party is plainly hostile:** He roars with delight ("Finally! Finally, you beautiful little bastards!"), bellows for reinforcements, and attacks at once. At 60 Hit Points or fewer he cannot see the war room from his post, so he teleports into W11 (or the south end of W1 if he can see it) and runs toward the war room (W7) shouting for the council.
+> - **If the party is plainly hostile:** He roars with delight, bellows for reinforcements, and attacks at once. If he is badly hurt he teleports away to the war room, shouting warnings about the intruders, and he stays there to fight beside the council because he wants the fight more than the post.
 > - **What he has:** The key ring on his trident opens all four cells. He knows nothing of **Vecna**, and he cannot tell the party anything about other generals.
 > - **Kindness and flattery:** Kindness means nothing to him. A spider charm or the ritual greeting gets a suspicious pause and a grudging nod, because he cannot tell a stranger from a guest and would rather not offend a priestess.
 > - **The party's secrets:** He has no interest in secrets and cannot use one. If **Rudolph** lets slip that he has bargained with a devil, Maaltok snorts "Devil" and spits, since demons despise devils, and then forgets it before the next question.
@@ -68,13 +68,10 @@ Of the four cells he watches, two hold corpses he has not bothered to move. One 
 - **Quirks:** He shifts the trident to his other hand, jingles the keys when he thinks, and takes a pause that is long enough to be rude before he answers. A readaloud tag that suits him is "He paces and mutters before he looks at you."
 - **Signature phrases:** "What you want?" "My duty." "Spider-thing."
 - **Never:** He never says "please" or "thank you", never explains himself at length, and never speaks of Graz'zt with any warmth.
-- **Fixed lines:** Still dim, still short sentences, but he is lonely as well as bored, and he has opinions about the job. Broken grammar only where it is funny to say aloud.
+- **Fixed lines:** The greeting below and the four prisoner lines under DM Notes, given only when he is fooled or frightened into talking. The voice is built on them: fragments, dropped articles, "spider-thing" and the repeated "feed".
 - **Sample lines:**
-  - *First words:* "What you want? This is prison."
-  - *The rule:* "No chit, no prisoner. Chit has black wax on. You got black wax?"
-  - *The cells:* "That one's cyclops. She's all right. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
-  - *On Sril:* "All day. All day he prays. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
-  - *Offered an arm-wrestle:* "What, now? With you? Oh, yes. Yes, yes, yes. Wait. Let me put down keys."
-  - *Losing:* "Again."
-  - *When Sril goes quiet:* He listens for a while, and his lip starts to shake. "You hear that? No. Me neither."
-  - *A real fight:* "Finally! Finally, you beautiful little bastards!"
+  - *Greeting:* "What you want? Prison is my duty. Maaltok guards. No visitors unless priestess say so."
+  - *Business:* "Big cyclops. Stupid. Won't talk. Will probably feed to spider-thing soon."
+  - *Under pressure:* "Intruders! Intruders in prison! Priestess! Come!"
+  - *Suspicious:* "You show spider sign. No sign, no cell. What you want?"
+  - *Bored:* "Shit. Another day of cells."

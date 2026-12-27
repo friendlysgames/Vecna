@@ -28,7 +28,7 @@ When the backlash of the ritual in Neverwinter reached Sigil, she and Tasha agre
 
 ## Personality
 
-Alustriel appears as a tall, graceful woman in her late thirties, with silver hair beneath a thin gold circlet. She wears pale blue robes trimmed in gold and blue teardrop stones over a carved brown bodice, and carries a golden unicorn-headed staff. She is renowned for her dinner parties, at which she has hosted everyone from merchant princes to exarchs of various deities, and she is known to care for people of no power or influence as warmly as for those who hold both. She greets strangers as friends and makes few demands of them before they have eaten.
+Alustriel appears as a tall, graceful woman in her late thirties, with silver hair that seems to shimmer with its own light, and she favors blue robes embroidered with silver stars. She is renowned for her dinner parties, at which she has hosted everyone from merchant princes to exarchs of various deities, and she is known to care for people of no power or influence as warmly as for those who hold both. She greets strangers as friends and makes few demands of them before they have eaten.
 
 She is patient and slow to anger, and her serenity holds even then, so that only those who know her well can tell she is upset. When she is roused to action she is terrifyingly powerful, and those who have seen it describe the calm before it as the more alarming part. She prefers to command and to guide, giving others the means to act instead of solving every problem herself. She meets setbacks with resolve and has never been known to despair. When a room grows loud she raises a single hand, the room goes quiet, and she turns to whoever speaks next as though nobody else were waiting.
 
@@ -77,13 +77,11 @@ She regards the party as the multiverse's best hope, since their **Vecna's Link*
 - **Quirks:** She raises one hand to quiet a room instead of raising her voice, then turns her full attention to the person who speaks next. She pauses briefly before the hardest word. Use the tag once per scene.
 - **Signature phrases:** "Peace." "I'm afraid..." "I must ask."
 - **Never:** She never raises her voice, boasts of her power, gives the party orders, or speaks ill of "Mordenkainen". She never asks for a sacrifice she does not name, and she never jokes about the dead.
-- **Fixed lines:** She keeps her manners and her warmth and loses the speeches. She is a hostess who has run a city: when something is awful she says it quickly, and then asks if anyone has eaten.
+- **Fixed lines:** The lines the chapter gives her are spoken as written. They follow one pattern, a courtesy or a thanks first, then her own name or the other person's, then an apology for what she asks, then a direct question or statement. New lines should keep that order.
 - **Sample lines:**
-  - *Meeting them:* "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
-  - *Asking about the Link:* "I have to ask you something, and it's an odd thing to ask people who've only just stopped falling. Have any of you had anything to do with Vecna?"
-  - *What he's doing:* "He's taking everything apart so he can put it back how he'd like it. You, me, Neverwinter. I don't think he'd even bother to keep us as we are."
-  - *Asking them to go:* "I hate this. I'd go myself, and I can't light a candle tonight. So I'm asking, and you can say no, and I'll still give you breakfast."
-  - *About the agents:* "Corin Hale. Mirri Tolland. Dessa Farrow, she had a little boy in Everlund. I sent them. If you see anything down there, a ring, anything, I'd like to be able to write to somebody."
-  - *Quieting Tasha:* "Peace, Tasha. Let them sit down first."
-  - *When they come back:* "Oh, thank the gods. Sit, sit, let me look at you. No, tell me in a minute. Who's hurt?"
+  - *Greeting:* "Please, come in and sit. You look tired, and I would rather hear how you are before I ask anything of you."
+  - *Business:* "I can tell you a good deal about the place you're going. About whoever waits there, I'm afraid I know very little."
+  - *Under pressure:* "I understand the doubt, and I share some of it. But waiting for a safer plan only gives him more time."
+  - *To Tasha:* "Peace. Let her finish, and then tell me what you would change."
+  - *On the threat:* "I have seen powers rise and fall for a long time. I have not seen one that frightens me like this."
   - *After the betrayal:* "You sat at my table, and I trusted you. Tell me who you are."

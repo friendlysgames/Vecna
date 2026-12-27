@@ -42,13 +42,13 @@ The cultists who killed her caravan are the same ones who hold her, and she owes
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the cell:** The party finds her shackled to the wall, muttering "If it's time, can you just do it? I'd sooner not have the talk first." She is shocked when freed, then plainly grateful. She offers to help in exchange for her freedom and warns that she has no weapon or armor.
-> - **First scene:** She does not look up until someone speaks to her, and she speaks to the floor. She takes the party for the cultists until they say otherwise, and she asks for nothing. If the party is gentle, she says plainly: "You're not them. You're... hang on. You're not with them?"
+> - **Chapter 2, the cell:** The party finds her shackled to the wall, muttering "...should have warned them... all dead now... my fault..." She is shocked when freed, then pathetically grateful. She offers to help in exchange for her freedom and warns that she has no weapon or armor.
+> - **First scene:** She does not look up until someone speaks to her, and she speaks to the floor. She takes the party for the cultists until they say otherwise, and she asks for nothing. If the party is gentle, her first full sentence is the hope she cannot finish, and she starts it twice.
 > - **Her secret:** If the party asks what troubles her or reads her demeanor, she breaks down and confesses what Rockzanna told her and that she kept silent. Learning it is a powerful secret under the Power of Secrets. It also names the operation being planned in the war room at Web's Edge. She does not know the names of the two cultist leaders, which the war room's papers give as Vundrick and Molgara.
 > - **Her club:** The greatclub leans against the chest in the prison's main room. Without it she fights badly. With it she fights with fierce determination, partly from gratitude and partly from a wish to strike back at her captors.
 > - **If the party is kind or hostile:** Kindness opens her. A party that demands the secret, bargains for it or threatens to leave her behind gets only "Don't ask me that," and the secret stays unspoken until someone is gentle. If the party leaves her locked up while it clears Web's Edge, she is still in the cell when they return, and she asks again, more quietly.
 > - **Daelilah:** The sole survivor's guilt rhymes with **Daelilah**'s Survivor's Debt, and Gertrude answers her more readily than anyone else. If Daelilah's player speaks to her first, she tells the whole story in one go and does not stop to apologize.
-> - **Afterward:** If freed and given her club, she holds W11 (or whichever passage the party came in through) during the fight with Ker-arach, taking no part in the fight itself, or plays the prisoner if the party walks her in at feeding time. When asked, when told the date of the attack, or as soon as she steps out the outer doors while the war council has not yet marched, she leaves immediately to warn the camp (twenty miles northeast, about seven hours on foot). The party never goes to the camp. If the miners are warned or saved, she finds a measure of peace and sends word back to the sanctum.
+> - **Afterward:** She insists on warning Rockzanna and the miners, and the party can go with her or return to Sigil first. If they return to Sigil, she waits at the portal and asks again at each return until they go, since she will not leave the Underdark without warning the camp. If the miners are warned or saved she finds a measure of peace and may become a contact for the party in the Underdark.
 > - **Tell:** She wipes her eye with the back of a wrist and starts a question twice before she asks it. Once she holds her club, both habits stop.
 
 ## Roleplaying
@@ -70,13 +70,10 @@ The cultists who killed her caravan are the same ones who hold her, and she owes
 - **Quirks:** She speaks to the floor with the chains shifting on her wrists, wipes her eye with the back of a wrist, and starts a question twice before she asks it. A readaloud tag that suits her is "She keeps her eye on the floor."
 - **Signature phrases:** "My fault." "I should have..." "Sorry."
 - **Never:** She never boasts or jokes, never begs for herself, never speaks well of Lolth, and never says she can fight until she holds her club.
-- **Fixed lines:** Less broken phrasing: she talks slowly and plainly, like someone who has worked nights for years, and only comes apart at the one place that hurts. Her size is never the joke.
+- **Fixed lines:** The muttering when the party first sees her ("...should have warned them... all dead now... my fault..."), the greeting below when she is freed, and the confession about the svirfneblin mining operation twenty miles northeast, Rockzanna's oath and the caravan's death. The voice is built on them: ellipses, self-blame and the trailing hope question.
 - **Sample lines:**
-  - *When they find her:* "If it's time, can you just do it? I'd sooner not have the talk first."
-  - *When she understands:* "You're not them. You're... hang on. You're not with them?"
-  - *Her secret:* "Rocks told me. My friend, Rockzanna. She said there's two of the bosses at the camp that belong to this lot, and they're going to let them in one night and that'll be everybody. And she made me swear. So I didn't say anything. I went back to work. I had three weeks and I just kept going to work."
-  - *About her caravan:* "Nine of us. I can tell you their names if you want. Nobody's asked."
-  - *About the dead elf:* "I say goodnight to him. I don't know what his lot say, so I just say goodnight."
-  - *With her club back:* "All right. That's better. Which way?"
-  - *As the prisoner at feeding time:* "Do I struggle? I could struggle a bit."
-  - *On the cult:* "Fucking spider-worshipers."
+  - *Greeting:* "You're... you're not them. You're not the spider-worshipers. Are you here to... can you really...?"
+  - *Business:* "Rockzanna's one of the miners, northeast of here. They need warning, and I'm the one who should have done it."
+  - *Under pressure:* "Don't ask me that. I can't... Just get me out of this place, and I'll do the rest."
+  - *Hopeful:* "If you give me my club, I'll fight. I've still got that much left in me."
+  - *Defiant:* "Fucking spider-worshipers. They won't get one more person from me."

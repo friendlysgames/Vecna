@@ -16,8 +16,6 @@ Lolth, the Spider Queen, draws her worshipers mostly from the drow and from othe
 
 Web's Edge is a meeting place for Lolth's most dangerous covert operatives, deep in the Underdark and somewhere between Neverwinter and the ruins of Hellgate Keep. Magic conceals its exact location, and only the highest-ranking agents and clergy know it exists. Operatives from across the Underdark gather there to share intelligence and take orders from the Spider Queen's priestesses. New recruits learn sabotage as well as infiltration and assassination. Cultists and the creatures in Lolth's service guard the place.
 
-Threads of Ker-arach's silk run through every room and hum when someone lies. The cult calls them the Queen's ear, and because of it the operatives here have given up outright lies and speak in careful half-truths. The priestesses who normally command Web's Edge are away in Menzoberranzan until their next attack, so nobody inside can vouch for anyone.
-
 The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a temple where Lolth's most devoted agents commune with her through its web. They venerate Ker-arach as a sign of her favor. Ylellith, a yochlol, is among the Spider Queen's servants there.
 
 ## Members

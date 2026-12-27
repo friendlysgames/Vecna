@@ -28,4 +28,4 @@ Alustriel has kept a sanctum in Sigil secret for centuries. Built around a porta
 >
 > - **Kas:** "Mordenkainen" is Kas the Betrayer, a vampire lord and Vecna's ancient rival. He wears the *Crown of Lies* and has played the archmage since the alliance formed. The reveal comes in **The Betrayer Revealed** (Chapter 9). See **The Wizards Three** (DM Guide) for how to play him.
 > - **Who suspects:** Alustriel and Tasha both believe he is Mordenkainen, and Tasha suspects nothing. Malaina van Talstiv is the only one who is secretly wary of him.
-> - **Tasha:** The Witch Queen of Prismeer answered Alustriel's call and sent a version of herself from the time when she was simply Tasha. The Tasha in the sanctum is that younger version, so play her as Tasha and not as the Witch Queen.
+> - **Tasha:** The Witch Queen of Prismeer answered Alustriel's call and sent a version of herself from the time when she was simply Tasha. The Tasha in the sanctum is that younger version and does not know it, so play her as Tasha and not as the Witch Queen.
