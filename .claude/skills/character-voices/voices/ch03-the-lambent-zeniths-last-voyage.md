@@ -250,15 +250,15 @@ From `drafts/chapter-3-the-lambent-zeniths-last-voyage.md` (the Z1a section, lin
 - "Look. Things have been going missing, small things. Food rations, tools, a navigational lens. I keep careful inventory. And I've seen Kycera going through other people's belongings when she thinks no one is watching. About ten days ago I caught her in the lower crew quarters, searching through the dead crew's personal effects. She claimed she was looking for a spare ink pot. She used to be a criminal, a pirate. She says she reformed. But habits die hard."
 - "Something about him feels... off. And Figaro was a good leader, stern but fair. Him locking himself away doesn't make sense. If you really want to help, maybe check on him? His quarters are in the companionway below. Just... be diplomatic. He's been shouting at anyone who knocks."
 
-The pattern is "Look.", a plain observation, a grounded detail she has counted, and a short qualifier. She does not speculate past her evidence. The voice is built on that.
+The pattern is "Look.", a plain observation, a grounded detail he has counted, and a short qualifier. He does not speculate past his evidence. The voice is built on that.
 
-### How she differs from the others on the wreck
+### How he differs from the others on the wreck
 
 | | Lysan | Zastra | Kycera |
 |---|---|---|---|
 | Sentence | About 17 words, formal and complete | About 12, quick and teasing | About 11, flat offers and orders |
 | Register | Ledger, exact | Soldier's banter | Galley and deck |
-| Tempo | Slow, pauses before numbers | Fast, slows for what she means | Steady, hands busy |
+| Tempo | Slow, pauses before numbers | Fast, slows for what he means | Steady, hands busy |
 | Directness | Circles, then confides in a murmur | Joke first, point second | Blunt, then silent |
 | Swearing | Stingy, Plain, Clipped | Casual, Colourful, Phrase | Casual, Pearls, Phrase |
 
@@ -267,16 +267,16 @@ The two bosuns share a sardonic humor and a habit of ship's terms ("below", "the
 ---
 
 #### Lysan
-*A cool, exact bosun who counts everything, jokes without smiling and confides only when she has pulled you aside.*
+*A cool, exact bosun who counts everything, jokes without smiling and confides only when he has pulled you aside.*
 
-- **Sound:** Level, cool and carefully pitched, at a slow pace with a pause before any number. She never raises her voice except to call for help. To confide, she drops almost to a murmur and turns a shoulder toward the others.
-- **Sentence shape:** Complete, formal sentences of about 17 words: the observation, the evidence, then the conclusion. She hedges with "by my count" and closes a thought with a short qualifier ("But habits die hard."). She checks facts with plain questions such as "Is that correct?"
-- **Word choice:** Exact and ledger-like, with ship's terms: "inventory", "stores", "the watch", "aboard", "below". She understates, so a disaster is "less than ideal". She calls strangers "travelers" until she has their names, and Kycera "the second mate" when she is displeased.
-- **Swearing:** *Stingy · Plain · Clipped.* One word, rarely: "Hells." It comes when the count comes out wrong in a way that matters, and everyone near her notices.
-- **Personality in speech:** Caution shows as questions before answers. Unease shows as understatement and the words "off" and "strange". Humor is deadpan and never flagged. When she dislikes someone she becomes more courteous, and she gives her least favorite people the fullest numbers.
-- **Quirks:** She counts the party with her fingers on her belt, pauses before numbers, and turns a shoulder to confide. Use the tag line once per scene.
+- **Sound:** Level, cool and carefully pitched, at a slow pace with a pause before any number. He never raises his voice except to call for help. To confide, he drops almost to a murmur and turns a shoulder toward the others.
+- **Sentence shape:** Complete, formal sentences of about 17 words: the observation, the evidence, then the conclusion. He hedges with "by my count" and closes a thought with a short qualifier ("But habits die hard."). He checks facts with plain questions such as "Is that correct?"
+- **Word choice:** Exact and ledger-like, with ship's terms: "inventory", "stores", "the watch", "aboard", "below". He understates, so a disaster is "less than ideal". He calls strangers "travelers" until he has their names, and Kycera "the second mate" when he is displeased.
+- **Swearing:** *Stingy · Plain · Clipped.* One word, rarely: "Hells." It comes when the count comes out wrong in a way that matters, and everyone near him notices.
+- **Personality in speech:** Caution shows as questions before answers. Unease shows as understatement and the words "off" and "strange". Humor is deadpan and never flagged. When he dislikes someone he becomes more courteous, and he gives his least favorite people the fullest numbers.
+- **Quirks:** He counts the party with his fingers on his belt, pauses before numbers, and turns a shoulder to confide. Use the tag line once per scene.
 - **Signature phrases:** "Look." "By my count." "I keep careful inventory."
-- **Never:** She never accuses anyone without something to count, never raises her voice except to call for help, and never jokes about the dead crew. She never discusses the order that put her aboard.
+- **Never:** He never accuses anyone without something to count, never raises his voice except to call for help, and never jokes about the dead crew. He never discusses the order that put him aboard.
 - **Sample lines:**
   - *Greeting:* "State your business, travelers. Are you friend or foe?"
   - *Business:* "Look. Things have been going missing, small things. I keep careful inventory."
@@ -296,10 +296,10 @@ From `drafts/chapter-3-the-lambent-zeniths-last-voyage.md` (the Z1a section, lin
 - Overheard: "...can't prove anything yet. We don't need proof. We need to be careful. Just watch her."
 - The party is asked what brings them to this "lovely vacation spot".
 - "You're not the first scavengers we've seen. But you're the first in a while who bothered asking before looting. You'll want to talk to Ilren. He's been leading the survivors since our first mate took ill. Fair warning, things have been strange here lately. Stranger than usual, I mean, given we're crashed on a dead god's corpse."
-- "I think she's looking in the wrong place. That druid, Daveras. He showed up the same time things started going wrong. Claims his ship was attacked by pirates, a convenient story with no witnesses. And the night Figaro first locked himself in his quarters? I saw Daveras near the companionway. Middle of the night. No lantern. Make of that what you will."
+- "I think he's looking in the wrong place. That druid, Daveras. He showed up the same time things started going wrong. Claims his ship was attacked by pirates, a convenient story with no witnesses. And the night Figaro first locked himself in his quarters? I saw Daveras near the companionway. Middle of the night. No lantern. Make of that what you will."
 - "We are soldiers, not martyrs."
 
-The pattern in them is a dry opener, a plain warning, and a pointed detail she has seen with her own eyes. She says what she can stand behind and flags the rest. The voice is built on that. In this reading "she" in the Daveras line is Lysan, spoken of in third person with Lysan present.
+The pattern in them is a dry opener, a plain warning, and a pointed detail she has seen with her own eyes. She says what she can stand behind and flags the rest. The voice is built on that. In this reading "he" in the Daveras line is Lysan, spoken of in third person with Lysan present.
 
 ### How she differs from the others on the wreck
 
@@ -322,7 +322,7 @@ The two bosuns share a sardonic humor and a habit of ship's terms ("below", "the
 - **Sentence shape:** Quick sentences of about 12 words, with a sarcastic opener and the real point behind it. She throws questions back at the speaker, cuts herself off, and puts any warning first with "fair warning". She never makes a speech.
 - **Word choice:** Soldier's banter with ship's terms: "the watch", "aboard", "below", "the deck". She says "scavengers", "travelers" and "this lovely vacation spot", and she calls the wreck "the Zenith". She understates danger with a joke and overstates comfort the same way.
 - **Swearing:** *Casual · Colourful · Phrase.* A soldier's easy cursing, a few times in a conversation, with a compound insult now and then: "Fuck's sake, you flap-eared, bilge-brained lump, that's the third time this watch."
-- **Personality in speech:** Humor covers wariness, so the jokes come faster when she is worried. Suspicion shows as a pointed detail, the hour, the lantern, the direction a person walked, followed by "make of that what you will". Loyalty shows in how she speaks of Lysan: she mocks her aloud and defends her to others.
+- **Personality in speech:** Humor covers wariness, so the jokes come faster when she is worried. Suspicion shows as a pointed detail, the hour, the lantern, the direction a person walked, followed by "make of that what you will". Loyalty shows in how she speaks of Lysan: she mocks him aloud and defends him to others.
 - **Quirks:** She leans on the rail with her eyes on the door while she talks. She says "fair warning" before bad news. Use the tag line once per scene.
 - **Signature phrases:** "Fair warning." "Make of that what you will." "Soldiers, not martyrs."
 - **Never:** She never claims a suspicion as proof, never offers to enter the heart, and never speaks of Vlaakith or the order that put her aboard. She never mocks the dead crew.
