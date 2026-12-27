@@ -82,15 +82,15 @@ If nobody answers, read the following aloud:
 If a character has drawn a weapon, read the following aloud:
 
 > [!readaloud]
-> The woman on the floor looks at the weapon, and then at the ring.
+> The woman on the floor glances up at the weapon and starts to laugh.
 >
-> > "Don't wave that over the circle, it hasn't finished."
+> > "What are you going to do with that, pick my teeth?"
 >
-> Alustriel has not moved her staff.
+> She goes back to her notebook. The man at the workbench hasn't looked round. Alustriel is brushing the dust off her sleeve.
 >
-> > "You may keep that in your hand if you would rather. I would only ask you to step out of the ring first."
+> > "Bring it with you, if you like. Supper is through here."
 
-If a character attacks, Alustriel puts a *Wall of Force* between them and everybody else, finishes her sentence and lets the wall drop when the weapon does. Nobody in the room hits back.
+None of the three takes a weapon seriously, and none of them pretends to. If a character attacks, Alustriel raises a *Wall of Force* without breaking off what she is saying and lets it drop when the weapon does. Tasha moves her ink out of the way. Nobody hits back, and nobody mentions it afterward.
 
 Alustriel takes up the clock and leads the way through the pillars into **S2: Parlor**. Tasha follows with her notebook, and Mordenkainen comes last. Read the following aloud:
 
@@ -193,7 +193,9 @@ The wizards then answer whatever the party asks, and neither of them presses the
 
 > [!qna]**Why don't you deal with him yourselves?**
 >
-> > "Because he would see us coming," says Alustriel. "He knows all three of us. I will show you what I mean on the map, after you have eaten."
+> > "Because we can't fucking get in," says Tasha. "I could take one of his generals apart before breakfast. I just can't find the door."
+> >
+> > "They are hidden from us," says Alustriel. "I don't believe they are hidden from you. I will show you on the map, when you have eaten."
 
 > [!qna]**Who is he?**
 >

@@ -16,7 +16,7 @@ Evening 0: the Wish, Events 1 to 3. Day 1: Events 4 to 6. The council marches th
 - An argument: Alustriel (what he's doing, and she hates asking), Tasha (sound plan, unproven people), "Mordenkainen" (can't reach him, so take away what he's standing on).
 - Nobody says "Ritual of Remaking" until Anya's player does. If she never does, "Mordenkainen" gives the name as what the cultists call it.
 - If she tells what she read: Alustriel worries for her, Tasha is delighted and wants to know how much, "Mordenkainen" asks her to write down every word. Mark TEXT TOLD. Payoff (proposed) in Chapter 9: he thanks her for explaining how it was built.
-- Why us: the light; (superseded by a user ruling: they aren't drained; the generals are hidden from their magic, and Vecna knows them and would see them coming); three agents sent to that cult were all caught the first time they opened their mouths, nobody knows how. Alustriel names all three: Corin Hale, Mirri Tolland, Dessa Farrow (proposed).
+- Why us: the light; (superseded by a user ruling: they aren't drained, they just can't get to the generals, and the Link can); three agents sent to that cult were all caught the first time they opened their mouths, nobody knows how. Alustriel names all three: Corin Hale, Mirri Tolland, Dessa Farrow (proposed).
 - Topics: Vecna, the ritual, the generals, the web, the three of them, removing the Link, pay (a home here and the shelf, no gold), Lolth's cult, the nightmares.
 - The Chime: he takes it from her cabinet, she offers it to the party. For Vecna, at the end.
 - Refusal: home by the dais, nothing else happens, nightmares reach Neverwinter. Alustriel gives them a blue glass doorknob: fix it to any door at dusk and it opens on the dais (proposed).
