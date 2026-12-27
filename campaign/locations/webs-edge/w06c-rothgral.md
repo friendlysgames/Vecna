@@ -2,14 +2,14 @@
 
 > [!gamemaster]**The Third Cell**
 >
-> **W6c** is a 10-by-10-foot cell between **W6b** and **W6d**, behind floor-to-ceiling iron bars. It contains a wooden bench and the dead body of **Rothgral**, a bugbear who starved after the cultists forgot about him. The cell door is locked (DC 15 Dexterity (Thieves' Tools) check, or **Maaltok's** key ring from **W5**).
+> **W6c** is a 10-by-10-foot cell between **W6b** and **W6d**, behind floor-to-ceiling iron bars. It contains a wooden bench and the dead body of **Rothgral**, a bugbear who starved after the cultists forgot about him. The cell door is locked.
 
-When the party looks through the bars of W6c, read the following aloud:
+Through the bars of W6c:
 
 > [!readaloud]
-> A wooden bench stands against the back wall of this cramped square cell. Beside it, a gaunt bugbear lies sprawled face-down with one arm stretched toward the iron bars. His coarse fur is matted with dust, and his worn leather vest hangs loose over his ribs. Above the bench, rows of faint scratch marks cross the stone in uneven lines and trail off near the floor.
+> A wooden bench stands against the back wall of this cramped square cell. Beside it, a gaunt bugbear lies sprawled face-down with one arm stretched toward the iron bars. His coarse fur is matted with dust, and his worn leather vest hangs loose over his ribs. Above the bench, rows of scratch marks cross the stone in uneven lines and trail off near the floor.
 
-**Rothgral** was a stray prisoner brought down months ago and forgotten when the priestesses moved on to other business. As **Maaltok** puts it in **W5**, nobody ever came for him. He had nothing to trade, nothing to tell, and nobody left to ask after him.
+**Rothgral** was a stray prisoner brought down months ago and forgotten when the priestesses moved on to other business. Nobody came looking for him.
 
 > [!exploration]**The Scratched Tally**
 >

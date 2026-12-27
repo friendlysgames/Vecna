@@ -16,7 +16,7 @@ Web's Edge sits on a single level carved from rough Underdark stone. Ceilings st
 
 ### Illumination
 
-Every room and passage in Web's Edge is completely dark. No torches, lamps, or braziers burn anywhere in the complex, because the cultists and grimlocks rely on Darkvision or Blindsight.
+Every room and passage in Web's Edge is dark. No torches, lamps, or braziers burn anywhere in the complex, because the cultists and grimlocks rely on Darkvision or Blindsight.
 
 Any light brought into the complex is a **slip** outside **W12**, whether it comes from a lantern, a light-producing spell, or a lit *Sunsword*. Inside **W12**, light causes no extra trouble because Ker-arach already knows where the party is standing.
 
@@ -83,7 +83,7 @@ If violence breaks out, the hostile forces are:
 
 ### The Eight Letters
 
-The outer doors sit at the end of a 50-foot dead-end passage outside **W1**'s west wall. These 10-foot iron double doors are invisible. A character using **Vecna's Link** (*See Invisibility*, once per Long Rest) sees them plainly. Without the spell, the wall feels cold and smooth, and running a hand across it finds the doors and eight raised stone signs.
+The outer doors sit at the end of a 50-foot dead-end passage outside **W1**'s west wall. These 10-foot iron double doors are invisible. A character using **Vecna's Link** (*See Invisibility*, once per Long Rest) sees them. Without the spell, the wall feels cold and smooth, and running a hand across it finds the doors and eight raised stone signs.
 
 Each sign bears one Undercommon letter: `W`, `E`, `B`, `S`, `E`, `D`, `G`, `E`, arranged out of order. Pressing them to spell **WEBSEDGE** unlocks the doors, and any of the three `E` signs works for an `E`. A wrong press resets the row and counts as one wrong try. Picking the lock requires a successful **DC 22 Dexterity (Thieves' Tools) check**.
 
@@ -99,7 +99,7 @@ A 15-foot entry passage connects the outer doors to **W1**. Inside, a carved sto
 >
 > Fine strands of Ker-arach's silk run along the ceilings and walls of every room in Web's Edge. The cult calls it **the Queen's ear**, and `"mind the ear"` is a common warning. Whenever anyone lies, the nearest thread hums like a wet finger drawn around a glass rim.
 >
-> Because the silk exposes direct lies, the cult's own liars rely on half-truths, omissions, and small literal answers. Whenever a cultist doubts a claim, they slap the nearest thread with an open palm. If it stays silent, they accept what they heard.
+> Because the silk exposes direct lies, the cult's own liars rely on half-truths, omissions, and literal answers. Whenever a cultist doubts a claim, they slap the nearest thread with an open palm. If it stays silent, they accept what they heard.
 >
 > **Link blind spot.** Outside **W12**, characters with **Vecna's Link** are invisible to the silk. The threads stay silent when they lie, and a character with the Link has **Advantage on Charisma (Deception) checks** whenever a thread is in sight. Anyone without the Link sets the threads off normally, including **Gertrude** and **Sril**. From the bone heap at **W11**'s east end onward, Ker-arach hears the party too.
 

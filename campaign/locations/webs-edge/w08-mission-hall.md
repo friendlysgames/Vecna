@@ -2,24 +2,20 @@
 
 > [!gamemaster]**The Corridor Behind the Island**
 >
-> W8 is a stone passage 55 feet long and 10 feet wide running east from **W3**'s northeast corner along the south side of a solid rock island. It is completely dark. Any light brought into the passage is a slip.
+> W8 is a stone passage 55 feet long and 10 feet wide running east from **W3**'s northeast corner along the south side of a solid rock island. Dark.
 >
 > - **Exits:** The west end opens straight into **W3**'s northeast corner with no door. Two 10-foot gaps wrap around the east and west ends of the 25-foot-long, 10-foot-thick rock island, opening north into **W7** with no door and no secret door between the two rooms. A **secret door** at the east end opens into **W12**, right beside the web's northwest anchor.
 > - **Features:** A broad wooden mission board hangs on the rock island's south face, covered in iron pegs and strips of chalked slate. Pale silk threads run overhead along the length of the ceiling.
 > - **Who is here:** Usually empty. Voices from the war council in **W7** drift around both ends of the rock island, and anyone moving loudly here can be heard from the council table.
 
-When the party enters W8 from **W3** or around the rock island from **W7**, read the following aloud:
+Stepping into W8 from **W3** or around the rock island from **W7**:
 
 > [!readaloud]
-> This narrow stone hall runs straight east along the south flank of a thick rock island. Ten-foot gaps at both ends of the island open north into a wider chamber, and muffled voices drift around the stone corners. Pale strands of silk sag from the ceiling overhead, close enough to brush a raised hand.
+> This narrow stone hall runs straight east along the south flank of a thick rock island. Ten-foot gaps at both ends of the island open north into a wider chamber, and muffled voices drift around the stone corners. Strands of web sag from the ceiling, low enough to brush a raised hand.
 >
-> A wide wooden board hangs flush against the middle of the rock island's southern face, divided into three vertical columns. Thin strips of slate hang on iron pegs across all three sections, covered in tidy Undercommon chalk writing. A stub of white chalk rests on the narrow wooden ledge beneath it.
+> A wide wooden board hangs flush against the middle of the rock island's southern face, divided into three vertical columns. Thin strips of slate hang on iron pegs across all three sections, covered in Undercommon chalk writing. A stub of white chalk rests on the narrow wooden ledge beneath it.
 
 Cultists use W8 as a back passage between the summoning chamber and the Sacred Web Hall. There are no doors between **W3**, W8, and **W7**. Any party moving through here should stay dark and keep voices low if it has not settled things with the war council.
-
-> [!gamemaster]**The Silk**
->
-> The threads overhead are part of Ker-arach's web, and they hum whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
 
 > [!exploration]**The Mission Board**
 >
@@ -52,8 +48,6 @@ Because W8 has no doors separating it from **W3** or **W7**, any loud noise, spe
 - **End of round 3:** If any cultist slaps a thread to raise the alarm (**ALARM RAISED**), Makubli Khee and Torkner Ironteeth arrive from **W2**.
 - **End of round 5:** Maaltok arrives from **W5**, keys and all, if he is not dead or persuaded.
 
-Any group that is dead, defeated, or already persuaded does not answer the alarm. Nobody follows fleeing characters past the outer doors in **W1**'s west wall.
+Nobody follows fleeing characters past the outer doors in **W1**'s west wall.
 
 **Treasure.** W8 contains no coins or magic items. The stub of chalk and blank slate strips on the mission board are mundane supplies.
-
-For the full rules on suspicion, cover stories, and the alarm across the dungeon, refer to **The Spider Queen Smiles on You** Event and **Web's Edge: Area Overview**.
