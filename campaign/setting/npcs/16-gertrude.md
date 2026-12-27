@@ -60,20 +60,11 @@ The cultists who killed her caravan are the same ones who hold her, and she owes
 
 ## Voice
 
-*A giant who has stopped expecting to be heard, speaks to the floor, and trails off.*
+Slow, short, plain sentences with gaps between them. She answers the question she was asked. She was a caravan guard, and she still thinks in watches and roads.
 
-- **Sound:** Low, slow and hoarse, with a dragging pace. She rarely lifts her voice, and it cracks when she reaches the part that is her fault. Once someone is kind to her, it steadies and slows further.
-- **Sentence shape:** Broken at first, with ellipses and half-questions, then plain and complete at about 15 words when she finally confesses. She starts a sentence and drops it. Blame comes in full sentences and hope in fragments.
-- **Word choice:** Working talk of caravans, roads and miners. She calls the cultists "the spider-worshipers" and says "my fault" and "sorry" often, even for small things.
-- **Swearing:** *Triggered · Plain · Phrase.* Only about Lolth and her cult, and low: "Fucking spider-worshipers."
-- **Personality in speech:** Despair shows as trailing sentences and guilt as "I should have...". Hope arrives as a question she cannot finish. She goes silent when pressed, and once she has her club her sentences shorten and firm up.
-- **Quirks:** She speaks to the floor with the chains shifting on her wrists, wipes her eye with the back of a wrist, and starts a question twice before she asks it. A readaloud tag that suits her is "She keeps her eye on the floor."
-- **Signature phrases:** "My fault." "I should have..." "Sorry."
-- **Never:** She never boasts or jokes, never begs for herself, never speaks well of Lolth, and never says she can fight until she holds her club.
-- **Fixed lines:** The muttering when the party first sees her ("...should have warned them... all dead now... my fault..."), the greeting below when she is freed, and the confession about the svirfneblin mining operation twenty miles northeast, Rockzanna's oath and the caravan's death. The voice is built on them: ellipses, self-blame and the trailing hope question.
-- **Sample lines:**
-  - *Greeting:* "You're... you're not them. You're not the spider-worshipers. Are you here to... can you really...?"
-  - *Business:* "Rockzanna's one of the miners, northeast of here. They need warning, and I'm the one who should have done it."
-  - *Under pressure:* "Don't ask me that. I can't... Just get me out of this place, and I'll do the rest."
-  - *Hopeful:* "If you give me my club, I'll fight. I've still got that much left in me."
-  - *Defiant:* "Fucking spider-worshipers. They won't get one more person from me."
+- **Under pressure:** she stops halfway through a sentence and starts it again from further back.
+- **Never:** jokes, complains about the cell, or lets her size be the joke.
+- *Example, on a road that has flooded:* "It was dry last month. We could wait. I don't mind waiting."
+- *Example, being paid too much:* "That's wrong. That's more than you said."
+
+*What her secret must contain: Rockzanna told her that two of the camp's leaders belong to the cult and mean to kill every miner who won't convert. Gertrude promised to say nothing, and said nothing, and then her caravan died.*

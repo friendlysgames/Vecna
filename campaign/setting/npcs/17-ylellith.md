@@ -62,20 +62,9 @@ The priestesses defer to her and the visiting operatives fear her. She has held 
 
 ## Voice
 
-*A keeper who hushes the house and screams only when someone breaks in.*
+Quiet and exact, like a servant with the run of a great house. She corrects people. She speaks to Ker-arach more gently than to anyone, and she doesn't seem to notice what it costs her.
 
-- **Sound:** Soft, level and cold, a voice that carries in the stillness of the hall. At the alarm it becomes a shriek, and the moment a fight turns against her it drops back to a controlled hiss. She speaks Abyssal, and her lines are given here as plain Common.
-- **Sentence shape:** Short formal statements of 8 to 12 words, built like a verdict: the intrusion, the offense, the penalty. She does not ask a question to which she lacks the answer. The alarm is repeated words, not new ones.
-- **Word choice:** Liturgical and proprietary. Lolth is "the Queen", the hall is "sacred", cultists are "the faithful" and strangers are "trespassers" or "defilers". She says "this hall" and "her hall". She never says "Vecna".
-- **Swearing:** *Never · n/a · n/a.* She has no use for profanity. Her contempt is liturgy, and the worst thing she calls anyone is "defiler".
-- **Personality in speech:** Devotion shows as reverence for the hall, outrage as the shriek, and caution as short practical orders once the fight turns. She never pleads, and when she flees she does it without speaking. Toward the cultists she is formal and exacting, as a housekeeper is with the staff.
-- **Quirks:** She watches without blinking, looks at the intruders' hands while she speaks, and touches a strand of the web before she answers. A readaloud tag that suits her is "Her single eye does not leave you."
-- **Signature phrases:** "The Queen's hall." "Be still." "Defiler."
-- **Never:** She never names Vecna, never shows fear, never asks for mercy, and never raises her voice except to sound the alarm.
-- **Fixed line:** "Enemies! Enemies in the sacred hall!", shrieked in Abyssal when she sees the party. The voice is built on it: the same words repeated, naming the offense, the place and the cry.
-- **Sample lines:**
-  - *Greeting:* "You have come into the Queen's hall without leave. Be still, and tell me who sent you."
-  - *Business:* "The faithful are of use to her. Ker-arach does not eat them while I keep this hall."
-  - *Under pressure:* "Enemies! Enemies in the sacred hall!"
-  - *The fight turns:* "Hold the web. I will bring the priestesses."
-  - *Of Sril:* "He insulted me before the faithful. He will answer for it."
+- **Under pressure:** one shriek for the alarm, the same few words again and again. When she's losing she says nothing at all.
+- **Never:** pleads, swears, names Vecna, or raises her voice a second time.
+- *Example, to a cultist who has moved a lamp:* "It stood there. Put it back."
+- *Example, to a novice:* "You may go. No. Not across the floor."

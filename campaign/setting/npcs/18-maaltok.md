@@ -58,20 +58,9 @@ Of the four cells he watches, two hold corpses he has not bothered to move. One 
 
 ## Voice
 
-*A big, dull jailer who answers a question with a question and talks in grunts.*
+Broken speech. No articles, bare verbs, six words or fewer at a time, "Maaltok" about as often as "I". He states a rule, then forgets it when he's enjoying himself. He's bored and he's lonely, and he doesn't know that the second one shows.
 
-- **Sound:** Deep and wet, with a snort at the end of a sentence and a slow, grudging pace. He mutters to himself while he paces. When a fight begins he goes from a monotone to a roar.
-- **Sentence shape:** Flat fragments of three to six words, with the articles and verb endings dropped. He asks a bare question, then states his rule. This is a deliberate break from the speech average.
-- **Word choice:** Basic nouns. "Prison", "priestess", "duty", "spider-thing", "bug-thing", "big cyclops". He calls strangers "you" and never uses a title for anyone.
-- **Swearing:** *Casual · Plain · Clipped.* The dull curse of a bored demon: "Shit." "Fuck this duty." He roars in Abyssal when the fight starts.
-- **Personality in speech:** Boredom shows as flat repetition, irritation as snapped answers, and suspicion as the same question asked twice. Delight is his only long speech, "Finally!" and a bellow. Once fooled, he answers each question once and grudgingly.
-- **Quirks:** He shifts the trident to his other hand, jingles the keys when he thinks, and takes a pause that is long enough to be rude before he answers. A readaloud tag that suits him is "He paces and mutters before he looks at you."
-- **Signature phrases:** "What you want?" "My duty." "Spider-thing."
-- **Never:** He never says "please" or "thank you", never explains himself at length, and never speaks of Graz'zt with any warmth.
-- **Fixed lines:** The greeting below and the four prisoner lines under DM Notes, given only when he is fooled or frightened into talking. The voice is built on them: fragments, dropped articles, "spider-thing" and the repeated "feed".
-- **Sample lines:**
-  - *Greeting:* "What you want? Prison is my duty. Maaltok guards. No visitors unless priestess say so."
-  - *Business:* "Big cyclops. Stupid. Won't talk. Will probably feed to spider-thing soon."
-  - *Under pressure:* "Intruders! Intruders in prison! Priestess! Come!"
-  - *Suspicious:* "You show spider sign. No sign, no cell. What you want?"
-  - *Bored:* "Shit. Another day of cells."
+- **Under pressure:** he shouts one or two words.
+- **Never:** says please or thank you, explains himself, or sounds clever by accident.
+- *Example, about rain:* "Water come down. Maaltok stand in it. Is all right."
+- *Example, about soup:* "Is hot. Too hot. Give more."

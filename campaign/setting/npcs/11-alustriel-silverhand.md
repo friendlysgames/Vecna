@@ -67,21 +67,10 @@ She regards the party as the multiverse's best hope, since their **Vecna's Link*
 
 ## Voice
 
-*A calm, unhurried leader who asks before she asks anything of you and never raises her voice.*
+She ruled a city for a long time, and she still sounds like someone whose words get written down. Calm, finished sentences, few contractions. She learns people's names and uses them. She talks about the person in front of her and what they need next.
 
-- **Sound:** Warm, even and a little low, at a slow pace. She never raises her voice. Bad news makes her softer, and she pauses before the worst of it. When she is relieved, the voice lifts for a sentence.
-- **Sentence shape:** A short courtesy first, then a longer sentence that gives the matter, about 16 words on average. She names the person she is speaking to and asks leave before a hard question ("I must ask"). She answers directly and kindly, and she states a risk plainly before she asks anyone to bear it.
-- **Word choice:** Courteous, plain and a little formal. "Please", "I'm afraid", "I'm sorry to ask". She explains any planar term she uses. She calls the others by name and never by title, and "Thank the gods" is her oath.
-- **Swearing:** *Never · n/a · n/a.* The nearest she comes is "Thank the gods." Even under shock she does not curse.
-- **Personality in speech:** Compassion shows as asking how the party fares before she asks anything else. Determination is stated flatly and without heat. Sadness drops her voice when she describes the scale of the threat. She praises "Mordenkainen's" preparation openly, offers help without conditions, and names the danger in the same breath as her confidence in the party. After Chapter 9 her sentences shorten to about 10 words and stay formal, and the warmth does not leave.
-- **Quirks:** She raises one hand to quiet a room instead of raising her voice, then turns her full attention to the person who speaks next. She pauses briefly before the hardest word. Use the tag once per scene.
-- **Signature phrases:** "Peace." "I'm afraid..." "I must ask."
-- **Never:** She never raises her voice, boasts of her power, gives the party orders, or speaks ill of "Mordenkainen". She never asks for a sacrifice she does not name, and she never jokes about the dead.
-- **Fixed lines:** The lines the chapter gives her are spoken as written. They follow one pattern, a courtesy or a thanks first, then her own name or the other person's, then an apology for what she asks, then a direct question or statement. New lines should keep that order.
-- **Sample lines:**
-  - *Greeting:* "Please, come in and sit. You look tired, and I would rather hear how you are before I ask anything of you."
-  - *Business:* "I can tell you a good deal about the place you're going. About whoever waits there, I'm afraid I know very little."
-  - *Under pressure:* "I understand the doubt, and I share some of it. But waiting for a safer plan only gives him more time."
-  - *To Tasha:* "Peace. Let her finish, and then tell me what you would change."
-  - *On the threat:* "I have seen powers rise and fall for a long time. I have not seen one that frightens me like this."
-  - *After the betrayal:* "You sat at my table, and I trusted you. Tell me who you are."
+- **Under pressure:** quieter and more polite. When something hurts, she states it and stops.
+- **With Tasha:** two or three words, and Tasha usually listens.
+- **Never:** jokes, swears, rambles, talks about her own tiredness for sympathy, or says "gods".
+- *Example, to a guest who has broken a glass:* "Leave it, please, you will cut yourself. Someone will see to it. You were telling me about your brother."
+- *Example, turning down a merchant:* "I have read your letter twice, and the answer is no. I would rather you heard it from me."

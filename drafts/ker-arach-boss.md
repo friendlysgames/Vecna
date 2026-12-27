@@ -1,6 +1,4 @@
-# Ker-arach, two-phase boss (for approval)
-
-> For approval. Nothing in the chapter depends on it yet.
+# Ker-arach, two-phase boss (approved)
 
 Ker-arach is a spiderdragon, a dragon's head on a spider's body as long as a barge. It has spent months strung up in its own web, listening to every secret the cult tells it and passing each one on to Vecna. It isn't clever. It hears something move, and it eats it.
 

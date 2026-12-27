@@ -63,21 +63,12 @@ Her unease stays a private matter for months, until the day she goes to Velgar V
 
 ## Voice
 
-*A practical woman who says what she sees in plain words and trails off when she cannot yet prove it.*
+Easy with everybody, as if they'd met before. She used to kill people for a living, and she asks professional questions in the same voice she uses to ask for the bread. She's the only one in the house who listens for what was left out.
 
-- **Sound:** Warm and easy, mid-pitched, at a relaxed pace. She goes lower and slower when she is watching someone, and she laughs readily when she is not. Her voice is the least formal in the sanctum.
-- **Sentence shape:** Plain and mostly complete, about 12 words, with questions put back to the speaker. She gathers the facts with questions and gives a short verdict at the end. When she doubts herself, a sentence trails off into "but..." and she does not finish it. She never makes a speech.
-- **Word choice:** Everyday speech with concrete nouns, the door, the room, who said what. She understates ("I don't love it"). She defers to Alustriel on theory and never uses a planar term she cannot explain. "Love" is for Alustriel alone, and she calls the party by name once she has learned it.
-- **Swearing:** *Casual · Plain · Clipped.* A working woman's swearing, a few times in a conversation and never at anyone. Example: "Shit. Sorry, that came out louder than I meant." She is easy about it in private and keeps it down in company.
-- **Personality in speech:** Love softens her for Alustriel and turns "I" into "we" when she speaks of the home. Pragmatism shows in what she asks, who, when and who was in the room. Suspicion shows in the questions that seem too ordinary, and in the long look that goes with them. Her confidence means she does not argue past her evidence, and she says less the more she doubts someone. When she is worried she does not hide it from Alustriel, and she does not announce it to anyone else.
-- **Quirks:** She asks one question more than she needs and watches the answer. She stands where she can see the room and the door. Use the tag once per scene.
-- **Signature phrases:** "Tell me from the start." "I don't love it." "I can't put my finger on it."
-- **Never:** She never accuses anyone without proof, raises her voice to Alustriel, lectures, or brings up her past as an assassin unless she is asked.
-- **Fixed lines:** The four fragments the party can overhear are spoken as written. Each is a plain statement, a grounded reason ("I've known him for decades") and a trailing off where she stops herself, with a self-doubting "but". New lines should keep that pattern.
-- **Sample lines:**
-  - *Greeting:* "Welcome back. Sit down, you're dripping on the floor, and tell me from the start."
-  - *Business:* "Who was with you when it happened? And did anyone leave the room right after?"
-  - *Under pressure:* "I can't prove it, love. I just know what a man looks like when he's acting, and I don't love it."
-  - *To the party:* "You did well out there. Eat something before you tell it all again."
-  - *A slip into swearing:* "Shit. Sorry. I didn't mean to say that so loud."
-  - *On the household:* "We've got a good home here. I'd like to keep it that way."
+- **Under pressure:** slower, and she stops doing whatever her hands were doing.
+- **With Alustriel:** "love", and nobody else gets it.
+- **Never:** boasts about her old work, or tells the party what she suspects. What she says to Alustriel in private is vaguer than what she thinks.
+- *Example, buying fish:* "How long's that been out? No, really, how long? I won't tell anyone."
+- *Example, about a neighbor:* "He goes out at the same time every night and he comes back with wet boots. I'm only saying I noticed."
+
+*What she must say in the overheard talk: he used to hum when he read, and he doesn't now. He goes completely still when others speak. A joke of his about the lost agents went wrong. She has known him a long time.*

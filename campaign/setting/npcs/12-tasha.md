@@ -63,21 +63,10 @@ The Witch Queen of Prismeer is the woman Tasha will become, after a path that pa
 
 ## Voice
 
-*A fast, dry strategist who answers the question you should have asked and has already moved on.*
+She thinks aloud. Bursts, questions, half-sentences, and a change of direction in the middle. She talks about the problem and forgets there are people attached to it. She asks things because she wants to know.
 
-- **Sound:** Crisp and brisk, a shade quicker than anyone else in the room. She speeds up when she is interested and goes flat when she is bored. Warmth leaks out only as amusement, and the pitch stays level.
-- **Sentence shape:** Short and clipped, about 10 words on average. Verdicts and orders come in one breath, and she interrupts. When she analyzes a plan, she gives one longer sentence that lists the consequences. She asks pointed questions and rarely waits for the answer.
-- **Word choice:** Precise and dry. "Significantly", "sound strategy", "the question is", "considerable". She calls a plan "not bad" when she means it is good. She slips demon lore into a sentence as if everyone knew it, and she calls the party "you" until one of them earns a name.
-- **Swearing:** *Casual · Pearls · Phrase.* Plain curses most of the time, aimed at situations and never at the party's dead, with one specific gem when something earns it. Examples: "Oh, for fuck's sake, Alustriel, just tell them." "That plan has the structural integrity of a wet paper imp."
-- **Personality in speech:** Impatience cuts people off. Arrogance corrects their plans. Cynical amusement turns a danger into a joke. Earned respect is a single "Good." with the sarcasm dropped for that one sentence. When a plan fails she says so and moves to the next one, and she asks pointed questions. She is never afraid and never says she is.
-- **Quirks:** She speaks with her arms crossed and does not look up from her notes while she answers. Use the tag once per scene.
-- **Signature phrases:** "Get to the point." "It's not a bad plan." "Try not to die."
-- **Never:** She never reassures, apologizes, says "please", or admits fear. She never calls herself the Witch Queen or speaks of what she will become, and she never speaks well of sentiment.
-- **Fixed lines:** The lines the chapter gives her are spoken as written. They follow one pattern, a verdict first, then a cold reason, then the question that matters. The longest of them lists consequences, and the rest are short and dry.
-- **Sample lines:**
-  - *Greeting:* "You're back. Good. Tell me what you saw, and skip the part where you felt brave."
-  - *Business:* "Demons bargain. Find out what the thing wants, then decide whether you can afford to give it."
-  - *Under pressure:* "The plan is failing. We cut our losses and try the next one. Nobody needs to be brave about it."
-  - *Respect:* "That was clever. Don't let it go to your head."
-  - *Bored:* "Is there a point to this, or are we just enjoying the sound?"
-  - *On "Mordenkainen":* "He'll overreach. He always does. Fortunately, Alustriel trusts him, and he has the occasional good idea."
+- **Under pressure:** she swears and gets louder.
+- **With Alustriel:** she argues, and carries on after she's been told to stop.
+- **Never:** apologizes, reassures, says please, or explains a joke.
+- *Example, reading somebody else's notes:* "Who wrote this? It's wrong. No, it isn't, it's upside down. It's still wrong, though, look at the third line."
+- *Example, being offered help:* "No. Yes. Hold that. Not like that."

@@ -66,23 +66,15 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 
 ## Voice
 
-### As "Mordenkainen"
+### As Mordenkainen
 
-*A gruff, impatient academic who explains a thing once, correctly, and resents being asked twice.*
+He gives orders. He says a thing once, he doesn't explain it unless he's asked, and he doesn't care whether anyone likes it. He talks about what has to be done and in what order.
 
-- **Sound:** Low, dry and a little rough, at a brisk pace. He never shouts and goes quieter when annoyed. When a plan excites him the pace picks up and the voice warms, and that is the first leak.
-- **Sentence shape:** Complete, precise sentences of about 15 words, built like a lecture: the claim, the reason, the instruction. He qualifies a claim ("if the circumstances are right") and corrects the premise of a question before he answers it.
-- **Word choice:** Scholarly and planar. "Obviously" and "clearly" come often, and "students" is a mild slight. He says "that isn't known" and never "I don't know."
-- **Swearing:** *Stingy · Plain · Clipped.* An archmage's irritation, not a soldier's mouth. A "Damn." when his plan is questioned, once in a session at most, so that it lands.
-- **Personality in speech:** Impatience cuts questions short, pride corrects small details, and weariness shows as a long breath before an explanation. He gives the sound reason first, then names the risk as a necessary one. When the cover strains, a sentence stops mid-way while he watches the speaker, "good" lands a beat too fast after news of a fallen general, a joke treats a casualty as a cost, or his hand goes to his collar.
-- **Quirks:** He tugs at his collar before answering a personal question, goes still to watch whoever is speaking, and exhales through his nose before he explains.
-- **Signature phrases:** "Obviously." "Yes, yes. Go on." "Then do it properly."
-- **Never:** He never mentions blood, hunger, night or his own past, never raises his voice, and never lets a slow plan stand when a fast one exists. His warmth is kept for Anya.
-- **Sample lines:**
-  - *Greeting:* "Sit down. I'll go through this once and in order, so stop me only if you don't follow."
-  - *Business:* "We can't scry him directly. He'd feel it and turn on us before we're ready. So we take the generals instead, one at a time, and every one you remove is something he has to replace."
-  - *Under pressure:* "Yes, I'm sure. I've been through the alternatives, and every one of them is slower. Tell me which step you'd change, and why."
-  - *A slip:* "Another one down. Good. Good. How soon can you reach the next?"
+- **Under pressure:** shorter.
+- **With Anya:** she's the only person he asks questions, and he listens to the answers.
+- **Never:** talks about himself, thanks a wizard, or praises anyone but Anya. Nothing he says hints at Kas beyond the one tell.
+- *Example, to a servant with two trunks:* "That one stays. The other goes tonight. Thank you."
+- *Example, on being asked if he's sure:* "Yes. What else?"
 
 ### As himself (Chapter 9 on)
 
