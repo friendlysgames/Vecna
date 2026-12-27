@@ -55,7 +55,7 @@ If Dalzira is freed while the hall is quiet, she rubs her cramped wrists and spe
 > [!readaloud]
 > The drow woman catches herself on one knee beside the torn silk and looks up at you.
 >
-> > "Eilistraee's mercy, I didn't think anyone was coming down for us at all. Those two miners are still breathing in there, they're just stiff as boards from the bite."
+> > "Eilistraee's mercy, I didn't think anyone was... I didn't think anyone was coming down for us. Those two miners are still breathing, they're just stiff as boards from the bite."
 
 ### After Ker-arach Falls
 
@@ -66,7 +66,7 @@ When the final strand is cut or burned, or when Ker-arach drops to 0 Hit Points 
 >
 > A tired voice comes out of the slack webbing overhead.
 >
-> > "...no, he never gave a name and I didn't ask twice. Kept his gloves on the whole time, even counting the coin. I'd have sold him the names, the tunnels, the lot, and he didn't want any of it. Just wanted to know which night."
+> > "...no, he never gave a name and I didn't ask twice. Kept his gloves on the whole time, even counting the coin. I'd have sold him the names, the tunnels, all of it, and he just... didn't want any of it. Only wanted to know which night, that's all."
 
 Every silk thread across Web's Edge goes slack at once. Within the hour, surviving cultists abandon the sanctum in panic. If the war council in **W7** has not been broken, it marches on the mining camp within the hour.
 

@@ -9,7 +9,7 @@ At the iron bars of W6a:
 > [!readaloud]
 > This cell is wider than the others, built for someone larger than a human, though even here a cyclops woman folds herself down under the low ceiling. Iron shackles bite into her thick wrists, and her single pale eye stays fixed on the cold flagstones between her boots. She speaks to the floor without lifting her head.
 >
-> > "If it's time, can you just do it? I'd sooner not have the talk first."
+> > "If it's time, can you... just do it? I'd sooner not have the talk first, if it's all the same."
 
 **Gertrude** is the sole survivor of a supply caravan bound for the svirfneblin mining camp twenty miles northeast of Web's Edge. Hobgoblin agent **Makubli Khee** brought her here alive hoping she knew what the deep gnomes of Blingdenstone were after in some old ruins nearby, and she knows nothing about it. She expects to be fed to **Ker-arach** as soon as the cultists stop believing she is holding something back.
 
@@ -40,19 +40,19 @@ At the iron bars of W6a:
 >
 > She looks back down at the flagstones.
 >
-> > "Nine of us. I can tell you their names if you want. Nobody's asked. Fucking spider-worshipers took us in the tunnel near the old ruins, and I'm the only one who woke up in here."
+> > "Nine of us. I could... well, I remember their names, if you want to hear them. Nobody's asked. Fucking spider-worshipers jumped us in the tunnel by the old ruins, and I'm the only one who woke up in here."
 
 > [!qna]**Who is the elf in the next cell?**
 >
 > She looks toward **W6b**.
 >
-> > "I say goodnight to him. I don't know what his lot say, so I just say goodnight."
+> > "I say goodnight to him. I don't know what his lot say, really, I just... I say goodnight anyway."
 
 > [!qna]**What is troubling you?**
 >
 > If the party has been gentle with her (or if **Daelilah** spoke to her first), she answers without stopping.
 >
-> > "Rocks told me. My friend, Rockzanna. She said there's two of the bosses at the camp that belong to this lot, and they're going to let them in one night and that'll be everybody. And she made me swear. So I didn't say anything. I went back to work. I had three weeks and I just kept going to work."
+> > "Rocks told me. My friend, Rockzanna. She said there's two of the bosses at the camp that belong to this lot, and they're going to let them in one night and... well, that'll be everybody. She made me swear, so I didn't say anything. I just went back to work. Had three weeks, and I..."
 
 > [!gamemaster]**Powerful Secret: Gertrude's Omission**
 >

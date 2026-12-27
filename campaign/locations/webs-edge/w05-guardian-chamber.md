@@ -41,13 +41,13 @@ Maaltok guards the cells because nobody else at Web's Edge wants the job. He onc
 >
 > The iron keys knock together against the southwest doors.
 >
-> > "No chit, no prisoner. Chit has black wax on. You got black wax?"
+> > "No chit, no prisoner. Chit has... uh, black wax on it. You got black wax?"
 
 > [!qna]**Who is in the cells?**
 >
 > He counts off on four thick fingers.
 >
-> > "Cyclops in there, she's quiet. Next two are dead, nobody came for the far one. And the last one won't shut up."
+> > "Cyclops in there, she's quiet. Next two are dead, nobody came for the far one, smell's getting... well, it's bad. Last one just prays. Never shuts up."
 
 > [!qna]**What is that praying sound?**
 >
@@ -59,7 +59,7 @@ Maaltok guards the cells because nobody else at Web's Edge wants the job. He onc
 >
 > He listens to the silent threads overhead for a beat.
 >
-> > "What business? Nobody comes down here to stare at a cyclops and two corpses. Stop wasting my time and leave."
+> > "What business? Nobody comes down here just to... stare at a cyclops and two dead ones. Go on, leave, stop wasting my..."
 
 ### Getting Past Maaltok
 
@@ -77,7 +77,7 @@ Several ways lead through W5 without starting a fight. Cover stories follow the 
 > [!readaloud]
 > The demon's ears perk up, and a wide, tusked grin spreads across his snout. He turns toward the long bench against the east wall and starts untying the knotted cord that binds the keys to his trident.
 >
-> > "What, now? With you? Oh, yes. Yes, yes, yes. Wait. Let me put down keys."
+> > "What, now? With you? Oh, yes. Yes, yes... hang on, wait. Keys. Got to put down the keys first, don't I?"
 
 He sets the trident and the iron key ring down on the stone beside the bench and plants an elbow on the wood. Any character who arm-wrestles him makes a DC 18 Strength (Athletics) check. Maaltok loves the match whether he wins or loses. If he loses, he slaps the bench, laughs, and says, `"Again."` While his hands are busy on the bench, the DC of a Dexterity (Sleight of Hand) check to lift the iron key ring off the trident drops from **DC 18** to **DC 13**.
 

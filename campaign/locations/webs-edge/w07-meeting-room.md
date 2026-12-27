@@ -15,7 +15,7 @@ Coming around either end of the rock island from **W8**:
 >
 > Five figures crowd around the table in the dark, leaning over the sheets. A sixth sits apart in the north alcove with a stack of ledgers on her knees. An elf woman rests both knuckles on the edge of the table and sweeps her eyes around the faces opposite her before she speaks.
 >
-> > "Would anyone be honored to lead the way? Anyone? Would anyone be prepared to say they'd be honored?"
+> > "Would anyone be honored to lead the way? Anyone? I mean, would anyone even be prepared to say they'd be honored?"
 
 The war council has been stuck in this room since yesterday planning a raid on the svirfneblin mining camp twenty miles northeast. None of them will volunteer to go first through the camp's gates because the silk listens to every claim, and anyone who says they would be glad to lead the way makes the threads hum. The orc twins argue in careful half-truths, the two grimlocks wait for orders nobody agrees on, and Fernitha stays out of the argument with her paperwork ready in triplicate.
 
@@ -41,13 +41,13 @@ The war council has been stuck in this room since yesterday planning a raid on t
 >
 > Jolera sets a brass compass on the map.
 >
-> > "Because we need someone at the front door when the horns blow, and everyone at this table suddenly has a bad knee or a job in the rear. We're waiting for someone who won't make the ear ring when they say they want the spot."
+> > "Look, we need someone at the front door when the horns blow, and suddenly everybody at this table has a bad knee or, I don't know, a job in the rear. We're waiting on someone who won't make the ear ring when they say they want it."
 
 > [!qna]**Who do you have inside the camp?**
 >
 > Bromtok eyes the nearest strand of silk before he answers.
 >
-> > "Two names. On that sheet. Gate opens after shift change, right when the lamps drop, assuming nobody botches the timing. And I'm not reading them to strangers with no seal."
+> > "Two names, on that sheet. Gate opens after shift change, when the lamps drop, if nobody botches it. No, wait, I'm not reading them off to strangers with no seal, forget it."
 
 > [!qna]**What are your orders?**
 >
@@ -72,7 +72,7 @@ The war council has been stuck in this room since yesterday planning a raid on t
 >
 > Fernitha pulls a clean form from the top stack and dips a steel nib into her inkwell.
 >
-> > "Fifty gold and a name I recognize. Makubli, Torkner, or Grottenelle will do. Sign here, here, and there to say nobody forced you. Standard form."
+> > "Fifty gold and a name I recognize. Makubli, Torkner, or Grottenelle, any of those. Sign here, here, and... uh, there, bottom line, says nobody forced you."
 
 > [!qna]**She speaks to Rudolph alone**
 >
