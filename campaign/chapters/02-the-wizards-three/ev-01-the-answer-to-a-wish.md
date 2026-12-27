@@ -42,7 +42,7 @@ The party lands in the northwest corner of Alustriel's workspace (area S3), a st
 >
 > > "Peace, Tasha. Let them sit down first."
 >
-> She gets to her feet slowly, using the edge of the circle for leverage, and offers a tired smile as she brushes chalk dust from her sleeves.
+> She gets to her feet slowly, leaning on her unicorn-headed staff, and offers a tired smile as she brushes chalk dust from her sleeves.
 >
 > > "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
 
