@@ -163,6 +163,8 @@ If nobody answers, read the following aloud:
 >
 > She turns her cup in her hands and does not go on.
 >
+> Tasha puts her notebook down.
+>
 > > "Oh, for fuck's sake, just tell them. They've been yanked across half of creation, they're not going to faint."
 
 Alustriel hesitates, so Tasha does it herself. Give her answer to **What did you do to us?** below, whether or not anyone has asked it. After that, the wizards answer the questions as they come, and Alustriel asks nothing more. If the party says nothing from here to the end of the meal, the scene ends where it began, with the question asked, and **The Map Table** (Event 2) follows.

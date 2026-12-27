@@ -168,7 +168,7 @@ W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who m
 >
 > > "Take cyclops. Go on. I say she got out."
 
-He unlocks Gertrude's cell himself and keeps the ring.
+He unlocks the cell of the cyclops, Gertrude, himself and keeps the ring.
 
 ### Leaving
 
@@ -200,7 +200,7 @@ If the party turns to leave through any door without having settled anything, or
 >
 > > "No. No, no, I don't like it now."
 >
-> He then uses Teleport to reach W11, which he can see through the open corner, and tears the ring off the trident. He drops it on the floor there, runs to **W10: Barracks** and hides under the servants' table. He does not fight again that day.
+> He then tears the key ring off the trident and uses Teleport to reach W11, which he can see through the open corner. He drops the ring on the floor there, runs to **W10: Barracks** and hides under the servants' table. He does not fight again that day.
 >
 > If he dies in W5, his body dissolves into ichor and the trident falls with the ring still on it. If he is captured, the party can take the ring from the trident with no check.
 >
