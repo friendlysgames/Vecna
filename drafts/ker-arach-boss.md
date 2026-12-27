@@ -78,7 +78,7 @@ Conditions on it end. If Ylellith is alive, she turns into a crawl of spiders an
 
 **Traits**
 
-- **The Four Strands.** They run from its back to the walls northwest, southwest, northeast and southeast, and come down to head height. Each has AC 13 and 25 Hit Points, Vulnerability to Fire damage and Immunity to Poison and Psychic damage. A strand at 0 Hit Points is cut at once, so burning one through counts as cutting it. In phase 1 it respins them faster than anyone can cut. Now it can't.
+- **The Four Strands.** They run from its back to the walls northwest, southwest, northeast and southeast, and come down to head height. Each has AC 13 and 25 Hit Points, Vulnerability to Fire damage and Immunity to Poison and Psychic damage. A strand at 0 Hit Points is cut at once, so burning one through counts as cutting it, though burning the southwest one kills the captives on it. In phase 1 it respins them faster than anyone can cut. Now it can't.
 - **The Web Screams.** At the end of each round, count the strands still whole. Every creature in the hall except the captives takes 1d4 Psychic damage for each one, and Ker-arach regains 5 Hit Points for each one.
 - **Coming Loose.** With two strands or fewer, it makes one Bite and one Claw attack instead of Multiattack.
 - **Magic Resistance.** As before.
@@ -118,9 +118,9 @@ She fights beside it in phase 1 as a **Yochlol** (*Monster Manual*, AC 15, Caust
 ## Loose ends
 
 - **Gertrude** holds the way the party came in, if she's there with her club. Nobody gets past her, and she takes no part in the fight.
-- **The *Chime of Exile*,** or any banishing magic: on a failed save it is gone for up to a minute. Nothing screams while it's away and the strands can be cut freely. Then it comes back to where it was.
+- **The *Chime of Exile*,** or any banishing magic: the Chime works once a day, at DC 20. On a failed save it is gone for up to a minute. Nothing screams while it's away and the strands can be cut freely. Then it comes back to where it was.
 - **If someone drops to 0 Hit Points,** it leaves them alone. Food keeps better alive.
-- **If everyone drops,** the survivors wake two hours later in cocoons beside the other captives, stable at 1 Hit Point, with their gear on the floor below. Ker-arach is back in phase 1 with all its Hit Points, and it's asleep.
+- **If everyone drops,** the survivors wake two hours later in cocoons beside the other captives, stable at 1 Hit Point, with their gear on the floor below. Ker-arach is back in phase 1 with all its Hit Points, and it's asleep. After an hour one of them, whoever the players choose, has worked an arm loose. That character can climb down and free the others without a check. Ker-arach wakes if anyone attacks it, touches a strand below the cocoons or tells a lie, and the fight starts again.
 - **If the party runs,** it doesn't follow anyone out of the hall. It keeps the phase it's in and the Hit Points it has left, and it regains everything and respins the web when the party finishes a Long Rest.
 
 ## Running it
