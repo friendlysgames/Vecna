@@ -25,7 +25,7 @@ Anything marked **(new)** is my invention. Approving the plan approves it, so st
 
 | # | Event | Where | What it does |
 |---|---|---|---|
-| 1 | **The Answer to a Wish** | The sanctum | The *Wish* fails and pulls the party in, gear and all **(new)**. Three exhausted archmages. Kas's one tell |
+| 1 | **The Answer to a Wish** | The sanctum | The *Wish* fails and pulls the party in, gear and all **(new)**. Three archmages (not exhausted: later user ruling). Kas's one tell |
 | 2 | **The Map Table** | The sanctum | What Vecna is making, and the plan to hunt his generals. One light comes on in the Underdark |
 | 3 | **A Night in the Sanctum** | The sanctum | Open order. Rest, the shelf, books, and one scene with each wizard |
 | 4 | **Eight Letters** | The Underdark | The portal, the invisible door, and choosing a cover story |
