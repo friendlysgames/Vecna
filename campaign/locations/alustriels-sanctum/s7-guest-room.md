@@ -1,18 +1,18 @@
 # S7: Guest Room
 
 > [!readaloud]
-> At the top of the stairs sits a clean, plain bedroom built for one traveler. A single narrow bed stands against the north wall under a folded gray quilt, with a writing desk, a sturdy wooden chest, and a tall clothes press beside it. A small washroom door occupies the northwest corner, and wall lamps cast a steady light across the floorboards.
+> At the top of the stairs sits a spare bedroom built for one traveler. A single narrow bed stands against the north wall under a folded gray quilt, alongside a writing desk, a sturdy wooden chest, and a tall clothes press. Wall lamps light the floorboards past a washroom door in the northwest corner.
 
-S7 measures 20 feet by 20 feet and sits one floor above the southeast corner of **S3: Workspace**. The spiral stair in the southeast corner is the only exit. A small washroom fills the northwest corner, holding a basin, a stoneware pitcher, a mirror, and fresh towels. The room is unlocked and has no traps or wards.
+Alustriel keeps this 20-by-20-foot room, one floor above the southeast corner of **S3: Workspace**, ready for a lone visiting scholar. The southeast spiral stair is the sole exit, and nothing inside is locked, trapped, or warded. A washroom sits off the northwest corner.
 
-Alustriel keeps this chamber ready for one visiting scholar, which leaves it tight for four adventurers. Anyone who prefers not to share the narrow bed can claim a sofa upstairs in **S4: Lounge**. Two fireplaces keep the top floor warm through the night.
+It is tight for four adventurers. Anyone who prefers not to share the narrow bed can claim a sofa upstairs in **S4: Lounge**, where two fireplaces burn through the night.
 
 > [!exploration]**Furnishings**
 >
-> A character who inspects the room finds ordinary guest supplies prepared with care.
+> The room holds standard guest supplies:
 >
-> - **The Desk.** Clean parchment, fresh black ink, two quills, and plain brown sealing wax sit squared up on the blotter. A small brass lamp beside them can be turned down to dim light for sleep.
-> - **The Chest and Clothes Press.** Together they hold two extra wool blankets, a spare pillow, and two plain linen nightshirts on the clothes press's middle shelf.
+> - **The Desk.** Clean parchment, fresh black ink, two quills, and brown sealing wax rest on the blotter beside a brass lamp that turns down to dim light for sleep.
+> - **The Chest and Clothes Press.** Two extra wool blankets, a spare pillow, and two linen nightshirts sit on the clothes press's middle shelf.
 
 > [!gamemaster]**Resting in the Sanctum**
 >
@@ -22,10 +22,10 @@ Alustriel keeps this chamber ready for one visiting scholar, which leaves it tig
 
 During **A Night in the Sanctum**, Alustriel directs the party to S7 after supper in **S4: Lounge** and points out that the lounge sofas are free for anyone who wants more room. The party can return here for a Long Rest whenever they step back through the dais portal from Web's Edge.
 
-For the full sequence, refer to the **A Night in the Sanctum** Event.
+Lodging details sit inside **A Night in the Sanctum**.
 
 ### A Sack of Salt: Four-Day Stay
 
 During **A Sack of Salt**, the party may use S7 and the sofas in **S4: Lounge** during the four days they stay in the sanctum while awaiting news of the mining camp.
 
-For the full sequence, refer to the **A Sack of Salt** Event.
+The four-day stay plays out in **A Sack of Salt**.

@@ -1,7 +1,7 @@
 # S2: Parlor
 
 > [!readaloud]
-> This broad central room sits between two rows of thick marble pillars joined by low brass rails. Beyond them lie bookshelves to the west and flagstones to the east. Directly ahead against the north wall, a grand staircase climbs toward the upper floor, flanked by two silver winged beasts. Two curved blue sofas face each other across low wooden tables in the middle of the polished marble floor.
+> Open colonnades flank this broad central hall, giving clear views of the bookshelves to the west and the flagstone workspace to the east. Directly ahead against the north wall, a grand staircase climbs toward the upper floor, flanked by two silver winged beasts. Two curved blue sofas face each other across low wooden tables in the middle of the polished marble floor.
 >
 > To the south, a lush garden of ferns and bright flowers surrounds an oval marble dais raised about ten feet off the floor. Two curving stairs rise to its flat top, which is inlaid with a brass sunburst. Behind the garden against the south wall stands a statue of a winged woman looking out over the room.
 
@@ -9,7 +9,7 @@ This 60-by-65-foot bay is the main gathering place of the sanctum. Wide gaps at 
 
 ### The Mantel Clock
 
-After the party lands in **The Answer to a Wish**, the small wooden mantel clock from Anya's house in Neverwinter ends up sitting on one of the low tables beside the blue sofas. It ticks steadily and stays in the parlor for the rest of the campaign, serving as the only clock in Sigil that keeps Neverwinter time.
+After the party lands in **The Answer to a Wish**, the wooden mantel clock from Anya's house in Neverwinter ends up on one of the low tables beside the blue sofas. It stays there for the rest of the campaign, the only clock in Sigil keeping Neverwinter time.
 
 ### The Dais Portal
 
@@ -24,13 +24,13 @@ The raised oval marble platform in the south garden is the sanctum's active port
 
 ### The Street Door
 
-Behind the statue of the winged woman against the south wall of the garden stands a plain wooden door that opens directly onto Sigil.
+Behind the statue of the winged woman against the south wall of the garden stands a wooden door that opens directly onto Sigil.
 
 > [!exploration]**Behind the Winged Statue**
 >
 > Stepping around the ferns and behind the winged statue reveals a narrow door set flush into the south wall.
 >
-> - **From Inside:** The door is unlocked and opens onto a short stone step overlooking a quiet Sigil street, with the curving ring of the city arching far overhead. A character who steps out can step straight back inside.
+> - **From Inside:** The door is unlocked and opens onto a short stone step overlooking a cobblestone Sigil lane lit by streetlamps, with the curving ring of the city arching far overhead. A character who steps out can step straight back inside.
 > - **From Outside:** The doorway appears as a bricked-up arch and cannot be opened without one of Alustriel's keys. Alustriel has keys cut for the party and hands one to each character on the fourth morning of **A Sack of Salt**.
 
 ### The Answer to a Wish: The Collar Tell
@@ -43,8 +43,8 @@ During **The Answer to a Wish**, Alustriel leads the party from **S3: Workspace*
 >
 > Any character who watches the exchange and succeeds on a DC 16 Wisdom (Insight) check notices that he dislikes being asked how he feels. Characters with Vecna's Link have Advantage on this check. On a failure, he seems tired and impatient.
 >
-> Refer to **The Answer to a Wish** Event for the full dialogue and Alustriel's questions.
+> The full dialogue and Alustriel's questions are in **The Answer to a Wish**.
 
 ### A Sack of Salt: The Return & The Fourth Morning
 
-During **A Sack of Salt**, Alustriel waits on the blue sofas when the party returns from Web's Edge. On the fourth morning, a courier from Silverymoon arrives here with news of the svirfneblin mining camp, and Alustriel hands out the keys to the street door. Refer to the **A Sack of Salt** Event for all four outcomes and full dialogue.
+During **A Sack of Salt**, Alustriel waits on the blue sofas when the party returns from Web's Edge. On the fourth morning, a courier from Silverymoon arrives here with news of the svirfneblin mining camp, and Alustriel hands out the keys to the street door. All four outcomes and the full dialogue are in **A Sack of Salt**.

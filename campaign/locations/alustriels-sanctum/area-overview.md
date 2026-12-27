@@ -18,7 +18,7 @@ The first floor shares one continuous level, except for the marble dais in **S2:
 
 ### Illumination
 
-Warm, even light fills every room throughout the sanctum, produced by small fixtures and enchantments in the stonework. Every area sits in bright light during the day. At night, the sleeping rooms and **S7: Guest Room** dim on request, while the common rooms remain softly lit.
+Wall sconces and enchanted ceiling bosses keep every room in bright light by day. At night, the sleeping rooms and **S7: Guest Room** dim on request, and the common rooms drop to lamplight.
 
 ### Terrain
 
@@ -33,11 +33,11 @@ The sanctum houses the Wizards Three during Chapter 2:
 - **"Mordenkainen"**, secretly **Kas** in disguise under the *Crown of Lies*, staying in S8.
 - **Malaina van Talstiv**, Alustriel's wife, who is away in Waterdeep until **A Sack of Salt**.
 
-No servants live inside the house. Meals, tea, and clean linen appear on the tables as Alustriel keeps them stocked.
+No servants live here. Alustriel keeps the tables stocked with meals, tea, and fresh linen herself.
 
 ### Enemies
 
-None during Chapter 2. The sanctum is safe ground, and nothing inside attacks the party.
+None during Chapter 2. The sanctum is safe ground.
 
 ### Rests
 
@@ -55,7 +55,7 @@ The following features govern how the party enters, leaves, and prepares inside 
 
 > [!exploration]**The Street Door**
 >
-> Behind the statue of the winged woman against the south wall of S2's garden stands a plain door leading out into Sigil. From outside, it looks like a bricked-up arch and cannot be opened without a key. Alustriel has keys cut for the party, and she hands them over on the fourth morning of **A Sack of Salt**.
+> Behind the statue of the winged woman against the south wall of S2's garden stands a wooden door leading out into Sigil. From outside, it looks like a bricked-up arch and cannot be opened without a key. Alustriel has keys cut for the party, and she hands them over on the fourth morning of **A Sack of Salt**.
 
 > [!exploration]**The Map Table & The Loan Shelf**
 >
@@ -80,4 +80,4 @@ The following features govern how the party enters, leaves, and prepares inside 
 | **S7: Guest Room** | 20 by 20 ft (one floor up, SE) | Spiral stair SE down to S3 |
 | **S8: "Mordenkainen"** | 20 by 20 ft (two floors up, NE) | Spiral stair SE down to S3 (*Arcane Lock*, DC 30) |
 
-The party arrives here in **The Answer to a Wish** and uses these rooms across Chapter 2. Refer to the corresponding event pages for the timing of each scene.
+The party arrives here in **The Answer to a Wish** and uses these rooms across Chapter 2; each event page covers scene timing.
