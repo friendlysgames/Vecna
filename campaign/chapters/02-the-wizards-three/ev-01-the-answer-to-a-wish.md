@@ -45,15 +45,15 @@ The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tas
 >
 > The woman on the floor lowers her notebook and looks you over.
 >
-> > "No. No, that's not right. We asked for the end of Vecna and it's sent us some people."
+> > "Who the hell are they? Alustriel. Who are they? That was all three of us, that was everything we had."
 >
 > The woman with the staff lifts one hand toward her.
 >
-> > "Peace, Tasha. Let them sit down first."
+> > "Tasha. Not now."
 >
 > Then she turns to you.
 >
-> > "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
+> > "Oh, gods. Don't get up too fast, you'll be sick. I was, the first time. You're in my house, you're safe, and this is entirely our fault. I'm Alustriel. Is anybody hurt?"
 
 Mordenkainen says nothing in this room. He watches the party from the bench and does not move. What happens next depends on the party, so use every passage below that applies.
 
@@ -80,7 +80,7 @@ If a character has drawn a weapon, read the following aloud:
 > [!readaloud]
 > The woman on the floor doesn't look up from her notebook.
 >
-> > "Oh, put it away. We've got nothing left to fight you with."
+> > "Put it away. We've got nothing left to fight you with."
 >
 > Alustriel keeps her eyes on the blade.
 >
@@ -93,7 +93,7 @@ Alustriel gets to her feet, takes up the clock and leads the way through the pil
 >
 > Alustriel sets the clock on a low table beside a loaf of bread, a wedge of cheese, a cold chicken and a jug of water. Tasha drops onto the nearest sofa and straightens her hat. Alustriel pours water into a cup and holds it out to whoever is closest.
 >
-> > "Eat something, please. It isn't much, we've been in there since yesterday. Mordenkainen, how are you bearing up?"
+> > "Eat something, please, all of you. It isn't much, nobody's cooked since the day before last. Mordenkainen, are you bearing up all right?"
 >
 > The bald man hooks two gloved fingers under his high collar and tugs it away from his neck before he answers.
 >
@@ -139,7 +139,7 @@ Once the party has eaten, or has declined to, Alustriel asks the question that m
 > [!readaloud]
 > Alustriel sets the jug down and turns to face you.
 >
-> > "I have to ask you something, and it's an odd thing to ask people who've only just stopped falling. Have any of you had anything to do with Vecna?"
+> > "This'll sound mad. Vecna. Does that name mean anything to you? I don't mean from books."
 
 If a character answers, read the following aloud:
 
@@ -165,7 +165,7 @@ If nobody answers, read the following aloud:
 >
 > Tasha puts her notebook down.
 >
-> > "Oh, for fuck's sake, just tell them. They've been yanked across half of creation, they're not going to faint."
+> > "Gods, you're slow. I'll do it, then."
 
 Alustriel hesitates, so Tasha does it herself. Give her answer to **What did you do to us?** below, whether or not anyone has asked it. After that, the wizards answer the questions as they come, and Alustriel asks nothing more. If the party says nothing from here to the end of the meal, the scene ends where it began, with the question asked, and **The Map Table** (Event 2) follows.
 
@@ -187,13 +187,13 @@ The wizards answer the party's questions as follows.
 >
 > Alustriel shakes her head.
 >
-> > "Not for weeks. I don't think I could manage a cantrip. I tried to light the lamp just now and I had to go and find a match."
+> > "No. Next month, if we're lucky. I don't think I could manage a cantrip. I tried to light the lamp just now and I had to go and find a match."
 
 > [!qna]**Who is he?**
 >
-> Alustriel follows the question across the room.
+> Alustriel looks across the room at him.
 >
-> > "That's Mordenkainen. Of Oerth. We've been friends a very long time."
+> > "Mordenkainen. He's from Oerth, you might have heard of him there. I've known him for longer than I'd like to say."
 >
 > Tasha speaks up from the sofa.
 >
@@ -215,7 +215,7 @@ The wizards answer the party's questions as follows.
 >
 > Tasha pushes the plate along the table.
 >
-> > "You don't. I wouldn't believe it either. Have some chicken, she's not poisoned it, I've had two."
+> > "You don't. I wouldn't believe it either. Have some chicken while you make up your mind."
 
 > [!qna]**Mordenkainen, about himself?**
 >
