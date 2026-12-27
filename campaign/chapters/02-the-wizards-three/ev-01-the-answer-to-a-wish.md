@@ -21,7 +21,7 @@
 >
 > #### The Violet Lines
 >
-> The *Wish* went looking for Vecna and found the Link in each character. A thin violet line runs from the ring to every character who landed, and it follows them across the floor wherever they walk. The lines show where the *Wish* ended up, and they have no other effect. If Ritsi was kept, she lands with the others and has a line too.
+> The *Wish* went looking for Vecna and found the Link in each character. A thin violet line runs from the ring to every character who landed, and it follows them across the floor wherever they walk. The lines show where the *Wish* ended up, and they have no other effect. They fade by morning. If Ritsi was kept, she lands with the others and has a line too.
 
 ### The Pull
 
@@ -32,7 +32,7 @@ Ask each player where their character is this evening and what they are doing, a
 >
 > A thin violet line runs over the floor from the edge of the ring to each of you. Everything you carry is still with you, and something close by is ticking. A small wooden clock sits on the flagstones at the rim of the ring, with its pendulum swinging.
 
-The clock is the mantel clock from Anya's house in Neverwinter. It stays in the parlor for the rest of the campaign, and it is the only clock in Sigil that keeps Neverwinter time.
+The clock is the mantel clock from Anya's house in Neverwinter. It stays in the parlor for the rest of the campaign.
 
 ### Three Archmages
 
@@ -61,7 +61,7 @@ If Anya speaks to him or says his name, he turns round, which he does for nobody
 >
 > "Is this her?" says the woman with the staff. She sounds pleased. "You told that story at my table."
 
-He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. Alustriel is thinking of the real Mordenkainen, who told her the story years ago. Kas knows about the visit only because she has since repeated it to him. A character who asks her about it later learns both of those things, and she sees nothing odd in them.
+He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. The real Mordenkainen told Alustriel the story years ago. She has repeated it since to the man who took his place, and that is the only reason Kas knows about the visit. If a character asks her about it later, she says all of this quite happily and sees nothing odd in it.
 
 If Anya says nothing, he gives no sign that he knows her. If she speaks to him later in the chapter, use the passage above then.
 
@@ -115,12 +115,12 @@ If a character has drawn a weapon, read the following aloud:
 >
 > > "Bring it with you, if you like. Supper is through here."
 
-None of the three takes a weapon seriously, and none of them pretends to. If a character attacks, Alustriel raises a *Wall of Force* between them without breaking off what she is saying, and she lets it go once the attack stops. Tasha moves her notebook out of the way. Nobody hits back, and nobody mentions it afterward.
+None of the three is bothered by a weapon. If a character attacks any of them, Alustriel raises a *Wall of Force* in the way without breaking off what she is saying, and she lets it go once the attack stops. Tasha moves her notebook out of the way. Nobody hits back, and nobody mentions it afterward.
 
 Alustriel takes up the clock and leads the way through the pillars into **S2: Parlor**. Tasha follows with her notebook, and Mordenkainen comes last. Read the following aloud:
 
 > [!readaloud]
-> You pass through a gap in a row of marble pillars into a wide room, where two curved blue sofas face a garden of ferns and bright flowers. At the back of the garden an oval dais stands about ten feet up, reached by two curving stairs, with a sunburst set into its top. Behind each of you, a thin violet line trails across the marble and back through the pillars to the ring.
+> You pass through a gap in a row of marble pillars into a wide room, where two curved blue sofas face each other beside a garden of ferns and bright flowers. In the middle of the garden an oval dais stands about ten feet up, reached by two curving stairs, with a sunburst set into its top. Behind each of you, a thin violet line trails across the marble and back through the pillars to the ring.
 >
 > Alustriel sets the clock on a low table beside a loaf of bread, a wedge of cheese, a cold chicken and a jug of water. Tasha drops onto the nearest sofa and straightens her hat. Alustriel pours water into a cup and holds it out to whoever is closest.
 >
@@ -161,7 +161,7 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 >
 > Mordenkainen (Neutral Evil, Human vampire lord, he/him) :: Kas, wearing the *Crown of Lies*, playing an impatient archmage of Oerth.
 >
-> He takes a seat with its back to the wall, counts the room and answers in a few words. He says nothing about himself. He does not mention the meeting in Anya's father's study unless Anya speaks to him first, as **Anya Knows Him** describes.
+> He takes a seat where he can see the whole room and answers in a few words. He says nothing about himself. He does not mention the meeting in Anya's father's study unless Anya speaks to him first, as **Anya Knows Him** describes.
 
 ### The Question
 
@@ -220,7 +220,7 @@ The wizards then answer whatever the party asks, and neither of them presses the
 >
 > > "Because we can't fucking get in," says Tasha. "I could take one of his generals apart before breakfast. I just can't find the door."
 > >
-> > "They are hidden from us," says Alustriel. "I do not believe they are hidden from you. I will show you on the map, when you have eaten."
+> > "They are hidden from us," says Alustriel. "I do not think they are hidden from you. I will show you on the map, when you have eaten."
 
 > [!qna]**Who is he?**
 >
@@ -230,7 +230,7 @@ The wizards then answer whatever the party asks, and neither of them presses the
 > >
 > > "The *Wish* was his idea," says Tasha.
 >
-> Mordenkainen takes the end of the far sofa, with the wall behind him, and says nothing.
+> Mordenkainen takes the end of the far sofa, where he can see the whole room, and says nothing.
 
 > [!qna]**What's the clock?**
 >
@@ -256,7 +256,7 @@ The wizards then answer whatever the party asks, and neither of them presses the
 >
 > Alustriel glances toward the dais.
 >
-> > "Yes. Tonight, if that is what you want. I would ask you to hear us first, but I will not keep you here."
+> > "Yes. Tonight, if that is what you want. I would ask you to hear us first."
 
 ### Going Home
 
@@ -267,9 +267,9 @@ The party can go home tonight, and Alustriel doesn't ask anyone to stay. If a ch
 >
 > > "If you change your minds, fix this to a door and turn it at dusk. Any door, wherever you are. It will bring you back here."
 
-If the party goes home, the characters step onto the dais, Alustriel sets it for the place they name, and they arrive there. The doorknob goes with them. When they return, run this Event again from **The Question**, with the same lines. Nothing in this chapter is timed until the party first enters Web's Edge, so no time runs against them while they are away.
+If the party goes home, the characters step onto the dais, Alustriel sets it for the place they name, and they arrive there. She closes the way behind them, and the doorknob brings them back to the dais. When they return, run this Event again from **The Question**, with the same lines. Nothing in this chapter is timed until the party first enters Web's Edge, so no time runs against them while they are away.
 
-If the party stays, Alustriel keeps the doorknob in her pocket and gives it, with the same words, to the first character who asks for a way home.
+If the party stays, Alustriel keeps the doorknob in her pocket and gives it to the first character who asks for a way home.
 
 > [!gamemaster]**Next Steps**
 >
