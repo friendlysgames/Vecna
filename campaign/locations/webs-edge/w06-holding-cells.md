@@ -26,7 +26,7 @@ W6 holds the cult's prisoners while the priestesses decide whether to question t
 
 ### Hiding During an Alarm
 
-If **ALARM RAISED** has been marked and the party is trapped in the south half of Web's Edge, any empty unlocked cell in W6 can serve as a hiding spot while the cult searches. Each search requires a Group Check of DC 15 Dexterity (Stealth). Note that **Sril Brayspoke** will shout warnings through the bars if he realizes the party are intruders.
+If **ALARM RAISED** has been marked and the party is trapped in the south half of Web's Edge, any unlocked cell in W6 (once vacated, or alongside a body) can serve as a hiding spot while the cult searches. Each search requires a Group Check of DC 15 Dexterity (Stealth). Note that **Sril Brayspoke** will shout warnings through the bars if he realizes the party are intruders.
 
 > [!hazard]**Caught and Locked Inside**
 >

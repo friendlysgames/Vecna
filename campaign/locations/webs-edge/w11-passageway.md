@@ -13,7 +13,7 @@ East from **W5** or north from **W10**:
 > [!readaloud]
 > This narrow stone corridor runs fifty feet east toward an open mouth half choked with pale bones. The rough walls are cold to the touch, and the air carries a taste like crushed iron and dry dust. Along the ceiling, dozens of thin white silk strands twist together out of the rooms behind you. They braid into a single cable as thick as a human wrist, stretching straight out through the gap ahead.
 >
-> Beyond the mound of bones, the floor drops away into darkness deeper than the passage itself. As you near the eastern edge of the heap, the thick cable vibrates once without a sound, and a sudden pressure settles behind your eyes.
+> Beyond the mound of bones, the passage opens out into darkness deeper than the passage itself. As you near the eastern edge of the heap, the thick cable vibrates once without a sound, and a sudden pressure settles behind your eyes.
 
 > [!gamemaster]**The Boundary**
 >
@@ -24,7 +24,7 @@ East from **W5** or north from **W10**:
 > [!exploration]**The Silk Cable and Bone Heap**
 >
 > - **The cable:** Inspecting the wrist-thick cable with a successful DC 13 Intelligence (Arcana) check reveals a magical pull eastward. It draws vibrations from every connected room back toward the main hall.
-> - **The bone heap:** The pile blocks half the 10-foot opening into **W12**. Climbing over it counts as Difficult Terrain. Characters squeezing along the open north edge move normally. Digging through the bleached bones yields only shattered buckles, cracked ribs, and gnawed lizard joints.
+> - **The bone heap:** The pile blocks half the 10-foot opening into **W12**. Climbing over it counts as Difficult Terrain. Characters moving single-file along the open north edge move normally. Digging through the bleached bones yields only shattered buckles, cracked ribs, and gnawed lizard joints.
 > - **Listening into W12:** Characters at the bone heap hear slow, wet breathing far up in the dark. Now and then a heavily loaded strand twangs overhead.
 
 ### Gertrude's Stand
