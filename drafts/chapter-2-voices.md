@@ -38,7 +38,7 @@ The approved lines for these eight came out of the old draft, before you ruled o
 - *On the web:* "When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
 - *To Anya:* "That's a good question. Everyone else asks me what it does, and you want to know why it stops. Sit down, this'll take a while."
 - *If Anya mentions meeting him:* "Hyalma's girl. Yes. You asked too many questions. Don't stop." *(from your Kas timeline, unchanged)*
-- *About the man in gloves:* "So somebody else wants him dead. Good. I'd like to buy that man a drink."
+- *About the man in gloves:* "So somebody else wants him dead. I'd like to buy that man a drink."
 - *If accused:* "You've known me one evening and you don't like me. Join the queue, it starts with her."
 
 ## Malaina van Talstiv

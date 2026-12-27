@@ -1,0 +1,215 @@
+# W5: Guardian Chamber
+
+> [!gamemaster]**The Prison Guard**
+>
+> W5 measures 35 feet by 35 feet. A door set slantwise in the northwest corner leads to **W1: False Front**, and a second in the southwest corner leads to **W6: Holding Cells**. The northeast corner is open to **W11: Passageway**. A long bench stands against the east wall, and a thread of silk hangs over it.
+>
+> - **Who is here:** Maaltok, pacing before the door to W6.
+> - **Light:** none. A character without Darkvision hears the room and sees nothing in it, and a light is a slip. Tasha's *Darkvision* from **A Night in the Sanctum** is enough.
+> - **The rule here:** no chit, no prisoner. Maaltok can't read, so he checks only for a blob of black wax.
+> - **Rules from the area:** slips, the silk, the alarm and Suspicion are in **Web's Edge: Area Overview**.
+>
+> Being in W5 without a reason is a slip. A chit, a cover story that fits, or a successful Deception check below is a reason.
+
+When a character opens the northwest door or steps in from W11, read the following aloud:
+
+> [!readaloud]
+> A ring of keys jingles somewhere ahead, and a heavy, uneven tread goes slowly away and slowly back. The air smells of sulfur and old sweat, and under that of meat left too long in a warm place. A low voice mutters in a harsh tongue, and the muttering stops.
+>
+> > "What you want? This is prison."
+
+If a character has Darkvision, read the following aloud:
+
+> [!readaloud]
+> In shades of gray you see a bare square chamber with a long bench against the east wall and a single thread of silk hanging over it. Before the door in the far corner stands a huge shaggy creature, nine feet tall, with a boar's face crowded with yellow tusks and curling horns above it. Its bat wings are folded, and it holds a trident with a ring of keys hanging from the tines on a cord.
+
+> [!social]**The Bored Jailer**
+>
+> Maaltok (Chaotic Evil, Nalfeshnee, he/him) :: A dim, lonely demon who guards the cells and wants anything at all to happen.
+>
+> Maaltok demands the party's business and accepts whatever he is told. He shifts the trident from hand to hand and jingles the keys when he thinks, and he pauses a rude length of time before he answers. The cultists rarely stop to talk to him, so a visitor who stays is welcome and a visitor who offers a game is better. He never lies, because he can't be bothered, and he checks what he is told against the silk, as **The Thread** describes.
+>
+> Conversation topics Maaltok is willing to discuss include:
+>
+> - The prisoners and who asked for them.
+> - The chits and who writes them.
+> - What lies beyond W11.
+> - His post, and what he did in the war.
+>
+> He won't speak of the demon lord he served before, and he knows nothing about Vecna.
+
+The cult greeting, said right, gets a grudging answer. Read the following aloud:
+
+> [!readaloud]
+> The tread stops in front of you, and the keys go quiet.
+>
+> > "Yes, yes. Smiles. Who you?"
+
+When the party says who it is and what it wants, he gives the rule. Read the following aloud:
+
+> [!readaloud]
+> > "No chit, no prisoner. Chit has black wax on. You got black wax?"
+
+### The Thread
+
+If a character lies to Maaltok, he looks up at the thread over the bench. It stays silent for the party, and he believes the lie. Believing it doesn't open the cells, which takes one of the ways in **Getting Past Him**. Read the following aloud:
+
+> [!readaloud]
+> He squints at the silk hanging over the bench and gives it time to answer.
+>
+> > "Thread says yes."
+
+### Getting Past Him
+
+Maaltok lets the party into W6 in one of the following ways. A character who tries one and fails does not close off the others.
+
+> [!exploration]**The Chit**
+>
+> A chit bearing a blob of black wax is accepted at once. Fernitha signs one in **W7: Meeting Room**, and a blank can be taken from the desk in **W10: Barracks** and marked with wax from **W3: Summoning Chamber**. A chit takes one prisoner out of W6 on one trip to W12.
+
+If a character shows a chit with the wax on it, read the following aloud:
+
+> [!readaloud]
+> He takes the chit and holds it upside down, and then he licks the wax.
+>
+> > "Is good wax. Which one you want? Take cyclops. Don't take cyclops. She's nice. Take other one."
+
+He unlocks whichever cell the party names, whatever he has just said.
+
+> [!exploration]**Seeing the Prisoners**
+>
+> Any character who tells Maaltok that the party only wants to see the prisoners and makes a successful DC 16 Charisma (Deception) check gets the party into W6. The silent thread gives a character with the Link Advantage on this check. While the area is ON WATCH, the DC is 20.
+>
+> - **Success:** he lets the party into W6 and watches from the door.
+> - **Failure:** this is a slip. He asks again, and the party can try again.
+
+On a success, read the following aloud:
+
+> [!readaloud]
+> > "Look, then. Don't touch. You touch, I have to write it down, and I can't write."
+
+On a failure, read the following aloud:
+
+> [!readaloud]
+> > "Say again. Slower."
+
+> [!exploration]**The Keys**
+>
+> Any character who tries to lift the key ring from the trident without being seen and makes a successful DC 18 Dexterity (Sleight of Hand) check has the ring in hand. If the check fails, this is a slip, and Maaltok turns toward the party. The ring opens all four cells and the chest in W6.
+>
+> Once a character has beaten Maaltok at arm-wrestling, the DC is 13 for as long as the trident leans on the bench. He picks it up again when the party leaves W5.
+
+Cover stories at W5 follow the rules in **Web's Edge: Area Overview**. A party that claims to come from the priestesses finds him stepping out of its way without a word. A party that is escorting a prisoner on a chit is asked for the chit anyway.
+
+### The Arm-Wrestle
+
+If a character offers to arm-wrestle him, Maaltok agrees at once. Read the following aloud:
+
+> [!readaloud]
+> > "What, now? With you? Oh, yes. Yes, yes, yes. Wait. Let me put down trident."
+>
+> He leans the trident against the bench, with the keys swinging from its tines, and sits.
+
+One character makes the contest. Any character who arm-wrestles Maaltok and makes a successful DC 18 Strength (Athletics) check beats him.
+
+- **Success:** he loses. The keys come off the trident at DC 13 instead of 18 while it leans on the bench. A second bout changes nothing.
+- **Failure:** he wins. The keys stay, and a rematch is possible once an hour.
+
+If he loses, read the following aloud:
+
+> [!readaloud]
+> > "Again."
+>
+> A second later he says it again.
+>
+> > "Again!"
+
+If he wins, read the following aloud:
+
+> [!readaloud]
+> > "Ha! No, it was good. You did good. You come back later, we do it again."
+
+Maaltok answers the party's questions as follows.
+
+> [!qna]**Who's in the cells?**
+>
+> > "That one's cyclops. She's all right. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
+
+> [!qna]**The praying?**
+>
+> > "All day. All day he prays. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
+
+> [!qna]**Who gives chits?**
+>
+> > "Devil in meeting room. She writes them. Or priestess does, but priestess is gone away. There's papers in her desk still. I'm not supposed to know that."
+
+The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
+
+> [!qna]**What's through there?**
+>
+> He jerks the trident toward the corner that opens on W11.
+>
+> > "Kitchen. Then bones. I don't go past bones. Spider-thing is in there and it hears you."
+
+> [!qna]**You like it here?**
+>
+> > "It's shit. Nothing happens. I was in war once, and there was screaming and fire and you met people. I don't know where they all went."
+
+### When Sril Goes Quiet
+
+W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who makes Sril stop praying (the check is in **W6: Holding Cells**) also changes Maaltok. Read the following aloud:
+
+> [!readaloud]
+> The prayer in the cells ends. Maaltok stands listening in the doorway, and the keys on his trident hang still. His lip starts to shake.
+>
+> > "You hear that? No. Me neither."
+>
+> He looks past you at the cells, and then he unhooks a key.
+>
+> > "Take cyclops. Go on. I say she got out."
+
+He unlocks Gertrude's cell himself and keeps the ring.
+
+### Leaving
+
+If the party turns to leave through any door without having settled anything, or leaves while an alarm is ringing, he stops pacing. Read the following aloud:
+
+> [!readaloud]
+> > "You going? You just got here."
+
+### The Fight
+
+> [!hazard]**Maaltok**
+>
+> **Creature:** One **Nalfeshnee**. This is a Bruising fight for four level 11 characters. For five, add a **Mage Apprentice**, a cultist who has come over from W7 to count the prisoners.
+>
+> #### Maaltok Tactics
+> The fight begins when a character strikes him or draws a weapon on him. At the start of combat, Maaltok charges the nearest character with the trident and roars:
+>
+> > "Finally! Finally, you beautiful little bastards!"
+>
+> Over the course of combat, Maaltok will:
+> - Attack the nearest character with the trident, which uses his Rend attack.
+> - Use Horror Nimbus whenever it is ready and two or more characters are within 15 feet of him.
+> - Use Pursuit only on a character who stays in W5. He doesn't follow anyone out of the room.
+> - Never ring a thread, because he would be blamed for it.
+>
+> The fight is loud. It is heard in W1, W6 and W11, and it counts as a loud noise in whichever of those rooms the party enters next.
+>
+> Once he has 60 Hit Points or fewer left, he says:
+>
+> > "No. No, no, I don't like it now."
+>
+> He then uses Teleport to reach W11, which he can see through the open corner, and tears the ring off the trident. He drops it on the floor there, runs to **W10: Barracks** and hides under the servants' table. He does not fight again that day.
+>
+> If he dies in W5, his body dissolves into ichor and the trident falls with the ring still on it. If he is captured, the party can take the ring from the trident with no check.
+>
+> If the alarm rang in the south half (W1, W2, W5, W6, W10 or W11), Maaltok comes to where the thread was rung at the end of round 5. While the area is ON WATCH, he sits against the door to W6 on W5's side, and every cover story needs a Deception check at DC 20.
+
+### Treasure
+
+The ring of keys opens all four cells and the chest in W6. Nothing else of value is in the room.
+
+> [!gamemaster]**Next Steps**
+>
+> W6 lies through the southwest door. W11 opens at the northeast corner, and W1 is through the northwest door.
