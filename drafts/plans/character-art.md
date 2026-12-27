@@ -56,7 +56,7 @@
 | Figaro | Tiefling with long dark hair and curling horns, a heavy cloak, a book open on his knees | Purple skin (the picture is all orange light) |
 | Ilren | Giff: red coat with gold braid, white breeches, buckled shoes, one gold earring, a black cocked hat under his arm, a spyglass | |
 | Kycera Duskstride | Gray-skinned orc, thick white hair with two gold-banded locks, small tusks. Ragged purple coat with gold embroidery, green apron, ladle and spoons in her bandolier beside a big knife, a fish in a net | |
-| Lysan | On the right of the picture (user ruling). Yellow-green githyanki with a pointed chin beard, a wide leather hat and a blue coat, one shoulder in ornate silver plate | She/her (user ruling, session 5) |
+| Lysan | On the right of the picture (user ruling). Yellow-green githyanki with a pointed chin beard, a wide leather hat and a blue coat, one shoulder in ornate silver plate | He/him (user ruling) |
 | Zastra | On the left. Yellow-green githyanki, brown hair in a topknot, a sideways smile. Brown coat over a silver breastplate, a greatsword on her back | She/her |
 | Daveras | Barefoot elf with bandaged feet and very long wavy black hair, torn white shirt, ragged green cloak, a rope belt | |
 | Cirit | Halfling with long fair hair and a calm smile, blue and red dress with enormous sleeves lined in red and blue feathers | |
