@@ -127,6 +127,29 @@ No other artifact is placed.
 
 "Missed" means the party doesn't reach it, refuses it or loses it.
 
+### Chapter 2: The Wizards Three (level 11)
+
+| Item | Rarity | Attune | Where and from whom | If the party misses it |
+|---|---|---|---|---|
+| *Ring of Spell Storing* | Rare | Yes | The shelf in S3, Anya's first choice. Alustriel lends it | The party may take another item instead. The shelf stays open until the party leaves for Web's Edge |
+| *Cube of Force* | Rare | Yes | The shelf, Anya's second choice | As above |
+| *Plate Armor +1* | Rare | No | The shelf, Daelilah's first choice | As above |
+| *Arrow-Catching Shield* | Rare | Yes | The shelf, Daelilah's second choice | As above |
+| *Amulet of Health* | Rare | Yes | The shelf, Morana's first choice | As above |
+| *Hat of Disguise* | Uncommon | Yes | The shelf, Morana's second choice | As above |
+| *Cloak of Displacement* | Rare | Yes | The shelf, Rudolph's first choice | As above |
+| *Slippers of Spider Climbing* | Uncommon | Yes | The shelf, Rudolph's second choice | As above |
+| *Chime of Exile* | Very Rare | No | S3 cabinet. "Mordenkainen" takes it out in Event 2, and Anya carries it | Given in every case |
+| *Dagger +2* | Rare | No | W3, on the table beside the wick-snips: Sleight of Hand DC 13, or from Grottenelle. Morana's final holder **(new)** | Stays in W3 |
+| *Cloak of Displacement* | Rare | Yes | W12, the largest heap of bones: the second one. Morana's final holder **(new)** | Stays in the heap |
+| *Ring of Mind Shielding* | Uncommon | Yes | W12, the largest heap. Rudolph's final holder **(new)** | Stays in the heap |
+| *Spell Scroll of Greater Invisibility* (4th level) | Rare | No | W2, from Torkner. Anya's one 4th-level scroll **(new)** | Stays on Torkner |
+
+- **The shelf.** Eight items, each with a paper tag in Alustriel's hand, two suited to each character. Each character may take one on loan, and she doesn't ask for it back. Final holders are section 2: Anya the Ring, Daelilah the Plate, Morana the Amulet and Rudolph the Cloak. A party that takes an alternative instead is allowed, and the item that character was expected to hold stays on the shelf.
+- **The two Cloaks of Displacement.** Rudolph's comes from the shelf and Morana's from W12, as in section 2.
+- **Common and Uncommon items** are in section 6.
+- **Gold:** the W12 heap holds 3,800 gp and six gems of 500 gp each. W3 has oils worth 500 gp, W10 trinkets worth 500 gp, five holy symbols worth 50 gp each, and the W6 chest 150 gp. These are the dungeon's own and are not a chapter hoard.
+
 ### The Debt Collector (level 13)
 
 | Item | Rarity | Attune | Where and from whom | If the party misses it |
@@ -304,12 +327,13 @@ No Rare or better. Grusk pays 2,000 gp and offers his services as a contact.
 | Ch. 11 | 1 | 2 | 4 |
 | **Total, levels 17 to 20** | **7** | **14** | **12** |
 
-The counts match the approved plan exactly. The "already held" row is the two *Cloaks of Displacement*, the *Ring of Spell Storing*, the Sunsword, *Plate Armor +1*, the *Amulet of Health* and the *Dagger +2* (Rare), and the *Chime of Exile* (Very Rare). Scrolls already in hand aren't counted.
+The counts match the approved plan exactly. The "already held" row is the two *Cloaks of Displacement*, the *Ring of Spell Storing*, the Sunsword, *Plate Armor +1*, the *Amulet of Health* and the *Dagger +2* (Rare), and the *Chime of Exile* (Very Rare). Scrolls already in hand aren't counted. Chapter 2 is where those items are got: the shelf, W3, W12 and Anya's Chime. They are already in this row, so Chapter 2 adds nothing to the totals.
 
 **Common and Uncommon items,** all **(new)** unless a draft has them. They match the approved pace of 4 Common and 9 Uncommon for levels 11 to 16, and the DMG expects none after that:
 
 | Part | Items |
 |---|---|
+| Ch. 2 | *Potion of Healing* (Common), S3 cupboard, given to a character who lands hurt. Two *Potions of Greater Healing* (Uncommon), one of the W10 chests. These come on top of the pace below, which was set without a Chapter 2 row |
 | The Debt Collector | Two *Potions of Greater Healing* (Uncommon) |
 | Ch. 4 | *Spell Scroll of Tongues* (Uncommon), Reading Room of Whispers, CD03 |
 | The Stolen Technique | Two *Potions of Healing* (Common), the tannery |
@@ -453,6 +477,7 @@ She copies *Spell Scrolls* to order **(new)**, any spell on the 2024 lists.
 ## 10. Items they already hold that matter later
 
 - **The Chime of Exile on Kas (Chapter 9 to 10).** By the book it casts *Banishment* at DC 20 once per day, and a target at 50 Hit Points or fewer fails automatically. Kas spends a Legendary Resistance to ignore it. If he has none left in his third phase, the Mists take his soul to Tovag. The Hand and Eye hold his body, and Vecna rises in it as planned. In phases one and two, running out only ends that phase.
+- **The Chime on the generals (Chapter 2 on).** A general who fails the save against banishing magic loses the phase it is in and stays. This matches the ruling for Kas. Ker-arach is a Monstrosity, so the Chime only sends it away for up to a minute, at DC 20, once a day, and it comes back where it was.
 - **The Chime on Vecna (Chapter 11).** It does nothing to him.
 - **Daelilah's *Sending Stone*.** Lolth's army is on the field in Chapter 10, so the drow holding the other stone calls through it there **(new)**.
 - **Rudolph's *Ring of Mind Shielding*.** If he dies wearing it, his soul can stay in the ring. The Chapter 8 contract must say what happens then.

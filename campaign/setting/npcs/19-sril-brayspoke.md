@@ -42,9 +42,9 @@ In the first cell lies **Gertrude**, a cyclops who says nothing and has stopped 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the cell:** The party finds him rocking in the corner, muttering prayers in a language they do not know, which are in truth half-remembered rites he learned by ear. If they free him, he drops to his knees and babbles, "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?"
+> - **Chapter 2, the cell:** The party finds him rocking in the corner, muttering prayers in a language they do not know, which are in truth half-remembered rites he learned by ear. If they free him, he drops to his knees and babbles his thanks, swears that he is loyal and will prove worthy, and begs them to tell the priestess that he is good.
 > - **Reading him:** A character who reads him well sees that he is still completely devoted to Lolth and will betray the party at the first chance that might earn back his standing.
-> - **Using him:** If the party convinces him they are testing his loyalty or offering him a chance at redemption, he helps eagerly with whatever they ask. He betrays them the moment he learns they are enemies of Lolth.
+> - **Using him:** If a character convinces him that silence is part of his test (Persuasion or Deception, DC 12), he goes blissfully quiet and stays in his cell, door open or not, and Maaltok is spared his prayers. He betrays the party the moment he learns they are enemies of Lolth.
 > - **If he learns the truth:** He screams for help and attacks with suicidal abandon, accepting any cost that might delay the party while the alarm spreads.
 > - **If he is left locked up:** He screams warnings if he hears combat nearby, though the stone walls muffle the sound. He knows nothing of **Vecna**.
 > - **If he is freed and not stopped:** He does not stay with the party past the first corridor. He runs for the nearest priestess to report that he has passed his test, and he brings the alarm with him without meaning to.

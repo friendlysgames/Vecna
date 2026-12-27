@@ -36,7 +36,9 @@ The Underdark's natural caverns and passages extend far below the surface, and t
 
 Web's Edge sits in the Underdark, somewhere between **Neverwinter** and the ruins of Hellgate Keep. Magic conceals its exact location, and only Lolth's highest-ranking agents know it exists. It is small and carefully kept, unlike the great drow cities or the crude goblin warrens of the surrounding depths.
 
-Webs stretch through the caverns, where the walls are rough stone and stalactites hang from the ceilings. No natural or magical light shines anywhere inside. A permanent *Nondetection* effect covers the whole complex, so divination magic can't see in from outside or target anyone within. **Lolth's Forces** describes the people who hold Web's Edge and the Sacred Web Hall at its heart.
+Webs stretch through the caverns, where the walls are rough stone and stalactites hang from the ceilings. No natural or magical light shines anywhere inside. A permanent *Nondetection* effect covers the whole complex, so divination magic can't see in from outside or target anyone within.
+
+Threads of Ker-arach's silk run through every room, and they hum like a wet finger on glass whenever anyone lies. The cult calls them the Queen's ear and uses them to catch spies, so its own members have given up lying and talk in careful half-truths. The threads cannot hear anyone who carries **Vecna's Link**, except in the Sacred Web Hall, where Ker-arach hears everyone. The priestesses who run the place are away in Menzoberranzan until the cult's attack, so nobody there can vouch for anybody. **Lolth's Forces** describes the people who hold Web's Edge and the Sacred Web Hall at its heart.
 
 ## In the Hunt
 
@@ -45,6 +47,7 @@ In Chapter 2, the party comes to Web's Edge to end the Resonance Weaver, a gener
 > [!gamemaster]**DM Notes**
 >
 > - **The Resonance Weaver:** The psychic webs Ker-arach spins form a multiversal antenna. They collect the secrets and torment that Vecna's cults harvest across the planes and pass them to the Ritual of Remaking. When the web reached full resonance, waves of nightmares and unease spread to nearby worlds. The cultists of Web's Edge know nothing of this. See **Lolth's Forces** and **Vecnan Cults**.
+> - **The attack:** A war council in the north of the sanctum plans to destroy a svirfneblin mining camp twenty miles northeast, at shift change. It marches three nights after the party first goes through the portal, and a night spent away still counts. It has been stuck since the day before the party arrives over who will lead the way in, because nobody can say they would be glad to without making the silk hum.
 > - **Hellgate Keep:** The ruins only help place Web's Edge on the map. The party arrives by portal and never needs to cross the surface to reach it.
 
 > [!readaloud]
