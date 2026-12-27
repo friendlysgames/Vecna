@@ -38,7 +38,7 @@ If a character has Darkvision, read the following aloud:
 >
 > He won't speak of the demon lord he served before, and he knows nothing about Vecna.
 
-The cult greeting, said right, gets a grudging answer. Read the following aloud:
+The cult's greeting is "The Spider Queen smiles on you." Getting it wrong is a slip. Leaving it out isn't, because Maaltok doesn't care whether he hears it. If a character says it, read the following aloud:
 
 > [!readaloud]
 > The tread stops in front of you, and the keys go quiet.
@@ -52,7 +52,7 @@ When the party says who it is and what it wants, he gives the rule. Read the fol
 
 ### The Thread
 
-If a character lies to Maaltok, he looks up at the thread over the bench. It stays silent for the party, and he believes the lie. Believing it doesn't open the cells, which takes one of the ways in **Getting Past Him**. Read the following aloud:
+If a character lies to Maaltok, he looks up at the thread over the bench. It stays silent for any character with the Link, and he believes the lie. Believing it doesn't open the cells, which takes one of the ways in **Getting Past Him**. Read the following aloud:
 
 > [!readaloud]
 > He squints at the silk hanging over the bench and gives it time to answer.
@@ -78,7 +78,7 @@ He unlocks whichever cell the party names, whatever he has just said.
 
 > [!exploration]**Seeing the Prisoners**
 >
-> Any character who tells Maaltok that the party only wants to see the prisoners and makes a successful DC 16 Charisma (Deception) check gets the party into W6. The silent thread gives a character with the Link Advantage on this check. While the area is ON WATCH, the DC is 20.
+> Any character who tells Maaltok that the party only wants to see the prisoners and makes a successful DC 16 Charisma (Deception) check gets the party into W6. A character with the Link has Advantage on this check, because the thread stays silent for them. While the area is ON WATCH, the DC is 20.
 >
 > - **Success:** he lets the party into W6 and watches from the door.
 > - **Failure:** this is a slip. He asks again, and the party can try again.
@@ -99,7 +99,7 @@ On a failure, read the following aloud:
 >
 > Once a character has beaten Maaltok at arm-wrestling, the DC is 13 for as long as the trident leans on the bench. He picks it up again when the party leaves W5.
 
-Cover stories at W5 follow the rules in **Web's Edge: Area Overview**. A party that claims to come from the priestesses finds him stepping out of its way without a word. A party that is escorting a prisoner on a chit is asked for the chit anyway.
+Cover stories at W5 follow the rules in **Web's Edge: Area Overview**. A party that claims to come from the priestesses finds him stepping aside from the door to W6 without a word. That lets the party see the prisoners with no check, and it still takes a chit to bring one out. A party that is escorting a prisoner on a chit is asked for the chit anyway.
 
 ### The Arm-Wrestle
 
@@ -114,7 +114,7 @@ If a character offers to arm-wrestle him, Maaltok agrees at once. Read the follo
 >
 > He leans the trident against the bench, with the keys swinging from its tines, and sits.
 
-One character makes the contest. Any character who arm-wrestles Maaltok and makes a successful DC 18 Strength (Athletics) check beats him.
+One character wrestles him, and a successful DC 18 Strength (Athletics) check beats him.
 
 - **Success:** he loses. The keys come off the trident at DC 13 instead of 18 while it leans on the bench. A second bout changes nothing.
 - **Failure:** he wins. The keys stay, and a rematch is possible once an hour.
@@ -159,7 +159,7 @@ The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
 
 ### When Sril Goes Quiet
 
-W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who makes Sril stop praying (the check is in **W6: Holding Cells**) also changes Maaltok. Read the following aloud:
+W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who makes Sril stop praying (the check is in **W6: Holding Cells**) also changes Maaltok, as long as he is still on guard. Read the following aloud:
 
 > [!readaloud]
 > The prayer in the cells ends. Maaltok stands listening in the doorway, and the keys on his trident hang still. His lip starts to shake.
@@ -178,7 +178,7 @@ The cyclops is Gertrude, and her cell is now open. Maaltok keeps the key ring.
 
 ### Leaving
 
-If the party turns to leave through any door without having settled anything, or leaves while an alarm is ringing, he stops pacing. Read the following aloud:
+If the party turns to leave through any door without having settled anything, he stops pacing. Read the following aloud:
 
 > [!readaloud]
 > > "You go? You only just come."
@@ -195,7 +195,7 @@ If the party turns to leave through any door without having settled anything, or
 > > "Yes! Come! Come hit Maaltok!"
 >
 > Over the course of combat, Maaltok will:
-> - Attack the nearest character with the trident, which uses his Rend attack.
+> - Attack the nearest character with the trident (his Rend attack).
 > - Use Horror Nimbus whenever it is ready and two or more characters are within 15 feet of him.
 > - Use Pursuit only on a character who stays in W5. He doesn't follow anyone out of the room.
 > - Never ring a thread, because he would be blamed for it.
@@ -210,7 +210,7 @@ If the party turns to leave through any door without having settled anything, or
 >
 > If he dies in W5, his body dissolves into ichor and the trident falls with the ring still on it. If he is captured, the party can take the ring from the trident with no check.
 >
-> If the alarm rang in the south half (W1, W2, W5, W6, W10 or W11), Maaltok comes to where the thread was rung at the end of round 5. While the area is ON WATCH, he sits against the door to W6 on W5's side, and every cover story needs a Deception check at DC 20.
+> If the alarm rang in the south half (W1, W2, W5, W6, W10 or W11), Maaltok reaches the room where the thread was rung at the end of round 5, and he goes back to W5 when he is done there. While the area is ON WATCH, he sits against the door to W6 on W5's side, and every cover story needs a Deception check at DC 20.
 
 ### Treasure
 
