@@ -211,6 +211,8 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
 
 ## NPC profiles, entries and voices (user rulings, session 5)
 
+- **Voices are guidance** (user ruling). No line is taken from a voice file or an NPC entry verbatim, "Fixed lines" included. Where this section says that a character's line is fixed, it describes the voice and isn't text to paste.
+
 - **Audience:** every document except the Players' Guide is DM-only (*"the documents are for the DM only except for the players guide"*). NPC entries state secrets plainly (Kas, Devo'ssa) with no cover-only writing and no player-safe Overview. Existing setting pages keep their `[!gamemaster]` callouts unless the user asks for a change.
 - **Location:** NPC entries live in `campaign/setting/npcs/NN-name.md`, one per NPC, in chapter order. Layout is File Type 7 in `adventure-reloaded`, modelled on Ember's Notable Figures (Drevin Markus, Itakurius, Auria Fisher).
 - **Roster rule:** an NPC gets a profile and an entry only with a speaking role. A named character with no lines gets none (*"A mook that is named but has no lines has no page"*). A character a player plays is not an NPC: **Eleos** is removed. The **Wild Cards** are not profiled. **Azalin** is cut (backstory only). **Camlash** is dropped (in no source). **Acererak** has no entry (never appears, no lines; Rerak's entry covers him).

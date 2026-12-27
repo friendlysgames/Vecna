@@ -1,6 +1,6 @@
 # Voice profiles
 
-Approved voice docs, one per chapter, named `chNN-slug.md` and written to the template in `../SKILL.md`. Each NPC section is built from the NPC's profile and fits any line the chapter drafts give them. Sample lines show a voice and are never facts. Show a new profile to the user and save it only once approved.
+Approved voice docs, one per chapter, named `chNN-slug.md` and written to the template in `../SKILL.md`. Each NPC section is built from the NPC's profile and fits any line the chapter drafts give them. Sample and fixed lines are examples of a voice. They are never facts, and they are never used on a page (user ruling). Show a new profile to the user and save it only once approved.
 
 | Doc | NPCs | Status |
 |---|---|---|

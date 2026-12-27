@@ -16,7 +16,7 @@ When a character opens the northwest door or steps in from W11, read the followi
 > [!readaloud]
 > A ring of keys jingles somewhere ahead, and a heavy, uneven tread goes slowly away and slowly back. The air smells of sulfur and old sweat, and under that of meat left too long in a warm place. A low voice mutters in a harsh tongue, and the muttering stops.
 >
-> > "Is food? No. Who there? You not food."
+> > "Is food? No. Who there?"
 
 If a character has Darkvision, read the following aloud:
 
@@ -48,7 +48,7 @@ The cult greeting, said right, gets a grudging answer. Read the following aloud:
 When the party says who it is and what it wants, he gives the rule. Read the following aloud:
 
 > [!readaloud]
-> > "You bring chit? Little paper. Black blob on. No black, Maaltok no open."
+> > "You bring chit? Little paper. Black blob on. No chit, no open."
 
 ### The Thread
 
@@ -72,7 +72,7 @@ If a character shows a chit with the wax on it, read the following aloud:
 > [!readaloud]
 > He takes the chit and holds it upside down, and then he licks the wax.
 >
-> > "Is good black. Which one you want? Take cyclops. No. No take cyclops. She nice. Take other one."
+> > "Is good. Which one? Not cyclops. She nice."
 
 He unlocks whichever cell the party names, whatever he has just said.
 
@@ -86,7 +86,7 @@ He unlocks whichever cell the party names, whatever he has just said.
 On a success, read the following aloud:
 
 > [!readaloud]
-> > "Look, then. No touch. You touch, Maaltok must write it down. Maaltok no can write."
+> > "Look, then. No touch."
 
 On a failure, read the following aloud:
 
@@ -106,7 +106,11 @@ Cover stories at W5 follow the rules in **Web's Edge: Area Overview**. A party t
 If a character offers to arm-wrestle him, Maaltok agrees at once. Read the following aloud:
 
 > [!readaloud]
-> > "You? With Maaltok? Now? Nobody ever... yes. Sit, sit. Which arm? Got good arm. Got other arm."
+> > "You? With Maaltok? Now?"
+>
+> He looks at the door to the cells.
+>
+> > "Yes. Sit. Sit."
 >
 > He leans the trident against the bench, with the keys swinging from its tines, and sits.
 
@@ -125,21 +129,21 @@ If he loses, read the following aloud:
 If he wins, read the following aloud:
 
 > [!readaloud]
-> > "Ha! You see? Nobody see! You go kitchen. You tell them."
+> > "Ha! Again? You want again?"
 
 Maaltok answers the party's questions as follows.
 
 > [!qna]**Who's in the cells?**
 >
-> > "First, cyclops. She cry, but quiet. Then dead elf. Then dead bugbear, he here before Maaltok. Then Sril."
+> > "First, cyclops. She cry, but quiet. Then dead elf. Then dead bugbear. Then Sril."
 
 > [!qna]**The praying?**
 >
-> > "He wake up, he sing. Then he pray. Then he say sorry, was too loud? And he say that loud also."
+> > "All day he pray. Loud. Maaltok say stop. He say sorry. Then he pray."
 
 > [!qna]**Who gives chits?**
 >
-> > "Devil in meeting room. She write them. Priestess write them too, but priestess gone. Paper still in her desk. Maaltok not supposed to know that."
+> > "Devil in meeting room. She write them. Priestess write them too, but priestess gone. Paper still in her desk. No tell."
 
 The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
 
@@ -151,7 +155,7 @@ The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
 
 > [!qna]**You like it here?**
 >
-> > "Is shit. Nothing happen. Maaltok was in war once. Was fire, was screaming. Meet lots of people." He jingles the keys. "Don't know where they go."
+> > "Is shit. Nothing happen. Before, Maaltok was in war." He jingles the keys. "Was good, war."
 
 ### When Sril Goes Quiet
 
@@ -162,11 +166,15 @@ W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who m
 >
 > > "He dead?"
 >
-> He looks past you at the cells, and then he unhooks a key.
+> He listens a while longer, with his head on one side.
 >
-> > "No. He breathe. He just stop. Oh. Is nice. You want cyclops? Take cyclops. Maaltok say she run away."
+> > "No. He just stop."
+>
+> For a while he says nothing at all. Then he goes to the cyclops's cell and turns the key in it himself.
+>
+> > "You want cyclops? Take. Go."
 
-He unlocks the cell of the cyclops, Gertrude, himself and keeps the ring.
+The cyclops is Gertrude, and her cell is now open. Maaltok keeps the key ring.
 
 ### Leaving
 
