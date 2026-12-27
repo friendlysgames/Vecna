@@ -34,7 +34,7 @@ Vecna's generals each act as a node in the power web that feeds his Ritual of Re
 
 Web's Edge is a hidden Underdark sanctum held by Lolth's cult. Its priestesses are away in Menzoberranzan until the coming attack, so nobody inside can vouch for anybody else. Ylellith, a yochlol, runs the hall and tends Ker-arach. The spiderdragon hangs inside the web, listens to every secret the cult speaks aloud, and passes it to Vecna. The cult believes the web is Lolth's gift and does not know whom it really serves.
 
-Threads of Ker-arach's silk run through every room and hum like a wet finger on glass whenever someone lies. The cult uses them to catch spies, so its own liars have stopped lying and speak in careful half-truths instead. Three of Alustriel's agents were caught the first time they opened their mouths. Because Vecna's Link leaves the party silent to those threads outside W12, this party can bluff where the wizards' agents died.
+Threads of Ker-arach's silk run through every room and hum whenever someone lies. The cult uses them to catch spies, so its own liars have stopped lying and speak in half-truths instead. Three of Alustriel's agents were caught the first time they opened their mouths. Because Vecna's Link leaves the party silent to those threads outside W12, this party can bluff where the wizards' agents died.
 
 Twenty miles northeast of Web's Edge stands a svirfneblin mining camp whose two leaders, Vundrick and Molgara, are secret cultists. The war council in W7 plans to wipe the camp out at shift change. It has been stalled since yesterday over who will lead the way in, because nobody can say they would be glad to do it without making the silk hum.
 
@@ -70,7 +70,7 @@ If the table wants to remove every spider reference from the gear as well, renam
 
 ## Locations
 
-Two location journals serve this chapter. **Alustriel's Sanctum** holds S1 to S8 and owns every room's layout, residents, research, and loans. It remains the party's home base through Chapter 9 and the Sigil interludes. **Web's Edge** holds W1 to W12 and the four cells (W6a to W6d), and owns every creature, trap, check, and piece of treasure. The events own what happens and when. The street outside the sanctum's door appears briefly in **A Night in the Sanctum** Event and is not keyed here.
+Two location journals serve this chapter. **Alustriel's Sanctum** holds S1 to S8 and owns every room's layout, residents, research, and loans. It remains the party's home base through Chapter 9 and the Sigil interludes. **Web's Edge** holds W1 to W12 and the four cells (W6a to W6d), and owns every creature, trap, check, and piece of treasure. The events own what happens and when. The street outside the sanctum's door appears in **A Night in the Sanctum** Event and is not keyed here.
 
 ## Involved Characters
 

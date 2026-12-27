@@ -19,11 +19,9 @@
 Alustriel leads the party back into the workspace (area S3) toward the slanted wooden table in the southeast corner, just beside the spiral staircase leading up to the guest room. Cabinets line the north and east walls, and the violet chalk ring from the *Wish* is still visible on the northwest flagstones.
 
 > [!readaloud]
-> Alustriel stops beside a slanted oak table and steadies herself with one palm against the rim. Set into the wood is a heavy brass disc etched with thin concentric rings, each one marked with tiny symbols and curved lines representing different planes. Near the lower edge, deep in a carved tangle meant for the Underdark, a single white point of light glows steadily.
+> Alustriel stops beside a slanted oak table and steadies herself with one palm against the rim. Set into the wood is a heavy brass disc etched with thin concentric rings, each one marked with tiny symbols and curved lines representing different planes. Near the lower edge, deep in a carved tangle meant for the Underdark, a single white point of light glows.
 >
 > Tasha squeezes past the edge of the workbench with her notes tucked under one elbow, her dark red hair falling forward over her collar as she peers down at the brass. Mordenkainen takes the corner closest to the stairs, folding his gloved arms across his plum-lined cloak while he watches the doorway.
->
-> Alustriel glances down at the little spark and then back up at you.
 >
 > > "That light wasn't there an hour ago. It lit up the moment you came through the circle. If one of you doesn't mind, put a finger on the brass."
 
@@ -35,13 +33,11 @@ If a character with Vecna's Link touches the disc, read or paraphrase the follow
 If all of the characters step back from the table, read or paraphrase the following:
 
 > [!readaloud]
-> When the last of you backs away a pace from the oak frame, the white spark dims to a dull speck and then goes out completely. Alustriel lifts her hand and rests her fingertips right where the light had been, waiting a breath, but the brass stays dark.
+> When the last of you backs away a pace from the oak frame, the white spark dims to a dull speck and then goes out completely. Alustriel touches the spot where the light had been. The brass stays dark.
 
 If nobody steps forward to touch the disc, Tasha waves a hand at them and points toward the brass.
 
 > [!readaloud]
-> Tasha taps the wooden rim twice with a stained knuckle.
->
 > > "Touch it. It's a diagnostic disc, not a mimic. I want to confirm the resonance."
 
 Once the party has seen the disc respond to them, Alustriel steps back from the edge and the three wizards start talking about what comes next.
@@ -51,33 +47,33 @@ Once the party has seen the disc respond to them, Alustriel steps back from the 
 The three wizards are in the middle of the same disagreement they have been having for weeks, and the party is standing right across the brass from them. Nobody is delivering a briefing. "Mordenkainen" wants to strike at the Underdark node before Vecna advances another day. Tasha agrees with the strategy, refuses to bet on unmeasured people, and cuts across both of them from her notes. Alustriel will not hurry four strangers into the dark after losing three of her own agents, and she refuses to raise her voice while saying so. Players can cut in at any point.
 
 > [!readaloud]
-> Mordenkainen does not glance at you. He taps the glowing Underdark ring once with a gloved knuckle and speaks across the oak to Alustriel.
+> Mordenkainen points at the Underdark ring and speaks to Alustriel.
 >
 > > "Obviously we can't reach Vecna directly. That leaves the network. You strike at the base, remove one node, and the working loses support. Tomorrow morning, while the disc still gives us the mark."
 >
-> Tasha keeps her arms crossed and her eyes on her notes, cutting straight across his breath.
+> Tasha cuts in without looking from her notes.
 >
 > > "Yes, yes, it's a sound strategy. The question is what happens when your strike team hits a spiderdragon in the dark. We paid for a *Wish* and got four strangers with zero field data."
 >
-> Mordenkainen exhales slowly through his nose, his voice dropping flatter and brisker.
+> Mordenkainen shakes his head.
 >
-> > "Damn. No. Listen. You spent three weeks drafting contingencies while three of our own agents disappeared into that warren, Tasha. Clearly the cautious method has failed. If you want to test these people's competence, then do it properly tonight, because tomorrow we move."
+> > "Damn. No. Listen. You spent three weeks drafting contingencies while three of our own agents disappeared into that warren, Tasha. The cautious method failed. Test these people tonight if you want, because tomorrow we move."
 >
-> Alustriel rests her fingertips lightly on the cool brass and waits a beat before she speaks, keeping her voice warm and even.
+> Alustriel rests her fingertips on the brass.
 >
-> > "Mordenkainen, please. I'm afraid I can't ask them to walk down there before they've slept, and certainly not before they've heard what killed Corin, Mirri, and Dessa."
+> > "Mordenkainen, please. I can't ask them to walk down there before they've slept, or before they've heard what killed Corin, Mirri, and Dessa."
 >
-> Tasha flips a page with an ink-stained thumb, not looking up at either of them.
+> Tasha flips a page.
 >
-> > "Oh, skip the funeral speech, Alustriel. That's sentiment, and sentiment doesn't keep anyone breathing in a Lolthite warren. It's not a bad plan, Mordenkainen. It just has the structural integrity of a wet paper imp if they don't know what they're walking into."
+> > "Oh, skip the funeral speech, Alustriel. Nobody lives longer in a Lolthite warren because you feel sorry for them. It's not a bad plan, Mordenkainen. Your plan falls apart the second they open the wrong door."
 >
-> Alustriel lifts one hand gently between them, and both stop speaking. Only the wooden clock ticks steadily through the arches from the parlor. Then she turns her head toward you, her voice softening with a short pause before she asks.
+> Alustriel lifts one hand between them, and both stop speaking. She turns to you.
 >
 > > "Peace, both of you. I'm so sorry you had to listen to that. I must ask for a few minutes more, if you'll spare them, so we can explain plainly. And if you'd rather step back through the dais tonight, nobody here will stop you."
 >
-> Tasha closes her notebook on one finger and slides her eyes toward you, level and unhurried.
+> Tasha closes her notebook on one finger.
 >
-> > "Decide after you hear what's actually down there. Get to the point and ask."
+> > "Decide after you hear what's down there. Get to the point and ask."
 
 > [!gamemaster]**The Name of the Ritual**
 >
@@ -86,19 +82,19 @@ The three wizards are in the middle of the same disagreement they have been havi
 > **If Anya tells them what she read:** Do not assume she shares it. Only if Anya's player tells the wizards what she read in the forbidden text, play all three reactions below and mark **TEXT TOLD**:
 >
 > - Alustriel listens closely and asks if she is sure she is well after reading it, worrying for her safety.
-> - Tasha leans forward with a grin and asks how much of the text she actually managed to read.
+> - Tasha leans forward with a grin and asks how much of the text she managed to read.
 > - "Mordenkainen" asks her to write down every word she remembers before she sleeps tonight.
 
 If Anya tells the wizards what she read, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel sets both hands flat on the edge of the table, her brows drawing together as she looks at Anya.
+> Alustriel sets both hands on the edge of the table, her brows drawing together as she looks at Anya.
 >
 > > "Anya, I'm afraid I must ask how long you had that book open. Are you sleeping well? Texts like that leave marks."
 >
 > Tasha lets out a sharp laugh and steps closer, ignoring Alustriel's glare.
 >
-> > "Enough coddling, Alustriel. How much did you actually read? The question is whether it names the anchors."
+> > "Enough coddling, Alustriel. How much did you read? The question is whether it names the anchors."
 >
 > Mordenkainen reaches across the corner of the table for a blank sheet of parchment and slides it toward Anya with two fingers.
 >
@@ -109,11 +105,11 @@ If Anya tells the wizards what she read, read or paraphrase the following:
 When the players ask why the wizards cannot send their own people, or once the argument pauses long enough for Alustriel to explain, she points back to the brass disc and the drained *Wish*.
 
 > [!readaloud]
-> Mordenkainen taps the etched Underdark ring once with a gloved fingertip before stepping back from the wood.
+> Mordenkainen steps back from the table.
 >
 > > "Because it lights up when you're near it and goes out when you're not. I've been staring at that table for three weeks and it's never once done that for me."
 >
-> Alustriel closes her hand over the edge of the brass and speaks more slowly.
+> Alustriel closes her hand over the edge of the brass.
 >
 > > "Even if we could follow it, we spent everything we had on that *Wish*. We tried sending people of our own down there before you arrived, and every single one of them was caught the first time they opened their mouth. We still don't know how. Corin Hale. Mirri Tolland. Dessa Farrow, she had a little boy in Everlund. I sent them. If you see anything down there, a ring, anything, I'd like to be able to write to somebody."
 
@@ -123,7 +119,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Alustriel Silverhand, Tasha, and "Mordenkainen" :: Three tired archmages arguing over a map they cannot use without the party.
 >
-> Alustriel is warm and direct, and she carries the loss of her three agents heavily. Tasha is impatient and curious about what the party can actually do, though she admits plainly when she lacks an answer. "Mordenkainen" stays clipped and practical, looking to move past talk and onto the work.
+> Alustriel is warm and direct, and she carries the loss of her three agents heavily. Tasha is impatient and curious about what the party can do, though she admits plainly when she lacks an answer. "Mordenkainen" stays clipped and practical, looking to move past talk and onto the work.
 >
 > Conversation topics they are willing to discuss include:
 >
@@ -133,31 +129,29 @@ The wizards remain around the slanted table while the party cuts in with questio
 
 > [!qna]**Vecna?**
 >
-> Alustriel lowers her gaze to the brass rings, and her voice grows quieter.
+> Alustriel lowers her gaze to the brass rings.
 >
 > > "He was a lich who climbed up into godhood by hoarding secrets nobody else had. Now he means to unmake what's here and shape a multiverse that answers to him. He's gathered generals across the worlds to hold the pieces of it in place while he works."
 
 > [!qna]**The Ritual?**
 >
-> Mordenkainen interrupts briefly if anyone calls it a spell or a plot, setting two fingers down on the edge of the table.
+> Mordenkainen interrupts if anyone calls it a spell or a plot.
 >
-> > "It's a working, not a parlor trick. It pulls power out of every world those generals are holding down for him. Cut the generals out of it, and the whole working starts to starve. The cultists call it the Ritual of Remaking."
+> > "It's a working. It pulls power out of every world those generals are holding down for him. Cut the generals out of it, and the whole working starts to starve. The cultists call it the Ritual of Remaking."
 
 > [!qna]**The generals?**
 >
-> Tasha taps the dark spot in the Underdark ring with the butt of her quill.
+> Tasha points at the Underdark ring.
 >
 > > "One light on the disc: Ker-arach, a spiderdragon under the Sword Coast. The rest sit behind wards even we can't break. Your tether's the only map we have."
 
 > [!qna]**The web?**
 >
-> Tasha shrugs one shoulder and flips back a page in her notes without finding what she wants.
+> Tasha flips back a page in her notes without finding what she wants.
 >
 > > "Spiderdragon silk. Our agents knew it was supposed to hold secrets before they went dark. How it caught them the moment they spoke is what we never got back."
 
 > [!qna]**Who are the three of you?**
->
-> Alustriel folds her hands in front of her, while Tasha glances sideways at the floor.
 >
 > > "I'm Alustriel Silverhand, a Chosen of Mystra. I served as High Mage of Silverymoon once, though here I'm mostly keeping the kettle on."
 >
@@ -171,19 +165,19 @@ The wizards remain around the slanted table while the party cuts in with questio
 
 > [!qna]**Can you remove the Link?**
 >
-> Alustriel shakes her head once, keeping her tone plain and steady.
+> Alustriel shakes her head once.
 >
 > > "Nobody in this room knows how to take it off you without tearing something worse loose. I'll keep looking through the library upstairs while you're here, and if I find anything, you'll be the first to know."
 
 > [!qna]**What's the pay?**
 >
-> Alustriel says this evenly before anyone has to press her on it.
+> Alustriel answers before anyone has to press her on it.
 >
 > > "I don't have chests of gold to hand out, and I won't pretend I do. What I can give you is a home here whenever you need a bed or a door out of trouble, anything useful off that shelf over there, and my thanks."
 
 > [!qna]**Lolth's cult?**
 >
-> Tasha grimaces and rubs ink off her thumb onto the hem of her sleeve.
+> Tasha grimaces.
 >
 > > "Lolth's faithful. Standard Abyssal hierarchy: ambitious, paranoid, and run by the priestesses when they're home. Give me an hour tonight and I'll teach you enough to pass."
 
@@ -198,9 +192,9 @@ The wizards remain around the slanted table while the party cuts in with questio
 Once the main questions slow down, "Mordenkainen" turns toward the cabinets lining the east wall and opens one of the higher doors.
 
 > [!readaloud]
-> Mordenkainen reaches into a tall cabinet along the east wall and brings out a slender silver chime suspended from a short loop of braided cord. He sets it carefully onto the edge of the workbench and steps back, letting Alustriel pick it up and hold it out toward you.
+> Mordenkainen reaches into a tall wall cabinet and brings out a slender silver chime suspended from a short loop of braided cord. He sets it onto the edge of the workbench and steps back, letting Alustriel pick it up and hold it out toward you.
 >
-> > "Please, take this *Chime of Exile*. I'm afraid it's a single-edged hope, so save it for Vecna himself. If we only get one chance to cast him out, I'd rather it rested in your hands."
+> > "Please, take this *Chime of Exile*. It may only work once, so save it for Vecna. If we only get one chance to cast him out, I'd rather it rested in your hands."
 
 > [!exploration]**The Chime of Exile**
 >
@@ -211,16 +205,16 @@ Once the main questions slow down, "Mordenkainen" turns toward the cabinets lini
 Alustriel lets the chime rest between the party and the three wizards, then asks for their answer without pushing them.
 
 > [!readaloud]
-> Alustriel folds her hands together and looks across the room, glancing once toward the stairs that lead down to the parlor and the marble dais.
+> Alustriel looks across the room, glancing toward the stairs that lead down to the parlor and the marble dais.
 >
 > > "The portal downstairs can take you close to the Underdark entrance whenever you're ready, and I'd like you to leave in the morning if you agree to go. There's supper upstairs, warm beds, and the shelf along that wall is open to you tonight. Will you help us?"
 
-If the party accepts, Alustriel lets out a slow breath and nods once, turning toward the cabinets to invite them upstairs when they are ready. **A Night in the Sanctum** follows.
+If the party accepts, Alustriel nods once, turning toward the cabinets to invite them upstairs when they are ready. **A Night in the Sanctum** follows.
 
 If the party refuses to go, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel nods without arguing, reaches into a pocket inside her robe, and holds the small blue glass doorknob out across the rim of the slanted table.
+> Alustriel nods without arguing and produces a small blue glass doorknob, holding it out across the rim of the slanted table.
 >
 > > "All right. Nobody here is going to force you. Fix this to any door at dusk and turn it, and it'll bring you straight back to the dais when you want to talk again. The offer stands, and the kettle will be on."
 
@@ -233,7 +227,7 @@ If the party does nothing and lets the silence hang, read or paraphrase the foll
 >
 > > "How soon can you leave?"
 >
-> Alustriel gives him a tired glance before turning back to you.
+> Alustriel turns back to you.
 >
 > > "Tomorrow morning, if they're willing. There's no need to pack them off before they've even had supper."
 

@@ -31,7 +31,7 @@ If the party enters from **W11**, read the following aloud. Adjust the angle if 
 A moment after the characters cross the bone heap, a physical sensation builds inside the hall. Read the following aloud:
 
 > [!readaloud]
-> A dull pressure settles directly behind your eyes as you clear the first pile of ribs. It pushes harder whenever you look toward the dark center of the web, and it eases slightly when you turn your gaze back toward the corridor behind you. Across the hall, the pale cords hang still in the dark.
+> A dull pressure settles directly behind your eyes as you clear the first pile of ribs. It pushes harder whenever you look toward the dark center of the web, and it eases slightly when you turn your gaze back toward the corridor behind you.
 
 > [!gamemaster]**Private Note for Anya**
 >
@@ -48,7 +48,7 @@ If the party marked **FEEDING TIME** in **The Spider Queen Smiles on You**, they
 Outside this hall, the Link kept the party silent to every listening thread in Web's Edge. Inside W12, that protection ends. If any character speaks a statement they know is false as though it were true anywhere in the hall, read the following aloud:
 
 > [!readaloud]
-> The instant the false word leaves your mouth, every rope in the north half of the cavern vibrates with a low, flat hum. Dust shakes loose from the dark ceiling, and the broad central rigging dips several inches under sudden weight. High in the web, the dragon's head snaps around toward the sound and lowers between its hooked front legs.
+> The instant the false word leaves your mouth, every rope in the north half of the cavern vibrates with a low hum. Dust shakes loose from the dark ceiling, and the broad central rigging dips several inches under sudden weight. High in the web, the dragon's head snaps around toward the sound and lowers between its hooked front legs.
 
 When a lie is spoken, note the speaker as the last thing that shook the web for Ker-arach's **It Listens** trait. If nobody lies before fighting starts, the web stays quiet until a character touches it, strikes it, plays music, throws something heavy into it, or looses a giant lizard from **W9**.
 
@@ -71,12 +71,12 @@ Ker-arach fights in two distinct phases with a full pool of Hit Points in each. 
 When a strand goes tight before Ker-arach drops during Phase 1, read the following aloud:
 
 > [!readaloud]
-> High above the floor, the heavy strand nearest the sound pulls taut and hums like a violin string. A heartbeat later, a thick rope of silk pays out from the center of the web, and the spiderdragon drops down it toward the stone.
+> High above the floor, the heavy strand nearest the sound pulls taut and hums like a violin string. A thick rope of silk pays out from the center of the web, and the spiderdragon drops down it toward the stone.
 
 When Ker-arach drops to 0 Hit Points in Phase 1, read the following aloud:
 
 > [!readaloud]
-> The spiderdragon folds its eight legs tightly under its belly and slams flat onto the bone-strewn floor. For a long breath, nothing hums and no cord moves. Then pale white writing flares to life at the wall anchors and races straight down the four thickest strands toward the body. Thousands of overlapping voices burst out of the silk all at once, every one starting in the middle of a sentence. The four heavy cords snap taut, and the dragon's carcass lifts back off the stone a joint at a time, dragged upright like a wooden puppet.
+> The spiderdragon folds its eight legs tightly under its belly and slams onto the bone-strewn floor. Nothing hums and no cord moves. Then pale white writing flares to life at the wall anchors and races straight down the four thickest strands toward the body. Thousands of overlapping voices burst out of the silk all at once, every one starting in the middle of a sentence. The four heavy cords snap taut, and the dragon's carcass lifts back off the stone a joint at a time, dragged upright like a wooden puppet.
 
 Conditions on Ker-arach end immediately. If **Ylellith** is still alive when Phase 2 starts, she says nothing, melts into a rushing mass of spiders, and vanishes through the stone cracks. She does not return. Ker-arach begins Phase 2 on its next turn with its full Phase 2 Hit Points.
 
@@ -190,7 +190,7 @@ Ylellith uses the **Yochlol** stat block with these changes (putting her around 
 The battle ends the moment the last strand is cut or burned, or when Ker-arach drops to 0 Hit Points in Phase 2. Read the following aloud:
 
 > [!readaloud]
-> The spiderdragon drops flat onto the bone-littered stone and stays down, its hooked legs curling tight against its belly. Across the hall, the remaining strands go slack and slump heavily toward the floor, and the white writing running along them dims and goes out. Dust drifts slowly down through the stillness.
+> The spiderdragon drops onto the bone-littered stone and stays down, its hooked legs curling tight against its belly. Across the hall, the remaining strands go slack and slump heavily toward the floor, and the white writing running along them dims and goes out. Dust drifts down.
 >
 > Out in the corridors beyond the doorway, something changes. Within seconds you hear distant feet pounding over stone and sharp voices starting to shout at once, louder than anyone dared speak a moment ago.
 
@@ -199,7 +199,7 @@ Every listening silk thread across Web's Edge drops dead at the same instant. Wi
 If any captives on the southwest strand survived, they can now be cut down safely. **Dalzira** is conscious and able to walk once freed. **Nomi** and **Plink** are **Paralyzed** from venom, which ends with *Lesser Restoration* or one hour of undisturbed rest. If Dalzira is cut free while the hall is quiet, read the following aloud:
 
 > [!readaloud]
-> The drow woman catches herself on one knee beside the torn silk and lets out a long breath before looking up at you.
+> The drow woman catches herself on one knee beside the torn silk and looks up at you.
 >
 > > "Eilistraee's mercy, I didn't think anyone was coming down for us at all. Those two miners are still breathing in there, they're just stiff as boards from the bite."
 
@@ -208,7 +208,7 @@ If any captives on the southwest strand survived, they can now be cut down safel
 As the hall settles into quiet, one voice lingers in the slack silk above the carcass. Read the following aloud:
 
 > [!readaloud]
-> The dust clears a little around the sagging center of the web. Out of the limp cords directly above the dead beast, a single tired woman's voice speaks once, clear across the empty cavern, before fading out into the quiet.
+> The dust clears a little around the sagging center of the web. Out of the limp cords directly above the dead beast, a single tired woman's voice speaks once, clear across the empty cavern.
 >
 > > "...no, he never said who he was and I never asked him twice. He kept his gloves on the whole time, even counting out the money. I'd have sold him the lot, names, tunnels, all of it. He didn't want any of that. He just wanted to know what night."
 
@@ -221,7 +221,7 @@ As the hall settles into quiet, one voice lingers in the slack silk above the ca
 Immediately afterward, or if a character presses a hand against the cut stump of the final strand, cold white letters rise out of the severed silk. Read the following aloud:
 
 > [!readaloud]
-> Cold white writing rises neatly across the cut face of the final strand, sharp as ink on fresh paper, before slowly fading back into the pale cord.
+> Cold white writing rises across the cut face of the final strand, sharp as ink on fresh paper.
 >
 > > "To the Resonance Weaver. 1. The web holds every secret it is given, and holds it unchanged. 2. What it holds is useless until it is carried. 3. It follows that each night's harvest leaves before the next arrives. Let it stand."
 

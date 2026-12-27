@@ -23,11 +23,11 @@
 
 ### The Silk
 
-Fine threads of Ker-arach's silk run along the ceilings and walls of every chamber in **Web's Edge**. The cult calls the threads **the Queen's ear**, and `"mind the ear"` is the warning everyone gives newcomers. Because the threads hum whenever someone tells a direct lie, the cultists have given up outright lying and speak only in careful half-truths.
+Fine threads of Ker-arach's silk run along the ceilings and walls of every chamber in **Web's Edge**. The cult calls the threads **the Queen's ear**, and `"mind the ear"` is the warning everyone gives newcomers. Because the threads hum whenever someone tells a direct lie, the cultists have given up outright lying and speak only in half-truths.
 
 > [!gamemaster]**How the Silk Works**
 >
-> - **Trigger.** Whenever anyone speaks a direct lie near a thread, it vibrates and hums like a wet finger drawn around a glass rim. Half-truths, omissions, and literal deflections leave it silent.
+> - **Trigger.** Whenever anyone speaks a direct lie near a thread, it vibrates and hums. Half-truths, omissions, and literal deflections leave it silent.
 > - **Testing a claim.** If a cultist doubts what someone says, they slap the nearest thread with an open palm. A silent thread settles the argument and convinces the cultist to accept the claim.
 > - **Vecna's Link blind spot.** Outside **W12**, the silk cannot hear a character who carries Vecna's Link. The threads stay silent when they lie, and a Linked character has **Advantage on Charisma (Deception) checks** whenever a thread is in sight.
 > - **Everyone else.** Anyone without the Link sets off the silk normally, including **Gertrude** and **Sril Brayspoke**.
@@ -36,7 +36,7 @@ Fine threads of Ker-arach's silk run along the ceilings and walls of every chamb
 If a character without the Link lies near a thread, or when a cultist first slaps a thread to test someone's words, read or paraphrase the following:
 
 > [!readaloud]
-> High along the damp ceiling, a pale strand of silk shivers and draws tight between two ridges of stone. A steady hum fills the air around you, thin like a wet finger sliding around a glass rim. Every person in the room stops moving and glances up at the thread before turning back toward the speaker.
+> High along the damp ceiling, a pale strand of silk shivers and draws tight between two ridges of stone. A hum fills the air around you, thin like a wet finger sliding around a glass rim. Every person in the room stops moving and glances up at the thread before turning back toward the speaker.
 
 Once the party realizes the threads stay quiet for them, they can answer questions directly while the cultists around them tie themselves in knots trying to avoid saying anything untrue. A Linked character's cover story requires no check on a normal day as long as they stay inside the story and do not contradict it.
 
@@ -57,7 +57,7 @@ The cultist greeting and answer follow the same discipline. When a cultist greet
 
 > [!qna]**About the silence?**
 >
-> A cultist glances up toward the nearest strand stretched along the stone ceiling and keeps their voice flat.
+> A cultist glances up toward the nearest strand stretched along the stone ceiling.
 >
 > > "Mind the ear while you're in here. If you've got business with the priestesses, they're still in Menzoberranzan, so you'll just have to wait like the rest of us. Don't say anything you can't stand beside when somebody slaps the thread."
 

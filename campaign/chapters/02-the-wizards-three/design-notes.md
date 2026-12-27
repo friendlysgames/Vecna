@@ -5,7 +5,7 @@ Ten deliberate design choices shape Chapter 2. Each note lists the problem it fi
 ## 1. Web's Edge as a Caper
 
 - **Problem:** An earlier version of this chapter played like a frontal raid with a war room too deadly for the party to win.
-- **Replacement:** The silk blind-spot mechanic, a cult that speaks in careful half-truths, four cover stories, forged or purchased chits, and Bruising room fights that can each be talked, tricked, or sneaked past.
+- **Replacement:** The silk blind-spot mechanic, a cult that speaks in half-truths, four cover stories, forged or purchased chits, and Bruising room fights that can each be talked, tricked, or sneaked past.
 - **Result:** Planning, bluffing, and scouting all pay off during Events 4 and 5, while the full horror waits for W12.
 
 ## 2. One Kas Tell, No Proof
@@ -34,7 +34,7 @@ Ten deliberate design choices shape Chapter 2. Each note lists the problem it fi
 
 ## 6. Two-Phase Ker-arach
 
-- **Problem:** A flat monster fight in an empty cavern wastes the setting and the Resonance Weaver premise.
+- **Problem:** A standard monster fight in an empty cavern wastes the setting and the Resonance Weaver premise.
 - **Replacement:** A two-phase boss that hunts by sound inside its web in phase 1 and is dragged about by four secret-lit strands in phase 2, backed by Ylellith and three living captives on the southwest strand.
 - **Result:** An interactive arena with clear tells and a Bloody capstone fight.
 

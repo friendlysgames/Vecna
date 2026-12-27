@@ -28,7 +28,7 @@
 Alustriel, Tasha, and "Mordenkainen" wait beside the marble dais at the south end of **S2: Parlor**. A short flight of curving stairs rises ten feet to the oval platform, framed by ferns, bright flowers, and the statue of a winged woman against the south wall.
 
 > [!readaloud]
-> Morning light fills the parlor, pale across the marble pillars and the garden of ferns around the dais. Alustriel stands at the foot of the curving stairs with her hands clasped loosely before her, while Tasha leans against the brass rail near the workspace holding a folded slip of parchment. Mordenkainen waits a few paces off beside the sunburst platform with his cloak fastened at the collar. As you walk toward them, Alustriel turns from the ferns and steps closer.
+> Morning light fills the parlor, pale across the marble pillars and the garden of ferns around the dais. Alustriel waits at the foot of the curving stairs, Tasha leans on the brass rail with a folded slip of parchment, and Mordenkainen stands beside the sunburst platform. As you walk toward them, Alustriel steps closer.
 >
 > > "Good morning. I'm glad you rested. The portal stays open behind you, unseen from the far side. If the danger grows too great, please come straight back through."
 >
@@ -40,16 +40,14 @@ Alustriel, Tasha, and "Mordenkainen" wait beside the marble dais at the south en
 If the party skipped **At the Map** in **A Night in the Sanctum**, read or paraphrase the following:
 
 > [!readaloud]
-> Mordenkainen waits until she finishes, then catches your eye as he shifts toward the base of the dais.
+> Mordenkainen catches your eye as he shifts toward the base of the dais.
 >
 > > "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry. When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
 
 Before the party climbs the stairs, "Mordenkainen" asks which cover story each character plans to use once inside. He points out that the cult's priestesses are away in Menzoberranzan until the attack. Nobody inside can easily check a visitor's story.
 
 > [!readaloud]
-> Mordenkainen taps one gloved finger against the marble banister as you reach the bottom of the stairs.
->
-> > "Choose one story and keep to it. Contradictions invite scrutiny, and scrutiny ruins an infiltration. Which cover are you using?"
+> > "Pick one story and stick to it, or they'll start asking questions. Which cover are you using?"
 
 The party chooses one cover story from the table below before crossing. A cover story cannot be changed until the party finishes a Long Rest.
 
@@ -72,11 +70,11 @@ The party chooses one cover story from the table below before crossing. A cover 
 If a character refuses to step onto the dais or decides to wait another day, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel nods once and lowers her hands, stepping back toward the blue sofas of the parlor.
+> Alustriel nods once and steps back toward the blue sofas of the parlor.
 >
 > > "All right. Take what time you need, and the doorway stays waiting for you whenever you're ready."
 >
-> Mordenkainen turns toward the workspace stairs without a word, and Tasha shrugs before heading back toward the library.
+> Mordenkainen heads toward the workspace stairs, and Tasha turns back toward the library.
 
 On a refusal, the party remains free to stay in **Alustriel's Sanctum** or return home using the blue glass doorknob if they received it earlier. The council's three-night clock does not start until the day they first step through the portal into the Underdark.
 
@@ -85,7 +83,7 @@ On a refusal, the party remains free to stay in **Alustriel's Sanctum** or retur
 When the party climbs onto the sunburst platform and passes through the portal, they step out of Sigil and into a dark stone tunnel beneath the surface world.
 
 > [!readaloud]
-> Warm parlor air drops away in a single step, replaced by damp, stale cold that smells of wet chalk and old dust. Complete darkness presses in from every side as the floor shifts from smooth marble to uneven rock beneath your boots. Behind you, there's no arch, no shimmer of magic, and no sign of the sanctum you just left. Ahead, a narrow tunnel stretches about fifty feet into solid stone before ending flat against a blank rock wall.
+> Warm parlor air drops away in a single step, replaced by damp, stale cold that smells of wet chalk and old dust. Complete darkness presses in from every side as the floor shifts from smooth marble to uneven rock beneath your boots. Behind you is bare rock. Ahead, a narrow tunnel stretches about fifty feet into solid stone before ending against a blank wall.
 
 Any character who casts *See Invisibility* sees what hides at the end of the dead-end passage. This includes the blessing from Vecna's Link, used as a Magic action once per Long Rest without a spell slot. If a character casts it, read or paraphrase the following:
 
@@ -121,7 +119,7 @@ The eight raised tiles sit scattered across the invisible iron double doors in n
 If Makubli and Torkner open the doors after three wrong tries or after an hour passes, read or paraphrase the following:
 
 > [!readaloud]
-> The iron doors haul inward with a scraping screech, revealing a dark inner corridor and two armored figures staring straight out into the dead end. A scarred hobgoblin holds a blade down along his thigh while a stout gray-skinned dwarf squints over his shoulder toward the empty tunnel behind you. The hobgoblin speaks first, keeping his voice low.
+> The iron doors haul inward with a scraping screech, revealing a dark inner corridor and two armored figures staring straight out into the dead end. A scarred hobgoblin holds a blade down along his thigh while a stout gray-skinned dwarf squints over his shoulder toward the empty tunnel behind you. The hobgoblin speaks first.
 >
 > > "That's a long time to stand at a door, so you're either clumsy or new, and I don't like either."
 
@@ -135,7 +133,7 @@ If the party solves the eight signs or picks the lock cleanly, read or paraphras
 Beyond the invisible outer doors lies a 15-foot stone entry passage. It leads east toward the inner wooden doors of **W1: False Front**, which are barred from the far side.
 
 > [!readaloud]
-> Beyond the iron doors, a narrow passage runs fifteen feet into solid rock toward a pair of heavy inner doors strapped with dark iron bands. No handle or keyhole sits on this side. Carved into the stone arch directly above the barrier is a grim, blank-eyed face with its mouth hanging slightly open, and a pale thread as thick as your finger stretches straight across the ceiling right above its brow. As your boots clear the threshold, the stone lips twitch and a flat, dry voice speaks from the carving.
+> Beyond the iron doors, a narrow passage runs fifteen feet into solid rock toward a pair of heavy inner doors strapped with dark iron bands. No handle or keyhole sits on this side. Carved into the stone arch directly above the barrier is a grim, blank-eyed face with its mouth hanging slightly open, and a pale thread as thick as your finger stretches straight across the ceiling right above its brow. As your boots clear the threshold, the stone lips twitch and a scraping, dry voice speaks from the carving.
 >
 > > "Do you serve the Spider Queen?"
 
@@ -152,7 +150,7 @@ The carving is a *Magic Mouth* spell. It is wired directly to the silk thread ab
 When any character answers `"Yes"`, read or paraphrase the following:
 
 > [!readaloud]
-> For a long moment the passage stays dead still, and the pale thread overhead doesn't twitch or hum. Then wood grates heavily against iron on the far side of the barrier, and the inner doors ease inward into a wider, darker hall.
+> The passage stays dead still, and the pale thread overhead doesn't twitch or hum. Then wood grates heavily against iron on the far side of the barrier, and the inner doors ease inward into a wider, darker hall.
 
 ### Concluding the Event
 

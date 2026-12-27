@@ -26,9 +26,9 @@ The household gathers at the top of the grand stair in **S4: Lounge**, an eight-
 > [!readaloud]
 > Firelight from the two stone hearths warms the wide eight-sided lounge as you reach the top of the grand stair. Around the inlaid oval table, wooden chairs are pulled out for a full household. One chair beside Alustriel stays empty, with no plate set in front of it. Steam rises from a heavy pot of stew beside a platter of sliced bread, cold cheese, and clay cups.
 >
-> Alustriel sits at the head of the table in her pale blue robes, ladling out bowls with steady hands. Across from her, Tasha eats hunched over her plate with her wide black hat hanging off the back of her chair, her dark red hair tucked behind one ear. At the hearth side of the table, Mordenkainen keeps his gloves on and watches the doorway as you arrive, his cup still half full.
+> Alustriel sits at the head of the table in her pale blue robes, ladling out bowls. Across from her, Tasha eats hunched over her plate with her wide black hat hanging off the back of her chair, her dark red hair tucked behind one ear. At the hearth side of the table, Mordenkainen keeps his gloves on and watches the doorway as you arrive, his cup half full.
 >
-> Alustriel glances up with a tired smile and waves toward the open chairs.
+> Alustriel waves toward the open chairs.
 >
 > > "Come and sit while it's still hot. There's bread enough for twice this many, and nobody's allowed to talk about portals until they've had a bowl."
 
@@ -46,7 +46,7 @@ The household gathers at the top of the grand stair in **S4: Lounge**, an eight-
 
 > [!qna]**Whose chair is empty?**
 >
-> Alustriel rests the serving spoon beside the open chair and gives a small, practiced smile.
+> Alustriel rests the serving spoon beside the open chair.
 >
 > > "That's Malaina's place. She's my wife, and she's in Waterdeep for a few days on business of her own, so I left the chair where it belongs. She'll be cross when she gets back and hears she missed the excitement."
 
@@ -61,7 +61,7 @@ The household gathers at the top of the grand stair in **S4: Lounge**, an eight-
 Downstairs in **S3: Workspace**, Alustriel unlocks one of the wall cabinets and sets eight magic items along an open shelf beside the workbench. Each item bears a small paper tag tied on with twine, written in her neat hand. If the party skips this scene, the shelf stays open and accessible until they step onto the dais portal in **Eight Letters**.
 
 > [!readaloud]
-> Alustriel pulls back the latch on a tall wooden cabinet along the east wall, uncovering eight pieces of gear arranged neatly on an open shelf. Each item carries a small paper tag looped with brown twine and marked in careful ink. She steps aside to give you room to look them over, wiping a smudge of chalk from her thumb onto her robe.
+> Alustriel pulls back the latch on a tall wooden locker by the workbench, uncovering eight pieces of gear arranged on an open shelf. Each item carries a small paper tag looped with brown twine and marked in ink. She steps aside to give you room to look them over, wiping a smudge of chalk from her thumb onto her robe.
 >
 > > "Please, take one each. I'm calling them loans because that's the polite word, though I won't ask for them back. They're meant to be used, not left in a cupboard."
 
@@ -92,13 +92,13 @@ Later in the evening, Tasha clears a corner of the reading table in **S1: Librar
 > Conversation topics Tasha is willing to discuss include:
 >
 > - What spiderdragons are and how they fight.
-> - How Lolth's cultists speak to one another using careful half-truths.
+> - How Lolth's cultists speak to one another using half-truths.
 > - The four silver spider pins and the Undercommon alphabet card.
 > - Her *Darkvision* spell for anyone who cannot see in the dark.
 
 > [!qna]**What is a spiderdragon?**
 >
-> Tasha wrinkles her nose and taps the edge of the inked card against the wood.
+> Tasha wrinkles her nose.
 >
 > > "Somebody took a dragon's egg and did something disgusting to it, that's where they come from. It'll bite, it'll spit webs at you, and don't stand in front of the mouth, because the mouth's full of babies."
 
@@ -106,7 +106,7 @@ Later in the evening, Tasha clears a corner of the reading table in **S1: Librar
 >
 > She leans back in the red chair, crossing one boot over the other knee.
 >
-> > "They're not mad, that's what everybody gets wrong. They're ambitious. Think of the worst people you knew at school, and then give them poison and a grudge. They avoid outright lies and talk in careful half-truths instead, so listen to what they leave out."
+> > "Don't buy the stories about them being mad. They're ambitious. Think of the worst people you knew at school, and then give them poison and a grudge. They avoid outright lies and talk in half-truths instead, so listen to what they leave out."
 
 > [!qna]**How do we greet them?**
 >
@@ -127,11 +127,11 @@ If the party skips this scene, Tasha hands the four silver spider pins and the U
 "Mordenkainen" stands beside the slanted drafting table in the southeast corner of **S3: Workspace**, studying the brass disc engraved with concentric rings. A single white point of light glows steady in the Underdark ring whenever a character with Vecna's Link stands close. If the party skips this scene, he gives the same practical warning beside the dais right before they leave in the morning.
 
 > [!readaloud]
-> The east bay is mostly dark except for the lamp near the drafting table and the faint white pinpoint on the brass disc. Mordenkainen stands facing the open parlor between the marble pillars, both gloved hands resting flat on the tilted frame of the table. His close-shaved jaw is set above the high plum-lined collar of his cloak, fastened by two red stones.
+> The east bay is mostly dark except for the lamp near the drafting table and the white pinpoint on the brass disc. Mordenkainen stands facing the open parlor between the marble pillars, both gloved hands resting on the tilted frame of the table. His close-shaved jaw is set above the high plum-lined collar of his cloak, fastened by two red stones.
 >
-> As you come around the pillar, he taps the glowing ring once with a knuckle without turning away from the room.
+> As you come around the pillar, he points at the glowing ring without looking around.
 >
-> > "Good. Study the route before you enter. Clearly you should know the exits before you meet whoever's guarding the room."
+> > "Good. Study the route before you enter. You should know the exits before you meet whoever's guarding the room."
 
 > [!social]**The Careful Tactician**
 >
@@ -153,15 +153,15 @@ If the party skips this scene, Tasha hands the four silver spider pins and the U
 
 > [!qna]**What do we do about the web?**
 >
-> He glances up from the brass rings, his tone flat and certain.
+> He glances up from the brass rings.
 >
 > > "When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway. You don't leave a spider's work hanging around waiting for the next thing to move into it."
 
 > [!qna]**Anya asks why something works or stops**
 >
-> His posture eases a fraction, and he pulls a wooden stool closer to the drafting table with the side of his boot.
+> He pulls a wooden stool over with his boot.
 >
-> > "That's a good question. Everyone else asks me what it does, and you want to know why it stops. Sit down, this'll take a while."
+> > "That's a good question. Most people only ask me how to cast it, and you actually care why it breaks. Sit down, this'll take a while."
 
 He answers Anya's question plainly and thoroughly, drawing simple diagrams on scrap paper beside the brass disc. If Anya mentions meeting him once in her father's study, he nods once and repeats his safe answer: *"Hyalma's girl. Yes. You asked too many questions. Don't stop."*
 
@@ -170,7 +170,7 @@ He answers Anya's question plainly and thoroughly, drawing simple diagrams on sc
 Between the curved bookcases of **S1: Library**, brass ladders hook against high rails packed with bound folios, rolled charts, and leather ledgers. Each character who spends an hour researching here learns everything the sanctum holds on one topic from the table below, with no check required. If the party skips the library tonight, they leave for Web's Edge without these notes, though the shelves remain open whenever they return to Sigil.
 
 > [!readaloud]
-> Curved bookcases climb high along the western walls of the bay, smelling faintly of beeswax and dry old bindings. A few stacked folios sit near the brass lamp on the reading table, marked with thin strips of paper where someone stopped reading earlier. Beyond the marble pillars, the parlor stays calm and dim.
+> Curved bookcases climb high along the western walls of the bay, smelling of beeswax and dry old bindings. A few stacked folios sit near the brass lamp on the reading table, marked with thin strips of paper where someone stopped reading earlier. Beyond the marble pillars, the parlor stays calm and dim.
 
 > [!exploration]**Fixed Research Results**
 >
@@ -179,7 +179,7 @@ Between the curved bookcases of **S1: Library**, brass ladders hook against high
 > | Topic | Result |
 > |---|---|
 > | **The Underdark** | A hand-drawn map shows the 50-foot dead-end passage where the dais portal opens, and nothing beyond it. Beside the map sits a short primer on the Undercommon alphabet, enough for anyone who studies it to read individual letters. |
-> | **Lolth** | Copied dispatches record the cult's standard greeting (*"The Spider Queen smiles on you."*) and its expected answer (*"And I'm still breathing."*). The notes warn that the cult avoids direct lies and speaks in careful half-truths. |
+> | **Lolth** | Copied dispatches record the cult's standard greeting (*"The Spider Queen smiles on you."*) and its expected answer (*"And I'm still breathing."*). The notes warn that the cult avoids direct lies and speaks in half-truths. |
 > | **Spiderdragons** | A thin ledger mentions these beasts briefly, noting that a spiderdragon turns at once toward whatever last shook its web. |
 > | **Vecna** | Histories repeat what Umberto's account already gave: a lich who ascended through secrets, and the lieutenant who later turned on him. There is no record of any weakness. |
 > | **Kas** | The same histories describe Kas the Betrayer, a vampire and master swordsman who fought Vecna after breaking faith with him. Nothing on the shelves connects him to Mordenkainen. |
@@ -195,7 +195,7 @@ Against the south wall of **S2: Parlor**, behind the fern garden and the statue 
 If a character opens the door and steps out, read or paraphrase the following:
 
 > [!readaloud]
-> The door swings open onto a short stone step overlooking a quiet street lit by flickering lanterns. Above the dark roofs, the rest of the city curves upward and overhead until buildings hang upside down across the dim sky, disappearing into haze. Behind you, the parlor stays warm and bright through the open doorway. Looking back from the street, the doorway looks like nothing more than a bricked-up arch set into weathered stone.
+> The door swings open onto a short stone step overlooking a quiet street lit by flickering lanterns. Above the dark roofs, the rest of the city curves upward and overhead until buildings hang upside down across the dim sky, disappearing into haze. Behind you, the parlor stays warm and bright through the open doorway. Looking back from the street, the doorway looks like a bricked-up arch set into weathered stone.
 
 > [!gamemaster]**No Ward Named**
 >
@@ -206,7 +206,7 @@ If a character opens the door and steps out, read or paraphrase the following:
 The spiral stair in the northeast corner of **S3: Workspace** climbs two floors up to **S8: Mordenkainen's Quarters**. The plain oak door at the top carries a heavy iron lock sealed with *Arcane Lock*. If the party skips this door, nothing happens and "Mordenkainen" makes no mention of his room the next morning.
 
 > [!readaloud]
-> The narrow spiral stair climbs two floors above the workspace and ends at a plain oak door fitted with a heavy iron lock. No nameplate hangs on the wood, and the upper landing sits quiet beneath the steady glow of a wall lamp.
+> The narrow spiral stair climbs two floors above the workspace and ends at a plain oak door fitted with a heavy iron lock. No nameplate hangs on the wood, and the upper landing sits beneath the glow of a wall lamp.
 
 > [!exploration]**The Arcane Lock**
 >
@@ -235,7 +235,7 @@ If a character opens the door and looks inside, read or paraphrase the following
 >
 > If the door was opened tonight, "Mordenkainen" notices a slight shift on his desk the next morning and remarks on it once in passing before dropping the subject:
 >
-> > "Clearly someone moved my inkwell last night. No matter. In future, keep out of my quarters."
+> > "Someone moved my inkwell last night. No matter. In future, keep out of my quarters."
 >
 > He does not ask who went inside, and he says nothing at all if the door stayed shut.
 
@@ -244,7 +244,7 @@ If a character opens the door and looks inside, read or paraphrase the following
 When the party is ready to turn in, Alustriel directs them up the southeast spiral stair from **S3: Workspace** to **S7: Guest Room**, and reminds them that the sofas in **S4: Lounge** stay free by the hearths.
 
 > [!readaloud]
-> Above the southeast corner of the workspace sits a tidy guest chamber built for one traveler, with a single narrow bed against the north wall under a folded gray quilt. A desk, a wooden chest, and a clothes press line the side wall, and wall lamps glow softly near the washroom door. Upstairs in the lounge, the two fireplaces have burned down to steady red coals beside the three long blue sofas and two curved purple sofas.
+> Above the southeast corner of the workspace sits a tidy guest chamber built for one traveler, with a single narrow bed against the north wall under a folded gray quilt. A desk, a wooden chest, and a clothes press line the side wall, and wall lamps glow near the washroom door. Upstairs in the lounge, the two fireplaces have burned down to red coals beside the three long blue sofas and two curved purple sofas.
 
 The night counts as a **Long Rest**. The sanctum blocks out the noise of Sigil outside, so everyone who sleeps in **S7: Guest Room** or on the sofas in **S4: Lounge** rests safely without interruption.
 
@@ -267,7 +267,7 @@ The night counts as a **Long Rest**. The sanctum blocks out the noise of Sigil o
 If a character accuses him directly, he is ready for it and keeps his answer flat. He never attacks, flees, or confesses before Chapter 9, and he never holds the accusation against the speaker. Read or paraphrase the following:
 
 > [!readaloud]
-> Mordenkainen lets his gaze rest on you for a breath without raising his voice or shifting his stance, glancing briefly across toward Tasha before looking back.
+> Mordenkainen looks at you, then over at Tasha.
 >
 > > "You've known me one evening and you don't like me. Join the queue, it starts with her."
 
