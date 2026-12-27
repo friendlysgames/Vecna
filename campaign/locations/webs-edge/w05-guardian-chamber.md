@@ -2,16 +2,16 @@
 
 > [!gamemaster]**Maaltok's Post**
 >
-> W5 is a 35-foot-square chamber carved from rough Underdark stone, and it is completely dark. No lamps, torches, or braziers burn here. Any light brought into the room is a slip.
+> W5 is a 35-foot-square chamber carved from rough Underdark stone. Dark.
 >
 > - **Exits:** Slantwise 10-foot double doors in the northwest corner lead to **W1**. Slantwise double doors in the southwest corner open into **W6**, the holding cells. The northeast corner is open to **W11**, the passageway toward the Sacred Web Hall.
 > - **Features:** A long wooden bench sits against the east wall. Silk threads from Ker-arach's web stretch across the stone and ceiling.
 > - **Who is here:** **Maaltok**, a nalfeshnee demon who guards the cells with a trident and an iron key ring tied to its tines.
 
-When the party enters W5 from **W1** or **W11**, read the following aloud:
+Coming in from **W1** or **W11**:
 
 > [!readaloud]
-> This square stone chamber is cold and dark, with a long wooden bench pushed flat against the east wall. Double doors stand slantwise in the northwest and southwest corners, and the northeast corner opens onto a narrow stone passage leading east. Pale strands of silk stretch along the ceiling and down the walls, thin as thread and catching the faintest movement of the air.
+> This square stone chamber is cold and dark, with a long wooden bench pushed flat against the east wall. Double doors stand slantwise in the northwest and southwest corners, and the northeast corner opens onto a narrow stone passage leading east.
 >
 > In front of the southwest doors paces a hulking creature nine feet tall, with a boar's face, yellowed tusks, folded bat wings, and hide the color of stagnant water. He carries a heavy trident in one hand, and a ring of iron keys tied to its tines jingles with every step. As soon as he notices you, he shifts the trident to his other hand and stops. The keys swing once before he speaks in a deep, wet voice.
 >
@@ -21,55 +21,51 @@ Maaltok guards the cells because nobody else at Web's Edge wants the job. He onc
 
 > [!gamemaster]**The Silk**
 >
-> The threads in W5 are part of Ker-arach's web, and they hum whenever anyone lies. Characters with **Vecna's Link** are a blind spot outside **W12**: the silk stays silent when they lie, and a character with the Link has Advantage on Charisma (Deception) checks whenever a thread is in sight.
->
-> Maaltok cannot read and does not trust his own wits. Whenever he doubts a claim, he slaps the nearest thread with the flat of his hand. If it stays silent, he believes whatever he just heard.
+> Maaltok cannot read and does not trust his own wits. Whenever he doubts a claim, he slaps the nearest thread with the flat of his hand. If it stays silent, he believes what he heard.
 
 > [!social]**The Bored Jailer**
 >
 > Maaltok (Chaotic Evil, Nalfeshnee Demon, he/him) :: A dim, irritable demon who hates his post, misses the Abyss, and looks forward to a real fight.
 >
-> Maaltok paces in front of the southwest doors and mutters to himself in a crude dialect of Abyssal. He carries the iron key ring tied to his trident because a priestess ordered him never to set it down, and he resents the order every day. He shifts the trident to his other hand and jingles the keys while he thinks, pausing long enough to be rude before he answers. That jingle stops a moment before he attacks.
+> Maaltok paces in front of the southwest doors and mutters to himself in a crude dialect of Abyssal. He carries the iron key ring tied to his trident because a priestess ordered him never to set it down, and he resents the order every day. He jingles the keys while he thinks, pausing long enough to be rude before he answers. He stops jingling them right before he attacks.
 >
 > He is easy to fool because nobody introduces the cult's agents to him. He turns visitors away unless they bring a chit with black wax, scare him with talk of the priestesses, or give him something better to do than stare at the iron door.
 >
-> Conversation topics Maaltok is willing to discuss include:
+> He will complain about:
 > - The rule for opening the cell doors and bringing prisoners out.
 > - Who is locked inside **W6**, and why the two dead bodies are still there.
 > - Sril Brayspoke's praying, which is driving him mad.
 > - His own boredom, and how badly he wants a real distraction.
->
-> Specific dialogue for Maaltok on these topics is presented below.
 
 > [!qna]**What is the rule for the cells?**
 >
-> He taps the flat of the trident against the southwest doors, and the iron keys knock together.
+> The iron keys knock together against the southwest doors.
 >
 > > "No chit, no prisoner. Chit has black wax on. You got black wax?"
 
 > [!qna]**Who is in the cells?**
 >
-> He points his chin toward the southwest doors and counts off on four thick fingers.
+> He counts off on four thick fingers.
 >
-> > "That one's cyclops. She's all right, doesn't make noise. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
+> > "Cyclops in there, she's quiet. Next two are dead, nobody came for the far one. And the last one won't shut up."
 
 > [!qna]**What is that praying sound?**
 >
-> He snorts hard enough to rattle his tusks and glares down at the floor.
+> He looks down at the floor.
 >
 > > "All day. All day he prays. Never stops to breathe. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
 
 > [!qna]**Can we look at the prisoners?**
 >
-> He pauses for a long time, shifting the trident once and listening to the silent threads overhead.
+> He listens to the silent threads overhead for a beat.
 >
-> > "What business? Stop wasting Maaltok's time. Nobody comes down just to look. Big cyclops. Two dead ones. Leave."
+> > "What business? Nobody comes down here to stare at a cyclops and two corpses. Stop wasting my time and leave."
 
 ### Getting Past Maaltok
 
 Several ways lead through W5 without starting a fight. Cover stories follow the rules in **Web's Edge: Area Overview**, and any claim that goes beyond a cover story requires a check.
 
-- **Presenting a chit.** If a character shows Maaltok a chit stamped with black wax, he peers at it for a moment and nods. He cannot read the signature or the order, so he checks only for the blob of black wax. A chit from Fernitha in **W7** works, and so does a blank chit taken from the desk in **W10** and marked with black candle wax from **W3**. One chit lets the party take one prisoner out of **W6** on one trip to **W12** (if the party walks a prisoner into **W12**, mark **FEEDING TIME**).
+- **Presenting a chit.** If a character shows Maaltok a chit stamped with black wax, he peers at it and nods. He cannot read the signature or the order, so he checks only for the blob of black wax. A chit from Fernitha in **W7** works, and so does a blank chit taken from the desk in **W10** and marked with black candle wax from **W3**. One chit lets the party take one prisoner out of **W6** on one trip to **W12** (if the party walks a prisoner into **W12**, mark **FEEDING TIME**).
 - **Cover stories.** Maaltok's reaction depends on the cover story the party chose before entering Web's Edge:
   - *Sent by the priestesses in Menzoberranzan:* This frightens him. He straightens up, mutters a curse under his breath, and steps aside without asking for orders or a chit.
   - *Bringing or fetching a prisoner:* This opens the chit route through **W6** and on to **W12**. Maaltok expects the party to leave with a prisoner signed out on a chit, either Gertrude or Sril.
@@ -88,19 +84,19 @@ He sets the trident and the iron key ring down on the stone beside the bench and
 - **Silencing Sril.** If the party enters **W6** and convinces Sril Brayspoke in **W6d** to stop praying (a DC 12 Charisma (Persuasion or Deception) check; see **W6d: Sril's Cell**), Maaltok notices the sudden quiet from outside the door. Read the following aloud when the party next speaks to him:
 
 > [!readaloud]
-> Maaltok stops pacing and tilts his boar's head toward the iron door. He stands completely still for several breaths, and his lower lip begins to shake.
+> Maaltok stops pacing, facing the iron door. His lower lip begins to shake.
 >
-> > "You hear that? No. Me neither. Good. Don't care what you did. Don't wake him up."
+> > "You hear that? Me neither. Good. I don't care what you did, just don't wake him up."
 
 After that, he looks the other way and unlocks **W6a** (Gertrude's cell) for the party without asking for a chit.
 
-**If the party does nothing.** Maaltok waits through one long, rude silence while jingling the keys against the tines of his trident. If nobody states their business, shows a chit, or leaves, he grunts and tells them to get back to **W1**. Remaining in W5 without a reason after that warning counts as a slip.
+**If the party does nothing.** Maaltok waits a few seconds, jingling the keys against the tines of his trident. If nobody states their business, shows a chit, or leaves, he grunts and tells them to get back to **W1**. Remaining in W5 without a reason after that warning counts as a slip.
 
 ### Suspicion and the Alarm
 
 Any of the following counts as a slip in W5: shedding light from a lamp, a light-producing spell, or a lit Sunsword; giving the wrong cult greeting; drawing a weapon; remaining in W5 without a reason; contradicting the party's cover story; making a loud noise; or failing a Deception check.
 
-- **First slip.** Maaltok stops pacing, shifts his trident forward, and watches the party closely. W5 stays suspicious until the party finishes a Long Rest.
+- **First slip.** Maaltok stops pacing, squares up toward the party, and watches closely. W5 stays suspicious until the party finishes a Long Rest.
 - **Second slip.** Maaltok slaps the nearest silk thread, and every thread in Web's Edge rings at once. Mark **ALARM RAISED**.
 
 Count the alarm response from the first slap on a thread:
@@ -108,8 +104,6 @@ Count the alarm response from the first slap on a thread:
 - **End of round 3:** Makubli Khee and Torkner Ironteeth arrive from **W2** through **W1**.
 - **End of round 5:** Maaltok joins the fight in the alarmed room, keys and all, if he is not already there.
 - **End of round 7:** The war council from **W7** arrives, without Fernitha.
-
-Any group that is dead, defeated, or already persuaded does not answer the alarm.
 
 Nobody chases fleeing characters past the **outer doors**, which are the eight-letter double doors in **W1**'s west wall. A party trapped in the south half can hide behind the long table or inside the kitchen nook of **W10**'s dining room, or inside **W6**'s empty cells if they are unlocked. Each search requires a Group Check of DC 15 Dexterity (Stealth). One hour after an alarm, whether or not the party is still inside, Web's Edge goes **ON WATCH**: Maaltok sits against the cell door in **W6**, W2's pair stands guard in **W1**, every cover story requires a DC 20 Charisma (Deception) check, and the war council leaves one night early.
 
@@ -124,22 +118,14 @@ Note that if the party frees Sril Brayspoke from **W6d** and leaves him alone, h
 > **Five characters:** Add one **Mage Apprentice** who hurries in from the corridor if a fight begins.
 >
 > #### Maaltok Tactics
-> At the start of combat, Maaltok stops jingling the keys, roars with delight, and charges the nearest character. If he speaks in that moment, read or paraphrase the following:
+> Maaltok stops jingling the keys, roars with delight, and charges the nearest character. If he speaks in that moment, read or paraphrase the following:
 >
 > > "Finally! Finally, you beautiful little bastards!"
 >
-> During combat, Maaltok will prioritize:
-> - Using Horror Nimbus early to catch as many characters as possible before closing to melee.
-> - Attacking with Bite and Claws against whichever target stands closest to the southwest doors, keeping his back to **W6** while healthy.
-> - Focusing on any character who tries to grab the keys or open the cell doors.
+> He opens with Horror Nimbus to catch as many characters as possible, then closes with Bite and Claws against whoever stands closest to the southwest doors, keeping his back to **W6** while healthy. Anyone who grabs at the keys or the cell doors draws his immediate attention.
 >
 > **Retreat.** At **60 Hit Points or fewer**, Maaltok tries to warn the war council in **W7**. Because he cannot see **W7** from W5, he uses Teleport to jump into **W11** (or the south end of **W1** if he can see it), then runs through **W1** toward **W7** shouting warnings.
 >
 > The battle ends when Maaltok is killed, escapes out of sight toward **W7**, or the party retreats past **W1**'s outer doors.
->
-> #### Caught
-> Dropping to 0 Hit Points while the party still holds the room is **not** capture. If a character is at 0 Hit Points when the cult holds W5, they are knocked out and taken alive. Beaten characters are stripped and locked in **W6**: Maaltok drags the dead bodies out of **W6b** and **W6c** to make room, puts a third captive in **W6a** with Gertrude, and puts a fourth in **W6d** with Sril. Their gear goes into the chest against **W6**'s northwest wall. Eight hours later is feeding time, and the wait counts as a Long Rest.
 
 **Treasure.** Maaltok carries the iron key ring tied to his trident's tines. The keys open all four cell doors in **W6** and the locked chest against **W6**'s northwest wall. He carries no coins or magic items.
-
-For the full rules on suspicion, cover stories, and the alarm across the dungeon, refer to **The Spider Queen Smiles on You** Event and **Web's Edge: Area Overview**.
