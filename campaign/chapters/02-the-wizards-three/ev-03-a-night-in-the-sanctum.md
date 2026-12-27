@@ -61,7 +61,7 @@ The household gathers at the top of the grand stair in **S4: Lounge**, an eight-
 Downstairs in **S3: Workspace**, Alustriel unlocks one of the wall cabinets and sets eight magic items along an open shelf beside the workbench. Each item bears a small paper tag tied on with twine, written in her neat hand. If the party skips this scene, the shelf stays open and accessible until they step onto the dais portal in **Eight Letters**.
 
 > [!readaloud]
-> Alustriel pulls back the latch on a tall wooden locker by the workbench, uncovering eight pieces of gear arranged on an open shelf. Each item carries a small paper tag looped with brown twine and marked in ink. She steps aside to give you room to look them over, wiping a smudge of chalk from her thumb onto her robe.
+> Alustriel pulls back the latch on a tall wooden locker by the workbench, uncovering eight pieces of gear arranged on a single wooden shelf. Each item carries a small paper tag looped with brown twine and marked in ink. She steps aside to give you room to look them over, wiping a smudge of chalk from her thumb onto her robe.
 >
 > > "Please, take one each. I'm calling them loans because that's the polite word, though I won't ask for them back. They're meant to be used, not left in a cupboard."
 
@@ -127,9 +127,9 @@ If the party skips this scene, Tasha hands the four silver spider pins and the U
 "Mordenkainen" stands beside the slanted drafting table in the southeast corner of **S3: Workspace**, studying the brass disc engraved with concentric rings. A single white point of light glows steady in the Underdark ring whenever a character with Vecna's Link stands close. If the party skips this scene, he gives the same practical warning beside the dais right before they leave in the morning.
 
 > [!readaloud]
-> The east bay is mostly dark except for the lamp near the drafting table and the white pinpoint on the brass disc. Mordenkainen stands facing the open parlor between the marble pillars, both gloved hands resting on the tilted frame of the table. His close-shaved jaw is set above the high plum-lined collar of his cloak, fastened by two red stones.
+> The east bay is mostly dark except for the lamp near the drafting table. As a Linked character steps past the pillar, a white pinpoint flares to life on the brass disc. Mordenkainen stands facing the open parlor between the marble pillars, both gloved hands resting on the tilted frame of the table. His close-shaved jaw is set above the high plum-lined collar of his cloak, fastened by two red stones.
 >
-> As you come around the pillar, he points at the glowing ring without looking around.
+> As you come around the pillar, he points at the glowing ring without turning his head.
 >
 > > "Good. Study the route before you enter. You should know the exits before you meet whoever's guarding the room."
 
@@ -231,11 +231,15 @@ If a character opens the door and looks inside, read or paraphrase the following
 
 > [!gamemaster]**No Clues in S8**
 >
-> There is **nothing** in S8 that names Kas, points to undeath, or proves any deception. Do not add coded journals, pendants, letters, or hidden weapons. Track privately whether the party opened this door.
+> There is **nothing** in S8 that names Kas, points to undeath, or proves any deception. Do not add coded journals, pendants, letters, or hidden weapons. Track privately whether the party opened this door and whether they searched the desk.
 >
-> If the door was opened tonight, "Mordenkainen" notices a slight shift on his desk the next morning and remarks on it once in passing before dropping the subject:
+> If the party searched or disturbed the desk, "Mordenkainen" notices the slight shift the next morning and remarks on it once in passing before dropping the subject:
 >
 > > "Someone moved my inkwell last night. No matter, just... well, in future, keep out of my quarters."
+>
+> If they only unlocked and opened the door without disturbing the desk, he says instead:
+>
+> > "Someone stepped into my quarters last night. No matter, just... well, in future, leave my lock alone."
 >
 > He does not ask who went inside, and he says nothing at all if the door stayed shut.
 
@@ -278,7 +282,7 @@ Alustriel hears the character out without anger and promises to watch him more c
 
 > [!gamemaster]**Next Steps**
 >
-> When the party finishes its Long Rest and wakes the next morning, proceed to **Eight Letters**. Make sure Tasha hands over the four silver spider pins and the Undercommon alphabet card if her lesson was skipped, and casts *Darkvision* on anyone who lacks it. If the door to **S8: Mordenkainen's Quarters** was opened during the night, "Mordenkainen" delivers his inkwell remark before the party steps onto the dais.
+> When the party finishes its Long Rest and wakes the next morning, proceed to **Eight Letters**. Make sure Tasha hands over the four silver spider pins and the Undercommon alphabet card if her lesson was skipped, and casts *Darkvision* on anyone who lacks it. If the door to **S8: Mordenkainen's Quarters** was opened during the night, "Mordenkainen" delivers his remark about his quarters (the inkwell line only if the desk was disturbed) before the party steps onto the dais.
 
 ## Overview
 

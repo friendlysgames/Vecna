@@ -74,7 +74,7 @@ CHAPTER 3  The Lambent Zenith's Last Voyage
 
 - **Open order.** Supper in S4, the shelf of eight loans in S3, Tasha's lesson in S1, advice at the map table in S3, library research in S1, a look out the street door in S2, and the locked room S8 (Arcane Lock DC 30) can be visited in any order or skipped.
 - **If Tasha's lesson is skipped.** She hands over the four pins and the Undercommon card on the morning of Event 4, and casts *Darkvision* on anyone who lacks it.
-- **If S8 is opened.** Nothing inside names Kas or proves anything. The next morning he remarks that somebody moved his inkwell, then drops it.
+- **If S8 is opened.** Nothing inside names Kas or proves anything. The next morning he remarks that somebody moved his inkwell (if the desk was disturbed) or stepped into his quarters (if only opened), then drops it.
 
 ### Event 4: The Outer Doors
 
@@ -93,7 +93,7 @@ CHAPTER 3  The Lambent Zenith's Last Voyage
 
 ### Event 6: W12
 
-- **Three ways in.** W5 through W11 (open south half, about 60 feet from the web), W4 through W9 (double doors straight under the web), or W3 through W8's secret door (Investigation DC 16, beside the northwest anchor).
+- **Three ways in.** W5 through W11 (open south half, about 60 feet from the web), W4 through W9 (double doors straight under the web), or W3 through W8's secret door (Investigation DC 16, beside the northern anchor).
 - **FEEDING TIME.** The party chooses where it stands, and Ylellith is Surprised in round 1.
 - **Retreat.** Ker-arach never follows out of W12. Its phase and Hit Points persist until the party takes a Long Rest, which resets it. Event 7 does not begin until Ker-arach falls.
 - **After the fall.** The silk goes slack everywhere, and surviving cultists scatter within the hour. If the council in W7 was not broken, it marches within the hour. Raina's secret and Vecna's order cannot be missed.

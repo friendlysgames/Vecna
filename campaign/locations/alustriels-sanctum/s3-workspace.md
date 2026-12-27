@@ -37,7 +37,7 @@ During **A Night in the Sanctum**, any character may take one item from the shel
 
 > [!gamemaster]**The Chime of Exile**
 >
-> In **The Map Table**, "Mordenkainen" takes the *Chime of Exile* from the north cabinet and Alustriel offers it to the party (Anya normally carries it). It casts *Banishment* (DC 20) once per day. On a general, a failed save ends the current phase without banishing the creature permanently; on Ker-arach (a Monstrosity), it sends the beast away for up to 1 minute. In Chapter 11, it fails against Vecna.
+> In **The Map Table**, "Mordenkainen" takes the *Chime of Exile* from the east cabinet and Alustriel offers it to the party (Anya normally carries it). It casts *Banishment* (DC 20) once per day. On a general, a failed save ends the current phase without banishing the creature permanently; on Ker-arach (a Monstrosity), it sends the beast away for up to 1 minute. In Chapter 11, it fails against Vecna.
 
 ### A Night in the Sanctum: At the Map
 

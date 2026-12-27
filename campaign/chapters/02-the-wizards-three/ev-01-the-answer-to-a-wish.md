@@ -68,7 +68,7 @@ If any character answers that they are hurt, Alustriel checks the wound gently a
 Alustriel leads the way into the parlor (area S2), a wide central space sixty feet across and sixty-five feet long. Along the north wall, a grand staircase flanked by two silver winged beasts climbs toward the upper lounge. Two curved blue sofas face each other across low tables set with bread, cheese, cold meat, and clay pitchers of water. To the south, a garden of ferns and bright flowers surrounds an oval marble dais raised about ten feet off the floor, topped with a sunburst and framed by two curving stairs and a statue of a winged woman against the back wall.
 
 > [!readaloud]
-> Alustriel walks ahead between the brass rails and lowers herself onto one of the blue sofas with her fingers pressed to her temples. Tasha collects her notes, grumbles something under her breath about wasted ink, and drops into the opposite sofa with her boots tucked under one knee. The man in the high collar follows last, glancing around the wide parlor before setting his back to the marble pillar beside the sofas.
+> Alustriel scoops up the small wooden mantel clock on her way out of the workspace, walks ahead between the brass rails, and sets it on the low wooden table before lowering herself onto one of the blue sofas with her fingers pressed to her temples. Tasha collects her notes, grumbles something under her breath about wasted ink, and drops into the opposite sofa with her boots tucked under one knee. The man in the high collar follows last, glancing around the wide parlor before setting his back to the marble pillar beside the sofas.
 >
 > Alustriel turns her head toward him as she pours a cup of water.
 >
@@ -177,7 +177,7 @@ The wizards answer questions directly from the sofas while the four violet threa
 
 > [!qna]**What is the clock?**
 >
-> Alustriel blinks down at the small wooden mantel clock.
+> Alustriel blinks down at the small wooden mantel clock on the low table.
 >
 > > "It isn't mine, no. The spell brought it through with you, so I suppose it must belong to one of you."
 >

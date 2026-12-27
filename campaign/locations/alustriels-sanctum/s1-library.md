@@ -1,7 +1,7 @@
 # S1: Library
 
 > [!readaloud]
-> Curved bookcases line the west bay of the sanctum, climbing high along the stone walls with brass ladders hooked to their rails. The shelves hold leather volumes and rolled charts smelling of dry paper and beeswax. In the northeast corner, a reading table sits beside four red-upholstered chairs, bare except for a brass lamp.
+> Curved bookcases line the west bay of the sanctum, climbing high along the stone walls with brass ladders hooked to their rails. The shelves hold leather volumes and rolled charts smelling of dry paper and beeswax. In the northeast corner, a reading table lit by a brass lamp sits beside four red-upholstered chairs.
 >
 > Spiral stairs twist upward from both western corners. One climbs out of sight in the northwest, and the other rises one floor in the southwest. Eastward, an open colonnade looks straight into the parlor, with wide walkways left clear at both ends.
 
@@ -58,6 +58,6 @@ During **A Sack of Salt**, Malaina van Talstiv and Alustriel retreat up the sout
 
 > [!exploration]**Voices from Above**
 >
-> Any character paying attention or actively listening at the foot of the southwest spiral stair during **A Sack of Salt** who makes a successful DC 18 Wisdom (Perception) check overhears four short fragments of their talk before the door above closes.
+> Any character paying attention or actively listening at the foot of the southwest spiral stair during **A Sack of Salt** who makes a successful DC 18 Wisdom (Perception) check overhears two short fragments of their talk before the door above closes.
 >
 > The exact lines and Alustriel's response appear in the **A Sack of Salt** Event.

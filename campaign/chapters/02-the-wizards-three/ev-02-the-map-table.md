@@ -167,7 +167,7 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Alustriel shakes her head once.
 >
-> > "Nobody in this room knows how to take it off you without tearing something worse loose. I'll keep looking through the library upstairs while you're here, and if I find anything, you'll be the first to know."
+> > "Nobody in this room knows how to take it off you without tearing something worse loose. I'll keep looking through the library while you're here, and if I find anything, you'll be the first to know."
 
 > [!qna]**What's the pay?**
 >
@@ -205,7 +205,7 @@ Once the main questions slow down, "Mordenkainen" turns toward the cabinets lini
 Alustriel lets the chime rest between the party and the three wizards, then asks for their answer without pushing them.
 
 > [!readaloud]
-> Alustriel looks across the room, glancing toward the stairs that lead down to the parlor and the marble dais.
+> Alustriel looks across the pillars toward the parlor and the raised marble dais.
 >
 > > "The portal downstairs can take you close to the Underdark entrance whenever you're ready, and I'd like you to leave in the morning if you agree to go. There's supper upstairs, warm beds, and the shelf along that wall is open to you tonight. Will you help us?"
 
