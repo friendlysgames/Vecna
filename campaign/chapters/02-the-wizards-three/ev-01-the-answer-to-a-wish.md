@@ -17,11 +17,11 @@
 >
 > #### Mordenkainen
 >
-> Mordenkainen is Kas, wearing the *Crown of Lies*. The failed spell has shaken the other two, and he only acts shaken. He gives his one tell of the chapter in the parlor, when he tugs at his collar before answering Alustriel. The collar hides that he has no pulse.
+> Mordenkainen is Kas, wearing the *Crown of Lies*. The spell threw the other two to the floor. He kept his feet, because he knew what it was going to do. He gives his one tell of the chapter in the parlor, when he tugs at his collar before answering Alustriel. The collar hides that he has no pulse.
 >
 > #### The Violet Lines
 >
-> The *Wish* went looking for Vecna and found the Link in each character. A thin violet line runs from the ring to every character who landed, and it follows them across the floor wherever they walk. The lines are something the wizards can see. They carry no rule. If Ritsi was kept, she lands with the others and has a line too.
+> The *Wish* went looking for Vecna and found the Link in each character. A thin violet line runs from the ring to every character who landed, and it follows them across the floor wherever they walk. The lines show where the *Wish* ended up, and they have no other effect. If Ritsi was kept, she lands with the others and has a line too.
 
 ### The Pull
 
@@ -36,21 +36,21 @@ The clock is the mantel clock from Anya's house in Neverwinter. It stays in the 
 
 ### Three Archmages
 
-The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tasha sits on the floor against a cabinet, and Mordenkainen stands at the workbench. The spell has just thrown Alustriel and Tasha off their feet. It has cost one of them a 9th-level spell slot and the three of them nothing else, so the party has landed in front of three archmages with nearly all their power. They have no reason to be afraid of anyone here, and they act like it. Read the following aloud:
+The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tasha sits on the floor against a cabinet, and Mordenkainen stands at the workbench. The spell has thrown Alustriel and Tasha to the floor and used up a single 9th-level spell slot, and that is all it has cost them. The party has landed in front of three archmages who could level the street outside, and they act like it. Read the following aloud:
 
 > [!readaloud]
 > Brass lamps light a long room of flagstones, with cabinets along the walls and a slanted table in the far corner. A low stone step runs along the foot of a workbench on the east side. Beside the ring kneels a woman with long wavy silver hair, a thin circlet on her brow and a gold staff in her hand that is still smoking at the tip.
 >
-> Against a cabinet on the floor sits a tall woman with dark red hair under a wide black hat, its tip folded crooked, with a notebook open on her knees. At the workbench, half turned away, stands a bald man with a waxed mustache and a pointed beard, in a long blue tunic with a high collar, one gloved hand on the bench.
+> Against a cabinet on the floor sits a tall woman with dark red hair under a wide black hat, its tip folded crooked, with a notebook open on her knees. At the workbench, half turned away, stands a bald man with a waxed mustache, a pointed beard and a gold earring, in a long blue tunic with a high collar, one gloved hand on the bench.
 
 #### Anya Knows Him
 
 Stop here and turn to Anya's player before anybody in the room speaks. Read the following aloud to them, in front of everyone:
 
 > [!readaloud]
-> Anya, you know that man. You were a child the last time you saw him, sitting in your father's study with his cloak still on, and he hasn't aged a day. It's the same mustache, the same earring and the same way of looking at a room as if he had been asked to mark it. That is Mordenkainen of Oerth. He is standing ten feet away from you.
+> Anya, you know that man. You were a child the last time you saw him, sitting in your father's study with his cloak still on, and he hasn't aged a day. It's the same mustache, the same earring and the same frown he gave your father's bookshelves. That is Mordenkainen of Oerth, and he is standing ten feet away from you.
 
-Ask, "What do you do?" and give the player as long as they want. Let her have the scene to herself before the wizards start talking.
+Ask, "What do you do?" and give the player as long as they want before the wizards start talking.
 
 If Anya speaks to him or says his name, he turns round, which he does for nobody else in this room. Read the following aloud:
 
@@ -61,9 +61,9 @@ If Anya speaks to him or says his name, he turns round, which he does for nobody
 >
 > "Is this her?" says the woman with the staff. She sounds pleased. "You told that story at my table."
 
-He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. Kas knows about the visit only because Alustriel has repeated the story to him. A character who asks Alustriel about it later learns that Mordenkainen told it to her years ago.
+He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. Alustriel is thinking of the real Mordenkainen, who told her the story years ago. Kas knows about the visit only because she has since repeated it to him. A character who asks her about it later learns both of those things, and she sees nothing odd in them.
 
-If Anya says nothing, he gives no sign that he knows her. The same answer is waiting whenever she brings it up.
+If Anya says nothing, he gives no sign that he knows her. If she speaks to him later in the chapter, use the passage above then.
 
 When Anya's moment is over, read the following aloud:
 
@@ -72,20 +72,20 @@ When Anya's moment is over, read the following aloud:
 >
 > > "What's that? Who are they? Alustriel, what did you do at the end? You changed something."
 >
-> "I changed nothing, Tasha," says the woman with the staff. "Put that down, please, and help me up."
+> "I changed nothing, Tasha," says the woman with the staff. "Put the notebook down, please, and look at them."
 >
-> > "It had him. I felt it, it had hold of him, and then it just slid off and—"
+> > "It was going somewhere. I felt it, it was going straight for something, and then it just slid off and—"
 >
 > "Later." The woman with the staff turns to you, still on one knee.
 >
 > > "Please stay where you are for a moment. My name is Alustriel Silverhand, and this is my home. A spell of ours brought you here by mistake. Is anyone injured?"
 
-Mordenkainen says nothing in this room to anyone but Anya. He stays at the bench with his back half turned. What happens next depends on the party, so use every passage below that applies.
+Mordenkainen says nothing in this room to anyone but Anya. He stays at the bench, and if he turned round for Anya, he turns back to it. What happens next depends on the party, so use every passage below that applies.
 
 If a character is hurt and says so, read the following aloud:
 
 > [!readaloud]
-> Alustriel comes over to whoever spoke.
+> Alustriel gets up and comes over to whoever spoke.
 >
 > > "Sit on the step, please, and let me look. Tasha, the red bottle."
 >
@@ -95,7 +95,7 @@ If a character is hurt and says so, read the following aloud:
 > >
 > > "That one. Thank you."
 
-The bottle is a *Potion of Healing*. The hurt character may drink it, and it is theirs to keep if they don't.
+The bottle is a *Potion of Healing*. The hurt character may drink it or keep it.
 
 If nobody answers, read the following aloud:
 
@@ -115,7 +115,7 @@ If a character has drawn a weapon, read the following aloud:
 >
 > > "Bring it with you, if you like. Supper is through here."
 
-None of the three takes a weapon seriously, and none of them pretends to. If a character attacks, Alustriel raises a *Wall of Force* without breaking off what she is saying and lets it drop when the weapon does. Tasha moves her ink out of the way. Nobody hits back, and nobody mentions it afterward.
+None of the three takes a weapon seriously, and none of them pretends to. If a character attacks, Alustriel raises a *Wall of Force* between them without breaking off what she is saying, and she lets it go once the attack stops. Tasha moves her notebook out of the way. Nobody hits back, and nobody mentions it afterward.
 
 Alustriel takes up the clock and leads the way through the pillars into **S2: Parlor**. Tasha follows with her notebook, and Mordenkainen comes last. Read the following aloud:
 
@@ -134,7 +134,7 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 >
 > Any character who watches Mordenkainen answer and makes a successful DC 16 Wisdom (Insight) check notices that he would rather not be asked how he feels. The Link gives Advantage on this check.
 >
-> A character who fails the check learns that he is tired and impatient, which is also true.
+> A character who fails the check learns that he is impatient to get on, which is also true.
 >
 > Any other attempt to expose him gets the fixed results in **A Night in the Sanctum** (Event 3).
 
@@ -142,7 +142,7 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 >
 > Alustriel Silverhand (Chaotic Good, Human, she/her) :: A calm, courteous host who sees to her guests before she asks them anything.
 >
-> Alustriel is one of the most powerful people the party will ever meet, and she has no need to mention it. She sits when the party sits, speaks to everyone in the same courteous voice and finishes her sentences, and she grows quieter and more polite as things get worse. She does not joke, and she does not press a character who stays silent. She will not describe the city beyond its name.
+> Alustriel is one of the most powerful people the party will ever meet, and she has no need to mention it. She sits when the party sits, speaks to everyone in the same courteous voice and finishes her sentences, and she grows quieter and more polite as things get worse. She does not joke, and she does not press a character who stays silent.
 >
 > Conversation topics Alustriel is willing to discuss include:
 >
@@ -159,7 +159,7 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 
 > [!social]**The Third Archmage**
 >
-> Mordenkainen (Neutral Evil, Human vampire lord, he/him) :: Kas, wearing the *Crown of Lies*, in the part of an impatient archmage of Oerth.
+> Mordenkainen (Neutral Evil, Human vampire lord, he/him) :: Kas, wearing the *Crown of Lies*, playing an impatient archmage of Oerth.
 >
 > He takes a seat with its back to the wall, counts the room and answers in a few words. He says nothing about himself. He does not mention the meeting in Anya's father's study unless Anya speaks to him first, as **Anya Knows Him** describes.
 
@@ -212,7 +212,7 @@ The wizards then answer whatever the party asks, and neither of them presses the
 
 > [!qna]**Can you cast it again?**
 >
-> > "We could," says Alustriel. "I don't believe it would end differently."
+> > "We could," says Alustriel. "I do not believe it would end differently."
 > >
 > > "It wouldn't. It couldn't see him," says Tasha. "That's what went wrong. You point it at Vecna and there's nothing there, so it took the next thing it could find. Do it again and we'd just get you again."
 
@@ -220,7 +220,7 @@ The wizards then answer whatever the party asks, and neither of them presses the
 >
 > > "Because we can't fucking get in," says Tasha. "I could take one of his generals apart before breakfast. I just can't find the door."
 > >
-> > "They are hidden from us," says Alustriel. "I don't believe they are hidden from you. I will show you on the map, when you have eaten."
+> > "They are hidden from us," says Alustriel. "I do not believe they are hidden from you. I will show you on the map, when you have eaten."
 
 > [!qna]**Who is he?**
 >
