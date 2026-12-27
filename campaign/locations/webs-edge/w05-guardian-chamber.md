@@ -16,7 +16,7 @@ When a character opens the northwest door or steps in from W11, read the followi
 > [!readaloud]
 > A ring of keys jingles somewhere ahead, and a heavy, uneven tread goes slowly away and slowly back. The air smells of sulfur and old sweat, and under that of meat left too long in a warm place. A low voice mutters in a harsh tongue, and the muttering stops.
 >
-> > "Is it food? No. Who's there? You're not food."
+> > "Is food? No. Who there? You not food."
 
 If a character has Darkvision, read the following aloud:
 
@@ -48,7 +48,7 @@ The cult greeting, said right, gets a grudging answer. Read the following aloud:
 When the party says who it is and what it wants, he gives the rule. Read the following aloud:
 
 > [!readaloud]
-> > "You bring chit? Little paper, blob of black on it. I don't open nothing without the black."
+> > "You bring chit? Little paper. Black blob on. No black, Maaltok no open."
 
 ### The Thread
 
@@ -57,7 +57,7 @@ If a character lies to Maaltok, he looks up at the thread over the bench. It sta
 > [!readaloud]
 > He squints at the silk hanging over the bench and gives it time to answer.
 >
-> > "Thread says yes."
+> > "Thread say yes."
 
 ### Getting Past Him
 
@@ -72,7 +72,7 @@ If a character shows a chit with the wax on it, read the following aloud:
 > [!readaloud]
 > He takes the chit and holds it upside down, and then he licks the wax.
 >
-> > "Is good black. Which one you want? Take cyclops. Don't take cyclops. She's nice. Take other one."
+> > "Is good black. Which one you want? Take cyclops. No. No take cyclops. She nice. Take other one."
 
 He unlocks whichever cell the party names, whatever he has just said.
 
@@ -86,12 +86,12 @@ He unlocks whichever cell the party names, whatever he has just said.
 On a success, read the following aloud:
 
 > [!readaloud]
-> > "Look, then. Don't touch. You touch, I have to write it down, and I can't write."
+> > "Look, then. No touch. You touch, Maaltok must write it down. Maaltok no can write."
 
 On a failure, read the following aloud:
 
 > [!readaloud]
-> > "Say again. Slower."
+> > "Say again. Slow."
 
 > [!exploration]**The Keys**
 >
@@ -106,7 +106,7 @@ Cover stories at W5 follow the rules in **Web's Edge: Area Overview**. A party t
 If a character offers to arm-wrestle him, Maaltok agrees at once. Read the following aloud:
 
 > [!readaloud]
-> > "You and me? Now? Nobody ever... yes. Sit down, sit down. Which arm? I got a good arm and the other one."
+> > "You? With Maaltok? Now? Nobody ever... yes. Sit, sit. Which arm? Got good arm. Got other arm."
 >
 > He leans the trident against the bench, with the keys swinging from its tines, and sits.
 
@@ -118,28 +118,28 @@ One character makes the contest. Any character who arm-wrestles Maaltok and make
 If he loses, read the following aloud:
 
 > [!readaloud]
-> > "No. That was the wrong arm."
+> > "No. Was wrong arm."
 >
 > He puts his elbow back on the bench and holds out the other hand.
 
 If he wins, read the following aloud:
 
 > [!readaloud]
-> > "Ha! Did you see that? Nobody saw that. You tell them in the kitchen."
+> > "Ha! You see? Nobody see! You go kitchen. You tell them."
 
 Maaltok answers the party's questions as follows.
 
 > [!qna]**Who's in the cells?**
 >
-> > "First one's cyclops. She cries, but quiet. Then there's dead elf. Then dead bugbear, he was here when I came. Then Sril."
+> > "First, cyclops. She cry, but quiet. Then dead elf. Then dead bugbear, he here before Maaltok. Then Sril."
 
 > [!qna]**The praying?**
 >
-> > "He wakes up and he sings. Then he prays. Then he says sorry, was that too loud, and he says that loud as well."
+> > "He wake up, he sing. Then he pray. Then he say sorry, was too loud? And he say that loud also."
 
 > [!qna]**Who gives chits?**
 >
-> > "Devil in meeting room. She writes them. Or priestess does, but priestess is gone away. There's papers in her desk still. I'm not supposed to know that."
+> > "Devil in meeting room. She write them. Priestess write them too, but priestess gone. Paper still in her desk. Maaltok not supposed to know that."
 
 The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
 
@@ -147,11 +147,11 @@ The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
 >
 > He jerks the trident toward the corner that opens on W11.
 >
-> > "Kitchen. Then bones. I don't go past bones. Spider-thing is in there and it hears you."
+> > "Kitchen. Then bones. No go past bones. Spider-thing in there. It hear you."
 
 > [!qna]**You like it here?**
 >
-> > "It's shit. Nothing happens. I was in war once, and there was screaming and fire and you met people. I don't know where they all went."
+> > "Is shit. Nothing happen. Maaltok was in war once. Was fire, was screaming. Meet lots of people." He jingles the keys. "Don't know where they go."
 
 ### When Sril Goes Quiet
 
@@ -160,11 +160,11 @@ W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who m
 > [!readaloud]
 > The prayer in the cells ends. Maaltok stands listening in the doorway, and the keys on his trident hang still. His lip starts to shake.
 >
-> > "Is he dead?"
+> > "He dead?"
 >
 > He looks past you at the cells, and then he unhooks a key.
 >
-> > "No, he's breathing. He's just stopped. Oh, that's nice. You want cyclops? Take cyclops, go on. I say she got out."
+> > "No. He breathe. He just stop. Oh. Is nice. You want cyclops? Take cyclops. Maaltok say she run away."
 
 He unlocks the cell of the cyclops, Gertrude, himself and keeps the ring.
 
@@ -173,7 +173,7 @@ He unlocks the cell of the cyclops, Gertrude, himself and keeps the ring.
 If the party turns to leave through any door without having settled anything, or leaves while an alarm is ringing, he stops pacing. Read the following aloud:
 
 > [!readaloud]
-> > "You going? You just got here."
+> > "You go? You only just come."
 
 ### The Fight
 
@@ -184,7 +184,7 @@ If the party turns to leave through any door without having settled anything, or
 > #### Maaltok Tactics
 > The fight begins when a character strikes him or draws a weapon on him. At the start of combat, Maaltok charges the nearest character with the trident and roars:
 >
-> > "Yes! Come on! Come on, then!"
+> > "Yes! Come! Come hit Maaltok!"
 >
 > Over the course of combat, Maaltok will:
 > - Attack the nearest character with the trident, which uses his Rend attack.
@@ -196,7 +196,7 @@ If the party turns to leave through any door without having settled anything, or
 >
 > Once he has 60 Hit Points or fewer left, he says:
 >
-> > "No. No, no, I don't like it now."
+> > "No. No, no. Maaltok not like this now."
 >
 > He then tears the key ring off the trident and uses Teleport to reach W11, which he can see through the open corner. He drops the ring on the floor there, runs to **W10: Barracks** and hides under the servants' table. He does not fight again that day.
 >

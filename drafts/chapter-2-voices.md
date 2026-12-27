@@ -81,17 +81,17 @@ Two lines are fixed by your Kas timeline and stay as they were: the collar line 
 
 ## Maaltok
 
-**How he talks:** short, with words missing. He's not clever and he's very lonely, so he's rude for about ten seconds and then doesn't want anybody to leave.
+**How he talks:** short, with words missing. He drops articles and verb endings, rarely gets past six words at a time, and calls himself Maaltok about as often as "I". He's not clever and he's very lonely, so he's rude for about ten seconds and then doesn't want anybody to leave.
 
-- *First words:* "Is it food? No. Who's there? You're not food."
-- *The rule:* "You bring chit? Little paper, blob of black on it. I don't open nothing without the black."
-- *The cells:* "First one's cyclops. She cries, but quiet. Then there's dead elf. Then dead bugbear, he was here when I came. Then Sril."
-- *On Sril:* "He wakes up and he sings. Then he prays. Then he says sorry, was that too loud, and he says that loud as well."
-- *Offered an arm-wrestle:* "You and me? Now? Nobody ever... yes. Sit down, sit down. Which arm? I got a good arm and the other one."
-- *Losing:* "No. That was the wrong arm."
-- *Winning:* "Ha! Did you see that? Nobody saw that. You tell them in the kitchen."
-- *When Sril goes quiet:* "Is he dead?" He listens. "No, he's breathing. He's just stopped. Oh, that's nice."
-- *A real fight:* "Yes! Come on! Come on, then!"
+- *First words:* "Is food? No. Who there? You not food."
+- *The rule:* "You bring chit? Little paper. Black blob on. No black, Maaltok no open."
+- *The cells:* "First, cyclops. She cry, but quiet. Then dead elf. Then dead bugbear, he here before Maaltok. Then Sril."
+- *On Sril:* "He wake up, he sing. Then he pray. Then he say sorry, was too loud? And he say that loud also."
+- *Offered an arm-wrestle:* "You? With Maaltok? Now? Nobody ever... yes. Sit, sit. Which arm? Got good arm. Got other arm."
+- *Losing:* "No. Was wrong arm."
+- *Winning:* "Ha! You see? Nobody see! You go kitchen. You tell them."
+- *When Sril goes quiet:* "He dead?" He listens. "No. He breathe. He just stop. Oh. Is nice."
+- *A real fight:* "Yes! Come! Come hit Maaltok!"
 
 ## Sril Brayspoke
 
