@@ -20,12 +20,12 @@
 
 ### Thank the Gods
 
-The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and the Neverwinter mantel clock ticks steadily on the side table. Alustriel has recovered enough strength to sit up on a curved blue sofa, with a wool shawl over her shoulders. Tasha sits nearby with loose notes. "Mordenkainen" stands by the open archway into **S3: Workspace** with his gloves on.
+The party steps off the dais in **S2: Parlor**. Warm light fills the bay, and the Neverwinter mantel clock ticks on the side table. Alustriel has recovered enough strength to sit up on a curved blue sofa, with a wool shawl over her shoulders. Tasha sits nearby with loose notes. "Mordenkainen" stands by the open archway into **S3: Workspace** with his gloves on.
 
 > [!readaloud]
 > Warm yellow light fills the marble parlor as you step down from the dais. The scent of herbs and steeping tea hangs in the air. On the side table, the wooden mantel clock keeps Neverwinter time with a steady tick. Across the garden ferns, Alustriel has pushed herself upright on the curved blue sofa, with a knitted shawl pulled around her shoulders and a steaming cup held loosely in both hands.
 >
-> She sets the mug down as soon as she sees you and leans forward on the cushions.
+> She leans forward on the cushions.
 >
 > > "Oh, thank the gods. Sit, sit, let me look at you. No, tell me in a minute. Who's hurt?"
 
@@ -40,9 +40,9 @@ After hearing that the party is safe, Alustriel asks about her three missing age
 If the party found Dessa Farrow's body in **W1: False Front** and brought her out through the portal, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel goes still when you set the wrapped bundle beside the garden ferns. She steps down from the sofa and kneels by the cloth, folding back one corner just long enough to recognize the face beneath. For a moment she says nothing, pressing one open palm flat against the cold stone floor.
+> Alustriel steps down from the sofa and kneels by the cloth bundle you set beside the garden ferns, folding back one corner just long enough to recognize the face beneath. She presses one open palm against the cold stone floor.
 >
-> She stands again, smooths her sleeves, and glances toward the quiet archway behind her.
+> She stands.
 >
 > > "Thank you for bringing her back to me. She has a little boy in Everlund, and he deserves to know where she lies, so I'll bury her myself in the morning and write the letter tonight."
 
@@ -51,7 +51,7 @@ If the party left Dessa behind, nobody tells Alustriel she is dead. She assumes 
 If the party brought back either or both of the gray packs marked with small silver stars from **W12: Sacred Web Hall**, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel sets the worn gray pack on her lap. She traces the small silver star sewn beneath the flap, checks the faded initials inside the lining, and pulls the leather strings shut again.
+> Alustriel lays the worn gray pack across her lap. She traces the small silver star sewn beneath the flap, checks the faded initials inside the lining, and pulls the leather strings shut again.
 >
 > > "Corin always knotted his straps twice, and that's Mirri's stitching beside the star, so at least I won't have to keep waiting on a door that isn't going to open."
 
@@ -62,7 +62,7 @@ If the party left the packs behind, Alustriel asks whether they saw anyone in gr
 That evening, Alustriel's wife, **Malaina van Talstiv**, returns from Waterdeep while the household gathers in **S4: Lounge**. She climbs the grand stair carrying a canvas satchel and kicks mud from her boots before spotting the party around the oval table.
 
 > [!readaloud]
-> Footsteps climb the grand stair from the parlor, and a heavy satchel thumps onto the floor beside the hearth. A woman in plain dark traveling clothes steps into the firelight, with gray streaking her dark hair and an old scar cutting across one eyebrow. She glances down at the mud across the planks, then looks around the table at each of you in turn.
+> Footsteps climb the grand stair from the parlor, and a heavy satchel thumps onto the floor beside the hearth. A woman in plain dark traveling clothes steps into the firelight, with gray streaking her dark hair and an old scar cutting across one eyebrow. She looks at the mud, then around the table.
 >
 > > "Whose boots are these? There's boots all over my hall. Oh, hello. You're them, are you? Has she fed you?"
 
@@ -83,19 +83,17 @@ Malaina drops her coat over a chair and washes her hands at the sideboard. She i
 
 > [!qna]**Tell me from the start.**
 >
-> Malaina leans forward with her forearms on the table and sets her spoon down beside her bowl.
+> Malaina leans forward with her forearms on the table.
 >
 > > "Hang on, go back. Who opened the door? No, I know what was behind it, I'm asking who opened it."
 
 > [!qna]**What did you do before living here?**
 >
-> She shrugs one shoulder and glances across the bread basket.
->
 > > "I killed people for money, and then I stopped. Do you want the last of this pie?"
 
 > [!qna]**Is something wrong with Mordenkainen?**
 >
-> Malaina lowers her cup and waits a beat, speaking low enough that only the nearest chair hears.
+> Malaina lowers her cup, speaking low enough that only the nearest chair hears.
 >
 > > "I don't love it. That's all I've got, so don't go making anything of it."
 
@@ -104,7 +102,7 @@ If the party did not bring Dessa Farrow out of Web's Edge, Alustriel asks again 
 If any character mentions **Raina Kairls's** last words about the "man in gloves" in front of "Mordenkainen" and Tasha, read or paraphrase the following:
 
 > [!readaloud]
-> Tasha sets her cup down with a dry bark of laughter. She flicks a thumb across the table toward Mordenkainen's hands. He raises both gloved palms where everyone can see them, his face flat and unbothered, then lowers them back to the wood.
+> Tasha laughs and jerks a thumb at Mordenkainen's hands. He holds up both gloved palms.
 >
 > > "So somebody else wants him dead. Good. I'd like to buy that man a drink."
 
@@ -113,9 +111,9 @@ This line is not a tell. He enjoys the joke and shows no panic or defensiveness.
 If a character directly accuses "Mordenkainen" of being the buyer or working with Vecna, read or paraphrase the following:
 
 > [!readaloud]
-> Mordenkainen looks back across the table without shifting in his chair, then tilts his head briefly toward Tasha by the fireplace.
+> Mordenkainen nods toward Tasha.
 >
-> > "Again? Clearly my reputation hasn't improved. Join the queue, it starts with her."
+> > "Again? Ask her. She's been saying it for months."
 
 Alustriel hears the accusation without anger. She promises to watch him more closely. Tasha remarks that he is insufferable and rude, though hardly sinister. "Mordenkainen" never attacks, flees, confesses, or holds the accusation against the speaker.
 
@@ -126,7 +124,7 @@ Late on the first night back, the lounge fires burn low and the house settles do
 Read or paraphrase the following to whoever holds the stone, or to the party if it rests in view:
 
 > [!readaloud]
-> The smooth gray stone warms inside its pouch and lets out a faint rustle like dry silk shifting over slate. A woman's voice, clipped and impatient in Undercommon, speaks one word from the mineral grain.
+> The smooth gray stone warms inside its pouch and lets out a rustle like dry silk shifting over slate. A woman's voice, clipped and impatient in Undercommon, speaks one word from the stone.
 >
 > > "Report."
 
@@ -151,7 +149,7 @@ Later that night, the lounge lamps go out and the household turns in. Malaina le
 >
 > > "I don't know, love. Something's not right about him. I've had that man at my table for, what, twenty years? And he's... I don't know. I can't put my finger on it."
 >
-> After a pause and the scrape of a chair, Malaina speaks once more before the stair goes still.
+> After a pause and the scrape of a chair, Malaina speaks once more.
 >
 > > "Maybe I'm being daft. But I wouldn't have him behind me on a stair."
 
@@ -189,7 +187,7 @@ If **Version B** applies, read or paraphrase the following:
 If **Version C** applies, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel sets a dusty linen sack of salt beside the mantel clock and reads the parchment note aloud.
+> Alustriel lays a dusty linen sack of salt beside the mantel clock and reads the parchment note aloud.
 >
 > > "Gertrude reached them in time, and they held the main shaft behind the iron gate. Eleven didn't come back up. Rockzanna sends what salt they can spare, and her thanks for the warning."
 
@@ -198,12 +196,12 @@ If **Version D** applies, read or paraphrase the following:
 > [!readaloud]
 > Alustriel returns from the garden arch carrying a single sheet of oiled paper, with no sack or parcel under her arm.
 >
-> > "I'm afraid the news is dark. A drover reached Silverymoon two days ago. The camp is gone, burned out from both ends."
+> > "The news is dark. A drover reached Silverymoon two days ago. The camp is gone, burned out from both ends."
 
 If **Nomi** and **Plink** were cut down alive from the southwest strand in **W12: Sacred Web Hall**, add one line to Version D:
 
 > [!readaloud]
-> Alustriel glances down at the bottom margin of the drover's sheet.
+> Alustriel checks the bottom of the page.
 >
 > > "It lists two names at the foot of the page, Nomi and Plink, as the only two who came back out of the dark."
 
@@ -221,7 +219,7 @@ The rest of the fourth day belongs to the party. The sanctum stands open, and th
 That night, as the party turns in for sleep, **Vecna's Link** stirs for the first time as a compass pointing away from Toril and the Underdark.
 
 > [!readaloud]
-> As the parlor lamps go out and the sanctum settles into silence, the Link tugs firmly behind your eyes and chest. Unlike the flat pressure in the cavern hall, this pull reaches upward and outward, like a taut cord stretching across open water toward something drifting in the dark. It eases whenever you push the thought aside, then returns a moment later.
+> As the parlor lamps go out and the sanctum settles into silence, the Link tugs firmly behind your eyes and chest. Unlike the pressure in the cavern hall, this pull reaches upward and outward, like a taut cord stretching across open water. It eases whenever you push the thought aside, then returns a moment later.
 
 > [!gamemaster]**Event Outcomes**
 >

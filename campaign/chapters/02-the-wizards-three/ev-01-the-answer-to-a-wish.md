@@ -30,15 +30,15 @@
 The party lands in the northwest corner of Alustriel's workspace (area S3), a stone room thirty feet wide and sixty-five feet long with flagstones underfoot. Cabinets line the north and east walls, a workbench runs along the entire east wall, and a slanted table holds a brass disc in the southeast corner. Spiral stairs climb from the northeast and southeast corners. To the west, two rows of three thick marble pillars joined by low brass rails divide the open floor from the central parlor.
 
 > [!readaloud]
-> The floor drops out from under you, and for a breath you hang in cold, colorless air while your boots scrape against nothing. Then flagstones slam into your heels inside a chalked violet circle about twelve feet across, smelling of burnt cedar and sour iron. Something clatters near your feet and rolls a few inches before coming upright: a small wooden mantel clock, still ticking steadily.
+> The floor drops out from under you, and you hang in cold, colorless air while your boots scrape against nothing. Then flagstones slam into your heels inside a chalked violet circle about twelve feet across, smelling of burnt cedar and sour iron. Something clatters near your feet and rolls a few inches before coming upright: a small wooden mantel clock, still ticking.
 >
-> Three people are spread across the wide room, and none of them looks ready for company. Beside the violet ring kneels a tall woman with long silver hair and a thin gold circlet. She wears pale blue robes trimmed in gold and blue drops over a carved brown bodice, with a unicorn-headed staff resting beside her. Across from her, a woman with dark red hair sits flat on the floor against a cabinet, inked sheets scattered over her knees. A crooked black hat rests beside her ragged dark cloak, slate-lavender gown, and wide buckled leather belt. Behind them, a close-shaved man with a sharp brown goatee leans against the east workbench, one gloved hand on the wood. His slate-blue tunic sits beneath a high-collared, plum-lined cloak fastened with two red stones.
+> Three people are spread across the wide room, and none of them looks ready for company. Beside the violet ring kneels a tall woman with long silver hair and a thin gold circlet. She wears pale blue robes trimmed in gold and blue drops over a carved brown bodice, with a unicorn-headed staff resting beside her. Across from her, a woman with dark red hair sits on the floor against a cabinet, inked sheets scattered over her knees. A crooked black hat rests beside her ragged dark cloak, slate-lavender gown, and wide buckled leather belt. Behind them, a close-shaved man with a sharp brown goatee leans against the east workbench, one gloved hand on the wood. His slate-blue tunic sits beneath a high-collared, plum-lined cloak fastened with two red stones.
 >
 > The woman on the floor looks down at her notes and sighs loud enough for the pillars to carry it.
 >
 > > "No. No, that's not right. We asked for the end of Vecna and it's sent us some people."
 >
-> The kneeling woman lifts one hand without looking away from you, and her shoulders drop a little.
+> The kneeling woman lifts one hand without looking away from you.
 >
 > > "Peace, Tasha. Let them sit down first."
 >
@@ -52,7 +52,7 @@ The party lands in the northwest corner of Alustriel's workspace (area S3), a st
 >
 > Give her player space to react right away without deciding what Anya says or feels.
 >
-> - **If Anya speaks up, greets him, or mentions her father's study:** "Mordenkainen" turns his full attention to her, his tone warming for her alone. Read the following aloud:
+> - **If Anya speaks up, greets him, or mentions her father's study:** "Mordenkainen" turns his full attention to her. Read the following aloud:
 >
 > > "Hyalma's girl. Yes. You asked too many questions. Don't stop."
 >
@@ -68,9 +68,9 @@ If any character answers that they are hurt, Alustriel checks the wound gently a
 Alustriel leads the way into the parlor (area S2), a wide central space sixty feet across and sixty-five feet long. Along the north wall, a grand staircase flanked by two silver winged beasts climbs toward the upper lounge. Two curved blue sofas face each other across low tables set with bread, cheese, cold meat, and clay pitchers of water. To the south, a garden of ferns and bright flowers surrounds an oval marble dais raised about ten feet off the floor, topped with a sunburst and framed by two curving stairs and a statue of a winged woman against the back wall.
 
 > [!readaloud]
-> Alustriel walks ahead between the brass rails and lowers herself onto one of the blue sofas with her fingers pressed briefly to her temples. Tasha collects her notes, grumbles something under her breath about wasted ink, and drops into the opposite sofa with her boots tucked under one knee. The man in the high collar follows last, pausing to glance around the wide parlor before setting his back to the marble pillar beside the sofas.
+> Alustriel walks ahead between the brass rails and lowers herself onto one of the blue sofas with her fingers pressed to her temples. Tasha collects her notes, grumbles something under her breath about wasted ink, and drops into the opposite sofa with her boots tucked under one knee. The man in the high collar follows last, glancing around the wide parlor before setting his back to the marble pillar beside the sofas.
 >
-> Alustriel turns her head toward him as she pours a cup of water, her voice softening.
+> Alustriel turns her head toward him as she pours a cup of water.
 >
 > > "Mordenkainen, how are you bearing up? I'm afraid that took rather more out of us than I expected."
 >
@@ -120,11 +120,9 @@ Alustriel leads the way into the parlor (area S2), a wide central space sixty fe
 
 ### The Question
 
-Once everyone has had a moment to reach the sofas or remain standing, Alustriel sets her cup down and looks across the party.
+Once everyone has had a moment to reach the sofas or remain standing, Alustriel sets her cup down.
 
 > [!readaloud]
-> Alustriel folds her hands in her lap, keeping her eyes steady as she speaks to the room at large.
->
 > > "I have to ask you something, and it's an odd thing to ask people who've only just stopped falling. Have any of you had anything to do with Vecna?"
 
 If a character answers yes, Alustriel nods once and understands right away, turning her gaze toward the glowing lines on the stone floor.
@@ -132,11 +130,11 @@ If a character answers yes, Alustriel nods once and understands right away, turn
 If nobody answers, or if everyone denies it, read or paraphrase the following:
 
 > [!readaloud]
-> Tasha does not look up from her parchment, though she lifts one ink-stained finger and points back between the marble pillars toward the workspace.
+> Tasha points back toward the workspace.
 >
 > > "Spare us the courtesy. Look at the residual threads on the floor."
 >
-> Four faint violet threads run straight out of the chalked circle, curling around the brass rails and stopping right at the heels of each of your boots. They dim a fraction as you watch them, though they do not snap.
+> Four violet threads run straight out of the chalked circle, curling around the brass rails and stopping right at the heels of each of your boots. They dim a fraction as you watch them.
 
 If the party does nothing after the question is asked, Alustriel waits through one long silence before Tasha breaks it.
 
@@ -153,37 +151,35 @@ The wizards answer questions directly from the sofas while the four violet threa
 >
 > Alustriel gestures loosely toward the high ceiling and the marble garden at the south end of the room.
 >
-> > "Welcome to Sigil, the City of Doors. Its portals reach nearly anywhere if you hold the right key. I'm afraid the city itself can wait until you've rested."
+> > "Welcome to Sigil, the City of Doors. Its portals reach nearly anywhere if you hold the right key. The city itself can wait until you've rested."
 
 > [!qna]**What did you do to us?**
->
-> Tasha taps the edge of her notes against her palm without softening her tone.
 >
 > > "The *Wish* targeted Vecna's network. It missed and latched onto whatever's bound to you. Considerably less useful than what we paid for."
 
 > [!qna]**Can you cast it again?**
 >
-> Alustriel shakes her head once and rubs the bridge of her nose.
+> Alustriel shakes her head once.
 >
-> > "I'm afraid not, not for weeks. That working drained Tasha, Mordenkainen, and me alike. You'll have to forgive us the sofas."
+> > "Not for weeks. That working drained Tasha, Mordenkainen, and me alike. You'll have to forgive us the sofas."
 
 > [!qna]**Who is he?**
 >
-> Alustriel tilts her head toward the man by the pillar, while Tasha glances over her shoulder at him.
+> Alustriel indicates the man by the pillar.
 >
 > > "That's Mordenkainen of Oerth. He's an old ally, and his preparation has kept us standing through months of this."
 >
-> Tasha snorts lightly into her sleeve.
+> Tasha snorts into her sleeve.
 >
 > > "And his methodology's reckless. You'll figure that out soon enough."
 >
-> The man by the pillar does not bother to argue with her, his face staying flat.
+> The man by the pillar does not bother to argue with her.
 
 > [!qna]**What is the clock?**
 >
-> Alustriel blinks down at the small wooden mantel clock, tilting her head as it ticks steadily against the quiet.
+> Alustriel blinks down at the small wooden mantel clock.
 >
-> > "I'm afraid it isn't mine. The spell brought it through with you, so it must belong to one of your party."
+> > "It isn't mine. The spell brought it through with you, so it must belong to one of your party."
 >
 > Tasha leans sideways to squint at the clock face.
 >
@@ -202,7 +198,7 @@ If the party stays to hear what the wizards have to say, Alustriel stands and le
 If the party chooses to go home at once, read or paraphrase the following:
 
 > [!readaloud]
-> Alustriel nods without argument, rising from the sofa and fetching a small blue glass doorknob from a pocket inside her robe. She holds it out toward you.
+> Alustriel nods without argument, rising from the sofa and fetching a small blue glass doorknob from her sleeve. She holds it out toward you.
 >
 > > "Please, take this. Fix it to any door at dusk and turn it, and it'll bring you back to the dais whenever you're ready."
 
