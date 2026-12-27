@@ -43,57 +43,59 @@ The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tas
 >
 > Against a cabinet on the floor sits a tall woman with dark red hair under a wide black hat, its tip folded crooked, with a notebook open on her knees. At the workbench stands a bald man with a waxed mustache and a pointed beard, in a long blue tunic with a high collar, one gloved hand on the bench.
 >
-> The woman on the floor lowers her notebook and looks you over.
+> The woman on the floor stares at you, and then at the woman with the staff.
 >
-> > "Who the hell are they? Alustriel. Who are they? That was all three of us, that was everything we had."
+> > "What's that? Who are they? Alustriel, what did you do at the end? You changed something."
 >
-> The woman with the staff lifts one hand toward her.
+> "I changed nothing, Tasha," says the woman with the staff. "Put that down, please, and help me up."
 >
-> > "Tasha. Not now."
+> > "It had him. I felt it, it had hold of him, and then it just slid off and—"
 >
-> Then she turns to you.
+> "Later." The woman with the staff turns to you, still on one knee.
 >
-> > "Oh, gods. Don't get up too fast, you'll be sick. I was, the first time. You're in my house, you're safe, and this is entirely our fault. I'm Alustriel. Is anybody hurt?"
+> > "Please stay where you are for a moment. My name is Alustriel Silverhand, and this is my home. A spell of ours brought you here by mistake. Is anyone injured?"
 
 Mordenkainen says nothing in this room. He watches the party from the bench and does not move. What happens next depends on the party, so use every passage below that applies.
 
 If a character is hurt and says so, read the following aloud:
 
 > [!readaloud]
-> > "Sit there, on the step. Tasha, there's a red bottle in the end cupboard."
+> Alustriel comes over to whoever spoke.
 >
-> Tasha gets up and opens the nearest cupboard.
+> > "Sit on the step, please, and let me look. Tasha, the red bottle."
 >
-> > "No, the end one."
+> Tasha pulls open a cupboard, shuts it again and opens the next one.
 >
-> She crosses to the end cupboard and comes back with a red bottle, which she holds out.
+> > "Which red bottle? There's about ten. This?"
+> >
+> > "That one. Thank you."
 
 The bottle is a *Potion of Healing*. The hurt character may drink it, and it is theirs to keep if they don't.
 
 If nobody answers, read the following aloud:
 
 > [!readaloud]
-> > "All right. You don't have to talk yet. There's food next door, and somewhere to sit, and I'd like to sit down too, if I'm honest."
+> Alustriel waits, and then she gets to her feet.
+>
+> > "Then I will take that as a no. There is food in the next room. You can hear us out sitting down."
 
 If a character has drawn a weapon, read the following aloud:
 
 > [!readaloud]
-> The woman on the floor doesn't look up from her notebook.
+> The woman on the floor looks at the weapon and goes back to her notebook.
 >
-> > "Put it away. We've got nothing left to fight you with."
->
-> Alustriel keeps her eyes on the blade.
->
-> > "Keep it out if it helps. Mind the floor, that circle's still warm."
+> > "What's that for? We've got nothing left."
+> >
+> > "Tasha." Alustriel doesn't look away from you. "You may keep that in your hand if you would rather. Nobody here will try to take it."
 
-Alustriel gets to her feet, takes up the clock and leads the way through the pillars into **S2: Parlor**. Tasha follows with her notebook, and Mordenkainen comes last. Read the following aloud:
+Alustriel takes up the clock and leads the way through the pillars into **S2: Parlor**. Tasha follows with her notebook, and Mordenkainen comes last. Read the following aloud:
 
 > [!readaloud]
 > You pass through a gap in a row of marble pillars into a wide room, where two curved blue sofas face a garden of ferns and bright flowers. At the back of the garden an oval dais stands about ten feet up, reached by two curving stairs, with a sunburst set into its top. Behind each of you, a thin violet line trails across the marble and back through the pillars to the ring.
 >
 > Alustriel sets the clock on a low table beside a loaf of bread, a wedge of cheese, a cold chicken and a jug of water. Tasha drops onto the nearest sofa and straightens her hat. Alustriel pours water into a cup and holds it out to whoever is closest.
 >
-> > "Eat something, please, all of you. It isn't much, nobody's cooked since the day before last. Mordenkainen, are you bearing up all right?"
+> > "Please, eat. You have had a shock. Mordenkainen, how are you bearing up?"
 >
 > The bald man hooks two gloved fingers under his high collar and tugs it away from his neck before he answers.
 >
@@ -109,9 +111,9 @@ Alustriel gets to her feet, takes up the clock and leads the way through the pil
 
 > [!social]**The Host**
 >
-> Alustriel Silverhand (Chaotic Good, Human, she/her) :: A warm, worn-out host who apologizes first and asks her questions second.
+> Alustriel Silverhand (Chaotic Good, Human, she/her) :: A calm, exhausted host who sees to her guests before she asks them anything.
 >
-> Alustriel has nothing left after the *Wish* and says so, plainly. She sits when the party sits, speaks to everyone in the same gentle voice and does not press a character who stays silent. She will not describe the city beyond its name.
+> Alustriel has nothing left after the *Wish* and says so, plainly. She sits when the party sits, speaks to everyone in the same courteous voice and finishes her sentences, and she grows quieter and more polite as things get worse. She does not joke, and she does not press a character who stays silent. She will not describe the city beyond its name.
 >
 > Conversation topics Alustriel is willing to discuss include:
 >
@@ -124,7 +126,7 @@ Alustriel gets to her feet, takes up the clock and leads the way through the pil
 >
 > Tasha (Chaotic Neutral, Human, she/her) :: A blunt young demonologist who would rather be reading.
 >
-> Tasha stays on the sofa with her notes and eats the chicken. She does not look up unless a character says something that interests her, and she swears freely. She tells the party the truth the moment it is asked, and she does not discuss her past.
+> Tasha stays on the sofa with her notes and eats the chicken. She talks in bursts, mostly about the spell, and she swears freely. She asks a character something only when they have said something that interests her. She tells the party the truth the moment it is asked, and she never apologizes for it.
 
 > [!social]**The Third Archmage**
 >
@@ -139,95 +141,87 @@ Once the party has eaten, or has declined to, Alustriel asks the question that m
 > [!readaloud]
 > Alustriel sets the jug down and turns to face you.
 >
-> > "This'll sound mad. Vecna. Does that name mean anything to you? I don't mean from books."
+> > "I need to ask you about Vecna. If you have had any dealings with him, however small, I would like to know."
+>
+> Tasha points at the floor with her pen.
+>
+> > "They have. Look at that, it's going straight to them."
+> >
+> > "Let them answer, Tasha."
 
 If a character answers, read the following aloud:
 
 > [!readaloud]
-> Alustriel lowers herself onto the arm of the nearest sofa.
+> Alustriel sits down across from whoever has spoken.
 >
-> > "Oh, you poor things. No, go on, I want to hear it. How long ago was this?"
+> > "When was this?"
 
-The character tells as much or as little as their player chooses. Alustriel listens to all of it and asks nothing more tonight. Go on to the questions below.
+The character tells as much or as little as their player chooses. Alustriel lets them finish, and then she says, "Thank you. I'm sorry it happened to you." She asks nothing more about it tonight. Tasha writes all of it down. Go on to the questions below.
 
 If nobody answers, read the following aloud:
 
 > [!readaloud]
-> Nobody speaks, and then Tasha does, without lifting her eyes from her notes.
+> > "They're not saying anything." Tasha drops the pen on the page. "Fuck's sake. Right. It went for something, and it went for you. So what have you got that's his?"
 >
-> > "Look at the floor. There's a line on every one of them. It goes right back to the circle, see? Somebody'd better tell us why."
+> Alustriel waits a moment before she speaks.
 >
-> Alustriel looks from one of you to the next.
->
-> > "You don't have to tell me tonight. There's something of his on you, though, and I'd like to know how it got there."
->
-> She turns her cup in her hands and does not go on.
->
-> Tasha puts her notebook down.
->
-> > "Gods, you're slow. I'll do it, then."
+> > "You need not tell us tonight."
 
-Alustriel hesitates, so Tasha does it herself. Give her answer to **What did you do to us?** below, whether or not anyone has asked it. After that, the wizards answer the questions as they come, and Alustriel asks nothing more. If the party says nothing from here to the end of the meal, the scene ends where it began, with the question asked, and **The Map Table** (Event 2) follows.
-
-The wizards answer the party's questions as follows.
+The wizards then answer whatever the party asks, and neither of them presses the point again. If the party says nothing from here to the end of the meal, the scene ends where it began, with the question asked, and **The Map Table** (Event 2) follows.
 
 > [!qna]**Where are we?**
 >
-> Alustriel looks for a plate while she answers.
+> Alustriel answers.
 >
-> > "Sigil. The City of Doors, people call it, and that's most of what you need to know, there's a door here to nearly everywhere. This is only my house, though. You're quite safe in it."
+> > "Sigil. It is a city, and there are doors in it that lead nearly everywhere. This is my house. Nobody knows that it is here."
 
 > [!qna]**What did you do to us?**
 >
-> Tasha answers this one, with a chicken leg in her hand.
+> Tasha answers before anybody else can.
 >
-> > "We cast *Wish*. All three of us, on the one spell, and don't try it, it's horrible. He's got people everywhere, Vecna has, all feeding him, and we wanted to cut him off from them. So it went and found something of his. And it's you, apparently."
+> > "*Wish*. One casting, three of us. It was meant for Vecna. He's got cults everywhere, they all send him what they get, and we wanted that stopped. And it went out, and it found something, and then it dragged you in. I don't know what it found. I'd like to."
 
 > [!qna]**Can you cast it again?**
 >
-> Alustriel shakes her head.
->
-> > "No. Next month, if we're lucky. I don't think I could manage a cantrip. I tried to light the lamp just now and I had to go and find a match."
+> > "No," says Alustriel. "It will be a month at least before any of us can try."
+> >
+> > "And I'm not going near it till I know what it did," says Tasha.
 
 > [!qna]**Who is he?**
 >
 > Alustriel looks across the room at him.
 >
-> > "Mordenkainen. He's from Oerth, you might have heard of him there. I've known him for longer than I'd like to say."
->
-> Tasha speaks up from the sofa.
->
-> > "He's reckless. He'll tell you he isn't."
+> > "Mordenkainen, of Oerth. He came when I asked for help, and I have known him for a great many years."
+> >
+> > "The *Wish* was his idea," says Tasha.
 >
 > Mordenkainen takes the end of the far sofa, with the wall behind him, and says nothing.
 
 > [!qna]**What's the clock?**
 >
-> Alustriel turns it a little to see its face.
+> > "It came with you," says Alustriel. "Is it not yours?"
 >
-> > "It came through with you. I thought it was one of yours."
+> Tasha leans over to look at its face.
 >
-> Tasha looks at it for a moment.
->
-> > "Leave it, I like it. Is that the right time, wherever that is?"
+> > "Is that right, what it says? Is that the time there?"
 
 > [!qna]**How do we know this isn't a trick?**
 >
-> Tasha pushes the plate along the table.
->
-> > "You don't. I wouldn't believe it either. Have some chicken while you make up your mind."
+> > "You don't," says Tasha.
+> >
+> > "Ask us anything you like," says Alustriel.
 
 > [!qna]**Mordenkainen, about himself?**
 >
 > Asked anything at all about himself, he looks past whoever asked it to Alustriel.
 >
-> > "Later. Is anyone going to tell them what this is about, or am I?"
+> > "Tell them what this is for."
 
 > [!qna]**Can we go home?**
 >
 > Alustriel glances toward the dais.
 >
-> > "Tonight, if you want to. There's the dais, in the garden there, I'd only have to know where you want to go. I'd like you to eat something first, and hear us out. But I won't keep you."
+> > "Yes. Tonight, if that is what you want. I would ask you to hear us first, but I will not keep you here."
 
 > [!qna]**The meeting in the study?**
 >
@@ -242,7 +236,7 @@ The party can go home tonight, and Alustriel doesn't ask anyone to stay. If a ch
 > [!readaloud]
 > Alustriel holds out a small blue glass doorknob.
 >
-> > "Put this on any door, at dusk, and turn it, and it'll open here. I used it on a henhouse once. If you change your minds, that's how you come back. Keep it either way."
+> > "If you change your minds, fix this to a door and turn it at dusk. Any door, wherever you are. It will bring you back here."
 
 If the party goes home, the characters step onto the dais, Alustriel sets it for the place they name, and they arrive there. The doorknob goes with them. When they return, run this Event again from **The Question**, with the same lines. Nothing in this chapter is timed until the party first enters Web's Edge, so no time runs against them while they are away.
 
