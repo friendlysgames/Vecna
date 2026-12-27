@@ -38,7 +38,7 @@ If all of the characters step back from the table, read or paraphrase the follow
 If nobody steps forward to touch the disc, Tasha waves a hand at them and points toward the brass.
 
 > [!readaloud]
-> > "Touch it. It's a diagnostic disc, not a mimic. I want to confirm the resonance."
+> > "Touch it. It's a diagnostic disc, not a mimic, I just... look, I want to confirm the resonance."
 
 Once the party has seen the disc respond to them, Alustriel steps back from the edge and the three wizards start talking about what comes next.
 
@@ -90,11 +90,11 @@ If Anya tells the wizards what she read, read or paraphrase the following:
 > [!readaloud]
 > Alustriel sets both hands on the edge of the table, her brows drawing together as she looks at Anya.
 >
-> > "Anya, I'm afraid I must ask how long you had that book open. Are you sleeping well? Texts like that leave marks."
+> > "Anya, I'm afraid I must ask how long you had that book open. Are you sleeping well, or... I mean, texts like that leave marks."
 >
 > Tasha lets out a sharp laugh and steps closer, ignoring Alustriel's glare.
 >
-> > "Enough coddling, Alustriel. How much did you read? The question is whether it names the anchors."
+> > "Enough coddling, Alustriel. How much did you actually read, because... no, wait, the real question is whether it names the anchors."
 >
 > Mordenkainen reaches across the corner of the table for a blank sheet of parchment and slides it toward Anya with two fingers.
 >
@@ -137,19 +137,19 @@ The wizards remain around the slanted table while the party cuts in with questio
 >
 > Mordenkainen interrupts if anyone calls it a spell or a plot.
 >
-> > "It's a working. It pulls power out of every world those generals are holding down for him. Cut the generals out of it, and the whole working starts to starve. The cultists call it the Ritual of Remaking."
+> > "It's a working. It pulls power out of every world those generals are holding down for him. Cut the generals out of it, and the whole working starts to starve, which is... well, the cultists call it the Ritual of Remaking."
 
 > [!qna]**The generals?**
 >
 > Tasha points at the Underdark ring.
 >
-> > "One light on the disc: Ker-arach, a spiderdragon under the Sword Coast. The rest sit behind wards even we can't break. Your tether's the only map we have."
+> > "One light on the disc: Ker-arach, a spiderdragon under the Sword Coast. The rest sit behind wards even we can't break, so, no, your tether's the only map we've got."
 
 > [!qna]**The web?**
 >
 > Tasha flips back a page in her notes without finding what she wants.
 >
-> > "Spiderdragon silk. Our agents knew it was supposed to hold secrets before they went dark. How it caught them the moment they spoke is what we never got back."
+> > "Spiderdragon silk. Our agents knew it was supposed to hold secrets before they went dark. How it actually caught them the moment they spoke... I mean, that's what we never got back."
 
 > [!qna]**Who are the three of you?**
 >

@@ -35,7 +35,7 @@ During **A Night in the Sanctum**, Alustriel hosts supper around the oval table 
 
 > [!qna]**Where should we sleep tonight?**
 >
-> > "I'm afraid the guest room off the workspace only holds one narrow bed, so it won't do for all of you. Take whichever sofas you like up here by the fires. Nobody's going to wake you up here."
+> > "I'm afraid the guest room off the workspace only holds one narrow bed, so it won't do for all of you, well... take whichever sofas you like up here by the fires, and nobody's going to wake you up here."
 
 ### A Sack of Salt: Homecoming Supper
 

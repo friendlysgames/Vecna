@@ -44,7 +44,7 @@ If the party found Dessa Farrow's body in **W1: False Front** and brought her ou
 >
 > She stands.
 >
-> > "Thank you for bringing her back to me. She has a little boy in Everlund, and he deserves to know where she lies, so I'll bury her myself in the morning and write the letter tonight."
+> > "Thank you for bringing her back to me. She has a little boy in Everlund, and he deserves to know where she lies, so... I'll bury her myself in the morning and write the letter tonight."
 
 If the party left Dessa behind, nobody tells Alustriel she is dead. She assumes they missed her in the dark and asks about her once more at supper.
 
@@ -104,7 +104,7 @@ If any character mentions **Raina Kairls's** last words about the "man in gloves
 > [!readaloud]
 > Tasha laughs and jerks a thumb at Mordenkainen's hands. He holds up both gloved palms.
 >
-> > "So somebody else wants him dead. Good. I'd like to buy that man a drink."
+> > "So somebody else wants him dead. Good, then, I'd like to buy that man a drink."
 
 This line is not a tell. He enjoys the joke and shows no panic or defensiveness.
 
@@ -175,7 +175,7 @@ If **Version A** applies, read or paraphrase the following:
 > [!readaloud]
 > Alustriel sets a coarse linen sack tied with red twine on the parlor table. Fine grains of white salt spill onto the marble where the knot rubs loose. Beside it rests a folded scrap of parchment written in cramped miners' script.
 >
-> > "Good news from the north. Rockzanna writes that the camp is safe, and both traitors were caught before shift change. She sent her best salt for our table, and Gertrude reached home safely."
+> > "Good news from the north. Rockzanna writes that the camp is safe, and, well, both traitors were caught before shift change. She sent her best salt for our table, and Gertrude reached home safely."
 
 If **Version B** applies, read or paraphrase the following:
 
@@ -189,7 +189,7 @@ If **Version C** applies, read or paraphrase the following:
 > [!readaloud]
 > Alustriel lays a dusty linen sack of salt beside the mantel clock and reads the parchment note aloud.
 >
-> > "Gertrude reached them in time, and they held the main shaft behind the iron gate. Eleven didn't come back up. Rockzanna sends what salt they can spare, and her thanks for the warning."
+> > "Gertrude reached them in time, and they held the main shaft behind the iron gate. Eleven didn't come back up, I'm afraid... Rockzanna sends what salt they can spare, and her thanks for the warning."
 
 If **Version D** applies, read or paraphrase the following:
 
@@ -210,7 +210,7 @@ Once the news is shared, Alustriel opens a brass dish on the parlor table and sl
 > [!readaloud]
 > Alustriel pushes four plain iron keys across the marble beside the tea tray, each notched to a heavy warded lock.
 >
-> > "The door behind the statue is locked from outside, and now you won't have to knock when you come home. That makes this house yours too, whenever you need a bed or a quiet room, though you'd best wipe your boots before Malaina catches you."
+> > "The door behind the statue is locked from outside, and now you won't have to knock when you come home. That makes this house yours too, I mean, whenever you need a bed or a quiet room, though you'd best wipe your boots before Malaina catches you."
 
 ### Concluding the Event
 

@@ -118,7 +118,7 @@ Later in the evening, Tasha clears a corner of the reading table in **S1: Librar
 >
 > She slides the four silver spider pins and the stiff Undercommon card toward the middle of the table.
 >
-> > "Off dead cultists. Wear them so nobody looks twice. That's Undercommon on the card for the door signs. If you're blind in the dark, find me at dawn. I won't let you fumble into a wall."
+> > "Off dead cultists. Wear them so nobody looks twice. That's Undercommon on the card for the door signs, and if you're blind in the dark, find me at dawn... I'm not letting you fumble into a wall."
 
 If the party skips this scene, Tasha hands the four silver spider pins and the Undercommon alphabet card to whoever stands closest to the dais on the morning of **Eight Letters**. Either way, before the party steps through the portal that morning, she casts *Darkvision* (8-hour duration) on Anya and any other character who lacks darkvision.
 
@@ -161,7 +161,7 @@ If the party skips this scene, Tasha hands the four silver spider pins and the U
 >
 > He pulls a wooden stool over with his boot.
 >
-> > "That's a good question. Most people only ask me how to cast it, and you actually care why it breaks. Sit down, this'll take a while."
+> > "That's a good question. Most people only ask me how to cast it, and you actually care why it breaks, so... wait, pull up that stool, this'll take a while."
 
 He answers Anya's question plainly and thoroughly, drawing simple diagrams on scrap paper beside the brass disc. If Anya mentions meeting him once in her father's study, he nods once and repeats his safe answer: *"Hyalma's girl. Yes. You asked too many questions. Don't stop."*
 
@@ -235,7 +235,7 @@ If a character opens the door and looks inside, read or paraphrase the following
 >
 > If the door was opened tonight, "Mordenkainen" notices a slight shift on his desk the next morning and remarks on it once in passing before dropping the subject:
 >
-> > "Someone moved my inkwell last night. No matter. In future, keep out of my quarters."
+> > "Someone moved my inkwell last night. No matter, just... well, in future, keep out of my quarters."
 >
 > He does not ask who went inside, and he says nothing at all if the door stayed shut.
 
