@@ -49,6 +49,7 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 > [!gamemaster]**DM Notes**
 >
 > - **Chapter 2:** Kas plays the cover in full. When the backlash of the Neverwinter ritual reaches Sigil, he shapes the council's desperate gambit, a *Wish* of unprecedented scope. He knows it will fail to find Vecna and will latch onto the party's **Vecna's Link** instead, and he accepts the failure without surprise, then turns the council to the general hunt. He takes the *Chime of Exile* from one of the sanctum's cabinets, and Alustriel offers it to the party. It fails on Vecna in Chapter 11, because Vecna has no home plane to be sent to.
+> - **The man in gloves:** He knew which night the Neverwinter rite would happen because he bought it from Raina Kairls, one of the cell, as a man in gloves who gave no name. The rite stripped her of everything she knew about him, and her last words in Ker-arach's web are the secret that points at him. It proves nothing, since he wears gloves in every scene. If a character mentions the man in gloves in front of him, Tasha jokes and asks him to show his, and he holds up his gloved hands and says that somebody else wanting Vecna dead is somebody he would like to meet. It is not a tell. An accusation gets the answer for the stage the campaign is in.
 > - **The tells:** Use one tell per sanctum visit and never two in the same scene. They are the predatory stillness, the eagerness for the hunt ("Good" lands a beat too fast after news of a fallen general), the cruelty in his humor, and the tug at his collar before a personal question. His other habits, counting the room, sitting by the door, wearing gloves and thanking servants formally, are constant and pass for an old soldier's manners. Malaina notices first, and Anya begins to suspect later, when it matters more.
 > - **The sword:** Kas believes Vecna holds the *Sword of Kas* and plays that belief as fixed. If the party raises the sword before Chapter 9, he asks where they heard it, listens to the end, and steers the talk back to the generals. In Chapter 10 the sword is the manifested secret of the Torment of Kas.
 > - **Narek:** Kas has never planned around his son. If a character names Narek to his face after the reveal, he ends any parley at once and fights to kill the speaker first. He does not explain, deny or bargain. The character who names him has learned a powerful secret, and you tell the player so when it happens.
@@ -66,23 +67,15 @@ Kas sees the party as pawns, useful but ultimately disposable. **Anya Stonepond*
 
 ## Voice
 
-### As "Mordenkainen"
+### As Mordenkainen
 
-*A gruff, impatient academic who explains a thing once, correctly, and resents being asked twice.*
+He gives orders. He says a thing once, he doesn't explain it unless he's asked, and he doesn't care whether anyone likes it. He talks about what has to be done and in what order.
 
-- **Sound:** Low, dry and a little rough, at a brisk pace. He never shouts and goes quieter when annoyed. When a plan excites him the pace picks up and the voice warms, and that is the first leak.
-- **Sentence shape:** Complete, precise sentences of about 15 words, built like a lecture: the claim, the reason, the instruction. He qualifies a claim ("if the circumstances are right") and corrects the premise of a question before he answers it.
-- **Word choice:** Scholarly and planar. "Obviously" and "clearly" come often, and "students" is a mild slight. He says "that isn't known" and never "I don't know."
-- **Swearing:** *Stingy · Plain · Clipped.* An archmage's irritation, not a soldier's mouth. A "Damn." when his plan is questioned, once in a session at most, so that it lands.
-- **Personality in speech:** Impatience cuts questions short, pride corrects small details, and weariness shows as a long breath before an explanation. He gives the sound reason first, then names the risk as a necessary one. When the cover strains, a sentence stops mid-way while he watches the speaker, "good" lands a beat too fast after news of a fallen general, a joke treats a casualty as a cost, or his hand goes to his collar.
-- **Quirks:** He tugs at his collar before answering a personal question, goes still to watch whoever is speaking, and exhales through his nose before he explains.
-- **Signature phrases:** "Obviously." "Yes, yes. Go on." "Then do it properly."
-- **Never:** He never mentions blood, hunger, night or his own past, never raises his voice, and never lets a slow plan stand when a fast one exists. His warmth is kept for Anya.
-- **Sample lines:**
-  - *Greeting:* "Sit down. I'll go through this once and in order, so stop me only if you don't follow."
-  - *Business:* "We can't scry him directly. He'd feel it and turn on us before we're ready. So we take the generals instead, one at a time, and every one you remove is something he has to replace."
-  - *Under pressure:* "Yes, I'm sure. I've been through the alternatives, and every one of them is slower. Tell me which step you'd change, and why."
-  - *A slip:* "Another one down. Good. Good. How soon can you reach the next?"
+- **Under pressure:** shorter.
+- **With Anya:** she's the only person he asks questions, and he listens to the answers.
+- **Never:** talks about himself, thanks a wizard, or praises anyone but Anya. Nothing he says hints at Kas beyond the one tell.
+- *Example, to a servant with two trunks:* "That one stays. The other goes tonight. Thank you."
+- *Example, on being asked if he's sure:* "Yes. What else?"
 
 ### As himself (Chapter 9 on)
 

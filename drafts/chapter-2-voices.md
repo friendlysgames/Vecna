@@ -1,10 +1,10 @@
-# Chapter 2 voices (for approval)
+# Chapter 2 voices (approved)
 
 **This page is guidance.** It says how each character talks. The examples are only there so you can hear them, and none of them is ever used on a page (user ruling). They come from ordinary moments that don't happen in the chapter. Every line in a scene is written new, for that scene, from what the person wants and what has just been said to them.
 
 **For the whole cast:** ordinary talk, people answering each other, and at most one odd detail for each character in the whole chapter.
 
-If you approve, this replaces the voice sections for these characters in the voice file and in NPC entries 11 to 14 and 16 to 19.
+The voice file and the NPC entries carry the same guidance.
 
 ## Alustriel Silverhand
 

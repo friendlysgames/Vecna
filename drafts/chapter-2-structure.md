@@ -4,7 +4,7 @@
 
 Working document for the DM. It is a blueprint, not chapter text: no read-aloud, no finished dialogue, no stat blocks. It specifies every future file of the Chapter 2 journal and its two location journals, then lists everyone who speaks. Nothing here is written to a campaign page. `drafts/plans/chapter-2-plan.md` governs. Where this document goes beyond the plan or the design brief, the line carries a tag.
 
-> **For approval.** Checked by `consistency-checker`, and its findings are fixed. Section 13 lists every item marked (proposed).
+> **Approved by the user,** with every item marked (proposed). Fernitha stays without an NPC entry.
 
 ---
 
@@ -1010,6 +1010,5 @@ Other endings: version B is a broken council with Gertrude kept or freed too lat
 
 ### Other questions
 
-- **Fernitha** has no entry (A9). Confirm she stays a one-scene speaker.
 - **Voices.** `drafts/chapter-2-voices.md` is guidance, and no line in it goes on a page (user ruling). It lists the facts that Malaina's overheard talk, Gertrude's secret and Raina's last words must contain. The collar line, "Hyalma's girl" and the answer to an accusation are scene lines set by `kas-timeline.md`.
 

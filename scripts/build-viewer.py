@@ -28,11 +28,11 @@ EXTRA_PAGES = {
     ),
     "drafts/ker-arach-boss.md": (
         "planning/05-ker-arach-boss.md",
-        "Ker-arach, two-phase boss (for approval)",
+        "Ker-arach, two-phase boss",
     ),
     "drafts/chapter-2-voices.md": (
         "planning/06-chapter-2-voices.md",
-        "Chapter 2 voices (for approval)",
+        "Chapter 2 voices",
     ),
     "drafts/chapter-1-structure.md": (
         "planning/03-chapter-1-structure.md",

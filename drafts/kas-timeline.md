@@ -66,6 +66,8 @@ The stages are **Quirks** (a difficult man), **Pattern** (the same oddities, aga
 
 Chapter 2 also holds Malaina's private talk with Alustriel. A character who is paying attention, or listening in, can catch pieces of it with a DC 18 Wisdom (Perception) check, as her entry says.
 
+**Raina's secret (Chapter 2, W12).** When Ker-arach falls, the last voice in the web is Raina Kairls's, and the party learns that she was selling the Neverwinter cell to a man in gloves who gave no name and only wanted to know which night the rite was. It points at Kas, who wears gloves in every scene, and it proves nothing. If a character brings up the man in gloves in front of him, Tasha jokes and asks him to show his. He holds up his gloved hands and says that if somebody else wants Vecna dead, he would like to meet him. It is not a tell, and an accusation gets the answer for the current stage in section 5. Jerot's papers in Chapter 1 say only that Raina had a buyer.
+
 **The humming (user ruling).** Malaina is overheard saying that Mordenkainen always hummed when he read, and that she hasn't heard it once since he arrived. The real archmage hums, and Kas doesn't. It's her remark and not something he does, so it doesn't count as his tell in Chapter 2, and it proves nothing. He never hums in any scene before Chapter 9. When the real Mordenkainen appears in Chapter 11, he can be humming.
 
 ### Pattern: DC 18
@@ -214,7 +216,7 @@ At the reveal, the DM can remind the players of the tells they actually saw. Tic
 - [ ] The Stolen Voice: the story with the wrong answer
 - [ ] Ch. 9: "Fine. A day."
 
-One more clue isn't a tell: Malaina's talk with Alustriel in Chapter 2, if anyone overheard it.
+Two more clues aren't tells: Malaina's talk with Alustriel in Chapter 2, if anyone overheard it, and Raina's man in gloves, which the party learns when Ker-arach falls.
 
 **What each one meant:** the collar hides a missing pulse. The cup was full because he doesn't drink tea. The stillness is how a predator watches. He was in a hurry because the Mists take him back if he fails. He had no interest in relics because he wants only one thing.
 

@@ -42,9 +42,9 @@ In the first cell lies **Gertrude**, a cyclops who says nothing and has stopped 
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the cell:** The party finds him rocking in the corner, muttering prayers in a language they do not know, which are in truth half-remembered rites he learned by ear. If they free him, he drops to his knees and babbles, "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?"
+> - **Chapter 2, the cell:** The party finds him rocking in the corner, muttering prayers in a language they do not know, which are in truth half-remembered rites he learned by ear. If they free him, he drops to his knees and babbles his thanks, swears that he is loyal and will prove worthy, and begs them to tell the priestess that he is good.
 > - **Reading him:** A character who reads him well sees that he is still completely devoted to Lolth and will betray the party at the first chance that might earn back his standing.
-> - **Using him:** If the party convinces him they are testing his loyalty or offering him a chance at redemption, he helps eagerly with whatever they ask. He betrays them the moment he learns they are enemies of Lolth.
+> - **Using him:** If a character convinces him that silence is part of his test (Persuasion or Deception, DC 12), he goes blissfully quiet and stays in his cell, door open or not, and Maaltok is spared his prayers. He betrays the party the moment he learns they are enemies of Lolth.
 > - **If he learns the truth:** He screams for help and attacks with suicidal abandon, accepting any cost that might delay the party while the alarm spreads.
 > - **If he is left locked up:** He screams warnings if he hears combat nearby, though the stone walls muffle the sound. He knows nothing of **Vecna**.
 > - **If he is freed and not stopped:** He does not stay with the party past the first corridor. He runs for the nearest priestess to report that he has passed his test, and he brings the alarm with him without meaning to.
@@ -60,19 +60,9 @@ In the first cell lies **Gertrude**, a cyclops who says nothing and has stopped 
 
 ## Voice
 
-*A groveling servant who thanks everyone twice and is sure that his cell is a test.*
+Full sentences, polite and pleased, about himself as "Sril", with a "yes?" when he wants somebody to agree. He believes every word, and that's what is wrong with him.
 
-- **Sound:** Thin, quick and wheedling, with a rising pitch whenever he is afraid or eager. He mutters prayers to himself between sentences. When he learns the party are intruders he screams.
-- **Sentence shape:** Short exclamations of three to five words, repeated, always in the third person, each followed by a plea for reassurance. This is a deliberate break from the speech average.
-- **Word choice:** "Sril" for himself, never "I". "The Spider Queen", "the priestess", "good", "loyal", "worthy", "test". He thanks twice and ends a statement with "yes?".
-- **Swearing:** *Never · n/a · n/a.* He would not curse the faith he serves. His strongest word is "Blessed Queen".
-- **Personality in speech:** Devotion shows as oaths, desperation as begging, and eagerness as offers to do any task. He is cheerful about being jailed, since it is a test. Told his rescuers are enemies, he does not argue. He screams.
-- **Quirks:** He drops to his knees, rocks back and forth, plucks at his ragged robe and cannot finish a sentence without looking for approval. A readaloud tag that suits him is "Sril wrings his robe in both hands."
-- **Signature phrases:** "Sril is loyal!" "Thank you, thank you!" "...yes?"
-- **Never:** He never says "I", never speaks ill of Lolth, the priestesses or the cult, never blames Ylellith, and never admits that the cultists might truly intend to kill him.
-- **Fixed line:** The greeting below, given when he is freed. The voice is built on it: third person, repeated exclamations, thanks, and a closing plea with "yes?".
-- **Sample lines:**
-  - *Greeting:* "Thank you, thank you! Sril is loyal! Sril serves the Spider Queen! Sril will prove worthy! Tell the priestess Sril is good, yes?"
-  - *Business:* "Sril knows the halls. Sril carries things. Sril will do it right this time, yes?"
-  - *Under pressure:* "Intruders! Intruders here! Sril is loyal! Sril is loyal!"
-  - *Of his cell:* "A test, yes. The Queen tests Sril. Sril will pass, yes?"
+- **Under pressure:** he calls for the people who locked him up.
+- **Never:** complains, doubts the cult, or says "I".
+- *Example, about a leaking roof:* "It only leaks on the one side. Sril sleeps on the other side, yes?"
+- *Example, being given the wrong job:* "They must have had a reason. Sril will find out what it was."

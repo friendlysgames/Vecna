@@ -8,7 +8,7 @@
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Underdark and Web's Edge**, **Lolth's Forces**.
 > - **Stat block:** None is given here. The chapter that uses her owns it.
 
-Ylellith is a yochlol, one of the Spider Queen's most powerful demonic servants, and she represents Lolth at Web's Edge. She looks like melting wax shaped roughly into a woman, with a single enormous eye and skin that shifts and flows as she is watched. She stands near the base of **Ker-arach**'s web in the Sacred Web Hall, where she keeps the spiderdragon from devouring cultists who are still useful and is the first to cry out when anything unwelcome enters. The faithful of the sanctum regard her with the wary respect owed to a housekeeper who has the master's ear, and she regards them as staff. She knows nothing of **Vecna** and has no idea that the web she guards serves another master, though she is the only creature in the hall who believes she understands what it is for.
+Ylellith is a yochlol, one of the Spider Queen's most powerful demonic servants, and she represents Lolth at Web's Edge. She looks like bright yellow wax melted down into the rough shape of a woman, trailing long arms, with a single enormous eye and skin that shifts and flows as she is watched. She stands near the base of **Ker-arach**'s web in the Sacred Web Hall, where she keeps the spiderdragon from devouring cultists who are still useful and is the first to cry out when anything unwelcome enters. The faithful of the sanctum regard her with the wary respect owed to a housekeeper who has the master's ear, and she regards them as staff. She knows nothing of **Vecna** and has no idea that the web she guards serves another master, though she is the only creature in the hall who believes she understands what it is for.
 
 ## Background
 
@@ -38,18 +38,19 @@ Ylellith answers to **Lolth**, and to the cultists of Web's Edge she is the Spid
 
 She handles **Ker-arach**, which she takes for a sign of her mistress's favor, and she keeps it in check because the sanctum needs its cultists. Her authority over it is the authority of a feeder and nothing more, since it has never given her a reason to believe it listens. She believes the web serves the Spider Queen and no one else, and she would regard any other claim as a slander against the hall.
 
-The priestesses defer to her and the visiting operatives fear her. She has held the war council in the meeting room to a single plan, and she holds it there still. **Maaltok**, the guard of the cells, steps aside when she passes. He once called her priestess and was corrected in a tone that he has not forgotten, and he has regarded her since as the one superior in Web's Edge who cannot be talked round.
+The priestesses defer to her and the visiting operatives fear her. She has held the war council in the meeting room to a single plan, though even she has not found anyone willing to lead the way in. **Maaltok**, the guard of the cells, steps aside when she passes. He once called her priestess and was corrected in a tone that he has not forgotten, and he has regarded her since as the one superior in Web's Edge who cannot be talked round.
 
 **Sril Brayspoke** insulted her by accident, and she had him jailed. The cultists are debating whether to kill him, exile him or feed him to the spiderdragon, and her anger is part of what they are trying to appease. Sril still regards her as a mistress whose displeasure is a gift, and he has never once said her name without bowing.
 
 > [!gamemaster]**DM Notes**
 >
-> - **Chapter 2, the hall:** Ylellith stands near the base of Ker-arach's web, watching with her single eye. She recognizes the party as intruders at once, whatever they wear or say, and shrieks the alarm in Abyssal. Characters who understand the language know what she says.
+> - **Chapter 2, the hall:** Ylellith stands near the base of Ker-arach's web, watching with her single eye. She recognizes the party as intruders at once, whatever they wear or say, and spends her first turn shrieking the alarm in Abyssal. Characters who understand the language know what she says. The alarm brings nobody, because no cultist goes past the bones while Ker-arach feeds.
 > - **No parley:** She does not bargain, plead or ask questions in the first moments. The longer lines in the Voice section serve only if the party is already restrained and brought before her.
-> - **When the fight turns:** She is more pragmatic than Ker-arach. When she is badly hurt she changes into a swarm of spiders and flees, and she will escape if Ker-arach falls while she is hurt. Once she has escaped she does not return, and the faithful who survive abandon Web's Edge. She is not met again in the campaign.
+> - **When the fight turns:** She is more pragmatic than Ker-arach. When she is reduced to 20 Hit Points or fewer she changes into a swarm of spiders and is gone, and if Ker-arach rises into its second phase while she is still alive she goes then. If she dies she reforms in the Abyss. Either way she does not return, and the faithful who survive abandon Web's Edge once Ker-arach falls. She is not met again in the campaign.
 > - **What she knows:** She knows of the planned attack on the mining operation, which is why she was summoned. She does not know that Ker-arach serves Vecna. She cannot tell the party anything about other generals, and if she is questioned she answers only "The Queen's hall."
 > - **If Sril is with the party:** Her eye goes to him before anyone else, and her first order is that he be silenced. He answers by screaming for help and attacking, as he does whenever he learns the party are intruders.
-> - **The attack on the mine:** With her gone, the war council has nobody of her rank to hold it to a single plan. If the miners are warned, the assault collapses, as the chapter describes.
+> - **What she hides:** Ker-arach has eaten one of her arms, and she has told nobody.
+> - **The attack on the mine:** Her death or flight does not stop it. The war council marches three nights after the party first enters Web's Edge, or within the hour if Ker-arach falls while the council is whole. If the council is broken or the miners are warned in time, the assault fails, as the chapter describes.
 > - **The party's secrets:** She cannot read secrets, but the web can. When a character speaks a secret aloud in the hall, the strands hum, and she touches the nearest one and goes still, believing that the Queen is listening. Her voice drops, and her next sentence is slower and colder.
 > - **Tell:** The eye does not blink and settles on the party's hands. Her wax runs faster when she is angry, and the more the surface moves, the stiller her voice becomes.
 
@@ -62,20 +63,9 @@ The priestesses defer to her and the visiting operatives fear her. She has held 
 
 ## Voice
 
-*A keeper who hushes the house and screams only when someone breaks in.*
+Quiet and exact, like a servant with the run of a great house. She corrects people. She speaks to Ker-arach more gently than to anyone, and she doesn't seem to notice what it costs her.
 
-- **Sound:** Soft, level and cold, a voice that carries in the stillness of the hall. At the alarm it becomes a shriek, and the moment a fight turns against her it drops back to a controlled hiss. She speaks Abyssal, and her lines are given here as plain Common.
-- **Sentence shape:** Short formal statements of 8 to 12 words, built like a verdict: the intrusion, the offense, the penalty. She does not ask a question to which she lacks the answer. The alarm is repeated words, not new ones.
-- **Word choice:** Liturgical and proprietary. Lolth is "the Queen", the hall is "sacred", cultists are "the faithful" and strangers are "trespassers" or "defilers". She says "this hall" and "her hall". She never says "Vecna".
-- **Swearing:** *Never · n/a · n/a.* She has no use for profanity. Her contempt is liturgy, and the worst thing she calls anyone is "defiler".
-- **Personality in speech:** Devotion shows as reverence for the hall, outrage as the shriek, and caution as short practical orders once the fight turns. She never pleads, and when she flees she does it without speaking. Toward the cultists she is formal and exacting, as a housekeeper is with the staff.
-- **Quirks:** She watches without blinking, looks at the intruders' hands while she speaks, and touches a strand of the web before she answers. A readaloud tag that suits her is "Her single eye does not leave you."
-- **Signature phrases:** "The Queen's hall." "Be still." "Defiler."
-- **Never:** She never names Vecna, never shows fear, never asks for mercy, and never raises her voice except to sound the alarm.
-- **Fixed line:** "Enemies! Enemies in the sacred hall!", shrieked in Abyssal when she sees the party. The voice is built on it: the same words repeated, naming the offense, the place and the cry.
-- **Sample lines:**
-  - *Greeting:* "You have come into the Queen's hall without leave. Be still, and tell me who sent you."
-  - *Business:* "The faithful are of use to her. Ker-arach does not eat them while I keep this hall."
-  - *Under pressure:* "Enemies! Enemies in the sacred hall!"
-  - *The fight turns:* "Hold the web. I will bring the priestesses."
-  - *Of Sril:* "He insulted me before the faithful. He will answer for it."
+- **Under pressure:** one shriek for the alarm, the same few words again and again. When she's losing she says nothing at all.
+- **Never:** pleads, swears, names Vecna, or raises her voice a second time.
+- *Example, to a cultist who has moved a lamp:* "It stood there. Put it back."
+- *Example, to a novice:* "You may go. No. Not across the floor."

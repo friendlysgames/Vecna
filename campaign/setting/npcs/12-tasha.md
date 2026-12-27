@@ -22,7 +22,7 @@ She has worked with Alustriel whenever their interests aligned, most often again
 
 When Alustriel's summons reached her, the Witch Queen of Prismeer, who is the woman Tasha will become, chose to answer it by sending a version of herself from the time when she was simply Tasha. The younger woman arrived in Sigil weeks before the party, took a neat and sparse room in the sanctum, and furnished it with a silver mirror, a traveling spellbook and a bundle of dried herbs. She does not know that her older self sent her.
 
-In the weeks that followed she catalogued the library, rearranged the shelving to her own satisfaction, and agreed that the plan Mordenkainen laid before them, to weaken Vecna by dismantling the network that fed him, was sound strategy. She approved the gambit of the *Wish* without enthusiasm, since three archmages spending their strength on a single casting is an expensive way to learn whether a plan works, and she said so before she consented. The casting left her as drained as the others, and the light in her room stayed on well into the following night.
+In the weeks that followed she catalogued the library, rearranged the shelving to her own satisfaction, and agreed that the plan Mordenkainen laid before them, to weaken Vecna by dismantling the network that fed him, was sound strategy. She approved the gambit of the *Wish* without enthusiasm, since three archmages on a single casting is an expensive way to learn whether a plan works, and she said so before she consented. The casting cost her one spell slot and nothing more, and the light in her room stayed on well into the following night.
 
 ## Personality
 
@@ -45,7 +45,7 @@ The Witch Queen of Prismeer is the woman Tasha will become, after a path that pa
 > [!gamemaster]**DM Notes**
 >
 > - **Chapter 2, the first scene:** She is the first to speak when the party appears, annoyed and fascinated. Alustriel quiets her with a raised hand, and she tells Alustriel to get to the point once the explanations begin. She stands with her arms crossed and does not look up from her notes unless a character says something that interests her.
-> - **Chapter 2, the briefing:** She calls "Mordenkainen's" plan sound strategy and doubts that the party is up to it, warning that they will only add to Vecna's body count if they are careless. She gives the party what she knows about spiderdragons in general. They are powerful aberrations created through dark rituals, combining draconic might with arachnid adaptability, and she thinks Ker-arach's psychic web formed from its innate ability and Vecna's empowerment. Her farewell is "Try not to die."
+> - **Chapter 2, the briefing:** She calls "Mordenkainen's" plan sound strategy and doubts that the party is up to it, warning that they will only add to Vecna's body count if they are careless. She says the generals are hidden from the three archmages, so the party will have to go in. That evening she teaches the party what she knows: how the cultists of Web's Edge talk, four spider pins taken from dead cultists, a card with the Undercommon alphabet, and what she knows about spiderdragons in general. They are Monstrosities, powerful creatures made through dark rituals that combine draconic might with arachnid adaptability, and she thinks Ker-arach's psychic web formed from its innate ability and Vecna's empowerment. She plays a cultist and tests the party's greeting, and in the morning she casts *Darkvision* on anyone who lacks it. Her farewell is short.
 > - **Between generals:** She is satisfied once the party has proved itself, and she cross-references the generals named in the party's intelligence with her own research. She volunteers demon lore only when the next place touches the Lower Planes, and she answers any question about demons or the Abyss exactly and briefly. When the party needs a morally gray option, she names it first.
 > - **Her disdain for "Mordenkainen":** It is not suspicion. She thinks him reckless, and she is not wary of what he is. Play it as ordinary contempt, so that it does not hint at Kas. She says her criticisms in front of him, and he lets them pass.
 > - **The Witch Queen:** She is Tasha, not the Witch Queen, and she does not know that she is an earlier version of herself. Her later deeds have not happened to her yet, so she does not recognize them and knows nothing about who sent her.
@@ -63,21 +63,10 @@ The Witch Queen of Prismeer is the woman Tasha will become, after a path that pa
 
 ## Voice
 
-*A fast, dry strategist who answers the question you should have asked and has already moved on.*
+She thinks aloud. Bursts, questions, half-sentences, and a change of direction in the middle. She talks about the problem and forgets there are people attached to it. She asks things because she wants to know.
 
-- **Sound:** Crisp and brisk, a shade quicker than anyone else in the room. She speeds up when she is interested and goes flat when she is bored. Warmth leaks out only as amusement, and the pitch stays level.
-- **Sentence shape:** Short and clipped, about 10 words on average. Verdicts and orders come in one breath, and she interrupts. When she analyzes a plan, she gives one longer sentence that lists the consequences. She asks pointed questions and rarely waits for the answer.
-- **Word choice:** Precise and dry. "Significantly", "sound strategy", "the question is", "considerable". She calls a plan "not bad" when she means it is good. She slips demon lore into a sentence as if everyone knew it, and she calls the party "you" until one of them earns a name.
-- **Swearing:** *Casual · Pearls · Phrase.* Plain curses most of the time, aimed at situations and never at the party's dead, with one specific gem when something earns it. Examples: "Oh, for fuck's sake, Alustriel, just tell them." "That plan has the structural integrity of a wet paper imp."
-- **Personality in speech:** Impatience cuts people off. Arrogance corrects their plans. Cynical amusement turns a danger into a joke. Earned respect is a single "Good." with the sarcasm dropped for that one sentence. When a plan fails she says so and moves to the next one, and she asks pointed questions. She is never afraid and never says she is.
-- **Quirks:** She speaks with her arms crossed and does not look up from her notes while she answers. Use the tag once per scene.
-- **Signature phrases:** "Get to the point." "It's not a bad plan." "Try not to die."
-- **Never:** She never reassures, apologizes, says "please", or admits fear. She never calls herself the Witch Queen or speaks of what she will become, and she never speaks well of sentiment.
-- **Fixed lines:** The lines the chapter gives her are spoken as written. They follow one pattern, a verdict first, then a cold reason, then the question that matters. The longest of them lists consequences, and the rest are short and dry.
-- **Sample lines:**
-  - *Greeting:* "You're back. Good. Tell me what you saw, and skip the part where you felt brave."
-  - *Business:* "Demons bargain. Find out what the thing wants, then decide whether you can afford to give it."
-  - *Under pressure:* "The plan is failing. We cut our losses and try the next one. Nobody needs to be brave about it."
-  - *Respect:* "That was clever. Don't let it go to your head."
-  - *Bored:* "Is there a point to this, or are we just enjoying the sound?"
-  - *On "Mordenkainen":* "He'll overreach. He always does. Fortunately, Alustriel trusts him, and he has the occasional good idea."
+- **Under pressure:** she swears and gets louder.
+- **With Alustriel:** she argues, and carries on after she's been told to stop.
+- **Never:** apologizes, reassures, says please, or explains a joke.
+- *Example, reading somebody else's notes:* "Who wrote this? It's wrong. No, it isn't, it's upside down. It's still wrong, though, look at the third line."
+- *Example, being offered help:* "No. Yes. Hold that. Not like that."
