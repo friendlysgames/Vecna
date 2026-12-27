@@ -21,7 +21,7 @@ The grimlocks keep Web's Edge running, hauling water, scraping bones from the fo
 >
 > Ott, Blan, and Old Nessa (Neutral, Grimlocks, he/him, he/him, she/her) :: Three weary kitchen servants who hate conflict and wish they had spoken up for their friend in the cells.
 >
-> Old Nessa runs the kitchen nook and watches the pot, ladling thin broth while Ott and Blan chew through tough strips of dried meat. None of the three wears weapons or armor, and they talk without priestly phrasing. They know better than to lie near the silk overhead, so they stick to simple facts about chores, food, and the people who pass through.
+> Old Nessa runs the kitchen nook and watches the pot simmering over a shuttered iron stove (its hooded ember pit keeps the glow hidden so it breaks no rule against open light), ladling thin broth while Ott and Blan chew through tough strips of dried meat. None of the three wears weapons or armor, and they talk without priestly phrasing. They know better than to lie near the silk overhead, so they stick to simple facts about chores, food, and the people who pass through.
 >
 > They do not fight under any circumstances. If someone threatens them or draws a weapon inside the room, they lower their bowls, press back against the kitchen wall, and wait for it to end.
 >
@@ -41,7 +41,7 @@ The grimlocks keep Web's Edge running, hauling water, scraping bones from the fo
 >
 > Ott sets his spoon down.
 >
-> > "Sril. He swept the hall. Thought the wax lady was grease, took a brush to her. We saw them haul him off and nobody said a word. I didn't, anyway, just kept..."
+> > "Sril. He swept the hall. Thought the wax lady was grease, took a brush to her. We heard them haul him off and nobody said a word. I didn't, anyway, just kept..."
 
 > [!qna]**Whose desk is that against the east wall?**
 >

@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Heart of Web's Edge**
 >
-> W12 is a massive cavern 60 feet wide, 175 feet long north to south, and 50 feet high. Dark; torches and other light are tolerated here because Ker-arach already knows where the party is.
+> W12 is a massive cavern 60 feet wide, 185 feet long north to south, and 50 feet high. Dark; torches and other light are tolerated here because Ker-arach already knows where the party is.
 >
 > - **Three ways in:** From **W5** through **W11**, the south floor opens about 60 feet from the web. From **W4** through **W9**, double doors open straight underneath the web. From **W8**, the east-end secret door opens beside the web's northwest anchor.
 > - **Layout:** In its northern half, the hall narrows to 35 to 40 feet wide. A dense web fills that stretch from wall to wall for roughly 50 feet. South of the web sits 85 feet of open floor strewn with bone heaps (Half Cover). The largest heap sits in the southwest corner. North of the web lies a 50-foot pocket reachable only through the silk or via the secret door from **W8**.

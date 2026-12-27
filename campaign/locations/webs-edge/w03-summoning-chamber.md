@@ -9,7 +9,7 @@
 > - **Who is here:** **Grottenelle Stonecutter** (svirfneblin, Mage).
 
 > [!readaloud]
-> A pentagram twenty feet across is drawn across the center of this broad chamber's floor, with five stubby black candles set at its outer points. Hot tallow, vinegar, and chalk dust hang sharp in the air. A scarred wooden table sits in the southwest corner at the mouth of a narrow passage heading south, covered in stoppered glass vials and clumps of shaved black wax. Beyond the open northeast corner, voices murmur past the turn of the wall.
+> A pentagram twenty feet across is drawn across the center of this broad chamber's floor, with five stubby black candles set at its outer points. Cold wax, vinegar, and chalk dust hang sharp in the air. A scarred wooden table sits in the southwest corner at the mouth of a narrow passage heading south, covered in stoppered glass vials and clumps of shaved black wax. Beyond the open northeast corner, voices murmur past the turn of the wall.
 >
 > A deep-gnome woman with dark circles under her eyes kneels beside the chalk ring, rubbing both palms over her face. When she hears boots, she scrambles up and points at the five unlit candles.
 >

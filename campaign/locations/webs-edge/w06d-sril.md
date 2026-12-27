@@ -36,7 +36,7 @@ At the bars of W6d:
 >
 > He keeps smiling and rubs one palm across the stone floor as if demonstrating.
 >
-> > "He thought she was a spill! He got the brush and... well, it was a big spill, yes? Looked like grease to Sril, anybody would have..."
+> > "He thought she was a spill! He got the brush and... well, it was a big spill, yes? Felt like grease to Sril, anybody would have..."
 
 > [!qna]**Can you stop praying so loudly?**
 >
@@ -51,7 +51,7 @@ Any character who tells Sril that staying quiet is part of the Spider Queen's te
 If the check succeeds, read the following aloud:
 
 > [!readaloud]
-> Sril's jaw drops open. He nods rapidly and claps both gray hands over his mouth, peering at you through his fingers.
+> Sril's jaw drops open. He nods rapidly and claps both gray hands over his mouth, tilting his head toward you with his ears pricked.
 >
 > > "Oh. That's a good one. Sril can do that."
 
@@ -67,6 +67,6 @@ From outside in **W5**, **Maaltok** notices the sudden silence right away. The n
 >
 > > "Bad people! Bad people in here, in the cells, Sril... he found them, they're right here!"
 
-- **Left locked up:** If the party leaves Sril locked in W6d and a fight breaks out nearby, he screams warnings toward **W5**, though the heavy stone walls muffle most of the sound.
+- **Left locked up:** If the party leaves Sril locked in W6d and a fight breaks out nearby, his screaming carries straight through the unsealed gap under the doors to **W5**, drawing **Maaltok** to investigate or open the door (and marking **Suspicion** in **W5**).
 
 **If the party is caught.** When a fourth beaten character is brought to **W6**, **Maaltok** locks them inside W6d with Sril. He spends the whole eight-hour wait whispering enthusiastically about passing the test together.

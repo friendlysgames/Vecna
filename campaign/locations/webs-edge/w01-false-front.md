@@ -12,8 +12,8 @@
 
 Any character who presses an ear to one of the shut double doors hears what waits on the far side:
 
-- **Northeast doors (to W3):** A voice muttering in Gnomish or Undercommon over the scratch of chalk and wax, and distant arguing from much farther east (**W7**).
-- **Middle east doors (to W4):** Dead silence, or the shuffling of meat hooks and breathing beyond the corridor (**W9**).
+- **Northeast doors (to W3):** Muffled muttering in Gnomish or Undercommon, and faint distant arguing from much farther east (**W7**).
+- **Middle east doors (to W4):** Dead silence, or faint dull thuds from well beyond the corridor (**W9**).
 - **Slantwise south doors (to W5):** Dragging footsteps, the scrape of an iron trident, and keys jingling against metal tines.
 - **Open southwest gap (to W2):** Two low voices trading clipped, unpleasant remarks.
 
@@ -23,7 +23,7 @@ Any character who presses an ear to one of the shut double doors hears what wait
 >
 > Everything in W1 is staged to look like an abandoned plague vault, and every piece fails under close inspection.
 >
-> - **Auto:** A character with light or Darkvision who examines the walls sees bright blue paint brushed sloppily over solid iron instead of rust, and dustless cobwebs draped over older, yellowed mats. The five skeletons stand on thin iron wire twisted around their wrists so they hold hands.
+> - **Auto:** A character who examines the walls with Darkvision sees thick, wet-looking paint brushed sloppily over solid iron instead of rust, and dustless cobwebs draped over older, yellowed mats. A light source reveals the paint is **bright blue**. The five skeletons stand on thin iron wire twisted around their wrists so they hold hands.
 > - **DC 13 Intelligence (Investigation) check:** The tilted wooden sign beneath the skeletons carries a plague warning written in five languages, including Common and Undercommon. Two of the languages are misspelled badly enough to look like a copied guess.
 > - **The wagon:** The broken wagon in the south end holds rotten canvas and splinters. If the party returns after a Long Rest in Sigil, anything they left behind in Web's Edge (dead bodies, sprung traps, dropped lamps) is piled inside this wagon, and the complex is **ON WATCH**.
 
@@ -40,7 +40,7 @@ Any character who presses an ear to one of the shut double doors hears what wait
 
 ### The Trapped Fake Rubies
 
-Two gleaming, fist-sized red stones sit in plain sight on low stone ledges, placed to catch the eyes of greedy intruders. One sits against the **north wall** (covering a 10-by-5-foot area in front of it). The other rests in a **5-foot square directly in front of the northeast double doors** leading to **W3**. Both stones are carved red glass.
+Two gleaming, fist-sized glass stones sit in plain sight on low stone ledges, placed to catch the eyes of greedy intruders. One sits against the **north wall** (covering a 10-by-5-foot area in front of it). The other rests in a **5-foot square directly in front of the northeast double doors** leading to **W3**. Darkvision shows gleaming carved glass; a light source reveals both stones are **red**.
 
 > [!hazard]**Trapped Rubies**
 >
@@ -56,6 +56,6 @@ Two gleaming, fist-sized red stones sit in plain sight on low stone ledges, plac
 
 With a working cover story, the party can take a **Short Rest** in the quiet space behind the wagon in W1. Nobody chases fleeing characters past the **outer doors** in W1's west wall.
 
-If the party fumbled the eight letters three times or waited an hour outside before entering, **W1** and **W2** both begin under **Suspicion**. Any **second slip** in this room sends **Makubli Khee** or **Torkner Ironteeth** through the south gap to slap the nearest silk thread and mark **ALARM RAISED**.
+If the party fumbled the eight letters three times or waited an hour outside before entering, **W1** and **W2** both begin under **Suspicion**. Any **second slip** in this room causes **Makubli Khee** or **Torkner Ironteeth** to slap the nearest silk thread in **W2** and mark **ALARM RAISED**.
 
 **Treasure.** The two fake rubies are worthless colored glass. Dessa Farrow carries no valuables.

@@ -59,7 +59,7 @@ The war council has been stuck in this room since yesterday planning a raid on t
 >
 > Fernitha (Lawful Evil, Erinyes, she/her) :: A bored fiend sitting in the north alcove with three stacks of matching forms.
 >
-> Fernitha is here on a contract obligation to witness the raid agreement and issue stamped chits for Web's Edge. She has no loyalty to Lolth's cult and finds the bickering tedious. She keeps her wings folded behind her chair and arranges her parchment sheets by date and ink color.
+> Fernitha is here on a contract obligation to witness the raid agreement and issue stamped chits for Web's Edge. She has no loyalty to Lolth's cult and finds the bickering tedious. She keeps her wings folded behind her chair and arranges her parchment sheets by date and wax seal.
 >
 > Fernitha sells a signed, wax-stamped chit for **50 GP** plus one witness's signature from a cultist who vouches for the buyer (**Makubli**, **Torkner**, or **Grottenelle**). There is no trick or hidden clause in the chit. She never joins a fight unless she is attacked directly; if a fight breaks out at the table, she packs her papers into her satchel and walks out through **W8**.
 >
@@ -89,7 +89,7 @@ There are four ways to break the war council. Any of them marks **COUNCIL BROKEN
 - **Asking who would sell the others.** If any character asks aloud which member of the council would sell out the rest, every cultist at the table snaps back with a denial, and **every single denial makes the silk hum loudly**. Read the following aloud when it happens:
 
 > [!readaloud]
-> Bromtok slams his palm on the table and says he wouldn't turn on his own sister. Before he finishes, the pale thread above his shoulder gives off a thin, glassy note. Jolera barks out that she's never taken a coin on the side, and another thread rings higher above the alcove. Shiroktu starts to speak, stops halfway through the first word, and shoves her chair back hard against the stone.
+> Bromtok slams his palm on the table and says he wouldn't turn on his own sister. Before he finishes, the pale thread above his shoulder gives off a thin, glassy note. Jolera barks out that she's never taken a coin on the side, and another thread rings higher above the table. Shiroktu starts to speak, stops halfway through the first word, and shoves her chair back hard against the stone.
 
 After two seconds of shouting, the twins split from Jolera, the grimlocks retreat toward the rock island, and the council collapses on the spot without starting a fight.
 

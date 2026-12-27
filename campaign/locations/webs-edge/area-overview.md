@@ -16,7 +16,7 @@ Web's Edge sits on a single level carved from rough Underdark stone. Ceilings st
 
 ### Illumination
 
-Every room and passage in Web's Edge is dark. No torches, lamps, or braziers burn anywhere in the complex, because the cultists and grimlocks rely on Darkvision or Blindsight.
+Every room and passage in Web's Edge is dark. No torches, lamps, or braziers burn anywhere in the complex, because the cultists and grimlocks rely on Darkvision or Blindsight (the sole exception is a shuttered iron stove in **W10**'s kitchen nook, whose hooded ember pit hides all glow).
 
 Any light brought into the complex is a **slip** outside **W12**, whether it comes from a lantern, a light-producing spell, or a lit *Sunsword*. Inside **W12**, light causes no extra trouble because Ker-arach already knows where the party is standing.
 
@@ -77,7 +77,7 @@ If violence breaks out, the hostile forces are:
 | **W9** | Fodder Chamber | 35 x 40 ft | Two meat racks and four giant lizards |
 | **W10** | Barracks | 30 x 35 ft (+ 20 x 10 ft dining room) | Grimlock cooks, five locked chests, trapped desk with blank chits |
 | **W11** | Passageway | 50 x 10 ft | Wrist-thick silk cable, bone heap marking W12's boundary |
-| **W12** | Sacred Web Hall | 60 x 175 ft (35 to 40 ft wide at web) | Ker-arach, Ylellith, three captives, treasure heap, *Sending Stone* |
+| **W12** | Sacred Web Hall | 60 x 185 ft (35 to 40 ft wide at web) | Ker-arach, Ylellith, three captives, treasure heap, *Sending Stone* |
 
 ## Location Mechanics
 
@@ -131,9 +131,9 @@ The **outer doors** are the eight-letter double doors in **W1**'s west wall. Nob
 >
 > **Loud fights.** A fight with spells or roaring carries one room away and counts as a loud noise in that neighbor. A quiet fight stays in its own room.
 >
-> **Hiding.** Characters can hide behind a shut door in the north half (**W1**, **W2**, **W3**, or **W4**). A party trapped in the south half can hide behind the long table or in the kitchen nook of **W10**'s dining room, or inside **W6**'s empty cells if unlocked. Each search requires a Group Check of **DC 15 Dexterity (Stealth)**. After searching **W1** through **W4** (or the checked south room), the cult gives up.
+> **Hiding.** Characters can hide behind a shut door in the north half (**W1**, **W2**, **W3**, or **W4**). A party trapped in the south half can hide behind the long table or in the kitchen nook of **W10**'s dining room, or inside any unlocked cell in **W6** (once vacated, or alongside a body). Each search requires a Group Check of **DC 15 Dexterity (Stealth)**. After searching **W1** through **W4** (or the checked south room), the cult gives up.
 >
-> **ON WATCH.** One hour after an alarm, whether or not the party remains inside, Web's Edge goes **ON WATCH**. **W2**'s pair stands guard in **W1**, Maaltok sits against **W6**'s cell door, every cover story requires a **DC 20 Charisma (Deception) check**, and the war council marches **one night early**. The eight letters still open the outer doors because nobody here knows how to change them.
+> **ON WATCH.** One hour after an alarm, whether or not the party remains inside, Web's Edge goes **ON WATCH**. **W2**'s pair stands guard in **W1**, Maaltok sits against the double doors to **W6** (on the **W5** side), every cover story requires a **DC 20 Charisma (Deception) check**, and the war council marches **one night early**. The eight letters still open the outer doors because nobody here knows how to change them.
 
 ### Chits
 

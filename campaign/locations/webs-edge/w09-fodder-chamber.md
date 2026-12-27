@@ -23,7 +23,7 @@ The grimlocks of **W10** tend these four beasts, hauling fresh slabs from the ic
 >
 > - **Leading a lizard:** A character who cuts a hunk of raw meat from either rack and makes a successful DC 14 Wisdom (Animal Handling) check can coax one lizard to follow along the stone. The lizard follows patiently as long as the meat stays within reach and no one attacks it.
 > - **Using a lizard in W12:** Opening the east double doors reveals the underside of the massive web in **W12**. If the party releases a lizard through those doors during Phase 1 of the fight in **W12**, it scurries straight into the open hall toward the hanging silk. That distraction fools **Ker-arach** once during Phase 1: the spiderdragon drops down on its line to eat the lizard and makes no attacks on that turn.
-> - **Checking the east doors:** Characters who listen at the east double doors hear a dry rustling sound overhead and the tension of thick silk stretched across stone. The doors are unlocked and open inward from W9 into **W12**, straight beneath the northern half of the web.
+> - **Checking the east doors:** Characters who listen at the east double doors hear a dry rustling sound overhead and the tension of thick silk stretched across stone. The doors are unlocked and open outward into **W12**, straight beneath the northern half of the web.
 
 ### If a Fight Breaks Out
 

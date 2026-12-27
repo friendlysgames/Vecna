@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The First Cell**
 >
-> **W6a** is the westernmost cell in **W6**, measuring 10 by 15 feet behind floor-to-ceiling iron bars. It contains a wooden bench and iron wall shackles anchored to the back stone. The cell door is locked.
+> **W6a** is the westernmost cell in **W6**, measuring 10 by 15 feet behind floor-to-ceiling iron bars. It contains a wooden bench and locked iron wall shackles anchored to the back stone (opening with **Maaltok's** keys from **W5** or a **DC 15 Dexterity (Thieves' Tools) check**). The cell door is locked.
 
 At the iron bars of W6a:
 

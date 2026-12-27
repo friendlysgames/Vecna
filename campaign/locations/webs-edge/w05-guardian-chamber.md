@@ -105,7 +105,7 @@ Count the alarm response from the first slap on a thread:
 - **End of round 5:** Maaltok joins the fight in the alarmed room, keys and all, if he is not already there.
 - **End of round 7:** The war council from **W7** arrives, without Fernitha.
 
-Nobody chases fleeing characters past the **outer doors**, which are the eight-letter double doors in **W1**'s west wall. A party trapped in the south half can hide behind the long table or inside the kitchen nook of **W10**'s dining room, or inside **W6**'s empty cells if they are unlocked. Each search requires a Group Check of DC 15 Dexterity (Stealth). One hour after an alarm, whether or not the party is still inside, Web's Edge goes **ON WATCH**: Maaltok sits against the cell door in **W6**, W2's pair stands guard in **W1**, every cover story requires a DC 20 Charisma (Deception) check, and the war council leaves one night early.
+Nobody chases fleeing characters past the **outer doors**, which are the eight-letter double doors in **W1**'s west wall. A party trapped in the south half can hide behind the long table or inside the kitchen nook of **W10**'s dining room, or inside **W6**'s empty cells if they are unlocked. Each search requires a Group Check of DC 15 Dexterity (Stealth). One hour after an alarm, whether or not the party is still inside, Web's Edge goes **ON WATCH**: Maaltok sits against the double doors to **W6** (on the **W5** side), W2's pair stands guard in **W1**, every cover story requires a DC 20 Charisma (Deception) check, and the war council leaves one night early.
 
 Note that if the party frees Sril Brayspoke from **W6d** and leaves him alone, he bolts past the first corridor for the nearest cultist or priestess and raises the alarm.
 
@@ -124,8 +124,8 @@ Note that if the party frees Sril Brayspoke from **W6d** and leaves him alone, h
 >
 > He opens with Horror Nimbus to catch as many characters as possible, then closes with Bite and Claws against whoever stands closest to the southwest doors, keeping his back to **W6** while healthy. Anyone who grabs at the keys or the cell doors draws his immediate attention.
 >
-> **Retreat.** At **60 Hit Points or fewer**, Maaltok tries to warn the war council in **W7**. Because he cannot see **W7** from W5, he uses Teleport to jump into **W11** (or the south end of **W1** if he can see it), then runs through **W1** toward **W7** shouting warnings.
+> **Retreat.** At **60 Hit Points or fewer**, Maaltok tries to warn the war council in **W7**. Because he cannot see **W7** from W5, he uses Teleport to jump to the south end of **W1** (if he can see it) or dashes through the northwest double doors into **W1**, then runs toward **W7** shouting warnings.
 >
 > The battle ends when Maaltok is killed, escapes out of sight toward **W7**, or the party retreats past **W1**'s outer doors.
 
-**Treasure.** Maaltok carries the iron key ring tied to his trident's tines. The keys open all four cell doors in **W6** and the locked chest against **W6**'s northwest wall. He carries no coins or magic items.
+**Treasure.** Maaltok carries the iron key ring tied to his trident's tines. The keys open all four cell doors in **W6**, Gertrude's wall shackles in **W6a**, and the locked chest against **W6**'s northwest wall. He carries no coins or magic items.
