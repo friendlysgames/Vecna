@@ -155,8 +155,7 @@ Phase 1 is a step under CR 8 by itself, and Ylellith makes up for it.
 
 **Five characters** (180 Hit Points in each phase, 35 in each strand) lost 39 to 56% with the tricks and 43 to 61% without them, in the same simulation.
 
-## Two questions for you
+## Settled (user rulings)
 
-**(a) Is it still simple and brutal, and should Feed go?** It carries about fifteen named effects. I'd keep **Feed**, because without it nobody has a reason to hurry when a friend is hanging in the web. If you want one thing fewer to track, it's the easiest to cut, and phase 1 gets slightly easier.
-
-**(b) Should Jerked Round answer attacks on the strands, or on the body?** I'd keep it on the strands. Cutting them is still the cheapest way to win in every simulated fight, so the claw is a price and not a punishment.
+- **Feed stays.** It's the reason to hurry when a friend is hanging in the web.
+- **Jerked Round stays on the strands.** Cutting them is still the cheapest way to win, and the claw is its price.
