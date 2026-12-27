@@ -53,7 +53,7 @@ Two lines are fixed by your Kas timeline and stay as they were: the collar line 
 - *Overheard, to Alustriel:* "He doesn't hum. Have you noticed? He always used to hum when he was reading, it drove me up the wall, and I haven't heard it once since he got here."
 - *Overheard, a little later:* "I know he's tired. We're all tired. I'm only telling you I've started locking our door."
 - *Overheard, after that:* "He goes so still when somebody's talking. I looked up from the carving the other night, and he was just... I don't know, love. I put the knife down."
-- *Overheard, last:* "And he made that joke, about your three. I've told worse ones, gods know. But he was watching to see if you'd laugh."
+- *Overheard, last:* "And he made that joke, about the three you lost. I've told worse ones, gods know. But he was watching to see if you'd laugh."
 - *Asked straight out by the party:* "He's been a bit off, that's all. I couldn't tell you what it is. Eat your supper."
 
 ## Gertrude
