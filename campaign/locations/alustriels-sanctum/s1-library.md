@@ -48,7 +48,7 @@ During **A Night in the Sanctum**, Tasha waits by the reading table in the north
 >
 > She flips the card upright so it faces the chairs.
 >
-> > "Those came off dead cultists. Pin them on so nobody looks twice. The card's the Undercommon alphabet, for whatever they scratched on the doors down there. And if you're blind in the dark, find me in the morning before you walk into a wall."
+> > "Those came off dead cultists. Pin them on so nobody looks twice. The card's the Undercommon alphabet, for whatever they scratched on the doors down there... oh, and if you're blind in the dark, find me in the morning before you walk into a wall."
 
 If the party skips this scene during **A Night in the Sanctum**, Tasha hands the four pins and the Undercommon alphabet card to whoever is closest on the morning of **Eight Letters**, and casts *Darkvision* on anyone who lacks it (8-hour duration).
 

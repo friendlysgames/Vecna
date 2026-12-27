@@ -151,17 +151,17 @@ The wizards answer questions directly from the sofas while the four violet threa
 >
 > Alustriel gestures loosely toward the high ceiling and the marble garden at the south end of the room.
 >
-> > "Welcome to Sigil, the City of Doors. Its portals reach nearly anywhere if you hold the right key. The city itself can wait until you've rested."
+> > "Welcome to Sigil, the City of Doors. Its portals reach nearly anywhere, well, if you hold the right key, anyway, though the city itself can wait until you've had a chance to rest."
 
 > [!qna]**What did you do to us?**
 >
-> > "The *Wish* targeted Vecna's network. It missed and latched onto whatever's bound to you. Considerably less useful than what we paid for."
+> > "The *Wish* targeted Vecna's network. It missed and latched onto whatever's bound to you, which is... look, considerably less useful than what we actually paid for."
 
 > [!qna]**Can you cast it again?**
 >
 > Alustriel shakes her head once.
 >
-> > "Not for weeks. That working drained Tasha, Mordenkainen, and me alike. You'll have to forgive us the sofas."
+> > "Not for weeks, I'm afraid. That working drained Tasha, Mordenkainen, and me alike, so... well, you'll have to forgive us taking over the sofas."
 
 > [!qna]**Who is he?**
 >
@@ -179,7 +179,7 @@ The wizards answer questions directly from the sofas while the four violet threa
 >
 > Alustriel blinks down at the small wooden mantel clock.
 >
-> > "It isn't mine. The spell brought it through with you, so it must belong to one of your party."
+> > "It isn't mine, no. The spell brought it through with you, so I suppose it must belong to one of you."
 >
 > Tasha leans sideways to squint at the clock face.
 >
@@ -189,7 +189,7 @@ The wizards answer questions directly from the sofas while the four violet threa
 >
 > Alustriel points toward the raised oval marble dais in the south garden, surrounded by ferns and flowers.
 >
-> > "Whenever you wish, even tonight. Nobody here will keep you against your will. Still, I must ask for ten minutes first, if you'll spare them."
+> > "Whenever you wish, even tonight, nobody here will keep you against your will. Still, I mean, I must ask for ten minutes first, if you'll spare them."
 
 ### Concluding the Event
 

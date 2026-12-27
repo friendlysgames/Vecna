@@ -30,7 +30,7 @@ Alustriel, Tasha, and "Mordenkainen" wait beside the marble dais at the south en
 > [!readaloud]
 > Morning light fills the parlor, pale across the marble pillars and the garden of ferns around the dais. Alustriel waits at the foot of the curving stairs, Tasha leans on the brass rail with a folded slip of parchment, and Mordenkainen stands beside the sunburst platform. As you walk toward them, Alustriel steps closer.
 >
-> > "Good morning. I'm glad you rested. The portal stays open behind you, unseen from the far side. If the danger grows too great, please come straight back through."
+> > "Good morning. I'm glad you rested. The portal stays open behind you, unseen from the far side, so... well, if the danger grows too great, please come straight back through."
 >
 > Tasha tucks the folded parchment into her belt and waves a hand toward the top of the stairs.
 >
@@ -42,7 +42,7 @@ If the party skipped **At the Map** in **A Night in the Sanctum**, read or parap
 > [!readaloud]
 > Mordenkainen catches your eye as he shifts toward the base of the dais.
 >
-> > "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry. When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
+> > "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry. When it's dead, burn the web, all of it, even when you're tired... burn it anyway."
 
 Before the party climbs the stairs, "Mordenkainen" asks which cover story each character plans to use once inside. He points out that the cult's priestesses are away in Menzoberranzan until the attack. Nobody inside can easily check a visitor's story.
 

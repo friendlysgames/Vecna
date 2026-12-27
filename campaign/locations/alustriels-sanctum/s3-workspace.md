@@ -57,7 +57,7 @@ During **A Night in the Sanctum**, "Mordenkainen" spends time beside the slanted
 
 > [!qna]**How should we handle a place like Web's Edge?**
 >
-> > "Find the exits first. Once a room that size starts shouting, it's too late to figure out which door leads back out, so pick your way out on the way in. Oh, and burn the web when you get to it. All of it."
+> > "Find the exits first. Once a room that size starts shouting, it's too late to figure out which door leads back out, so pick your way out on the way in... oh, and burn the web when you get to it, all of it."
 
 ### Event Usage
 
