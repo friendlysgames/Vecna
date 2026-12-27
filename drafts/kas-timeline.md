@@ -66,6 +66,8 @@ The stages are **Quirks** (a difficult man), **Pattern** (the same oddities, aga
 
 Chapter 2 also holds Malaina's private talk with Alustriel. A character who is paying attention, or listening in, can catch pieces of it with a DC 18 Wisdom (Perception) check, as her entry says.
 
+**The humming (user ruling).** Malaina is overheard saying that Mordenkainen always hummed when he read, and that she hasn't heard it once since he arrived. The real archmage hums, and Kas doesn't. It's her remark and not something he does, so it doesn't count as his tell in Chapter 2, and it proves nothing. He never hums in any scene before Chapter 9. When the real Mordenkainen appears in Chapter 11, he can be humming.
+
 ### Pattern: DC 18
 
 | When | Kind | What happens | Insight |

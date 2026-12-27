@@ -16,7 +16,7 @@ When a character opens the northwest door or steps in from W11, read the followi
 > [!readaloud]
 > A ring of keys jingles somewhere ahead, and a heavy, uneven tread goes slowly away and slowly back. The air smells of sulfur and old sweat, and under that of meat left too long in a warm place. A low voice mutters in a harsh tongue, and the muttering stops.
 >
-> > "What you want? This is prison."
+> > "Is it food? No. Who's there? You're not food."
 
 If a character has Darkvision, read the following aloud:
 
@@ -48,7 +48,7 @@ The cult greeting, said right, gets a grudging answer. Read the following aloud:
 When the party says who it is and what it wants, he gives the rule. Read the following aloud:
 
 > [!readaloud]
-> > "No chit, no prisoner. Chit has black wax on. You got black wax?"
+> > "You bring chit? Little paper, blob of black on it. I don't open nothing without the black."
 
 ### The Thread
 
@@ -72,7 +72,7 @@ If a character shows a chit with the wax on it, read the following aloud:
 > [!readaloud]
 > He takes the chit and holds it upside down, and then he licks the wax.
 >
-> > "Is good wax. Which one you want? Take cyclops. Don't take cyclops. She's nice. Take other one."
+> > "Is good black. Which one you want? Take cyclops. Don't take cyclops. She's nice. Take other one."
 
 He unlocks whichever cell the party names, whatever he has just said.
 
@@ -106,7 +106,7 @@ Cover stories at W5 follow the rules in **Web's Edge: Area Overview**. A party t
 If a character offers to arm-wrestle him, Maaltok agrees at once. Read the following aloud:
 
 > [!readaloud]
-> > "What, now? With you? Oh, yes. Yes, yes, yes. Wait. Let me put down trident."
+> > "You and me? Now? Nobody ever... yes. Sit down, sit down. Which arm? I got a good arm and the other one."
 >
 > He leans the trident against the bench, with the keys swinging from its tines, and sits.
 
@@ -118,26 +118,24 @@ One character makes the contest. Any character who arm-wrestles Maaltok and make
 If he loses, read the following aloud:
 
 > [!readaloud]
-> > "Again."
+> > "No. That was the wrong arm."
 >
-> A second later he says it again.
->
-> > "Again!"
+> He puts his elbow back on the bench and holds out the other hand.
 
 If he wins, read the following aloud:
 
 > [!readaloud]
-> > "Ha! No, it was good. You did good. You come back later, we do it again."
+> > "Ha! Did you see that? Nobody saw that. You tell them in the kitchen."
 
 Maaltok answers the party's questions as follows.
 
 > [!qna]**Who's in the cells?**
 >
-> > "That one's cyclops. She's all right. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
+> > "First one's cyclops. She cries, but quiet. Then there's dead elf. Then dead bugbear, he was here when I came. Then Sril."
 
 > [!qna]**The praying?**
 >
-> > "All day. All day he prays. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
+> > "He wakes up and he sings. Then he prays. Then he says sorry, was that too loud, and he says that loud as well."
 
 > [!qna]**Who gives chits?**
 >
@@ -162,11 +160,11 @@ W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who m
 > [!readaloud]
 > The prayer in the cells ends. Maaltok stands listening in the doorway, and the keys on his trident hang still. His lip starts to shake.
 >
-> > "You hear that? No. Me neither."
+> > "Is he dead?"
 >
 > He looks past you at the cells, and then he unhooks a key.
 >
-> > "Take cyclops. Go on. I say she got out."
+> > "No, he's breathing. He's just stopped. Oh, that's nice. You want cyclops? Take cyclops, go on. I say she got out."
 
 He unlocks the cell of the cyclops, Gertrude, himself and keeps the ring.
 
@@ -186,7 +184,7 @@ If the party turns to leave through any door without having settled anything, or
 > #### Maaltok Tactics
 > The fight begins when a character strikes him or draws a weapon on him. At the start of combat, Maaltok charges the nearest character with the trident and roars:
 >
-> > "Finally! Finally, you beautiful little bastards!"
+> > "Yes! Come on! Come on, then!"
 >
 > Over the course of combat, Maaltok will:
 > - Attack the nearest character with the trident, which uses his Rend attack.

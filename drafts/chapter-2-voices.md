@@ -1,110 +1,115 @@
 # Chapter 2 voices, new lines (for approval)
 
-The approved lines for these eight came out of the old draft, before you ruled on dialogue. The characters stay as they are. Only the way they talk changes. If you approve, these replace the sample and fixed lines in the voice file and in NPC entries 11 to 14 and 16 to 19.
+Every line here was written fresh. Nothing is carried over from the first version of this page. The characters stay as they are, and only the way they talk is new. If you approve, these replace the sample and fixed lines in the voice file and in NPC entries 11 to 14 and 16 to 19.
+
+Two lines are fixed by your Kas timeline and stay as they were: the collar line and "Hyalma's girl".
 
 ## Alustriel Silverhand
 
-**What changes:** she keeps her manners and her warmth and loses the speeches. She's a hostess who has run a city. When something is awful she says it quickly, and then asks if anyone's eaten.
+**How she talks:** she's a hostess who has run a city. She apologizes, feeds people and asks the practical question first. When something is awful she says it plainly and then can't quite finish.
 
-- *Meeting them:* "I'm so sorry. That can't have been pleasant. I'm Alustriel, this is my house, and nobody here is going to hurt you. Is anyone bleeding?"
-- *Asking about the Link:* "I have to ask you something, and it's an odd thing to ask people who've only just stopped falling. Have any of you had anything to do with Vecna?"
-- *What he's doing:* "He's taking everything apart so he can put it back how he'd like it. You, me, Neverwinter. I don't think he'd even bother to keep us as we are."
-- *Asking them to go:* "I hate this. I'd go myself, and I can't light a candle tonight. So I'm asking, and you can say no, and I'll still give you breakfast."
-- *About the agents:* "Corin Hale. Mirri Tolland. Dessa Farrow, she had a little boy in Everlund. I sent them. If you see anything down there, a ring, anything, I'd like to be able to write to somebody."
-- *Quieting Tasha:* "Peace, Tasha. Let them sit down first."
-- *When they come back:* "Oh, thank the gods. Sit, sit, let me look at you. No, tell me in a minute. Who's hurt?"
+- *Meeting them:* "Oh, gods. Don't get up too fast, you'll be sick. I was, the first time. You're in my house, you're safe, and this is entirely our fault. I'm Alustriel. Is anybody hurt?"
+- *Asking about Vecna:* "This'll sound mad. Vecna. Does that name mean anything to you? I don't mean from books."
+- *What he's doing:* "You know when somebody buys an old house and starts knocking the walls through? He's doing that, to all of it. Here, Neverwinter, everywhere there is."
+- *Asking them to go:* "I've sent people off to do things before, and I hate it every time. I'd do this one myself, but I can hardly stand up. Will you think about it? You can think about it over supper."
+- *About the agents:* "Three of mine went in ahead of you. Corin Hale, and Mirri Tolland, and Dessa Farrow. Dessa's boy is with his aunt in Everlund. I owe that woman a letter, and I've sat down to write it, I don't know, five or six times."
+- *Quieting Tasha:* "Tasha. Not now."
+- *When they come back:* "You're back. Come here, all of you. You smell dreadful. Is anybody hurt?"
 
 ## Tasha
 
-**What changes:** she still insults people, but it comes from impatience and not from a script. She thinks faster than she talks, starts on the next thing halfway through, and swears when she drops something.
+**How she talks:** fast, impatient and rude, and usually on to the next thing before she's finished. She isn't trying to be funny. She's curious about nearly everything, and that's the nearest she gets to kind.
 
-- *Meeting them:* "No. No, that's not right. We asked for the end of Vecna and it's sent us some people."
-- *To Alustriel:* "Oh, for fuck's sake, just tell them. They've been yanked across half of creation, they're not going to faint."
-- *On the plan:* "It's all right, as plans go. I'd be happier if I knew what any of them could do. You, what do you do?"
-- *On spiderdragons:* "Somebody took a dragon's egg and did something disgusting to it, that's where they come from. It'll bite, it'll spit webs at you, and don't stand in front of the mouth, because the mouth's full of babies."
-- *Playing a cultist:* "Right, I'm some vicious old bitch who's killed her sister. The Spider Queen smiles on you. No, don't smile back, why would you smile back?"
-- *On Lolth's people:* "They're not mad, that's what everybody gets wrong. They're ambitious. Think of the worst people you knew at school."
-- *Goodbye:* "Try not to die. I've only just learned your names. Most of them."
-- *Praise:* "Good. No, really. Good."
+- *Meeting them:* "Who the hell are they? Alustriel. Who are they? That was all three of us, that was everything we had."
+- *Losing patience:* "Gods, you're slow. I'll do it, then."
+- *On the plan:* "I can't find anything wrong with it, and that's what bothers me. Kill the general, fine. Can they, though? Has anybody asked them what they've killed?"
+- *On spiderdragons:* "Somebody gets at a dragon while it's still in the egg, and out comes that. Eight legs and no brains. When it opens its mouth, you move, because there are live ones in there and they come out hungry."
+- *Playing a cultist:* "I'm a cultist. I stink of incense and I pushed my sister down a well. The Spider Queen smiles on you. Well, go on, say it back. No, you look like you're going to cry. Again."
+- *On Lolth's people:* "Everyone thinks they're lunatics. I've had supper with a few of them, and mostly they argued about who sat where. Watch the priestesses, though."
+- *Goodbye:* "Right, off you go. And no lamps, I mean it."
+- *Praise:* "Huh. Show me how you did that."
 
-## "Mordenkainen"
+## Mordenkainen
 
-**What changes:** fewer lectures. He's a man who has given a lot of orders and finds explaining them tedious. Everything is short, practical and slightly rude, and he's better company with Anya than with anyone else. Nothing in the lines hints at Kas beyond the one tell.
+**How he talks:** short, practical and a bit rude. He's given a lot of orders and finds explaining them tedious. Only Anya gets more than two sentences without asking twice. Nothing here hints at Kas beyond the one tell.
 
-- *The tell (after he tugs his collar):* "Well enough. Sit them down and let's begin."
-- *The plan:* "We can't touch him. Fine. He's standing on something, though, isn't he? So kick it out from under him. One leg at a time, if we have to."
-- *Why them:* "Because it lights up when you're near it and goes out when you're not. I've been staring at that table for three weeks and it's never once done that for me."
-- *Practical advice:* "Count the doors before you count the people. And know which one you're leaving by, because you'll be leaving in a hurry."
-- *On the web:* "When it's dead, burn the web. All of it. I know you'll be tired. Burn it anyway."
-- *To Anya:* "That's a good question. Everyone else asks me what it does, and you want to know why it stops. Sit down, this'll take a while."
-- *If Anya mentions meeting him:* "Hyalma's girl. Yes. You asked too many questions. Don't stop." *(from your Kas timeline, unchanged)*
-- *About the man in gloves:* "So somebody else wants him dead. I'd like to buy that man a drink."
-- *If accused:* "You've known me one evening and you don't like me. Join the queue, it starts with her."
+- *The tell (after he tugs his collar):* "Well enough. Sit them down and let's begin." *(unchanged)*
+- *The plan:* "He has generals. They do the work, and he sits behind them where we can't get at him. So we kill the generals. It'll be unpleasant."
+- *Why them:* "That light's been dead since the day I got here. You lot fell in, and look at it now. I couldn't tell you why."
+- *Practical advice:* "Find the way out first. Before you talk to anybody, before you touch anything. I've buried a lot of people who were going to look for it later."
+- *On the web:* "Don't leave it hanging there. Get a torch to it, all of it, and stand and watch it till it's out. Don't walk off while there's any of it still burning."
+- *To Anya:* "Say that again? Huh. No, go on, what made you think of that? Bring the lamp over here. The rest of you can go to bed."
+- *If Anya mentions meeting him:* "Hyalma's girl. Yes. You asked too many questions. Don't stop." *(unchanged)*
+- *About the man in gloves:* "So he paid to find out which night Vecna's people would be busy. He's after the same thing we are, then. I'd want a look at him before I trusted him."
+- *If accused:* he gives the answer that's already in your Kas timeline: "You've known me an afternoon, and you find me unpleasant. So does everyone. Obviously I must be plotting something."
 
 ## Malaina van Talstiv
 
-**What changes:** almost nothing. She was already the most natural speaker of the eight. She's a bit looser now, she interrupts herself with housekeeping, and she never sums anything up.
+**How she talks:** warm and easy, with half her mind on the housekeeping. She asks about the boring part of a story, because that's the part that gets people killed.
 
-- *Coming home:* "Whose boots are these? There's boots all over my hall. Oh, hello. You're them, are you? Has she fed you?"
-- *Hearing the story:* "Hang on, go back. Who opened the door? No, I know what was behind it, I'm asking who opened it."
-- *About her old work:* "I killed people for money, and then I stopped. Do you want the last of this pie?"
-- *Overheard, to Alustriel:* "I don't know, love. Something's not right about him. I've had that man at my table for, what, twenty years? And he's... I don't know. I can't put my finger on it."
-- *Overheard, a little later:* "Maybe I'm being daft. But I wouldn't have him behind me on a stair."
-- *Asked straight out by the party:* "I don't love it. That's all I've got, so don't go making anything of it."
+- *Coming home:* "I could hear you lot from the garden. No, don't get up. Is that my chair? Stay there, stay there, I'll have the other one."
+- *Hearing the story:* "Wait, so you were in with the cells by then? And who had the keys? Sorry. I'd have gone for the keys, that's all, I'm just picturing it."
+- *About her old work:* "It was mostly waiting about. You'd be on some roof the whole night, and then you'd go to stand up and your legs had gone. Pass me that, would you?"
+- *Overheard, to Alustriel:* "He doesn't hum. Have you noticed? He always used to hum when he was reading, it drove me up the wall, and I haven't heard it once since he got here."
+- *Overheard, a little later:* "I know he's tired. We're all tired. I'm only telling you I've started locking our door."
+- *Overheard, after that:* "He goes so still when somebody's talking. I looked up from the carving the other night, and he was just... I don't know, love. I put the knife down."
+- *Overheard, last:* "And he made that joke, about your three. I've told worse ones, gods know. But he was watching to see if you'd laugh."
+- *Asked straight out by the party:* "He's been a bit off, that's all. I couldn't tell you what it is. Eat your supper."
 
 ## Gertrude
 
-**What changes:** less broken phrasing. She talks slowly and plainly, like someone who has worked nights for years, and she only comes apart at the one place that hurts. Her size is never the joke.
+**How she talks:** slowly and plainly, like somebody who has walked guard at night for years. She only comes apart in the one place it hurts. Her size is never the joke.
 
-- *When they find her:* "If it's time, can you just do it? I'd sooner not have the talk first."
-- *When she understands:* "You're not them. You're... hang on. You're not with them?"
-- *Her secret:* "Rocks told me. My friend, Rockzanna. She said there's two of the bosses at the camp that belong to this lot, and they're going to let them in one night and that'll be everybody. And she made me swear. So I didn't say anything. I went back to work. I had three weeks and I just kept going to work."
-- *About her caravan:* "Nine of us. I can tell you their names if you want. Nobody's asked."
-- *About the dead elf:* "I say goodnight to him. I don't know what his lot say, so I just say goodnight."
-- *With her club back:* "All right. That's better. Which way?"
-- *As the prisoner at feeding time:* "Do I struggle? I could struggle a bit."
-- *On the cult:* "Fucking spider-worshipers."
+- *When they find her:* "Is it my turn? I thought I had one more night."
+- *When she understands:* "Why are you whispering? You're not... are you not with them?"
+- *Her secret:* "I knew about it. Rockzanna found out and she told me, there's two of the ones in charge up at the camp who belong to these people. Some night they'll open the gate, and anybody who won't pray to the spider gets killed. She made me swear. So I swore, and I went to work. Three weeks I walked next to that wagon, with all of them asleep in the back, and I never said a word to any of them."
+- *About her caravan:* "There were nine of us. Hob did the cooking, and he was awful at it. I can do you all the names, if you've got time."
+- *About the dead elf:* "He was here before me. I talk to him a bit, nights. I never found out his name."
+- *With her club back:* *(to the club)* "There you are." *(to the party)* "Is it this way out?"
+- *As the prisoner at feeding time:* "Should I cry? I can't do it on purpose."
+- *On the cult:* "They pray all day, and then they come down here and spit in the soup. Bastards."
 
 ## Ylellith
 
-**What changes:** she drops the priestly sentences. She's a housekeeper guarding a room nobody else is allowed to enjoy, and she's missing an arm and won't discuss it.
+**How she talks:** she's keeping a room nice for somebody important. She's soft with the beast and sharp with everybody else, and she's losing track of what it's cost her.
 
-- *Seeing them (shrieked, in Abyssal):* "Not in here! Not in here! Who let them in here?"
-- *To Ker-arach, while it's up in the web:* "There, there. There, see? Company."
-- *About the arm:* "That is none of your concern."
-- *To someone tangled in the web:* "Don't pull at it. You'll only have me up there mending it all night."
+- *Seeing them (shrieked, in Abyssal):* "Out! Out! Get your feet off her floor!"
+- *To Ker-arach, while it's up in the web:* "Supper, my love. No, don't play with it."
+- *About the arm:* "I put it down somewhere."
+- *To someone tangled in the web:* "Now look what you've done. That took me a week."
 - *When it turns bad:* she says nothing at all, and goes.
 
 ## Maaltok
 
-**What changes:** still dim, still short sentences, but he's lonely as well as bored, and he has opinions about the job. Broken grammar only where it's funny to say aloud.
+**How he talks:** short, with words missing. He's not clever and he's very lonely, so he's rude for about ten seconds and then doesn't want anybody to leave.
 
-- *First words:* "What you want? This is prison."
-- *The rule:* "No chit, no prisoner. Chit has black wax on. You got black wax?"
-- *The cells:* "That one's cyclops. She's all right. That one's dead. That one's dead too, but nobody come for him. That one never shuts up."
-- *On Sril:* "All day. All day he prays. I put head in bucket so I don't hear him. Then I can't hear anything, and they say, Maaltok, why you got bucket on head?"
-- *Offered an arm-wrestle:* "What, now? With you? Oh, yes. Yes, yes, yes. Wait. Let me put down keys."
-- *Losing:* "Again."
-- *When Sril goes quiet:* he listens for a while, and his lip starts to shake. "You hear that? No. Me neither."
-- *A real fight:* "Finally! Finally, you beautiful little bastards!"
+- *First words:* "Is it food? No. Who's there? You're not food."
+- *The rule:* "You bring chit? Little paper, blob of black on it. I don't open nothing without the black."
+- *The cells:* "First one's cyclops. She cries, but quiet. Then there's dead elf. Then dead bugbear, he was here when I came. Then Sril."
+- *On Sril:* "He wakes up and he sings. Then he prays. Then he says sorry, was that too loud, and he says that loud as well."
+- *Offered an arm-wrestle:* "You and me? Now? Nobody ever... yes. Sit down, sit down. Which arm? I got a good arm and the other one."
+- *Losing:* "No. That was the wrong arm."
+- *Winning:* "Ha! Did you see that? Nobody saw that. You tell them in the kitchen."
+- *When Sril goes quiet:* "Is he dead?" He listens. "No, he's breathing. He's just stopped. Oh, that's nice."
+- *A real fight:* "Yes! Come on! Come on, then!"
 
 ## Sril Brayspoke
 
-**What changes:** he keeps his "Sril" and his "yes?", with fewer slogans. He's happy, eager and chatty, and that's what is wrong with him.
+**How he talks:** he calls himself Sril and hangs a "yes?" on things. He's cheerful, helpful and glad of the company, and that's what is wrong with him.
 
-- *When the door opens:* "Is it finished? Did Sril pass? Oh, he knew it, he said to the wall, he said, any day now."
-- *About the cell:* "It's a lovely cell. There's one a lot worse. Sril's had it."
-- *About what he did:* "He thought she was a spill. He got the brush. It was a big spill, yes? Anybody would have got the brush."
-- *Told that silence is part of the test:* "Oh. *Oh.* Oh, that's clever." And then nothing, with both hands over his mouth, beaming.
-- *When he learns who they are:* "Bad people! Bad people in here! Sril found them! It was Sril who found them!"
+- *When the door opens:* "Is it today? Sril's ready, he's been ready since breakfast. Should he bring the blanket?"
+- *About the cell:* "It's dry on this side, yes? And you can hear the keys go past, so there's always somebody. Sril's been very lucky with his cell."
+- *About what he did:* "She was on the floor, yes? All yellow, and she'd gone right into the cracks. So Sril fetched the brush, and he did the edges first."
+- *Told that silence is part of the test:* "Quiet? The whole time? Oh, that's a hard one. Is it starting now?" And then nothing, with his lips pressed shut.
+- *When he learns who they are:* "They're not ours! Somebody come! Sril was nice to them, and they're not ours!"
 
 ## The passing speakers
 
-These have a scene each and no entry, so they don't need your approval as voices. They're here so you can hear the joke the chapter runs on. The silk hums at a lie, so everyone in the building has learned to tell the truth nastily.
+These have a scene each and no entry. The silk hums at a lie, so everyone in the building has learned to tell the truth nastily.
 
-- *Makubli, about Torkner:* "I've never seen him run from a fight. I've never seen him at a fight, so I couldn't say."
-- *Torkner, about Makubli:* "He's very loyal. Ask anyone he's worked for. There's a lot of them."
-- *Jolera, asking for someone to go in first:* "Would anyone be honored to lead the way? Anyone? Would anyone be prepared to say they'd be honored?"
-- *Fernitha, with a contract:* "Sign here, here, and there to say you weren't forced. I know. It's just the form."
-- *Fernitha, to Rudolph, low:* "You've signed with somebody already. Don't look round. I can't poach you, so stand over there where I'm not tempted."
-- *Raina Kairls, the last voice in the web:* "...no, he never said who he was and I never asked him twice. He kept his gloves on the whole time, even counting out the money. I'd have sold him the lot, names, tunnels, all of it. He didn't want any of that. He just wanted to know what night."
+- *Makubli, about Torkner:* "I've put his name forward for every post that's come up. Every one. They were all a long way off."
+- *Torkner, about Makubli:* "He cleans that sword every night. I've never seen any blood on it, but he does clean it."
+- *Jolera, asking for someone to go in first:* "Somebody has to walk in first. I'm not going to say I'd be glad to, you'd all hear it. Bromtok, you told us you weren't frightened. Say it again."
+- *Fernitha, with a contract:* "That copy's yours, that one's mine, and the last one goes home with me. You can read it if you like. Nobody does."
+- *Fernitha, to Rudolph, low:* "Not you, dear. Somebody's got your name on a page already. I don't know whose page it is, and I don't want him thinking I've been at it."
+- *Raina Kairls, the last voice in the web:* "...paid me up front every time, and he never tried to beat me down. I did ask who he was. He put another coin on the table, so I stopped asking. And he wouldn't take his gloves off, sat right in front of the fire and all, I thought he'd got something wrong with his hands. He didn't want names. I'd have given him names. He just wanted to know what night we were doing it."

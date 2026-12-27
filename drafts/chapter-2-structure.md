@@ -449,7 +449,7 @@ The sanctum's *Nondetection* covers everyone in it. Inside, a Divination spell a
   2. **Malaina.** She comes home that evening, feeds everyone and makes them tell it from the start.
   3. **The man in gloves.** If a character mentions him in front of "Mordenkainen", Tasha jokes and asks him to show his. He holds them up. Then somebody else wants Vecna dead, and he would like to meet him. It is not a tell. An accusation gets the Quirks answer (`kas-timeline.md` section 5).
   4. **The stone, first night.** It speaks: "Report." If somebody answers, the stone replies as follows. If somebody answers as a cultist, the voice asks them to say it again, once, and goes quiet (proposed). If somebody answers as themselves, the voice says nothing and the stone goes cold (proposed). If nobody answers: "I see." Mark **STONE ANSWERED** if any character speaks into it.
-  5. **Malaina and Alustriel's private talk.** Later that night. A character who is paying attention or actively spying, at the foot of the southwest stair in S1, who succeeds on Wisdom (Perception) DC 18, hears what her voice file gives her to say about him. Alustriel takes the worry seriously and promises to watch him.
+  5. **Malaina and Alustriel's private talk.** Later that night. A character who is paying attention or actively spying, at the foot of the southwest stair in S1, who succeeds on Wisdom (Perception) DC 18, hears the four remarks her voice file gives her about him. Alustriel takes the worry seriously and promises to watch him.
   6. **The fourth morning.** A courier from Silverymoon brings news of the camp. Four versions:
 
 | Version | Marks | What arrives |
@@ -1009,5 +1009,5 @@ Other endings: version B is a broken council with Gertrude kept or freed too lat
 ### Other questions
 
 - **Fernitha** has no entry (A9). Confirm she stays a one-scene speaker.
-- **Lines waiting for approval** in `drafts/chapter-2-voices.md` replace four fixed ones when you approve them: Ylellith's alarm, Malaina's overheard words, and what Mordenkainen says about the man in gloves and when accused. The entries and `kas-timeline.md` section 5 then change to match.
+- **Lines waiting for approval** in `drafts/chapter-2-voices.md` replace some fixed ones when you approve them, among them Ylellith's alarm and what Malaina is overheard saying. The entries then change to match. The collar line, "Hyalma's girl" and the answer to an accusation stay as `kas-timeline.md` has them. Malaina's overheard line adds a small fact: the real Mordenkainen hums when he reads.
 
