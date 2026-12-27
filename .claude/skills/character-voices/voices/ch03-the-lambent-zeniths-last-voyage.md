@@ -258,7 +258,7 @@ The pattern is "Look.", a plain observation, a grounded detail he has counted, a
 |---|---|---|---|
 | Sentence | About 17 words, formal and complete | About 12, quick and teasing | About 11, flat offers and orders |
 | Register | Ledger, exact | Soldier's banter | Galley and deck |
-| Tempo | Slow, pauses before numbers | Fast, slows for what he means | Steady, hands busy |
+| Tempo | Slow, pauses before numbers | Fast, slows for what she means | Steady, hands busy |
 | Directness | Circles, then confides in a murmur | Joke first, point second | Blunt, then silent |
 | Swearing | Stingy, Plain, Clipped | Casual, Colourful, Phrase | Casual, Pearls, Phrase |
 
