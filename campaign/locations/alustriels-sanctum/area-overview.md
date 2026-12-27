@@ -26,7 +26,7 @@ Polished marble covers the first floor across S1 and S2, flagstones pave S3, and
 
 ### Inhabitants
 
-The sanctum houses the Wizards Three during Chapter 2:
+The sanctum is home to the Wizards Three from Chapter 2 onward (and the party's hub between chapters through Chapter 8):
 
 - **Alustriel Silverhand**, the host and a Chosen of Mystra.
 - **Tasha**, the younger version of the archmage, working out of S1 and S6.
@@ -37,7 +37,7 @@ No servants live here. Alustriel keeps the tables stocked with meals, tea, and f
 
 ### Enemies
 
-None during Chapter 2. The sanctum is safe ground.
+None before Chapter 9. The sanctum is safe ground across the campaign until Kas's betrayal.
 
 ### Rests
 
@@ -59,7 +59,7 @@ The following features govern how the party enters, leaves, and prepares inside 
 
 > [!exploration]**The Map Table & The Loan Shelf**
 >
-> The slanted table in the southeast corner of **S3: Workspace** holds a brass disc inscribed with the planes as concentric rings. One white light glows in the Underdark; it brightens when a character carrying Vecna's Link touches the disc and goes dark when all Linked characters step away.
+> The slanted table in the southeast corner of **S3: Workspace** holds a brass disc inscribed with the planes as concentric rings. During Chapter 2, one white light glows in the Underdark; it brightens when a character carrying Vecna's Link touches the disc and goes dark when all Linked characters step away. In later chapters, the disc tracks each new general's location in the same way.
 >
 > Cabinets on the north and east walls of S3 hold eight magic items on loan, each tagged in Alustriel's handwriting. Every character may take one item for the campaign. Alustriel does not ask for them back.
 
@@ -80,4 +80,4 @@ The following features govern how the party enters, leaves, and prepares inside 
 | **S7: Guest Room** | 20 by 20 ft (one floor up, SE) | Spiral stair SE down to S3 |
 | **S8: "Mordenkainen"** | 20 by 20 ft (two floors up, NE) | Spiral stair SE down to S3 (*Arcane Lock*, DC 30) |
 
-The party arrives here in **The Answer to a Wish** and uses these rooms across Chapter 2; each event page covers scene timing.
+The party arrives here in **The Answer to a Wish** and returns between chapters for the rest of the campaign, using the sanctum as their home base in Sigil. Each chapter and Sigil Interlude covers its own scenes here.
