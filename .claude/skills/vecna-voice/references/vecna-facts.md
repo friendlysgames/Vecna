@@ -97,6 +97,7 @@ Exandria's gods are the multiverse's gods under local names. One god, many names
 - **Kas's epithet is "the Betrayer"** (DM 08, DM 09, the bible). "The Destroyer" stays as his second title (user ruling, session 5). NPC entries carry a **Background** section after the intro (user ruling, session 5).
 - **Alustriel's Silverymoon tenure has no stated length.** The files disagree (decades, over a century, centuries). Say only that she was High Mage of Silverymoon.
 - **No quotation marks around Mordenkainen in narration** (user ruling). Boxed text, stage directions, Overviews, Summaries and narrative prose say plain Mordenkainen.
+- **Characters look like their official art** (user ruling). Before describing any character, read `drafts/plans/character-art.md`, which says what each portrait shows. If a character isn't in it, look for published art first. Describe what the picture shows in our own words, and never put the image in the repository.
 
 ## Exandria (user rulings)
 

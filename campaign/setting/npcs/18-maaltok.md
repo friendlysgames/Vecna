@@ -8,7 +8,7 @@
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Underdark and Web's Edge**, **Lolth's Forces**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
 
-Maaltok is a nalfeshnee, a hulking demon nine feet tall, with a boar's face, yellowed tusks, folded bat wings and a hide the greenish gray of stagnant water. He guards the prison cells of Web's Edge with a trident, and from its tines hangs a ring of iron keys that opens all four doors. He once served the demon lord Graz'zt and left him for Lolth after Graz'zt suffered setbacks in the Abyss, and he now takes his orders from the priestesses. Nobody at the sanctum trusts a recent convert who changed masters for advantage, and the dullest post in the building fell to him as a result. He is dim and bored, and he resents the work with a steadiness that the cultists have learned to hear through the iron door.
+Maaltok is a nalfeshnee, a hulking demon nine feet tall, with a boar's face crowded with yellowed tusks, curling horns, folded bat wings and a shaggy blue-black hide. He guards the prison cells of Web's Edge with a trident, and from its tines hangs a ring of iron keys that opens all four doors. He once served the demon lord Graz'zt and left him for Lolth after Graz'zt suffered setbacks in the Abyss, and he now takes his orders from the priestesses. Nobody at the sanctum trusts a recent convert who changed masters for advantage, and the dullest post in the building fell to him as a result. He is dim and bored, and he resents the work with a steadiness that the cultists have learned to hear through the iron door.
 
 ## Background
 

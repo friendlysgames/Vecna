@@ -23,7 +23,7 @@ If the door is opened, read the following aloud:
 When the party reaches the cell at the end of the passage, read the following aloud:
 
 > [!readaloud]
-> The cell is an old crypt, fifteen feet by ten, with a stone coffin open along the far wall. Its lid leans against the stone beside it, and the whole face of the lid is covered in chalk, in three columns of tally marks. The coffin is heaped with gray blankets, and a tangle of black hair rises above the rim, followed by a pale face. A plate by the wall holds two heels of bread. The woman looks at each of you in turn and her lips move.
+> The cell is an old crypt, fifteen feet by ten, with a stone coffin open along the far wall. Its lid leans against the stone beside it, and the whole face of the lid is covered in chalk, in three columns of tally marks. The coffin is heaped with gray blankets, and a tangle of black hair rises above the rim, followed by a woman's dark brown face. A plate by the wall holds two heels of bread. She looks at each of you in turn and her lips move.
 >
 > > "One, two, three... you're not the bread. There's two of them when it's the bread. Who are you?"
 

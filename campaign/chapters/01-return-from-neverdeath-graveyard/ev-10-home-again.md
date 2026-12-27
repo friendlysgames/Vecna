@@ -84,7 +84,7 @@ Every freed prisoner is home. Umberto's note comes on the first evening, Sarcell
 If **Umberto Freed** is marked, a footman delivers a note on the first evening asking the party to supper at Umberto's townhouse in the City Core. If the party doesn't go, the footman comes back with 200 gp for each character, and any account Umberto still holds stays untold. If the party goes, read the following aloud:
 
 > [!readaloud]
-> The overturned chair in the sitting room is back on its legs. The books from the study floor have been pushed into a pile with a plate on top. In the kitchen, a bright stove has a new pot on it, and the table is set for as many as can fit. Umberto opens the door in a dry coat with his beard brushed and a napkin tucked into his collar already.
+> The overturned chair in the sitting room is back on its legs. The books from the study floor have been pushed into a pile with a plate on top. In the kitchen, a bright stove has a new pot on it, and the table is set for as many as can fit. Umberto opens the door in a dry coat with his gray hair combed flat and a napkin tucked into his collar already.
 >
 > > "You're early! Good, so am I. Come in, sit down, there's soup, and it's *hot*. I've been standing over that pot since noon like a dog at a butcher's. Does everybody eat onions? I didn't think to ask."
 

@@ -149,6 +149,7 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 - **Ask before resolving conflicts.** Where files disagree (see Known Gaps), present the options and a recommendation instead of choosing.
 - **Boss and encounter work** goes through `boss-design` and `cr2-encounter-builder`. Bruising for normal fights, Bloody for generals, harder for Kas and Vecna. Generals have 2 phases, Kas 3, Vecna 5 (user ruling, session 10). Load `boss-design`, `dnd-monster-designer` and `dnd-monster-converter` before designing any boss, the concept in a plan included (user ruling).
 - **Never assume a player's action** (user ruling, session 10). No page says what a player character thinks, feels, asks or does. Write possible actions as "if", with a result for doing nothing.
+- **Characters look like their official art** (user ruling). Read `drafts/plans/character-art.md` before describing anyone. The images themselves stay out of the repository.
 - **Treasure and Kas's tells** follow `drafts/treasure-plan.md` and `drafts/kas-timeline.md`. Read both before writing any chapter or Interlude.
 - **Chapters are written in order from Chapter 1,** with each Interlude between the chapters it separates (user ruling, session 10).
 - **Plan before drafting.** Agree an outline for a chapter or section before writing its prose.
