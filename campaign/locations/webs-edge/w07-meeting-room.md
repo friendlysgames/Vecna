@@ -86,7 +86,7 @@ If a character says yes, the party has volunteered, as below. If anyone says no,
 
 ### Volunteering
 
-If a character says that the party will lead the way into the camp, read the following aloud:
+A character with the Link can say that the party will lead the way into the camp, and the thread stays silent whether they mean it or not. While the area is ON WATCH, that takes a successful DC 20 Charisma (Deception) check, with Advantage because of the thread, and a failure is a slip. When the offer is believed, read the following aloud:
 
 > [!readaloud]
 > > "Say that again, please, all of it, so that we can hear."
@@ -95,7 +95,7 @@ If a character says that the party will lead the way into the camp, read the fol
 >
 > > "Bloody hell. They mean it."
 
-The thread stays silent for any character with the Link, whatever the character intends. While the area is ON WATCH, the character needs a successful DC 20 Charisma (Deception) check, and a character with the Link has Advantage on it. On a success, read the following aloud:
+Then read the following aloud:
 
 > [!readaloud]
 > > "Give them the map. Give them the names, they'll need the names. Vundrick and Molgara. They run the place, and they'll open the gate when they hear two knocks and then one. We'll be right behind you."
@@ -112,7 +112,7 @@ Jolera asks and gives the orders, and the voice between is Bromtok's. The counci
 >
 > Any character who burns the plans destroys them, and the flame is a light and a slip. Mark **COUNCIL BROKEN**.
 
-If a character sets a flame to the plans or lights a lamp, read the following aloud:
+If a character sets a flame to the plans, read the following aloud:
 
 > [!readaloud]
 > > "Something's burning."
@@ -169,7 +169,7 @@ Jolera slaps the thread over the table, and the council attacks. Roltharni and S
 >
 > Fernitha (Lawful Evil, Erinyes, she/her) :: A devil who does the cult's paperwork and takes a share of every soul that converts.
 >
-> Fernitha sits at the end of the table with a stack of contracts in triplicate. She wears black armor and a tall horned helm, with red feathered wings folded behind her and a wide smile, and she is cheerful and thorough with everyone. She is neither for the council nor against it. She uses the statistics of an **Erinyes**, and she sells chits and signs for whoever has paid.
+> Fernitha sits at the end of the table with a stack of contracts in triplicate. She wears black armor and a tall horned helm, with red feathered wings folded behind her and a wide smile, and she is cheerful and thorough with everyone. She is neither for the council nor against it. She uses the statistics of an **Erinyes**, and she sells chits to whoever can pay.
 
 If a character asks her for a chit, read the following aloud:
 
@@ -186,7 +186,7 @@ The chit takes one prisoner out of W6 on one trip to **W12: Sacred Web Hall**. M
 When Rudolph comes within arm's reach of her table, Fernitha speaks to him alone. Read the following aloud to Rudolph's player:
 
 > [!readaloud]
-> The winged woman leans across her forms and drops her voice so that the others can't hear.
+> Paper rustles, and a cheerful voice says this close to your ear, too low for the others to hear.
 >
 > > "Not you. You've signed with somebody. I can see it from here, whoever he is, he's got dreadful handwriting."
 

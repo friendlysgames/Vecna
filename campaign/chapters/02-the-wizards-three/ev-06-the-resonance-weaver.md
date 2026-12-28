@@ -70,7 +70,7 @@ If a character has Darkvision, read the following aloud:
 If **FEEDING TIME** is marked, the party walks into the hall with a prisoner on a chit, and Ylellith takes it for the ordinary feeding. The party chooses where each character stands in the hall before initiative is rolled. Ylellith is Surprised, so roll her Initiative (+8) with Disadvantage. Read the following aloud:
 
 > [!readaloud]
-> A voice speaks from the foot of the web, level and unhurried, without turning toward you.
+> A voice speaks from the foot of the web, level and unhurried.
 >
 > > "Is that for today? Bring it here. No, closer, it won't come down for—"
 
@@ -177,7 +177,7 @@ Read this once. After that, a lie shakes the web whenever it is told, and the ne
 Ylellith has three more lines, and she says each once. On her second turn, if she is alive, she says the first softly to Ker-arach. Read the following aloud:
 
 > [!readaloud]
-> > "There you are. Come and see what they've brought."
+> > "There you are. Look what they've brought."
 
 If a character is Restrained in the web on any of her turns, read the following aloud:
 

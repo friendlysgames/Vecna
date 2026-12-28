@@ -102,12 +102,12 @@ CHAPTER 3  The Lambent Zenith's Last Voyage
 - **A slip.** The first slip in a room makes its people watch, and the second rings the alarm if anybody there will ring it.
 - **An alarm.** The pair takes the outer doors at the end of round 3. At the end of round 5 one more group answers, Maaltok for the south half and the council for the north half. Nobody else comes.
 - **Caught.** The party wakes in the cells. It can arm-wrestle Maaltok for the keys, rely on Gertrude's shoulder or wait for feeding time at hour eight.
-- **Into W12.** Three doors lead there, and a fourth way is feeding time.
+- **Into W12.** There are three ways in, and a party that brings a prisoner on a chit arrives at feeding time.
 
 ### Event 6: The Resonance Weaver
 
 - **Feeding time.** If the party walks in with a prisoner on a chit, Ylellith is Surprised.
-- **The strands.** Cut or burned, a strand stays down. Burning the southwest strand kills the captives.
+- **The strands.** In the first phase Ker-arach respins any strand that is cut. In the second, a strand that is cut or burned stays down. Burning the southwest strand kills the captives.
 - **The captives.** Freed alive, Nomi and Plink mark **MINERS FREED**.
 - **The party falls.** The survivors wake in cocoons two hours later and the fight begins again.
 - **The party runs.** Ker-arach keeps its phase and its Hit Points until the party finishes a Long Rest.
