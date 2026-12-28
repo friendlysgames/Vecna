@@ -39,7 +39,7 @@ A chit gets one prisoner let out of W6 with Maaltok's blessing, for a trip to W1
 
 - **Fernitha** in W7 sells one for 50 gp and the signature of a witness. The witness is Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign.
 - **The desk in W10** holds blanks, and a character who marks one with black wax from W3 has a chit. The desk is trapped.
-- **No chit at all.** Maaltok can be talked past with a Deception check, beaten at arm-wrestling or left alone once Sril has gone quiet. All three are in **W5: Guardian Chamber**.
+- **No chit at all.** Maaltok can be talked past with a Deception check, robbed of his keys, which is easier once he has lost at arm-wrestling, or left alone once Sril has gone quiet. All three are in **W5: Guardian Chamber**.
 
 Most parties take the second or third way, because the first costs gold and a trip to a witness and back. If a party wants to take Gertrude or Sril, a chit signs them out, and Gertrude can hold W11 while the party is in the hall.
 
