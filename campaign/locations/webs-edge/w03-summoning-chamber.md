@@ -81,7 +81,7 @@ If a candle is out when the last word comes, read the following aloud:
 > [!readaloud]
 > The demon rises out of the star with its head turned toward the dead candle.
 >
-> > "Who did that? Who was—"
+> > "Who did that?" says Grottenelle. "Who was—"
 >
 > A claw closes around her middle, and the star flares and goes dark. The demon and the small woman are gone, and the room smells of scorched stone.
 

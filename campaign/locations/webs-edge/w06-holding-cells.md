@@ -93,7 +93,7 @@ At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If 
 >
 > > "Sorry about this. I am, really."
 > >
-> > "I'd tell you that it's quick, but you'd hear the thread."
+> > "I'd tell you that it's quick," says the woman, "but you'd hear the thread."
 
 The woman is Jolera, and the one with the key is Ott. If Ott comes alone, he says only his own line. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
 

@@ -30,7 +30,7 @@ When a character stops at the gap or steps into the room, read the following alo
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> Two men are kneeling on either side of a squat stone altar, close enough to touch. One is a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. The other is a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with silver legs. A single thread of silk hangs over the altar between them.
+> Two men are kneeling on either side of a squat stone altar, close enough to touch. One is a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. The other is a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with little metal spider legs. A single thread of silk hangs over the altar between them.
 
 ### Passing the Gap
 
@@ -138,7 +138,7 @@ Makubli goes back to his side of the altar and prays. He asks the party nothing 
 
 ### The Fight
 
-The fight begins when a character attacks either man, or when the check to set them on each other fails. Read the following aloud:
+The fight begins when a character attacks either man, or when the check to set them on each other fails. If the party has told them a cover story, read the following aloud:
 
 > [!readaloud]
 > The hobgoblin has his sword out, and he's staring at the thread over the altar.

@@ -143,7 +143,7 @@ Mordenkainen has been standing near the cabinets on the north wall, and he opens
 >
 > Alustriel takes it from him and holds it out to you, with the chimes hanging still.
 >
-> > "This is the Chime of Exile. You can ring it once in a day, and the creature you ring it at goes back where it belongs. I would like you to have it for Vecna, when it comes to that."
+> > "They call it the Chime of Exile, and it can be rung once in a day. The creature you ring it at goes back where it belongs. Please keep it for Vecna, when it comes to that."
 >
 > > "For him," says Mordenkainen. "Not for the first ugly thing you meet."
 
