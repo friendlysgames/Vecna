@@ -86,7 +86,7 @@ The *Sending Stone* hangs at the foot of the web. Taking it puts a character wit
 
 ### The Fight
 
-The fight starts when a character steps into the hall, or when the party is walked in. **The Resonance Weaver** Event has the whole fight, the web, the strands and the last voice. If the party leaves the hall without finishing it, nobody follows.
+The fight starts when a character steps into the hall, or when the party brings a prisoner in on a chit. **The Resonance Weaver** Event has the whole fight, the web, the strands and the last voice. If the party leaves the hall without finishing it, nobody follows.
 
 ### Treasure
 

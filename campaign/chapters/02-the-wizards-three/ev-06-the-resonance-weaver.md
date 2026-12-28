@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Combat Event occurs when a character steps into **W12: Sacred Web Hall**, by the bone heap in **W11: Passageway**, by the east doors of **W9: Fodder Chamber** or by the secret door from **W8: Mission Hall**, or when the party is walked in at feeding time. In this Event, the party can:
+> This Combat Event occurs when a character steps into **W12: Sacred Web Hall**, by the bone heap in **W11: Passageway**, by the east doors of **W9: Fodder Chamber** or by the secret door from **W8: Mission Hall**, or when the party brings a prisoner in on a chit at feeding time. In this Event, the party can:
 >
 > - Fight **Ker-arach**, the Resonance Weaver, in two phases, with Ylellith beside it in the first.
 > - Shake the web on purpose with a thrown weight, a lizard or music, and cut the line that Ker-arach drops on.
@@ -336,7 +336,7 @@ If the party leaves Web's Edge without finishing Ker-arach, the council's clock 
 > Mark each outcome that occurs. Later events read them.
 >
 > - **MINERS FREED:** mark when Nomi and Plink are down from the cocoons alive. Read by **A Sack of Salt**.
-> - **GERTRUDE SENT:** mark here if Gertrude was kept until now and leaves right after the web goes slack. Read by **A Sack of Salt**.
+> - **GERTRUDE SENT:** mark here if Gertrude was kept until now. She leaves right after the web goes slack, or when the last character drops. Read by **A Sack of Salt**.
 > - **FEEDING TIME:** marked in **The Spider Queen Smiles on You** and read here. Ylellith is Surprised if it is set.
 
 > [!gamemaster]**Next Steps**

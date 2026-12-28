@@ -12,7 +12,7 @@
 When a character comes through the door from W5, read the following aloud:
 
 > [!readaloud]
-> The air smells of iron and old straw, and under that of something that died a long while ago and has dried out. Close to the door a voice is praying loudly and quickly in a language you don't know. Beneath it, from the far end, a second voice, lower and slower, says the same few words again and again.
+> The air smells of iron and old straw, and under that of something that died a long while ago and has dried out. Close to the door a voice is praying loudly and quickly, and none of it is in Common. Beneath it, from the far end, a second voice, lower and slower, says the same few words again and again.
 
 If a character has Darkvision, read the following aloud:
 
@@ -48,7 +48,7 @@ Each character who was at 0 Hit Points wakes within the hour at 1 Hit Point, and
 To each player whose character wakes in a cell, read the following aloud:
 
 > [!readaloud]
-> You wake on a stone bench with your cheek against cold stone. Your weapons and everything else you carried are gone, and iron bars stand in front of you. Somewhere close by, a voice is praying.
+> You wake on a stone bench with your cheek against cold stone. Your weapons and everything else you carried are gone. The air smells of iron, and somewhere close by a voice is praying.
 
 During the first hour, Maaltok opens the door from W5 and looks in at a caught character. Read the following aloud:
 
@@ -97,7 +97,7 @@ At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If 
 
 The woman is Jolera, and the one with the key is Ott. If Makubli comes in her place, he has her lines, so change "woman" to "man". If Ott comes alone, he says only his own line. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
 
-If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. They get loose as **The Resonance Weaver** describes under If the Party Falls. If only some have been taken, the others can free them the same way as the captives.
+If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. They get loose as **The Resonance Weaver** describes under If the Party Falls. If only some have been taken, the others can free them the same way as the captives. **The Resonance Weaver** starts as soon as a free character steps into the hall.
 
 #### The Clock
 
