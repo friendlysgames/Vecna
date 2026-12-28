@@ -41,7 +41,7 @@ On Ylellith's first turn, read the following aloud:
 If a character understands Abyssal, read the following aloud:
 
 > [!readaloud]
-> > "Get out! Get out, get out, get out!"
+> > "Get out! Get out, get out!"
 
 Nobody comes. She spends the whole of her first turn on it.
 
