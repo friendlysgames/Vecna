@@ -137,7 +137,7 @@ When she reaches the top of the stair, read the following aloud:
 When the bowls are down, read the following aloud:
 
 > [!readaloud]
-> > "Go back. Start with the door."
+> > "Go back. How did you get in?"
 
 She wants the story from the start, and she puts one more question at each of two places in it. She asks each once, and the party's answers are its own. When the telling reaches a fight against more than one enemy, read the following aloud:
 
@@ -302,7 +302,7 @@ Once the news has been read, Alustriel gives each character a small brass key. R
 From now on the street door opens to a key, and the wedge is no longer needed. The party reaches Level 12 this morning. That night the Link pulls for the first time. Read the following aloud to the whole table:
 
 > [!readaloud]
-> Late in the night something behind your eyes turns, slowly, and stops, and you know which way it's pointing. It's a long way off and it's cold there, all silver, and there isn't any ground. When you roll over, it's still pointing the same way.
+> Late in the night something behind your eyes turns, slowly, and stops, and you know which way it's pointing. It's a long way off and it's cold there, all silver, and there isn't any ground. Whichever way you lie, it's still pointing there.
 
 The pull names no place and gives no reason.
 

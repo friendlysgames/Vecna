@@ -17,4 +17,4 @@ The envelopes are empty. The three names belong to the agents Alustriel sent to 
 
 ### A Sack of Salt: Event-Conditional Section
 
-Alustriel writes a letter once she knows something for certain. Dessa Farrow's envelope is gone once her body is home, and the other two are gone if it brought back the gray packs from **W12: Sacred Web Hall**. Any that are left stay on the desk for the rest of the campaign. Leave the missing names out when you read the description.
+Alustriel writes a letter once she knows something for certain. Dessa Farrow's envelope is gone once her body is home, and the other two are gone if the party brought back the gray packs from **W12: Sacred Web Hall**. Any that are left stay on the desk for the rest of the campaign. Leave the missing names out when you read the description.

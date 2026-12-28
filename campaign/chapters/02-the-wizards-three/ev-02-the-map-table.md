@@ -196,7 +196,7 @@ Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**Can you take this Link out of us?**
 >
-> > "I do not know how," says Alustriel. "I will look tonight, and if there is not a way then I will not tell you that there is one."
+> > "I do not know how," says Alustriel. "I will look tonight, and you will have the truth of it at breakfast."
 
 > [!qna]**Lolth's people?**
 >

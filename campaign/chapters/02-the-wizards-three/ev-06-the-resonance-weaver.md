@@ -58,7 +58,7 @@ On Ker-arach's first turn, when the strand tightens, read the following aloud:
 When it drops, read the following aloud:
 
 > [!readaloud]
-> The floor jumps beside you, and a hot, rank breath rolls over your face. Whatever has landed is as long as a barge, and the stone shudders under its legs as it turns.
+> The floor jumps beside you, and a hot, rank breath rolls over your face. Whatever has landed is enormous, and the stone shudders under its legs as it turns.
 
 If a character has Darkvision, read the following aloud:
 

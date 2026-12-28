@@ -36,7 +36,7 @@ The clock is the mantel clock from Anya's house in Neverwinter. It stays in the 
 
 ### Three Archmages
 
-The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tasha sits on the floor against a cabinet, and Mordenkainen stands at the workbench. The spell has thrown Alustriel and Tasha to the floor and used up a single 9th-level spell slot, and that is all it has cost them. The party has landed in front of three archmages who could level the street outside, and they act like it. Read the following aloud:
+The party has landed in **S3: Workspace**. Alustriel kneels beside the ring, Tasha sits on the floor against a cabinet, and Mordenkainen stands at the workbench. The spell has thrown Alustriel and Tasha to the floor and used up a single 9th-level spell slot, and that is all it has cost them. The party has landed in front of three archmages who could level the street outside, and none of the three is worried about the party. Read the following aloud:
 
 > [!readaloud]
 > Brass lamps light a long room of flagstones, with cabinets along the walls and a slanted table in the far corner. A low stone step runs along the foot of a workbench on the east side. Beside the ring kneels a woman with long wavy silver hair, a thin circlet on her brow and a gold staff in her hand that is still smoking at the tip.
@@ -196,7 +196,7 @@ If nobody answers, read the following aloud:
 >
 > > "You need not tell us tonight."
 
-The wizards then answer whatever the party asks, and neither of them presses the point again. If the party says nothing from here to the end of the meal, the scene ends where it began, with the question asked, and **The Map Table** (Event 2) follows.
+The wizards then answer whatever the party asks, and none of them presses the point again. If the party says nothing from here to the end of the meal, the scene ends where it began, with the question asked, and **The Map Table** (Event 2) follows.
 
 > [!qna]**Where are we?**
 >
@@ -236,7 +236,7 @@ The wizards then answer whatever the party asks, and neither of them presses the
 >
 > > "It came with you," says Alustriel. "Is it not yours?"
 >
-> Tasha leans over to look at its face.
+> Tasha squints at its face.
 >
 > > "Is that right, what it says? Is that the time there?"
 

@@ -26,7 +26,7 @@
 | **Supper** | **S4: Lounge** | Alustriel, Tasha and Mordenkainen | Food is left out in S4. |
 | **The Shelf** | **S3: Workspace** | Alustriel | The shelf stays open until the party leaves for Web's Edge. |
 | **Tasha's Lesson** | **S1: Library** | Tasha | In the morning she hands the pins and the card to the first character she sees. |
-| **At the Map** | **S3: Workspace** | Mordenkainen | He gives the same advice at the dais. |
+| **At the Map** | **S3: Workspace** | Mordenkainen | Read his advice from that scene at the dais in the morning. |
 | **The Library** | **S1: Library** | Nobody | The party goes in without the research. |
 | **The Street Door** | **S2: Parlor** | Nobody, then Alustriel | The door stays shut. |
 | **The Locked Room** | **S8: Mordenkainen** | Mordenkainen at night, nobody at supper or in the morning | The door stays shut. |
@@ -69,7 +69,7 @@ Let the table answer. Then read the following aloud:
 Alustriel listens to each answer without pressing for more, and if nobody answers she goes back to her soup. Mordenkainen answers if he's spoken to, briefly, and otherwise leaves the talking to the others. Tasha asks only one thing, of whichever character carries the biggest weapon, and if two weapons are about the same size she asks the character nearest her. Read the following aloud:
 
 > [!readaloud]
-> Tasha leans across the table.
+> Tasha has put her book down.
 >
 > > "Is that heavy? Can I see it? No? All right."
 
@@ -260,7 +260,7 @@ If a character answers him, he lets them finish and says the same. He drops the 
 The party sleeps in the sanctum. **S7: Guest Room** has one narrow bed, and the sofas in **S4: Lounge** are free, and the characters can decide among themselves who sleeps where. Each character who sleeps takes a Long Rest, and nothing in the sanctum disturbs it. Read the following aloud as the party settles in:
 
 > [!readaloud]
-> The fires in the lounge burn down to embers, and the house goes still. Far below, the clock from Neverwinter ticks on the parlor table, and it is the only clock you can hear. In the guest room the lamp is lit, and a gray blanket lies folded on the bed.
+> The fires in the lounge burn down to embers, and the house goes still. Far below, the clock from Neverwinter ticks on the parlor table, and it is the only clock you can hear.
 
 ### If a Character Tries to Expose Him
 
