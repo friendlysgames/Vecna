@@ -27,7 +27,7 @@ When a character comes past the bones from W11, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see an enormous hall with heaps of bones scattered over an open floor, the largest against the southwest wall. Sixty feet ahead the web begins and fills the hall from wall to wall, with four thick strands as wide as ropes running out to the walls. What hangs at its center is deeper than you can make out. Three long bundles hang from the southwest strand, and a wide wet pool shines on the floor at the foot of the web.
+> There are bones everywhere, in heaps, all over an open floor as wide as a market square. Sixty feet ahead the web begins, and it fills the hall from wall to wall, with four thick strands as wide as ropes running out to the walls. What hangs at its center is deeper than you can make out. Three long bundles hang from the southwest strand, and a wide wet pool shines on the floor at the foot of the web.
 
 When a character opens the east doors of W9, read the following aloud:
 
@@ -37,12 +37,12 @@ When a character opens the east doors of W9, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see the underside of the web a long way over your head, with thick strands running off into the dark to either side. Bones lie scattered across the floor under it, and a wide wet pool shines at the foot of the web to the south.
+> You're looking up at the underside of the web, a long way over your head, with thick strands running off into the dark to either side. Bones lie scattered across the floor under it, and a wide wet pool shines at the foot of the web to the south.
 
 If a character comes through the secret door from W8 and has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a bare pocket of floor, with the web filling the hall beyond it and a thick strand anchored in the wall at your shoulder. The strand trembles faintly, and a dry sound of rubbing comes from along its length.
+> The door lets out on a bare pocket of floor, with the web filling the hall beyond it and a thick strand anchored in the wall at your shoulder. The strand trembles faintly, and a dry sound of rubbing comes from along its length.
 
 ### The Captives
 

@@ -10,7 +10,7 @@
 If a character has Darkvision or reaches the bench, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a slender figure on the bench with its arms folded across its chest and its pointed ears bare. The robe has dried stiff, and a small symbol on a chain rests on the breastbone.
+> Somebody slender is lying on the bench with their arms folded across their chest and their pointed ears bare. The robe has dried stiff, and a small symbol on a chain rests on the breastbone.
 
 > [!exploration]**The Holy Symbol**
 >

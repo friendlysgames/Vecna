@@ -19,7 +19,7 @@ When a character comes through the gap from W11, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a long, low room with bedrolls along the west wall, each with a small chest at its foot. A desk stands against the east wall with its drawers shut. In the southeast corner a fifth bedroll lies neatly made, and a narrow gap in the south wall opens on a second room.
+> Four bedrolls lie along one wall of a long, low room, each with a small chest at its foot. A desk stands against the east wall with its drawers shut. A fifth bedroll lies by itself in the far corner, neatly made, and beside it a narrow gap leads through to the voices.
 
 ### The Dining Room
 
@@ -35,7 +35,7 @@ When a character comes to the gap in the south wall, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a narrow room with a long table laid for five. At it sit three grimlocks, a broad one with a stoop and big hands, a thin one with a pinched face and a very old one in a shawl. All three have sightless white eyes and turn their faces toward you. A pot stands on the table, and a nook in the far corner is hung with sacks.
+> Three grimlocks are sitting at a long table laid for five, a broad one with a stoop and big hands, a thin one with a pinched face and a very old one in a shawl. All three have sightless white eyes and turn their faces toward you. A pot stands on the table, and a nook in the far corner is hung with sacks.
 
 The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, who carries things for the cult, and Blan is the thin one. Old Nessa is the old one, and she has run the kitchen longer than either of them has worked there. The servants are kind and wary and ashamed, and they say the little they have to say in half-truths like every cultist in Web's Edge. Any cultist topic in the Area Overview can be put to them.
 

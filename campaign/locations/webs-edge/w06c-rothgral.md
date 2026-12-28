@@ -9,7 +9,7 @@
 If a character has Darkvision or reaches the bench, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a huge shaggy figure curled on its side on the bench, facing the back wall. Scratches in rows of five cover the stone from the bench up to the height of a long arm, hundreds of them, and the last row ends in two words cut deeper than the rest.
+> A huge shaggy body lies curled on its side on the bench, facing the back wall. Scratches in rows of five cover the stone from the bench up to the height of a long arm, hundreds of them, and the last row ends in two words cut deeper than the rest.
 >
 > The words are in Common:
 >

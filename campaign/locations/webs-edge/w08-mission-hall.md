@@ -17,7 +17,7 @@ When a character enters W8 from W3, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a flat board fixed to the south wall, with three columns scratched across it under the headings Out, Back and Not Back. Names crowd the first two columns in several different hands. The third holds only three, written small and neatly in another hand: Hale, Tolland, Farrow.
+> A flat board is fixed to the right-hand wall, with three columns scratched across it under the headings Out, Back and Not Back. Names crowd the first two columns in several different hands. The third holds only three, written small and neatly in another hand: Hale, Tolland, Farrow.
 
 The three names belong to Corin Hale, Mirri Tolland and Dessa Farrow, Alustriel's three agents, who went into Web's Edge before the party. Dessa's body is in **W1: False Front**, and Hale's and Tolland's packs are in W12.
 

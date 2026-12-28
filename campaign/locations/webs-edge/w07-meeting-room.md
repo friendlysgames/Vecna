@@ -41,7 +41,7 @@ If a character stays to listen, read the following aloud:
 When a character with Darkvision steps past the island into W7, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a long cave with the rock island across the south side and a stone table in the middle. Papers cover the walls in overlapping layers, and a hand-drawn map is spread across the alcove in the north wall. Eight seats stand round the table, and six are taken. Four of them hold figures in hooded robes with rows of round buttons, two orcs and two grimlocks. A winged woman in black plate and a tall horned helm sits among them with a stack of forms in front of her and the point of her sword resting on the wood.
+> Paper covers every wall of the cave, sheet over sheet. A stone table takes up most of the floor, with a hand-drawn map spread on it, and six of its eight seats are taken. Four of them hold figures in hooded robes with rows of round buttons, two orcs and two grimlocks. A winged woman in black plate and a tall horned helm sits among them with a stack of forms in front of her and the point of her sword resting on the wood.
 >
 > At the head of the table sits a pale elf in a cloak patterned with webs, with six dark spots across her brow. A staff with a clawed head leans against her chair.
 >

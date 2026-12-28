@@ -30,7 +30,7 @@ When a character stops at the gap or steps into the room, read the following alo
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a narrow room with a squat stone altar in the middle. On one side of it kneels a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. On the other kneels a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with silver legs. A single thread of silk hangs over the altar between them.
+> Two men are kneeling on either side of a squat stone altar, close enough to touch. One is a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. The other is a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with silver legs. A single thread of silk hangs over the altar between them.
 
 ### Passing the Gap
 
