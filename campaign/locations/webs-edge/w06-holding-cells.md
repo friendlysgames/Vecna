@@ -74,7 +74,7 @@ If a character in a cell calls Maaltok over and offers to arm-wrestle him throug
 > - **The Athletics check fails:** he wins and gloats. He offers a rematch at the next hour.
 > - **The Sleight of Hand check fails:** he sees it, takes the trident back to W5 and offers a rematch at the next hour.
 
-> [!exploration]**Gertrude's Shoulder**
+> [!exploration]**Gertrude and the Bars**
 >
 > If a caught character shares **W6a: Gertrude** and any character has been kind to her, then at the end of the first hour she takes hold of the bars and bends them. She pulls her chain's staple out of the wall and takes her club. The other cells and the chest stay locked, and the key ring is still to be won.
 

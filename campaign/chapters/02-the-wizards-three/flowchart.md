@@ -101,7 +101,7 @@ CHAPTER 3  The Lambent Zenith's Last Voyage
 - **Gertrude.** Freed, she goes to warn the camp by herself and marks **GERTRUDE SENT** if she is out before the council marches. A party that keeps her for feeding time sends her on after the web goes slack.
 - **A slip.** The first slip in a room makes its people watch, and the second rings the alarm if anybody there will ring it.
 - **An alarm.** The pair takes the outer doors at the end of round 3. At the end of round 5 one more group answers, Maaltok for the south half and the council for the north half. Nobody else comes.
-- **Caught.** The party wakes in the cells. It can arm-wrestle Maaltok for the keys, rely on Gertrude's shoulder or wait for feeding time at hour eight.
+- **Caught.** The party wakes in the cells. It can arm-wrestle Maaltok for the keys, rely on Gertrude to bend the bars or wait for feeding time at hour eight.
 - **Into W12.** There are three ways in, and a party that brings a prisoner on a chit arrives at feeding time.
 
 ### Event 6: The Resonance Weaver
@@ -150,7 +150,7 @@ These three playthroughs follow the rules on the room pages step by step. The fi
 
 1. The party plays Events 1 to 3 in the sanctum and takes a Long Rest. On day 1, in Event 4, it presses the eight signs in order with no wrong try and names the new recruits cover.
 2. In W1 nothing stirs. In W3 the party takes four of the five candles, Grottenelle vouches for it, and the glabrezu stands at rest and goes home. In W7 a character volunteers to lead the way into the camp, and the council hands over the plans, the names and the signal. **COUNCIL BROKEN** is marked.
-3. Fernitha sells a chit, Grottenelle signs it as the witness, and the party brings it back. It passes the shrine in W2 on a successful group DC 13 Dexterity (Stealth) check. With the chit, Maaltok unlocks Gertrude's cell. She tells her secret at the open door, takes her club and goes to warn the camp by herself. **GERTRUDE SENT** is marked.
+3. Fernitha sells a chit, Grottenelle signs it as the witness, and the party brings it back. The party passes the shrine in W2 on a successful group DC 13 Dexterity (Stealth) check. With the chit, Maaltok unlocks Gertrude's cell. She tells her secret at the open door, takes her club and goes to warn the camp by herself. **GERTRUDE SENT** is marked.
 4. The party goes through W5 and W11 into W12, and Ker-arach falls on day 1. Raina's secret is heard, and the party returns to Sigil.
 5. **A Sack of Salt** runs as version A. The camp is safe, the party reaches Level 12, and the Link pulls. Nothing is left open.
 
@@ -167,11 +167,11 @@ These three playthroughs follow the rules on the room pages step by step. The fi
 1. On day 1, in Event 4, the party names the new recruits cover. In W7 a character fails the Sleight of Hand check to take the plans, which is the first slip. A second character fails to explain it, which is the second. Jolera slaps the thread, which marks **ALARM RAISED**, the council attacks, and the party loses. It is caught, and the area is ON WATCH from that moment.
 2. The party wakes in the cells. One character shares W6a with Gertrude and is kind to her, so she tells her secret and bends the bars at the end of the first hour. She takes her club and waits in W6.
 3. The party loses the arm-wrestle with Maaltok in hours 1 and 2 and wins it in hour 3, and the key ring comes off the trident. Every cell opens, and the gear comes out of the chest. Leaving the cells early spoils the Long Rest, so there is none.
-4. Gertrude comes with the party. It gets past the pair guarding the west door of W1 with a DC 20 Deception check and goes out through the outer doors, and she walks on to the camp. **GERTRUDE SENT** is marked. The party sleeps in Sigil, and night 1 passes. The council would march at the end of night 2, because the area is ON WATCH.
+4. Gertrude comes with the party. Together they get past the pair guarding the west door of W1 with a DC 20 Deception check and go out through the outer doors, and she walks on to the camp. **GERTRUDE SENT** is marked. The party sleeps in Sigil, and night 1 passes. The council would march at the end of night 2, because the area is ON WATCH.
 5. On day 2 the party names a new cover, makes the DC 20 Deception checks that ON WATCH asks for, and goes through W5 and W11 into W12. Ker-arach falls while the council is unbroken, and it marches within the hour.
 6. **A Sack of Salt** runs as version C. The party reaches Level 12.
 
-Version B is a broken council with Gertrude kept or freed too late. Version D is neither mark: the party never frees Gertrude, and the council marches.
+Version B is a broken council with Gertrude kept or freed too late. Version D is neither mark: the council marches, and Gertrude is never freed or is freed too late.
 
 ## Exits
 

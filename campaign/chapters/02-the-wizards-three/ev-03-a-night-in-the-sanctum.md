@@ -113,7 +113,7 @@ Tasha teaches the party how the cult talks, in **S1: Library**, after supper. Sh
 >
 > > "Sit. Not there, that's my chair. Right. Spiderdragon. It stays up in its web and it goes for whatever touched the web last. So don't be last."
 
-Tasha has four spider pins and a card for the party. They are props for the cover stories in **Eight Letters**. A cultist wears a pin in the same place, and the pins have no magic. At a table that cannot do spiders, make them pins in the shape of a looped knot. If the party has a fifth character, Tasha finds a fifth in her pocket without comment. Read the following aloud:
+Tasha has four spider pins and a card for the party. They are props for the cover stories in **Eight Letters**. A cultist wears a pin in the same place, and the pins have no magic. At a table that cannot do spiders, make them pins in the shape of a looped knot, and say "weaver" wherever Tasha or the library says "spiderdragon". If the party has a fifth character, Tasha finds a fifth in her pocket without comment. Read the following aloud:
 
 > [!readaloud]
 > She pushes four small black pins across the table, each shaped like a spider with its legs spread. One of them is darker than the rest, with a brown stain on its back.
@@ -151,7 +151,7 @@ Whatever the character says to that, read the following aloud:
 > [!readaloud]
 > Tasha shakes her head, still flat-faced.
 >
-> > "Too long. They don't explain themselves down there. Give me half of it."
+> > "Less. They don't explain themselves down there. Give me half of that."
 
 If the answer is wrong, or if nobody answers, read the following aloud:
 
@@ -191,7 +191,7 @@ Then he gives the rest of his advice. Read the following aloud:
 When she says it again, read the following aloud:
 
 > [!readaloud]
-> > "Better. The short answer is yes. Sit down."
+> > "Better. Sit down."
 
 From here he answers whatever Anya asks, fully and correctly, for as long as she cares to ask. If her question is the one she put to him as a child, he puts it off with "Not tonight. Ask me something you'll need tomorrow." When Anya has run out of questions, read the following aloud:
 
@@ -271,7 +271,7 @@ The sanctum's *Nondetection* covers everyone inside, so a Divination spell aimed
 | Divine Sense, *Detect Evil and Good*, or any other way of sensing creature types | He reads as a living human. |
 | *Detect Thoughts*, *Zone of Truth* or any other way of testing lies | They find an impatient archmage telling the truth. |
 | *See Invisibility*, Truesight, the *Lantern of Revealing* | They show Mordenkainen. |
-| *Identify* or *Detect Magic* on him | Strong magic, as on any archmage. The circlet itself never shows. |
+| *Identify* or *Detect Magic* on him | Strong magic, as on any archmage. The *Crown of Lies* itself never shows. |
 | A mirror, garlic, running water, an uninvited doorway | Nothing happens. |
 | Healing magic or a Medicine check | He refuses to be fussed over. The line is below. |
 | The *Chime of Exile* | He spends a Legendary Resistance. The line is below. |

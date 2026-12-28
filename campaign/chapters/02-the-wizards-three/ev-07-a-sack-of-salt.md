@@ -13,7 +13,7 @@
 >
 > #### The Four Days
 >
-> The party lives in the sanctum for four days, and each night is a Long Rest. The library, the shelf and the street door work as they did in **A Night in the Sanctum**, and until the keys are given on the fourth morning, Alustriel props the street door with the wedge while anyone is outside. Nothing happens on the second and third days unless the players want it to.
+> The party lives in the sanctum for four days, and each night is a Long Rest. The library and the street door work as they did in **A Night in the Sanctum**. The cabinets stay shut, and until the keys are given on the fourth morning, Alustriel props the street door with the wedge while anyone is outside. Nothing happens on the second and third days unless the players want it to.
 >
 > #### Mordenkainen
 >
@@ -68,7 +68,7 @@ If the party did not, read the following aloud:
 > [!readaloud]
 > > "Then somebody will have to go back and do it."
 
-In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. Mark **MINERS FREED** if Nomi and Plink were among them. If a character tells her that Gertrude is still locked up, she brings her back to the sanctum, and Gertrude tells her secret there and sets off for the camp in the morning. Mark **GERTRUDE FREED**, because by then it is too late for **GERTRUDE SENT**.
+In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. Mark **MINERS FREED** if Nomi and Plink were among them. If a character tells her that Gertrude is still locked up, she brings her back to the sanctum, and Gertrude tells her secret there and sets off for the camp in the morning. Mark **GERTRUDE FREED**. An unbroken council has already marched by then, so mark **GERTRUDE SENT** as well only if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched.
 
 Alustriel then asks about her agents. Read the following aloud:
 
@@ -132,12 +132,12 @@ When she reaches the top of the stair, read the following aloud:
 
 > [!gamemaster]**Malaina**
 >
-> Malaina van Talstiv is Alustriel's wife, a retired adventurer, and she feeds anyone who looks tired before she asks them a thing. She sits in the chair at Alustriel's right hand, the one that stood empty the first night, and she puts a bowl in front of the nearest character without asking. She grew wary of Mordenkainen before she left for Waterdeep, and she says so to nobody but Alustriel. If a character asks her directly what she thinks of him, she says that she doesn't love it and can't put her finger on it, and she says nothing more.
+> Malaina van Talstiv is Alustriel's wife, a retired adventurer, and she feeds anyone who looks tired before she asks them a thing. She sits in the chair at Alustriel's right hand, the one that stood empty the first night, and she puts a bowl in front of the nearest character without asking. She grew wary of Mordenkainen before she left for Waterdeep, and she has told nobody but Alustriel. If a character asks her directly what she thinks of him, she says that something about him bothers her and she can't put her finger on it.
 
 When the bowls are down, read the following aloud:
 
 > [!readaloud]
-> > "Go back. How did you get in?"
+> > "Right, from the start. How did you get in?"
 
 She wants the story from the start, and she puts one more question at each of two places in it. She asks each once, and the party's answers are its own. When the telling reaches a fight against more than one enemy, read the following aloud:
 
@@ -229,7 +229,7 @@ Alustriel takes the worry seriously and does not suspect the whole truth. Nothin
 
 ### The Fourth Morning
 
-On the morning of the fourth day, a courier from Silverymoon steps onto the dais. Alustriel wrote to her people there on the first night to ask for news of the camp, and she opened the way for him this morning, which she does for nobody else. The party is in the parlor when he arrives. The version is set by the table above.
+On the morning of the fourth day, a courier from Silverymoon steps onto the dais. Alustriel wrote to her people there on the first night to ask for news from that part of the Underdark, and she opened the way for him this morning, which she does for nobody else. The party is in the parlor when he arrives. The version is set by the table above.
 
 **In versions A, B and C**, read the following aloud:
 
@@ -308,7 +308,7 @@ The pull names no place and gives no reason.
 
 > [!gamemaster]**Secrets**
 >
-> Raina Kairls's secret from **The Resonance Weaver** is held by the party, and so is Gertrude's if the party learned it. Each may be spent now or kept for Chapter 11. The spend and keep rules are in the DM Guide.
+> Raina Kairls's secret from **The Resonance Weaver** is held by the party, and so is Gertrude's if the party learned it. The party can spend one secret in this chapter, and it keeps whatever it doesn't spend for Chapter 11. The spend and keep rules are in the DM Guide.
 
 > [!gamemaster]**Event Outcomes**
 >
@@ -316,7 +316,7 @@ The pull names no place and gives no reason.
 >
 > - **STONE ANSWERED:** mark when any character speaks into the *Sending Stone* on the first night. Record whether the character answered as a cultist or as themselves. Read by Chapter 10.
 >
-> This Event reads **COUNCIL BROKEN**, **GERTRUDE FREED**, **GERTRUDE SENT**, **DESSA BROUGHT OUT** and **MINERS FREED**. It marks nothing else.
+> This Event reads **COUNCIL BROKEN**, **GERTRUDE FREED**, **GERTRUDE SENT**, **DESSA BROUGHT OUT** and **MINERS FREED**. It marks **MINERS FREED**, **GERTRUDE FREED** and **GERTRUDE SENT** itself if Alustriel goes back to Web's Edge.
 
 > [!gamemaster]**Next Steps**
 >

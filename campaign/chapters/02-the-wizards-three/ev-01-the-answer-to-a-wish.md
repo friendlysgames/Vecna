@@ -61,7 +61,7 @@ If Anya speaks to him or says his name, he turns round, which he does for nobody
 >
 > "Is this her?" says the woman with the staff. She sounds pleased. "You told that story at my table."
 
-He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. The real Mordenkainen told Alustriel the story years ago. She has repeated it since to the man who took his place, and that is the only reason Kas knows about the visit. If a character asks her about it later, she says all of this quite happily and sees nothing odd in it.
+He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. The real Mordenkainen told Alustriel the story years ago. She has repeated it since to the man who took his place, and that is the only reason Kas knows about the visit. If a character asks her about it later, she says quite happily that he told it at her table years ago and that she has reminded him of it since. She remembers the visit and the question, but not his answer.
 
 If Anya says nothing, he gives no sign that he knows her. If she speaks to him later in the chapter, use the passage above then.
 
@@ -113,7 +113,7 @@ If a character has drawn a weapon, read the following aloud:
 >
 > She goes back to her notebook. The man at the workbench hasn't looked round. Alustriel is brushing the dust off her sleeve.
 >
-> > "Bring it with you, if you like. Supper is through here."
+> > "Bring it with you, if you like. There is food through here."
 
 None of the three is bothered by a weapon. If a character attacks any of them, Alustriel raises a *Wall of Force* in the way without breaking off what she is saying, and she lets it go once the attack stops. Tasha moves her notebook out of the way. Nobody hits back, and nobody mentions it afterward.
 
@@ -230,7 +230,7 @@ The wizards then answer whatever the party asks, and none of them presses the po
 > >
 > > "The *Wish* was his idea," says Tasha.
 >
-> Mordenkainen takes the end of the far sofa, where he can see the whole room, and says nothing.
+> Mordenkainen takes the end of the far sofa and says nothing.
 
 > [!qna]**What's the clock?**
 >
