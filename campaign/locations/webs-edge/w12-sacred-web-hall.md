@@ -22,7 +22,7 @@ The hall has three ways in, and the party starts the Event from whichever it tak
 When a character comes past the bones from W11, read the following aloud:
 
 > [!readaloud]
-> The passage opens into a space too big for your footsteps to come back from. The air smells of dust, old meat and something sweet, and a great number of dry threads are thrumming together in the dark ahead, a few of them rubbing against one another with a sound like a bow drawn across a string. A weight shifts on a line a long way off.
+> The passage opens into a space too big for your footsteps to come back from. The air smells of dust, old meat and something sweet, and a great number of dry threads are thrumming together in the dark ahead, a few of them rubbing against one another with a sound like a bow drawn across a string.
 
 If a character has Darkvision, read the following aloud:
 
@@ -32,7 +32,7 @@ If a character has Darkvision, read the following aloud:
 When a character opens the east doors of W9, read the following aloud:
 
 > [!readaloud]
-> Cold air rolls through the doors, with the smell of dust and old meat. Overhead a mass of silk creaks and thrums, so close that the sound presses on your ears.
+> Cold air rolls through the doors. Overhead a mass of silk creaks and thrums, so close that the sound presses on your ears.
 
 If a character has Darkvision, read the following aloud:
 
@@ -46,7 +46,7 @@ If a character comes through the secret door from W8 and has Darkvision, read th
 
 ### The Captives
 
-Three people hang in cocoons on the southwest strand, close enough to the floor for a character to reach them. They are Dalzira, a drow who prays to Eilistraee, and Nomi and Plink, two svirfneblin miners from the camp. The silk has paralyzed all three. Freeing a cocoon takes an action from a character beside it, and burning the strand kills all three. A freed captive stays Paralyzed until a character casts *Lesser Restoration* or an hour passes.
+Three people hang in cocoons on the southwest strand, close enough to the floor for a character to reach them. A character taken from the cells hangs there too and is freed the same way. They are Dalzira, a drow who prays to Eilistraee, and Nomi and Plink, two svirfneblin miners from the camp. The silk has paralyzed all three. Freeing a cocoon takes an action from a character beside it, and burning the strand kills all three. A freed captive stays Paralyzed until a character casts *Lesser Restoration* or an hour passes.
 
 Once a captive can speak, they speak as follows.
 

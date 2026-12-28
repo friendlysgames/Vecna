@@ -14,7 +14,7 @@
 When a character comes through the gap from W11, read the following aloud:
 
 > [!readaloud]
-> The air is warm and smells of mushrooms, tallow and bread. A spoon scrapes a bowl somewhere ahead, and over the sound two low voices are going back and forth in Undercommon.
+> The air is warm and smells of mushrooms, tallow and bread. A spoon scrapes a bowl somewhere ahead, and over the sound two low voices are going back and forth.
 
 If a character has Darkvision, read the following aloud:
 
@@ -35,7 +35,7 @@ When a character comes to the gap in the south wall, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> Three grimlocks are sitting at a long table laid for five, a broad one with a stoop and big hands, a thin one with a pinched face and a very old one in a shawl. All three have sightless white eyes and turn their faces toward you. A pot stands on the table, and a nook in the far corner is hung with sacks.
+> Three grimlocks are sitting at a long table laid for four, a broad one with a stoop and big hands, a thin one with a pinched face and a very old one in a shawl. All three have sightless white eyes and turn their faces toward you. A pot stands on the table, and a nook in the far corner is hung with sacks.
 
 The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, who carries things for the cult, and Blan is the thin one. Old Nessa is the old one, and she has run the kitchen longer than either of them has worked there. The servants are kind and wary and ashamed, and they say the little they have to say in half-truths like every cultist in Web's Edge. Any cultist topic in the Area Overview can be put to them.
 
@@ -52,7 +52,7 @@ The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, w
 > - What lies past the bones, where Ott carries things and never stays.
 > - The priestess's desk, which nobody opens.
 
-The servants' places at the table leave one seat unfilled. If a character goes to sit in the fifth place, read the following aloud:
+The servants' places at the table leave one seat unfilled. If a character goes to sit in the empty place, read the following aloud:
 
 > [!readaloud]
 > > "Not there. That's Sril's."
@@ -73,7 +73,7 @@ Old Nessa says it, and she says it to the table. If a character tells them Sril 
 >
 > > "I carry things in. I put them down and I come out."
 
-Ott says it. He walks the cult's prisoners into W12 beside Jolera, or beside Makubli if she is gone, and he comes out alone. He doesn't say so, and the thread over the table stays silent while he talks, because every word is true.
+Ott says it. He walks the cult's prisoners into W12 beside Jolera, or beside Makubli if she is gone, and he comes out alone. He doesn't say so.
 
 > [!qna]**The desk?**
 >

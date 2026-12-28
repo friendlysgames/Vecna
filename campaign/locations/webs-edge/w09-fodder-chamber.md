@@ -21,7 +21,7 @@ If a character has Darkvision, read the following aloud:
 
 The lines are in Undercommon, and any character who reads Undercommon, holds Tasha's card or has *Comprehend Languages* running can read them. They are four names, Zesstra, Ilvaria, Mauzra and Shrin, and the grimlock servants gave them to the lizards after the last four priestesses of the sanctum. The grimlocks scratched them at the height of their own hands.
 
-The party can cross to the east doors along the south wall without waking the pen. The sleeping lizard doesn't stir at footsteps, and the other three only watch. A fight in the pen is a loud fight, and a lizard's bellow is a loud noise in W4 and in W12. Nobody stands in W4, so the noise there counts for nothing. In W12 it changes nothing either, because Ker-arach answers only to the web and to lies.
+The party can cross to the east doors along the south wall without waking the pen. The sleeping lizard doesn't stir at footsteps, and the other three only watch. A fight in the pen or a lizard's bellow can be heard in W4 and W12, and it brings nobody, because W4 is empty and Ker-arach answers only to the web and to lies.
 
 ### The Meat
 
@@ -29,7 +29,7 @@ The party can cross to the east doors along the south wall without waking the pe
 >
 > Any character who takes raw meat from a rack, opens the gate and makes a successful DC 14 Wisdom (Animal Handling) check leads one lizard out, and it follows the meat through either door. A lizard led into W12 and loosed in the web is one of the two things that fool Ker-arach once, as **The Resonance Weaver** describes.
 >
-> - **Failure:** the lizard snaps at the meat and bellows, and the character shuts the gate. This is a loud noise, which counts for nothing here. Each character gets one try.
+> - **Failure:** the lizard snaps at the meat and bellows, and the character shuts the gate. Each character gets one try.
 > - **If nobody tries:** the four stay penned.
 
 On a success, read the following aloud:
@@ -67,8 +67,6 @@ If a character opens the gate and doesn't lead a lizard out, or a lizard gets lo
 > - Attack the nearest character, and a character who holds raw meat before any other.
 > - Fight in the pen's mouth, so that only two can reach the party at once.
 > - Fight until they are dead, because they are hungry and have no reason to flee.
->
-> The bellowing is a loud noise in W4 and W12 and counts for nothing in either.
 >
 > If the party loses, the capture rule in **Web's Edge: Area Overview** applies.
 

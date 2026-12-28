@@ -21,7 +21,7 @@ When a character opens the northwest door or steps in from W11, read the followi
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> The chamber is bare and square, with a long bench against the east wall and a single thread of silk hanging over it. Before the door in the far corner stands a huge shaggy creature, nine feet tall, with a boar's face crowded with yellow tusks and curling horns above it. Its bat wings are folded, and it holds a trident with a ring of keys hanging from the tines on a cord.
+> The chamber is bare and square, with a long bench against the east wall and a single thread of silk hanging over it. Before the door in the far corner stands a huge shaggy creature, nine feet tall, with a boar's face crowded with tusks and curling horns above it. Its bat wings are folded, and it holds a trident with a ring of keys hanging from the tines on a cord.
 
 > [!social]**The Bored Jailer**
 >
@@ -80,7 +80,7 @@ He unlocks whichever cell the party names, whatever he has just said.
 >
 > Any character who tells Maaltok that the party only wants to see the prisoners and makes a successful DC 16 Charisma (Deception) check gets the party into W6. A character with the Link has Advantage on this check, because the thread stays silent for them. While the area is ON WATCH, the DC is 20.
 >
-> - **Success:** he lets the party into W6 and watches from the door.
+> - **Success:** he lets the party into W6 and watches from the door. Looking and talking are allowed. Working a lock or touching a prisoner in front of him is a slip.
 > - **Failure:** this is a slip. He asks again, and the party can try again.
 
 On a success, read the following aloud:

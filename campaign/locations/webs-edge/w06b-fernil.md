@@ -14,4 +14,4 @@ If a character has Darkvision or reaches the bench, read the following aloud:
 
 > [!exploration]**The Holy Symbol**
 >
-> Any character who lifts the symbol and turns it over finds a name scratched on the back in small, careful letters: *Fernil Orellian*. No check is needed. A character who tells Gertrude the name has been kind to her, and she tells her secret as **W6a: Gertrude** describes.
+> Any character who opens the cell and turns the symbol over finds a name scratched on the back in small, careful letters: *Fernil Orellian*. No check is needed. A character who tells Gertrude the name has been kind to her, and she tells her secret as **W6a: Gertrude** describes.

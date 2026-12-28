@@ -20,7 +20,7 @@ As soon as the door from W5 opens, Sril hears it, and his voice carries across t
 >
 > Sril Brayspoke (Chaotic Evil, Grimlock, he/him) :: A disgraced cultist who is sure that his cell is a test the Spider Queen set for him.
 >
-> Sril uses the statistics of a **Grimlock**. He is gray and hunched, with stringy dark hair and sightless white eyes, and he rocks on the bench and plucks at his robe. He is polite and pleased with everyone, and he takes any kind word as proof that he is passing his test. He calls himself "Sril" and never "I," and he can't finish a sentence without checking that somebody approves. He cannot keep a secret, and he repeats anything a character tells him to the first cultist he meets, as a gift.
+> Sril uses the statistics of a **Grimlock**. He is gray and hunched, with stringy dark hair and sightless white eyes, and he rocks on the bench and plucks at his robe. He is polite and pleased with everyone, and he takes any kind word as proof that he is passing his test. He calls himself "Sril" and never "I," and he keeps checking that somebody approves. He cannot keep a secret, and he repeats anything a character tells him to the first cultist he meets, as a gift.
 >
 > Conversation topics Sril is willing to discuss include:
 >
@@ -52,8 +52,6 @@ On a success, read the following aloud:
 > [!readaloud]
 > > "No talking at all? Not the prayers either?"
 >
-> He thinks it over, rocking slowly.
->
 > > "Yes. Sril can do that."
 >
 > He puts both hands over his mouth.
@@ -72,14 +70,14 @@ If a character lets Sril out without making him quiet first, he runs for the doo
 >
 > The grimlock's hand slaps something overhead, and a thin, high note spreads across the ceiling.
 
-He slaps the thread over the bench in **W5: Guardian Chamber** on his way, and that raises the alarm as **Web's Edge: Area Overview** sets out. If Sril is quiet when he is let out, he stays in his cell with his hands over his mouth, and nothing happens.
+He slaps the thread in front of the cells on his way out, and that raises the alarm in the south half, as **Web's Edge: Area Overview** sets out. If Sril is quiet when he is let out, he stays in his cell with his hands over his mouth, and nothing happens.
 
 If Sril learns who the party really is, whether from a character or because he is told, read the following aloud:
 
 > [!readaloud]
 > > "But you're not— Help! There's people in here! Help!"
 
-If he is still locked in, the shouting is a loud noise in W6 and therefore a slip. It rings nothing, because the thread is out of his reach, and the stone muffles it. If he is out, he slaps the nearest thread, and the alarm sounds.
+If he is still locked in, the thread is out of his reach and the stone muffles the shouting, so it rings nothing. It counts as a slip only if Maaltok is at the door to hear it. If he is out, he slaps the nearest thread, and the alarm sounds.
 
 > [!hazard]**Sril**
 >
@@ -94,7 +92,7 @@ If he is still locked in, the shouting is a loud noise in W6 and therefore a sli
 >
 > If the party fights in W6 and loses, the capture rule in **Web's Edge: Area Overview** applies.
 
-If the party leaves Sril locked in, he screams warnings whenever he hears fighting nearby, and the stone muffles them. A scream is not a rung thread and brings nobody. He knows nothing of Vecna. If a caught character shares his cell, he takes them for another soul on trial and prays for them, and the silence test above works on him the same way.
+If the party leaves Sril locked in, he screams warnings whenever he hears fighting nearby, and nobody comes. He knows nothing of Vecna. If a caught character shares his cell, he takes them for another soul on trial and prays for them, and the silence test above works on him the same way.
 
 ### Treasure
 

@@ -11,7 +11,7 @@
 >
 > #### What the Party Is Trying to Do
 >
-> The party wants Ker-arach dead before the council marches on the mining camp, and it wants to get there without a fight in every room. Nothing in Web's Edge says what order to go in, so don't suggest one. Run each room from its page, let the players choose the next door, and keep track of three things: what the party has said, what it has done where somebody could notice, and how many nights have passed. **Web's Edge: Area Overview** holds every rule for the silk, slips, covers, the alarm, ON WATCH, capture and the clock, and this page doesn't repeat them.
+> The job is to kill Ker-arach before the council marches on the mining camp, and a fight in every room works against that. Nothing in Web's Edge says what order to go in, so don't suggest one. Run each room from its page, let the players choose the next door, and keep track of three things: what the party has said, what it has done where somebody could notice, and how many nights have passed. **Web's Edge: Area Overview** holds every rule for the silk, slips, covers, the alarm, ON WATCH, capture and the clock, and this page doesn't repeat them.
 
 ### The Silk in Play
 
@@ -20,32 +20,32 @@ The silk does most of the work in this Event, so spend the first room teaching i
 > [!readaloud]
 > The thread overhead starts to hum. Everybody in the room stops what they're doing and looks at whoever spoke last.
 
-Every room page has its own lines for its own hums, and this passage is read once, for the first.
+Some room pages have their own lines for a hum. This passage is read once, for the first.
 
 ### How the Rooms Lead Into Each Other
 
-W1 is the hub. It is the only room that joins the two halves of the sanctum, apart from the hall itself. The north half is W3, W4, W7, W8 and W9, and the south half is W5, W6, W10 and W11, so a party that has gone north and wants the cells goes back through W1.
+W1 is the hub. It is the only room that joins the two halves of Web's Edge, apart from the hall itself. The north half is W3, W4, W7, W8 and W9, and the south half is W5, W6, W10 and W11, so a party that has gone north and wants the cells goes back through W1.
 
 - **W3** leads to W7 and W8, and W8 ends in a secret door into W12.
 - **W4** leads to W9, whose east doors open straight into W12.
 - **W5** leads to W6 and to W11, whose bone heap opens into W12.
 - **W10** lies off W11 and has nothing beyond it.
 
-A party can see the whole sanctum in an afternoon or spend all three nights on it. Both work, and the clock is the only pressure on it.
+A party can see the whole place in an afternoon or spend all three nights on it. Both work, and the clock is the only pressure on it.
 
 ### Getting a Chit
 
-A chit takes one prisoner out of W6, and the party needs one only if it wants to walk a prisoner into W12. There are three ways to have one.
+A chit takes one prisoner out of W6, and the party needs one only if it wants to walk a prisoner into W12. There are two ways to get one, and a third way to do without.
 
 - **Fernitha** in W7 sells one for 50 gp and the signature of a witness. The witness is Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign.
 - **The desk in W10** holds blanks, and a character who marks one with black wax from W3 has a chit. The desk is trapped.
 - **No chit at all.** Maaltok can be talked past with a Deception check, beaten at arm-wrestling or left alone once Sril has gone quiet. All three are in **W5: Guardian Chamber**.
 
-Most parties take the second or third way, because the first sends them to three different rooms first. If a party wants to take Gertrude or Sril, a chit signs them out, and Gertrude can hold W11 while the party is in the hall.
+Most parties take the second or third way, because the first costs gold and a trip to a witness and back. If a party wants to take Gertrude or Sril, a chit signs them out, and Gertrude can hold W11 while the party is in the hall.
 
 ### Breaking the Council
 
-The council marches on the third night, and a council that is still at its table when Ker-arach dies marches within the hour. Mark **COUNCIL BROKEN** by any of these ways, all of which are in W7: the party volunteers to lead the way in, the party takes or burns the plans, the party asks aloud which of them would sell the others, or the party beats the council in a fight. Volunteering is the cleverest, because the council hands over the map, the names and the signal as thanks, and it costs the party only a sentence that the thread won't catch. Let the players find it on their own.
+The council marches on the third night, and an unbroken council that is still at its table when Ker-arach dies marches within the hour. Mark **COUNCIL BROKEN** by any of these ways, all of which are in W7: the party volunteers to lead the way in, the party takes or burns the plans, the party asks aloud which of them would sell the others, or the party beats the council in a fight. Volunteering is the cleverest, because the council hands over the map, the names and the signal as thanks, and it costs the party only a sentence that the thread won't catch. Let the players find it on their own.
 
 ### Into the Hall
 
@@ -53,9 +53,9 @@ The party has four ways into W12. Three are doors: W11's bone heap, W9's east do
 
 ### What a Night Costs
 
-Each Long Rest is one night, and the council marches at the end of the third. The only Long Rests are in the sanctum, reached through the dais, or in the cells, so a party that wants to sleep goes home or gets caught. Eight hours in the cells count as a night, and so does a second feeding time. ON WATCH moves the march a night earlier, which leaves the party two nights instead of three.
+Each Long Rest is one night, and the council marches at the end of the third. The only Long Rests are in Alustriel's sanctum, reached through the dais, or in the cells, so a party that wants to sleep goes home or gets caught. Eight hours in the cells count as a night, and so does a second feeding time. ON WATCH moves the march a night earlier, which leaves the party two nights instead of three.
 
-Keep count of the nights aloud each time the party rests, so the players feel the clock. A party that comes back after a night finds the same rooms, with whatever it left inside carried to the wagon in W1. If Ker-arach dies while the council is still at its table, it marches within the hour, and **A Sack of Salt** says what that costs.
+Keep count of the nights aloud each time the party rests, so the players feel the clock. A party that comes back after a night finds the same rooms, with whatever it left inside carried to the wagon in W1. If Ker-arach dies while the council is unbroken and still at its table, it marches within the hour, and **A Sack of Salt** says what that costs.
 
 ### When the Thread Rings
 
@@ -85,7 +85,7 @@ When Maaltok reaches the room where the thread was rung, at the end of round 5, 
 If the council reaches it instead, Jolera speaks before anybody else does:
 
 > [!readaloud]
-> > "Alive. It won't eat them dead."
+> > "Alive, everybody. It won't take them dead."
 
 The room's page says how each group fights. Nobody else comes, and a group that is already fighting stays where it is.
 
@@ -98,10 +98,10 @@ The Event ends when a character enters W12, or when the party leaves Web's Edge 
 > Mark each outcome that occurs. Later events read them.
 >
 > - **ALARM RAISED:** mark when a cultist slaps a thread, or when the outer doors or the inner bar are broken. Sets off the alarm order in the Area Overview.
-> - **ON WATCH:** mark one hour after an alarm, or the next morning if the party left a dead cultist, a sprung trap or a lit lamp inside. **Eight Letters** and this Event read it on the next day.
+> - **ON WATCH:** mark one hour after an alarm, as soon as the party is caught, or the next morning if the party left a dead cultist, a sprung trap or a lit lamp inside. **Eight Letters** and this Event read it on the next day.
 > - **COUNCIL BROKEN:** mark when the council can no longer carry out its plan. Read by **A Sack of Salt**.
 > - **GERTRUDE FREED:** mark when Gertrude is out of her cell alive. Read by **A Sack of Salt**.
-> - **GERTRUDE SENT:** mark when Gertrude passes the outer doors alive before the council marches. Read by **A Sack of Salt**.
+> - **GERTRUDE SENT:** mark when Gertrude passes the outer doors alive before the council marches, or before the night it would have marched if **COUNCIL BROKEN** is marked. Read by **A Sack of Salt**.
 > - **FEEDING TIME:** mark when the party walks into W12 with a prisoner on a chit. Read by **The Resonance Weaver**.
 > - **DESSA BROUGHT OUT:** mark when Dessa Farrow's body leaves W1 in the party's hands. Read by **A Sack of Salt**.
 
