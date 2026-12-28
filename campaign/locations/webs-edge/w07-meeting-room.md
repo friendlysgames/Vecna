@@ -170,8 +170,6 @@ Jolera slaps the thread over the table, and the council attacks. Roltharni and S
 > Fernitha (Lawful Evil, Erinyes, she/her) :: A devil who does the cult's paperwork and takes a share of every soul that converts.
 >
 > Fernitha sits at the end of the table with a stack of contracts in triplicate. She wears black armor and a tall horned helm, with red feathered wings folded behind her and a wide smile, and she is cheerful and thorough with everyone. She is neither for the council nor against it. She uses the statistics of an **Erinyes**, and she sells chits and signs for whoever has paid.
->
-> 
 
 If a character asks her for a chit, read the following aloud:
 

@@ -51,7 +51,7 @@ EVENT 5  The Spider Queen Smiles on You
   |
   v
 EVENT 6  The Resonance Weaver
-  |      trigger: a character enters W12, or the party is walked in
+  |      trigger: a character enters W12, with or without a prisoner on a chit
   |      Ker-arach in two phases, Ylellith in the first
   |      marks: MINERS FREED, GERTRUDE SENT (if she was kept until now)
   |      the last voice: Raina's secret. Vecna's order.
