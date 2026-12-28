@@ -173,7 +173,7 @@ He is ready for it. Give the answer for the current stage, then let Alustriel, T
 
 | Stage | He says |
 |---|---|
-| **Quirks** | "You've known me an afternoon, and you find me unpleasant. So does everyone. Obviously I must be plotting something." |
+| **Quirks** | "You hardly know me, and you find me unpleasant. So does everyone. Obviously I must be plotting something." |
 | **Pattern** | "Ask your question, then. The one underneath this one. No? When you have it, come back, and bring evidence. I accept evidence." |
 | **Doubt** | "Damn. Listen. Every general you've killed, I pointed you at. If I served Vecna, I'd be the worst servant he ever had. So tell me whose side you think I'm on." |
 

@@ -260,7 +260,7 @@ If a character answers him, he lets them finish and says the same. He drops the 
 The party sleeps in the sanctum. **S7: Guest Room** has one narrow bed, and the sofas in **S4: Lounge** are free, and the characters can decide among themselves who sleeps where. Each character who sleeps takes a Long Rest, and nothing in the sanctum disturbs it. Read the following aloud as the party settles in:
 
 > [!readaloud]
-> The fires in the lounge burn down to embers, and the house goes still. Far below, the clock from Neverwinter ticks on the parlor table, and it is the only clock you can hear.
+> The fires in the lounge burn down to embers, and the house goes still. Far below, the clock from Neverwinter ticks on the parlor table.
 
 ### If a Character Tries to Expose Him
 
@@ -298,7 +298,7 @@ If a character accuses him, he never attacks, flees or confesses, and he never h
 > [!readaloud]
 > Mordenkainen hears it through.
 >
-> > "You've known me an afternoon, and you find me unpleasant. So does everyone. Obviously I must be plotting something."
+> > "You hardly know me, and you find me unpleasant. So does everyone. Obviously I must be plotting something."
 >
 > "I have known him for a very long time," says Alustriel. "But I am listening, and I will watch him."
 >
