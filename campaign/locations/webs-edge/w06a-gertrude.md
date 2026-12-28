@@ -147,7 +147,7 @@ The shackle comes off with the cell key or with a successful DC 15 Dexterity che
 
 Once the club is in her hand, her slow speech and her habit of starting questions twice both stop.
 
-Given no instruction, she goes to warn the camp by herself and does not stop. She leaves when the outer doors are clear. While the area is ON WATCH, she waits in W6 until the party has dealt with the pair in W1. She says nothing to anyone she passes, and nobody argues with a cyclops with a club. This counts as **GERTRUDE SENT** if she is out of Web's Edge alive before the council marches, or before the night it would have marched if **COUNCIL BROKEN** is marked. If she gets out after the council has marched, or is still with the party when it does, it counts as **GERTRUDE FREED** only.
+Given no instruction, she goes to warn the camp by herself and does not stop. She leaves when the outer doors are clear, by the tunnel just outside them. While the area is ON WATCH, she waits in W6 until the party has dealt with the pair in W1. She says nothing to anyone she passes, and nobody argues with a cyclops with a club. This counts as **GERTRUDE SENT** if she is out of Web's Edge alive before the council marches, or before the night it would have marched if **COUNCIL BROKEN** is marked. If she gets out after the council has marched, or is still with the party when it does, it counts as **GERTRUDE FREED** only.
 
 ### Taking Her Along
 

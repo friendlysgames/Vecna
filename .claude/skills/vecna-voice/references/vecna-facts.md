@@ -406,3 +406,4 @@ Built from the real corpus, not carried over from Waterdeep. Starting list, to e
 - Further 2014 terms: add them here only once they are found in the corpus or ruled on.
 - Waterdeep leftovers: any name or term from the Waterdeep campaign (Waterdeep, Dragon Heist, Trollskull, Xanathar, Zhentarim and so on).
 - Wrong spellings: "Wizard's Three" (the title is "Wizards Three"), "Mordenkainen's" as a pre-Chapter-9 reveal.
+- **Web's Edge has a tunnel (new, Chapter 2).** A rough tunnel opens in the north wall of the 50-foot passage, just outside the eight-letter doors, and leads into the Underdark. It is how the cult comes and goes, how the council marches and how Gertrude leaves for the camp. The portal is at the other end of the same passage, and the cult can't see it.

@@ -146,7 +146,7 @@ No chit, no prisoner. One chit takes one prisoner out of W6 on one trip to W12. 
 
 ### The Outer Doors
 
-Two iron doors close the end of the 50-foot passage from the portal. Past them a 15-foot passage runs to W1's west double door, which has an inner bar, and a stone face guards it. The pair stands at the outer doors when the alarm sounds. From inside, the doors open with no letters. **Eight Letters** covers how the party gets through them.
+Two iron doors close the end of the 50-foot passage from the portal. Just outside them a rough tunnel leads off north into the Underdark, and it is the way the cult, the council and Gertrude all go. Past them a 15-foot passage runs to W1's west double door, which has an inner bar, and a stone face guards it. The pair stands at the outer doors when the alarm sounds. From inside, the doors open with no letters. **Eight Letters** covers how the party gets through them.
 
 ### Rooms at a Glance
 
