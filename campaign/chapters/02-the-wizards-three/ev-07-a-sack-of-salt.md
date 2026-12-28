@@ -318,7 +318,7 @@ The pull names no place and gives no reason.
 >
 > - **STONE ANSWERED:** mark when any character speaks into the *Sending Stone* on the first night. Record whether the character answered as a cultist or as themselves. Read by Chapter 10.
 >
-> This Event reads **COUNCIL BROKEN**, **GERTRUDE FREED**, **GERTRUDE SENT**, **DESSA BROUGHT OUT** and **MINERS FREED**. It marks **MINERS FREED**, **GERTRUDE FREED** and **GERTRUDE SENT** itself if Alustriel goes back to Web's Edge.
+> This Event reads **COUNCIL BROKEN**, **GERTRUDE FREED**, **GERTRUDE SENT**, **DESSA BROUGHT OUT** and **MINERS FREED**. If Alustriel goes back to Web's Edge, it can also mark **MINERS FREED**, **GERTRUDE FREED** and **GERTRUDE SENT**, each on the terms given in **The Return**.
 
 > [!gamemaster]**Next Steps**
 >
