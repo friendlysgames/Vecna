@@ -9,7 +9,7 @@
 > - **The thread:** the thread in front of the cells stays silent for any character with the Link, whatever the character says. It would hum if Gertrude lied, and she never does.
 > - **Rules from the area:** slips, the silk and the alarm are in **Web's Edge: Area Overview**.
 >
-> Let the scene run at Gertrude's pace. Don't fill her pauses, and leave the players room to.
+> Let the scene run at Gertrude's pace. Leave her pauses for the players to fill.
 
 When a character comes within earshot of the first cell, read the following aloud:
 

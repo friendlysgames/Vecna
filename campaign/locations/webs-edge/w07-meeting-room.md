@@ -34,9 +34,9 @@ If a character stays to listen, read the following aloud:
 > [!readaloud]
 > Two thinner voices cut in from further along the table.
 >
-> > "We could go round."
+> > "We could go round the back."
 >
-> > "There isn't a round. We've been through this."
+> > "It's a mine. There isn't a back."
 
 When a character with Darkvision steps past the island into W7, read the following aloud:
 

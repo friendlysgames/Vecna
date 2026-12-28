@@ -24,7 +24,7 @@ The walls are rough stone hung with stalactites, and silk runs through every roo
 
 ### Inhabitants
 
-The cult holds Web's Edge while its priestesses are in Menzoberranzan until the attack, so nobody here can vouch for anybody. Each room page names who is in it. Two prisoners are alive in the cells and two are dead, and Ker-arach hangs in W12.
+The cult's priestesses are in Menzoberranzan until the attack, and nobody they left behind can vouch for anybody. Each room page names who is in it. Two prisoners are alive in the cells and two are dead, and Ker-arach hangs in W12.
 
 ### Enemies
 
