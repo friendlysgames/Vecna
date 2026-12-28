@@ -127,7 +127,7 @@ Wait until a character speaks or the silence has plainly run long, and then read
 >
 > Gertrude doesn't know the leaders' names. The papers in **W7: Meeting Room** give them as Vundrick and Molgara, and the secret names the operation that the council is planning there.
 >
-> If the party leaves her locked in her cell, she is still there after Ker-arach falls and the cult has gone. A party that comes back for her frees her and hears the secret then. If nobody ever goes back, the secret is lost.
+> If the party leaves her locked in her cell, she is still there after Ker-arach falls and the cult has gone. A party that comes back for her frees her and hears the secret then, and so does a party that tells Alustriel about her in **A Sack of Salt**. If nobody does either, the secret is lost.
 
 ### When the Cell Opens
 

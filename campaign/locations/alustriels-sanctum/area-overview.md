@@ -24,7 +24,7 @@ The floor is marble in S2 and flagstone in S3. The pillars are thick enough to s
 
 ### Inhabitants
 
-Alustriel Silverhand, Tasha and Mordenkainen live here. Mordenkainen is Kas, wearing the *Crown of Lies*. Malaina van Talstiv joins them in **A Sack of Salt**. Nobody in Sigil knows that the house is here, and nobody else comes to it.
+Alustriel Silverhand, Tasha and Mordenkainen live here. Mordenkainen is Kas, wearing the *Crown of Lies*. Malaina van Talstiv joins them in **A Sack of Salt**. Nobody in Sigil knows that the house is here, and nobody else comes to it unless Alustriel opens the way.
 
 ### Enemies
 
