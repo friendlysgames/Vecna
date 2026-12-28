@@ -407,3 +407,4 @@ Built from the real corpus, not carried over from Waterdeep. Starting list, to e
 - Waterdeep leftovers: any name or term from the Waterdeep campaign (Waterdeep, Dragon Heist, Trollskull, Xanathar, Zhentarim and so on).
 - Wrong spellings: "Wizard's Three" (the title is "Wizards Three"), "Mordenkainen's" as a pre-Chapter-9 reveal.
 - **Web's Edge has a tunnel (new, Chapter 2).** A rough tunnel opens in the north wall of the 50-foot passage, just outside the eight-letter doors, and leads into the Underdark. It is how the cult comes and goes, how the council marches and how Gertrude leaves for the camp. The portal is at the other end of the same passage, and the cult can't see it.
+- **How the three agents got in (user ruling).** Corin Hale, Mirri Tolland and Dessa Farrow went into Web's Edge posing as cultists, through the cult's tunnel, and got caught.
