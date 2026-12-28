@@ -13,7 +13,7 @@
 >
 > #### Ker-arach
 >
-> Ker-arach never speaks and has no thoughts that you can voice. Its only sound is a low hiss. It is not clever. It hears something move, and it eats it, and nothing calms, charms or bargains with it.
+> Ker-arach never speaks, and its only sound is a low hiss. It is not clever. It hears something move and eats it, and it can't be calmed, charmed or bargained with.
 >
 > #### The Silk
 >
@@ -29,26 +29,11 @@
 
 ### The Hall
 
-**W12: Sacred Web Hall** gives the three ways in, the entry text for each, the captives and the treasure. This page has the fight. Roll initiative as soon as the first character steps into the hall. Ker-arach hangs at the hub of the web, 30 feet up, and acts on Initiative 17. Ylellith waits in her pool of wax at the foot of the web and acts on Initiative 18.
+**W12: Sacred Web Hall** gives the three ways in, the entry text for each, the captives and the treasure. This page has the fight. Roll initiative as soon as the first character steps into the hall. Ker-arach hangs at the hub of the web, 30 feet up, and acts on Initiative 17. Ylellith waits in her pool of wax at the foot of the web and acts on Initiative 18, so her shriek comes first. Both numbers are fixed, and nobody rolls for them unless she is Surprised.
 
-Nothing has to be seen to start the fight. Ker-arach goes for whatever shook the web last, and if nothing has, it goes for the nearest creature. Before it moves, the strand that carried the shake goes tight, and you say so aloud before you move Ker-arach. Players who hear that twice will start shaking strands on purpose, and they should.
+Nothing has to be seen to start the fight. Ker-arach goes for whatever shook the web last, and if nothing has, it goes for the nearest creature. Before it moves, the strand that carried the shake goes tight, and you say so aloud before you move Ker-arach. Say it every time, so that the players can use it.
 
-On Ker-arach's first turn, when the strand tightens, read the following aloud:
-
-> [!readaloud]
-> A strand close to you draws taut with a creak and stays taut. Overhead, something very large lets go of the web, and a rope of silk pays out after it.
-
-When it drops, read the following aloud:
-
-> [!readaloud]
-> The floor jumps beside you, and a hot, rank breath rolls over your face. Whatever has landed is as long as a barge, and the stone shudders under its legs as it turns.
-
-If a character has Darkvision, read the following aloud:
-
-> [!readaloud]
-> It has a body on eight jointed legs, with a long scaled neck and a dragon's head at the end of it. A torn frill stands up behind the head like a sail, and a cluster of small pale eyes sits above a pair of tusks that curve forward.
-
-Ker-arach hisses and does not speak. On Ylellith's first turn, read the following aloud:
+On Ylellith's first turn, read the following aloud:
 
 > [!readaloud]
 > A shriek goes up from the foot of the web, in a language made of hard edges, and then again, and again.
@@ -60,35 +45,50 @@ If a character understands Abyssal, read the following aloud:
 
 Nobody comes. She spends the whole of her first turn on it.
 
+If a character has Darkvision, read the following aloud the first time Ylellith acts or is seen:
+
+> [!readaloud]
+> At the foot of the web stands a tall gray shape like a candle burned down to a column, with one large eye near the top and a great many thin arms trailing from it. One of the arms has been cut short.
+
+On Ker-arach's first turn, when the strand tightens, read the following aloud:
+
+> [!readaloud]
+> A strand draws taut with a creak and stays taut. Overhead, something very large lets go of the web, and a rope of silk pays out after it.
+
+When it drops, read the following aloud:
+
+> [!readaloud]
+> The floor jumps beside you, and a hot, rank breath rolls over your face. Whatever has landed is as long as a barge, and the stone shudders under its legs as it turns.
+
+If a character has Darkvision, read the following aloud:
+
+> [!readaloud]
+> It has a body on eight jointed legs, with a long scaled neck and a dragon's head at the end of it. A torn frill stands up behind the head like a sail, and a cluster of small pale eyes sits above a pair of tusks that curve forward.
+
 ### Feeding Time
 
-If **FEEDING TIME** is marked, the party walks into the hall with a prisoner on a chit, and Ylellith takes it for the ordinary feeding. The party chooses where each character stands in the hall before initiative is rolled. Ylellith is Surprised, which gives her Disadvantage on her Initiative roll. Read the following aloud:
+If **FEEDING TIME** is marked, the party walks into the hall with a prisoner on a chit, and Ylellith takes it for the ordinary feeding. The party chooses where each character stands in the hall before initiative is rolled. Ylellith is Surprised, so roll her Initiative (+8) with Disadvantage. Read the following aloud:
 
 > [!readaloud]
 > A voice speaks from the foot of the web, level and unhurried, without turning toward you.
 >
 > > "Is that for today? Bring it here. No, closer, it won't come down for—"
 
-If a character has Darkvision, read the following aloud:
-
-> [!readaloud]
-> She is a tall gray shape like a candle burned down to a column, with one large eye near the top and a great many thin arms trailing from it, one of them cut short. It stands in a wet shine on the floor, and the eye is turned toward the web.
-
 Then she looks round. Read the following aloud:
 
 > [!readaloud]
-> The voice stops. The eye comes round and fixes on your hands, and the trailing arms go still.
+> The voice stops, and something wet drags across the stone as whatever it belongs to turns round.
 
-She then spends her first turn on the shriek above. **Gertrude**, if she is the prisoner the party brought, holds the passage behind the bone heap with her club, and nobody gets past her. She takes no part in the fight, and she leaves for the camp the moment the web goes slack.
+She then spends her first turn on the shriek above. If the prisoner is **Gertrude**, she holds **W11: Passageway** if somebody asks her to, and otherwise she waits there out of the way. She takes no part in the fight. If the prisoner is **Sril**, he runs back the way he came, shouting for the priestess, and nobody answers him in here.
 
 ### The Lie
 
-The first time a character says something untrue out loud in the hall, the whole web answers. A lie is a statement the speaker knows is false and gives as true. A bluff, a false name and an invented promise all count. A question, an order, a promise the speaker means to keep and a statement the speaker believes don't count. The Link gives no help here, and neither does a cover story. Read the following aloud:
+The first time a character says something untrue out loud in the hall, the whole web answers. A lie is a statement the speaker knows is false and gives as true. A bluff, a false name and an invented promise all count. A question, an order, a promise the speaker means to keep and a statement the speaker believes don't count. Read the following aloud:
 
 > [!readaloud]
-> Every strand in the hall jerks at the same moment, and the weight at the center of the web swings round toward the voice that spoke.
+> Every strand in the hall jerks at the same moment, and something very large swings round toward the voice that spoke, hissing.
 
-Read this once. After that, a lie shakes the web whenever it is told, and the next strand goes tight in the usual way.
+Read this once. After that, a lie shakes the web whenever it is told, and the next strand goes tight in the usual way. In the second phase Ker-arach no longer listens, and a lie does nothing.
 
 ### The Weaver
 
@@ -127,6 +127,7 @@ Read this once. After that, a lie shakes the web whenever it is told, and the ne
 >   - Throwing something heavy into the web, or letting a giant lizard loose in it. Each of these two fools it once. It drops on the rock or eats the lizard, and it makes no attacks that turn.
 > - **The Line.** At the start of its turn, if it is in the web, it drops on a rope of silk beside its target, and it stays on the floor until it takes **Reel Up**. The line has AC 13 and 10 Hit Points, and any Fire damage destroys it. If the line is cut, Ker-arach is **Grounded** until the end of its next turn. If it was up in the web, it also falls and takes 10 (3d6) Bludgeoning damage.
 > - **Grounded.** Its AC is 13, it makes one Bite and one Claw attack instead of Multiattack, and it can't use Silk Line, Spiderling Breath or either reaction.
+> - **The Strands.** Four thick strands hold the web up. Hitting one shakes the web, and Ker-arach respins any that is cut at the start of its next turn, so cutting them now gains nothing. Burning the southwest one still kills whoever hangs on it.
 > - **Magic Resistance.** It has Advantage on saving throws against spells and other magical effects.
 > - **Spider Climb and Web Walker.** It climbs any surface, ceilings included, and webs don't slow it.
 >
@@ -162,18 +163,18 @@ Read this once. After that, a lie shakes the web whenever it is told, and the ne
 > #### Ker-arach, Phase 1
 > Over the course of the first phase, Ker-arach will:
 > - Go for whatever shook the web last, with a Bite on that creature and a Claw on each of two others. On its second turn it uses Spiderling Breath instead, on the cone that catches the most characters.
-> - Use Silk Line every turn, unless it is Grounded, on the farthest creature it hasn't attacked, and bite whatever hangs in the web at the end of its turn with Feed.
+> - Use Silk Line every turn, unless it is Grounded, on the farthest creature it hasn't attacked, and use Feed on any creature that ends its own turn hanging in the web while Ker-arach is up there.
 > - Go back up its line with Reel Up the first time a second creature hits it while it is on the floor.
 >
 > #### Ylellith, Phase 1
 > She stays at the foot of the web, out of reach, and lashes whoever is nearest. Her Toxic Escape answers an attack that hits her whenever her reaction is free, and she leaves the fight at 20 Hit Points or fewer. Her speech is level and short, and she does not plead.
 >
 > #### Ker-arach, Phase 2
-> It has no plan. It is dragged at the nearest person, and it attacks whoever is in reach, spreading its three attacks across different creatures. Count the whole strands aloud at the end of every round.
+> It has no plan. It is dragged at the nearest person, and it attacks whoever is in reach, spreading its three attacks across different creatures.
 >
-> The fight ends when Ker-arach drops to 0 Hit Points in the second phase or the last strand is cut. A creature that drops to 0 Hit Points is left alone, because Ker-arach keeps its food alive.
+> A creature that drops to 0 Hit Points is left alone, because Ker-arach keeps its food alive.
 
-Besides the alarm, Ylellith has three lines, and she says each once. On her second turn, if she is alive, she says the first softly to Ker-arach. Read the following aloud:
+Ylellith has three more lines, and she says each once. On her second turn, if she is alive, she says the first softly to Ker-arach. Read the following aloud:
 
 > [!readaloud]
 > > "There you are. Come and see what they've brought."
@@ -190,18 +191,16 @@ If a character asks her about her missing arm, read the following aloud:
 
 > [!exploration]**What Helps**
 >
-> The tricks that win this fight are the ones that put the players in charge of what shakes the web.
->
 > - **Choosing the shake.** The party decides who or what shakes the web. A heavy thing thrown in, or a lizard led from **W9: Fodder Chamber** through its east doors and let loose, makes Ker-arach drop on the rock or eat the lizard, and it makes no attacks that turn. Each of the two works once, and music shakes the web as well.
 > - **The line.** The rope Ker-arach drops on has AC 13 and 10 Hit Points. Any Fire damage destroys it. Cutting it leaves Ker-arach Grounded until the end of its next turn, which is the party's best chance to hurt it.
 > - **The web.** The web is Difficult Terrain. A creature that enters it or starts its turn in it makes a DC 14 Dexterity saving throw or has the Restrained condition. Freeing someone takes the same action and check as for Silk Line, and a 5-foot cube of web is destroyed by 10 Acid, Fire or Slashing damage.
 > - **The bones.** The heaps of bones across the south half give Half Cover.
-> - **The Chime of Exile.** It works once a day, at DC 20. On a failed save Ker-arach is gone for up to a minute and returns to the place it left. Nothing screams while it is away, and the strands can be cut freely. A target at 50 Hit Points or fewer fails automatically, and Ker-arach can still spend its Legendary Resistance to succeed.
+> - **The Chime of Exile.** It works once a day, at DC 20. On a failed save Ker-arach is gone for up to a minute and returns to the place it left. In the second phase nothing screams while it is away, and the strands can be cut freely. A target at 50 Hit Points or fewer fails automatically, and Ker-arach can still spend its Legendary Resistance to succeed.
 > - **Splitting up.** Half the party on the body and half on the strands is the slow way. Either alone is quicker.
 
 ### The Change
 
-When Ker-arach reaches 0 Hit Points in the first phase, it folds up and drops. Every condition on it ends. If Ylellith is still alive, she turns into a crawl of spiders and is gone. It starts the second phase with 123 Hit Points on its next turn. Read the following aloud:
+When Ker-arach reaches 0 Hit Points in the first phase, it folds up and drops. Every condition on it ends. If Ylellith is still alive, she turns into a crawl of spiders and is gone. It starts the second phase with 123 Hit Points on its next turn. The writing on the strands sheds Dim Light through the hall for as long as any strand is whole. Read the following aloud:
 
 > [!readaloud]
 > The great body drops, and for a moment nothing in the hall moves. Then white writing runs down all four main strands at once, line over line of it, and voices pour out of the silk, thousands of them, each starting in the middle of a sentence.
@@ -219,15 +218,15 @@ When Ker-arach reaches 0 Hit Points in the first phase, it folds up and drops. E
 If Ylellith is alive, read the following aloud:
 
 > [!readaloud]
-> At the foot of the web the pale shape comes apart into a crawl of small bodies, which runs off across the floor in every direction with a dry skittering and is gone.
+> The gray shape at the foot of the web comes apart into a crawl of small bodies, and they run off across the floor in every direction and are gone.
 
 > [!hazard]**Phase 2: On Its Strings**
 >
 > **AC** 15 · **HP** 123 (13d12 + 39) · **Speed** 40 ft., dragged · **Initiative** as before
 >
 > #### Traits
-> - **The Four Strands.** They run from its back to the walls northwest, southwest, northeast and southeast, and they come down to head height. Each has AC 13 and 25 Hit Points, Vulnerability to Fire damage and Immunity to Poison and Psychic damage. A strand at 0 Hit Points is cut at once, so burning one through counts as cutting it, though burning the southwest one kills the captives on it. In the first phase Ker-arach respins the strands faster than anyone can cut them. Now it can't.
-> - **The Web Screams.** At the end of each round, count the strands still whole. Every creature in the hall except the captives takes 1d4 Psychic damage for each one, and Ker-arach regains 5 Hit Points for each one.
+> - **The Four Strands.** They run from its back to the walls northwest, southwest, northeast and southeast, and they come down to head height. Each has AC 13 and 25 Hit Points, Vulnerability to Fire damage and Immunity to Poison and Psychic damage. A strand at 0 Hit Points is cut at once, so burning one through counts as cutting it, though burning the southwest one kills the captives on it. Ker-arach can't respin them any more.
+> - **The Web Screams.** At the end of each round, count the strands still whole. Every creature in the hall except the captives and anyone else in a cocoon takes 1d4 Psychic damage for each one, and Ker-arach regains 5 Hit Points for each one.
 > - **Coming Loose.** With two strands or fewer, it makes one Bite and one Claw attack instead of Multiattack.
 > - **Magic Resistance.** It has Advantage on saving throws against spells and other magical effects.
 >
@@ -243,10 +242,10 @@ If Ylellith is alive, read the following aloud:
 >
 > **Legendary Resistance (1/Day).** If Ker-arach fails a saving throw, it can choose to succeed instead.
 
-At the end of the first round of the second phase, and at the end of each round after it, count the whole strands aloud, deal the damage and give Ker-arach its Hit Points back. The first time, read the following aloud:
+At the end of the round in which Ker-arach first acts in the second phase, and at the end of each round after it, count the whole strands aloud, deal the damage and give Ker-arach its Hit Points back. The first time, read the following aloud:
 
 > [!readaloud]
-> White writing flares along every strand that is still whole, and the voices rise all together. The sound drives into your head like a nail, and the wounds in the great body close a little as the strands feed it.
+> White writing flares along every strand that is still whole, and the voices rise all together. It's loud enough to hurt, and the wounds in the great body close a little as the strands feed it.
 
 A cut strand goes slack and hangs. Cutting the southwest strand any way but fire brings Dalzira, Nomi and Plink down with it alive, and burning it kills all three. A character beside a cocoon can cut it free as an action.
 
@@ -255,15 +254,15 @@ A cut strand goes slack and hangs. Cutting the southwest strand any way but fire
 Ker-arach falls for good when the last strand is cut or when it drops to 0 Hit Points in the second phase. Either way it stays down, and any strand still whole goes slack. The writing gutters out. The silk in every room of Web's Edge goes slack and falls, so the cult can lie again, and within the hour the cult is gone. Read the following aloud:
 
 > [!readaloud]
-> The great body comes down across the floor and its legs fold in under it, one at a time. The writing runs out along the strands toward the walls and goes dark. Every strand that was still whole sags, and the web settles in long loops over the bones.
+> The great body comes down across the floor and its legs fold in under it, one at a time. The writing runs out along the strands toward the walls and goes dark. Every strand that was still whole sags, and in the dark the web comes down over the bones with a long hiss.
 >
-> Far off, somewhere in the sanctum, a voice cracks out, loud and unused to being loud.
+> Far off, several rooms away, a man is shouting.
 >
 > > "I never liked you! Nine years, and I never liked you!"
 >
 > Other voices begin to answer it.
 
-If the council is unbroken and still in **W7: Meeting Room**, it marches within the hour, and **A Sack of Salt** says what that costs. **Gertrude** still outruns it. If the party kept her until now to hold the passage or to be fed, she leaves the moment the web goes slack. She knows the short way, she does not stop, and she is out in time, so mark **GERTRUDE SENT**.
+If the council is unbroken and still in **W7: Meeting Room**, it marches within the hour, and **A Sack of Salt** says what that costs. If the party kept **Gertrude** until now, she leaves the moment the web goes slack. She knows the short way and stays ahead of the council, so mark **GERTRUDE SENT**.
 
 > [!exploration]**The Web**
 >
@@ -278,7 +277,7 @@ If the council is unbroken and still in **W7: Meeting Room**, it marches within 
 The voice that remains is Raina Kairls's. Everybody in the hall hears it, whoever struck the last blow, and it needs no check. If the party fled and kills Ker-arach on another day, it comes then. Read the following aloud:
 
 > [!readaloud]
-> Under the shouting that rises from the sanctum, one voice is still going. It comes from the end of the last strand to go slack, a woman's voice, low and quick, in the middle of an answer.
+> Under the shouting from the other rooms, one voice is still going. It comes out of the strand nearest you, a woman's voice, low and quick, in the middle of an answer.
 >
 > > "...no, he never said, and I did ask him. He just put down another coin. He never took the gloves off, not even to count it out. And I thought, he'll want names, they always want names, and I'd got all of them, I'd got every name in the place. He didn't want them. He wanted to know what night. That was all it was. What night are you doing it. So I told him."
 
@@ -296,10 +295,10 @@ Tell the players, "You have learned a powerful secret." Name it flatly and add i
 
 ### Vecna's Order
 
-When the voice stops, pale letters rise in the cut end of the last strand. They stay for as long as a character keeps a palm on the strand, and they fade within a minute once nobody touches it. Read the following aloud:
+When the voice stops, pale letters rise in the same strand. They stay for as long as a character keeps a palm on the strand, and they fade within a minute once nobody touches it. Read the following aloud:
 
 > [!readaloud]
-> The voice stops. In the cut end of the strand, cold white letters rise one line under another, small and neat. The letters read:
+> The voice stops. Along the strand, cold white letters rise one line under another, small and neat. The letters read:
 >
 > > To the Resonance Weaver.
 > > 1. The web holds every secret it is given, and holds it unchanged.
@@ -318,19 +317,19 @@ The heap in the southwest corner holds the gold, the gems, the two cloaks and ri
 If every character drops to 0 Hit Points, the survivors wake two hours later in cocoons beside the other captives, stable at 1 Hit Point, with their gear on the floor below. Ker-arach is back in the first phase with all its Hit Points, and it is asleep. If Ylellith is still alive, she is in her pool at the foot of the web, and she is asleep too. Read the following aloud:
 
 > [!readaloud]
-> You come round hanging upright, wrapped in silk from the neck down, with your gear in a heap on the floor below. Other bundles hang beside you, and something in them is breathing. High above, the great weight at the center of the web does not move.
+> You come round hanging upright in the dark, wrapped in silk from the neck down. Other bundles hang on either side of you, and something in them is breathing. Far above, a great weight creaks once and is still.
 
-After an hour, one character, whoever the players choose, has worked an arm loose. That character climbs down and frees the others without a check. Ker-arach wakes if anyone attacks it, touches a strand below the cocoons or tells a lie, and Ylellith wakes with it. The fight begins again from the first phase.
+After an hour, one character, whoever the players choose, has worked an arm loose. That character can climb down and free the others without a check. Their gear is in a heap on the floor below. Ker-arach wakes if anyone attacks it, touches a strand below the cocoons or tells a lie, and Ylellith wakes with it. The fight begins again from the first phase.
 
 If Gertrude was holding the passage, she leaves for the camp when the last character drops and is out before the council marches. Mark **GERTRUDE SENT**.
 
 ### If the Party Runs
 
-Ker-arach does not follow anyone out of the hall. It keeps the phase it is in and the Hit Points it has left until the party finishes a Long Rest. Then it regains every Hit Point and goes back to the hub of the web in the first phase, and it respins the web with all four strands whole. Ylellith regains her Hit Points too, if she is alive. A party that returns before it rests finds the fight where it left it.
+Ker-arach does not follow anyone out of the hall. It keeps the phase it is in and the Hit Points it has left until the party finishes a Long Rest. Then it regains every Hit Point and goes back to the hub of the web in the first phase, and it respins the web with all four strands whole. Ylellith regains her Hit Points too, unless she is dead or has become a swarm, in which case she doesn't come back. A party that returns before it rests finds the fight where it left it.
 
 ### If the Party Leaves It Unfinished
 
-If the party leaves Web's Edge without finishing Ker-arach, the council's clock runs on and nothing advances. **A Sack of Salt** begins only when Ker-arach falls, and Raina's secret is not learned until then. A party that comes back finds Ker-arach restored as above.
+If the party leaves Web's Edge without finishing Ker-arach, the council's clock keeps counting Long Rests as usual. **A Sack of Salt** begins only when Ker-arach falls, and Raina's secret is not learned until then. A party that comes back finds Ker-arach restored as above.
 
 > [!gamemaster]**Event Outcomes**
 >

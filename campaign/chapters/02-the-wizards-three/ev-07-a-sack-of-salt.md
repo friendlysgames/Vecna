@@ -13,7 +13,7 @@
 >
 > #### The Four Days
 >
-> The party lives in the sanctum for four days, and each night is a Long Rest. The library, the shelf and the street door work as they did in **A Night in the Sanctum**, and until the keys are given on the fourth morning, Alustriel props the street door with the wedge while anyone is outside. Nothing is rolled, and nothing happens on the second and third days that this page doesn't list.
+> The party lives in the sanctum for four days, and each night is a Long Rest. The library, the shelf and the street door work as they did in **A Night in the Sanctum**, and until the keys are given on the fourth morning, Alustriel props the street door with the wedge while anyone is outside. Nothing happens on the second and third days unless the players want it to.
 >
 > #### Mordenkainen
 >
@@ -21,12 +21,12 @@
 >
 > #### The Camp
 >
-> What reaches the sanctum on the fourth morning depends on two marks from **The Spider Queen Smiles on You** and **The Resonance Weaver**. **GERTRUDE FREED** changes only the wording of one note and one letter.
+> What reaches the sanctum on the fourth morning depends on two marks from **The Spider Queen Smiles on You** and **The Resonance Weaver**. **GERTRUDE FREED** changes the wording in versions B and D, and **MINERS FREED** adds a line to version D.
 
 | Version | Marks | What arrives |
 |---|---|---|
 | **A** | **COUNCIL BROKEN** and **GERTRUDE SENT** | The camp is safe, and the two traitors are shut in the pump house. A sack of salt and a note from Rockzanna that names Gertrude. |
-| **B** | **COUNCIL BROKEN** without **GERTRUDE SENT** | The attack never came. A sack of salt and a note, which names Gertrude if she was freed. |
+| **B** | **COUNCIL BROKEN** without **GERTRUDE SENT** | The attack never came. A sack of salt and a note that asks after Gertrude, or says she arrived if she was freed. |
 | **C** | **GERTRUDE SENT** only | The camp was warned and held, and eleven were lost. A sack of salt and a note that names Gertrude. |
 | **D** | Neither | The camp is gone. A drover's letter and no salt. It names Gertrude if she was freed, and Nomi and Plink if they were. |
 
@@ -51,7 +51,7 @@ Let the party answer as briefly or as fully as it wants. It tells the whole stor
 > [!readaloud]
 > Tasha calls over from the sofa.
 >
-> > "What did it do when it breathed? No, wait, let me get a pen."
+> > "Did it breathe on anybody? What came out? No, wait, let me get a pen."
 
 When the party has answered her, read the following aloud:
 
@@ -68,7 +68,7 @@ If the party did not, read the following aloud:
 > [!readaloud]
 > > "Then somebody will have to go back and do it."
 
-In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, and the web is burned by the morning.
+In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. If a character tells her that Gertrude is still locked up, she brings her back to the sanctum, and Gertrude tells her secret there and sets off for the camp in the morning. Mark **GERTRUDE FREED**, because by then it is too late for **GERTRUDE SENT**.
 
 Alustriel then asks about her agents. Read the following aloud:
 
@@ -112,7 +112,7 @@ If the party says no, read the following aloud:
 > [!readaloud]
 > > "No. Thank you for looking."
 
-If a character tells her what the party saw and where, she hears it through. If that includes Dessa's body in **W1: False Front**, she goes herself in the morning and brings Dessa home. Mark nothing. If the party brought Dessa but not the packs, or the packs but not Dessa, she doesn't ask again.
+If a character tells her what the party saw and where, she hears it through. If that includes Dessa's body in **W1: False Front**, she goes herself in the morning and brings Dessa home, and Dessa's envelope is gone from the desk that night. Mark nothing. If the party brought Dessa but not the packs, or the packs but not Dessa, she doesn't ask again.
 
 ### Supper
 
@@ -139,7 +139,7 @@ When the bowls are down, read the following aloud:
 > [!readaloud]
 > > "Go back. Start with the door."
 
-She makes the party tell the story from the start, and she puts one more question at each of two places in it. She asks each once, and the party's answers are its own. When the telling reaches a fight against more than one enemy, read the following aloud:
+She wants the story from the start, and she puts one more question at each of two places in it. She asks each once, and the party's answers are its own. When the telling reaches a fight against more than one enemy, read the following aloud:
 
 > [!readaloud]
 > > "Where was the big one while you were doing that?"
@@ -229,7 +229,7 @@ Alustriel takes the worry seriously and does not suspect the whole truth. Nothin
 
 ### The Fourth Morning
 
-On the morning of the fourth day, a courier from Silverymoon steps through the portal onto the dais, and Alustriel meets him in the parlor with the party present. The version is set by the table above.
+On the morning of the fourth day, a courier from Silverymoon steps onto the dais. Alustriel wrote to her people there on the first night to ask for news of the camp, and she opened the way for him this morning, which she does for nobody else. The party is in the parlor when he arrives. The version is set by the table above.
 
 **In versions A, B and C**, read the following aloud:
 
@@ -254,7 +254,7 @@ Alustriel takes the sack, and a folded note is tied to its neck. She unties it a
 >
 > > "To whoever it was. Two of our foremen went off in the night and left their boots. Then a trader came through and said there'd been trouble at a place south of here, and that it was meant to be us. So I think it was you. This is salt, it's the good stuff. If you ever run into a cyclops called Gertrude, tell her I'm all right. Rockzanna."
 
-If **GERTRUDE FREED** is marked, she got out after the council marched, or she was still with the party when it did. Read the following aloud instead:
+If **GERTRUDE FREED** is marked, she got out after the night the council would have marched. Read the following aloud instead:
 
 > [!readaloud]
 > The note is in a blunt hand. It reads:
@@ -302,7 +302,7 @@ Once the news has been read, Alustriel gives each character a small brass key. R
 From now on the street door opens to a key, and the wedge is no longer needed. The party reaches Level 12 this morning. That night the Link pulls for the first time. Read the following aloud to the whole table:
 
 > [!readaloud]
-> Late in the night a tug takes hold at the back of your skull, the way a hand pulls at a sleeve. It draws you toward somewhere cold and very far away, silver and without a floor, and it is still there when the lamp is out.
+> Late in the night something behind your eyes turns, slowly, and stops, and you know which way it's pointing. It's a long way off and it's cold there, all silver, and there isn't any ground. When you roll over, it's still pointing the same way.
 
 The pull names no place and gives no reason.
 
