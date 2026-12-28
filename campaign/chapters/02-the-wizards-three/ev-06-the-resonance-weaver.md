@@ -310,7 +310,7 @@ The hand is the same as the order on Jerot's desk in Chapter 1. If a player says
 
 ### The Treasure
 
-The heap in the southwest corner holds the gold, the gems, the two cloaks and ring, the gray packs, the broken tablets and the *Sending Stone* at the foot of the web. **W12: Sacred Web Hall** lists all of it and says how to take each piece. Nothing in the hall is trapped.
+The heap in the southwest corner holds the gold, the gems, the cloak, the ring, the gray packs and the broken tablets, and the *Sending Stone* hangs at the foot of the web. **W12: Sacred Web Hall** lists all of it and says how to take each piece. Nothing in the hall is trapped.
 
 ### If the Party Falls
 

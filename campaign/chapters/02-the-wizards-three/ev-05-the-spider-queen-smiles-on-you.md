@@ -29,13 +29,13 @@ W1 is the hub. It is the only room that joins the two halves of Web's Edge, apar
 - **W3** leads to W7 and W8, and W8 ends in a secret door into W12.
 - **W4** leads to W9, whose east doors open straight into W12.
 - **W5** leads to W6 and to W11, whose bone heap opens into W12.
-- **W10** lies off W11 and has nothing beyond it.
+- **W10** lies off W11 and has nothing beyond it but its own dining room.
 
 A party can see the whole place in an afternoon or spend all three nights on it. Both work, and the clock is the only pressure on it.
 
 ### Getting a Chit
 
-A chit takes one prisoner out of W6, and the party needs one only if it wants to walk a prisoner into W12. There are two ways to get one, and a third way to do without.
+A chit gets one prisoner let out of W6 with Maaltok's blessing, for a trip to W12, and nobody follows to see where they really go. There are two ways to get one, and a third way to do without.
 
 - **Fernitha** in W7 sells one for 50 gp and the signature of a witness. The witness is Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign.
 - **The desk in W10** holds blanks, and a character who marks one with black wax from W3 has a chit. The desk is trapped.

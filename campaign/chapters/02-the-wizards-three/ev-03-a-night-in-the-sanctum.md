@@ -217,7 +217,7 @@ Any character can spend the evening in **S1: Library** and research one topic. T
 > - **Lolth:** the cult's greeting and the answer to it, as Tasha teaches them, and a note that the cult speaks in half-truths.
 > - **Spiderdragons:** a spiderdragon goes for whatever last shook its web.
 > - **Vecna:** a lich who rose by collecting secrets, and the lieutenant who turned on him. It's the same account Umberto gave in Chapter 1, and it gives no weakness.
-> - **Kas:** Kas the Betrayer, a vampire and a master swordsman, the lieutenant who fought Vecna. Nothing ties him to Mordenkainen.
+> - **Kas:** Kas the Betrayer, a vampire and a master swordsman, the lieutenant who fought Vecna.
 > - **The Link:** nothing. No record anywhere in the library describes anyone who has one.
 
 A character who has already researched a topic can't get a different result from another evening on it. The library holds nothing else on the generals.
@@ -251,9 +251,9 @@ The door of **S8: Mordenkainen** is under *Arcane Lock*, and the room page gives
 >
 > When nobody says anything, he goes on.
 >
-> > "Well. It doesn't matter. Are they ready?"
+> > "Well. It doesn't matter."
 
-If a character answers him, he lets them finish and carries on with the same words. He drops the matter at once, and he never holds it against the party.
+If a character answers him, he lets them finish and says the same. He drops the matter at once, and he never holds it against the party.
 
 ### Beds
 
@@ -264,7 +264,7 @@ The party sleeps in the sanctum. **S7: Guest Room** has one narrow bed, and the 
 
 ### If a Character Tries to Expose Him
 
-The sanctum's *Nondetection* covers everyone inside, so a Divination spell aimed at a person here finds nobody, whether the target is Mordenkainen, Alustriel or Tasha, and nobody in the house thinks that odd. That comes first. The results below are for everything that isn't a Divination spell, and for anywhere outside the sanctum.
+The sanctum's *Nondetection* covers everyone inside, so a Divination spell aimed at a person here finds nobody, whether the target is Mordenkainen, Alustriel or Tasha, and nobody in the house thinks that odd. That comes first. The rows below for Divination spells are for anywhere outside the sanctum, and the rest hold everywhere.
 
 | If a character tries | What happens |
 |---|---|
@@ -313,7 +313,7 @@ Breakfast is laid out in **S4: Lounge**, and the dais is ready whenever the part
 > [!readaloud]
 > > "I went through everything on it that we have," says Alustriel, "and there was not one page. I am sorry. I will write to Candlekeep."
 
-If Anya wrote down what she read in the forbidden text, Mordenkainen has the pages at the breakfast table. Read the following aloud:
+If **TEXT TOLD** is marked and Anya wrote down what she read, Mordenkainen has the pages at the breakfast table. Read the following aloud:
 
 > [!readaloud]
 > > "This word here," says Mordenkainen, holding the page out to Anya. "Are you sure of it, or is it only the nearest one?"

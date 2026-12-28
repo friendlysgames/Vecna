@@ -20,7 +20,7 @@
 > #### Vecna's Link
 > The *Wish* finds the Link in every character, and the wizards learn of it either way. Its blessing and its limits are in **Vecna's Link** in the DM Guide.
 >
-> - **The Answer to a Wish:** four thin violet lines run from the circle to the characters. They fade by morning. The blessing's Advantage on Wisdom (Insight) applies to the collar.
+> - **The Answer to a Wish:** a thin violet line runs from the circle to each character. They fade by morning. The blessing's Advantage on Wisdom (Insight) applies to the collar.
 > - **The Map Table:** the light on the brass disc answers only to a character who holds the Link.
 > - **Eight Letters:** the blessing's *See Invisibility* shows the invisible doors, once per Long Rest for each character. The silk cannot hear a character with the Link, so the thread over the stone face stays silent for them.
 > - **The Spider Queen Smiles on You:** a silent thread vouches for a lie, so a character with the Link has Advantage on Charisma (Deception) checks against anyone who can see a thread. That is the silk's doing, and the Link gains nothing from it. Gertrude has no Link and sets the threads off.

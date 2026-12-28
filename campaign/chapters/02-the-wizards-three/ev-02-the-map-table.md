@@ -229,7 +229,7 @@ The party goes home by the dais, as in **The Answer to a Wish**. Alustriel gives
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **TEXT TOLD**: mark when Anya's player says aloud what she read in the forbidden text. Read by **The Betrayer Revealed**, where Mordenkainen thanks her for explaining how the Ritual was built, and by **The Spire of Secrets**.
+> - **TEXT TOLD**: mark when Anya's player says aloud what she read in the forbidden text. Read by **A Night in the Sanctum**, by **The Betrayer Revealed**, where Mordenkainen thanks her for explaining how the Ritual was built, and by **The Spire of Secrets**.
 
 > [!gamemaster]**Next Steps**
 >
