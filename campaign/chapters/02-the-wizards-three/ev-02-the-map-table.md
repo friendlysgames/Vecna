@@ -46,7 +46,7 @@ The point goes out once every character has stepped back through the pillar gaps
 If no character touches the disc, the point stays as dim as it was. Tasha takes the nearest character by the sleeve if that character allows it, and otherwise she only speaks. Read the following aloud:
 
 > [!readaloud]
-> Tasha waits a moment with her pen in the air, and then she lowers it.
+> Tasha waits, and nobody comes forward.
 >
 > > "Fine, then just walk away from it. Go on. Watch it while you go."
 
@@ -77,7 +77,7 @@ The three talk over each other, and the party can cut in at any point. If a play
 > > "I was about to."
 
 > [!readaloud]
-> Mordenkainen leans over the disc, and for a moment he's the only one talking.
+> Mordenkainen leans over the disc.
 >
 > > "Vecna's out of reach. We've looked, and there's nothing to get hold of. His generals are somewhere, though. They have to be. So take them away from him, one after another, and see how much he can do without them."
 >
@@ -115,22 +115,20 @@ If nobody answers, read the following aloud:
 >
 > > "If you want to, Anya," says Alustriel. "It can wait for the morning."
 > >
-> > "It can't, really."
+> > "It can't, really," says Mordenkainen.
 
-What Anya does about it is up to her player, and nobody in the house asks a second time.
+What Anya does about it is up to her player. If she writes it down, **A Night in the Sanctum** says who reads it.
 
 ### Why It Has to Be the Party
 
-Any of the three could kill a general, and none of them can get to one. Nothing they cast can find one, and a wizard who walked to the place the light marks would find a blank wall. The Link lets the party through, and that is the reason the light goes out when the party walks away. Read the following aloud when a character asks why the three don't go themselves, or when the argument ends:
+Any of the three could kill a general, and none of them can get to one. Nothing they cast can find one, and a wizard who walked to the place the light marks would find a blank wall. The Link lets the party through, and it's also why the light answers only to them. Read the following aloud when a character asks why the three don't go themselves, or when the argument ends:
 
 > [!readaloud]
 > "We have tried another way," says Alustriel. "Corin Hale went in first, and then Mirri Tolland, and then Dessa Farrow. They were very good at this. Each of them was caught the first time they opened their mouth to somebody, and we do not know how it was done."
 >
 > > "It isn't a spell," says Tasha. "I'd have found it if it was a spell."
 >
-> Alustriel moves a pen on the table so that it lies straight.
->
-> > "They each wore a small silver star. Dessa has a son in Everlund. If you find anything that belonged to any of them, please bring it to me."
+> > "They each wore a small silver star," says Alustriel. "Dessa has a son in Everlund. If you find anything that belonged to any of them, please bring it to me."
 
 Dessa Farrow lies dead in **W1: False Front**, and Corin Hale's and Mirri Tolland's packs are in the heap in **W12: Sacred Web Hall**. **A Sack of Salt** uses all three.
 
@@ -155,22 +153,20 @@ The Chime goes to Anya if no other character takes it, and she carries it from h
 >
 > The Chime is a Very Rare wondrous item and needs no attunement. Once per day the holder can ring it as a Magic action to cast *Banishment*, with a save DC of 20. A target with 50 Hit Points or fewer fails the save automatically.
 >
-> Alustriel believes it will work on Vecna. It will not. Vecna has no home plane to be sent to, and the Chime does nothing to him in Chapter 11. A general who fails the save loses the phase it is in and stays where it is. The Chime sends Ker-arach away for no more than a minute, and it comes back to the place it left. Mordenkainen's answer to the Chime is in **A Night in the Sanctum**.
+> Alustriel believes it will work on Vecna. It will not. Vecna has no home plane to be sent to, and the Chime does nothing to him in Chapter 11. Most of the generals who fail the save lose the phase they are in and stay where they are. Ker-arach is different: it vanishes for up to a minute, loses nothing, and comes back to the place it left. Mordenkainen's answer to the Chime is in **A Night in the Sanctum**.
 
 ### The Offer
 
 Once the Chime has been taken, Alustriel makes her request. She says it to the party and not to Mordenkainen or Tasha. Read the following aloud:
 
 > [!readaloud]
-> "There is no gold in this, and I would rather say so now," says Alustriel. "There is a room upstairs, and you may treat this house as your own for as long as you want one. There are some things in those cabinets that I would like to lend you. Will you go?"
+> "There is no gold in this, and I would rather say so now," says Alustriel. "There is a room upstairs, and you may treat this house as your own for as long as you need it. There are some things in those cabinets that I would like to lend you. Will you go?"
 
 Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**Who is Vecna?**
 >
 > > "He was a lich," says Alustriel, "and he made himself a god, and he did it by collecting secrets. It has not been enough for him. He means to take apart everything there is and put it back the way he prefers it."
->
-> She looks at the disc for a moment.
 >
 > > "I am not certain that there are people in it."
 
@@ -180,7 +176,7 @@ Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**How many generals are there?**
 >
-> > "No idea," says Tasha. "More than one, it's too big a job for one. We can only see that light because you're here. You might see the others, once this one's gone."
+> > "No idea," says Tasha. "Several, it's too big a job for one. We can only see that light because you're here. You might see the others, once this one's gone."
 
 > [!qna]**The nightmares?**
 >
@@ -200,7 +196,7 @@ Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**Can you take this Link out of us?**
 >
-> > "I do not know how," says Alustriel. "I will look tonight, and I will not hide it from you if there is nothing to find."
+> > "I do not know how," says Alustriel. "I will look tonight, and if there is not a way then I will not tell you that there is one."
 
 > [!qna]**Lolth's people?**
 >
@@ -218,9 +214,7 @@ If the party says yes, read the following aloud:
 If the party says nothing, read the following aloud:
 
 > [!readaloud]
-> > "How soon can they leave?" says Mordenkainen.
-> >
-> > "In the morning, if they choose to," says Alustriel. "Give them a moment."
+> > "You need not answer now," says Alustriel. "Have some supper and sleep on it."
 
 A party that stays silent and stays in the sanctum is treated as having said yes. Whoever speaks next, or whoever steps toward the dais, settles it.
 
@@ -243,7 +237,7 @@ The party goes home by the dais, as in **The Answer to a Wish**. Alustriel gives
 
 ## Overview
 
-The three archmages show the party a light on a map and ask it to hunt Vecna's generals, one at a time.
+The three archmages show the party a light on a map and ask the party to hunt Vecna's generals, one at a time.
 
 ## Summary
 

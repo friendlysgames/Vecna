@@ -165,7 +165,7 @@ Alustriel takes up the clock and leads the way through the pillars into **S2: Pa
 
 ### The Question
 
-Once the party has eaten, or has declined to, Alustriel asks the question that matters. Read the following aloud:
+Alustriel asks for each character's name over the food, and the three use the names from here on. Once the party has eaten, or has declined to, she asks the question that matters. Read the following aloud:
 
 > [!readaloud]
 > Alustriel sets the jug down and turns to face you.
@@ -185,7 +185,7 @@ If a character answers, read the following aloud:
 >
 > > "When was this?"
 
-The character tells as much or as little as their player chooses. Alustriel lets them finish, and then she says, "Thank you. I'm sorry it happened to you." She asks nothing more about it tonight. Tasha writes all of it down. Go on to the questions below.
+The character tells as much or as little as their player chooses. Alustriel lets them finish, and then she says, "Thank you. I am sorry that it happened to you." She asks nothing more about it tonight. Tasha writes all of it down. Go on to the questions below.
 
 If nobody answers, read the following aloud:
 
