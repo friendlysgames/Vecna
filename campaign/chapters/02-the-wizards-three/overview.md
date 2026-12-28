@@ -62,7 +62,7 @@ Raina Kairls, the husk the party may have met in the corridor of C23 in Chapter 
 
 ## At a Table That Cannot Do Spiders
 
-Settle the swaps at Session 0 and use them from **A Night in the Sanctum** on, because Tasha's pins and the greeting come there. Every other page in this chapter carries only a short note. No number changes.
+Settle the swaps at Session 0 and use them from **The Map Table** on. Tasha describes Ker-arach there, and her pins and the greeting follow in **A Night in the Sanctum**. Every other page in this chapter carries only a short note. No number changes.
 
 | Spider element | Swap |
 |---|---|

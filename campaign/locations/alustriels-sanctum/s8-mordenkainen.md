@@ -19,6 +19,6 @@ In the morning and at supper the room is empty. If the party gets the door open 
 > [!readaloud]
 > The desk has nothing on it but a pen, an inkwell and a row of spellbooks lined up by size. A clothes press stands against the wall with its doors shut. The bed is narrow and neatly made, with the blanket pulled tight.
 
-The spellbooks are real. Kas does not sleep in this room. He sits up at the desk all night, and the bed has no dent in the pillow. Nothing here names or proves anything, in this chapter or in any before Chapter 9. A search turns up nothing else.
+The spellbooks are real. Kas does not sleep in this room. He sits up at the desk all night. Nothing here names or proves anything, in this chapter or in any before Chapter 9. A search turns up nothing else.
 
 If the party opened the door, **A Night in the Sanctum** Event says what he does about it.

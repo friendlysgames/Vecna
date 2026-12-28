@@ -1,7 +1,7 @@
 # S7: Guest Room
 
 > [!readaloud]
-> This is a small, plain room with one narrow bed in it. There's a gray blanket on the bed and a folded towel on the blanket, and the lamp is lit. It's quiet enough up here to hear it burn.
+> This is a small, plain room with a desk in the corner and one narrow bed. There's a gray blanket on the bed and a folded towel on the blanket, and the lamp is lit. It's quiet enough up here to hear it burn.
 
 S7 is 20 feet on a side, and the stair in its southeast corner goes down to **S3: Workspace**. It also has a desk, a clothes press, a chest of spare blankets and a small washroom. Until **A Sack of Salt** there is only the one bed, and everyone else sleeps on the sofas in **S4: Lounge**.
 
