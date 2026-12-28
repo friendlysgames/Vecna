@@ -1,0 +1,218 @@
+# W7: Meeting Room
+
+> [!gamemaster]**The War Council**
+>
+> W7 measures 50 feet by 15 feet, with an alcove in the north wall. A rock island 25 feet long and 10 feet thick stands between W7 and **W8: Mission Hall**, and the only ways from one to the other are the two 10-foot gaps at the ends of the island. A stone table 15 feet by 5 feet stands in the middle of the room with eight seats around it. A thread of silk hangs over the table.
+>
+> - **Who is here:** the council, seated at the table, with two of the eight seats empty. Jolera Hartoph is an **Assassin**, Bromtok is a **Mage** and his twin Shiroktu is a **Mage Apprentice**. Roltharni and Sharlotte are two **Grimlocks**. Fernitha is an **Erinyes**, and she is the only one who isn't part of the council.
+> - **Light:** none. A character without Darkvision hears the room and smells ink and candle grease with no candle lit, and sees nothing. A light is a slip.
+> - **Wants:** to finish the plan for the attack on the mining camp before the council marches. The camp is twenty miles northeast. The council has been stuck since yesterday, because someone has to lead the way in, and nobody can say that they would be glad to without the thread humming.
+> - **The clock:** the council marches three nights after the party first entered Web's Edge, one night earlier while the area is ON WATCH, and within the hour if Ker-arach dies while it is still here. **Web's Edge: Area Overview** has the details. Once it has marched, W7 is empty.
+> - **Rules from the area:** slips, the silk and the alarm are in **Web's Edge: Area Overview**.
+
+Papers cover every wall, pinned over one another in layers, and most of them are old drafts of the same plan. The plan itself is a hand-drawn map of the camp, a list of names and written orders, and it lies on the table in front of Jolera.
+
+When a character reaches either gap round the island, read the following aloud:
+
+> [!readaloud]
+> Voices are arguing ahead, over a steady rustle of paper. The air smells of ink and candle grease, though no candle is lit. A man's gruff voice carries over the rest.
+>
+> > "I still say that whoever drew the map goes first."
+>
+> A woman answers him, sharp and tired.
+>
+> > "You drew the map."
+>
+> > "I helped with the map."
+>
+> The thread over the table hums.
+>
+> > "I drew the map."
+
+If a character stays to listen, read the following aloud:
+
+> [!readaloud]
+> Two thinner voices cut in from further along the table.
+>
+> > "We could go round."
+>
+> > "There isn't a round. We've been through this."
+
+When a character with Darkvision steps past the island into W7, read the following aloud:
+
+> [!readaloud]
+> In shades of gray you see a long cave with the rock island across the south side and a stone table in the middle. Papers cover the walls in overlapping layers, and a hand-drawn map is spread across the alcove in the north wall. Eight seats stand round the table, and six are taken. Four of them hold figures in hooded robes with rows of round buttons, two orcs and two grimlocks. A winged woman in black plate and a tall horned helm sits among them with a stack of forms in front of her and the point of her sword resting on the wood.
+>
+> At the head of the table sits a pale elf in a cloak patterned with webs, with six dark spots across her brow. A staff with a clawed head leans against her chair.
+>
+> > "Sit down, if you're staying. We're on the same item we were on yesterday. Who are you?"
+
+> [!social]**The Council**
+>
+> Jolera Hartoph (Neutral Evil, Elf, she/her) :: The cult's senior agent, and the only one at the table who keeps order.
+>
+> Jolera runs the meeting. She is tired and level and has no patience left, and she looks at the thread over the table whenever somebody tells her something she hasn't checked. Bromtok (Chaotic Evil, Orc, he/him) and Shiroktu (Chaotic Evil, Orc, she/her) are twins who argue as though they were the whole council. Roltharni and Sharlotte (Chaotic Evil, Grimlock) answer them from the far end of the table. Like every cultist at Web's Edge, they talk in careful half-truths, answer a question with a smaller truth and never say what they would be glad to do.
+>
+> Conversation topics the council is willing to discuss include:
+>
+> - The attack, which is planned and stuck on the question of who goes in first.
+> - The camp, twenty miles northeast, where the council's two people are waiting for the signal.
+> - Who they are, and who sent whoever has just walked in.
+>
+> A cultist who doubts a claim slaps the thread over the table. A claim that the thread leaves silent is believed.
+
+### Who Are You?
+
+How Jolera answers depends on the party's cover. A cover story at W7 follows the rules in **Web's Edge: Area Overview**, and while the area is ON WATCH, every cover story needs a Deception check at DC 20.
+
+If a character says the party comes from the priestesses, read the following aloud:
+
+> [!readaloud]
+> > "Then they'll have sent orders. Show me."
+
+A party with no orders can say it lost them or memorized them. Any character who does so and makes a successful DC 16 Charisma (Deception) check convinces her, and a character with the Link has Advantage on the check, because the thread stays silent for them. If the check fails, it is a slip. On a success, read the following aloud:
+
+> [!readaloud]
+> Jolera waits for the thread to say something, and it doesn't.
+>
+> > "It says you have them. All right."
+
+If a character says the party is new, read the following aloud:
+
+> [!readaloud]
+> > "New? Good. Do you mind going first?"
+
+If a character says yes, the party has volunteered, as below. If anyone says no, or nobody answers, the council goes back to arguing and the question stays on the table.
+
+### Volunteering
+
+If a character says that the party will lead the way into the camp, read the following aloud:
+
+> [!readaloud]
+> > "Say that again, please, all of it, so that we can hear."
+>
+> The thread hangs still.
+>
+> > "Bloody hell. They mean it."
+
+The thread stays silent for any character with the Link, whatever the character intends. While the area is ON WATCH, the character needs a successful DC 20 Charisma (Deception) check, and a character with the Link has Advantage on it. On a success, read the following aloud:
+
+> [!readaloud]
+> > "Give them the map. Give them the names, they'll need the names. Vundrick and Molgara. They run the place, and they'll open the gate when they hear two knocks and then one. We'll be right behind you."
+>
+> The thread hums.
+>
+> > "We'll be behind you."
+
+The council hands over the map, the written orders and the names, and it tells the party the signal, which is two knocks and then one. These are its only copies, and nobody else at the table will go first, so the council cannot carry out its plan. Mark **COUNCIL BROKEN**. The council stays at the table, drafting a new plan, and is gone by the party's next Long Rest. It does not go looking for the party.
+
+### Other Ways to Break the Council
+
+> [!exploration]**The Plans**
+>
+> Any character who takes the plans from the table without being seen and makes a successful DC 15 Dexterity (Sleight of Hand) check has them in hand. Mark **COUNCIL BROKEN**. The council notices within the hour and falls to blaming itself, and it is gone by the party's next Long Rest. If the check fails, it is a slip.
+>
+> Any character who burns the plans destroys them, and the flame is a light and a slip. Mark **COUNCIL BROKEN**.
+
+If a character sets a flame to the plans or lights a lamp, read the following aloud:
+
+> [!readaloud]
+> > "Something's burning."
+
+If a character asks aloud which of the council would sell the others, every denial but one hums. Read the following aloud:
+
+> [!readaloud]
+> > "Nobody in this room would—"
+>
+> The thread hums, and she stops.
+>
+> > "Well, I wouldn't."
+>
+> It hums again.
+>
+> > "I would."
+>
+> The thread doesn't move, and everybody at the table looks at the woman who said it.
+
+The first line is Jolera's, the second is Bromtok's, and the last is Shiroktu's. The council breaks up inside ten minutes and leaves within the hour, and Fernitha leaves last. Mark **COUNCIL BROKEN**. No cultist raises the alarm, and none fights the party.
+
+### Slips and the Fight
+
+The first slip in W7 makes the council watch the party. If the slip involves something in a character's hand, such as a light, a weapon or the plans, read the following aloud:
+
+> [!readaloud]
+> > "What are you doing with that?"
+
+If the slip is a wrong greeting, a failed Deception check or a contradiction, Jolera says nothing and looks at the thread, and the council falls quiet and watches. The second slip in W7 brings the alarm. Read the following aloud:
+
+> [!readaloud]
+> > "Shut the way out. Alive, everybody. It won't take them dead."
+
+Jolera slaps the thread over the table, and the council attacks. Roltharni and Sharlotte move to the gaps, and the rest of the council takes the party. The glabrezu from **W3: Summoning Chamber**, if the party has sent it, acts for the party for three attacking turns only. Its candles burn out at the end of its third turn and it is gone.
+
+> [!hazard]**The War Council**
+>
+> **Creatures:** One **Assassin**, one **Mage**, one **Mage Apprentice** and two **Grimlocks**. This is a Bruising fight for four level 11 characters, and nothing changes for five. Fernitha is not part of the fight.
+>
+> #### Council Tactics
+> The council wants the party alive, because Ker-arach won't take it dead. The fight begins when a character strikes someone or the second slip is made. Over the course of combat, the council will:
+> - Attack with the Grimlocks first, holding the two gaps so the party cannot leave.
+> - Use the Mage and the Mage Apprentice from the far side of the table, targeting a character who is leaving.
+> - Send the Assassin at whichever character is alone or caught in a gap.
+> - Never attack a character at 0 Hit Points.
+>
+> If three of the five are dead or beaten, the rest flee through W8 and do not come back. Mark **COUNCIL BROKEN** when the council can no longer fight. If the alarm rings in the north half, the council is already here, and Grottenelle comes to the edge of W3 to watch and takes no part. A fight in W7 is heard in W8 but is not loud enough to bring anyone else.
+>
+> If the party loses, the capture rule in **Web's Edge: Area Overview** applies.
+
+### Fernitha
+
+> [!social]**The Clerk**
+>
+> Fernitha (Lawful Evil, Erinyes, she/her) :: A devil who does the cult's paperwork and takes a share of every soul that converts.
+>
+> Fernitha sits at the end of the table with a stack of contracts in triplicate. She wears black armor and a tall horned helm, with red feathered wings folded behind her and a wide smile, and she is cheerful and thorough with everyone. She is neither for the council nor against it. She uses the statistics of an **Erinyes**, and she sells chits and signs for whoever has paid.
+>
+> She never joins a fight unless a character attacks her.
+
+
+If a character asks her for a chit, read the following aloud:
+
+> [!readaloud]
+> > "Fifty gold, and I'll need somebody to sign for you. Who's vouching?"
+
+The signature must belong to Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign. Fernitha hands the character a form. The character takes it to the witness, who signs it, and brings it back with 50 gp. A character who has been vouched for by none of them cannot buy a chit. On payment, she presses a blob of black wax at the bottom of the top copy and hands it over. Read the following aloud:
+
+> [!readaloud]
+> > "Top copy's yours. Try not to get it wet."
+
+The chit takes one prisoner out of W6 on one trip to **W12: Sacred Web Hall**. Maaltok can't read, so he checks only for the wax.
+
+When Rudolph comes within arm's reach of her table, Fernitha speaks to him alone. Read the following aloud to Rudolph's player:
+
+> [!readaloud]
+> The winged woman leans across her forms and drops her voice so that the others can't hear.
+>
+> > "Not you. You've signed with somebody. I can see it from here, whoever he is, he's got dreadful handwriting."
+
+If he asks what she means, read the following aloud to him:
+
+> [!readaloud]
+> > "I can't touch it, and I can't read it, and if he asks me I'll say that I never saw you. Next."
+
+She means the Infernal Contract that Rudolph holds with a devil, and she won't say more.
+
+If a fight starts, read the following aloud:
+
+> [!readaloud]
+> > "I'll leave you to it."
+
+She picks up her forms and goes by way of W8. She never joins the fight and isn't counted in its difficulty. If a character attacks her, she defends herself with the statistics of an **Erinyes**, and she leaves as soon as she can fly clear.
+
+### Treasure
+
+The plans, if the party takes them, and the council's purses, which hold 120 gp together.
+
+> [!gamemaster]**Next Steps**
+>
+> W8 lies beyond either gap round the island. From W8, W3 is at the west end. If the council is still here, the clock in **Web's Edge: Area Overview** governs how long it stays.
