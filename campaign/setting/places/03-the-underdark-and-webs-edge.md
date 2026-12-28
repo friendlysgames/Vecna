@@ -51,4 +51,4 @@ In Chapter 2, the party comes to Web's Edge to end the Resonance Weaver, a gener
 > - **Hellgate Keep:** The ruins only help place Web's Edge on the map. The party arrives by portal and never needs to cross the surface to reach it.
 
 > [!readaloud]
-> You step out of the portal into a cavern of total darkness, where the cold, damp air smells of wet stone. A slow draft moves past your face, and fine threads of silk brush your cheeks and cling to your hands. Far off in the dark, a faint chittering rises and falls, quiet enough that it could be running water. Then your own light, or your darkvision, picks out part of an irregular stone wall, slick with moisture and rising out of sight.
+> The lamplight goes, and the cold comes up through your boots. The passage you are standing in smells of wet stone, and it's so quiet that you can hear water dripping a long way off. A warm draft blows against your back for a moment. Ahead there is only the dark, and a straight stone floor going into it.
