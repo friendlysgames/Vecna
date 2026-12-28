@@ -6,7 +6,7 @@
 >
 > - Eat supper with the three and answer Alustriel's questions.
 > - Take one item each from the shelf Alustriel lends.
-> - Learn the cult's greeting from Tasha and practise it on her.
+> - Learn the cult's greeting from Tasha and practice it on her.
 > - Take Mordenkainen's advice at the map table, and see how he treats Anya.
 > - Research one topic each in the library.
 > - Look out at Sigil from the street door.
@@ -29,17 +29,17 @@
 | **At the Map** | **S3: Workspace** | Mordenkainen | He gives the same advice at the dais. |
 | **The Library** | **S1: Library** | Nobody | The party goes in without the research. |
 | **The Street Door** | **S2: Parlor** | Nobody, then Alustriel | The door stays shut. |
-| **The Locked Room** | **S8: Mordenkainen** | Nobody | The door stays shut. |
+| **The Locked Room** | **S8: Mordenkainen** | Mordenkainen at night, nobody at supper or in the morning | The door stays shut. |
 | **Beds** | **S7: Guest Room**, **S4: Lounge** | Nobody | The party goes in without a Long Rest. |
 
 ### Supper
 
-Supper is served in **S4: Lounge**, an hour after the party agrees to the hunt. The three are at the oval table when the party comes up the grand stair. Mordenkainen has taken the seat nearest the stair, where he can see everyone who arrives, and he eats what is put in front of him, the same as everyone else. Read the following aloud:
+Supper is served in **S4: Lounge**, an hour after the party agrees to the hunt. The three are at the oval table when the party comes up the grand stair. Mordenkainen has taken the seat nearest the stair, where he can see everyone who arrives, and he has a bowl in front of him like everyone else. Read the following aloud:
 
 > [!readaloud]
 > Both fires are lit, and the oval table is crowded with a pot of soup, a loaf of dark bread, a dish of butter and a heap of bowls that don't match. Alustriel sits at the head with her sleeves pushed back. Tasha has propped a book against the soup pot and is reading it with a spoon in her fist. One chair, at Alustriel's right hand, has been pulled out from the table and left empty.
 >
-> > "Please, sit anywhere. That chair is my wife's. Malaina is in Waterdeep until the end of the week, and she will be sorry to have missed you."
+> > "Please, sit anywhere. That chair is my wife's. Malaina is in Waterdeep for a few days, and she will want to meet you."
 
 Once the party has sat down, read the following aloud:
 
@@ -66,10 +66,10 @@ Let the table answer. Then read the following aloud:
 >
 > > "And you? Did you always want to do this?"
 
-Alustriel hears each answer to the end and asks nothing more about it, and if nobody answers she goes back to her soup. Mordenkainen says nothing at all during supper. Tasha asks only one thing, of whichever character carries the biggest weapon, and if two weapons are about the same size she asks the character nearest her. Read the following aloud:
+Alustriel listens to each answer without pressing for more, and if nobody answers she goes back to her soup. Mordenkainen answers if he's spoken to, briefly, and otherwise leaves the talking to the others. Tasha asks only one thing, of whichever character carries the biggest weapon, and if two weapons are about the same size she asks the character nearest her. Read the following aloud:
 
 > [!readaloud]
-> Tasha leans across the table, with her spoon still in her hand.
+> Tasha leans across the table.
 >
 > > "Is that heavy? Can I see it? No? All right."
 
@@ -167,13 +167,6 @@ Run the exchange again with the same character, or with the next one, for as lon
 
 The cult's half-truths are explained in **Web's Edge: Area Overview**.
 
-In the morning, Tasha casts *Darkvision* on any character who lacks it, whether or not the party took the lesson. The spell lasts 8 hours. Web's Edge has no light, so a character who can't see in the dark has to keep to the time. Tasha casts it again on anyone who asks, whenever the party is back in the sanctum. Read the following aloud:
-
-> [!readaloud]
-> Tasha walks up to the first of you who needs it and holds two fingers up in front of your eyes.
->
-> > "Hold still. That's eight hours. After that you won't see your own hand down there, so keep an eye on the time."
-
 ### At the Map
 
 Mordenkainen is at the map table in **S3: Workspace** every morning, and he comes down to it whenever the party asks for him. He answers a question about the hunt in a few words and says nothing else about himself. Read the following aloud:
@@ -183,20 +176,10 @@ Mordenkainen is at the map table in **S3: Workspace** every morning, and he come
 >
 > > "There's one way in that we know of, and it's the same way out. Whatever happens, don't lose it."
 
-He then asks the party a question. Give the table a moment to answer, whatever it says. Read the following aloud:
+Then he gives the rest of his advice. Read the following aloud:
 
 > [!readaloud]
-> > "How many can you fight at once?" says Mordenkainen. "Honestly."
-
-Whatever the answer, read the following aloud:
-
-> [!readaloud]
-> > "Then don't meet more than that."
-
-Then he gives the last piece of advice. Read the following aloud:
-
-> [!readaloud]
-> > "And the web has to burn too. The beast on its own isn't enough."
+> > "Work out how many you can fight at once, and don't meet more than that. And the web has to burn too. The beast on its own isn't enough."
 
 **Anya.** Mordenkainen is a different man with Anya. If she asks him anything about magic, he doesn't answer the first time and waits for her to ask again. Read the following aloud:
 
@@ -208,14 +191,14 @@ Then he gives the last piece of advice. Read the following aloud:
 When she says it again, read the following aloud:
 
 > [!readaloud]
-> > "Better. Yes, is the short answer. Sit down."
+> > "Better. The short answer is yes. Sit down."
 
-From here he answers whatever Anya asks, fully and correctly, for as long as she cares to ask. If her question is the one she put to him as a child, why a ward holds when nobody is watching it, he gives a full and correct account of why a self-sustaining ward holds, and he never says that he doesn't know. The man who visited her father said exactly that. When Anya has run out of questions, read the following aloud:
+From here he answers whatever Anya asks, fully and correctly, for as long as she cares to ask. If her question is the one she put to him as a child, he puts it off with "Not tonight. Ask me something you'll need tomorrow." When Anya has run out of questions, read the following aloud:
 
 > [!readaloud]
 > > "What are you working on," says Mordenkainen, "when nobody's making you do this?"
 
-Anya's player answers as they like. He hears it to the end and asks nothing more. If Anya asks him nothing, he gives the route advice above and says no more to her than to anyone else.
+Anya's player answers as they like. He says no more about it. If Anya asks him nothing, he gives the route advice above and says no more to her than to anyone else.
 
 To any other character with a question about anything but the hunt, he gives one answer. Read the following aloud:
 
@@ -253,24 +236,24 @@ Then Alustriel arrives and sets the wedge. Read the following aloud:
 > [!readaloud]
 > Alustriel reaches past you and pushes a brass wedge under the bottom of the door with her foot.
 >
-> > "I will leave the wedge in. Take it out for me when the last of you is back."
+> > "I will leave the wedge in until the last of you is back."
 
-With the wedge in, the door can't swing shut, so nobody is locked out. A character who kicks the wedge away and lets the door close has to knock to be let in, and Alustriel hears it from the stair. Nobody names the ward in this chapter. The party can stay on the street for as long as it likes, and nothing happens there. Chapter 3 opens the city.
+With the wedge in, the door can't swing shut, so nobody is locked out. A character who kicks the wedge away and lets the door close has to knock to be let in, and Alustriel hears it from the stair. The party can stay on the street for as long as it likes, and nothing happens there.
 
 ### The Locked Room
 
-The door of **S8: Mordenkainen** is under *Arcane Lock*, and the room page gives the door and what is behind it. The room holds nothing that names or proves anything, and a search turns up nothing else. If the party opened the door and went in, Mordenkainen mentions it at breakfast. Read the following aloud:
+The door of **S8: Mordenkainen** is under *Arcane Lock*, and the room page gives the lock, what he does if someone knocks, and what is behind the door. The room holds nothing that names or proves anything, and a search turns up nothing else. If the party opened the door and went in, Mordenkainen mentions it at breakfast. Read the following aloud:
 
 > [!readaloud]
 > Mordenkainen pushes his bowl aside and glances round the table.
 >
 > > "Somebody's moved my inkwell."
 >
-> He gives it a moment.
+> When nobody says anything, he goes on.
 >
 > > "Well. It doesn't matter. Are they ready?"
 
-If a character answers him, he hears it to the end and goes straight on with "Well. It doesn't matter. Are they ready?" He says it only if the door was opened. He drops the matter at once, and he never holds it against the party.
+If a character answers him, he lets them finish and carries on with the same words. He drops the matter at once, and he never holds it against the party.
 
 ### Beds
 
@@ -308,10 +291,12 @@ If a character rings the *Chime of Exile* at him, he spends a Legendary Resistan
 >
 > > "It isn't a dinner bell. Use it on him, once, when it will count."
 
+He gives it back to the character who rang it.
+
 If a character accuses him, he never attacks, flees or confesses, and he never holds it against the accuser. Read the following aloud:
 
 > [!readaloud]
-> Mordenkainen hears it through without moving.
+> Mordenkainen hears it through.
 >
 > > "You've known me an afternoon, and you find me unpleasant. So does everyone. Obviously I must be plotting something."
 >
@@ -323,7 +308,24 @@ If a character attacks him, Alustriel stops the blow with a *Wall of Force*, as 
 
 ### Morning
 
-Breakfast is laid out in **S4: Lounge**, and the dais is ready whenever the party is.
+Breakfast is laid out in **S4: Lounge**, and the dais is ready whenever the party is. If a character asked in **The Map Table** whether the Link can be taken out, Alustriel tells them what she found. Read the following aloud:
+
+> [!readaloud]
+> > "I went through everything on it that we have," says Alustriel, "and there was not one page. I am sorry. I will write to Candlekeep."
+
+If Anya wrote down what she read in the forbidden text, Mordenkainen has the pages at the breakfast table. Read the following aloud:
+
+> [!readaloud]
+> > "This word here," says Mordenkainen, holding the page out to Anya. "Are you sure of it, or is it only the nearest one?"
+
+He thanks her for her answer, whatever it is, and keeps the pages.
+
+In the morning, Tasha casts *Darkvision* on any character who lacks it, whether or not the party took the lesson. The spell lasts 8 hours. Web's Edge has no light, so a character who can't see in the dark has to keep to the time. Tasha casts it again on anyone who asks, whenever the party is back in the sanctum. Read the following aloud:
+
+> [!readaloud]
+> Tasha walks up to the first of you who needs it and holds two fingers up in front of your eyes.
+>
+> > "Hold still. That's eight hours. After that you won't see your own hand down there, so keep an eye on the time."
 
 > [!gamemaster]**Next Steps**
 >
