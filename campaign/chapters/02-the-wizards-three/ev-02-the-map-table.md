@@ -34,7 +34,7 @@ If a character touches the disc, read the following aloud:
 > [!readaloud]
 > The white point swells and brightens until it throws a hard glow across the brass and up onto your faces.
 >
-> > "Leave it there a second, I want to see how bright it gets," says Tasha. "All right. Now take it off and go back to where you were sitting, all of you, right through past the pillars."
+> > "Leave it there a second, I haven't seen it do that," says Tasha. "All right. Now take it off and go back to where you were sitting, all of you, right through past the pillars."
 
 The point goes out once every character has stepped back through the pillar gaps into **S2: Parlor**. When that happens, read the following aloud:
 
@@ -48,7 +48,7 @@ If no character touches the disc, the point stays as dim as it was. Read the fol
 > [!readaloud]
 > Tasha gives it a moment.
 >
-> > "Or don't, then. Go back in the other room for a minute instead, all of you, and somebody keep an eye on it while you're walking. I want to know when it goes."
+> > "Or don't, then. Go back in the other room for a minute instead, all of you, and somebody keep an eye on it while you're walking and shout when it goes."
 
 The point goes out as the last character passes the pillars, and Tasha adds nothing. If anyone stays by the table, the point stays lit and she gives up on the test. Then, in every case, read the following aloud:
 
@@ -76,7 +76,7 @@ Read the following aloud:
 >
 > > "Morning, then. If they go early they'll have the whole day in there. Do any of them read Undercommon?"
 > >
-> > "They have names, Tasha," says Alustriel. "You were told them an hour ago."
+> > "Do you mean our guests, Tasha?" says Alustriel.
 > >
 > > "The ones it lights up for. I can't teach them a language by breakfast, so I'll have to write them out a card."
 > >
@@ -84,7 +84,7 @@ Read the following aloud:
 > >
 > > "How long did you want to give them? It's not getting any easier to get into while we stand here."
 > >
-> > "You were in just this sort of hurry over Dessa," says Alustriel.
+> > "Dessa had to ask you to let her finish her breakfast," says Alustriel.
 >
 > Tasha stops writing and looks up.
 >
@@ -103,9 +103,9 @@ Read the following aloud:
 > >
 > > "It's a bit true, though."
 > >
-> > "Perhaps it is," says Alustriel. "Then I hope you will be patient with me if I am slower about it this time."
+> > "I do not think that I hurried her," says Alustriel. "Did I hurry her?"
 > >
-> > "But this time it lights up for them! He's kept that thing out of sight of every wizard in this house, and they can walk up and make it shine, so he's got no idea they exist. Whatever's catching people in there won't notice them either. I'd put money on it."
+> > "It doesn't matter now, does it, because this time it lights up for them! He's kept that thing out of sight of every wizard in this house, and they can walk up and make it shine, so he's got no idea they exist. Whatever's catching people in there won't notice them either. I'd put money on it."
 > >
 > > "Would you say that to them? They will want to ask you how you can be so sure."
 > >
@@ -120,7 +120,7 @@ Read the following aloud:
 > >
 > > "It is one animal this time," says Alustriel. "They ought to hear about the others before they agree to anything, and I have not told them."
 > >
-> > "What, still?" says Tasha. "So they'll come back here and hang their coats up, and then you'll have to say sorry, he's got a lot more generals all doing bits of the job for him, and would they mind carrying on until he can't finish it. I'm not telling them that. You can."
+> > "What, still?" says Tasha. "I thought you'd done that while they were eating. Well, I'm not telling them. You can."
 > >
 > > "I was going to talk to them after supper."
 > >
@@ -130,11 +130,9 @@ Read the following aloud:
 >
 > > "No," she says. "I said all of this to Dessa, you see, how it mattered and why it had to be her. She has a son in Everlund. I ought to have written to him by now, and I have only done the envelope."
 > >
-> > "That's horrible," says Tasha, "but you've still got to ask them."
+> > "That's horrible," says Tasha.
 > >
-> > "I know I have."
-> >
-> > "Then turn round and do it," says Mordenkainen.
+> > "Turn round, the pair of you, and talk to these people," says Mordenkainen.
 
 Leave a moment here, in case a player wants it. Then read the following aloud:
 
@@ -166,14 +164,33 @@ She writes that answer down too. If nobody answers her first question, read the 
 >
 > > "What is it his cults call it, this thing he's doing? I've been putting 'the big one' and it looks stupid."
 > >
-> > "The Ritual of Remaking," says Mordenkainen. "I told you that last week."
+> > "Give me that," says Mordenkainen.
+>
+> He takes the pen out of her hand, crosses something out, and writes "The Ritual of Remaking" across the top of the page, where all of you can read it.
+>
+> > "And number your pages," he says.
+
+**The Plan.** Read this as soon as the ritual has been named, whoever named it. If a character asks earlier how to stop Vecna or why the generals matter, read it then instead. Read the following aloud:
+
+> [!readaloud]
+> > "I would be asking you for more than one night's work," says Alustriel, "and you should know that before you say yes to any of it. Vecna has given each of his generals a part of this ritual to do, and he can manage with one of them gone."
+> >
+> > "He can't swap them round, though," says Tasha. "They all bring him something different. So if you keep on taking them off him, sooner or later he's stuck, he can't finish it."
+> >
+> > "It might be a great deal later, Tasha."
+> >
+> > "You're talking them out of it, Alustriel," says Mordenkainen.
+> >
+> > "I am telling them how long they might be away. Is there anybody at home who ought to hear where you are?"
+
+If a character names somebody, Alustriel has a letter sent for them in the morning. If nobody answers, go on.
 
 **The Forbidden Text.** If Anya's player says what she read in the forbidden text, the three stop what they are doing to hear it. Mark **TEXT TOLD** once the player has said it. Read the following aloud:
 
 > [!readaloud]
 > Tasha has turned to a clean page and is writing before anybody else speaks.
 >
-> > "What order did it go in? I've worked most of it out backward from what the cults get up to, and I want to see where I went wrong. Was there a diagram?"
+> > "What order did it go in? I've worked most of it out backward from what the cults get up to, and there's a step missing in the middle. Was there a diagram?"
 > >
 > > "Leave her be, Tasha," says Alustriel. "Anya, you can stop there if you want to. Nobody is going to press you."
 > >
@@ -192,11 +209,16 @@ What Anya does about it is up to her player. If she writes it down, **A Night in
 Any of the three could kill a general, and none of them can get to one. Nothing they cast can find one, and anybody the cult hasn't let in finds only blank wall where the light marks. The one way in for a stranger is the cult's own tunnel from the Underdark, posing as one of the cult, and everyone who has tried it was caught as soon as they spoke. The Link lets the party through, and it's also why the light answers only to them. Read the following aloud when a character asks why the three don't go themselves, or when the argument ends:
 
 > [!readaloud]
-> > "I'd have had its head off weeks ago if I could get at it, and so would they," says Tasha. "I can't find the thing. I've been over that whole stretch of the Underdark with every spell I've got, and a couple I'm not supposed to use in the house."
+> > "I'd have had its head off weeks ago if I could get at it, and so would they," says Tasha. "I've had circles all over the library floor, I've been up and down that whole stretch of the Underdark with every spell I've got, and I still can't find the thing."
 > >
-> > "Yes, I found the marks on the floor," says Alustriel. She turns back to you. "Would you look out for something, while you are there? I gave Dessa Farrow a silver star to wear, and Mirri Tolland and Corin Hale had theirs from me before that. I want to have back anything with a star on it, but please do not get yourselves hurt fetching it."
+> > "Yes, I found the marks on the floor," says Alustriel. She turns back to you. "Would you look out for something, while you are there? I gave Dessa a silver star to wear, and Mirri and Corin had theirs from me before that. I want to have back anything with a star on it, but please do not get yourselves hurt fetching it."
 
-If a player asks what would happen if one of the three went to the spot, Tasha says that she would be looking at a blank wall and the party wouldn't. If a player asks how the agents got in, use **Your agents?** below.
+If a character asks what would happen if one of the three went along, read the following aloud:
+
+> [!readaloud]
+> > "I'd be looking at a blank wall," says Tasha. "You lot would go straight in past me, and I'd have to stand about in a tunnel until you came out again."
+
+If a player asks how the agents got in, or who they were, use **Your agents?** and the two answers after it below.
 
 Dessa Farrow lies dead in **W1: False Front**, and Corin Hale's and Mirri Tolland's packs are in the heap in **W12: Sacred Web Hall**. **A Sack of Salt** uses all three.
 
@@ -232,33 +254,55 @@ The Chime goes to Anya if no other character takes it, and she carries it from h
 Once the Chime has been taken, Alustriel says what she can give and asks the party for its answer. She says it to the party and not to Mordenkainen or Tasha. Read the following aloud:
 
 > [!readaloud]
-> > "There is no money in it, I'm afraid," says Alustriel. "You would live here. There is a room upstairs that you can have until this is finished, and I expect that will be a good while. And I can't let you go down there with only what you came in with, because there are some things in those cabinets that I would like to lend you. What do you think? Could you do it?"
+> > "I am not sending anybody down there with only what they came in with," says Alustriel. "There are some things in those cabinets that I would like to lend you, and you would stay here with us, of course, so you need not go looking for rooms. I ought to have said before now that there is no money in it. Could you do it, do you think?"
 
-Before the party answers, it can ask anything below, in any order. The plain text after an answer is what the three add if a player pushes for more.
+The room is **S7: Guest Room**, upstairs, and the party can have it for as long as the hunt lasts. The loans are in **A Night in the Sanctum**.
+
+Before the party answers, it can ask anything below, in any order. The plain text after an answer gives you the facts behind it, in case a player pushes for more.
 
 > [!qna]**Who is Vecna?**
 >
 > > "How much have you been told?" says Alustriel.
 > >
-> > "Everybody knows he was a lich," says Tasha. "Tell them what he's up to now."
+> > "He's a thieving old shit," says Tasha, "and somebody let him be a god, and it's made him worse."
 > >
-> > "He made himself a god by finding out what people were hiding," says Alustriel, "and he means to take every world there is to pieces and put them back the way he prefers them. So please be careful whom you confide in while this is going on."
+> > "She is not wrong, I'm afraid. Come and sit down, and ask me whatever you want to."
 
-If a player asks what would be left of them, Alustriel says that she isn't certain there are people in what he means to build.
+The next two answers follow on from this one. If the player who asked waits for more, read them both.
+
+> [!qna]**How did he become a god?**
+>
+> > "He was a lich, so he wasn't short of time," says Tasha, "and he spent it digging up what other people were hiding. If you get enough secrets together, it turns out that'll do it."
+> >
+> > "You need not tell us any of yours," says Alustriel. "We can manage perfectly well without them."
+> >
+> > "I wouldn't mind hearing them," says Tasha.
+
+> [!qna]**What does he want now?**
+>
+> > "He's going to take it all to bits, every world there is, and put it back together how he likes it," says Tasha. "So are you going or not?"
+> >
+> > "They have only just asked you what it is, Tasha," says Alustriel. "Let them think."
+
+The facts behind the three answers:
+
+- Vecna was a lich. He gathered other people's secrets until they made him a god.
+- He means to take apart every world there is and put it all back together the way he prefers it.
+- Alustriel isn't certain that there are people in what he means to build.
 
 > [!qna]**How do we stop the ritual?**
 >
-> > "If one of you gets the chance to look at it up close, don't," says Mordenkainen. "You're going for the generals. It can't be fed without them."
+> > "If one of you gets the chance to look at it up close, don't," says Mordenkainen. "I don't want anybody wandering off."
 > >
-> > "They can have a bit of a look," says Tasha. "They're all feeding it something different, and I want to know what."
+> > "They can have a bit of a look," says Tasha. "Nobody's worked out what half the generals even bring him for it."
 > >
 > > "No," says Mordenkainen.
 
-The ritual has to be fed, and each general feeds it something that the others don't. With enough of them gone, Vecna can't finish it.
+If you haven't read **The Plan** aloud yet, read it now. The ritual has to be fed, and each general does a part of the work and feeds it something that the others don't. Vecna can manage without one of them. If the party takes them away one after another, he can't finish it.
 
 > [!qna]**How many generals are there?**
 >
-> > "A good few," says Tasha. "Look at the size of the job, nobody'd give all that to one spiderdragon. Go and put your hand on it again, would you? I want to see if any of the others come up."
+> > "A good few," says Tasha. "Look at the size of the job, nobody'd give all that to one spiderdragon. Go and put your hand on it again, would you? There might be another one by now."
 > >
 > > "Let them finish asking, Tasha," says Alustriel.
 
@@ -266,13 +310,25 @@ If a character touches the disc again, only the one point brightens. The three d
 
 > [!qna]**Your agents?**
 >
-> > "I asked Corin first, and then Mirri, and then Dessa, and they all said yes to me," says Alustriel. "What do you want to know about them?"
+> > "I asked Corin first, and then Mirri, and then Dessa, and they all said yes to me," says Alustriel. "Was it one of them in particular that you were asking about?"
 > >
-> > "How they got in, I should think, because we got that bit right," says Tasha. "I dressed them up as cultists and they went up the cult's own tunnel, and the idiots on the door let them in. It's the talking that did for them."
+> > "They'll be asking how they got in," says Tasha. "I dressed them up as cultists and sent them up the cult's own tunnel, and the idiots on the door let them in. We got all of that right."
 > >
-> > "You would not have to use the tunnel," says Alustriel. "I can open a way for you from here, and I will keep it open until you are back."
+> > "You would not have to use the tunnel," says Alustriel. "The dais in the next room will take you, and you can come home by it whenever you need to."
 
-Give any of the following that the party hasn't heard:
+> [!qna]**How were they caught?**
+>
+> > "They spoke to somebody," says Alustriel. "It was the first time, for each of them, and they were taken there and then."
+> >
+> > "And it wasn't a spell, before anybody says it was a spell," says Tasha. "I went over Dessa myself."
+> >
+> > "Nobody was going to say so, Tasha. But you will have to talk to people down there as well, and I would be happier if you went in knowing that we can't explain it."
+
+> [!qna]**Who were they?**
+>
+> > "Are you asking in case you find them?" says Alustriel. "It was Corin Hale who went first. Mirri's other name was Tolland, and Dessa's was Farrow, and they will each have had a silver star on. If there is anything of Dessa's, I would like to be able to send it to her son. He is in Everlund."
+
+The facts behind the three answers:
 
 - The three were Corin Hale, Mirri Tolland and Dessa Farrow, in that order. They posed as cultists, came by the cult's own tunnel from the Underdark and were let in at the doors.
 - Each was caught the first time they spoke to somebody inside, and nobody knows how.
@@ -282,21 +338,35 @@ Give any of the following that the party hasn't heard:
 
 > [!qna]**Has it hurt anybody else?**
 >
-> > "I get letters about bad dreams," says Alustriel. "People do write to me about that sort of thing, so I didn't think much of it, and then I had a whole drawer of them and I read them all in one go, and every one of them is in the same dark room. I have been trying to answer them."
+> > "I get letters about bad dreams," says Alustriel. "People do write to me about that sort of thing, so I didn't think much of it, and then I had a whole drawer of them and I read them all in one go, and they were all about the same dark room. I still have most of them to answer."
 > >
-> > "Tell them it's the web," says Tasha.
+> > "I told her, just put 'it's the web' and sign it," says Tasha.
 > >
 > > "I am not going to write that to somebody who is afraid to go to sleep, Tasha."
 
-Use this answer for any question about nightmares too. The letters have been coming for a month, from many different people. The dreamers always wake before anything happens in the room. Alustriel thinks that they are hearing Ker-arach's web and can't prove it.
+> [!qna]**What happens in the dream?**
+>
+> > "They wake up before anything does," says Alustriel. "Some of them have had a month of it. I think that it is the web they are hearing, though I could not prove it to you. Have any of you been sleeping badly?"
+
+She listens to any answer and doesn't press for more. Use these two answers for any question about nightmares too. The letters have been coming for a month, from many different people. The dreamers always wake before anything happens in the room. Alustriel thinks that they are hearing Ker-arach's web and can't prove it.
 
 > [!qna]**What does the web do?**
 >
-> > "It listens," says Tasha. "They go in and tell it secrets, that's what passes for praying down there, and Vecna gets the lot. So have a good look at it for me before you go hitting anything, because I want to know how he's doing it and the books are useless."
+> > "It's bloody clever, that web," says Tasha. "I'd have it out of there and up on that wall if she'd let me."
 > >
-> > "Please don't stop to look at it on her account," says Alustriel.
+> > "It listens to people, Tasha," says Alustriel. "I am not having it in my house."
 
-Tasha is certain of it and can't say how the secrets travel from the web to Vecna. Very little has been written about spiderdragons, and she has read all of it.
+> [!qna]**Who is it listening for?**
+>
+> > "Vecna," says Tasha. "They go in there and pour their hearts out to it, and they think it's Lolth on the other end."
+> >
+> > "So please don't talk about yourselves anywhere near it," says Alustriel.
+> >
+> > "Or make something up. I'd love to know what he'd do with it."
+> >
+> > "Don't do that either, please."
+
+The cult goes in and tells the web secrets, and thinks that Lolth is hearing them. Everything the web hears goes to Vecna. Tasha is certain of it and can't say how the secrets travel from the web to Vecna. Very little has been written about spiderdragons, and she has read all of it.
 
 > [!qna]**Who are the three of you?**
 >
@@ -306,9 +376,15 @@ Tasha is certain of it and can't say how the secrets travel from the web to Vecn
 > >
 > > "There isn't. And that's Mordenkainen."
 > >
-> > "They know who I am," says Mordenkainen. "Ask about the general."
+> > "They know who I am," says Mordenkainen.
 
-Alustriel was High Mage of Silverymoon and serves Mystra, the goddess of magic. Tasha grew up around demons. Mordenkainen leaves anything more about himself to Alustriel, who says that he is from Oerth and that she has known him for a great many years.
+> [!qna]**And Mordenkainen?**
+>
+> > "He came from Oerth when I asked him to," says Alustriel, "and I have known him for a great many years. You mustn't mind him. He is like it with everybody."
+> >
+> > "I'm standing here," says Mordenkainen.
+
+Alustriel was High Mage of Silverymoon and serves Mystra, the goddess of magic. Tasha grew up around demons. Mordenkainen says nothing more about himself.
 
 > [!qna]**Can you take this Link out of us?**
 >
@@ -320,7 +396,13 @@ The library finds nothing on the Link, and **A Night in the Sanctum** says so.
 
 > [!qna]**Lolth's people?**
 >
-> > "Did you ever work with somebody who wanted your job?" says Tasha. "They're all like that down there, and they'll stab you for it. Come and find me tonight and I'll do the voice for you, you'll need to know how they talk."
+> > "Did you ever work with somebody who wanted your job?" says Tasha. "They're all like that, every one of them, it must be exhausting. Come and find me tonight and I'll do the voice for you, you'll need to know how they talk."
+
+> [!qna]**Do they know about Vecna?**
+>
+> > "No, and they won't thank you for telling them," says Tasha. "They think that thing was a present from Lolth."
+> >
+> > "I would much rather that you did not try," says Alustriel.
 
 They are ambitious, and they will do anything to anyone for a step up. They believe that the creature is a gift from Lolth and know nothing about Vecna. Tasha's offer is her lesson in **A Night in the Sanctum**.
 
@@ -334,7 +416,7 @@ If the party says yes, read the following aloud:
 If the party says nothing, read the following aloud:
 
 > [!readaloud]
-> > "You have not said no, so I'm going to carry on as though it were a yes," says Alustriel. "If I have got that wrong, tell me, tonight or in the morning, and I will take you home. Supper is upstairs in an hour."
+> > "You have not said no, so I'm going to carry on as though it were a yes," says Alustriel. "If I have got that wrong, tell me, tonight or in the morning, and I will take you home. Come up and eat with us, whichever it is."
 
 A party that stays silent and stays in the sanctum is treated as having said yes. Whoever speaks next, or whoever steps toward the dais, settles it.
 
