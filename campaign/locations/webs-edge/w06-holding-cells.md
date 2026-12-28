@@ -82,7 +82,7 @@ If nobody finds a way out, the eight hours pass and the cultists come.
 
 #### Feeding Time
 
-At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If Jolera is dead or gone, Makubli comes in her place, and if Makubli is gone too, Ott comes alone. The first of them they take is the character in W6b. Read the following aloud:
+At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If Jolera is dead or gone, Makubli comes in her place, and if Makubli is gone too, Ott comes alone. They take the character in W6b first. Read the following aloud:
 
 > [!readaloud]
 > The door opens, and two sets of feet cross the floor, one quick and one slow. They stop in front of your cell.

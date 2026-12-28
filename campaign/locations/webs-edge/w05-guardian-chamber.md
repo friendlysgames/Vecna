@@ -14,7 +14,7 @@
 When a character opens the northwest door or steps in from W11, read the following aloud:
 
 > [!readaloud]
-> A ring of keys jingles somewhere ahead, and a heavy, uneven tread goes slowly away and slowly back. The air smells of sulfur and old sweat, and under that of meat left too long in a warm place. A low voice mutters in a harsh tongue, and the muttering stops.
+> A ring of keys jingles somewhere ahead, and a heavy, uneven tread goes slowly away and slowly back. The air smells of sulfur and old sweat, and of a pigsty that nobody cleans. A low voice mutters in a harsh tongue, and the muttering stops.
 >
 > > "Is food? No. Who there?"
 

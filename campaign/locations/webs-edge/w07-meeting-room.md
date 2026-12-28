@@ -117,7 +117,7 @@ If a character sets a flame to the plans or lights a lamp, read the following al
 > [!readaloud]
 > > "Something's burning."
 
-If a character asks aloud which of the council would sell the others, every denial but one hums. Read the following aloud:
+If a character asks aloud which of the council would sell the others, every denial but one hums. Jolera speaks first, then Bromtok, then Shiroktu. Read the following aloud:
 
 > [!readaloud]
 > > "Nobody in this room would—"
@@ -132,7 +132,7 @@ If a character asks aloud which of the council would sell the others, every deni
 >
 > The thread doesn't move, and everybody at the table looks at the woman who said it.
 
-The first line is Jolera's, the second is Bromtok's, and the last is Shiroktu's. The council breaks up inside ten minutes and leaves within the hour, and Fernitha leaves last. Mark **COUNCIL BROKEN**. No cultist raises the alarm, and none fights the party.
+The council breaks up inside ten minutes and leaves within the hour, and Fernitha leaves last. Mark **COUNCIL BROKEN**. No cultist raises the alarm, and none fights the party.
 
 ### Slips and the Fight
 

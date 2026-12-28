@@ -27,7 +27,7 @@ When a character comes past the bones from W11, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> There are bones everywhere, in heaps, all over an open floor as wide as a market square. Sixty feet ahead the web begins, and it fills the hall from wall to wall, with four thick strands as wide as ropes running out to the walls. What hangs at its center is deeper than you can make out. Three long bundles hang from the southwest strand, and a wide wet pool shines on the floor at the foot of the web.
+> There are bones everywhere, in heaps, all over an open floor as wide as a market square. Sixty feet ahead the web begins, and it fills the hall from wall to wall, with four thick strands as wide as ropes running out to the walls. Whatever hangs at its center is too high and too far off to make out. Three long bundles hang from the southwest strand, and a wide wet pool shines on the floor at the foot of the web.
 
 When a character opens the east doors of W9, read the following aloud:
 
@@ -42,7 +42,7 @@ If a character has Darkvision, read the following aloud:
 If a character comes through the secret door from W8 and has Darkvision, read the following aloud:
 
 > [!readaloud]
-> The door lets out on a bare pocket of floor, with the web filling the hall beyond it and a thick strand anchored in the wall at your shoulder. The strand trembles faintly, and a dry sound of rubbing comes from along its length.
+> The door lets out on a bare pocket of floor, with the web filling the hall beyond it and a thick strand anchored in the wall at your shoulder. The strand trembles each time something shifts on the web.
 
 ### The Captives
 
@@ -82,7 +82,7 @@ Ylellith keeps a post at the foot of the web, where she settles in a pool of pal
 
 ### The Sending Stone
 
-The *Sending Stone* hangs at the foot of the web. Taking it puts a character within Ylellith's reach and beside the nearest strand. Its pair lies in Menzoberranzan, and **A Sack of Salt** says what it does once the party is back in Sigil.
+The *Sending Stone* hangs at the foot of the web. Taking it puts a character within Ylellith's reach and a few feet from the nearest strand. Its pair lies in Menzoberranzan, and **A Sack of Salt** says what it does once the party is back in Sigil.
 
 ### The Fight
 

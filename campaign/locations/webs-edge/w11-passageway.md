@@ -26,7 +26,7 @@ The litter underfoot is old bone, ground small. Nobody talks past the heap, and 
 When a character comes to the heap, read the following aloud:
 
 > [!readaloud]
-> The bones are piled to head height and spill across most of the passage, with a narrow way past at the north wall. The cable above you trembles, though no air moves it. Beyond the heap, a great weight creaks on a line a long way off, and the sound goes on and on.
+> The bones are piled to head height and spill across most of the passage, with a narrow way past at the north wall. The cable above you is trembling. Beyond the heap, a great weight creaks on a line a long way off, and the sound goes on and on.
 
 Any character can climb or squeeze past the heap with no check, and doing so leaves W11 and enters W12. The bones give Half Cover. **The Resonance Weaver** Event begins when a character goes past them.
 

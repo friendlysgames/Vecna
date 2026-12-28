@@ -9,7 +9,7 @@
 > - **The thread:** the thread in front of the cells stays silent for any character with the Link, whatever the character says. It would hum if Gertrude lied, and she never does.
 > - **Rules from the area:** slips, the silk and the alarm are in **Web's Edge: Area Overview**.
 >
-> Let the scene run at Gertrude's pace. Don't fill her pauses, so that the players have room to.
+> Let the scene run at Gertrude's pace. Don't fill her pauses, and leave the players room to.
 
 When a character comes within earshot of the first cell, read the following aloud:
 
@@ -125,7 +125,7 @@ Wait until a character speaks or the silence has plainly run long, and then read
 >
 > Tell the players, "You have learned a powerful secret." Name it flatly and add it to the party's list: **two of the leaders of the mining camp northeast of Web's Edge are secret cultists of Lolth, and on a night of their choosing they will open the camp's gate and kill every miner who won't convert**. Rockzanna, a svirfneblin miner at the camp, told Gertrude, and Gertrude kept her promise until her caravan died.
 >
-> Gertrude doesn't know the leaders' names. The papers in **W7: Meeting Room** give them as Vundrick and Molgara, and the secret names the operation that the council is planning there.
+> Gertrude doesn't know the leaders' names. The papers in **W7: Meeting Room** give them as Vundrick and Molgara, the council's two people at the camp.
 >
 > If the party leaves her locked in her cell, she is still there after Ker-arach falls and the cult has gone. A party that comes back for her frees her and hears the secret then, and so does a party that tells Alustriel about her in **A Sack of Salt**. If nobody does either, the secret is lost.
 
@@ -147,7 +147,10 @@ The shackle comes off with the cell key or with a successful DC 15 Dexterity che
 
 Once the club is in her hand, her slow speech and her habit of starting questions twice both stop.
 
-Given no instruction, she goes to warn the camp by herself and does not stop. She leaves when the outer doors are clear, by the tunnel just outside them. While the area is ON WATCH, she waits in W6 until the party has dealt with the pair in W1. She says nothing to anyone she passes, and nobody argues with a cyclops with a club. Mark **GERTRUDE FREED** when she is out of her cell, and mark **GERTRUDE SENT** as well if she is out of Web's Edge alive before the council marches, or before the night it would have marched if **COUNCIL BROKEN** is marked. If she gets out after the council has marched, or is still with the party when it does, mark **GERTRUDE FREED** only.
+Given no instruction, she goes to warn the camp by herself. She leaves when the outer doors are clear, by the tunnel just outside them. While the area is ON WATCH, she waits in W6 until the party has dealt with the pair in W1. She says nothing to anyone she passes, and nobody stops her.
+
+- **GERTRUDE FREED:** mark it when she is out of her cell.
+- **GERTRUDE SENT:** mark it as well if she is out of Web's Edge alive before the council marches, or before the night it would have marched if **COUNCIL BROKEN** is marked. Don't mark it if she gets out later than that, or is still with the party when the council marches.
 
 ### Taking Her Along
 
