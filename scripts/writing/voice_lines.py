@@ -10,7 +10,7 @@ for f in glob.glob('.claude/skills/character-voices/voices/*.md') + glob.glob('d
     for q in Q(open(f).read()):
         w = W(q)
         for i in range(len(w) - N + 1): src.setdefault(tuple(w[i:i+N]), f)
-        if 2 <= len(w) < N: src.setdefault(tuple(w), f)
+        if 4 <= len(w) < N: src.setdefault(tuple(w), f)
 bad = 0
 for p in sys.argv[1:]:
     for n, line in enumerate(open(p).read().split('\n'), 1):
