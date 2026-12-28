@@ -11,7 +11,7 @@
 When a character comes through the west doors, read the following aloud:
 
 > [!readaloud]
-> The draft in here carries two smells, hot wax from one side and raw meat and wet animal from the far end. The doors swing shut with a dull boom, and in the quiet something large breathes slowly behind the east doors and a rope creaks. A faint murmur of voices comes down a passage that opens off the north side.
+> The draft in here carries two smells, hot wax from one side and raw meat and wet animal from the far end. The doors swing shut behind you, and in the quiet something large breathes slowly behind the east doors and a rope creaks. A faint murmur of voices comes down a passage that opens off the north side.
 
 If a character has Darkvision, read the following aloud:
 
@@ -33,7 +33,7 @@ On a success, read the following aloud:
 > [!readaloud]
 > Over the faint crackle of wax, a woman's voice carries down the passage, flat and tired.
 >
-> > "Then who goes in first?"
+> > "It's twenty miles, northeast, and we know the way. So who goes in first?"
 >
 > Nobody answers for a while. Then a deeper voice does.
 >

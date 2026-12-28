@@ -19,10 +19,10 @@
 
 ### Farewells
 
-The wizards see the party off from the dais. If Tasha hasn't yet cast *Darkvision* on a character who lacks it, she does it now, and she gives the four spider pins and the Undercommon card to whoever is nearest if the party doesn't already have them. The portal stays open in both directions and is invisible on the far side, and the cult never finds it. Read the following aloud:
+The wizards see the party off from the dais. If Tasha hasn't yet cast *Darkvision* on a character who lacks it, she does it now, and she gives the four spider pins and the Undercommon card to whoever is nearest if the party doesn't already have them. Read the following aloud:
 
 > [!readaloud]
-> Brass lamps burn all down the long room, and the garden smells of damp ferns and the toast left on the low table beside the clock. Alustriel stands on the top step of the dais with her staff in her hand, and the sunburst in the stone at her feet gives off a steady glow. Tasha leans on the stair rail with a pen in her fingers, and Mordenkainen waits at the foot of the steps with his gloved hands behind his back.
+> Brass lamps burn all down the long room, and the garden smells of damp ferns and the toast left on the low table beside the clock. Alustriel stands on the top step of the dais with her staff in her hand, and the sunburst in the stone at her feet gives off a steady glow. Tasha leans on the stair rail with a pen in her fingers, and Mordenkainen waits at the foot of the steps.
 >
 > > "When somebody asks you who you are," says Mordenkainen, "what do you say? One sentence."
 
@@ -35,7 +35,7 @@ The wizards see the party off from the dais. If Tasha hasn't yet cast *Darkvisio
 > - **Bringing or fetching a prisoner.**
 > - **New recruits.**
 >
-> What each cover earns and costs is in **Web's Edge: Area Overview**. If the players name different covers, the one named by most of them stands, and on a tie the party is new recruits. The party can change its cover only after a Long Rest.
+> What each cover earns and costs is in **Web's Edge: Area Overview**. If the players name different covers, the one named by most of them stands, and on a tie the party is new recruits. After each Long Rest the party gives Mordenkainen a new one at the dais before it goes back, and it can't use the same one twice.
 
 If a character names a cover, read the following aloud:
 
@@ -45,24 +45,24 @@ If a character names a cover, read the following aloud:
 If nobody names one, the party is new recruits. Read the following aloud:
 
 > [!readaloud]
-> > "You're new. Nobody expects anything of you. Say that."
+> > "You're new. Say that."
 
 Tasha has taught the greeting in **A Night in the Sanctum**. Read the following aloud:
 
 > [!readaloud]
 > > "The greeting," says Tasha. "Go on, once more."
 
-If a character says it, right or wrong, nothing hangs on it here, and the right words are in **Web's Edge: Area Overview**. If nobody does, Tasha waits a moment and goes on. Read the following aloud:
+If a character says it, right or wrong, nothing hangs on it here, and the right words are in **A Night in the Sanctum**. If nobody does, Tasha waits a moment and goes on. Read the following aloud:
 
 > [!readaloud]
-> > "Fine," says Tasha. "Go."
+> > "No? Well, you've got about a minute," says Tasha. "Say it in your head on the way."
 
 Alustriel speaks last, before the party steps onto the dais. Read the following aloud:
 
 > [!readaloud]
 > Alustriel lifts her staff, and the glow in the sunburst climbs the stone and fills the whole oval top of the dais.
 >
-> > "It stays open behind you. If it goes badly, come back through it and we will think of something else. And please be careful what you say in there. It is the one thing that we know."
+> > "It stays open behind you. If it goes badly, come back through it and we will think of something else. And please be careful what you say in there."
 
 If the party doesn't step onto the dais, it stays in the sanctum, the clock doesn't start, and the wizards wait. When the party is ready, run this scene from the beginning.
 
@@ -114,32 +114,32 @@ When a sign is pressed in the wrong place, read the following aloud:
 When the eighth sign is pressed in order, read the following aloud:
 
 > [!readaloud]
-> The last plate sinks, and bolts draw back inside the iron with a heavy clunk. The doors swing inward, away from you, and a warmer air comes out around them that smells of tallow and sweat and old meat.
+> The last plate sinks, and bolts draw back inside the iron with a heavy clunk. The doors swing inward, away from you, and a warmer air comes out around them that smells of tallow and sweat.
 
 The doors can be opened in these other ways:
 
 - **Picking the lock:** a character who works at the lock plate and makes a successful DC 22 Dexterity (Thieves' Tools) check opens the doors, and so does *Knock*. A failed check does nothing and doesn't count as a wrong try.
 - **Three wrong tries:** after the third wrong try, Makubli and Torkner open the doors from inside to see who is fumbling.
 - **Waiting:** one hour after the party arrives in the passage, Makubli and Torkner open the doors from inside.
-- **Breaking them:** a character who makes a successful DC 25 Strength (Athletics) check breaks the doors down. The noise carries to W2, and Makubli or Torkner rings the alarm. Mark **ALARM RAISED**, and the rounds of the alarm count from the crash.
+- **Breaking them:** a character who makes a successful DC 25 Strength (Athletics) check breaks the doors down. The noise carries to W2, and Makubli or Torkner rings the alarm. Mark **ALARM RAISED**.
 
 If Makubli and Torkner open the doors, the party starts the chapter under Suspicion in **W1: False Front** and **W2: Shrine**, so one more slip in either room raises the alarm. Read the following aloud:
 
 > [!readaloud]
-> The doors swing open from the far side with a clink of iron, and two people are standing in the gap, one tall and one squat.
+> The doors swing open from the far side with a clink of iron, and two sets of boots stop in the gap.
 >
-> > "It's eight letters," says the tall one. "How long have you been out here?"
+> > "It's eight letters," says a tired voice. "How long have you been out here?"
 > >
 > > "Long enough to wake me up."
 
-These are Makubli and Torkner. They step aside and let the party pass. They leave the inner bar up behind them. If a character speaks to them here, the cover story and greeting rules in **Web's Edge: Area Overview** apply as they do in **W2: Shrine**. If the party fights them here, use their stat blocks and tactics from W2. The alarm Torkner rings counts as rung in the south half.
+These are Makubli and Torkner. They step aside and let the party pass. They leave the inner bar in place behind them, so the face still has to be answered. If a character speaks to them here, the cover story and greeting rules in **Web's Edge: Area Overview** apply as they do in **W2: Shrine**. If the party fights them here, use their stat blocks and tactics from W2. The alarm Torkner rings counts as rung in the south half.
 
 ### The Stone Face
 
-The 15-foot passage inside the doors runs east to W1's west double door, which is barred on the inside. A stone face is set into the north wall at head height, with a thread of silk as thick as a finger hanging in front of it. The face is a *Magic Mouth* that asks one question. Nobody inside hears the thread hum in this passage. Read the following aloud:
+The 15-foot passage inside the doors runs east to W1's west double door, which is barred on the inside. A stone face is set into the north wall at head height, with a thread of silk as thick as a finger hanging in front of it. The face is a *Magic Mouth* that asks one question. The hum is too faint to be heard beyond the inner doors, so it brings nobody, and a light here is no slip. Read the following aloud:
 
 > [!readaloud]
-> Past the doors the air is warm and heavy, and a draft drifts down the passage that smells of tallow and old meat. A short way ahead a second pair of doors stands shut, and something thick and soft taps against the near wall each time the draft moves it.
+> Past the doors the air is warm and heavy, and a draft whistles round the edges of another pair of doors a short way ahead. Something soft taps against the near wall each time it blows.
 
 If a character has Darkvision or a light, read the following aloud:
 
@@ -157,7 +157,7 @@ The answer decides the bar:
 
 - **A character with the Link says yes.** The lie is a lie, and the thread doesn't catch it. The bar lifts.
 - **A character without the Link says yes.** The thread hums, and the bar stays down for that try.
-- **Anybody says no, or nobody speaks.** The answer is true or absent, and the thread stays silent. The face asks again at once after a no, and every minute while the party says nothing. The bar stays down.
+- **Anybody says no or anything else, or nobody speaks.** The answer is true or absent, and the thread stays silent. The face asks again at once after a no, and every minute while the party says nothing. The bar stays down.
 
 If a character with the Link says yes, read the following aloud:
 
@@ -177,7 +177,7 @@ A party that never says yes can force the bar. A successful DC 25 Strength (Athl
 
 ### Concluding the Event
 
-Once the bar is up, the party can go through W1's west door into **W1: False Front**.
+Once the bar has lifted, the party can go through W1's west door into **W1: False Front**.
 
 > [!gamemaster]**Event Outcomes**
 >

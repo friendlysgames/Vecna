@@ -7,6 +7,7 @@
 > - **Who is here:** Makubli Khee and Torkner Ironteeth, kneeling on opposite sides of the altar.
 > - **Light:** none. A character without Darkvision hears the room and sees nothing in it, and a light is a slip.
 > - **What they want:** each man thinks the party was sent to check up on the other. Neither can lie, so each praises the other in poisonous truths.
+> - **While the area is ON WATCH:** W2 is empty, because the pair is on guard in W1. Everything on this page can be run there.
 > - **Rules from the area:** slips, the silk, the alarm and covers are in **Web's Edge: Area Overview**.
 >
 > The cult's greeting, said right, is accepted. A wrong answer to Makubli's greeting is a slip, and so is no answer.
@@ -18,7 +19,7 @@ When a character stops at the gap or steps into the room, read the following alo
 >
 > > "She hears you, Torkner. We all hear you."
 >
-> The gravelly voice stops for a breath and goes on louder.
+> The gravelly voice only gets louder.
 >
 > > "I've got nothing to hide."
 >
@@ -96,7 +97,7 @@ Under the cover of a party sent by the priestesses, both men give way. They step
 
 ### Choosing a Side
 
-A character who tells one of the men that the party sees things his way makes that man the party's voucher. No check is needed. The other goes quiet, and nobody rings an alarm. The voucher takes the party through the doors of W5, tells Maaltok that it's expected and goes back to his prayers. That lets the party see the prisoners with no check, and Maaltok still wants a chit before he lets one out.
+A character who tells one of the men that the party sees things his way makes that man the party's voucher. No check is needed. The other goes quiet, and nobody rings an alarm. The voucher takes the party through the doors of W5, tells Maaltok that it's expected and goes back to his prayers. That lets the party see the prisoners with no check, and Maaltok still wants a chit before he lets one out. The voucher signs a chit form as a witness, too.
 
 If the party sides with Makubli, read the following aloud:
 
@@ -122,14 +123,14 @@ On a success, read the following aloud:
 > [!readaloud]
 > The two men stand up together.
 >
-> > "Outside," says Makubli.
+> > "Outside," says the hobgoblin.
 > >
 > > "Let me get my book."
 
 They walk up the hall of W1 and out of sight. The duel isn't the party's slip, and it never raises the alarm. A party that follows hears it from the north end and finds Torkner dead with his scroll when it is over. While they are gone, nobody watches the W5 doors. Ten minutes later, read the following aloud:
 
 > [!readaloud]
-> One set of boots comes back up the hall, slower than it went. Makubli stops in the gap to get his breath.
+> One set of boots comes back up the hall, slower than it went. The hobgoblin stops in the gap.
 >
 > > "Torkner isn't coming."
 
@@ -140,7 +141,7 @@ Makubli goes back to his side of the altar and prays. He asks the party nothing 
 The fight begins when a character attacks either man, or when the check to set them on each other fails. Read the following aloud:
 
 > [!readaloud]
-> Makubli has his sword out, and he's looking at the thread over the altar.
+> The hobgoblin has his sword out, and he's staring at the thread over the altar.
 >
 > > "It never hummed. Why didn't it hum?"
 
