@@ -61,16 +61,19 @@ When the party has answered her, read the following aloud:
 If the party burned the web, read the following aloud:
 
 > [!readaloud]
-> > "Then it's done."
+> > "Then it's done," says Mordenkainen.
 
 If the party did not, read the following aloud:
 
 > [!readaloud]
-> > "Then somebody will have to go back and do it."
+> > "Then somebody will have to go back and do it," says Mordenkainen.
 
 In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. Mark **MINERS FREED** if Nomi and Plink were among them.
 
-If a character tells Alustriel at any time in the four days that Gertrude is still locked up, she goes through the dais that night and brings her back to the sanctum, and Gertrude tells her secret there and sets off for the camp in the morning. Mark **GERTRUDE FREED**. An unbroken council has already marched by then, so mark **GERTRUDE SENT** as well only if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched.
+If a character tells Alustriel that Gertrude is still locked up, Alustriel goes through the dais that night and brings her back to the sanctum. Gertrude tells the party her secret there, as **W6a: Gertrude** gives it, and sets off for the camp in the morning.
+
+- **Told on the evening the party returns:** mark **GERTRUDE FREED**. An unbroken council has already marched by then, so mark **GERTRUDE SENT** as well only if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched.
+- **Told on a later day:** mark nothing. The news that arrives on the fourth morning was sent before she could reach the camp, so read it as if she had never been freed.
 
 Alustriel then asks about her agents. Read the following aloud:
 
@@ -273,7 +276,7 @@ If **GERTRUDE FREED** is marked, she got out after the night the council would h
 **Version D:** neither mark. There is no sack, and the courier says nothing. He hands Alustriel a folded letter and goes back through the portal. Read the following aloud:
 
 > [!readaloud]
-> Alustriel reads the letter through once, and then she reads it out.
+> Alustriel reads the letter through once, and then she tells you what it says.
 >
 > > "It is from a drover. He went by the camp the day before yesterday, and the gate was open and the lamps were still lit. He called down, and nobody answered him, and he did not go in."
 
@@ -285,12 +288,12 @@ If **GERTRUDE FREED** is marked, she goes on. Read the following aloud:
 If **MINERS FREED** is marked, she goes on again. If Gertrude was freed, read the following aloud:
 
 > [!readaloud]
-> > "There were two miners with her, Nomi and Plink. He says that they had walked home."
+> > "There were two miners with her, Nomi and Plink. He says that they were walking home."
 
 If Gertrude was not freed, read the following aloud instead:
 
 > [!readaloud]
-> > "He met two miners on the road, Nomi and Plink. He says that they had walked home."
+> > "He met two miners on the road, Nomi and Plink. He says that they were walking home."
 
 ### The Keys
 
