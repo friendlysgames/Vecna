@@ -147,7 +147,7 @@ The fight begins when a character attacks either man, or when the check to set t
 
 > [!hazard]**The Pair at the Altar**
 >
-> **Creatures:** **Makubli** uses the statistics of an **Assassin**, and **Torkner** uses the statistics of a **Mage**. This is a Bruising fight for four level 11 characters. For five, add a **Mage Apprentice**, a cultist from W7 sent to find out what the noise is.
+> **Creatures:** **Makubli** uses the statistics of an **Assassin**, and **Torkner** uses the statistics of a **Mage**. This is a Bruising fight for four level 11 characters. For five, add a **Mage Apprentice**, a cultist who has come to pray too and is kneeling at the shelves on the west wall.
 >
 > #### The Pair's Tactics
 > At the start of combat, Torkner slaps the thread over the altar on his first turn if he can, and the alarm rings in the south half. If he is down, Makubli does it.

@@ -68,7 +68,9 @@ If the party did not, read the following aloud:
 > [!readaloud]
 > > "Then somebody will have to go back and do it."
 
-In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. Mark **MINERS FREED** if Nomi and Plink were among them. If a character tells her that Gertrude is still locked up, she brings her back to the sanctum, and Gertrude tells her secret there and sets off for the camp in the morning. Mark **GERTRUDE FREED**. An unbroken council has already marched by then, so mark **GERTRUDE SENT** as well only if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched.
+In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. Mark **MINERS FREED** if Nomi and Plink were among them.
+
+If a character tells Alustriel at any time in the four days that Gertrude is still locked up, she goes through the dais that night and brings her back to the sanctum, and Gertrude tells her secret there and sets off for the camp in the morning. Mark **GERTRUDE FREED**. An unbroken council has already marched by then, so mark **GERTRUDE SENT** as well only if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched.
 
 Alustriel then asks about her agents. Read the following aloud:
 
