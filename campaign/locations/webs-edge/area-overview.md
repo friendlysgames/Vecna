@@ -34,7 +34,7 @@ Nobody is hostile until the party slips or an alarm rings. Ker-arach attacks any
 
 Threads of Ker-arach's silk hang in every room and hum, like a wet finger on the rim of a glass, when somebody lies near them. The cult calls them the Queen's ear. Its members have given up lying and talk in careful half-truths, and a cultist who doubts a claim slaps the nearest thread. If it stays silent, the cultist believes the claim.
 
-The silk can't hear a character with Vecna's Link outside W12, so a thread stays silent when such a character lies. That silence vouches for them. A character with the Link has Advantage on Charisma (Deception) checks against anyone who can see a thread, and every room from W1 to W11 has one. A creature without the Link sets a thread off when it lies.
+The silk can't hear a character with Vecna's Link anywhere west of the bone heap in W11, so a thread stays silent when such a character lies. That silence vouches for them. A character with the Link has Advantage on Charisma (Deception) checks against anyone who can see a thread, and every room from W1 to W11 has one. A creature without the Link sets a thread off when it lies.
 
 Any cultist will answer questions about the place, and each answer is a half-truth.
 

@@ -12,7 +12,7 @@
 When a character comes through the door from W5, read the following aloud:
 
 > [!readaloud]
-> The air smells of iron and old straw, and under that of something that died a long while ago and has dried out. At the far end of the room a voice is praying loudly and quickly in a language you don't know. Beneath it a second voice, lower and slower, says the same few words again and again.
+> The air smells of iron and old straw, and under that of something that died a long while ago and has dried out. Close to the door a voice is praying loudly and quickly in a language you don't know. Beneath it, from the far end, a second voice, lower and slower, says the same few words again and again.
 
 If a character has Darkvision, read the following aloud:
 
@@ -22,11 +22,6 @@ If a character has Darkvision, read the following aloud:
 Sril hears the door and speaks first. His opening line is in **W6d: Sril**.
 
 ### The Cells
-
-- **W6a** holds Gertrude, a cyclops and the only survivor of a caravan. The club leans where she can see it.
-- **W6b** holds Fernil Orellian, an elf priest who has been dead longer than anyone can say.
-- **W6c** holds Rothgral, a bugbear who is also dead.
-- **W6d** holds Sril Brayspoke, a grimlock who prays aloud at every hour.
 
 Maaltok's key ring opens all four cells and the chest. A chit takes one prisoner out of W6 on one trip to **W12: Sacred Web Hall**, and Maaltok unlocks whichever cell the party names.
 
@@ -38,13 +33,9 @@ Maaltok's key ring opens all four cells and the chest. A chit takes one prisoner
 >
 > The chest holds a caravan's trail kit and 150 gp. If the party has been caught, it holds the party's gear as well.
 
-### Gertrude's Club
-
-The *Greatclub +2* is Gertrude's own. The cultists left it against the wall where she can see it from her cell, and it goes with her when she leaves.
-
 ### If the Party Is Caught
 
-The party is caught when nobody is standing anywhere between W1 and W11. Whoever is at 0 Hit Points is stabilized, and no cultist attacks a character at 0 Hit Points, because Ker-arach likes its food alive. The cultists strip the party of its gear, put it in the chest and lock the characters in the cells. The area is ON WATCH from that moment.
+The capture rule in **Web's Edge: Area Overview** puts the party here, with its gear in the chest, and the area is ON WATCH from that moment.
 
 Maaltok drags the two dead bodies out to W5 first, to make room, and Fernil's holy symbol slips off its chain and stays on the floor of W6b. The characters are then placed as follows:
 
@@ -68,7 +59,7 @@ During the first hour, Maaltok opens the door from W5 and looks in at a caught c
 
 #### Getting Out
 
-The cells are mundane iron. A spell that opens, bends or passes through bars, such as *Knock*, *Misty Step* or *Passwall*, gets a character out of a cell. The chest stays locked, and the locks are as above. Without a spell, the party has one try an hour at one of the following ways out.
+The cells are mundane iron. Without a focus or a pouch, a character can cast only spells that need no Material components, and one that opens or passes the bars, such as *Knock* or *Misty Step*, gets a character out of a cell. The chest stays locked, and the locks are as above. Without a spell, the party has one try an hour at one of the following ways out.
 
 If a character in a cell calls Maaltok over and offers to arm-wrestle him through the bars, he comes at once. Read the following aloud:
 
@@ -94,9 +85,9 @@ If nobody finds a way out, the eight hours pass and the cultists come.
 At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If Jolera is dead or gone, Makubli comes in her place, and if Makubli is gone too, Ott comes alone. The first of them they take is the character in W6b. Read the following aloud:
 
 > [!readaloud]
-> Keys jingle at the door, and two sets of feet cross the floor, one quick and one slow. They stop in front of your cell.
+> The door opens, and two sets of feet cross the floor, one quick and one slow. They stop in front of your cell.
 >
-> > "That one," says a woman. "Second along."
+> > "That one," says a woman.
 >
 > A key turns in the lock, and whoever is turning it leans in close.
 >
@@ -104,9 +95,9 @@ At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If 
 > >
 > > "I'd tell you that it's quick, but you'd hear the thread."
 
-The woman is Jolera, and the one with the key is Ott. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d.
+The woman is Jolera, and the one with the key is Ott. If Ott comes alone, he says only his own line. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
 
-If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. A character who is taken and then freed by the rest of the party is brought down as that page describes.
+If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. The others can free them there the same way as the captives.
 
 #### The Clock
 

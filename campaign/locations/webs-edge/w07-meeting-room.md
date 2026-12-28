@@ -7,7 +7,7 @@
 > - **Who is here:** the council, seated at the table, with two of the eight seats empty. Jolera Hartoph is an **Assassin**, Bromtok is a **Mage** and his twin Shiroktu is a **Mage Apprentice**. Roltharni and Sharlotte are two **Grimlocks**. Fernitha is an **Erinyes**, and she is the only one who isn't part of the council.
 > - **Light:** none. A character without Darkvision hears the room and smells ink and candle grease with no candle lit, and sees nothing. A light is a slip.
 > - **Wants:** to finish the plan for the attack on the mining camp before the council marches. The camp is twenty miles northeast. The council has been stuck since yesterday, because someone has to lead the way in, and nobody can say that they would be glad to without the thread humming.
-> - **The clock:** the council marches three nights after the party first entered Web's Edge, one night earlier while the area is ON WATCH, and within the hour if Ker-arach dies while it is still here. **Web's Edge: Area Overview** has the details. Once it has marched, W7 is empty.
+> - **The clock:** the council marches three nights after the party first entered Web's Edge, one night earlier while the area is ON WATCH, and within the hour if Ker-arach dies while it is unbroken and still here. **Web's Edge: Area Overview** has the details. Once it has marched, W7 is empty.
 > - **Rules from the area:** slips, the silk and the alarm are in **Web's Edge: Area Overview**.
 
 Papers cover every wall, pinned over one another in layers, and most of them are old drafts of the same plan. The plan itself is a hand-drawn map of the camp, a list of names and written orders, and it lies on the table in front of Jolera.
@@ -77,10 +77,10 @@ A party with no orders can say it lost them or memorized them. Any character who
 >
 > > "It says you have them. All right."
 
-If a character says the party is new, read the following aloud:
+If a character says the party is lying low or has come for a prisoner, Jolera tells it to keep out of the way, and the council goes back to arguing. If a character says the party is new, read the following aloud:
 
 > [!readaloud]
-> > "New? Good. Do you mind going first?"
+> > "New? Good. Would you go in first?"
 
 If a character says yes, the party has volunteered, as below. If anyone says no, or nobody answers, the council goes back to arguing and the question stays on the table.
 
@@ -100,11 +100,9 @@ The thread stays silent for any character with the Link, whatever the character 
 > [!readaloud]
 > > "Give them the map. Give them the names, they'll need the names. Vundrick and Molgara. They run the place, and they'll open the gate when they hear two knocks and then one. We'll be right behind you."
 >
-> The thread hums.
->
-> > "We'll be behind you."
+> The thread hums, and nobody at the table says anything.
 
-The council hands over the map, the written orders and the names, and it tells the party the signal, which is two knocks and then one. These are its only copies, and nobody else at the table will go first, so the council cannot carry out its plan. Mark **COUNCIL BROKEN**. The council stays at the table, drafting a new plan, and is gone by the party's next Long Rest. It does not go looking for the party.
+Jolera asks and gives the orders, and the voice between is Bromtok's. The council hands over the map, the written orders and the names, and it tells the party the signal, which is two knocks and then one. These are its only copies, and nobody else at the table will go first, so the council cannot carry out its plan. Mark **COUNCIL BROKEN**. The council stays at the table, drafting a new plan, and is gone by the party's next Long Rest. It does not go looking for the party.
 
 ### Other Ways to Break the Council
 
@@ -161,7 +159,7 @@ Jolera slaps the thread over the table, and the council attacks. Roltharni and S
 > - Send the Assassin at whichever character is alone or caught in a gap.
 > - Never attack a character at 0 Hit Points.
 >
-> If three of the five are dead or beaten, the rest flee through W8 and do not come back. Mark **COUNCIL BROKEN** when the council can no longer fight. If the alarm rings in the north half, the council is already here, and Grottenelle comes to the edge of W3 to watch and takes no part. A fight in W7 is heard in W8 but is not loud enough to bring anyone else.
+> If three of the five are dead or beaten, the rest flee through W8 and do not come back. Mark **COUNCIL BROKEN** when the council can no longer fight. If the thread was rung elsewhere in the north half, the council comes to that room, as the Area Overview sets out. A fight in W7 is heard in W8 but is not loud enough to bring anyone else.
 >
 > If the party loses, the capture rule in **Web's Edge: Area Overview** applies.
 
@@ -173,8 +171,7 @@ Jolera slaps the thread over the table, and the council attacks. Roltharni and S
 >
 > Fernitha sits at the end of the table with a stack of contracts in triplicate. She wears black armor and a tall horned helm, with red feathered wings folded behind her and a wide smile, and she is cheerful and thorough with everyone. She is neither for the council nor against it. She uses the statistics of an **Erinyes**, and she sells chits and signs for whoever has paid.
 >
-> She never joins a fight unless a character attacks her.
-
+> 
 
 If a character asks her for a chit, read the following aloud:
 
@@ -207,7 +204,7 @@ If a fight starts, read the following aloud:
 > [!readaloud]
 > > "I'll leave you to it."
 
-She picks up her forms and goes by way of W8. She never joins the fight and isn't counted in its difficulty. If a character attacks her, she defends herself with the statistics of an **Erinyes**, and she leaves as soon as she can fly clear.
+She picks up her forms and goes by way of W8. She never joins the fight and isn't counted in its difficulty. If a character attacks her, she defends herself, and she leaves as soon as she can fly clear.
 
 ### Treasure
 

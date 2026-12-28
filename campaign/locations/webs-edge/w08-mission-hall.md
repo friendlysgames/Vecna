@@ -12,7 +12,7 @@
 When a character enters W8 from W3, read the following aloud:
 
 > [!readaloud]
-> The passage is narrow and the air in it is dry, with the murmur of an argument carrying along the stone from the east. A rustle of paper comes with the voices, and now and then a chair scrapes.
+> The passage is narrow and the air in it is dry, with the murmur of an argument carrying round the rock from the left. A rustle of paper comes with the voices, and now and then a chair scrapes.
 
 If a character has Darkvision, read the following aloud:
 
@@ -30,9 +30,9 @@ At the east end, a stretch of the wall is a door that opens into W12.
 When the door is opened, read the following aloud:
 
 > [!readaloud]
-> The stone swings inward on a smooth pivot. Cold air moves past you, smelling of dust and old meat, and from somewhere ahead comes the dry sound of a long thread being drawn tight.
+> The stone swings inward on a smooth pivot. Cold air moves past you, and from somewhere ahead comes the dry sound of a long thread being drawn tight.
 
-The door opens beside the northwest strand of the web in W12. Noise from W3 is normal when a demon is being called, so it never brings the council, and only a rung thread does. A fight in W7 or W8 brings Grottenelle to the edge of W3 to watch, and she doesn't join in.
+The door opens beside the northwest strand of the web in W12. Noise from W3 is normal when a demon is being called, so it never brings the council. A fight in W7 or W8 brings Grottenelle to the edge of W3 to watch, and she doesn't join in.
 
 ### Treasure
 
