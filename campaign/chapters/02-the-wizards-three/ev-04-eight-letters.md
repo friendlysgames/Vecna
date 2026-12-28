@@ -5,7 +5,7 @@
 > This Exploration Event occurs on the morning after **A Night in the Sanctum**, when the party steps onto the dais in **S2: Parlor** to go to Web's Edge. In this Event, the party can:
 >
 > - Choose a cover story, say the cult's greeting once more and hear the wizards' last words.
-> - Step through the portal into a dead-end passage in the dark and find two invisible iron doors.
+> - Step through the portal into a bare passage in the dark and find two invisible iron doors.
 > - Open the doors by pressing eight signs in the order that spells the name of the place, or by picking the lock, waiting, or breaking the doors down.
 > - Answer a stone face's question and lift the bar on the way in.
 >
@@ -68,7 +68,7 @@ If the party doesn't step onto the dais, it stays in the sanctum, the clock does
 
 ### The Cold Wall
 
-The dais carries the party to the west end of a dead-end passage that runs east for 50 feet. It is worked stone, and it is no part of the cult's rooms. It has no silk and no thread, and nobody comes into it unless the party draws them. The portal is invisible from this side. It stays where the party arrived, and a faint warm draft marks its place. A character who walks back into it returns to **S2: Parlor**. Read the following aloud:
+The dais carries the party to the west end of a passage that runs east for 50 feet. It is worked stone with no silk and no thread in it. Just short of the far end, a rough tunnel opens in the north wall. That is how the cult comes and goes, and it leads out into miles of empty Underdark. Nobody is due through it while the party is here, and a character who follows it finds only more tunnel. The portal is invisible from this side. It stays where the party arrived, and a faint warm draft marks its place. A character who walks back into it returns to **S2: Parlor**. Read the following aloud:
 
 > [!readaloud]
 > The lamplight is gone. The air is cold and still and smells of wet stone, and every step rings on a bare floor and comes back a long moment later from somewhere ahead. Behind you a faint warm draft stirs the hair at your neck.
@@ -76,7 +76,7 @@ The dais carries the party to the west end of a dead-end passage that runs east 
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a plain passage of fitted stone, about ten feet wide and straight as a rule, with a thin layer of dust on the floor. Fifty feet away it stops at a flat wall with nothing set into it.
+> In shades of gray you see a plain passage of fitted stone, about ten feet wide and straight as a rule, with a thin layer of dust on the floor. Fifty feet away it stops at a flat wall with nothing set into it, and just before the wall a rough tunnel goes off to the left.
 
 A light is no slip in this passage, because nobody in Web's Edge can see it. The wall at the far end is two iron doors, and without a way to see them the party finds them by touch. If a character walks to the wall and runs a hand along it, no check is needed. Read the following aloud:
 
@@ -195,4 +195,4 @@ The party goes through the portal to Web's Edge.
 
 ## Summary
 
-We found an invisible door in a dead-end passage and opened it by spelling the cult's own name. Past it, a stone face asked whether we served the Spider Queen.
+We found an invisible door at the end of a passage and opened it by spelling the cult's own name. Past it, a stone face asked whether we served the Spider Queen.
