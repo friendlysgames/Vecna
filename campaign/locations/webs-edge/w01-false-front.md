@@ -19,7 +19,7 @@ When a character opens the west door and steps into the hall, read the following
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a long hall that runs a great way to either side of the door and narrows toward the right. Far off to the left five skeletons stand in a row with their bony hands joined. Patches of rust on the walls have been painted over in thick, uneven coats, and cobweb hangs in heavy layers in the corners. At the far left end a long faceted lump lies against the wall, and a smaller one sits on the floor before the doors there. Far down to the right a wagon stands with its canvas thrown back, and beside it a body sits slumped against the wall.
+> The hall runs a great way to either side of the door and narrows toward the right. Far off to the left five skeletons stand in a row with their bony hands joined. Patches of rust on the walls have been painted over in thick, uneven coats, and cobweb hangs in heavy layers in the corners. At the far left end a long faceted lump lies against the wall, and a smaller one sits on the floor before the doors there. Far down to the right a wagon stands with its canvas thrown back, and beside it a body sits slumped against the wall.
 
 If a character lights a lamp, read the following aloud:
 

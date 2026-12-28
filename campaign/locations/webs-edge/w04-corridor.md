@@ -16,7 +16,7 @@ When a character comes through the west doors, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a bare corridor of rough stone, with a pair of shut doors at each end. The north side is open on a passage that runs away into the dark, and a single thread hangs from the roof in the middle of the room.
+> It's a bare corridor of rough stone, with a pair of shut doors at each end. The north side is open on a passage that runs away into the dark, and a single thread hangs from the roof in the middle of the room.
 
 Nobody lives here, so a quiet slip in W4 has nobody to notice it. A Short Rest is possible here with a cover story.
 

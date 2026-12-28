@@ -21,7 +21,7 @@ When a character opens the northwest door or steps in from W11, read the followi
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a bare square chamber with a long bench against the east wall and a single thread of silk hanging over it. Before the door in the far corner stands a huge shaggy creature, nine feet tall, with a boar's face crowded with yellow tusks and curling horns above it. Its bat wings are folded, and it holds a trident with a ring of keys hanging from the tines on a cord.
+> The chamber is bare and square, with a long bench against the east wall and a single thread of silk hanging over it. Before the door in the far corner stands a huge shaggy creature, nine feet tall, with a boar's face crowded with yellow tusks and curling horns above it. Its bat wings are folded, and it holds a trident with a ring of keys hanging from the tines on a cord.
 
 > [!social]**The Bored Jailer**
 >

@@ -17,7 +17,7 @@ When a character opens the west doors from W4, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a wide stone room with a pen of rope and posts across its north half. Four lizards as long as wagons stand or lie inside it. Three of them hold their heads up and watch the doors, and the fourth lies on its back with its feet in the air and its throat showing. Two racks along the south wall hang with skinned carcasses, and four short lines of letters are scratched low on the wall beside the gate.
+> Rope and posts pen off the whole left side of the room, and there are four lizards as long as wagons behind the rope. Three of them hold their heads up and watch the doors, and the fourth lies on its back with its feet in the air and its throat showing. Two racks along the south wall hang with skinned carcasses, and four short lines of letters are scratched low on the wall beside the gate.
 
 The lines are in Undercommon, and any character who reads Undercommon, holds Tasha's card or has *Comprehend Languages* running can read them. They are four names, Zesstra, Ilvaria, Mauzra and Shrin, and the grimlock servants gave them to the lizards after the last four priestesses of the sanctum. The grimlocks scratched them at the height of their own hands.
 

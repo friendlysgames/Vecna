@@ -17,7 +17,7 @@ When a character comes in from W5 along the passage, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a bare passage of rough stone, ten feet wide. Threads of silk hang from the roof and gather as they go east, until one cable as thick as a wrist runs along the ceiling. At the far end a heap of bones fills most of the opening. A gap in the south wall opens on a second room.
+> The passage is ten feet wide and bare. Threads of silk hang from the roof and gather as they go east, until one cable as thick as a wrist runs along the ceiling. At the far end a heap of bones fills most of the opening. Partway along on the right there's a narrow gap, and a smell of cooking comes out of it.
 
 The litter underfoot is old bone, ground small. Nobody talks past the heap, and any cultist who is asked says so, as the Area Overview records.
 

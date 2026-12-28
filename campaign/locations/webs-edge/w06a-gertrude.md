@@ -21,7 +21,7 @@ When a character comes within earshot of the first cell, read the following alou
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a cyclops folded onto a stone bench built for someone smaller. She is as broad as a doorway, with one wide eye in the middle of her brow, short dark hair and wraps of hide. One wrist is chained to the wall behind her. She keeps her head down, and she wipes her eye with the back of her free wrist.
+> A cyclops sits folded onto a stone bench built for someone smaller. She is as broad as a doorway, with one wide eye in the middle of her brow, short dark hair and wraps of hide. One wrist is chained to the wall behind her. She keeps her head down, and she wipes her eye with the back of her free wrist.
 
 > [!social]**The Last of the Caravan**
 >

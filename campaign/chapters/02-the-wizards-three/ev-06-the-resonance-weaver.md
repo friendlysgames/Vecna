@@ -46,7 +46,7 @@ When it drops, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a body on eight jointed legs, with a long scaled neck and a dragon's head at the end of it. A torn frill stands up behind the head like a sail, and a cluster of small pale eyes sits above a pair of tusks that curve forward.
+> It has a body on eight jointed legs, with a long scaled neck and a dragon's head at the end of it. A torn frill stands up behind the head like a sail, and a cluster of small pale eyes sits above a pair of tusks that curve forward.
 
 Ker-arach hisses and does not speak. On Ylellith's first turn, read the following aloud:
 
@@ -72,7 +72,7 @@ If **FEEDING TIME** is marked, the party walks into the hall with a prisoner on 
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a tall shape like a candle burned down to a column, with one large eye near the top and a great many thin arms trailing from it, one of them cut short. It stands in a wet shine on the floor, and the eye is turned toward the web.
+> She is a tall gray shape like a candle burned down to a column, with one large eye near the top and a great many thin arms trailing from it, one of them cut short. It stands in a wet shine on the floor, and the eye is turned toward the web.
 
 Then she looks round. Read the following aloud:
 

@@ -17,7 +17,7 @@ When a character comes through the door from W5, read the following aloud:
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a square room with a plain chest against the northwest wall and a greatclub as long as a man is tall leaning beside it. Four cells stand along the south wall behind bars, each with a stone bench. In the westernmost a huge hunched shape sits with its knees drawn up, and the next two benches each hold a long, still form. In the fourth a small figure rocks back and forth with its hands clasped.
+> Four barred cells stand side by side along the far wall, each with a stone bench. A chest has been left out of reach of them by the near wall, with a greatclub as long as a man is tall leaning beside it. In the first a huge hunched shape sits with its knees drawn up, and the next two benches each hold a long, still form. In the fourth a small figure rocks back and forth with its hands clasped.
 
 Sril hears the door and speaks first. His opening line is in **W6d: Sril**.
 
