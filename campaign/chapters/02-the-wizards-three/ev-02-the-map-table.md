@@ -143,7 +143,7 @@ Mordenkainen has been standing near the cabinets on the north wall, and he opens
 >
 > Alustriel takes it from him and holds it out to you, with the chimes hanging still.
 >
-> > "It is called the Chime of Exile. It sends whatever hears it back where it belongs, and it will only do that once in a day. I would like you to have it for Vecna, when it comes to that."
+> > "This is the Chime of Exile. You can ring it once in a day, and the creature you ring it at goes back where it belongs. I would like you to have it for Vecna, when it comes to that."
 >
 > > "For him," says Mordenkainen. "Not for the first ugly thing you meet."
 
@@ -166,7 +166,7 @@ Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**Who is Vecna?**
 >
-> > "He was a lich," says Alustriel, "and he made himself a god, and he did it by collecting secrets. It has not been enough for him. He means to take apart everything there is and put it back the way he prefers it."
+> > "He was a lich," says Alustriel, "and he made himself a god out of other people's secrets. It has not been enough for him. He means to take apart everything there is and put it back the way he prefers it."
 >
 > > "I am not certain that there are people in it."
 
@@ -196,7 +196,7 @@ Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**Can you take this Link out of us?**
 >
-> > "I do not know how," says Alustriel. "I will look tonight, and you will have the truth of it at breakfast."
+> > "I doubt it," says Alustriel. "I will look tonight, and you will have the truth of it at breakfast."
 
 > [!qna]**Lolth's people?**
 >
