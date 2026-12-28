@@ -54,7 +54,7 @@ On a failure, read the following aloud:
 A party that comes into the room is greeted. If the party has been noticed, or has stepped inside, read the following aloud:
 
 > [!readaloud]
-> Both prayers stop in the middle of a word. The hobgoblin gets to his feet with a creak of leather.
+> Nobody is praying any more. The hobgoblin gets to his feet with a creak of leather.
 >
 > > "The Spider Queen smiles on you."
 
@@ -67,7 +67,7 @@ The party answers with the reply from **A Night in the Sanctum**. Once it has, r
 >
 > > "I've said very little."
 >
-> "They're here about you," says the duergar, without opening his eyes.
+> "They're here about you," says the duergar, from the other side of the altar.
 
 Under the cover of a party sent by the priestesses, both men give way. They step back from the altar, and the party passes to the W5 doors with no check. Under any other cover the party answers who sent it with its story, which needs no roll, and the two men go back to praying and still suspect each other.
 
@@ -125,7 +125,7 @@ On a success, read the following aloud:
 >
 > > "Outside," says the hobgoblin.
 > >
-> > "Let me get my book."
+> > "Let me get my book," says the duergar.
 
 They walk up the hall of W1 and out of sight. The duel isn't the party's slip, and it never raises the alarm. A party that follows hears it from the north end and finds Torkner dead with his scroll when it is over. While they are gone, nobody watches the W5 doors. Ten minutes later, read the following aloud:
 

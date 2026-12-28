@@ -52,7 +52,7 @@ The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, w
 > - What lies past the bones, where Ott carries things and never stays.
 > - The priestess's desk, which nobody opens.
 
-The servants' places at the table leave one seat unfilled. If a character goes to sit in the empty place, read the following aloud:
+The servants' places at the table leave one seat unfilled. If a character goes to sit in the empty place, Old Nessa speaks first, then Ott, then Old Nessa again. Read the following aloud:
 
 > [!readaloud]
 > > "Not there. That's Sril's."
@@ -61,7 +61,7 @@ The servants' places at the table leave one seat unfilled. If a character goes t
 > >
 > > "He might."
 
-The first line is Old Nessa's, the second is Ott's and the last is Old Nessa's again. A character who sits somewhere else is served at once.
+A character who sits somewhere else is served at once.
 
 > [!qna]**Sril?**
 >
