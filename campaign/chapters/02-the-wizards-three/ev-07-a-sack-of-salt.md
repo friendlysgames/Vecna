@@ -35,7 +35,7 @@
 The dais opens in **S2: Parlor**, and the three have been waiting for it. Read the following aloud:
 
 > [!readaloud]
-> You step down off the dais into warm lamplight and the smell of wet ferns, with the clock ticking on its low table. Alustriel sits on the bottom step with a closed book on her knee, and she gets to her feet. Tasha is on one of the blue sofas with her notebook, and Mordenkainen stands beside the low table.
+> You step down off the dais into warm lamplight and the smell of wet ferns, with the clock ticking on its low table. Tasha is on one of the blue sofas with her notebook, and Mordenkainen stands beside the low table. Alustriel has been sitting on the bottom step with a closed book on her knee, and she gets to her feet.
 >
 > > "You're back. Sit down, please. Who is hurt?"
 

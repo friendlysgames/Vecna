@@ -43,10 +43,10 @@ The point goes out once every character has stepped back through the pillar gaps
 >
 > > "Gone. It came on when you fell in, I saw it over your heads."
 
-If no character touches the disc, the point stays as dim as it was. Tasha takes the nearest character by the sleeve if that character allows it, and otherwise she only speaks. Read the following aloud:
+If no character touches the disc, the point stays as dim as it was. Read the following aloud:
 
 > [!readaloud]
-> Tasha waits, and nobody comes forward.
+> Tasha gives it a moment.
 >
 > > "Fine, then just walk away from it. Go on. Watch it while you go."
 

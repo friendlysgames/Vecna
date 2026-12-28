@@ -63,7 +63,7 @@ If Anya speaks to him or says his name, he turns round, which he does for nobody
 
 He says no more about it, however much she asks, and he is easier with her than with anyone else from now on. The real Mordenkainen told Alustriel the story years ago. She has repeated it since to the man who took his place, and that is the only reason Kas knows about the visit. If a character asks her about it later, she says quite happily that he told it at her table years ago and that she has reminded him of it since. She remembers the visit and the question, but not his answer.
 
-If Anya says nothing, he gives no sign that he knows her. If she speaks to him later in the chapter, use the passage above then.
+If Anya says nothing, he gives no sign that he knows her. If she speaks to him later in the chapter, use the passage above then. By that time the woman with the staff is Alustriel, and if she isn't in the room, read only what he says.
 
 When Anya's moment is over, read the following aloud:
 
