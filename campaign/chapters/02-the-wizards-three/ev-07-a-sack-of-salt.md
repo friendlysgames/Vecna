@@ -68,12 +68,7 @@ If the party did not, read the following aloud:
 > [!readaloud]
 > > "Then somebody will have to go back and do it," says Mordenkainen.
 
-In that case Alustriel says that she will go herself. She can, because nothing hides Web's Edge any more now that Ker-arach has fallen. She goes through the dais that night, frees anybody who is still hanging in a cocoon, and burns the web. Mark **MINERS FREED** if Nomi and Plink were among them.
-
-If a character tells Alustriel that Gertrude is still locked up, Alustriel goes through the dais that night and brings her back to the sanctum. Gertrude tells the party her secret there, as **W6a: Gertrude** gives it, and sets off for the camp in the morning.
-
-- **Told on the evening the party returns:** mark **GERTRUDE FREED**. An unbroken council has already marched by then, so mark **GERTRUDE SENT** as well only if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched.
-- **Told on a later day:** mark nothing. The news that arrives on the fourth morning was sent before she could reach the camp, so read it as if she had never been freed.
+In that case Alustriel says that she will go herself, and **What Alustriel Goes Back For** below has the rest.
 
 Alustriel then asks about her agents. Read the following aloud:
 
@@ -101,9 +96,7 @@ Alustriel buries Dessa herself, and her envelope is gone from the desk in **S5: 
 > [!readaloud]
 > A small silver star is marked on each pack. Alustriel takes the first and then the second, and she does not open either one.
 >
-> > "That is Corin's. That one is Mirri's."
-> >
-> > "I will write tonight."
+> > "That is Corin's. That one is Mirri's. I will write tonight."
 
 Her envelopes for Corin and Mirri are gone from the desk by morning.
 
@@ -117,7 +110,20 @@ If the party says no, read the following aloud:
 > [!readaloud]
 > > "No. Thank you for looking."
 
-If a character tells her what the party saw and where, she hears it through. If that includes Dessa's body in **W1: False Front**, she goes herself in the morning and brings Dessa home, and Dessa's envelope is gone from the desk that night. Mark nothing. If the party brought Dessa but not the packs, or the packs but not Dessa, she doesn't ask again.
+If a character tells her what the party saw and where, she goes and gets it, as below.
+
+### What Alustriel Goes Back For
+
+Nothing hides Web's Edge any more now that Ker-arach has fallen, so Alustriel can go there through the dais. She goes on any night of the four days if the party gives her a reason, and she is back by morning. She doesn't look for anything she hasn't been told about.
+
+| What the party tells her | What she does | What changes |
+|---|---|---|
+| The web wasn't burned | She frees anybody still hanging in a cocoon and burns the web. | Mark **MINERS FREED** if Nomi and Plink were among them and she went on the first night. |
+| Where Dessa's body is | She brings Dessa home and buries her. | Dessa's envelope is gone from the desk in **S5: Alustriel and Malaina**. |
+| Where the gray packs are | She brings them home unopened. | The envelopes for Corin and Mirri are gone from the desk. |
+| Gertrude is still locked up | She brings her to the sanctum. Gertrude tells the party her secret there, as **W6a: Gertrude** gives it, and sets off for the camp in the morning. | On the first night, mark **GERTRUDE FREED**. Mark **GERTRUDE SENT** as well if **COUNCIL BROKEN** is marked and it is still before the night the council would have marched. |
+
+After the first night she still goes, but mark nothing. The news that arrives on the fourth morning was sent too early to know about it.
 
 ### Supper
 
@@ -137,7 +143,7 @@ When she reaches the top of the stair, read the following aloud:
 
 > [!gamemaster]**Malaina**
 >
-> Malaina van Talstiv is Alustriel's wife, a retired adventurer, and she feeds anyone who looks tired before she asks them a thing. She sits in the chair at Alustriel's right hand, the one that stood empty the first night, and she puts a bowl in front of the nearest character without asking. She grew wary of Mordenkainen before she left for Waterdeep, and she has told nobody but Alustriel. If a character asks her directly what she thinks of him, she says that something about him bothers her and she can't put her finger on it.
+> Malaina van Talstiv is Alustriel's wife, a retired adventurer, and she feeds anyone who looks tired before she asks them a thing. She sits in the chair at Alustriel's right hand, the one that stood empty the first night, and she puts a bowl in front of the nearest character without asking. She grew wary of Mordenkainen before she left for Waterdeep, and she means to tell Alustriel tonight. If a character asks her directly what she thinks of him, she says that something about him bothers her and she can't put her finger on it.
 
 When the bowls are down, read the following aloud:
 
@@ -304,7 +310,7 @@ Once the news has been read, Alustriel gives each character a small brass key. R
 >
 > > "These are for the door behind the statue. Come and go as you like. I only ask you to shut it after you."
 
-From now on the street door opens to a key, and the wedge is no longer needed. The party reaches Level 12 this morning. That night the Link pulls for the first time. Read the following aloud to the whole table:
+From now on the street door opens to a key, and the wedge is no longer needed. She has also had more beds brought into **S7: Guest Room**, one for each character. The party reaches Level 12 this morning. That night the Link pulls for the first time. Read the following aloud to the whole table:
 
 > [!readaloud]
 > Late in the night something behind your eyes turns, slowly, and stops, and you know which way it's pointing. It's a long way off and it's cold there, all silver, and there isn't any ground. Whichever way you lie, it's still pointing there.
@@ -321,7 +327,7 @@ The pull names no place and gives no reason.
 >
 > - **STONE ANSWERED:** mark when any character speaks into the *Sending Stone* on the first night. Record whether the character answered as a cultist or as themselves. Read by Chapter 10.
 >
-> This Event reads **COUNCIL BROKEN**, **GERTRUDE FREED**, **GERTRUDE SENT**, **DESSA BROUGHT OUT** and **MINERS FREED**. If Alustriel goes back to Web's Edge, it can also mark **MINERS FREED**, **GERTRUDE FREED** and **GERTRUDE SENT**, each on the terms given in **The Return**.
+> This Event reads **COUNCIL BROKEN**, **GERTRUDE FREED**, **GERTRUDE SENT**, **DESSA BROUGHT OUT** and **MINERS FREED**. If Alustriel goes back to Web's Edge, it can also mark **MINERS FREED**, **GERTRUDE FREED** and **GERTRUDE SENT**, each on the terms given in **What Alustriel Goes Back For**.
 
 > [!gamemaster]**Next Steps**
 >

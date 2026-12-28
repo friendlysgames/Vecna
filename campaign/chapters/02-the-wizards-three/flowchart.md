@@ -60,6 +60,7 @@ EVENT 7  A Sack of Salt
   |      trigger: the party returns to Sigil after Ker-arach falls
   |      four days, Malaina, the stone, the camp's news, the key
   |      marks: STONE ANSWERED
+  |             (and MINERS FREED, GERTRUDE FREED and GERTRUDE SENT, if Alustriel goes back)
   |      Level 12. The Link pulls for the first time.
   v
 CHAPTER 3  The Lambent Zenith's Last Voyage
@@ -116,7 +117,7 @@ CHAPTER 3  The Lambent Zenith's Last Voyage
 
 ### Event 7: A Sack of Salt
 
-- **Dessa.** If the party brought her body, Alustriel buries her. If the party brought nothing of the three agents and said nothing, she asks again at supper. If a character tells her where Dessa lies, she goes herself in the morning.
+- **Dessa.** If the party brought her body, Alustriel buries her. If the party brought nothing of the three agents and said nothing, she asks again at supper. If a character tells her where Dessa or the packs are, she fetches them that night.
 - **The gray packs.** If the party brought them, Alustriel takes them and writes that night.
 - **The man in gloves.** A character who mentions him gets a joke from Tasha and a pair of gloves held up, and nothing else.
 - **The stone.** It speaks on the first night. An answer in the cult's voice gets a request to say it again, and nothing more. An answer in the holder's own voice makes the stone go cold. Silence gets a short reply and nothing marked. **STONE ANSWERED** is marked for either answer.
@@ -186,9 +187,9 @@ Version B is a broken council with Gertrude kept or freed too late. Version D is
 | ALARM RAISED | Event 4, the doors or the bar are broken, or Event 5, a cultist slaps a thread | Events 4 and 5, on the next day |
 | ON WATCH | Event 5, one hour after an alarm, as soon as the party is caught, or the next morning if the party left a body, a trap or a lamp inside | Events 4 and 5 on the next day, the clock |
 | COUNCIL BROKEN | Event 5, the council can no longer carry out its plan | Event 7 |
-| GERTRUDE FREED | Event 5, Gertrude is out of her cell alive | Event 7 |
-| GERTRUDE SENT | Event 5, or Event 6 if she was kept until then, she passes the outer doors alive before the council marches | Event 7 |
+| GERTRUDE FREED | Event 5, Gertrude is out of her cell alive, or Event 7, Alustriel fetches her | Event 7 |
+| GERTRUDE SENT | Event 5, or Event 6 if she was kept until then, she passes the outer doors alive before the council marches, or Event 7, Alustriel fetches her in time | Event 7 |
 | FEEDING TIME | Event 5, the party walks into W12 with a prisoner on a chit | Event 6 |
 | DESSA BROUGHT OUT | Event 5, Dessa Farrow's body leaves W1 in the party's hands | Event 7 |
-| MINERS FREED | Event 6, Nomi and Plink are down from the cocoons alive | Event 7 |
+| MINERS FREED | Event 6, Nomi and Plink are down from the cocoons alive, or Event 7, Alustriel frees them | Event 7 |
 | STONE ANSWERED | Event 7, a character speaks into the *Sending Stone* on the first night | Chapter 10 |
