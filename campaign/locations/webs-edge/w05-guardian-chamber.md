@@ -9,7 +9,7 @@
 > - **The rule here:** no chit, no prisoner. Maaltok can't read, so he checks only for a blob of black wax.
 > - **Rules from the area:** slips, the silk, the alarm and Suspicion are in **Web's Edge: Area Overview**.
 >
-> Being in W5 without a reason is a slip. A chit, a cover story that fits, or a successful Deception check below is a reason.
+> Being in W5 without a reason is a slip. A chit, a cover story that fits, a voucher from **W2: Shrine** or a successful Deception check below is a reason.
 
 When a character opens the northwest door or steps in from W11, read the following aloud:
 

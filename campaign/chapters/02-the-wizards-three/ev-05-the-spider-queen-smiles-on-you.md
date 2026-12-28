@@ -15,10 +15,10 @@
 
 ### The Silk in Play
 
-The silk does most of the work in this Event, so spend the first room teaching it. The cult's members have given up lying, and a character with the Link finds out within a few minutes that their own lies pass without a murmur. Let the players discover that on their own, and don't announce it. The first time a thread hums where the party can hear it, read the following aloud:
+The silk does most of the work in this Event, so spend the first room teaching it. The cult's members have given up lying, and a character with the Link finds out within a few minutes that their own lies pass without a murmur. Let the players discover that on their own, and don't announce it. The first time a thread hums in front of the cult, read the following aloud:
 
 > [!readaloud]
-> The thread overhead starts to sing, thin and high, like a wet finger run round the rim of a glass. Everybody in the room stops what they're doing and looks at whoever spoke last.
+> The thread overhead starts to hum. Everybody in the room stops what they're doing and looks at whoever spoke last.
 
 Every room page has its own lines for its own hums, and this passage is read once, for the first.
 
@@ -37,7 +37,7 @@ A party can see the whole sanctum in an afternoon or spend all three nights on i
 
 A chit takes one prisoner out of W6, and the party needs one only if it wants to walk a prisoner into W12. There are three ways to have one.
 
-- **Fernitha** in W7 signs one for 50 gp and the name of a witness. The witness is Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign.
+- **Fernitha** in W7 sells one for 50 gp and the signature of a witness. The witness is Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign.
 - **The desk in W10** holds blanks, and a character who marks one with black wax from W3 has a chit. The desk is trapped.
 - **No chit at all.** Maaltok can be talked past with a Deception check, beaten at arm-wrestling or left alone once Sril has gone quiet. All three are in **W5: Guardian Chamber**.
 

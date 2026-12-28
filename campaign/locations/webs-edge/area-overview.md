@@ -4,7 +4,7 @@
 >
 > Web's Edge is the hidden sanctum of Lolth's cult. The party reaches it from the dais in Alustriel's sanctum in the **Eight Letters** Event, crosses W1 to W11 in **The Spider Queen Smiles on You** Event and fights Ker-arach in W12 in **The Resonance Weaver** Event. The sanctum holds twelve rooms and four cells off W6.
 >
-> One square on the map is 5 feet and north is up. The north half is W3, W4, W7, W8 and W9, and the south half is W5, W6, W10 and W11. The halves meet only at W1 and W12. For the alarm, W1 and W2 count as the south half. This page is the one full account of the silk, slips, the alarm, ON WATCH, capture and the clock, and the rooms and Events refer back to it.
+> One square on the map is 5 feet and north is up. The north half is W3, W4, W7, W8 and W9, and the south half is W5, W6, W10 and W11. The halves meet only at W1 and W12. For the alarm, W1 and W2 count as the south half. The rules for the silk, slips, the alarm, ON WATCH, capture and the clock are all below, and the rooms and Events refer back to them.
 
 ## Gameplay Details
 
@@ -16,7 +16,7 @@ Everything stands on one level. The hall of W12 is 50 feet high, and Ker-arach's
 
 ### Illumination
 
-No light shines anywhere except the five candles in W3, so a character needs Darkvision or a light. A light is a slip in every room from W1 to W11. Tasha's *Darkvision* from **A Night in the Sanctum** is enough. A *Nondetection* effect covers the whole place, so divination can't see in or target anyone inside.
+No light shines anywhere except the five candles in W3, so a character needs Darkvision or a light. A light is a slip in every room from W1 to W11. Tasha's *Darkvision* from **A Night in the Sanctum** is enough, and it lasts eight hours. A *Nondetection* effect covers the whole place, so divination can't see in or target anyone inside.
 
 ### Terrain
 
@@ -34,7 +34,7 @@ Nobody is hostile until the party slips or an alarm rings. Ker-arach attacks any
 
 Threads of Ker-arach's silk hang in every room and hum, like a wet finger on the rim of a glass, when somebody lies near them. The cult calls them the Queen's ear. Its members have given up lying and talk in careful half-truths, and a cultist who doubts a claim slaps the nearest thread. If it stays silent, the cultist believes the claim.
 
-The silk can't hear a character with Vecna's Link outside W12, so a thread stays silent when such a character lies. That silence vouches for them. A character with the Link has Advantage on Charisma (Deception) checks against anyone who can see a thread, and every room from W1 to W11 has one. The bonus belongs to the silk, and the Link gives none of its own. A creature without the Link sets a thread off when it lies, and so do Gertrude and Sril.
+The silk can't hear a character with Vecna's Link outside W12, so a thread stays silent when such a character lies. That silence vouches for them. A character with the Link has Advantage on Charisma (Deception) checks against anyone who can see a thread, and every room from W1 to W11 has one. A creature without the Link sets a thread off when it lies.
 
 Any cultist will answer questions about the place, and each answer is a half-truth.
 
@@ -50,14 +50,14 @@ Any cultist will answer questions about the place, and each answer is a half-tru
 
 ### Covers
 
-The party gives one cover story in **Eight Letters**, and a cover is good until its next Long Rest. After a Long Rest the cult remembers it, so the party picks a different one.
+The party gives one cover story in **Eight Letters**, and a cover is good until its next Long Rest. After a Long Rest the cult remembers it, so the party gives Mordenkainen a different one at the dais before it goes back in.
 
 | Cover | What it earns | What it costs |
 |---|---|---|
 | Sent by the priestesses in Menzoberranzan | W2 and W5 are frightened and give way | The council in W7 asks to see orders, and the party has none |
 | Agents lying low | Nobody cares, and the party gets supper in W10 | No access to W5 or the cells |
 | Bringing or fetching a prisoner | Straight to W5, and the chit's route to W12 is open | A prisoner is expected: Gertrude or Sril, if signed out |
-| New recruits | W3 and W7 put the party to work | The council holds the party to the work |
+| New recruits | W3 and W7 are glad of the extra hands | The council holds the party to the work |
 
 On a normal day a cover needs no roll, because the silent thread vouches for it. A claim beyond the cover needs a Charisma (Deception) check. The DC is 16 for orders the party doesn't have, and 20 for any claim at all while the area is ON WATCH. A failed check is a slip.
 
@@ -80,7 +80,7 @@ The cult's greeting is "The Spider Queen smiles on you." Whoever speaks first sa
 > A room page adds its own slips. A reason is a cover story that fits, a chit, a prisoner escorted on a chit, or a successful DC 16 Charisma (Deception) check with Maaltok to see the prisoners only.
 >
 > - **First slip in a room:** its people begin to watch the party. That is Suspicion.
-> - **Second slip in the same room:** the alarm rings.
+> - **Second slip in the same room:** the alarm rings, if anybody in the room will ring it. Maaltok never does, Grottenelle does only when she is badly hurt, and nobody is in W4, W8, W9 or W11. There a second slip leaves the room suspicious and nothing more.
 > - **How long it lasts:** a room stays suspicious until the party's next Long Rest.
 > - **Who notices:** a slip counts only if somebody could notice it, which means the room's people, or the people next door if it was a loud noise or a light they could see. A room with nobody in it has nobody to notice, and a quiet slip there counts for nothing.
 > - **Noise:** a loud fight, with spells or a roar, is heard one room away and counts as a loud noise there. A quiet fight isn't heard. Noise never brings the council, and only a rung thread does.
@@ -92,7 +92,7 @@ A party that fumbled the eight letters starts under Suspicion in W1 and W2.
 When a cultist slaps a thread, every thread in the place rings, and rounds are counted from the ring whether or not a fight has begun. Read the following aloud:
 
 > [!readaloud]
-> The thread beside the slapper shivers, and then every thread you can hear takes up the same note. It is thin and high, like a wet finger on a glass, and it climbs until you feel it in your back teeth. Somewhere beyond the wall a door bangs.
+> The thread beside the slapper shivers, and then every thread you can hear takes up the same note. It climbs until you feel it in your back teeth. Somewhere beyond the wall a door bangs.
 
 The rooms answer in a fixed order:
 
@@ -106,7 +106,7 @@ Leaving does not end an alarm. ON WATCH follows it.
 
 ### Hiding
 
-The group that answered an alarm searches each hiding place once. The party hides with a group Dexterity (Stealth) check against DC 15, and a failed search is the fight that was coming anyway. After the searches the group gives up.
+The group that answered an alarm searches each hiding place in its own half once. The party hides with a group Dexterity (Stealth) check against DC 15, and a failed search is the fight that was coming anyway. After the searches the group gives up.
 
 - **North half:** behind the opened door in W4, and among the hanging meat in W9.
 - **South half:** in the kitchen nook of W10's dining room, where the three servants say nothing either way, and in the bone heap at the end of W11.
@@ -142,7 +142,7 @@ Whatever the party leaves inside overnight is found by morning and carried to th
 
 ### Chits
 
-No chit, no prisoner. One chit takes one prisoner out of W6 on one trip to W12. Fernitha in **W7: Meeting Room** signs one for 50 gp and the signature of a witness, who is Makubli, Torkner or Grottenelle. A blank from the desk in **W10: Barracks** works if a character marks it with a blob of black wax from **W3: Summoning Chamber**. Maaltok can't read, so he checks only for the blob.
+No chit, no prisoner. One chit takes one prisoner out of W6 on one trip to W12. Fernitha in **W7: Meeting Room** sells one for 50 gp. She fills in a form, a witness signs it wherever they are, and she stamps it when the party brings it back. The witness is Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign. A blank from the desk in **W10: Barracks** works if a character marks it with a blob of black wax from **W3: Summoning Chamber**. Maaltok can't read, so he checks only for the blob.
 
 ### The Outer Doors
 

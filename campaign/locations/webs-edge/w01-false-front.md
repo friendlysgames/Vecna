@@ -19,14 +19,14 @@ When a character opens the west door and steps into the hall, read the following
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
-> In shades of gray you see a long hall that runs a great way to either side of the door and narrows toward the right. Along the left-hand wall five skeletons stand in a row with their bony hands joined. Patches of rust on the walls have been painted over in thick, uneven coats, and cobweb hangs in heavy layers in the corners. At the far left end a long faceted lump lies against the wall, and a smaller one sits on the floor before the doors there. Far down to the right a wagon stands with its canvas thrown back, and beside it a body sits slumped against the wall.
+> In shades of gray you see a long hall that runs a great way to either side of the door and narrows toward the right. Far off to the left five skeletons stand in a row with their bony hands joined. Patches of rust on the walls have been painted over in thick, uneven coats, and cobweb hangs in heavy layers in the corners. At the far left end a long faceted lump lies against the wall, and a smaller one sits on the floor before the doors there. Far down to the right a wagon stands with its canvas thrown back, and beside it a body sits slumped against the wall.
 
 If a character lights a lamp, read the following aloud:
 
 > [!readaloud]
-> The lamp shows the hall properly. The rust on the walls has been painted a bright, wet-looking blue, and cobweb hangs over it in heavy layers. The five skeletons stand with their hands joined beneath a sign that warns of plague in five languages, and two of the five are spelled wrong.
+> The lamp shows the hall properly. The rust on the walls has been painted a bright, wet-looking blue, and cobweb hangs over it in heavy layers. The five skeletons stand with their hands joined beneath a sign that warns of plague in five languages, two of them spelled wrong.
 
-The hall is scenery, made by blind grimlocks for visitors who carry lamps. Nothing in it is dangerous except the two rubies, and nothing in it is true except the body. The skeletons are old bones and don't move.
+The hall is scenery, made by blind grimlocks for visitors who carry lamps. Nothing in it is dangerous except the two rubies. The skeletons are old bones and don't move.
 
 ### What Is Heard at the Doors
 
@@ -58,7 +58,7 @@ Two big rubies stand in the hall. One lies against the north wall and fills a sp
 
 > [!hazard]**The Rubies**
 >
-> A ruby goes off when a creature touches it, when a creature ends its move in its square, or when anything strikes it from a distance with an attack or a spell. Each creature within 10 feet of it makes a DC 20 Dexterity saving throw, taking 54 (12d8) lightning damage on a failed save or half as much on a successful one. The flash and the thunderclap count as a light and a loud noise in W1.
+> A ruby goes off when a creature touches it, when a creature ends its move in its square, or when anything strikes it from a distance with an attack or a spell. Each creature within 10 feet of it makes a DC 20 Dexterity saving throw, taking 54 (12d8) lightning damage on a failed save or half as much on a successful one. The flash and the thunderclap together count as one slip in W1.
 
 If a ruby goes off, read the following aloud:
 

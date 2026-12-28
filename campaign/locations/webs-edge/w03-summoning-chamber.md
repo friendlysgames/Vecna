@@ -35,51 +35,51 @@ When a character comes out of the entry passage, read the following aloud:
 > Five black candles stand at the five points of the pentagram. Grottenelle needs them held, and the glabrezu she calls obeys whoever holds the most lit candles. The party's candles count together, and so do the cult's.
 >
 > - **The last word:** it comes one minute after the fifth candle is picked up. Grottenelle takes whichever candles the party leaves.
-> - **Candles blown out:** anyone within 5 feet of a candle can blow it out as an action, and it stays out. This holds for both sides.
+> - **Candles blown out:** anyone within 5 feet of a candle can blow it out as an action, and it stays out. This holds for both sides. Breaking one does the same, and doing either where Grottenelle can see it is a slip.
 > - **The glabrezu's time:** the wax lasts ten minutes while the demon is at rest. The moment it attacks, the candles burn out at the end of its third turn, and it is gone. With no candles lit it goes home at once, and a tie obeys nobody and goes home.
 > - **Whom it obeys:** the character who holds the most candles, or the one who took a candle first if the party's candles are evenly held. It will not enter W12.
-> - **A candle blown out on the last word:** the demon arrives unbound, seizes Grottenelle and is gone with her.
+> - **A candle that is out when the last word comes,** whenever it went out: the demon arrives unbound, seizes Grottenelle and is gone with her.
 > - **An attack before the last word:** nothing comes, and Grottenelle fights alone.
 
-If a character takes a candle, she is grateful and will vouch for the party. If every character takes one, four are held by the party and one by her, and the glabrezu obeys the party. If the party takes fewer than three, she holds the most. The glabrezu then stands at rest for ten minutes and goes home, and there is no fight unless somebody attacks her. If nobody takes a candle, she sets all five herself, and the result is the same.
+If a character takes a candle, she is grateful and will vouch for the party. The party needs three or more of the five for the glabrezu to obey it. With fewer than three, she holds the most. The glabrezu then stands at rest for ten minutes and goes home, and there is no fight unless somebody attacks her. If nobody takes a candle, she sets all five herself, and the result is the same.
 
 When the last candle is taken, read the following aloud:
 
 > [!readaloud]
-> The small figure stops running at last, breathing hard, with the last candle in her own hand if one is left.
+> The small figure stops running at last, breathing hard.
 >
-> > "They told me five. Five people, they said, and then nobody came. I've been running round this circle since yesterday."
+> > "They told me five. And then nobody came. I've been running round this circle since yesterday."
 
-A minute later, before the last word, read the following aloud:
+Partway through the minute, read the following aloud:
 
 > [!readaloud]
-> She plants her feet at the edge of the star and takes a long breath.
+> She plants her feet at the edge of the star.
 >
 > > "When I get to the end, don't move. If one goes out then, it isn't mine any more."
 
 Then the calling goes on for the rest of the minute. Read the following aloud:
 
 > [!readaloud]
-> She speaks a long string of words in a harsh tongue, quickly and without a break, and then one last word that makes the floor jump. The five flames shrink to the size of a grain of rice, and the air above the star goes thick and hot. A huge demon unfolds in the middle of it. Its hide is dark red with a pale belly, black spines run down its back, and it has a dog's muzzle and two enormous claws on long arms, with two small arms folded against its chest.
+> She speaks a long string of words in a harsh tongue, quickly and without a break, and then one last word that makes the floor jump. The five flames flare white, and the air above the star goes thick and hot. A huge demon unfolds in the middle of it. Its hide is dark red with a pale belly, black spines run down its back, and it has a dog's muzzle and two enormous claws on long arms, with two small arms folded against its chest.
 
 If the party holds the most candles, read the following aloud:
 
 > [!readaloud]
-> > "There he is," says Grottenelle, and she lets out a long breath. "Who's got the most candles? You? Then it's you he'll listen to. Send him out before he gets bored."
+> > "There he is," says Grottenelle. "Who's got the most candles? You? Then it's you he'll listen to. Send him out before he gets bored."
 
 She points at the character who holds the most candles. The glabrezu follows that character's orders at rest, in any room except W12. It goes to W7 through the northeast corner when sent, and its three attacking turns decide a fight there. Once it has gone, or has stood ten minutes and gone home, and the party hasn't attacked her, read the following aloud:
 
 > [!readaloud]
-> Grottenelle sits down on the edge of the table and looks at the burned-down stubs in your hands.
+> Grottenelle sits down on the floor where she is.
 >
 > > "You came and they didn't. If anybody asks, you're with me."
 
-She is now a witness for a chit. **W7: Meeting Room** says what Fernitha charges.
+She will now sign a chit form as the party's witness. **W7: Meeting Room** says what Fernitha charges.
 
-If a candle is blown out on the last word, read the following aloud:
+If a candle is out when the last word comes, read the following aloud:
 
 > [!readaloud]
-> A flame goes out with a small hiss, and the demon's head turns toward it. Grottenelle's mouth opens.
+> The demon rises out of the star with its head turned toward the dead candle.
 >
 > > "Who did that? Who was—"
 >
@@ -106,7 +106,7 @@ If Grottenelle notices the dagger go, read the following aloud:
 
 ### The Fight
 
-The fight begins when a character attacks Grottenelle. If she is attacked before the last word, nothing comes, and she fights alone as a **Mage**. If the party attacks her after the demon has arrived and holds the most candles, the glabrezu obeys the party.
+The fight begins when a character attacks Grottenelle. If she is attacked before the last word, nothing comes, and she fights alone as a **Mage**. If the party holds the most candles when it attacks her, the glabrezu obeys the party.
 
 > [!hazard]**The Calling Gone Wrong**
 >
@@ -131,7 +131,7 @@ When Grottenelle slaps the thread, read the following aloud:
 
 ### Treasure
 
-The table holds the *Dagger +2*, a pot of black wax and oils worth 500 gp. A character who pinches off a blob of the wax has the mark that a chit needs. Breaking a candle by hand is a slip here.
+The table holds the *Dagger +2*, a pot of black wax and oils worth 500 gp. A character who pinches off a blob of the wax has the mark that a chit needs.
 
 > [!gamemaster]**Next Steps**
 >
