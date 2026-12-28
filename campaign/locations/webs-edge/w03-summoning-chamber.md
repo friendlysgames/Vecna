@@ -67,7 +67,7 @@ If the party holds the most candles, read the following aloud:
 > [!readaloud]
 > > "There he is," says Grottenelle. "Who's got the most candles? You? Then it's you he'll listen to. Send him out before he gets bored."
 
-She points at the character who holds the most candles. The glabrezu follows that character's orders at rest, in any room except W12. It goes to W7 through the northeast corner when sent, and its three attacking turns decide a fight there. Once it has gone, or has stood ten minutes and gone home, and the party hasn't attacked her, read the following aloud:
+She points at the character who holds the most candles. The glabrezu follows that character's orders at rest, in any room except W12. It goes to W7 through the northeast corner when sent, and its three attacking turns decide a fight there. If a character took a candle and nobody attacked her, she speaks to the party once the demon has gone. Read the following aloud:
 
 > [!readaloud]
 > Grottenelle sits down on the floor where she is.

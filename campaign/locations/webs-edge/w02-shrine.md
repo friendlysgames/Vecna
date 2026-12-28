@@ -130,7 +130,7 @@ On a success, read the following aloud:
 They walk up the hall of W1 and out of sight. The duel isn't the party's slip, and it never raises the alarm. A party that follows hears it from the north end and finds Torkner dead with his scroll when it is over. While they are gone, nobody watches the W5 doors. Ten minutes later, read the following aloud:
 
 > [!readaloud]
-> One set of boots comes back up the hall, slower than it went. The hobgoblin stops in the gap.
+> One set of boots comes back along the hall, slower than it went. The hobgoblin stops in the gap.
 >
 > > "Torkner isn't coming."
 
