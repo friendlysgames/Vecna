@@ -61,16 +61,16 @@ Keep count of the nights aloud each time the party rests, so the players feel th
 
 A rung thread is the only thing that brings anybody. The passage to read when it rings is in the Area Overview, with the order in which the rooms answer. These are the lines that go with it.
 
-If the party reaches the outer doors after the end of round 3, Makubli and Torkner are standing at them. Makubli stops the party and says:
+If the party reaches the outer doors after the end of round 3, Makubli and Torkner are standing at them. Makubli stops the party, or Torkner does if Makubli is dead. Read the following aloud:
 
 > [!readaloud]
 > > "Nobody's leaving. I'm sorry about that."
 >
-> The thread beside the doors hums.
+> The thread by the stone face hums.
 >
 > > "I'm not sorry."
 
-If a character bluffs past them with a successful DC 20 Charisma (Deception) check, Makubli says:
+If a character bluffs past them with a successful DC 20 Charisma (Deception) check, read the following aloud:
 
 > [!readaloud]
 > > "Go on, then. Be quick."

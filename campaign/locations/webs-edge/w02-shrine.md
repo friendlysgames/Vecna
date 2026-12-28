@@ -27,7 +27,7 @@ When a character stops at the gap or steps into the room, read the following alo
 >
 > > "I know. I've looked."
 
-If a character has Darkvision, read the following aloud:
+The hoarse voice is Makubli's, and the gravelly one is Torkner's. If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
 > Two men are kneeling on either side of a squat stone altar, close enough to touch. One is a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. The other is a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with little metal spider legs. A single thread of silk hangs over the altar between them.

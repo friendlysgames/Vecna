@@ -37,7 +37,7 @@ If a character has Darkvision, read the following aloud:
 > [!readaloud]
 > Three grimlocks are sitting at a long table laid for four, a broad one with a stoop and big hands, a thin one with a pinched face and a very old one in a shawl. All three have sightless white eyes and turn their faces toward you. A pot stands on the table, and a nook in the far corner is hung with sacks.
 
-The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, who carries things for the cult, and Blan is the thin one. Old Nessa is the old one, and she has run the kitchen longer than either of them has worked there. The servants are kind and wary and ashamed, and they say the little they have to say in half-truths like every cultist in Web's Edge. Any cultist topic in the Area Overview can be put to them.
+The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, who carries things for the cult, and Blan is the thin one. Old Nessa is the old one, and she has run the kitchen longer than either of them has worked there. The servants are kind and wary, and they say the little they have to say in half-truths like every cultist in Web's Edge. Any cultist topic in the Area Overview can be put to them.
 
 > [!social]**The Servants**
 >
