@@ -7,7 +7,7 @@
 > - Move through W1 to W11 in any order, talking and sneaking past a cult that can't lie.
 > - Get a chit that lets one prisoner out of **W6: Holding Cells**.
 > - Break the war council in **W7: Meeting Room**, or leave it to march.
-> - Reach **W12: Sacred Web Hall** by one of three doors, or by walking a prisoner in.
+> - Reach **W12: Sacred Web Hall** by one of three ways, with or without a prisoner.
 >
 > #### What the Party Is Trying to Do
 >
@@ -49,7 +49,7 @@ The council marches on the third night, and an unbroken council that is still at
 
 ### Into the Hall
 
-The party has four ways into W12. Three are doors: W11's bone heap, W9's east doors and W8's secret door. The fourth is feeding time, which works only if the party holds a chit and walks a prisoner in. Each way puts the party in a different part of the hall, and **W12: Sacred Web Hall** describes all of them. A party that comes in through W9 stands under the web, and one that comes in through W11 has 60 feet of open floor to cross. Once anyone enters, **The Resonance Weaver** Event takes over.
+The party has three ways into W12: W11's bone heap, W9's east doors and W8's secret door. If it holds a chit and walks a prisoner in by any of them, it arrives at feeding time. Each way puts the party in a different part of the hall, and **W12: Sacred Web Hall** describes all of them. A party that comes in through W9 stands under the web, and one that comes in through W11 has 60 feet of open floor to cross. Once anyone enters, **The Resonance Weaver** Event takes over.
 
 ### What a Night Costs
 

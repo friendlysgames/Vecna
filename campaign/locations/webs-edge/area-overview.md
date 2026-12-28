@@ -16,7 +16,9 @@ Everything stands on one level. The hall of W12 is 50 feet high, and Ker-arach's
 
 ### Illumination
 
-No light shines anywhere except the five candles in W3, so a character needs Darkvision or a light. A light is a slip in every room from W1 to W11. Darkvision shows everything here in shades of gray, so say that once and describe the rooms without color. Tasha's *Darkvision* from **A Night in the Sanctum** is enough, and it lasts eight hours. A *Nondetection* effect covers the whole place, so divination can't see in or target anyone inside.
+No light shines anywhere except the five candles in W3, so a character needs Darkvision or a light. A light is a slip in every room from W1 to W11. Darkvision shows everything here in shades of gray, so say that once and describe the rooms without color.
+
+The first passage for each room works in complete darkness. The short passages inside a scene assume that at least one character can see, which is true for as long as Tasha's spell lasts. If nobody can, read the speech and the sounds and leave out what people are seen to do. Tasha's *Darkvision* from **A Night in the Sanctum** is enough, and it lasts eight hours. A *Nondetection* effect covers the whole place, so divination can't see in or target anyone inside.
 
 ### Terrain
 

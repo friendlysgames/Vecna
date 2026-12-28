@@ -94,4 +94,4 @@ The largest heap holds the treasure above. The captives own nothing, and the *Se
 
 > [!gamemaster]**Next Steps**
 >
-> The bone heap leads out to **W11: Passageway**, the east doors of **W9: Fodder Chamber** lead to W9, and the secret door leads to **W8: Mission Hall**.
+> The bone heap leads out to **W11: Passageway**, the double doors under the web lead to **W9: Fodder Chamber**, and the secret door leads to **W8: Mission Hall**.
