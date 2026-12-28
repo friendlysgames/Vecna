@@ -210,7 +210,7 @@ If the party turns to leave through any door without having settled anything, he
 >
 > If he dies in W5, his body dissolves into ichor and the trident falls with the ring still on it. If he is captured, the party can take the ring from the trident with no check.
 >
-> If the alarm rang in the south half (W1, W2, W5, W6, W10 or W11), Maaltok reaches the room where the thread was rung at the end of round 5, and he goes back to W5 when he is done there. While the area is ON WATCH, he sits against the door to W6 on W5's side, and every cover story needs a Deception check at DC 20.
+> If the alarm rang in the south half (W1, W2, W5, W6, W10 or W11), Maaltok reaches the room where the thread was rung at the end of round 5, and he goes back to W5 when he is done there. While the area is ON WATCH, he sits against the door to W6 on W5's side, and every cover story needs a Deception check at DC 20. A Maaltok who has fled to W10 is not there until he goes back to his place after the party's next Long Rest, with the ring if nobody has taken it from the floor of W11.
 
 ### Treasure
 

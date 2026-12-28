@@ -53,7 +53,7 @@ A character with the Link who lies here gets no Advantage on the check, because 
 
 ### The Key Ring
 
-If Maaltok fled from W5 at 60 Hit Points or fewer, he dropped his ring of keys on the floor of this passage and went on to W10. A character who finds it picks it up with no check. It opens all four cells and the chest in W6.
+If Maaltok fled from W5 at 60 Hit Points or fewer, he dropped his ring of keys on the floor of this passage and went on to W10. A character who finds it picks it up with no check. It opens all four cells and the chest in W6. It lies there only until somebody takes it: Ott picks it up if the party is caught, and Maaltok fetches it back after the party's next Long Rest.
 
 ### Feeding Time
 
