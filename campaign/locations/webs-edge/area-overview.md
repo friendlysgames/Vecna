@@ -117,7 +117,7 @@ The group that answered an alarm searches each hiding place in its own half once
 
 ON WATCH begins one hour after an alarm rings, whether or not the party is still inside, or as soon as the party is caught. It also begins the next morning if the party left a dead cultist, a sprung trap or a lit lamp inside. It lasts until the cult is gone, so a party that sleeps in Sigil comes back to it.
 
-- W2's pair stands guard in W1, and Maaltok sits against the door to W6 on W5's side.
+- W2's pair stands guard in W1, and Maaltok sits against the door to W6 on W5's side, unless he is dead. A Maaltok who fled to W10 goes back to his place against the door after the party's next Long Rest, with the ring if nobody has taken it.
 - Every cover story needs a Deception check at DC 20.
 - The council leaves one night early.
 - The eight letters still work, because nobody there knows how to change them.
@@ -128,7 +128,7 @@ ON WATCH begins one hour after an alarm rings, whether or not the party is still
 >
 > The party is caught when nobody in it is standing anywhere in W1 to W11. A character at 0 Hit Points while the party still holds the room isn't taken.
 >
-> Whoever is at 0 Hit Points is stabilized, and no cultist attacks a creature at 0 Hit Points, because Ker-arach likes its food alive. The cult strips the party and locks it in the cells, in the order the characters dropped: the first in W6b, the second in W6c, the third with Gertrude in W6a and the fourth with Sril in W6d. A fifth character goes in W6a as well. Maaltok drags the two dead prisoners out to W5 to make room, and the party's gear goes into the chest in W6.
+> Whoever is at 0 Hit Points is stabilized, and no cultist attacks a creature at 0 Hit Points, because Ker-arach likes its food alive. The cult strips the party and locks it in the cells, in the order the characters dropped: the first in W6b, the second in W6c, the third with Gertrude in W6a and the fourth with Sril in W6d. A fifth character goes in W6a as well. Maaltok drags the two dead prisoners out to W5 to make room, and the party's gear goes into the chest in W6. If Maaltok is dead, or is hiding in W10 with his ring dropped in W11, Ott drags them out and has the ring.
 >
 > The party wakes within the hour, with eight hours to go before feeding time. Staying put for all eight hours is a Long Rest and one night of the clock. A try at getting out doesn't spoil it, and leaving early does. The ways out and feeding time are in **W6: Holding Cells**.
 

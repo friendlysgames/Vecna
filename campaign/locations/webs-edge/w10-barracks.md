@@ -73,7 +73,7 @@ Old Nessa says it, and she says it to the table. If a character tells them Sril 
 >
 > > "I carry things in. I put them down and I come out."
 
-Ott says it. He walks the cult's prisoners into W12 beside Jolera, or beside Makubli if she is gone, and he comes out alone. He doesn't say so.
+Ott says it. He walks the cult's prisoners into W12 beside Jolera, or beside Makubli if she is gone, and he comes out alone. He doesn't say so. If Ott is dead, nobody says it, and Jolera or Makubli takes the prisoners in alone.
 
 > [!qna]**The desk?**
 >
@@ -114,7 +114,7 @@ If Maaltok has fled here from **W5: Guardian Chamber**, he is under the long tab
 >
 > The thread over the table hums.
 
-The servants keep eating. He is at 60 Hit Points or fewer, and he does not fight again that day. If a character attacks him, he stays curled up and takes it, and he rings no thread, because he would be blamed. Anyone who finds him can take the ring of keys from the floor of W11, where he dropped it.
+The servants keep eating. He is at 60 Hit Points or fewer, and he does not fight again that day. If a character attacks him, he stays curled up and takes it, and he rings no thread, because he would be blamed. Anyone who finds him can take the ring of keys from the floor of W11, where he dropped it, for as long as it is still there. Ott takes it if the party is caught, and Maaltok fetches it back after the party's next Long Rest.
 
 ### Hiding
 
@@ -135,7 +135,7 @@ Old Nessa says it, and the thread over the table stays silent, because it is tru
 
 ### Slips and the Alarm
 
-The servants don't fight, and they don't ring the thread over a first slip. The second slip in W10 makes Ott slap it, and the alarm rings in the south half. If a character attacks the servants, they put their hands over their heads and don't fight back, which is the first slip.
+The servants don't fight, and they don't ring the thread over a first slip. The second slip in W10 makes Ott slap it, and the alarm rings in the south half. If Ott is dead, Blan slaps it, and if Blan is dead too, Old Nessa does. If all three are dead, nobody is there to ring it. If a character attacks the servants, they put their hands over their heads and don't fight back, which is the first slip.
 
 ### Treasure
 

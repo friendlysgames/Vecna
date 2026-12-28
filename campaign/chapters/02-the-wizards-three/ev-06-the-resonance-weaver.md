@@ -79,7 +79,7 @@ Then she looks round. Read the following aloud:
 > [!readaloud]
 > The voice stops, and something wet drags across the stone as whatever it belongs to turns round.
 
-She then spends her first turn on the shriek above. If the prisoner is **Gertrude**, she holds **W11: Passageway** if somebody asks her to, and otherwise she waits there out of the way. She takes no part in the fight. If the prisoner is **Sril**, he runs back the way he came, shouting for the priestess, and nobody answers him in here.
+She then spends her first turn on the shriek above. If the prisoner is **Gertrude**, she holds **W11: Passageway** if somebody asks her to, and otherwise she waits there out of the way. She takes no part in the fight. If the prisoner is **Sril**, he runs back the way he came, shouting for the priestess, and nobody answers him in here. If he was made quiet, he sits down against the bones with his hands over his mouth and takes no part.
 
 ### The Lie
 
