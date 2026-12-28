@@ -77,7 +77,7 @@ Conditions on it end. If Ylellith is alive, she turns into a crawl of spiders an
 **Traits**
 
 - **The Four Strands.** They run from its back to the walls northwest, southwest, northeast and southeast, and come down to head height. Each has AC 13 and 25 Hit Points, Vulnerability to Fire damage and Immunity to Poison and Psychic damage. A strand at 0 Hit Points is cut at once, so burning one through counts as cutting it, though burning the southwest one kills the captives on it. In phase 1 it respins them faster than anyone can cut. Now it can't.
-- **The Web Screams.** At the end of each round, count the strands still whole. Every creature in the hall except the captives takes 1d4 Psychic damage for each one, and Ker-arach regains 5 Hit Points for each one.
+- **The Web Screams.** At the end of each round, count the strands still whole. Every creature in the hall except itself and the captives takes 1d4 Psychic damage for each one, and Ker-arach regains 5 Hit Points for each one.
 - **Coming Loose.** With two strands or fewer, it makes one Bite and one Claw attack instead of Multiattack.
 - **Magic Resistance.** As before.
 

@@ -159,7 +159,7 @@ The devil is Fernitha, in W7. The priestess's desk is in W10 and is trapped.
 
 ### When Sril Goes Quiet
 
-W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who makes Sril stop praying (the check is in **W6: Holding Cells**) also changes Maaltok, as long as he is still on guard. Read the following aloud:
+W6d holds Sril Brayspoke, who prays aloud at every hour. A character in W6 who makes Sril stop praying (the check is in **W6d: Sril**) also changes Maaltok, as long as he is still on guard. Read the following aloud:
 
 > [!readaloud]
 > The prayer in the cells ends. Maaltok stands listening in the doorway, and the keys on his trident hang still. His lip starts to shake.

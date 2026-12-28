@@ -29,7 +29,7 @@ When a character reaches either gap round the island, read the following aloud:
 >
 > > "I drew the map."
 
-If a character stays to listen, read the following aloud:
+The man is Bromtok, and the woman is Jolera. The two thinner voices below are Roltharni and then Sharlotte. If a character stays to listen, read the following aloud:
 
 > [!readaloud]
 > Two thinner voices cut in from further along the table.
@@ -115,7 +115,7 @@ Jolera asks and gives the orders, and the voice between is Bromtok's. The counci
 >
 > Any character who burns the plans destroys them, and the flame is a light and a slip. Mark **COUNCIL BROKEN**. Unless that slip rings the alarm, the council behaves as it does when the plans are taken.
 
-If a character sets a flame to the plans, read the following aloud:
+If a character sets a flame to the plans, Shiroktu notices first. Read the following aloud:
 
 > [!readaloud]
 > > "Something's burning."
@@ -139,7 +139,7 @@ The council breaks up inside ten minutes and leaves within the hour, and Fernith
 
 ### Slips and the Fight
 
-The first slip in W7 makes the council watch the party. If the slip involves something in a character's hand, such as a light, a weapon or the plans, read the following aloud:
+The first slip in W7 makes the council watch the party. If the slip involves something in a character's hand, such as a light, a weapon or the plans, Jolera asks about it. Read the following aloud:
 
 > [!readaloud]
 > > "What are you doing with that?"
