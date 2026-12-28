@@ -97,7 +97,7 @@ CHAPTER 3  The Lambent Zenith's Last Voyage
 
 ### Event 5: The Spider Queen Smiles on You
 
-- **A chit.** Fernitha sells one for 50 gp and a witness's signature. A blank from the desk in W10 works with a blob of wax from W3. Or the party skips it by talking to Maaltok, wrestling him or making Sril go quiet.
+- **A chit.** Fernitha sells one for 50 gp and a witness's signature. A blank from the desk in W10 works with a blob of wax from W3. Or the party skips it by talking its way past Maaltok, stealing his keys or making Sril go quiet.
 - **The council.** Volunteering, taking the plans, burning them, asking aloud who would sell the others, or a fight each mark **COUNCIL BROKEN**. Two slips in W7 start the fight.
 - **Gertrude.** Freed, she goes to warn the camp by herself and marks **GERTRUDE SENT** if she is out before the council marches. A party that keeps her for feeding time sends her on after the web goes slack.
 - **A slip.** The first slip in a room makes its people watch, and the second rings the alarm if anybody there will ring it.

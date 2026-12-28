@@ -65,7 +65,7 @@ Maaltok lets the party into W6 in one of the following ways. A character who tri
 
 > [!exploration]**The Chit**
 >
-> A chit bearing a blob of black wax is accepted at once. Fernitha signs one in **W7: Meeting Room**, and a blank can be taken from the desk in **W10: Barracks** and marked with wax from **W3: Summoning Chamber**. A chit takes one prisoner out of W6 on one trip to W12.
+> A chit bearing a blob of black wax is accepted at once. Fernitha sells one in **W7: Meeting Room**, and a blank can be taken from the desk in **W10: Barracks** and marked with wax from **W3: Summoning Chamber**. A chit takes one prisoner out of W6 on one trip to W12.
 
 If a character shows a chit with the wax on it, read the following aloud:
 
