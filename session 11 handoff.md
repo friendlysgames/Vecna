@@ -1,6 +1,6 @@
 # Session 11 handoff
 
-**Chapter 2, The Wizards Three, is finished:** 36 pages, all merged and in the viewer. Read this file, `CLAUDE.md` and every page of `campaign/guides/dm-guide/` before starting.
+**Chapter 2, The Wizards Three, is written but not finished.** All 36 pages are merged and in the viewer. The user rejected the dialogue in the events: it sounds like AI, and Tasha and Alustriel blend together. It is being rewritten one scene at a time, each shown to the user before it goes on a page, starting with Event 2. Two rule gaps are open too: signing Sril out on a chit raises the alarm (W6d), and the capture scene needs Maaltok even if he is dead or hiding (W6, area overview). Read this file, `CLAUDE.md` and every page of `campaign/guides/dm-guide/` before starting.
 
 ## Where it is
 - `campaign/chapters/02-the-wizards-three/`: overview, seven events, flowchart, design notes.
@@ -20,11 +20,11 @@
 - If the party left Gertrude locked up and tells Alustriel, she brings her to the sanctum and the party can still learn the secret.
 - If Anya writes down the forbidden text, Mordenkainen keeps the pages.
 
-## How a chapter gets written (it worked)
+## How a chapter gets written (steps 1, 3 and 4 worked; writing the dialogue in bulk in step 2 did not)
 1. Plan, blueprint, boss and voices, each approved. Then two sample pages, approved.
 2. One brief per batch with every spoken line written in it. At most two agents at once.
 3. Read each batch, rewrite the speech, run `check.sh` and `voice_lines.py`, merge.
-4. A consistency check over the whole chapter, then report-only polish rounds until one finds nothing real.
+4. A consistency check over the whole chapter, then report-only polish rounds until one finds nothing. Never give a reader a list of lines to skip.
 5. `node scripts/writing/viewer-check.js` on every page. If the network blocks the CDN, set `MARKED` to a local copy of the library.
 
 ## Next

@@ -2,7 +2,7 @@
 # check.sh files... : voice, banned words, and runs of 8 words shared with the published book.
 # Paths are relative to the repository root. For campaign pages, not drafts.
 cd "$(dirname "$0")/../.."
-python3 .claude/skills/vecna-voice/scripts/voicecheck.py "$@" | grep -v "speech"
+python3 .claude/skills/vecna-voice/scripts/voicecheck.py "$@"
 grep -nE "—|\bGM\b|\bXP\b|Valeria|\.webp|up to you|DM decides|you feel|\(new\)|blueprint|user ruling|Homebrew|\bdraft\b" "$@" 
 python3 -I - "$@" <<'P'
 import re,json,sys
