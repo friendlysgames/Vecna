@@ -184,7 +184,7 @@ Version B is a broken council with Gertrude kept or freed too late. Version D is
 |---|---|---|
 | TEXT TOLD | Event 2, Anya's player says aloud what she read | Event 3, Chapter 9, Chapter 11 |
 | ALARM RAISED | Event 4, the doors or the bar are broken, or Event 5, a cultist slaps a thread | Events 4 and 5, on the next day |
-| ON WATCH | Event 5, one hour after an alarm, or the next morning if the party left a body, a trap or a lamp inside | Events 4 and 5 on the next day, the clock |
+| ON WATCH | Event 5, one hour after an alarm, as soon as the party is caught, or the next morning if the party left a body, a trap or a lamp inside | Events 4 and 5 on the next day, the clock |
 | COUNCIL BROKEN | Event 5, the council can no longer carry out its plan | Event 7 |
 | GERTRUDE FREED | Event 5, Gertrude is out of her cell alive | Event 7 |
 | GERTRUDE SENT | Event 5, or Event 6 if she was kept until then, she passes the outer doors alive before the council marches | Event 7 |
