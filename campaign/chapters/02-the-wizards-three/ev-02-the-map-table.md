@@ -166,9 +166,7 @@ Before the party answers, it can ask anything below, in any order.
 
 > [!qna]**Who is Vecna?**
 >
-> > "He was a lich," says Alustriel, "and he made himself a god out of other people's secrets. It has not been enough for him. He means to take apart everything there is and put it back the way he prefers it."
->
-> > "I am not certain that there are people in it."
+> > "He was a lich," says Alustriel, "and he made himself a god out of other people's secrets. It has not been enough for him. He means to take apart everything there is and put it back the way he prefers it. I am not certain that there are people in it."
 
 > [!qna]**How do we stop the ritual?**
 >

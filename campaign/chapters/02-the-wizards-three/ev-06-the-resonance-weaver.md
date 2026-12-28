@@ -36,7 +36,7 @@ Nothing has to be seen to start the fight. Ker-arach goes for whatever shook the
 On Ylellith's first turn, read the following aloud:
 
 > [!readaloud]
-> A shriek goes up from the foot of the web, in a language made of hard edges, and then again, and again.
+> A shriek goes up from the foot of the web, in a harsh, spitting language, and then again, and again.
 
 If a character understands Abyssal, read the following aloud:
 
