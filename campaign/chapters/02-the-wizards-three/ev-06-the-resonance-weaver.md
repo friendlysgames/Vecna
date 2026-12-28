@@ -314,12 +314,12 @@ The heap in the southwest corner holds the gold, the gems, the cloak, the ring, 
 
 ### If the Party Falls
 
-If every character drops to 0 Hit Points, the survivors wake two hours later in cocoons beside the other captives, stable at 1 Hit Point, with their gear on the floor below. Ker-arach is back in the first phase with all its Hit Points, and it is asleep. If Ylellith is still alive, she is in her pool at the foot of the web, and she is asleep too. Read the following aloud:
+If every character drops to 0 Hit Points, the survivors wake two hours later in cocoons beside the other captives, stable at 1 Hit Point. Ker-arach is back in the first phase with all its Hit Points, and it is asleep. If Ylellith is still alive, she is in her pool at the foot of the web, and she is asleep too. Read the following aloud:
 
 > [!readaloud]
 > You come round hanging upright in the dark, wrapped in silk from the neck down. Other bundles hang on either side of you, and something in them is breathing. Far above, a great weight creaks once and is still.
 
-After an hour, one character, whoever the players choose, has worked an arm loose. That character can climb down and free the others without a check. Their gear is in a heap on the floor below. Ker-arach wakes if anyone attacks it, touches a strand below the cocoons or tells a lie, and Ylellith wakes with it. The fight begins again from the first phase.
+After an hour, one character, whoever the players choose, has worked an arm loose. That character can climb down and free the others without a check. Their gear is in a heap on the floor below, unless they were brought here from the cells, in which case it is still in the chest in **W6: Holding Cells**. Ker-arach wakes if anyone attacks it, touches a strand below the cocoons or tells a lie, and Ylellith wakes with it. The fight begins again from the first phase.
 
 If Gertrude was holding the passage, she leaves for the camp when the last character drops and is out before the council marches. Mark **GERTRUDE SENT**.
 

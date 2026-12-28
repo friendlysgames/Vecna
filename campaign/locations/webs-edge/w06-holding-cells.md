@@ -95,7 +95,7 @@ At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If 
 > >
 > > "I'd tell you that it's quick," says the woman, "but you'd hear the thread."
 
-The woman is Jolera, and the one with the key is Ott. If Ott comes alone, he says only his own line. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
+The woman is Jolera, and the one with the key is Ott. If Makubli comes in her place, he has her lines, so change "woman" to "man". If Ott comes alone, he says only his own line. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
 
 If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. They get loose as **The Resonance Weaver** describes under If the Party Falls. If only some have been taken, the others can free them the same way as the captives.
 
