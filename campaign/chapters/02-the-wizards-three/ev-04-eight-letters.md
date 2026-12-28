@@ -22,7 +22,7 @@
 The wizards see the party off from the dais. If Tasha hasn't yet cast *Darkvision* on a character who lacks it, she does it now, and she gives the four spider pins and the Undercommon card to whoever is nearest if the party doesn't already have them. Read the following aloud:
 
 > [!readaloud]
-> Brass lamps burn all down the long room, and the garden smells of damp ferns and the toast left on the low table beside the clock. Alustriel stands on the top step of the dais with her staff in her hand, and the sunburst in the stone at her feet gives off a steady glow. Tasha leans on the stair rail with a pen in her fingers, and Mordenkainen waits at the foot of the steps.
+> Brass lamps burn all down the long room, and the garden smells of damp ferns and the toast left on the low table beside the clock. Alustriel stands on the top step of the dais with her staff in her hand, and the sunburst in the stone at her feet gives off a steady glow. Tasha sits on the stair rail with a pen in her fingers, and Mordenkainen waits at the foot of the steps.
 >
 > > "When somebody asks you who you are," says Mordenkainen, "what do you say? One sentence."
 
