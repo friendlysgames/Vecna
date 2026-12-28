@@ -94,7 +94,7 @@ If a character uses the Link's *See Invisibility*, read the following aloud:
 >
 > Each sign holds one Undercommon letter. Together they are W, E, B, S, E, D, G and E, which spell Web's Edge. Facing the doors from the west, the top row reads G, E, E, W from left to right, and the bottom row reads B, S, D, E. The doors have no other lock or instruction.
 >
-> Any character who reads Undercommon, holds Tasha's card or has *Comprehend Languages* running reads the letters. A character who reads them and knows the name of the place can press them in order.
+> Any character who reads Undercommon, holds Tasha's card or has *Comprehend Languages* running reads the letters, by touch if the doors can't be seen. A character who reads them and knows the name of the place can press them in order.
 >
 > - **The order:** the signs must be pressed in the order that spells the name, and any of the three E signs counts for an E.
 > - **A wrong press:** every sunken sign springs back, and the row starts again. This counts as one wrong try.
@@ -132,7 +132,7 @@ If Makubli and Torkner open the doors, the party starts the chapter under Suspic
 > >
 > > "Long enough to wake me up."
 
-These are Makubli and Torkner. They step aside and let the party pass. They leave the inner bar in place behind them, so the face still has to be answered. If a character speaks to them here, the cover story and greeting rules in **Web's Edge: Area Overview** apply as they do in **W2: Shrine**. If the party fights them here, use their stat blocks and tactics from W2. The alarm Torkner rings counts as rung in the south half.
+The first voice is Makubli's, and the second is Torkner's. They step aside and let the party pass. They leave the inner bar in place behind them, so the face still has to be answered. If a character speaks to them here, the cover story and greeting rules in **Web's Edge: Area Overview** apply as they do in **W2: Shrine**. If the party fights them here, use their stat blocks and tactics from W2. The nearest thread is the one in front of the stone face, and an alarm rung there counts as rung in the south half.
 
 ### The Stone Face
 

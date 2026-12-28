@@ -44,8 +44,6 @@ When a character with Darkvision steps past the island into W7, read the followi
 > Paper covers every wall of the cave, sheet over sheet. A stone table takes up most of the floor, with a hand-drawn map spread on it, and six of its eight seats are taken. Four of them hold figures in hooded robes with rows of round buttons, two orcs and two grimlocks. A winged woman in black plate and a tall horned helm sits among them with a stack of forms in front of her and the point of her sword resting on the wood.
 >
 > At the head of the table sits a pale elf in a cloak patterned with webs, with six dark spots across her brow. A staff with a clawed head leans against her chair.
->
-> > "Sit down, if you're staying. We're on the same item we were on yesterday. Who are you?"
 
 > [!social]**The Council**
 >
@@ -62,6 +60,11 @@ When a character with Darkvision steps past the island into W7, read the followi
 > A cultist who doubts a claim slaps the thread over the table. A claim that the thread leaves silent is believed.
 
 ### Who Are You?
+
+When the council hears the party come round the island, Jolera speaks first. Read the following aloud:
+
+> [!readaloud]
+> > "Sit down, if you're staying. We're on the same item we were on yesterday. Who are you?"
 
 How Jolera answers depends on the party's cover. A cover story at W7 follows the rules in **Web's Edge: Area Overview**, and while the area is ON WATCH, every cover story needs a Deception check at DC 20.
 
@@ -110,7 +113,7 @@ Jolera asks and gives the orders, and the voice between is Bromtok's. The counci
 >
 > Any character who takes the plans from the table without being seen and makes a successful DC 15 Dexterity (Sleight of Hand) check has them in hand. Mark **COUNCIL BROKEN**. The council notices within the hour and falls to blaming itself, and it is gone by the party's next Long Rest. If the check fails, it is a slip.
 >
-> Any character who burns the plans destroys them, and the flame is a light and a slip. Mark **COUNCIL BROKEN**.
+> Any character who burns the plans destroys them, and the flame is a light and a slip. Mark **COUNCIL BROKEN**. Unless that slip rings the alarm, the council behaves as it does when the plans are taken.
 
 If a character sets a flame to the plans, read the following aloud:
 

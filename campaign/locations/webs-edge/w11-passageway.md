@@ -34,12 +34,12 @@ Any character can climb or squeeze past the heap with no check, and doing so lea
 >
 > When Anya's character reaches the heap, tell her player privately, away from the table, that there is a pressure behind the eyes and that it is the same as in her dream of the pale eye. Say nothing more, and tell nobody else.
 
-If a character with the Link lies aloud at the heap or beyond it, read the following aloud:
+If a character with the Link lies aloud at the heap, read the following aloud:
 
 > [!readaloud]
 > The cable over your head hums. It has never done that for you before, and the note runs away east along the silk.
 
-A character with the Link who lies here gets no Advantage on the check, because the silk can hear.
+A character with the Link who lies here gets no Advantage on the check, because the silk can hear. A lie told here doesn't start the fight. Past the heap, **The Resonance Weaver** says what a lie does.
 
 ### Hiding
 

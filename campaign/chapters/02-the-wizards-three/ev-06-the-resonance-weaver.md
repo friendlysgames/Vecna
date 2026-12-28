@@ -262,6 +262,8 @@ Ker-arach falls for good when the last strand is cut or when it drops to 0 Hit P
 >
 > Other voices begin to answer it.
 
+The man is Makubli, and he means Torkner. If either of them is dead, leave out the line and read only that voices are shouting.
+
 If the council is unbroken and still in **W7: Meeting Room**, it marches within the hour, and **A Sack of Salt** says what that costs. If the party kept **Gertrude** until now, she leaves the moment the web goes slack. She knows the short way and stays ahead of the council, so mark **GERTRUDE SENT**.
 
 > [!exploration]**The Web**

@@ -50,9 +50,7 @@ Sril's prayers are loud, and Maaltok is tired of them. If a character convinces 
 On a success, read the following aloud:
 
 > [!readaloud]
-> > "No talking at all? Not the prayers either?"
->
-> > "Yes. Sril can do that."
+> > "No talking at all? Not the prayers either? Yes. Yes, Sril can do that."
 >
 > He puts both hands over his mouth.
 
