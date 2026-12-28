@@ -1,6 +1,6 @@
 # Session 11 handoff
 
-**Chapter 2, The Wizards Three, is finished:** 36 pages, all merged and in the viewer. Read this file, `CLAUDE.md` and every page of `campaign/guides/dm-guide/` before starting. The open list in `session 10 handoff.md` still applies to everything but Chapter 2.
+**Chapter 2, The Wizards Three, is finished:** 36 pages, all merged and in the viewer. Read this file, `CLAUDE.md` and every page of `campaign/guides/dm-guide/` before starting.
 
 ## Where it is
 - `campaign/chapters/02-the-wizards-three/`: overview, seven events, flowchart, design notes.
@@ -32,3 +32,5 @@ Chapter 3, The Lambent Zenith's Last Voyage, with a plan first, when the user as
 - Chapter 3 reads: the Link's pull (cold, silver, no ground), Level 12, the street-door keys, the loans from the shelf. Kas's Chapter 3 tell is the stillness at the portal.
 - Still needed from the user: profiles for Sofya (49) and the Wild Cards (56 to 60), by Chapter 5.
 - Official art not checked yet: J'mon Sa Ord, Fall-from-Grace, Lorry Wanwillow.
+- Merge after every agent, so the user can read it in the viewer. Load `boss-design`, `dnd-monster-designer` and `cr2-encounter-builder` before any fight.
+- When all the writing is done, remind the user to make the repository private.
