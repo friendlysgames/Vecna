@@ -16,7 +16,7 @@ When a character comes within earshot of the first cell, read the following alou
 > [!readaloud]
 > A low voice comes from the first cell, slow and flat.
 >
-> > "Should have said. Should have said."
+> > "I could have told them. Any one of the stops. I could have told them."
 
 If a character has Darkvision, read the following aloud:
 
@@ -44,7 +44,7 @@ Gertrude looks up when a character speaks to her, stands at the bars or says any
 > [!readaloud]
 > The cyclops lifts her head.
 >
-> > "Is it me? Is it today?"
+> > "Is it... Have you come to take me down there?"
 
 If the characters look like cultists and say nothing kind, she looks at the floor and waits. She says nothing more, and the secret stays with her.
 
@@ -53,43 +53,43 @@ A character is kind to her by speaking gently, by asking whether she is hurt or 
 > [!readaloud]
 > She takes a long time over that.
 >
-> > "You're from outside."
+> > "You don't talk like them. You're not from here."
 >
 > The chain drags as she moves along the bench, away from the bars, to give you room.
 >
-> > "Don't stand there where he can see you. He's all right, he is. He'd have to do something about it, though."
+> > "Come over this way a bit. The one on guard can see that far from the door. He hasn't hurt me. But it's his job, and he'd have to stop you."
 
-The man she means is Maaltok. She says it whether or not he is watching.
+The guard she means is Maaltok. She says it whether or not he is watching.
 
 ### What She Will Say
 
 > [!qna]**Your name?**
 >
-> > "Gertrude. I was on the wagons. I was the guard."
+> > "Gertrude. I do the road by Ched Nasad, with the supply wagons. I did. I was the guard on it."
 
 > [!qna]**The caravan?**
 >
-> > "They came out of the side tunnels. There were nine of us. I got two of them, and then it was just me."
+> > "We'd stopped for the night. There were nine of us, and I had the watch. They came out of the side tunnels, on both sides. I got two of them. Then I went back along the wagons to see who was hurt, and there wasn't anybody left."
 
 > [!qna]**The next cell?**
 >
-> > "There's a man in there. He's been dead since before I came. I got him laid out straight, as far as my arm would go. I say good night to him, I don't know what his people say."
+> > "That's an elf. He was dead when they put me in here. I can get one arm through, so I straightened him out. As much of him as I could reach. I say good night to him. There'll be proper words for it, but I don't know them."
 
 If a character who has read Fernil's name off his holy symbol in **W6b: Fernil** tells her, read the following aloud:
 
 > [!readaloud]
 > She turns toward the wall she shares with the next cell.
 >
-> > "Fernil."
+> > "Fernil. Is that how you say it?"
 >
 > She says it again, to the wall.
 >
-> > "All right. Thank you."
+> > "I've been calling him sir. I didn't know what else to call him. What do they... What do his people say to each other, at night?"
 
 If a character pushes her, bargains with her or threatens to leave her behind, read the following aloud:
 
 > [!readaloud]
-> > "Don't. Don't ask me that."
+> > "No. I said I wouldn't tell anybody. You can leave me here if you want to."
 
 She says nothing else on the subject, and the secret stays unspoken until someone is gentle with her.
 
@@ -105,21 +105,21 @@ Gertrude tells her secret when any of the following happens:
 If Daelilah is the first to speak to her, Gertrude says all of it without stopping. Read the following aloud:
 
 > [!readaloud]
-> > "There's a mining camp, northeast of here. My friend works there. Rockzanna. She told me that two of the people who run it are with this lot, and one night they're going to open the gate, and anybody who won't convert gets killed. She said, promise me, Gertrude, not a word till I've sorted it. So I promised."
+> > "There's a camp northeast of here. Miners. We bring them their supplies. I've got a friend there, Rockzanna, and she found out that two of the ones in charge belong to this cult. They're going to pick a night and open the gate, and everybody who won't go over to Lolth gets killed. She was frightened. She thought they'd do her first if they heard that she knew. So she asked me to swear I wouldn't tell anyone, and I swore, and we went on in the morning."
 >
-> > "And three weeks after that they hit us on the road. It was the same people. It was the same people, and I'd known about them for three weeks, and I never said."
+> > "That was three weeks before they came for us. I was going to tell the others at the next stop. Then I thought, no, I gave my word, and we can always go round. I thought that at every stop. And it was the same people. It was the same ones she'd told me about, and I was the only one on the wagons who knew there was anything to watch for. They'd have slept in their boots, if I'd said. I keep trying to work out which stop it should have been."
 
 For any other character, she tells it in two parts, with a pause between. Read the following aloud:
 
 > [!readaloud]
-> > "There's a mining camp, northeast of here. My friend works there. Rockzanna. She told me that two of the people who run it are with this lot, and one night they're going to open the gate, and anybody who won't convert gets killed. She said, promise me, Gertrude, not a word till I've sorted it. So I promised."
+> > "There's a camp northeast of here. Miners. We bring them their supplies. I've got a friend there, Rockzanna, and she found out that two of the ones in charge belong to this cult. They're going to pick a night and open the gate, and everybody who won't go over to Lolth gets killed. She was frightened. She thought they'd do her first if they heard that she knew. So she asked me to swear I wouldn't tell anyone, and I swore, and we went on in the morning."
 >
 > She stops there for a while.
 
 Wait until a character speaks or the silence has plainly run long, and then read the following aloud:
 
 > [!readaloud]
-> > "And three weeks after that they hit us on the road. It was the same people. It was the same people, and I'd known about them for three weeks, and I never said."
+> > "That was three weeks before they came for us. I was going to tell the others at the next stop. Then I thought, no, I gave my word, and we can always go round. I thought that at every stop. And it was the same people. It was the same ones she'd told me about, and I was the only one on the wagons who knew there was anything to watch for. They'd have slept in their boots, if I'd said. I keep trying to work out which stop it should have been."
 
 > [!gamemaster]**A Powerful Secret**
 >
@@ -136,14 +136,14 @@ If nobody has asked her anything yet, she tells the secret first, as above. When
 > [!readaloud]
 > She stands, and her head almost touches the roof of the cell.
 >
-> > "Which way did they— no. I know which way it is. I've got to go and tell her."
+> > "How long have... What day is it? No. It doesn't matter what day it is. I've got to get up to the camp and find Rockzanna."
 
 The shackle comes off with the cell key or with a successful DC 15 Dexterity check made with thieves' tools. She crosses to the northwest wall and takes up her greatclub. Read the following aloud:
 
 > [!readaloud]
 > She closes her hand around the club and holds it for a moment without lifting it.
 >
-> > "They left it there. The whole time, where I could see it."
+> > "It isn't damaged. I'd stopped looking over here, because I didn't think I'd be getting it back. Who have you left between here and the outside doors?"
 
 Once the club is in her hand, her slow speech and her habit of starting questions twice both stop.
 
@@ -157,16 +157,16 @@ Given no instruction, she goes to warn the camp by herself. She leaves when the 
 A party with a chit can sign Gertrude out and walk her into W12 for feeding time, in chains that aren't locked. If a character asks her to come with them, read the following aloud:
 
 > [!readaloud]
-> > "They'd just let us walk in?"
+> > "So they'd think you were bringing me in to be eaten."
 >
 > She thinks about it.
 >
-> > "I'll keep my head down. I'm good at that by now."
+> > "All right. Put the chain on me, but leave it so I can get my hand out. I'll go slowly and look at the floor. They don't look at me much."
 
 If a character asks her to hold the way out during the fight, read the following aloud:
 
 > [!readaloud]
-> > "Nobody'll get past me."
+> > "I can do that. I'll stand there until that thing's dead, and then I've got to go. I can't wait about for you after that."
 
 She holds **W11: Passageway** with her club and takes no part in Ker-arach's fight. She leaves as soon as Ker-arach falls. She is ahead of the council even if it marches that same hour, so mark **GERTRUDE SENT**.
 
@@ -177,12 +177,12 @@ A caught character in W6a shares the cell with her. Read the following aloud:
 > [!readaloud]
 > The cyclops moves along the bench to make room.
 >
-> > "You have the bench. I sleep sitting up."
+> > "Lie down at that end. It's the dry end. I'm awake until third watch anyway, so I'll wake you if I hear them."
 
 If any character has been kind to her, an hour on she takes hold of two bars. Read the following aloud:
 
 > [!readaloud]
-> > "I never tried this. I didn't see the point."
+> > "Get round behind me. I don't know if the wall's going to come with it."
 >
 > The iron groans, and the bars bend apart under her hands.
 

@@ -17,17 +17,15 @@ When a character stops at the gap or steps into the room, read the following alo
 > [!readaloud]
 > Two men are praying at the tops of their voices, and neither will stop for the other. The room smells of cold incense and wet wool, and the words bounce around a small space, one voice hoarse and quick and the other slow and gravelly. The hoarse voice breaks off in the middle of a line.
 >
-> > "She hears you, Torkner. We all hear you."
+> > "You've gone back to the beginning. Torkner, I'd nearly finished, I was just going to have a sit down, and you've gone right back to the beginning."
 >
-> The gravelly voice only gets louder.
+> > "I lost my place," says the gravelly voice. "Somebody was shouting."
 >
-> > "I've got nothing to hide."
+> > "I was praying!" says the hoarse one.
 >
-> The hoarse voice answers over the top of it.
->
-> > "I know. I've looked."
+> > "Do it quieter, then. You go quiet enough when there's people talking out in the hall."
 
-The hoarse voice is Makubli's, and the gravelly one is Torkner's. If a character has Darkvision, read the following aloud:
+The hoarse, quick voice is Makubli's, and the slow, gravelly one is Torkner's. Makubli is the one who chats, and Torkner is the one who grumbles. If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
 > Two men are kneeling on either side of a squat stone altar, close enough to touch. One is a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. The other is a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with little metal spider legs. A single thread of silk hangs over the altar between them.
@@ -45,9 +43,9 @@ The doors to W5 are right beside the gap, so a party that wants to reach them ha
 On a failure, read the following aloud:
 
 > [!readaloud]
-> The prayers stop at once, and the gravelly voice rings out across the room.
+> The gravelly voice stops, and the hoarse one carries on alone for half a line.
 >
-> > "There's people there."
+> > "Makubli. Shut up a minute, there's somebody out there."
 
 ### The Greeting
 
@@ -61,13 +59,13 @@ A party that comes into the room is greeted. If the party has been noticed, or h
 The party answers with the reply from **A Night in the Sanctum**. Once it has, read the following aloud:
 
 > [!readaloud]
-> > "You're here about him," says the hobgoblin. "I haven't said a word against him to any—"
+> > "Come in, come in, you must have walked miles," says the hobgoblin. "It'll be Torkner that you want to see, I expect. I don't mind waiting outside, if that makes it easier for you to ask him things. I've never complained about him to any—"
 >
 > The thread over the altar begins to hum.
 >
-> > "I've said very little."
+> > "I did mention it to Jolera. She'd asked me how I was getting on."
 >
-> "They're here about you," says the duergar, from the other side of the altar.
+> > "It's not me they've come about," says the duergar, from the other side of the altar. "I've got nothing to hide. They can go through my box if they like, I don't even lock it. Who sent you?"
 
 Under the cover of a party sent by the priestesses, both men give way. They step back from the altar, and the party passes to the W5 doors with no check. Under any other cover the party answers who sent it with its story, which needs no roll, and the two men go back to praying and still suspect each other.
 
@@ -75,25 +73,25 @@ Under the cover of a party sent by the priestesses, both men give way. They step
 >
 > Makubli Khee (Hobgoblin, he/him) :: A hobgoblin assassin, red-skinned and hooded, who is friendly with everybody and trusts none of them.
 >
-> Makubli kneels with a broad sword etched with a spider laid across his knees. He is polite, tired and watchful, and he thinks the party was sent by the priestesses to check on Torkner. He says only true things, and when a sentence turns false the thread over the altar hums and he takes it back.
+> Makubli kneels with a broad sword etched with a spider laid across his knees. His voice is hoarse and quick, and he is the chatty one, polite and tired and watchful. He thinks the party was sent by the priestesses to check on Torkner. He says only true things, and he praises Torkner in a way that does the man no good.
 >
 > Any cultist topic in the Area Overview can be put to him.
 
 > [!qna]**Torkner?**
 >
-> > "He's been here nine years. They've never once asked him to do anything twice."
+> > "Oh, he's very devout. Nine years I've been kneeling across from him, and he's in here before I'm up, and in all that time I've never heard him say one kind word about Jolera, so he's honest, I'll give him that. They had him do a job for them when he first came. They haven't asked him to do another. Is it only him you're seeing, or is it the both of us?"
 
 > [!social]**The Man With Nothing to Hide**
 >
 > Torkner Ironteeth (Duergar, he/him) :: A squat, scowling duergar mage who has no secrets and doesn't forgive anyone for looking.
 >
-> Torkner kneels with a book at his knee and a *Spell Scroll of Greater Invisibility* in his sleeve. He answers in short, true sentences, and he thinks the party was sent to check on Makubli.
+> Torkner kneels with a book at his knee and a *Spell Scroll of Greater Invisibility* in his sleeve. His voice is slow and gravelly, and he is the sour one. He grumbles in short, true sentences and takes his time over them, and he thinks the party was sent to check on Makubli.
 >
 > Any cultist topic in the Area Overview can be put to him.
 
 > [!qna]**Makubli?**
 >
-> > "He gets on with everybody. For about a month."
+> > "He gets on with people. There was a lad who used to answer the doors, and Makubli had him in here every night, laughing. About a month, that went on. It's me that gets up for the doors now, and my knees are bad."
 
 ### Choosing a Side
 
@@ -102,12 +100,12 @@ A character who tells one of the men that the party sees things his way makes th
 If the party sides with Makubli, read the following aloud:
 
 > [!readaloud]
-> > "Come with me, then," says the hobgoblin. "I'll take you through to the cells myself."
+> > "Do you know, I'd started to think it was only me?" says the hobgoblin. "Come along, I'll take you through myself. You'll have to let Maaltok look at you, but I'll tell him that you're with me, and he won't be any bother."
 
 If the party sides with Torkner, read the following aloud:
 
 > [!readaloud]
-> > "Walk behind me," says the duergar. "He'll have something to say when we've gone."
+> > "Took somebody long enough," says the duergar. "Come on, then. I'll tell Maaltok to let you by, and after that you can manage. I've not finished in here."
 
 ### Setting Them on Each Other
 
@@ -123,16 +121,20 @@ On a success, read the following aloud:
 > [!readaloud]
 > The two men stand up together.
 >
-> > "Outside," says the hobgoblin.
+> > "I've said good morning to you every day since you got here," says the hobgoblin, "and you go and say that about me to people you've never met."
 > >
-> > "Let me get my book," says the duergar.
+> > "You said worse," says the duergar. "They just told me."
+> >
+> > "Well, I wasn't wrong, though, was I? Come out in the hall, Torkner. I'm not doing it in front of the altar."
+> >
+> > "Wait there, then. I want my book."
 
 They walk up the hall of W1 and out of sight. The duel isn't the party's slip, and it never raises the alarm. A party that follows hears it from the north end and finds Torkner dead with his scroll when it is over. While they are gone, nobody watches the W5 doors. Ten minutes later, read the following aloud:
 
 > [!readaloud]
 > One set of boots comes back along the hall, slower than it went. The hobgoblin stops in the gap.
 >
-> > "Torkner isn't coming."
+> > "Let me by, would you, I've got to get off this leg. Torkner's up at the far end. You'll want to watch your feet if you're going that way."
 
 Makubli goes back to his side of the altar and prays. He asks the party nothing more and lets it pass. If an alarm rings, he takes the outer doors alone.
 
@@ -143,7 +145,7 @@ The fight begins when a character attacks either man, or when the check to set t
 > [!readaloud]
 > The hobgoblin has his sword out, and he's staring at the thread over the altar.
 >
-> > "It never hummed. Why didn't it hum?"
+> > "But you said it right underneath the thing! You stood there and told me who you were, and it never made a bloody sound, I was listening for it. What have you done to it?"
 
 > [!hazard]**The Pair at the Altar**
 >

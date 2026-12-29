@@ -28,9 +28,9 @@ When a character comes to the gap in the south wall, read the following aloud:
 > [!readaloud]
 > The talk stops. A bowl is set down on wood, and a thick voice speaks, as friendly as a landlord's.
 >
-> > "There's soup, if you want it. It's mushroom."
+> > "Is that somebody wanting supper? Come and sit down, it's mushroom soup, and there's bread if Blan hasn't had it."
 > >
-> > "It's always mushroom."
+> > "I've had one bit," says a thinner voice. "I had the end, and it was all crust."
 
 If a character has Darkvision, read the following aloud:
 
@@ -55,29 +55,29 @@ The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, w
 The servants' places at the table leave one seat unfilled. If a character goes to sit in the empty place, Old Nessa speaks first, then Ott, then Old Nessa again. Read the following aloud:
 
 > [!readaloud]
-> > "Not there. That's Sril's."
+> > "Not that one, dear, that's where Sril goes," says an old voice.
 > >
-> > "He's not using it."
+> > "They've got to sit somewhere, Nessa," says the thick one. "He won't be wanting it tonight, will he?"
 > >
-> > "He might."
+> > "They can have the stool. I'm not having somebody else sat there when he's only down the passage."
 
 A character who sits somewhere else is served at once.
 
 > [!qna]**Sril?**
 >
-> > "He swept that hall every day for six years. We were stood right there when they took him, all three of us, and none of us said anything."
+> > "He did the floor in the big hall. Six years he's swept that, and he'd do ours as well when he got back, nobody ever asked him to. He was always knocking something over, so when it started we thought he'd only get shouted at. And then they had hold of him. We were stood right by, the three of us, and I had the tray, and we never said a word to them. Have you had any bread yet?"
 
 Old Nessa says it, and she says it to the table. If a character tells them Sril is alive, none of the three answers.
 
 > [!qna]**The hall?**
 >
-> > "I carry things in. I put them down and I come out."
+> > "I do the carrying. I take in whatever I'm given, and I go as far as I'm told and leave it there, and then I come back here and Nessa's kept something hot for me. I don't stop in there. I couldn't tell you what it looks like, I've only got the smell to go on."
 
 Ott says it. He walks the cult's prisoners into W12 beside Jolera, or beside Makubli if she is gone, and he comes out alone. He doesn't say so. If Ott is dead, nobody says it, and Jolera or Makubli takes the prisoners in alone.
 
 > [!qna]**The desk?**
 >
-> > "I wouldn't open that."
+> > "That's hers, and she's away. I'd leave it shut, if it was me. I don't even like wiping the top."
 
 Blan says it, and he says nothing more about it.
 
@@ -110,11 +110,13 @@ If Maaltok has fled here from **W5: Guardian Chamber**, he is under the long tab
 > [!readaloud]
 > A heavy shape under the table shifts, and the legs of the bench creak.
 >
-> > "Maaltok not here."
+> > "Is nobody. Is only bench."
 >
 > The thread over the table hums.
+>
+> > "He's had my bread," says a thin voice, and a spoon goes back into a bowl.
 
-The servants keep eating. He is at 60 Hit Points or fewer, and he does not fight again that day. If a character attacks him, he stays curled up and takes it, and he rings no thread, because he would be blamed. Anyone who finds him can take the ring of keys from the floor of W11, where he dropped it, for as long as it is still there. Ott takes it if the party is caught, and Maaltok fetches it back after the party's next Long Rest.
+The thin voice is Blan's, and the servants keep eating. Maaltok is at 60 Hit Points or fewer, and he does not fight again that day. If a character attacks him, he stays curled up and takes it, and he rings no thread, because he would be blamed. Anyone who finds him can take the ring of keys from the floor of W11, where he dropped it, for as long as it is still there. Ott takes it if the party is caught, and Maaltok fetches it back after the party's next Long Rest.
 
 ### Hiding
 
@@ -129,9 +131,9 @@ The servants keep eating. He is at 60 Hit Points or fewer, and he does not fight
 The servants say nothing either way, and when the group puts its question to them, read the following aloud:
 
 > [!readaloud]
-> > "I'm blind, dear. I haven't seen anybody."
+> > "What are you asking me for? I'm blind. You've got eyes, so have a look round, if you're going to, and go careful by that pot, because it's hot and I'm not making any more."
 
-Old Nessa says it, and the thread over the table stays silent, because it is true.
+Old Nessa says it, and the thread over the table stays silent, because none of it is a lie.
 
 ### Slips and the Alarm
 

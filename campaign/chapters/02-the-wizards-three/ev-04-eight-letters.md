@@ -24,7 +24,7 @@ The wizards see the party off from the dais. If Tasha hasn't yet cast *Darkvisio
 > [!readaloud]
 > Brass lamps burn all down the long room, and the garden smells of damp ferns and the toast left on the low table beside the clock. Alustriel stands on the top step of the dais with her staff in her hand, and the sunburst in the stone at her feet gives off a steady glow. Tasha sits on the stair rail with a pen in her fingers, and Mordenkainen waits at the foot of the steps.
 >
-> > "When somebody asks you who you are," says Mordenkainen, "what do you say? One sentence."
+> > "They'll ask who you are and what you're there for," says Mordenkainen. "Let me hear the answer. One sentence."
 
 > [!gamemaster]**The Four Covers**
 >
@@ -40,29 +40,31 @@ The wizards see the party off from the dais. If Tasha hasn't yet cast *Darkvisio
 If a character names a cover, read the following aloud:
 
 > [!readaloud]
-> > "Keep to it."
+> > "That'll do. All of you say the same, and don't add anything to it."
 
 If nobody names one, the party is new recruits. Read the following aloud:
 
 > [!readaloud]
-> > "You're new. Say that."
+> > "Then you're new recruits, and you don't know where anything is. Say that if you're asked."
 
 Tasha has taught the greeting in **A Night in the Sanctum**. Read the following aloud:
 
 > [!readaloud]
-> > "The greeting," says Tasha. "Go on, once more."
+> > "Can I have the greeting off one of you before you go?" says Tasha. "I woke up in the night and I thought, did I teach it to them backward? I don't think I did. Go on, I'm one of them, I've just come round the corner. The Spider Queen smiles on you."
 
 If a character says it, right or wrong, nothing hangs on it here, and the right words are in **A Night in the Sanctum**. If nobody does, Tasha waits a moment and goes on. Read the following aloud:
 
 > [!readaloud]
-> > "No? Well, you've got about a minute," says Tasha. "Say it in your head on the way."
+> > "Nobody? Well, say it to yourselves when you get there, then," says Tasha. "There's a whole passage to walk down, you can practice on each other."
 
 Alustriel speaks last, before the party steps onto the dais. Read the following aloud:
 
 > [!readaloud]
 > Alustriel lifts her staff, and the glow in the sunburst climbs the stone and fills the whole oval top of the dais.
 >
-> > "It stays open behind you. If it goes badly, come back through it and we will think of something else. And please be careful what you say in there."
+> > "I am going to leave this open behind you, and one of us will be sitting here for as long as you are gone. If anything goes wrong, come home, please, and don't stand there wondering if it is bad enough. I said the same to Dessa just where you are standing, and I don't know whether I made it plain. And do be careful what you tell people in there, even if they seem kind."
+> >
+> > "They've only got eight hours of seeing in the dark, Alustriel," says Tasha, "and you're using it up."
 
 If the party doesn't step onto the dais, it stays in the sanctum, the clock doesn't start, and the wizards wait. When the party is ready, run this scene from the beginning.
 
@@ -128,11 +130,13 @@ If Makubli and Torkner open the doors, the party starts the chapter under Suspic
 > [!readaloud]
 > The doors swing open from the far side with a clink of iron, and two sets of boots stop in the gap.
 >
-> > "It's eight letters," says a tired voice. "How long have you been out here?"
+> > "It's only the name of the place, you know," says a hoarse, quick voice. "I've got it wrong myself. Have you been stood out here long? You should have shouted."
 > >
-> > "Long enough to wake me up."
+> > "I'd only just got warm," says a slow, gravelly one. "Who are they? Do you know them?"
+> >
+> > "I've never met them in my life. I thought they might be something to do with you. Well, come in, come in, you're letting the cold through."
 
-The first voice is Makubli's, and the second is Torkner's. They step aside and let the party pass. They leave the inner bar in place behind them, so the face still has to be answered. If a character speaks to them here, the cover story and greeting rules in **Web's Edge: Area Overview** apply as they do in **W2: Shrine**. If the party fights them here, use their stat blocks and tactics from W2. The nearest thread is the one in front of the stone face, and an alarm rung there counts as rung in the south half.
+The hoarse voice is Makubli's, and the gravelly one is Torkner's. Each man thinks that the party has come to see about the other. They step aside and let the party pass. They leave the inner bar in place behind them, so the face still has to be answered. If a character speaks to them here, the cover story and greeting rules in **Web's Edge: Area Overview** apply as they do in **W2: Shrine**. If the party fights them here, use their stat blocks and tactics from W2. The nearest thread is the one in front of the stone face, and an alarm rung there counts as rung in the south half.
 
 ### The Stone Face
 
@@ -164,7 +168,7 @@ If a character with the Link says yes, read the following aloud:
 > [!readaloud]
 > The thread in front of the face doesn't stir. Behind the tall doors something heavy scrapes upward and stops.
 >
-> > "Then go in."
+> > "Then you may come in."
 
 If a character without the Link says yes, read the following aloud:
 

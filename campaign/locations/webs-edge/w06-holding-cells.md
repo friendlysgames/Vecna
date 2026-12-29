@@ -55,7 +55,7 @@ If Maaltok is dead or hiding, leave out the next passage, because Ott does not l
 > [!readaloud]
 > Keys jingle in the doorway, and a heavy tread comes to a stop in front of the bars.
 >
-> > "You in there now? Is bad luck."
+> > "All cells full now. Never was full before. You all right in there?"
 
 #### Getting Out
 
@@ -64,7 +64,7 @@ The cells are mundane iron. Without a focus or a pouch, a character can cast onl
 If Maaltok is on guard and a character in a cell calls him over and offers to arm-wrestle him through the bars, he comes at once. If Maaltok is dead or hiding, the arm-wrestle is not available, and the way through Ott below is. Read the following aloud for the arm-wrestle:
 
 > [!readaloud]
-> > "Through bars? Is tight. ...Yes. Do it."
+> > "Arm not fit. Wait. Arm fit! Give hand. Go!"
 
 > [!exploration]**The Arm-Wrestle**
 >
@@ -94,15 +94,15 @@ At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If 
 > [!readaloud]
 > The door opens, and two sets of feet cross the floor, one quick and one slow. They stop in front of your cell.
 >
-> > "That one," says a woman.
+> > "It's this one," says a woman. "We're doing them in order."
 >
 > A key turns in the lock, and whoever is turning it leans in close.
 >
-> > "Sorry about this. I am, really."
+> > "Can you stand up? You can hold on to me, if you can't. I'm sorry. I wish they'd get somebody else to do it."
 > >
-> > "I'd tell you that it's quick," says the woman, "but you'd hear the thread."
+> > "Don't talk to them, Ott," says the woman. "You'll go off your food again, and then I'll have Nessa on at me."
 
-The woman is Jolera, and the one with the key is Ott. If Ott is dead, read one set of quick feet and leave out the lines that are Ott's, and Jolera turns the key herself. If Torkner comes alone, read only the door, the one set of feet and the key, and leave out every line. If Makubli comes in her place, he has her lines, so change "woman" to "man". If Ott comes alone, read one set of slow feet, leave out the woman's lines, and have him say only that he's sorry. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
+The woman is Jolera, and the one with the key is Ott. If Ott is dead, read one set of quick feet and only the woman's first line, and Jolera turns the key herself. If Torkner comes alone, read only the door, the one set of feet and the key, and leave out every line. If Makubli comes in her place, he has her lines, so change "woman" to "man". If Ott comes alone, read one set of slow feet, leave out the woman's lines and keep his. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
 
 If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. They get loose as **The Resonance Weaver** describes under If the Party Falls. If only some have been taken, the others can free them the same way as the captives. **The Resonance Weaver** starts as soon as a free character steps into the hall.
 
