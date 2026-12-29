@@ -17,26 +17,32 @@ When a character reaches either gap round the island, read the following aloud:
 > [!readaloud]
 > Voices are arguing ahead, over a steady rustle of paper. The air smells of ink and candle grease, though no candle is lit. A man's gruff voice carries over the rest.
 >
-> > "I still say that whoever drew the map goes first."
->
-> A woman answers him, sharp and tired.
->
-> > "You drew the map."
->
-> > "I helped with the map."
->
-> The thread over the table hums.
->
-> > "I drew the map."
+> > "I've put the gate on, and the road, and there's a little arrow for north, and nobody's said a word about it. I was up all night with that map."
+> >
+> > "I can read it, Bromtok, it's perfectly clear," says a tired woman. "What I asked you was whether you'd go in at the front."
+> >
+> > "I'm only saying that somebody could have mentioned it."
+> >
+> > "Put him at the front," says a second woman. "I don't mind."
+> >
+> > "You could always say that you'd do it yourself, Shiroktu," says the tired one.
+> >
+> > "I could say it. Then that thing'd start humming, and we'd all have to sit here until it stopped, and it took ages last time."
 
-The man is Bromtok, and the woman is Jolera. The two thinner voices below are Roltharni and then Sharlotte. If a character stays to listen, read the following aloud:
+The gruff man is Bromtok, the tired woman is Jolera, and the second woman is Shiroktu. The two thinner voices below are Roltharni and then Sharlotte. If a character stays to listen, read the following aloud:
 
 > [!readaloud]
-> Two thinner voices cut in from further along the table.
+> Somebody coughs further along the table, and a thinner voice speaks up.
 >
-> > "We could go round the back."
->
-> > "It's a mine. There isn't a back."
+> > "How wide is this gate?"
+> >
+> > "It's on the map," says the gruff man.
+> >
+> > "I know it is, but we can't see the map, can we? Only, if you can get a cart through it, then a few of us could go in side by side, and there wouldn't have to be anybody at the front."
+> >
+> > "I told you that yesterday," says another thin voice. "I said you ought to bring it up."
+> >
+> > "One thing at a time, please," says the tired woman. "We're still on who goes first."
 
 When a character with Darkvision steps past the island into W7, read the following aloud:
 
@@ -64,26 +70,30 @@ When a character with Darkvision steps past the island into W7, read the followi
 When the council hears the party come round the island, Jolera speaks first. Read the following aloud:
 
 > [!readaloud]
-> > "Sit down, if you're staying. We're on the same item we were on yesterday. Who are you?"
+> > "If you've brought us something else to read, put it with the rest and we'll get to it when we can," says the tired woman. "And come in out of the gap, would you? There's a draft, and it's lifting all the papers. I don't think I've met any of you. Who sent you down here?"
 
 How Jolera answers depends on the party's cover. A cover story at W7 follows the rules in **Web's Edge: Area Overview**, and while the area is ON WATCH, every cover story needs a Deception check at DC 20.
 
 If a character says the party comes from the priestesses, read the following aloud:
 
 > [!readaloud]
-> > "Then they'll have sent orders. Show me."
+> > "Did they? They went off to Menzoberranzan and never told me who was supposed to lead this, so if they've written it down for you I'd very much like to see it. Have you got it there?"
 
 A party with no orders can say it lost them or memorized them. Any character who does so and makes a successful DC 16 Charisma (Deception) check convinces her, and a character with the Link has Advantage on the check, because the thread stays silent for them. If the check fails, it is a slip. On a success, read the following aloud:
 
 > [!readaloud]
-> Jolera waits for the thread to say something, and it doesn't.
+> The elf listens to the silk over the table for a while, and it doesn't make a sound.
 >
-> > "It says you have them. All right."
+> > "Well, I suppose you must have had them. I wish I'd seen them for myself. They're going to ask me about it when they get back, and I'll have to say that I never did. Find somewhere to sit."
 
 If a character says the party is lying low or has come for a prisoner, Jolera tells it to keep out of the way, and the council goes back to arguing. If a character says the party is new, read the following aloud:
 
 > [!readaloud]
-> > "New? Good. Would you go in first?"
+> > "Then nobody's told you anything yet," says the elf. "There's a mining camp that we're meant to be taking, and there's a gate, and I need somebody to go through it in front of everybody else. I've been asking this lot since yesterday."
+> >
+> > "They'd do," says the orc woman. "Ask them."
+> >
+> > "I am asking them, Shiroktu. Would you do it?"
 
 If a character says yes, the party has volunteered, as below. If anyone says no, or nobody answers, the council goes back to arguing and the question stays on the table.
 
@@ -92,20 +102,30 @@ If a character says yes, the party has volunteered, as below. If anyone says no,
 A character with the Link can say that the party will lead the way into the camp, and the thread stays silent whether they mean it or not. While the area is ON WATCH, that takes a successful DC 20 Charisma (Deception) check, with Advantage because of the thread, and a failure is a slip. When the offer is believed, read the following aloud:
 
 > [!readaloud]
-> > "Say that again, please, all of it, so that we can hear."
+> The rustle of paper stops all round the table.
 >
-> The thread hangs still.
->
-> > "Bloody hell. They mean it."
+> > "Nobody talk for a minute," says the elf. "Is it humming? Can anybody hear it?"
+> >
+> > "I can't hear anything," says the gruff orc.
+> >
+> > "No, nor can I. Bloody hell. They'd actually do it."
+> >
+> > "Do they know it's the front?" says the orc woman. "They might think we meant the back."
+> >
+> > "Don't put them off, Shiroktu."
 
 Then read the following aloud:
 
 > [!readaloud]
-> > "Give them the map. Give them the names, they'll need the names. Vundrick and Molgara. They run the place, and they'll open the gate when they hear two knocks and then one. We'll be right behind you."
->
-> The thread hums, and nobody at the table says anything.
+> > "You'll want these, then," says the elf, and she pushes a pile of papers down the table. "That's the orders, and that's the list, and the two names at the top are the ones that matter. Vundrick and Molgara. They run the camp, and they're ours. Give them two knocks on the gate and then one, and they'll open it for you, and we'll come in after."
+> >
+> > "How long after?" says a thin voice from the far end.
+> >
+> > "We can talk about that when they've gone. Bromtok, let them have the map."
+> >
+> > "That's the only one I've done," says the gruff orc. He holds on to it a little longer and then slides it across. "You've got to roll it. If you fold it, you'll get a crease right through the gate."
 
-Jolera asks and gives the orders, and the voice between is Bromtok's. The council hands over the map, the written orders and the names, and it tells the party the signal, which is two knocks and then one. These are its only copies, and nobody else at the table will go first, so the council cannot carry out its plan. Mark **COUNCIL BROKEN**. The council stays at the table, drafting a new plan, and is gone by the party's next Long Rest. It does not go looking for the party.
+Jolera gives the orders, the orc woman is Shiroktu, and the thin voice is Roltharni's. The council hands over the map, the written orders and the names, and it tells the party the signal, which is two knocks and then one. These are its only copies, and nobody else at the table will go first, so the council cannot carry out its plan. Mark **COUNCIL BROKEN**. The council stays at the table, drafting a new plan, and is gone by the party's next Long Rest. It does not go looking for the party.
 
 ### Other Ways to Break the Council
 
@@ -118,22 +138,24 @@ Jolera asks and gives the orders, and the voice between is Bromtok's. The counci
 If a character sets a flame to the plans, Shiroktu notices first. Read the following aloud:
 
 > [!readaloud]
-> > "Something's burning."
+> > "Can anybody else smell that? Is it Grottenelle's candles? No, it's in here. Oh, Bromtok, it's your map, they've set light to your map!"
 
-If a character asks aloud which of the council would sell the others, every denial but one hums. Jolera speaks first, then Bromtok, then Shiroktu. Read the following aloud:
+If a character asks aloud which of the council would sell the others, both denials hum. Jolera speaks first, then Bromtok, then Shiroktu, and Bromtok has the last word. Read the following aloud:
 
 > [!readaloud]
-> > "Nobody in this room would—"
+> > "I don't believe that anybody at this table would do it," says the elf.
 >
-> The thread hums, and she stops.
+> The thread over the table hums, and she looks up at it.
 >
-> > "Well, I wouldn't."
+> > "Well, it's not me," says the gruff orc. "I've never even thought about it."
 >
-> It hums again.
+> It hums again, louder, and everybody waits for it to die away.
 >
-> > "I would."
+> > "I would," says the orc woman. "I did ask somebody what he'd give me for Bromtok, once. It wasn't very much, so I left it."
 >
-> The thread doesn't move, and everybody at the table looks at the woman who said it.
+> The thread doesn't move.
+>
+> > "When was this?" says the gruff orc.
 
 The council breaks up inside ten minutes and leaves within the hour, and Fernitha leaves last. Mark **COUNCIL BROKEN**. No cultist raises the alarm, and none fights the party.
 
@@ -142,12 +164,12 @@ The council breaks up inside ten minutes and leaves within the hour, and Fernith
 The first slip in W7 makes the council watch the party. If the slip involves something in a character's hand, such as a light, a weapon or the plans, Jolera asks about it. Read the following aloud:
 
 > [!readaloud]
-> > "What are you doing with that?"
+> > "What have you got there?" says the elf. "I'm trying to get to the end of one page, and I look up and you've got that in your hand. What's it for?"
 
 If the slip is a wrong greeting, a failed Deception check or a contradiction, Jolera says nothing and looks at the thread, and the council falls quiet and watches. The second slip in W7 brings the alarm. Read the following aloud:
 
 > [!readaloud]
-> > "Shut the way out. Alive, everybody. It won't take them dead."
+> > "No, that's enough, I've had enough of this," says the elf. "Get up, all of you, and get round both ends before they're out. And don't kill them! It won't touch them if they're dead, and it'll be me who has to go and tell Ylellith."
 
 Jolera slaps the thread over the table, and the council attacks. Roltharni and Sharlotte move to the gaps, and the rest of the council takes the party. The glabrezu from **W3: Summoning Chamber**, if the party has sent it, acts for the party for three attacking turns only. Its candles burn out at the end of its third turn and it is gone.
 
@@ -177,33 +199,33 @@ Jolera slaps the thread over the table, and the council attacks. Roltharni and S
 If a character asks her for a chit, read the following aloud:
 
 > [!readaloud]
-> > "Fifty gold, and I'll need somebody to sign for you. Who's vouching?"
+> > "Of course you can! It's fifty gold, and that's for one prisoner, one trip, down to the hall. Now, I can't put it through on my own, I need a signature from somebody here who'll vouch for you, so have a think about who you've got on with. Is there anybody?"
 
 The signature must belong to Makubli, Torkner or Grottenelle, and only one who has vouched for the party will sign. Fernitha hands the character a form. The character takes it to the witness, who signs it, and brings it back with 50 gp. A character who has been vouched for by none of them cannot buy a chit. On payment, she presses a blob of black wax at the bottom of the top copy and hands it over. Read the following aloud:
 
 > [!readaloud]
-> > "Top copy's yours. Try not to get it wet."
+> > "Lovely, that's all in order. You have the top one, and I hang on to the other two. Do put it away somewhere safe, because if you lose it I'll have to start you again from the beginning, and that's another fifty."
 
 The chit takes one prisoner out of W6 on one trip to **W12: Sacred Web Hall**. Maaltok can't read, so he checks only for the wax.
 
 When Rudolph comes within arm's reach of her table, Fernitha speaks to him alone. Read the following aloud to Rudolph's player:
 
 > [!readaloud]
-> Paper rustles, and a cheerful voice says this close to your ear, too low for the others to hear.
+> Paper rustles, and a cheerful voice speaks close to your ear, too low for the others to hear.
 >
-> > "Not you. You've signed with somebody. I can see it from here, whoever he is, he's got dreadful handwriting."
+> > "I was going to ask if you'd thought about converting, and then I had a proper look at you. You've signed with one of us already, haven't you? You might have said! I could have got into all sorts of trouble. Does he know that you're down here?"
 
-If he asks what she means, read the following aloud to him:
+If he answers or asks what she means, read the following aloud to him:
 
 > [!readaloud]
-> > "I can't touch it, and I can't read it, and if he asks me I'll say that I never saw you. Next."
+> > "No, don't tell me about it. There's a contract on you and it isn't one of mine, and that's all I want to know. I'm not going to have him writing to me. You go and stand with your friends, and I'll get on with my forms, and then if anybody asks me I can say that I was busy."
 
 She means the Infernal Contract that Rudolph holds with a devil, and she won't say more.
 
 If a fight starts, read the following aloud:
 
 > [!readaloud]
-> > "I'll leave you to it."
+> > "Oh, not with all this out on the table! Mind the pile on the end, would you, those have been signed. I'll be next door, Jolera, if you want me for anything afterward."
 
 She picks up her forms and goes by way of W8. She never joins the fight and isn't counted in its difficulty. If a character attacks her, she defends herself, and she leaves as soon as she can fly clear.
 
