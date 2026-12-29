@@ -42,7 +42,7 @@ Threads of Ker-arach's silk run through every room, and they hum like a wet fing
 
 ## In the Hunt
 
-In Chapter 2, the party comes to Web's Edge to end the Resonance Weaver, a general of Vecna. The alliance called **The Wizards Three** has located it and sends the party through the portal in its sanctum. **Vecna's Link** lets them bypass the magic that hides the place. **The General Hunt** explains why the party hunts the generals, and **Lolth's Forces** covers the people who guard Web's Edge.
+In Chapter 2, the party comes to Web's Edge to end the Resonance Weaver, a general of Vecna. The alliance called **The Wizards Three** suspected it, and its map table lit for the party as proof, so it sends the party through the portal in its sanctum. **Vecna's Link** lets them bypass the magic that hides the place. **The General Hunt** explains why the party hunts the generals, and **Lolth's Forces** covers the people who guard Web's Edge.
 
 > [!gamemaster]**DM Notes**
 >

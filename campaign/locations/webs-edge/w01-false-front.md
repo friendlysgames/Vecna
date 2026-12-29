@@ -71,7 +71,7 @@ If a ruby goes off, read the following aloud:
 >
 > The body sits against the west wall in the south part of the hall, a few steps from the wagon. A character who feels along that wall in the dark finds it without a check. A woman in gray traveling clothes sits slumped there, three weeks dead, with silk packed into her mouth. A small silver star is pinned to her collar.
 >
-> Alustriel marks every agent she sends with a silver star, and the woman is Dessa Farrow, one of the three agents the wizards sent before the party. The dead woman carries no other mark and no papers.
+> Alustriel marks every agent she sends with a silver star, and the woman is Dessa Farrow, one of the three agents the wizards sent before the party. She came in posing as a cultist, through the cult's own tunnel from the Underdark, and was caught. The dead woman carries no other mark and no papers.
 >
 > If the party carries Dessa's body out of W1, mark **DESSA BROUGHT OUT**. **A Sack of Salt** reads it, and Alustriel buries her.
 
