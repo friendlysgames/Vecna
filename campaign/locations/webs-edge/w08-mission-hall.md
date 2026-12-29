@@ -19,7 +19,7 @@ If a character has Darkvision, read the following aloud:
 > [!readaloud]
 > A flat board is fixed to the right-hand wall, with three columns scratched across it under the headings Out, Back and Not Back. Names crowd the first two columns in several different hands. The third holds only three, written small and neatly in another hand: Hale, Tolland, Farrow.
 
-The three names belong to Corin Hale, Mirri Tolland and Dessa Farrow, Alustriel's three agents, who went into Web's Edge before the party. Dessa's body is in **W1: False Front**, and Hale's and Tolland's packs are in W12.
+The three names belong to Corin Hale, Mirri Tolland and Dessa Farrow, Alustriel's three agents, who went into Web's Edge before the party posing as cultists, through the cult's own tunnel from the Underdark, and were caught. Dessa's body is in **W1: False Front**, and Hale's and Tolland's packs are in W12.
 
 At the east end, a stretch of the wall is a door that opens into W12.
 
