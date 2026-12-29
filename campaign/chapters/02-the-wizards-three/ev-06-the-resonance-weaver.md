@@ -41,7 +41,7 @@ On Ylellith's first turn, read the following aloud:
 If a character understands Abyssal, read the following aloud:
 
 > [!readaloud]
-> > "Get out! Get out, get out!"
+> > "You do not come in here! You do not come in here! You do not come in here!"
 
 Nobody comes. She spends the whole of her first turn on it.
 
@@ -72,7 +72,7 @@ If **FEEDING TIME** is marked, the party walks into the hall with a prisoner on 
 > [!readaloud]
 > A voice speaks from the foot of the web, level and unhurried.
 >
-> > "Is that for today? Bring it here. No, closer, it won't come down for—"
+> > "You are early, and it has only just settled. Bring that one up here to me, and take the chain off first. It hurt its mouth on the last chain, and I did ask that somebody should—"
 
 Then she looks round. Read the following aloud:
 
@@ -167,7 +167,7 @@ Read this once. After that, a lie shakes the web whenever it is told, and the ne
 > - Go back up its line with Reel Up the first time a second creature hits it while it is on the floor.
 >
 > #### Ylellith, Phase 1
-> She stays at the foot of the web, out of reach, and lashes whoever is nearest. Her Toxic Escape answers an attack that hits her whenever her reaction is free, and she leaves the fight at 20 Hit Points or fewer. Her speech is level and short, and she does not plead.
+> She stays at the foot of the web, out of reach, and lashes whoever is nearest. Her Toxic Escape answers an attack that hits her whenever her reaction is free, and she leaves the fight at 20 Hit Points or fewer. Her speech is level and quiet, and she does not plead.
 >
 > #### Ker-arach, Phase 2
 > It has no plan. It is dragged at the nearest person, and it attacks whoever is in reach, spreading its three attacks across different creatures.
@@ -177,17 +177,17 @@ Read this once. After that, a lie shakes the web whenever it is told, and the ne
 Ylellith has three more lines, and she says each once. On her second turn, if she is alive, she says the first softly to Ker-arach. Read the following aloud:
 
 > [!readaloud]
-> > "There you are. Look what they've brought."
+> > "Slowly, now. You make yourself ill when you rush at them. There is enough here for tomorrow as well, and I will keep it for you."
 
 If a character is Restrained in the web on any of her turns, read the following aloud:
 
 > [!readaloud]
-> > "Stop pulling. You'll have the whole side down."
+> > "Keep your arms still in there. The last person who struggled pulled that whole side out of shape, and it would not eat until it had been put right."
 
 If a character asks her about her missing arm, read the following aloud:
 
 > [!readaloud]
-> > "It was hungry, and I was nearest."
+> > "I have not spoken to anybody about that, and I do not see that it is your business. Its dinner was late. I had gone up to tell it so, and it did not see who I was. It was very gentle with me afterward."
 
 > [!exploration]**What Helps**
 >
@@ -205,13 +205,13 @@ When Ker-arach reaches 0 Hit Points in the first phase, it folds up and drops. E
 > [!readaloud]
 > The great body drops, and for a moment nothing in the hall moves. Then white writing runs down all four main strands at once, line over line of it, and voices pour out of the silk, thousands of them, each starting in the middle of a sentence.
 >
-> > "—told her it was only a fever, but it—"
+> > "—said it was the dog that had got at it, and he took the dog out and drowned it, and I just stood there and—"
 > >
-> > "—under the third stone, don't tell your—"
+> > "—isn't his, he's never been his, and he's leaving him the whole farm, and I don't know how I'm supposed to—"
 > >
-> > "—and I let go of his hand—"
+> > "—only wanted to frighten her, and I had hold of the back of her neck, and then I thought, well, if I—"
 > >
-> > "—never sent the letter, I just said that I—"
+> > "—been taking it out of the box since I was nine, a bit at a time, and they've sacked two people for—"
 >
 > The strands go tight. The body comes up off the floor a little at a time, jerked by them, the way a puppet is.
 
@@ -256,13 +256,13 @@ Ker-arach falls for good when the last strand is cut or when it drops to 0 Hit P
 > [!readaloud]
 > The great body comes down across the floor and its legs fold in under it, one at a time. The writing runs out along the strands toward the walls and goes dark. Every strand that was still whole sags, and in the dark the web comes down over the bones with a long hiss.
 >
-> Far off, several rooms away, a man is shouting.
+> Far off, several rooms away, a man is shouting in a hoarse voice.
 >
-> > "I never liked you! Nine years, and I never liked you!"
+> > "It's come down! Torkner, come here, listen to this! I like you! I've always liked you! Nine years, and I've loved every bloody minute of it! Did you hear that? It never made a sound!"
 >
 > Other voices begin to answer it.
 
-The man is Makubli, and he means Torkner. If either of them is dead, leave out the line and read only that voices are shouting.
+The man is Makubli, and he can't stand Torkner. If either of them is dead, leave out the line and read only that voices are shouting.
 
 If the council is unbroken and still in **W7: Meeting Room**, it marches within the hour, and **A Sack of Salt** says what that costs. If the party kept **Gertrude** until now, she leaves the moment the web goes slack. She knows the short way and stays ahead of the council, so mark **GERTRUDE SENT**.
 
@@ -281,7 +281,7 @@ The voice that remains is Raina Kairls's. Everybody in the hall hears it, whoeve
 > [!readaloud]
 > Under the shouting from the other rooms, one voice is still going. It comes out of the strand nearest you, a woman's voice, low and quick, in the middle of an answer.
 >
-> > "...no, he never said, and I did ask him. He just put down another coin. He never took the gloves off, not even to count it out. And I thought, he'll want names, they always want names, and I'd got all of them, I'd got every name in the place. He didn't want them. He wanted to know what night. That was all it was. What night are you doing it. So I told him."
+> > "...well, I'd have taken it off anybody, I was that far behind with the rent, and he'd paid me before I'd even sat down. I did ask him what he was called. I asked him twice, and he let me ask, and then he went on as if I hadn't. He had gloves on. It was boiling in there, and he counted all that money out with his gloves on, he never took them off once. And I'd made him a list. I'd put down everybody in the cell, who they were and where they lived, because you'd think that's what he was after, wouldn't you? He gave it me back. He only wanted to know which night we were doing the rite. I said, what, is that all? And he said that it was. So I told him. I mean, it was only the date, I didn't think it'd..."
 
 Tell the players, "You have learned a powerful secret." Name it flatly and add it to the party's list.
 

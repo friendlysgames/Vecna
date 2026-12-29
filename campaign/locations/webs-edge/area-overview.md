@@ -42,13 +42,13 @@ Any cultist will answer questions about the place, and each answer is a half-tru
 
 | Topic | A cultist says | What is true |
 |---|---|---|
-| The silk | "That's the Queen's ear. You want to mind it." | It hums at lies. The cultist can't say who else is listening |
-| The beast | "I've fed it. I didn't stay to watch." | Prisoners go to W12, and Ker-arach eats them |
-| Feeding | "You take them in on a chit and you come out again. I've always come out again." | A prisoner goes to the hall on a chit, and the escort leaves without them |
-| The attack | "Three days, they tell me. Ask them who's going in first." | The council in W7 marches on the third night and is stuck over who leads the way |
-| The priestesses | "They're in Menzoberranzan. It's been very quiet. I won't tell you I've minded." | They are away until the attack |
-| Talking near the hall | "Not past the bones. Nobody talks past the bones." | W12 is no place for talk, because Ker-arach listens |
-| A lie begun | "I've never once been late for—" (the thread hums) "I was late yesterday." | A cultist corrects a lie before it is finished |
+| The silk | "It's the Queen's ear, that is, and it makes a noise if you tell it something that isn't so. You do get used to it. I don't talk half as much as I used to." | It hums at lies. The cultist can't say who else is listening |
+| The beast | "It's down in the big hall, and it gets its dinner brought to it. I'd sooner not say what it has. Have you had yours yet?" | Prisoners go to W12, and Ker-arach eats them |
+| Feeding | "You want a chit for that, and it gets you one of them out of the cells, and you walk them along to the hall. You don't have to stop in there with them. It doesn't take long." | A prisoner goes to the hall on a chit, and the escort leaves without them |
+| The attack | "It was going to be three nights off, when they told me about it. They've got to settle who's going in first, though, and they were still at that when I went to bed, and they were at it again when I got up." | The council in W7 marches on the third night and is stuck over who leads the way |
+| The priestesses | "They're off in Menzoberranzan until the attack, all of them. I've been sleeping right through, since they went. You're not going to tell them I said that, are you?" | They are away until the attack |
+| Talking near the hall | "Do your talking before you get to the bones, because it can hear you after that. I don't even like coughing down there. I hold it in till I'm back round the corner." | W12 is no place for talk, because Ker-arach listens |
+| A lie begun | "No, there's nobody down... Well, there's Maaltok. He's got the keys, and he'll want to know what you're there for. I'd forget my own head." | A cultist corrects a lie before it is finished |
 
 ### Covers
 

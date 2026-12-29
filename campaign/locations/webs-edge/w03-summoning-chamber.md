@@ -18,7 +18,7 @@ When a character comes out of the entry passage, read the following aloud:
 >
 > A figure no taller than your waist runs along the lines of the star in a long dark robe, with pale hair spilling out of the hood, and doesn't look up.
 >
-> > "Take a candle. By the bottom. Don't talk."
+> > "Oh, thank fuck, hands! Get hold of a candle, any of them, and hold it down at the bottom where the wax isn't soft. And don't talk to me, I'm still counting."
 
 > [!social]**The Sleepless Summoner**
 >
@@ -48,14 +48,14 @@ When the last candle is taken, read the following aloud:
 > [!readaloud]
 > The small figure stops running at last, breathing hard.
 >
-> > "They told me five. And then nobody came. I've been running round this circle since yesterday."
+> > "Is that all five? Is that really all of them? I've been going round and round this thing since yesterday, and every time I got one of them to stand up straight there'd be another one leaning. They said they'd send me people. They're only through there, you can hear them, they've been sitting down the whole time."
 
 Partway through the minute, read the following aloud:
 
 > [!readaloud]
 > She plants her feet at the edge of the star.
 >
-> > "When I get to the end, don't move. If one goes out then, it isn't mine any more."
+> > "I'm nearly at the end of it, so stand still now, and if you're going to sneeze then do it this minute. They've all got to be lit when I say the last word. If one's out there's nothing holding him, and it's me he'll go for, because I'm the one who called him."
 
 Then the calling goes on for the rest of the minute. Read the following aloud:
 
@@ -65,14 +65,14 @@ Then the calling goes on for the rest of the minute. Read the following aloud:
 If the party holds the most candles, read the following aloud:
 
 > [!readaloud]
-> > "There he is," says Grottenelle. "Who's got the most candles? You? Then it's you he'll listen to. Send him out before he gets bored."
+> > "Look at that, it worked," says the small woman. "Whichever of you's got the most candles, it's you that he'll listen to, so tell him where you want him. Only be quick about it, because that wax won't last, and when it's gone he goes home. And take him out of here, would you? He's standing on my lines."
 
 She points at the character who holds the most candles. The glabrezu follows that character's orders at rest, in any room except W12. It goes to W7 through the northeast corner when sent, and its three attacking turns decide a fight there. If a character took a candle and nobody attacked her, she speaks to the party once the demon has gone. Read the following aloud:
 
 > [!readaloud]
-> Grottenelle sits down on the floor where she is.
+> The small woman sits down on the floor where she is.
 >
-> > "You came and they didn't. If anybody asks, you're with me."
+> > "I'm not going to sleep, I'm only sitting. If anybody wants to know who you are, tell them to come and ask Grottenelle, and I'll say you're with me. I'll sign for you too, if you need somebody to sign. You'll have to wake me up for it, though."
 
 She will now sign a chit form as the party's witness. **W7: Meeting Room** says what Fernitha charges.
 
@@ -81,7 +81,7 @@ If a candle is out when the last word comes, read the following aloud:
 > [!readaloud]
 > The demon rises out of the star with its head turned toward the dead candle.
 >
-> > "Who did that?" says Grottenelle. "Who was—"
+> > "That one's out," says the small woman. "Why's that one out? Light it, somebody light it, quick, before he—"
 >
 > A claw closes around her middle, and the star flares and goes dark. The demon and the small woman are gone, and the room smells of scorched stone.
 
@@ -102,7 +102,7 @@ A table stands in the southwest at the mouth of the passage to W4. It holds a *D
 If Grottenelle notices the dagger go, read the following aloud:
 
 > [!readaloud]
-> > "I need that," says Grottenelle, holding out her hand without looking round. "It's for the wicks."
+> > "Have you got my knife?" says the small woman, holding out her hand without looking round. "Give it here. I've got wicks to do, and those snips don't cut."
 
 ### The Fight
 
@@ -127,7 +127,7 @@ When Grottenelle slaps the thread, read the following aloud:
 > [!readaloud]
 > The small woman slaps the nearest thread with the flat of her hand, and the whole place begins to hum.
 >
-> > "Hands! I need hands in here!"
+> > "Jolera! They're killing me in here! You said you'd send me somebody, so bloody well send them!"
 
 ### Treasure
 

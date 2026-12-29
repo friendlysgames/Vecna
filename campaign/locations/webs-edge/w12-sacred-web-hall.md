@@ -52,17 +52,17 @@ Once a captive can speak, they speak as follows.
 
 > [!qna]**Dalzira**
 >
-> > "Is it dead? Did you check? Go and check."
+> > "Has anybody been up close to it and looked? Because it goes quiet like that when it's asleep. I've been underneath it, I know what it sounds like when it's asleep. Would one of you go and stick something in it, please? I'm not getting up until somebody does."
 
 > [!qna]**Nomi**
 >
-> > "I can walk. Let me walk."
+> > "Don't pick me up, I'll be sick on you. Just let me have hold of your sleeve till I can feel my feet. Where's Plink? Plink was next to me. We've got to get back, we've missed I don't know how many shifts."
 
 > [!qna]**Plink**
 >
-> > "They were all talking. The whole time, hundreds of them. It's gone quiet now."
+> > "Is that you talking, or is it them? They've been in my ear the whole time, hundreds of them, all going on at once about what they'd done, and I couldn't put my hands over my ears. There was one who'd poisoned her mother. She kept coming round again. What am I meant to do about that? I don't even know who she was."
 
-A captive freed while Ker-arach is alive keeps silent, because it hears. Once the web has gone slack and the paralysis has ended, each says the line above. If the party brings Nomi and Plink down alive, mark **MINERS FREED**.
+A captive freed while Ker-arach is alive keeps silent, because it hears. Once the web has gone slack and the paralysis has ended, each says the lines above. If the party brings Nomi and Plink down alive, mark **MINERS FREED**.
 
 ### Ylellith's Post
 

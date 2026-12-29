@@ -33,17 +33,17 @@ On a success, read the following aloud:
 > [!readaloud]
 > Over the faint crackle of wax, a woman's voice carries down the passage, flat and tired.
 >
-> > "It's twenty miles, northeast, and we know the way. So who goes in first?"
+> > "I'll read it out again from the top. We leave by the tunnel, and it's twenty miles northeast to the camp, and we stop once on the way."
+> >
+> > "Twice," says a deeper voice. "I'm not doing twenty miles on this knee with only the one stop."
+> >
+> > "Twice, then. And after that we're at the gate, and somebody goes in first, and I've still got a gap here where the name's meant to go."
 >
-> Nobody answers for a while. Then a deeper voice does.
+> Paper rustles, and for a while nobody says anything.
 >
-> > "I would, but my knee's bad."
->
-> A thread hums somewhere in the dark.
->
-> > "My knee's all right."
+> > "Did anybody ask them to send up some soup?" says the deeper voice.
 
-The woman is Jolera Hartoph, and the orc is Bromtok. Both sit in **W7: Meeting Room**, and they can't be seen from here.
+The woman is Jolera Hartoph, and the deeper voice is Bromtok's. Both sit in **W7: Meeting Room**, and they can't be seen from here.
 
 ### Hiding
 
