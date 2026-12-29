@@ -12,7 +12,7 @@
 >
 > #### The Light
 >
-> The white point on the brass disc is Ker-arach, a general of Vecna's, in the Underdark. The disc answers only to a character who holds Vecna's Link, so it has been dark for as long as the three have had it. It lit when the party landed, while everyone was looking at the people on the floor, and it went dark when the party went through to eat. Nobody saw it.
+> The white point on the brass disc is Ker-arach, a general of Vecna's, in the Underdark. The disc answers only to a character who holds Vecna's Link, so it has been dark for as long as the three have had it. It lit when the party landed, while everyone was looking at the people on the floor, and it went dark when the party went through to eat. None of the three saw it, though a character may have.
 >
 > The three knew that Vecna has generals who feed his ritual, and they suspected that the spiderdragon at Web's Edge was one. Three agents were lost trying to find out. Tonight's light is the first proof.
 >
