@@ -37,43 +37,71 @@
 Supper is served in **S4: Lounge**, an hour after the party agrees to the hunt. The three are at the oval table when the party comes up the grand stair. Mordenkainen has taken the seat nearest the stair, where he can see everyone who arrives, and he has a bowl in front of him like everyone else. Read the following aloud:
 
 > [!readaloud]
-> Both fires are lit, and the oval table is crowded with a pot of soup, a loaf of dark bread, a dish of butter and a heap of bowls that don't match. Alustriel sits at the head with her sleeves pushed back. Tasha has propped a book against the soup pot and is reading it with a spoon in her fist. One chair, at Alustriel's right hand, has been pulled out from the table and left empty.
+> Both fires are lit, and the oval table is crowded with a pot of soup, a loaf of dark bread, a dish of butter and a heap of bowls that don't match. Alustriel sits at the head with her sleeves pushed back. Tasha has propped a book against the soup pot and is reading it with a spoon in her fist. One chair, at Alustriel's right hand, has been left empty, with a clean bowl set in front of it.
 >
-> > "Please, sit anywhere. That chair is my wife's. Malaina is in Waterdeep for a few days, and she will want to meet you."
+> > "Come in, sit down, anywhere but this one," says Alustriel. "That is Malaina's. My wife, I should say, she's in Waterdeep for a few days. I don't know why I put a bowl out for her. Would somebody pass the rest of those down?"
 
-Once the party has sat down, read the following aloud:
+Alustriel wants the guests to feel at home, and she would like nobody to mention the quarrel. Tasha has forgotten about it and can't see why anyone else hasn't. Once the party has sat down, read the following aloud:
 
 > [!readaloud]
-> Tasha has stopped with the spoon halfway to her mouth.
->
-> > "What's in this?"
+> > "What did you do to this?" says Tasha. "It's sweet."
 > >
-> > "Leeks," says Alustriel.
+> > "There are pears in it. It is one of Malaina's, and I think it wants salt, but you took the salt down to the library last week and I couldn't find where you had put it."
 > >
-> > "What else?"
+> > "You don't want it back, it's got bits in it now. Is that why you're being like this, or is it still about before?"
 > >
-> > "I do not remember. I was reading."
+> > "I am not being like anything, Tasha. We have guests."
+> >
+> > "They know, they were standing there! I'm not cross. I'd forgotten all about it until you started passing things to me like that."
+> >
+> > "Then would you pass the bread to somebody else, please?" says Alustriel. "It has been sitting by your elbow since they came in."
+
+If a character says anything about the quarrel, read the following aloud:
+
+> [!readaloud]
+> > "You should never have had to stand there and listen to that," says Alustriel. "Tasha and I are going to talk about it in the morning, and I would much rather—"
+> >
+> > "Are we?" says Tasha. "What about?"
 
 When the table has settled, Alustriel asks the party about itself, and she listens to the answers. She asks the first question of the whole table, and the second of the character whose player has said the least so far tonight. Read the following aloud:
 
 > [!readaloud]
-> > "Where did you all meet?" says Alustriel.
+> > "How do you all come to know one another?" says Alustriel. "If somebody told me that downstairs then I'm afraid it has gone, you will have to tell me again."
 
 Let the table answer. Then read the following aloud:
 
 > [!readaloud]
 > Alustriel turns to the one who has said the least.
 >
-> > "And you? Did you always want to do this?"
+> > "We have hardly let you get a word in. What would you have been doing this evening, if we had left you where you were?"
 
-Alustriel listens to each answer without pressing for more, and if nobody answers she goes back to her soup. Mordenkainen answers if he's spoken to, briefly, and otherwise leaves the talking to the others. Tasha asks only one thing, of whichever character carries the biggest weapon, and if two weapons are about the same size she asks the character nearest her. Read the following aloud:
+Alustriel listens to each answer without pressing for more, and if nobody answers she goes back to her soup. Mordenkainen leaves the talking to the others. If a character speaks to him, read the following aloud:
+
+> [!readaloud]
+> > "If it's about tomorrow, come and find me at the map when you've finished," says Mordenkainen. "I'm not doing it over the soup. If it's anything else, ask one of them."
+
+Tasha asks only one thing, of whichever character carries the biggest weapon, and if two weapons are about the same size she asks the character nearest her. Read the following aloud:
 
 > [!readaloud]
 > Tasha has put her book down.
 >
-> > "Is that heavy? Can I see it? No? All right."
+> > "Has that ever been stuck in a demon? The blood gets into the metal and it never really comes out, you can smell it if you warm it up. Give it here a minute and I'll do it over the candle."
+> >
+> > "Not while people are eating, Tasha," says Alustriel.
 
-Give the character a moment between "Can I see it?" and "No?" If the character hands the weapon across, Tasha turns it over once and gives it back, and the rest of the line is dropped. Whichever way it goes, nobody mentions it again.
+If the character hands the weapon across, read the following aloud:
+
+> [!readaloud]
+> Tasha holds the weapon over the candle and sniffs at it.
+>
+> > "There's something. It's very faint, though, and it might only be the pears. Here, have it back."
+
+If the character refuses or says nothing, read the following aloud:
+
+> [!readaloud]
+> > "Well, do it yourself some time, then, and come and tell me what you got," says Tasha.
+
+Whichever way it goes, nobody mentions it again, and Tasha's sniff tells the party nothing about the weapon.
 
 ### The Shelf
 
@@ -82,14 +110,14 @@ Alustriel lends the party eight items from a cabinet in **S3: Workspace**, and e
 > [!readaloud]
 > Alustriel opens a tall cabinet and steps back so that you can see in. There are eight things on the shelves, and each has a paper tag tied to it with a name on it.
 >
-> > "One each, please, and take whatever you like. I have put names on the tags where I thought that something suited, but you will know better than I do."
+> > "It is one each, please," says Alustriel. "The names are only guesses, I had known you for, what, two hours? So swap them about if you would rather. And do think about what happens if something hits you down there. People never seem to, they go straight for whatever shines, and then... Can you all see, if I stand here?"
 
 Each character may take one item and no more, whichever tag it carries, and the tag names show only whom Alustriel thought it would suit. Two items are tagged for each of the four characters. If a character takes an item tagged for someone else, that someone else chooses from what is left. A fifth character, if the party has one, takes any item that remains. Items that nobody takes stay in the cabinet until the party leaves for Web's Edge, and after that the cabinets are the wizards' alone.
 
 The loans stay with the party for the rest of the campaign, and Alustriel never asks for them back. If a character asks when she wants them returned, read the following aloud:
 
 > [!readaloud]
-> > "When you have finished with them."
+> > "I had not thought about it," says Alustriel. "Keep it until all of this is over, and we can talk about it then. If it gets broken, just tell me, please, and don't go trying to mend it yourselves."
 
 | Tagged for | Item | What it does |
 |---|---|---|
@@ -111,59 +139,70 @@ Tasha teaches the party how the cult talks, in **S1: Library**, after supper. Sh
 > [!readaloud]
 > Tasha sweeps her books onto the floor beside one chair and waves a hand at the others.
 >
-> > "Sit. Not there, that's my chair. Right. Spiderdragon. It stays up in its web and it goes for whatever touched the web last. So don't be last."
+> > "Sit down, but leave that heap alone, I know where everything is in it. I'm supposed to be turning you into cultists, and I've been looking at you all through supper and I don't know where to start. You all look as if you've slept. Oh, and the spiderdragon, before I forget. It stays up in the web and it doesn't bother looking for you, it waits until something shakes and then it goes for whatever touched the web last. So if you've got to touch it, get somebody else to touch it after you."
 
 Tasha has four spider pins and a card for the party. They are props for the cover stories in **Eight Letters**. A cultist wears a pin in the same place, and the pins have no magic. At a table that cannot do spiders, make them pins in the shape of a looped knot, and say "weaver" wherever Tasha or the library says "spiderdragon". If the party has a fifth character, Tasha finds a fifth in her pocket without comment. Read the following aloud:
 
 > [!readaloud]
 > She pushes four small black pins across the table, each shaped like a spider with its legs spread. One of them is darker than the rest, with a brown stain on its back.
 >
-> > "These are off dead ones. Pin it here, where they can see it. That one's got a stain on it, I can't get it out."
+> > "They all wear one of these, up here, and they'll look at that before they look at your face. We had them off some dead ones. Whoever ends up with the stained one, I've tried vinegar on it and I've tried boiling it, and it's staying like that, so don't come and complain to me."
 
 Then she gives them the card. Read the following aloud:
 
 > [!readaloud]
 > Tasha drops a stiff card on the table. It is ruled in rows, with a strange letter in each box and a plain mark beside it.
 >
-> > "That's the alphabet. Undercommon. Keep it on you."
+> > "And there's your card. It's all the Undercommon letters, with ours next to them. There's one in the third row that looks like I sneezed, and I didn't, that's honestly how they do an E. Somebody sensible had better carry it. Which of you doesn't lose things?"
 
 The card is the Undercommon alphabet, and any character who holds it can read the eight signs in **Eight Letters**. Next Tasha gives them the greeting. Read the following aloud:
 
 > [!readaloud]
 > Tasha leans back with her chair on two legs.
 >
-> > "They say, the Spider Queen smiles on you. You say, and I'm still breathing. It's a joke. They think it's funny."
+> > "Now, when you meet one of them, they'll say, 'The Spider Queen smiles on you,' and you've got to say, 'And I'm still breathing.' It's meant to be a joke, but they've been saying it to each other for so long that nobody laughs, so don't you go and laugh. Mumble it. You've said it to everybody you've met since you got up, and you're sick of it."
 
 At a table that cannot do spiders, the greeting is "The Web Queen smiles on you" everywhere in the chapter, and the answer stays the same. Then Tasha tests them. Read the following aloud:
 
 > [!readaloud]
-> Tasha gets up, goes to the foot of the northwest stair and turns her back. When she walks to the table again she has slowed down, and her face has gone flat. She stops in front of the nearest of you and stares.
+> > "I'll be one," says Tasha. "You're in a passage and I'm coming along it, and I don't know you. Hang on, I've got to do the face."
+>
+> She goes to the foot of the northwest stair and turns her back. When she walks to the table again she has slowed down, and her face has gone flat. She stops in front of the nearest of you and stares, and the voice that comes out is slow and sour and nothing like hers.
 >
 > > "The Spider Queen smiles on you."
 
 The answer is right if a player says it in the cult's words or in plain words that mean the same, that the speaker is still breathing or still alive. Give the character a moment. If the answer is right, read the following aloud:
 
 > [!readaloud]
-> > "Good. Who sent you?"
+> > "I don't know you," says Tasha, in the sour voice. "Who sent you?"
 
-Whatever the character says to that, read the following aloud:
-
-> [!readaloud]
-> Tasha shakes her head, still flat-faced.
->
-> > "Less. They don't explain themselves down there. Give me half of that."
-
-If the answer is wrong, or if nobody answers, read the following aloud:
+If the character's answer to that is longer than a few words, read the following aloud:
 
 > [!readaloud]
-> > "And I'm still breathing," says Tasha, still staring. "Say it. Again."
+> > "Oh, stop, stop, you're dead," says Tasha, in her own voice. "I asked you one thing and you gave me all that, and now I've got to go and check it with somebody. They don't explain themselves down there. Say it again and leave most of it out."
 
-Run the exchange again with the same character, or with the next one, for as long as the table wants. There is no check. When the party has had enough, Tasha drops the act. Read the following aloud:
+If the answer is only a few words, or if the character says nothing, read the following aloud:
+
+> [!readaloud]
+> > "That'd do," says Tasha, in her own voice. "You won't get more than that out of any of them. Now do it again as if you can't stand me. I don't know what I've done, make something up. They've always got something against somebody."
+
+If the answer to the greeting is wrong, or if nobody answers it, read the following aloud:
+
+> [!readaloud]
+> > "'And I'm still breathing,'" says Tasha, in her own voice. "That's all you had to say, and now I've shouted for my friends and they're coming down the passage with spears. I'll go out and come in again. Where was I, was I here?"
+
+Run the exchange again with the same character, or with the next one, for as long as the table wants. There is no check. Each time, Tasha comes back from the stair and gives the greeting in the sour voice. Once it has been answered she says one of these in place of "Who sent you?", and the answer gets the same two replies:
+
+- "What's that on your pin?"
+- "You're standing where I stand."
+- "Did you hear who they've put on the door?"
+
+When the party has had enough, Tasha drops the act. Read the following aloud:
 
 > [!readaloud]
 > Tasha lets her face go back to normal and sits down on the edge of the table.
 >
-> > "And listen to how they answer you. You ask one where she's been and she says, out. They're like that about everything, and I don't know why."
+> > "All right, stop there, you've started getting worse. When you're in there, listen to how they answer you. You ask one of them where she's been and she'll say 'out', and you can stand there as long as you like and that's all you'll get. They're like that about everything, every one of them, and I can't work out why. I taught Dessa all this, and the two before her, and it got them in at the door. So this much of it's right, and then they said something else to somebody and it wasn't, and I don't know what. If you find out, I want to know exactly what was said, the actual words, I don't want it to be roughly, you know, they said something about..."
 
 The cult's half-truths are explained in **Web's Edge: Area Overview**.
 
@@ -174,36 +213,46 @@ Mordenkainen is at the map table in **S3: Workspace** every morning, and he come
 > [!readaloud]
 > Mordenkainen stands over the slanted table with his gloved hands behind his back. The white point glows faintly, and he looks at the place on the rings where it sits.
 >
-> > "There's one way in that we know of, and it's the same way out. Whatever happens, don't lose it."
+> > "The dais puts you in a passage. Have a good look at the spot before you go anywhere, because that's where the portal is, and it's the only way back to this house. You won't be able to see it from that side."
 
 Then he gives the rest of his advice. Read the following aloud:
 
 > [!readaloud]
-> > "Work out how many you can fight at once, and don't meet more than that. And the web has to burn too. The beast on its own isn't enough."
+> > "Find out how many there are in a room before you walk into it. If it's more than you can handle at once, go round them, or come back when some of them have gone to bed. And when you've killed the thing, burn the web. It's no use to us dead with that still hanging there. Decide now which of you is going to do it, because nobody will want to stop for it afterward."
 
 **Anya.** Mordenkainen is a different man with Anya. If she asks him anything about magic, he doesn't answer the first time and waits for her to ask again. Read the following aloud:
 
 > [!readaloud]
 > He pulls a stool out from under the workbench with his foot.
 >
-> > "Say it again, and leave out the part you've already worked out."
+> > "Sit there, and mind the papers, they're in order. What do you think the answer is? Start with that and then ask me again, it's quicker."
 
-When she says it again, read the following aloud:
-
-> [!readaloud]
-> > "Better. Sit down."
-
-From here he answers whatever Anya asks, fully and correctly, for as long as she cares to ask. If her question is the one she put to him as a child, he puts it off with "Not tonight. Ask me something you'll need tomorrow." When Anya has run out of questions, read the following aloud:
+When she asks again, read the following aloud:
 
 > [!readaloud]
-> > "What are you working on," says Mordenkainen, "when nobody's making you do this?"
+> > "And what set you off on it?" says Mordenkainen. "Give it to me one step at a time, and if there's a step you're not sure of, say which. I don't want to spend an hour on the wrong one."
 
-Anya's player answers as they like. He says no more about it. If Anya asks him nothing, he gives the route advice above and says no more to her than to anyone else.
+From here he answers whatever Anya asks, fully and correctly, for as long as she cares to ask. If her question is the one she put to him as a child, he puts it off to another time. Read the following aloud:
+
+> [!readaloud]
+> > "That's a long one, and you've got Web's Edge to get through first," says Mordenkainen. "Leave it for another time. What else have you got?"
+
+When Anya has run out of questions, read the following aloud:
+
+> [!readaloud]
+> > "What are you working on at the moment?" says Mordenkainen. "I don't mean this business of ours. Your own work."
+
+Anya's player answers as they like. If Anya tells him, read the following aloud:
+
+> [!readaloud]
+> > "And where have you got stuck?"
+
+He hears the answer out and says no more about it. If Anya asks him nothing, he gives the route advice above and says no more to her than to anyone else.
 
 To any other character with a question about anything but the hunt, he gives one answer. Read the following aloud:
 
 > [!readaloud]
-> > "Ask Tasha."
+> > "You want Tasha for that," says Mordenkainen. "I've got this to finish."
 
 ### The Library
 
@@ -236,7 +285,7 @@ Then Alustriel arrives and sets the wedge. Read the following aloud:
 > [!readaloud]
 > Alustriel reaches past you and pushes a brass wedge under the bottom of the door with her foot.
 >
-> > "I will leave the wedge in until the last of you is back."
+> > "Have you all got something warm on? It is colder out there than it looks. This locks itself behind you, and from the street it only opens to a key, so I am going to leave the wedge in until the last of you is back. Mind that nobody kicks it out on the way past."
 
 With the wedge in, the door can't swing shut, so nobody is locked out. A character who kicks the wedge away and lets the door close has to knock to be let in, and Alustriel hears it from the stair. The party can stay on the street for as long as it likes, and nothing happens there.
 
@@ -245,15 +294,18 @@ With the wedge in, the door can't swing shut, so nobody is locked out. A charact
 The door of **S8: Mordenkainen** is under *Arcane Lock*, and the room page gives the lock, what he does if someone knocks, and what is behind the door. The room holds nothing that names or proves anything, and a search turns up nothing else. If the party opened the door and went in, Mordenkainen mentions it at breakfast. Read the following aloud:
 
 > [!readaloud]
-> Mordenkainen pushes his bowl aside and glances round the table.
->
-> > "Somebody's moved my inkwell."
->
-> When nobody says anything, he goes on.
->
-> > "Well. It doesn't matter."
+> > "Somebody's been at my desk," says Mordenkainen. "The inkwell's been moved."
+> >
+> > "Well, don't look at me," says Tasha. "I've got loads of them. I don't even know where yours lives."
+> >
+> > "I didn't say it was you."
 
-If a character answers him, he lets them finish and says the same. He drops the matter at once, and he never holds it against the party.
+Give the table a moment. If a character answers him, he lets them finish. Whether or not anybody does, read the following aloud:
+
+> [!readaloud]
+> > "Well, it's back where it goes now," says Mordenkainen.
+
+He drops the matter at once, and he never holds it against the party.
 
 ### Beds
 
@@ -282,16 +334,16 @@ If a character offers him healing, or tries a Medicine check on him, read the fo
 > [!readaloud]
 > Mordenkainen steps back out of reach with one hand raised.
 >
-> > "I'm perfectly well. Save it for somebody who needs it."
+> > "There's nothing the matter with me. You'll be wanting that for yourselves, so don't go using it up on people who can walk."
 
 If a character rings the *Chime of Exile* at him, he spends a Legendary Resistance and the save succeeds, whatever the roll. Read the following aloud:
 
 > [!readaloud]
 > The note of the Chime thins out and fades. Mordenkainen holds out his hand, palm up, for it.
 >
-> > "It isn't a dinner bell. Use it on him, once, when it will count."
+> > "Give it here, let me see it's not cracked. It only goes once a day, and that was today's, and you've had it on me instead of Vecna. Put it away, and don't get it out again until you need it."
 
-He gives it back to the character who rang it.
+If the character hands it over, he looks at it and gives it back. If not, he lets his hand drop.
 
 If a character accuses him, he never attacks, flees or confesses, and he never holds it against the accuser. Read the following aloud:
 
@@ -299,10 +351,10 @@ If a character accuses him, he never attacks, flees or confesses, and he never h
 > Mordenkainen hears it through.
 >
 > > "You hardly know me, and you find me unpleasant. So does everyone. Obviously I must be plotting something."
->
-> "I have known him for a very long time," says Alustriel. "But I am listening, and I will watch him."
->
-> > "He's a pain in the arse," says Tasha. "It's not the same thing."
+> >
+> > "They are allowed to ask, Mordenkainen," says Alustriel. She turns back to you. "Was it something that he said to one of you? I will watch him, if that would help. Only I have known him for a very long time, you see, and he is... he isn't easy, I know he isn't. I can't believe that it is any more than that. What was it that he said?"
+> >
+> > "What would he be up to?" says Tasha. "I grew up with demons, and when they're after something they're lovely to you, they want to know how you slept and everything. All I ever get off him is would I move my books, and I did move them, I moved them yesterday."
 
 If a character attacks him, Alustriel stops the blow with a *Wall of Force*, as in **The Answer to a Wish**.
 
@@ -311,21 +363,24 @@ If a character attacks him, Alustriel stops the blow with a *Wall of Force*, as 
 Breakfast is laid out in **S4: Lounge**, and the dais is ready whenever the party is. If a character asked in **The Map Table** whether the Link can be taken out, Alustriel tells them what she found. Read the following aloud:
 
 > [!readaloud]
-> > "I went through everything on it that we have," says Alustriel, "and there was not one page. I am sorry. I will write to Candlekeep."
+> > "Did it let you sleep, that Link of yours?" says Alustriel. "I have been wondering, because I could not find one word about it down there. I did look, I went right along to the... no, there was nothing. I don't know if it comes out. I have a letter to Candlekeep half written, so if there is anything you would like me to ask them, tell me before I seal it."
 
 If **TEXT TOLD** is marked and Anya wrote down what she read, Mordenkainen has the pages at the breakfast table. Read the following aloud:
 
 > [!readaloud]
-> > "This word here," says Mordenkainen, holding the page out to Anya. "Are you sure of it, or is it only the nearest one?"
+> > "I've read this through twice," says Mordenkainen, holding a page out to Anya, "and I can't make this line follow from the one above it. Is that how it was written, or is there something gone from in between?"
 
-He thanks her for her answer, whatever it is, and keeps the pages.
+He hears her answer out, whatever it is, and he keeps the pages whether she answers or not. If she answers, read the following aloud:
+
+> [!readaloud]
+> > "Thank you," says Mordenkainen. "I'll put a note by it, and I'll hang on to these while you're away, if you don't need them with you."
 
 In the morning, Tasha casts *Darkvision* on any character who lacks it, whether or not the party took the lesson. The spell lasts 8 hours. Web's Edge has no light, so a character who can't see in the dark has to keep to the time. Tasha casts it again on anyone who asks, whenever the party is back in the sanctum. Read the following aloud:
 
 > [!readaloud]
 > Tasha walks up to the first of you who needs it and holds two fingers up in front of your eyes.
 >
-> > "Hold still. That's eight hours. After that you won't see your own hand down there, so keep an eye on the time."
+> > "Keep your head still. You can blink. That's you seeing in the dark for eight hours, but you won't get any colors, so don't go telling anybody you like their robe. It doesn't fade, either, it just stops, and there isn't a light on anywhere in that place, so keep count. Does anybody else need it?"
 
 > [!gamemaster]**Next Steps**
 >

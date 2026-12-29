@@ -43,8 +43,8 @@ The *Crown of Lies* hides him, and nothing the party can do before Chapter 9 pro
 | *See Invisibility*, Truesight, the *Lantern of Revealing* | They show Mordenkainen |
 | *Identify* or *Detect Magic* on him | Strong magic, as on any archmage. The circlet itself never shows |
 | A mirror, garlic, running water, an uninvited doorway | Nothing |
-| Healing magic or a Medicine check | He refuses to be fussed over: "I'm tired, not dying. Save it for the field." |
-| The *Chime of Exile* | He spends a Legendary Resistance. Outwardly the note fades and he holds out a hand: "It isn't a dinner bell. Use it on him, once, when it will count." |
+| Healing magic or a Medicine check | He steps back out of reach and refuses to be fussed over. His words are in **A Night in the Sanctum** (Chapter 2, Event 3) |
+| The *Chime of Exile* | He spends a Legendary Resistance. Outwardly the note fades, and he holds out a hand for the Chime, looks it over and gives it back. His words are in **A Night in the Sanctum** (Chapter 2, Event 3) |
 | *Wish*, which Anya could cast from level 17 | It doesn't name him. The Dark Powers guard their bargain, and the answer that comes back is gray mist and a cold that smells of old iron. It gives the party the strongest reason to suspect him but proves nothing. Alustriel is troubled by it and starts to watch him |
 
 **A paladin's power against Undead** also does nothing until Chapter 9, because the Crown makes him count as a Humanoid.
@@ -178,6 +178,8 @@ He is ready for it. Give the answer for the current stage, then let Alustriel, T
 | **Doubt** | "Damn. Listen. Every general you've killed, I pointed you at. If I served Vecna, I'd be the worst servant he ever had. So tell me whose side you think I'm on." |
 
 The Doubt answer is true in every word, but he never answers his own question.
+
+In the Quirks stage, Alustriel asks what he did and offers to watch him, but she can't believe it, and Tasha can't see what he'd be up to. Their words are in **A Night in the Sanctum** (Chapter 2, Event 3). Alustriel's and Tasha's lines below are for the later stages.
 
 - **Alustriel:** "I have trusted him for a very long time. I'm afraid I need more than a feeling, but I am listening."
 - **Tasha:** "He's insufferable. That isn't the same as sinister. I'd know."
