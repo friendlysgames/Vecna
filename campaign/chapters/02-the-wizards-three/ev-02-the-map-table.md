@@ -4,7 +4,7 @@
 >
 > This Social Event occurs when the meal in **The Answer to a Wish** is over and Alustriel keeps her word to show the party the map. In this Event, the party can:
 >
-> - Watch Tasha show that the light on the map table answers only to them.
+> - See a light come on in a map table that has never shown one, and be there when the three work out that it answers only to the party.
 > - Stand by while Alustriel and Tasha quarrel over sending them, and cut in at any point.
 > - Learn why none of the three can go themselves, and what happened to the agents they sent.
 > - Take the *Chime of Exile*.
@@ -12,7 +12,9 @@
 >
 > #### The Light
 >
-> The white point on the brass disc is Ker-arach, a general of Vecna's, in the Underdark. It came on the moment the party landed in the sanctum. The disc answers only to a character who holds Vecna's Link, so the three can see the point and can never make it respond.
+> The white point on the brass disc is Ker-arach, a general of Vecna's, in the Underdark. The disc answers only to a character who holds Vecna's Link, so it has been dark for as long as the three have had it. It lit when the party landed, while everyone was looking at the people on the floor, and it went dark when the party went through to eat. Nobody saw it.
+>
+> The three knew that Vecna has generals who feed his ritual, and they suspected that the spiderdragon at Web's Edge was one. Three agents were lost trying to find out. Tonight's light is the first proof.
 >
 > #### Mordenkainen
 >
@@ -20,48 +22,121 @@
 
 ### The Table
 
-Alustriel leads the way back through the pillars to **S3: Workspace**, where the slanted table stands in the southeast corner. Tasha goes round to the far side and takes charge of the demonstration. Read the following aloud:
+Alustriel leads the way back through the pillars to **S3: Workspace**, where the slanted table stands in the southeast corner. She wants the party to know what the three are up against and how little they can see of it, and she expects the disc to be as dark as ever. Tasha and Mordenkainen come in behind the party. Read the following aloud:
 
 > [!readaloud]
-> The brass disc in the slanted table is as wide as a cartwheel, and it is cut with rings, one inside the next, each with small marks scratched along it. On one ring, close to the edge, a single white point is glowing, steady and about the size of a coin.
+> Alustriel stops beside the slanted table in the corner and turns round to wait for you. The brass disc in its top is as wide as a cartwheel, and it is cut with rings, one inside the next, each with small marks scratched along it. As you come up to the table, a white point about the size of a coin comes on near the edge of the disc and stays lit. Alustriel has her back to it.
 >
-> Tasha drops her notebook on the edge of the table and waves you over with her pen.
+> > "I wanted you to see this before we talk about anything else," she says. "The rings are the planes, and it ought to show us where Vecna keeps the things he does not want found. It has never shown us anything at all, I'm afraid, and you should know that before you decide how far to trust us."
+
+Stop there and see what the players do.
+
+If a character mentions the light, read the following aloud:
+
+> [!readaloud]
+> Alustriel looks over her shoulder.
 >
-> > "Can one of you put a hand on this? Anywhere on the brass. I've been leaning on the bloody thing on and off since you got here and it won't do anything for me, and I want to see if it does it for you."
+> > "It doesn't do that," she says.
 
 If a character touches the disc, read the following aloud:
 
 > [!readaloud]
 > The white point swells and brightens until it throws a hard glow across the brass and up onto your faces.
 >
-> > "Leave it there a second, I haven't seen it do that," says Tasha. "All right. Now take it off and go back to where you were sitting, all of you, right through past the pillars."
+> > "What did you press?" says Tasha. "There isn't anything on it to press!"
 
-The point goes out once every character has stepped back through the pillar gaps into **S2: Parlor**. When that happens, read the following aloud:
-
-> [!readaloud]
-> The glow shrinks and flickers, and then it goes out. The disc is dull brass again, with the rings scratched in it.
->
-> > "There, it's them," says Tasha to the other two. "I said it was. It came on the second they hit the floor, and it's never once done that for any of us."
-
-If no character touches the disc, the point stays as dim as it was. Read the following aloud:
+If nobody does either, read the following aloud:
 
 > [!readaloud]
-> Tasha gives it a moment.
->
-> > "Or don't, then. Go back in the other room for a minute instead, all of you, and somebody keep an eye on it while you're walking and shout when it goes."
+> > "Alustriel, what's that?" says Tasha.
+> >
+> > "It is the map, Tasha. I was telling them about it."
+> >
+> > "No, *that*. Behind you."
 
-The point goes out as the last character passes the pillars, and Tasha adds nothing. If anyone stays by the table, the point stays lit and she gives up on the test. Then, in every case, read the following aloud:
+The three have no idea what they are looking at, and their first guesses are wrong. In every case, go on and read the following aloud:
 
 > [!readaloud]
-> Mordenkainen crosses to the table and lays his gloved hand flat on the disc. Nothing changes under it.
+> Tasha pushes in beside the table and bends down until her hat is nearly touching the brass.
 >
-> > "It's no use to us like this," he says. "Come back and stand by it."
+> > "I've mended it. I had the back off it last week, and I thought I'd made it worse."
+> >
+> > "You told me that you had put it back as you found it," says Alustriel.
+> >
+> > "It isn't mended," says Mordenkainen. "It's left over from the *Wish*, the same as that ring on the floor. It'll be gone by morning."
+> >
+> > "Then what's it doing in the Underdark? The *Wish* didn't go anywhere near the Underdark. Look where it is, that's right on top of Web's Edge."
+>
+> Tasha puts both hands flat on the disc, and nothing about the light changes. She waves an arm behind her without looking round.
+>
+> > "Go and sit down again, would you, all of you? I can't see what I'm doing."
 
-The white point lights again as soon as any character comes within reach of the disc. It brightens while a character touches the disc and dims when the touch ends. It goes out only when every character is past the pillars. If the party stays in the parlor, the quarrel below carries through the pillar gaps and runs the same way.
+If every character goes back past the pillars into **S2: Parlor**, the point goes out behind the last of them. Read the following aloud:
+
+> [!readaloud]
+> The white point shrinks and flickers, and then it goes out. Tasha thumps the table with her fist, and the disc stays dull.
+>
+> > "Oh, you shit. I hardly touched it!"
+> >
+> > "I said it wouldn't last," says Mordenkainen.
+> >
+> > "It was perfectly all right until you sent them away, Tasha," says Alustriel. She looks across at you through the pillars. "Would you come back for a moment, please? Just to where you were."
+
+If any character comes back, read the following aloud:
+
+> [!readaloud]
+> The point comes on again before anyone has reached the table.
+>
+> > "It's them," says Tasha. "It's *them*! Stay there. No, come here, come right up to it."
+
+If nobody comes back, read the following aloud:
+
+> [!readaloud]
+> Tasha comes to the gap in the pillars, looks at you, and looks back at the dark table.
+>
+> > "It was on when they were in here with us, and they've gone out and it's off. It's them. It's got nothing to do with me at all."
+
+If anyone stays in the workspace when Tasha sends the party away, the point stays lit, and she works it out the long way. Read the following aloud:
+
+> [!readaloud]
+> Tasha tries the disc with her left hand, her right hand and her elbow. Then she marches Alustriel and Mordenkainen out past the pillars, goes out after them and turns round to look. The point is still lit.
+>
+> > "So it isn't any of us," she says. "And it was dark this afternoon, because I had my tea on it. What have we got in here now that we didn't have this afternoon? It's them. It must be, it's them!"
+
+The three then learn that the point goes out without the party the next time every character leaves the room.
+
+If a character is near the disc and nobody has touched it yet, read the following aloud:
+
+> [!readaloud]
+> > "Can one of you put a hand on it?" says Tasha. "Anywhere on the brass. I've been leaning on the bloody thing for weeks and I never got so much as a flicker."
+
+If a character touches it now, read the following aloud. If nobody does, Tasha says, "Or don't, then," and you go on to the next passage.
+
+> [!readaloud]
+> The white point swells and brightens until it throws a hard glow across the brass and up onto your faces.
+>
+> > "Leave it there a second," says Tasha. "Look at that. Now take it off. Now put it back."
+
+Then, in every case, read the following aloud:
+
+> [!readaloud]
+> Mordenkainen reaches past Tasha and lays his gloved hand flat on the disc. Nothing changes under it.
+>
+> > "There was never anything wrong with it," he says. "It just isn't meant for us. Leave the back on it from now on, Tasha."
+> >
+> > "It'll have been lit when they landed," says Tasha. "It must have been, they came down right next to it, and not one of us looked round."
+> >
+> > "There were people on the floor, Tasha," says Alustriel.
+> >
+> > "But that's my spiderdragon! I said it was one of Vecna's. I've been saying it for weeks, and there it is."
+> >
+> > "You have. Then I did send Corin to the right place, at least."
+
+From here on, all three know how the disc behaves. The white point lights as soon as any character comes within reach of the disc. It brightens while a character touches the disc and dims when the touch ends. It goes out only when every character is past the pillars. It does nothing for the three. If the party stays in the parlor, the quarrel below carries through the pillar gaps and runs the same way.
 
 ### The Argument
 
-Tasha has just seen proof that these strangers can reach the general, and she wants them sent. Alustriel has lost three agents to the same place. She won't send anyone else who hasn't been told and asked, and she has been putting off the asking. Mordenkainen thinks the answer is obvious. For a while all three forget that the party is standing there.
+The light is the first proof the three have ever had, and it is a few minutes old. Tasha takes it to mean that these strangers can reach the general, and she wants them sent. Alustriel has lost three agents to the same place. She won't send anyone else who hasn't been told and asked, and she means to put off the asking. Mordenkainen thinks the answer is obvious. For a while all three forget that the party is standing there.
 
 The party can cut in at any point:
 
@@ -105,7 +180,7 @@ Read the following aloud:
 > >
 > > "I do not think that I hurried her," says Alustriel. "Did I hurry her?"
 > >
-> > "It doesn't matter now, does it, because this time it lights up for them! He's kept that thing out of sight of every wizard in this house, and they can walk up and make it shine, so he's got no idea they exist. Whatever's catching people in there won't notice them either. I'd put money on it."
+> > "It doesn't matter now, does it? You saw it, you saw it light up for them! He's kept that thing out of sight of every wizard in this house, and they can walk up and make it shine, so he's got no idea they exist. Whatever's catching people in there won't notice them either. I'd put money on it."
 > >
 > > "Would you say that to them? They will want to ask you how you can be so sure."
 > >
@@ -209,7 +284,7 @@ What Anya does about it is up to her player. If she writes it down, **A Night in
 Any of the three could kill a general, and none of them can get to one. Nothing they cast can find one, and anybody the cult hasn't let in finds only blank wall where the light marks. The one way in for a stranger is the cult's own tunnel from the Underdark, posing as one of the cult, and everyone who has tried it was caught as soon as they spoke. The Link lets the party through, and it's also why the light answers only to them. Read the following aloud when a character asks why the three don't go themselves, or when the argument ends:
 
 > [!readaloud]
-> > "I'd have had its head off weeks ago if I could get at it, and so would they," says Tasha. "I've had circles all over the library floor, I've been up and down that whole stretch of the Underdark with every spell I've got, and I still can't find the thing."
+> > "I'd have had its head off weeks ago if I could get at it, and so would they," says Tasha. "I've had circles all over the library floor, I've been up and down that whole stretch of the Underdark with every spell I've got, and until tonight I couldn't have sworn to you it was there."
 > >
 > > "Yes, I found the marks on the floor," says Alustriel. She turns back to you. "Would you look out for something, while you are there? I gave Dessa a silver star to wear, and Mirri and Corin had theirs from me before that. I want to have back anything with a star on it, but please do not get yourselves hurt fetching it."
 
@@ -443,4 +518,4 @@ The three archmages show the party a light on a map and ask the party to hunt Ve
 
 ## Summary
 
-The map showed us a single light that goes out when we walk away from it. The three told us why it has to be us, and Alustriel asked whether we would go.
+A map that had never shown anybody anything lit up when we walked in, and it goes dark when we walk away from it. The three told us why it has to be us, and Alustriel asked whether we would go.
