@@ -165,3 +165,5 @@ When the **user** says that a line sounds like AI, the line is wrong, whatever a
 4. Look for shapes that repeat: threes, matched halves, bullets with one skeleton.
 5. In an argument, ask of each reply: is this person trying to win a debate? Then rewrite it as somebody trying to get something, or to hurt.
 6. Leave everything in part 3 alone.
+7. **Before you cut a line for being neat, ask what the scene needs it for.** Two halves that make a choice plain ("either he notices, or he doesn't") may be the point of the speech. A person who repeats herself isn't keeping a rhythm.
+8. After a round of cuts, read each speaker's lines straight through. If somebody has become shorter and could now be anybody, put lines back.
