@@ -8,7 +8,7 @@
 > - Land in Alustriel Silverhand's workspace with all its gear, and with a bang.
 > - Tell the three what it heard, or keep that to itself.
 > - Meet Alustriel, Tasha and Mordenkainen.
-> - Give its names, and find out that the wizards have heard of some of the Wild Cards.
+> - Give its names, and find out that the wizards have heard of the Wild Cards.
 > - Tell the three about Vecna's Link, or keep it to itself.
 > - Ask where it is, what was done to it and how to get home.
 >
@@ -431,9 +431,9 @@ Then read the boxes below in the order they are in, whatever order the players s
 >
 > Twenty-six years ago, five people killed Strahd von Zarovich and freed Barovia. They were Hyalma Stonepond, Amanya, Ireena Kolyana, Ismark Kolyanovich and Dae Goltorah.
 >
-> - **The names they know:** Alustriel and Tasha have never met any of the five. They know what was done, and they know the names of Hyalma Stonepond, Amanya, Ireena Kolyana and Dae Goltorah.
-> - **The name they don't:** Ismark is Ireena's twin. He fought beside the others, and every account that the two women have seen leaves him out. Kas knows about him and doesn't say so.
-> - **Daelilah's mother** is Ireena. Nothing in Daelilah's name says so, and neither woman knows it.
+> - **The heroes:** Alustriel and Tasha have never met any of the five. To them the Wild Cards are Hyalma Stonepond, Amanya, Ireena Kolyana and Dae Goltorah.
+> - **Ismark:** They know him as Ireena's twin brother, a burgomaster's son from the village of Barovia, and a name in Barovian politics since Strahd fell. They don't know that he fought beside the others.
+> - **The families:** They don't know that Ismark married Dae Goltorah, or that Ireena is Daelilah's mother. Kas knows all of it and doesn't say so.
 > - **Barovian names:** Amanyova means Amanya's daughter, and Ismarkovich means Ismark's son. Neither is a surname.
 > - **Tasha** admires what those people did, and she begins to wonder why the spell found their children.
 > - **Alustriel** is honored, and more appalled each time. It ought to be funny, and she can't see that.
@@ -460,52 +460,37 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 
 If Daelilah gives only her first name, Tasha sees the sword on the floor. "That's Amanya's," she says. "Who's got Amanya's sword?" If somebody tells her, read the box from "It is an honor". If Daelilah has the sword on her, leave out the search and the sock.
 
-If anyone says that Ireena Kolyana is her mother, read the following aloud:
-
-> [!readaloud]
-> > "Ireena Kolyana?" asks Tasha. "And Amanya? You've got the pair of them?"
-> >
-> > "The pair of them," says Alustriel faintly, "and I have their daughter sitting on the bare floor."
-
 #### Ismarkovich
 
 > [!readaloud]
-> Alustriel turns to Rudolph with a smile all ready for him.
+> > "Ismarkovich," says Alustriel to Rudolph, and this time she is quicker. "Then you are Ismark's son."
 >
-> > "Ismarkovich," she says. "That is Barovian. So you are the son of..." She waits for it to come to her.
-> >
-> > "Ismark," says Tasha. "Somebody called Ismark."
+> Tasha has her notebook open and her pen ready.
 >
-> It goes quiet. The two of them look at each other.
->
-> > "Which one was Ismark?" Tasha asks her under her breath.
+> > "Ismark Kolyanovich?" she asks. "Ireena Kolyana's brother? The one in politics?" She shuts the notebook. "Oh. Right."
 > >
-> > "I do not know," Alustriel says, just as low. Then she faces Rudolph again and sits up very straight. "I am so sorry. I am sure that your father is a remarkable man. I am afraid that neither of us has heard of him."
+> > "I have seen his name on a good many treaties," Alustriel tells Rudolph, rather louder than she needs to, "and he has kept to every one of them. You would be surprised how few people do. I am very glad to have his son here."
 > >
-> > "Not once," says Tasha. "Who is he?"
+> > "He's human, though, isn't he?" Tasha is looking at Rudolph's ears. "Who's your mother?"
 
-The answer is up to Rudolph's player. If he or anyone else says that Ismark is Ireena Kolyana's brother, read the following aloud:
+The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read the following aloud:
 
 > [!readaloud]
-> > "Ireena Kolyana had a *brother*?" Tasha has her notebook out, and she is writing hard enough to tear the page. "There's pages and pages about her. Was he there? He was, wasn't he? He was there with her the whole time, and nobody ever wrote him down."
+> The notebook falls out of Tasha's hand, and she doesn't pick it up.
+>
+> > "Dae Goltorah," she says. "Dae Goltorah is your *mother*? She married the one in politics?"
 > >
-> > "I have known her name for years," Alustriel says to Rudolph, "and I never once heard his. He has been owed better than that. I will not forget it again."
-
-If he says that Ismark was there when Strahd died, and nobody mentions Ireena, read this one instead:
-
-> [!readaloud]
-> > "He was *there*?" Tasha has her notebook out, and she is writing hard enough to tear the page. "I've read everything there is about that night, and nobody's put him in it. Not one of them. How are you spelling Ismark?"
+> > "Tasha," says Alustriel, but she is staring at Rudolph too.
 > >
-> > "Then he has been owed better than that," Alustriel says to Rudolph, "and I will not forget his name again."
-
-If he names his mother, Dae Goltorah, read the following aloud:
-
-> [!readaloud]
-> > "Dae Goltorah's your mother?" asks Tasha. "Well, why didn't you start with that?"
+> > "Well, why did nobody say?" Tasha is feeling about on the floor for the notebook without taking her eyes off him. "I've read everything there is on those people. I know what Dae Goltorah had in her pockets. You'd think that somebody might have put in that she got married." She finds the notebook, sits back and looks at him all over again. "I pulled a face about your father just now. Forget I did that. What's he like?"
 > >
-> > "That name we do know," says Alustriel, and her shoulders come down. "I am very glad to have you here."
+> > "I owe him a letter as it is," Alustriel says faintly, to nobody. "I had not thought that it would be this one."
 
-If he lets it pass, Alustriel moves on. "You are very welcome, whoever he is," she tells him, and she can't quite look at him while she says it.
+If he doesn't say, Alustriel lets him off. "You need not answer her," she tells him. The two of them don't find out tonight that Ismark married Dae Goltorah.
+
+If a character says that Ismark fought Strahd too, it is news to both women. "He was there as well?" asks Tasha, and the notebook comes open again. "That isn't in anything I've read."
+
+If a character says that Ireena is Daelilah's mother, or that Daelilah and Rudolph are cousins, Tasha has the whole family in a moment. "So it's Amanya and Ireena Kolyana," she says to Daelilah, "and her brother's his father. You're all the one family." Alustriel looks from one cousin to the other and shuts her eyes.
 
 #### Belasco
 
@@ -534,7 +519,7 @@ If she says anything else, Tasha listens to all of it and asks one more question
 
 #### When It Adds Up
 
-Read this last, if at least two of the parents have been named. Tasha's list is whichever of the five have come up tonight, so add or leave out names to match. Tasha is lit up, Alustriel is mortified, and both of them forget for a moment that they aren't speaking.
+Read this last, if at least two of the four heroes' names have come up. Tasha's list is Stonepond, Amanya, Ireena Kolyana and Dae Goltorah, so add or leave out names to match. Tasha is lit up, Alustriel is mortified, and both of them forget for a moment that they aren't speaking.
 
 > [!readaloud]
 > Tasha gets to her feet and points at you with her pen, one after another.
@@ -555,7 +540,7 @@ Read this last, if at least two of the parents have been named. Tasha's list is 
 
 Tasha nearly said that Mordenkainen was lost in Barovia once. Alustriel told her so in confidence. If a character asks about it, Alustriel says that it isn't hers to tell, and Mordenkainen says that it's old business. It comes out in the **Three Jars** Event.
 
-If a player adds that Daelilah and Rudolph are cousins, or that Anya grew up with them, it is news to both women. Tasha writes it down.
+If a player adds that Anya grew up with the other two, Tasha writes that down as well.
 
 ### The First Questions
 
@@ -571,7 +556,7 @@ If a player adds that Daelilah and Rudolph are cousins, or that Anya grew up wit
 >
 > - Where the party is.
 > - Who they are.
-> - The Wild Cards, if they have come up, and who Rudolph's father is.
+> - The Wild Cards, if they have come up.
 > - What the spell did, and what they were arguing about.
 > - Whether Vecna knows about the party.
 > - The way home.
@@ -604,7 +589,7 @@ If a player adds that Daelilah and Rudolph are cousins, or that Anya grew up wit
 > >
 > > "I had hoped to meet them one day," says Alustriel, and she looks around at the state of the floor. "I had thought that I would be the one to go to them."
 
-If Rudolph asks, his father is the exception. "Not yours," Tasha tells him. "I'd never heard of yours before tonight."
+If Rudolph asks about his father, Alustriel answers him. "From his letters," she says, "and from the treaties. We have never met."
 
 > [!qna]**What did you do to us?**
 >
