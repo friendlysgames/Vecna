@@ -35,14 +35,14 @@ A few minutes have passed. There is bread, cheese, cold meat and a pot of someth
 > [!readaloud]
 > Alustriel pushes the bread to your side of the table and waits until everyone has somewhere to sit. Tasha takes the arm of a sofa, with her boots on the cushion. Mordenkainen stays on his feet near the archway to the workspace.
 >
-> > "Please eat, if you can manage it," says Alustriel. "Vecna means to unmake everything that there is, every world, and then make it again in whatever way pleases him. His followers force people to give up their secrets, and they send those to him. That is what he is building it with."
+> > "Please eat, if you can manage it," says Alustriel. "You need to know what this is. Vecna means to unmake every world there is, yours as well, and make them again to suit himself. His people force secrets out of whoever they can and send them to him, and he is building it out of those."
 
 If the party told the three about the cult in Neverwinter or the rite, read the following aloud as well. If they didn't, leave it out.
 
 > [!readaloud]
-> > "What you broke under Neverwinter was one rite," says Alustriel. "It was a dreadful one, and I am glad that it is broken. There are hundreds."
+> > "I am very glad that you broke that rite under Neverwinter," says Alustriel. "Please do not think that it is over, because there are hundreds more."
 > >
-> > "Hundreds that *she* knows about," Tasha tells you, with her mouth full.
+> > "Hundreds that *she's* found," Tasha tells you, with her mouth full. "There could be thousands, couldn't there? Is that all the cheese?"
 > >
 > > "Yes. Thank you," says Alustriel, without turning her head.
 
@@ -57,7 +57,7 @@ If Anya says so aloud, read the following aloud:
 >
 > > "You have read it?" she says. "I did not know that. What do you remember?"
 > >
-> > "No, all of it," says Tasha, who has slid off the arm of the sofa with her notebook open. "What did it look like, who wrote it, was there a diagram? Where is it now?"
+> > "Never mind what you remember, I want all of it," says Tasha, who has slid off the arm of the sofa with her notebook open. "What did it look like, who wrote it, was there a diagram? Where is it now?"
 > >
 > > "Anya," says Mordenkainen, much more slowly. "What did it say about how the thing is finished? And what did you make of it yourself?"
 >
@@ -86,19 +86,19 @@ If the party stayed in **S3: Workspace**, run the Event there, with the jars on 
 
 > [!qna]**What is he doing, and how long is there?**
 >
-> > "He is making ready to work one very great rite," says Alustriel. "When it is finished, there will be nothing left that he did not choose to put there."
+> > "He is preparing a very great rite," says Alustriel. "If he is allowed to finish it, everyone you know will be gone, and he alone will decide what there is instead."
 > >
-> > "Don't ask when, we don't know," says Tasha. "Soon. That's all you're getting, because it's all we've got."
+> > "And don't ask when," says Tasha. "We don't know! Soon, probably, unless he's slower than we think, and why would he be?"
 
 > [!qna]**Who is helping him?**
 >
-> > "He has generals," says Alustriel. "There are several, on different worlds, and each of them holds up a different part of the work."
+> > "He has generals," says Alustriel. "There are several of them on different worlds, and each one is keeping a part of his work standing."
 > >
-> > "Find them, get rid of them, the whole thing sags," says Tasha. "Only we can't find a single one. We've had weeks, three of us, and she'd had months before that! It's embarrassing."
+> > "Knock them out and the whole thing sags," says Tasha. "Only we can't find them, can we? Not one! Three of us, for weeks, and she'd had months on her own before that."
 
 > [!qna]**What is this thing on us? Can you take it off?**
 >
-> > "Never seen one," says Tasha, and leans in to look. "Never read of one. Another *Wish* might scrape it off you. Then there goes the only way in that anybody's got. Is that what you want?"
+> > "Never seen one," says Tasha, and leans in to look. "Never read of one either, and I've read... come here a minute. Another *Wish* might scrape it off you. Only that's the one way in that anybody's got, gone. Do you want it off or don't you?"
 > >
 > > "If you ask me to, I will cast it," says Alustriel. "I would like you to sleep on it first."
 > >
@@ -114,7 +114,7 @@ This answer leads straight into **Three Jars on the Table**.
 
 > [!qna]**Can we go home?**
 >
-> > "Yes, whenever you say," says Alustriel. "Would you hear where he thinks you are needed first? After that I will ask you properly."
+> > "Of course you can, whenever you say," says Alustriel. "Please look at what Mordenkainen has brought back before you decide, and then I will ask you properly."
 
 ### Three Jars on the Table
 
@@ -123,7 +123,7 @@ Describe all three jars to the players as if everybody in the room sees the same
 > [!readaloud]
 > Mordenkainen brings three glass jars out of a leather bag, each with its stopper sealed in wax, and lines them up on the low table. The first is half full of fine gray ash. The second holds water that slops from side to side and goes on slopping after the jar has been put down. In the third lies a twist of gray silk, about as thick as a finger.
 >
-> > "I followed the stolen secrets to three places, and the trail stopped in each of them," he says. "I brought something back from every one. The ash is from a burnt temple on a dead world, and that is seawater. The third was a passage deep in the Underdark, under the Sword Coast, where the trail was strongest. I found only bare rock there. There should have been something else, so I scraped up whatever was on the floor."
+> > "The stolen secrets led to three places, and at each of them the trail stopped," he says. "There's something here from all three. That ash is out of a burnt temple on a dead world, and that's seawater. The third place was a passage under the Sword Coast, deep in the Underdark, and the trail was strongest there. There ought to have been something at the end of it. It was bare rock, so I scraped up whatever was on the floor."
 > >
 > > "You went all the way down there and brought us back dirt off the floor?" says Tasha. "What the fuck are we meant to do with that?"
 
@@ -194,7 +194,7 @@ When the players have told her enough, or run out, read the following aloud:
 >
 > > "That's a spider," she says. "That's off a spider. If one bit of its leavings is as fat as your finger, I don't want to think about the arse it came out of. And I can't see it! I could walk straight into the thing!"
 > >
-> > "We could stand in the right cave," says Alustriel slowly, "all three of us, and think it empty."
+> > "We could be standing right beside it," says Alustriel slowly, "all three of us, and never know."
 > >
 > > "They'll see it," says Mordenkainen, and nods at you. "There's a house of Lolth's people near that passage, a hidden one, called Web's Edge. They start there."
 > >
@@ -208,7 +208,7 @@ When the players have told her enough, or run out, read the following aloud:
 
 > [!qna]**Why can we see it?**
 >
-> > "The thing on you," says Tasha, still writing. "His stuff's hidden from everybody else, and you've got a bit of it stuck to you. Obviously."
+> > "It's that thing on you, isn't it?" says Tasha, still writing. "His stuff's hidden from everybody else, me included, which is bloody stupid, and you've got a bit of it stuck to you."
 
 > [!qna]**Are you sure that it's there?**
 >
@@ -334,9 +334,9 @@ Use this if the characters ask for something in return. Read the following aloud
 > [!readaloud]
 > Alustriel hears you to the end before she answers.
 >
-> > "I have no pay to offer you," she says. "You may have this house for as long as you need a bed, with everything in the library. There are cabinets in the other room, and each of you may borrow one thing from them."
+> > "I have nothing to pay you with," she says. "You may stay in this house for as long as you need a bed, and use whatever is in the library. There are cabinets in the other room, and each of you may borrow one thing from them."
 > >
-> > "Leave the green shoe alone," says Tasha.
+> > "Not the green shoe," says Tasha. "Don't borrow it, don't try it on, don't even... just leave it where it is."
 
 The loan is made in the **One Night** Event. Alustriel agrees to send word to anyone at home, and to try to take the Link off them when Vecna is finished. She refuses a demand for money, because she has none to offer for this. Once she has answered, read the box under **Yes**.
 
@@ -353,7 +353,7 @@ Alustriel means what she said. Read the following aloud:
 >
 > She goes to the marble platform and raises both hands. The air above it splits open, and you can smell the sea and the chimney smoke of Neverwinter. She takes a plain brass curtain ring off her finger and holds it out to you.
 >
-> > "If you should want to come back, hold this up and say my name," she says. "Wherever you are. I will open the way."
+> > "If you change your mind, hold this up and say my name," she says. "It does not matter where you are. I will open the portal for you."
 
 The portal takes the party back to Neverwinter. That night, read the following aloud to all the players:
 
@@ -384,9 +384,9 @@ This comes out once the party has agreed to go. If they agree at breakfast or af
 > [!readaloud]
 > Mordenkainen comes back through the archway carrying a dome of dark metal, with long silver chimes trailing from its underside. They ring softly against each other as he walks. He sets it down in front of Alustriel, and she lifts it and holds it out to you.
 >
-> > "This belongs to me, and now I am giving it to you," she says. "It is called the *Chime of Exile*. It can send a creature away from the world that it is standing on. I want you to keep it for Vecna, at the very end, when those who hold him up are gone."
+> > "I want you to have this," she says. "It is mine, and it is called the *Chime of Exile*. It can send a creature off the world that it is standing on. Please save it for Vecna, for the very end, once his generals are gone."
 > >
-> > "And don't play with it," says Tasha.
+> > "And don't piss about with it," says Tasha. "It goes once and then nothing till dawn, so if you waste it on a rat..."
 
 > [!gamemaster]**Chime of Exile**
 >
@@ -405,7 +405,7 @@ Run this once the party has agreed to go or put off its answer. If they went hom
 >
 > > "There are beds upstairs," she says. "Take whichever you like. If you cannot sleep, come down, because I shall be awake."
 > >
-> > "Don't come knocking on mine," says Tasha.
+> > "Don't knock on my door," says Tasha. "I won't be asleep either, I've got all these notes, so don't."
 >
 > Mordenkainen has spread his map out again, and he's measuring something on it with his thumb.
 
