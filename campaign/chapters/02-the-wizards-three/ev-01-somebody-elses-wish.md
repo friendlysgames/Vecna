@@ -271,7 +271,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again. I
 > >
 > > "I called on her father once, years ago, and she was there," he says. "No, I can't tell you why she's here. It's odd."
 > >
-> > "Well, that's no use to anybody." The woman in the hat is frowning at Anya. "Why *her*?"
+> > "That's no use to anybody." The woman in the hat is frowning at Anya. "Why *her*?"
 >
 > Mordenkainen has already gone back to Anya.
 >
@@ -441,7 +441,7 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 >
 > She stops. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, emptying packs onto the floor. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
 >
-> > "This is Amanya's," she says. "It's the Sunsword, and that one keeps it in a *bag*." She turns around to Daelilah with it. "What are you doing here? That spell should never have gone near you!"
+> > "This is Amanya's," she says. "It's the Sunsword, and it was in a *bag*." She turns around to Daelilah with it. "What are you doing here? That spell should never have gone near you!"
 > >
 > > "Gently, Tasha," says Alustriel, rather hoarsely. "Daelilah, where is your father tonight?"
 
@@ -475,7 +475,7 @@ The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read t
 
 If he doesn't say, Alustriel tells him that he needn't, and the two women don't find out tonight.
 
-If it comes out that Ireena is Daelilah's mother, that Daelilah and Rudolph are cousins, or that Ismark fought Strahd too, neither woman knew it. "Oh, good, there's more," says Tasha, and she writes it down.
+If it comes out that Ireena is Daelilah's mother, that Daelilah and Rudolph are cousins, or that Ismark fought Strahd too, neither woman knew it. "There's *more*?" says Tasha, and she writes it down.
 
 #### Belasco
 
@@ -550,7 +550,7 @@ Mordenkainen listens to whatever the characters tell him and asks nothing more. 
 > >
 > > "They did not ask to be here," says Alustriel.
 > >
-> > "Well, I didn't put it on them. Stand still." Tasha is walking around you to see you from the back. "I want to know what it is. Is it on all of them?"
+> > "I didn't put it on them. Stand still." Tasha is walking around you to see you from the back. "I want to know what it is. Is it on all of them?"
 > >
 > > "Did it hurt you?" Alustriel asks you.
 >
@@ -598,7 +598,7 @@ Use this once the Wild Cards have come up and a character explains it, or has ex
 > Alustriel, Tasha and Mordenkainen have shared this house for weeks, and a few minutes ago they said things to each other that they can't take back. They are still raw. They want the same thing, and they don't trust each other's judgment about how to get it. More than one of them may answer the same question, and they contradict each other.
 >
 > - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants to put right what was done to the party, and she can't stop thinking about the prisoners. She chose the night, and she holds herself to blame. She is kind to the characters. She is short with Tasha, and talks to her without looking at her. If the names have come out, she is afraid of what she has brought these people into. If a character asks her whose fault the spell was, she says that it was hers.
-> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. Nearly everything else bores her. She is rude to the characters, answers them with her eyes on her notebook, and finishes their sentences if they're slow. She does answer, because she thinks it stupid to keep facts from people. She never uses a character's name. She says "you", "that one", or whatever they were busy with when the spell took them ("the one with the fork"). What the spell found on them does interest her, and then she forgets to be rude and talks fast. If the names have come out, she keeps going back to why it was these ones. What Alustriel said to her hurt, and she doesn't mention it. She offers no sympathy, and she doesn't mock anyone for being hurt or frightened.
+> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. Nearly everything else bores her. She is rude to the characters, answers them with her eyes on her notebook, and finishes their sentences if they're slow. She does answer, because she thinks it stupid to keep facts from people. She never uses a character's name. She says "you", "that one", or whatever they were busy with when the spell took them ("the one with the fork"). What the spell found on them does interest her, and then she forgets to be rude and talks fast. If the names have come out, she keeps going back to why it was these ones. What Alustriel said to her hurt, and she doesn't mention it. She offers no sympathy, and she doesn't mock anyone for being hurt, frightened or half dressed.
 > - **Mordenkainen** (Chaotic Neutral, Human, he/him) wants to get on to what happens next. He is civil if a character speaks to him, and he won't discuss himself or the scrying. He is Kas (Neutral Evil, Human vampire), and nothing here shows it.
 >
 > Conversation topics the three are willing to discuss include:
