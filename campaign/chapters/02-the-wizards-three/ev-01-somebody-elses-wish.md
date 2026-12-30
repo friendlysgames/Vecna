@@ -579,7 +579,7 @@ Run this if the characters lie, dodge the question or say nothing. Tasha doesn't
 > >
 > > "You do not have to say tonight," Alustriel tells you.
 > >
-> > "No, take your time," says Tasha. "He might be following it here this minute, but you take your time."
+> > "The most powerful lich to ever exist," says Tasha, "who for all we know is trying to become god of the multiverse, might start knocking at your front door any minute. But please, do take your fucking time."
 
 If a character tells them now, run **If a Character Tells Them**. Tasha has worked out already that the spell found something on them, so start the second box there at "They did not ask to be here". If nobody does, go on to **The First Questions**.
 
