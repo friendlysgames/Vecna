@@ -431,7 +431,7 @@ Then read the boxes below in the order they are in, whatever order the players s
 >
 > Twenty-six years ago, five people killed Strahd von Zarovich and freed Barovia. They were Hyalma Stonepond, Amanya, Ireena Kolyana, Ismark Kolyanovich and Dae Goltorah.
 >
-> - **What they know:** Alustriel and Tasha have never met any of the five. To them the heroes are Hyalma Stonepond, Amanya, Ireena Kolyana and Dae Goltorah. Ismark is Ireena's twin brother, a burgomaster's son and a name in Barovian politics.
+> - **What they know:** Alustriel and Tasha have never met any of the five. To them the heroes are Hyalma Stonepond, Amanya, Ireena Kolyana and Dae Goltorah. They know Ismark only as Ireena's twin brother and the Burgomaster of Barovia, with a seat on the Council of Berez that governs the country.
 > - **What they don't:** Ismark fought beside the others and married Dae Goltorah, and Ireena is Daelilah's mother. Kas knows all of it and doesn't say so.
 > - **Barovian names:** Amanyova means Amanya's daughter, and Ismarkovich means Ismark's son. Neither is a surname.
 > - **What it does to them:** Each name worries both women more. Tasha gets quicker and sharper, because she wants the missing piece. Alustriel is afraid of what she has brought these people into.
@@ -458,7 +458,7 @@ If Daelilah gives only her first name, Tasha finds the sword anyway. "That's Ama
 #### Ismarkovich
 
 > [!readaloud]
-> > "Ismarkovich," Alustriel says back to Rudolph. "You are Ismark Kolyanovich's son. I know his name from a good many treaties."
+> > "Ismarkovich," Alustriel says back to Rudolph. "Then your father is Ismark Kolyanovich, the Burgomaster of Barovia. He sits on the Council of Berez."
 > >
 > > "So he's politics. He wasn't one of the Wild Cards," says Tasha, but she doesn't leave it there. "He's Ireena Kolyana's brother, though, and she was." She has noticed Rudolph's ears. "And he's human, so who's your mother?"
 
@@ -565,7 +565,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 > >
 > > "I have never met them either," says Alustriel. "The first that they hear from me will be that I have their children, and that Vecna had a hold on them before I did."
 
-If Rudolph asks about his father, Alustriel answers him. "Only from the treaties," she says, "and from what people say of him. We have never met."
+If Rudolph asks about his father, Alustriel answers him. "Only by his name on the council's treaties," she says. "We have never met."
 
 > [!qna]**What did you do to us?**
 >

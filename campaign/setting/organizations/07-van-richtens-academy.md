@@ -16,13 +16,15 @@ The school was founded after Strahd von Zarovich, the vampire who ruled Barovia,
 
 Argynvostholt was a fortress before it became a school. Barovia is the land where the Wild Cards defeated Strahd, so the Academy stands on the ground of their victory. A portal can be opened from Sigil to the Academy, and anyone who steps through arrives on the school's grounds.
 
+The land around the Academy is a confederation of towns and villages, governed by the Council of Berez. The burgomasters sit on the council by inheritance, alongside other leading people from each place who hold no rule there. The town of Barovia was still a village when Strahd fell, and it has grown in the generation since.
+
 ## Staff
 
 **Hyalma Stonepond** is the Dean and Archivist. Scholarly but kind, Hyalma is one of the original heroes who defeated Strahd.
 
 The Headmistress, **Dae Goltorah**, is an original Wild Card, sharp-witted and strategic.
 
-**Ireena Kolyana**, a professor of history, is compassionate and wise. Her twin brother, **Ismark Kolyanovich**, is the Master-at-Arms, a retired warrior who is gruff but loving.
+**Ireena Kolyana**, a professor of history, is compassionate and wise. Her twin brother, **Ismark Kolyanovich**, is the Master-at-Arms, a retired warrior who is gruff but loving. He is also Burgomaster of the town of Barovia, as his father was before him, which gives him a seat on the Council of Berez.
 
 **Amanya**, warm and encouraging, is another Wild Card on the staff.
 
