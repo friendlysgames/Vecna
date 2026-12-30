@@ -69,7 +69,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 
 - **Surrender.** If Alustriel told them, Lolth's followers who **aren't drow** lay down their weapons when their leader drops, on a character's call. **Drow are pure fanatics and never surrender** (user ruling). Driders, demons and spiders fight on too.
 - **The leash.** If Tasha told them: the summoner (W3) holds her demon by Concentration. When that ends, the demon stays, attacks her first, and leaves alone anyone who hasn't harmed it. Build W3 so that this holds.
-- **The passage.** 300 paces from its mouth to bare rock, with swept dust in front of a door that can't be seen.
+- **The passage.** 300 paces from its mouth to bare rock, with the floor swept in front of a door that can't be seen.
 - **Finding: It Feels the Web** may already be marked from the library. A DC 15 check there also says that it goes for whoever touched the web last.
 - **The Link Is Gone** may be marked for a character, for good. Every room with something of Ker-arach's in it needs a line for that.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
