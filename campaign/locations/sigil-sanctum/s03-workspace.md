@@ -49,11 +49,15 @@ When the party first has a quiet moment in the room, read the following aloud:
 If a character helps themselves to an item before Alustriel has offered, she has noticed. She brings it up the next time that they speak, and the item counts as that character's loan. Read the following aloud:
 
 > [!readaloud]
+> Alustriel stops the character on the way past and says:
+>
 > > "I see that you have found something in the cabinets. I meant to offer you one, so please keep it. I would only ask that you come to me first another time. Some of those are not safe to pick up."
 
 If what they took is the *Chime of Exile* or is rarer than Rare, she asks for it back, and the character can still borrow something else. Read the following aloud:
 
 > [!readaloud]
+> Alustriel holds out her hand and says:
+>
 > > "I am afraid that I need that one returned, please. Come and choose another with me later, and I will tell you what they do."
 
 If the character won't give it back, she doesn't argue. She has it back in its cabinet by magic before the next Event begins, and she never speaks of it.
