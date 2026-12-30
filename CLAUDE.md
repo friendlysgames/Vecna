@@ -178,6 +178,7 @@ Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encou
 
 - Develop on the branch the session names. Commit with a message that says why the change was made.
 - Open a pull request into the default branch every time an agent finishes working, whatever it produced: a first draft, a polish pass, a consistency fix (user ruling). Commit and push the agent's finished files, open the PR, then merge it. Do not batch several agents into one PR. No need to wait to be asked.
+- **The order for every page** (user ruling, session 12): the writer agent, then a PR and merge, then the prose checker agent (`prose-polisher`), then a PR and merge. The checker applies its own fixes, dialogue included. It fixes real faults and leaves what works alone. The page goes to the user for approval after the second merge.
 - Every pull request Claude opens is merged by Claude straight away (merge commit, into the default branch). The user authorized this. It covers only PRs Claude opened, never anyone else's.
 - Do not commit generated output (`docs/index.html`).
 
