@@ -65,6 +65,15 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Two versions are needed.** If Anya has already said in Event 1 what her father did, Kas has heard it.
 - **The *Wish*:** Alustriel's own clauses brought the party to her house. A player may have worked that out from the sheet in S3.
 
+### Notes for the Underdark, from writing Event 3
+
+- **Surrender.** If Alustriel told them, drow guards and soldiers lay down their weapons when their leader drops, on a character's call. Priestesses, driders, demons and spiders fight on.
+- **The leash.** If Tasha told them: the summoner (W3) holds her demon by Concentration. When that ends, the demon stays, attacks her first, and leaves alone anyone who hasn't harmed it. Build W3 so that this holds.
+- **The passage.** 300 paces from its mouth to bare rock, with swept dust in front of a door that can't be seen.
+- **Finding: It Feels the Web** may already be marked from the library. A DC 15 check there also says that it goes for whoever touched the web last.
+- **The Link Is Gone** may be marked for a character, for good. Every room with something of Ker-arach's in it needs a line for that.
+- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
+
 ### Open note: when Tasha uses somebody's name
 
 She calls no character by name until they have earned it (user ruling). **When and how is left open on purpose:** "leave it as a note, we'll figure it out as we go." An idea to come back to, not a ruling: one character at a time, each for something they did. Track who has earned it once somebody does.
