@@ -112,7 +112,7 @@ Pause, and then read the second box aloud. Tasha's temper gets away from her as 
 >
 > She puts her hand down flat on the map, right under his pen. The nib runs up onto her knuckle and stops there.
 >
-> > "Yes, I know I agreed." She's getting louder. "One look, you said, one look and he'd be on to us! So tonight he's noticed, and you knew he would, you've had us bang on his fucking front door. Or, and hear me out, I could have been looking for him this whole time. Which one fucking is it?"
+> > "Yes, I know I agreed." She's getting louder. "Either he notices when somebody pokes about, so he noticed tonight, we were all over him! Or, and hear me out, he doesn't. And if he doesn't, I could have been looking for him this whole time! Which one fucking is it?"
 > >
 > > "We go on to the next thing," says the bald man. "Move your hand."
 > >
