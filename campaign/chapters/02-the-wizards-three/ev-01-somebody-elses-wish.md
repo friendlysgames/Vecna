@@ -471,7 +471,7 @@ The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read t
 >
 > She has moved, and she's standing between all of you and the archway. Tasha goes along your faces one after another, and then she does it again from the other end.
 >
-> > "Right," she says. "Who's next?"
+> > "Go on, then, who's next?" she says. "Let's get it over with."
 
 If he doesn't say, Alustriel tells him that he needn't, and the two women don't find out tonight.
 
@@ -482,7 +482,7 @@ If it comes out that Ireena is Daelilah's mother, that Daelilah and Rudolph are 
 Tasha turns to Morana next, whether or not Morana has given her name. "And whose are you?" she asks. She is looking for the pattern. If Morana says that her father served Strahd, read the following aloud:
 
 > [!readaloud]
-> > "Barovia again," says Tasha.
+> > "Barovia *again*," says Tasha.
 >
 > Her eyes meet Alustriel's, past Morana's shoulder. Alustriel moves over until she's directly in front of Morana.
 >
@@ -492,30 +492,30 @@ If Morana says nothing, Alustriel tells Tasha to let her alone, and Tasha does. 
 
 #### When It Adds Up
 
-Read this last, if at least two of the characters have turned out to be family of the four heroes. If not, go on to **The Question**. The two women need each other to think it through, and they forget for a moment that they aren't speaking.
+Read this last, if at least two of the characters have turned out to be family of the four heroes. If not, go on to **The Question**. The two women need each other to think it through, and they forget for a moment that they aren't speaking. Read Tasha louder with every line. She's nearly out of patience with the whole day by the time she turns on Mordenkainen.
 
 - **Tasha's list:** Change it to match what has come up. If Rudolph gave his family name but not his mother's, she says "that one's Ireena Kolyana's nephew" in place of "that one's Goltorah's".
 - **If somebody has said how the Academy came to send them:** Skip the box, use **How They Came to Be Together** and go on to **The Question**.
-- **If a character has told the three about the cult:** Leave out "The spell may have gone wrong" and the start of Tasha's answer, and pick it up at "Does he even care who killed Strahd?" End the box when Mordenkainen is picking up paper.
+- **If a character has told the three about the cult:** Leave out "The spell may have gone wrong" and the start of Tasha's answer, and pick it up at "Does he even care who killed Strahd?" End the box when Mordenkainen goes back to picking up paper.
 
 > [!readaloud]
 > Tasha is walking up and down among the packs.
 >
-> > "That one's Stonepond's," she says. "That one's Amanya's, that one's Goltorah's. One, fine, that could be luck. How do we go after *him* and get the Wild Cards' bloody children?"
+> > "That one's Stonepond's," she says. "That one's Amanya's, that one's Goltorah's. One, fine, that could be luck, it's been that sort of day. But this many? We throw a *Wish* at *him*, and what do we get? The Wild Cards' bloody children, all over the floor!"
 > >
 > > "The spell may have gone wrong," says Alustriel.
 > >
-> > "What, that wrong? It could only bring what's..." Tasha comes to a halt in front of Alustriel. "Does he even care who killed Strahd? You've had your nose in his business longer than I have. Does he go in for families?"
+> > "What hasn't, today?" There's a boot in Tasha's way, and she kicks it under the desk. "It can't go *that* wrong. I read it, you read it, you never stopped reading it! It could only bring what's..." She comes to a halt in front of Alustriel. "Does he even care who killed Strahd? You've had your nose in his business longer than I have. Does he go in for families? Does he collect them? Give me *something*!"
 > >
 > > "I have never seen it," says Alustriel. "What am I to tell their parents?"
 > >
-> > "It's all Barovia, though, isn't it? It's Barovia every time." Tasha twists around to look for Mordenkainen. "What's he want with it? You'd know, you were there when you..."
+> > "Tell them what you like! It's all Barovia, isn't it? It's Barovia every time one of them opens their mouth!" Tasha rounds on Mordenkainen, who is over at the desk picking up paper. "Will you leave that *alone*? What does he want with the place? You'd know, you were there when you..."
 > >
 > > "*Tasha!*" snaps Alustriel.
 >
-> Tasha shuts her mouth. After a moment she takes an interest in the ceiling, while Alustriel looks at the floor. Mordenkainen is over at the desk, picking up paper.
+> Tasha shuts her mouth. She sits down on the nearest pack and pulls her hat down over her eyes. Alustriel looks at the floor, and Mordenkainen goes back to picking up paper.
 >
-> > "Well, somebody's got to ask them," says Tasha.
+> > "Well, somebody's got to ask them," says Tasha, from under the hat. "It had better not be me."
 > >
 > > "I know," says Alustriel. It takes her a little while to get her voice down again. "I will do it."
 
