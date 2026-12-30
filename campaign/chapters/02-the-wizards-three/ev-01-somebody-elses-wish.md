@@ -198,7 +198,7 @@ They have just laid hands on a god's possessions, and now there are strangers in
 >
 > The bald man's pen goes right across his map, from one side to the other. The silver-haired woman has grabbed the nearest arm with both hands. She looks to see whose it is, finds the woman in the hat on the other end of it, and lets go.
 >
-> Then all three of them are coming around the desk at once, the silver-haired woman straight through the ink that's running off the edge.
+> Ink from the spilled inkwell is dripping off the desk into a puddle on the floor. All three of them come hurrying around to you, and the silver-haired woman's gown trails right through it.
 >
 > > "Who are you?" she demands. "How did you get in? This house is locked."
 > >
@@ -208,11 +208,14 @@ They have just laid hands on a god's possessions, and now there are strangers in
 
 Before anyone else answers, turn to Anya's player and run **Anya Recognizes Mordenkainen** below.
 
-After that, pause for anyone else's answer. Any of the three will listen to it. Go on to **The Question**, whatever the characters say, and if they say nothing. If a character has told them here about the cult in Neverwinter, the rite, the vision or the Link, stop when Alustriel has sat down, leave out what she asks, and go to **If a Character Tells Them**. A character who only repeats what they overheard or read on the sheet hasn't told them any of that.
+After that, pause for anyone else's answer. Any of the three will listen to it. Then run **The Question** from the top, whatever the characters say, and if they say nothing.
 
 ### Once They Have Landed
 
-Use whichever of these the characters call for. The mood turns at one moment, when Tasha says "Nobody sent that" in **The Question**. Before it, the three believe that Vecna sent these people. After it, they know that they have dragged strangers out of their evening. Each part says where that makes a difference, and none of them can turn into a fight.
+Use whichever of these the characters call for. None of them can turn into a fight. What the three allow depends on whether Tasha has said "Nobody sent that" yet, in **The Question**:
+
+- **Before it:** The three believe that Vecna sent these people. Nobody may leave, and nobody is helped.
+- **After it:** They know that they have dragged strangers out of their evening. The archway is open, and the hurt are seen to.
 
 #### Anya Recognizes Mordenkainen
 
@@ -231,7 +234,7 @@ Ask her player what Anya does. Mordenkainen doesn't know her on sight. Until she
 >
 > - **What Kas knows:** He knows about the visit and what she asked, because the real archmage told the story at Alustriel's table years ago and Alustriel has repeated it to him. Nobody has told him how the archmage answered. He doesn't bring up the question or the answer.
 > - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas has never heard of it. When Alustriel asks if he means "that Hyalma", he says yes without knowing what she's talking about, and covers it by looking after Anya. Don't point it out.
-> - **What he gets from it:** His warmth is brief and convincing. It is also useful to him, because knowing one of the strangers vouches for the rest. He had no hand in Anya's coming to carry the Link, so when he says that it's odd, he means it.
+> - **What he gets from it:** His warmth is brief and convincing. It is also useful to him, because knowing one of the strangers gives him a reason to trust the rest later. He had no hand in Anya's coming to carry the Link, so when he says that it's odd, he means it.
 > - **Alustriel** knows Hyalma's name very well. The real Mordenkainen has told her all about his student and what Hyalma did for him in Barovia, so the name stops her, and she asks him outright if it's the same man. When all he says is yes, she lets it drop, because she thinks that Barovia hurts him. What she knows comes out in the **Three Jars** Event.
 > - **Tasha** knows the name too, because Hyalma was one of the Wild Cards, the five who killed Strahd von Zarovich. She wants to know what his daughter, of all people, is doing on this floor. She doesn't suspect Mordenkainen of anything.
 > - **The Wild Cards:** Kas knows perfectly well who they are. He says as little about them as he can, here and in **Names**.
@@ -244,9 +247,10 @@ What happens next depends on what Anya does:
 - **She brings up the question she asked as a girl:** Read the first box if you haven't yet. He knows what she asked, and he can repeat it if she tests him. If she asks what he answered, he turns it around. "You've had years to work on it," he tells her. "What do you think now?" Read the second box when she has answered.
 - **She brings up Barovia or the staff:** Read the first box if you haven't yet. "Not now," he says. "Another time, when we can sit down to it." If she says what her father did there, he gives no sign that it's news to him. Alustriel asks the party something else at once, to spare him. The subject comes back in the **Three Jars** Event. Read the second box and go on.
 - **She shows that she heard the row:** The three are too busy to take it in. Go on as the other bullets say, and use **A Character Says What They Heard** after **The Question**.
+- **She vouches for the others:** Read the two boxes below if you haven't yet. Mordenkainen hears her out and still wants to know who sent them. It doesn't open the archway, and it doesn't get anyone helped sooner.
 - **She does anything else, or says nothing to him:** Go back to **Out of the Air**. If she speaks to him later in the Event, come back to these bullets then.
 
-If Anya has stood up by now, leave out his kneeling down and getting up again.
+If Anya has stood up by now, leave out his kneeling down and getting up again. If Tasha has said "Nobody sent that" already, use whatever names have been given, and leave out "Who's got you into this?", "Who'd send *his* daughter at us?" and his last speech.
 
 > [!readaloud]
 > The bald man turns his head and looks at Anya properly. He gets down on one knee among the packs and lowers his voice.
@@ -284,18 +288,20 @@ When her player has answered, or if they don't, read the following aloud:
 >
 > > "That's one of you," he says. "It doesn't tell me who sent you."
 
-It takes some of the heat out of the room, but it doesn't answer the question. From here on, say "Mordenkainen" wherever a box says "the bald man". Go back to **Out of the Air** for anyone else's answer, and then on to **The Question**. If this comes later in the Event, use whatever names have been given and leave out his last speech.
+It takes some of the heat out of the room, but it doesn't answer the question. From here on, say "Mordenkainen" wherever a box says "the bald man". Go back to **Out of the Air** for anyone else's answer, and then on to **The Question**. If you have run that already, go back to wherever the Event had got to.
 
 #### A Character Draws a Weapon or Casts a Spell
 
-None of the three minds a drawn weapon or steps back from it. A spell that harms no one works as normal, unless it would take somebody out of the room (see **A Character Tries to Leave**). If a character draws a weapon after "Nobody sent that", Tasha glances at it and goes on talking. If it happens before, read the following aloud:
+A spell that harms no one works as normal, unless it would take somebody out of the room (see **A Character Tries to Leave**).
+
+**A drawn weapon:** None of the three minds it or steps back from it. After "Nobody sent that", Tasha glances at it and goes on talking. Before, read the following aloud:
 
 > [!readaloud]
 > The woman in the hat gives the weapon a quick look and goes back to your face.
 >
 > > "Did he give you that?" she asks. "No, keep hold of it, I don't mind. I only want to know if you came from him. Did you?"
 
-If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop. Read the following aloud, whether it happens before or after:
+**An attack, before or after:** Don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop, and the Event goes on from where it was. Read the following aloud:
 
 > [!readaloud]
 > The air in front of you turns solid. You can still see through it, but every sound from the other side has gone flat, like talk behind a closed window. The silver-haired woman is standing just beyond it with one arm held out. Her voice is quite level.
@@ -306,14 +312,19 @@ If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* u
 
 This room has no door to the street. The only way out is the open archway, and it leads to **S2: Parlor**.
 
-**Before "Nobody sent that":** Nobody leaves. When a character makes for the archway, Mordenkainen closes it with a *Wall of Force*, as a matter of course. If a character uses a spell or a magic item to get out of the room, one of the three stops it with *Counterspell*, and the slot or charge isn't expended. Kas knows perfectly well that nobody sent the party, but Mordenkainen would shut the way out, and it suits Kas to keep them here. Read the following aloud:
+**Before "Nobody sent that":** Nobody leaves.
+
+- **By the archway:** Mordenkainen closes it with a *Wall of Force* before the character gets there.
+- **By magic:** One of the three stops it, whatever it is, and nothing that the character used is expended. For a spell or a magic item, that is a *Counterspell*. Mordenkainen closes the archway as well.
+
+Kas knows that nobody sent the party, but it suits him to keep them here. Either way, read the following aloud:
 
 > [!readaloud]
 > The bald man points at the archway. The air in it shuts with a thump, like the lid of a heavy chest. You can still see the room on the other side.
 >
 > > "That stays shut till one of you answers me," he says.
 > >
-> > "You have my word that you will come to no harm," says the silver-haired woman. "But this house has been a secret for a very long time, and I must know who you are before you leave it."
+> > "You have my word that you will come to no harm," says the silver-haired woman. "I cannot let you leave until I know who you are."
 
 Go straight on to **The Question**, where the archway opens again.
 
@@ -328,9 +339,14 @@ She follows as soon as she has seen to the others. If the character stays in the
 
 #### A Character Is Badly Placed
 
-**Before "Nobody sent that":** The three help nobody, however hurt they are, because they want to know first whose side these people are on. If a character asks for help or points out somebody who is hurt, Alustriel looks at the injury and puts the question first. "I can see that," she says, "and I will come to it. First tell me who sent you." The spell harmed no one, so any injury is one that the character had already, and nobody dies of it in the minute that the questions take. The characters can use their own healing at any time.
+**Before "Nobody sent that":** The three help nobody, however hurt they are, because they want to know first whose side these people are on. If a character asks for help or points out somebody who is hurt, Alustriel looks at the injury and puts the question first. "I can see that," she says, "and I will come to it. First tell me who sent you." Then go on to **The Question**. Anya waits for the potion like everyone else, even though Mordenkainen has asked if anything is broken. The spell harmed no one, so any injury is one that the character had already, and nobody dies of it in the minute that the questions take. The characters can use their own healing at any time.
 
-**After it:** This is the first thing that Alustriel does once she knows. Run it in the middle of **The Question**, before she sits down, for anyone who was hurt, undressed, soaked or half asleep when the spell took them. If a character is only hurt, go straight to the potion. For anyone else, she fetches a blanket from the parlor. Mordenkainen turns his back without being asked. Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
+**After it:** Run this in the middle of **The Question**, before Alustriel sits down.
+
+- **Undressed, soaked or half asleep:** Start with the blanket.
+- **Only hurt:** Go straight to the potion. There is one, and it goes to whoever is worst hurt.
+
+Alustriel fetches the blanket from the parlor. Mordenkainen turns his back without being asked. Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
 
 > [!readaloud]
 > A thick gray blanket arrives in front of you. The silver-haired woman is on the other end of it, holding it out at the full stretch of her arms with her face turned to the wall.
@@ -342,7 +358,7 @@ If the character says no, she shuts her eyes, nods several times, and needs a mo
 > [!readaloud]
 > The silver-haired woman takes the stopper out of a small bottle for you, and it rattles on the glass all the way up the neck.
 >
-> > "This is for the pain," she says. "Drink all of it. I can do more for you in a minute."
+> > "This is for the pain," she says. "Drink all of it."
 
 #### A Character Says What They Heard
 
@@ -387,14 +403,16 @@ If Mordenkainen has shut the archway, read the following aloud:
 >
 > > "We should not have shut you in," she tells you. "It will stay open now."
 
-If anyone is hurt, undressed, soaked or half asleep, run **A Character Is Badly Placed** now, blanket first and then the potion. When they have been seen to, or if nobody needs it, read the following aloud:
+If anyone is hurt, undressed, soaked or half asleep, run **A Character Is Badly Placed** now.
+
+When they have been seen to, or if nobody needs it, Alustriel sits down. If a character has already told the three about the cult in Neverwinter, the rite, the vision or the Link, stop when she has sat down, leave out what she says, and go to **If a Character Tells Them**. A character who has only repeated what they overheard or read on the sheet hasn't told them any of that. Read the following aloud:
 
 > [!readaloud]
 > The silver-haired woman sits down on the floor among your things, gown and all, so that her face is level with yours.
 >
 > > "I will answer anything that you ask me," she says. "Before that, I need to know about Vecna. Has he ever done anything to you, or have any of the people who serve him?"
 
-None of the three has said his name until now. If a player chose a sound for the Link in **What the Eye Saw** or **The Tomb of the Exiles**, tell that player that it comes now.
+None of the three has said his name until now. If a player chose a sound for the Link in **What the Eye Saw** or **The Tomb of the Exiles**, tell that player that it comes now. If you left out what Alustriel says, it comes when Mordenkainen says the name in the next box.
 
 If a character asks who the three are before answering, read the first box of **Names** and then come back here. The rest of **Names** waits until this section is done. Once the names are known, use them in the boxes below.
 
@@ -403,11 +421,11 @@ If a character asks who the three are before answering, read the first box of **
 Run this if a character tells them about the cult in Neverwinter, the rite, the vision or the Link. Any one of them is enough. Read the following aloud:
 
 > [!readaloud]
-> For a moment nobody says anything. The woman in the hat looks at you, at the big sheet on the desk, and at you again. It's the bald man who speaks first.
+> The woman in the hat looks at you, at the big sheet on the desk, and at you again.
 >
-> > "Does Vecna know about you?" he asks.
+> > "Does Vecna know about you?" the bald man asks.
 
-He listens to whatever the characters tell him and asks nothing more. When they have answered, or if they don't, read the next box aloud. Tasha is thrilled that the spell worked and has forgotten that anyone might mind, and Alustriel can't bear it.
+Mordenkainen listens to whatever the characters tell him and asks nothing more. When they have answered, or if they don't, read the next box aloud. Tasha is thrilled that the spell worked and has forgotten that anyone might mind, and Alustriel can't bear it.
 
 > [!readaloud]
 > > "Then it worked," says the woman in the hat. "It did, it bloody worked. I thought it had just fizzled! It was meant to go for anything he's got his claws into, and that's you, isn't it? So up you came!" She's very nearly laughing.
@@ -424,7 +442,7 @@ He listens to whatever the characters tell him and asks nothing more. When they 
 > >
 > > "He might," he says. "We can't settle it tonight. Leave it."
 
-If a character says that it didn't hurt, Alustriel looks down quickly at her hands, and it is plain to anyone watching how relieved she is. If a character says that it did, she tells them that she is sorry, once, and sees to them as **A Character Is Badly Placed** says.
+If a character says that it didn't hurt, Alustriel looks down quickly at her hands, and it is plain to anyone watching how relieved she is. If a character says that it did, she tells them that she is sorry, once. If she hasn't seen to them yet, run **A Character Is Badly Placed**.
 
 Mordenkainen has seen that these characters can go where the three of them can't. He says nothing about it until the **Three Jars** Event. Go on to **Names**.
 
@@ -467,7 +485,7 @@ Then read the boxes below in the order they are in, whatever order the players s
 
 #### Stonepond
 
-If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mordenkainen** now, with the three wizards' names. Leave out "Who'd send *his* daughter at us?" and Mordenkainen's last speech.
+If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mordenkainen** now, with the three wizards' names. The line above those boxes says what to leave out.
 
 #### Amanyova
 
