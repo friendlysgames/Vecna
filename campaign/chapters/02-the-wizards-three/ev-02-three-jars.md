@@ -123,9 +123,9 @@ Describe all three jars to the players as if everybody in the room sees the same
 > [!readaloud]
 > Mordenkainen brings three glass jars out of a leather bag, each with its stopper sealed in wax, and lines them up on the low table. The first is half full of fine gray ash. The second holds water that slops from side to side and goes on slopping after the jar has been put down. In the third lies a twist of gray silk, about as thick as a finger.
 >
-> > "Stolen secrets went into three places and stopped," he says. "Ash, from a burnt temple on a dead world. Seawater. The last is the Underdark, under the Sword Coast. Strongest trail of the three. There was bare rock. I scraped the floor."
+> > "I followed the stolen secrets to three places, and the trail stopped in each of them," he says. "I brought something back from every one. The ash is from a burnt temple on a dead world, and that is seawater. The third was a passage deep in the Underdark, under the Sword Coast, where the trail was strongest. I found only bare rock there. There should have been something else, so I scraped up whatever was on the floor."
 > >
-> > "You bottled a floor," says Tasha.
+> > "You went all the way down there and brought us back dirt off the floor?" says Tasha. "What the fuck are we meant to do with that?"
 
 The characters see the silk as plainly as the jar. To the three wizards the third jar is empty.
 
@@ -142,7 +142,7 @@ If a character speaks up now, run **What Silk?**. If nobody does, she turns to t
 > [!readaloud]
 > Tasha points her cup at you.
 >
-> > "Oi, you're nearest," she says. "Have a look. It's a jar. What's in the jar?"
+> > "Oi, you're nearest," she says. "Have a good look and tell me what's in that jar."
 
 If the character answers with what's there, run **What Silk?**. If they say nothing or deny it, she moves the jar in front of each character in turn and asks, "Come on, what is it?" The Link shows itself as below, and she sees it happen. Run **What Silk?** from there.
 
@@ -212,7 +212,7 @@ When the players have told her enough, or run out, read the following aloud:
 
 > [!qna]**Are you sure that it's there?**
 >
-> > "Something of his is," says Mordenkainen. "That came off it."
+> > "Something of his is down there," says Mordenkainen. "What you can see in that jar came off it."
 
 ### Barovia
 
@@ -288,7 +288,7 @@ Run this after **Barovia**. All three are on edge, and they talk fast. Read the 
 > [!readaloud]
 > Mordenkainen has pulled a map out of his cloak and spread it over the bread.
 >
-> > "Tonight," he says. "Dawn at the very latest. The way in won't stay open."
+> > "They leave tonight," he says. "Dawn is the very latest, because the way in won't stay open."
 > >
 > > "No," says Alustriel. "An hour ago they were at home. I have already taken them out of it once without asking. I will not send them down there the same night."
 > >
@@ -296,7 +296,7 @@ Run this after **Barovia**. All three are on edge, and they talk fast. Read the 
 > >
 > > "They have not even said that they will go," says Alustriel.
 > >
-> > "Listen to you!" Tasha has climbed up off her stool. "Tonight, breakfast, who cares? They're sat right there! They've got mouths. Tell them how shit it all is and let them say."
+> > "Listen to you!" Tasha has climbed up off her stool. "Tonight, breakfast, who cares? They're sat right there! They've got mouths. Tell them how shit it all is and let them make up their own minds."
 >
 > Alustriel opens her mouth to answer her, and then she looks at you instead. She moves the map off the bread, draws a chair close and sits down on it.
 >
