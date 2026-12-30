@@ -54,7 +54,7 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | `sources/` | `SOURCE_GUIDE.md`, `campaign-bible.md` (DM-only), `adventure-veor.json` (private, no stat blocks), `whole-campaign-reference.json` (private), module PDFs, `player-stories/`, `deities-of-exandria.txt` |
 | `scripts/build-viewer.py` | Rebuilds `docs/index.html` (gitignored, never commit) |
 | `scripts/source_section.py` | Prints one section of `adventure-veor.json` as plain text |
-| `scripts/writing/` | `check.sh`, `overlap.py`, `repeats.py`, `viewer-check.js`, `ker_arach_sim.py`, `polish-round.md` |
+| `scripts/writing/` | `check.sh`, `overlap.py`, `repeats.py`, `viewer-check.js`, `polish-round.md` |
 | `scripts/research/` | `bundle.py`, `check_quotes.py`, `mistipedia.py` |
 | `scripts/fandom-dump/` | Offline Fandom wiki dump tools (never commit dumps/indexes) |
 | `.claude/skills/` | All 18 skills (auto-registered in Antigravity via `.agents/skills.json`) |

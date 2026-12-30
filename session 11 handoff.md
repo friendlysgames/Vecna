@@ -9,6 +9,7 @@ Chapter 1 and Chapter 1.5 are finished and stay as they are.
 - `drafts/kas-timeline.md` and `drafts/treasure-plan.md`: campaign-wide plans. Their Chapter 2 rows were written for the removed version.
 - `campaign/setting/npcs/11` to `19`, places, factions, the DM Guide and the Players' Guide: some lines were matched to the removed version (the map table that lights only for the party, the three lost agents).
 - The Chapter 2 section of the facts sheet. Lines marked as user rulings still count. Check the rest with the user.
+- `.claude/skills/character-voices/voices/ch02-the-wizards-three.md`: the voices approved in session 5. Guidance only, and the user has since rejected dialogue written from it.
 
 ## The user's rulings about the writing
 - The main session never writes dialogue. Agents do.
@@ -31,7 +32,16 @@ Chapter 1 and Chapter 1.5 are finished and stay as they are.
 
 So: one scene at a time, read by the user before the next. Change what the user points at, and leave what works alone.
 
+## State
+- Everything is merged into `claude/new-session-vrhhwr`. No agent is running and nothing is half done.
+- The checks in `scripts/writing/` run with no filters or skip lists. `voice_lines.py` also matches very ordinary phrases ("Thank you,"): show those to the user, don't filter them out.
+- `check.sh` compares speech with Ember's average of 14.5 words a sentence. Finished Chapter 1 averages 4 to 9, so the number is no target.
+- At most two agents at once. The usage limit is a five-hour window and stops agents midway: resume them with SendMessage.
+- `gh` works only as `gh api`. Merge each piece of work straight away, so that the user can read it in the viewer.
+
 ## Next
+Ask the user first what they want from Chapter 2 that the old one didn't give them. Then load `boss-design`, `dnd-monster-designer` and `cr2-encounter-builder` before planning any fight.
+
 A new plan for Chapter 2, from the beginning, when the user asks. Chapter 3 comes after it.
 - Still needed from the user: profiles for Sofya (49) and the Wild Cards (56 to 60), by Chapter 5.
 - Official art not checked yet: J'mon Sa Ord, Fall-from-Grace, Lorry Wanwillow.
