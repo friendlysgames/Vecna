@@ -112,7 +112,7 @@ When the letter is done, or before the character leaves, read the following alou
 > [!readaloud]
 > Alustriel blots the page and turns her chair away from the desk.
 >
-> > "Before you go up, you should know about Lolth's people," says Alustriel. "Some are not drow, and they follow whoever stands over them. If that one falls, tell them to drop their weapons, and most will. No drow will do that, not even the lowest soldier. I fought them for years, and they truly believe in her and are glad to die for her. If you offer one mercy, please do not turn your back."
+> > "Before you go up, you should know about Lolth's people," says Alustriel. "Not all of them are drow. The others follow whoever is leading them, and if you bring that leader down and tell them to drop their weapons, most will. A drow will not, not even the lowest soldier. I fought the drow for years. They truly believe in her, and they are glad to die for her. If you offer a drow mercy, please do not turn your back."
 
 > [!exploration]**Who Gives Up**
 >
@@ -132,7 +132,7 @@ Give the player time to find a place and to answer her. Then read the following 
 > [!readaloud]
 > Tasha turns to a page of questions and starts straight in.
 >
-> > "When it got hold of you, was that before the light or after it?" says Tasha. "Did it take you by one part and drag the rest, or have all of you at once, and which part did it let go of last? If you say 'everything' I'll know you weren't paying attention, so think first."
+> > "When that spell got hold of you, was that before the light or after it?" says Tasha. "Did it take you by one part and drag the rest, or have all of you at once, and which part did it let go of last? If you say 'everything' I'll know you weren't paying attention, so think first."
 
 Ask the questions one at a time, and let the players make up the answers. Every answer is right. If a character says little or nothing, Tasha walks around them with the lamp, writes down what she sees, and you go on to the next box.
 
@@ -141,7 +141,7 @@ When the questions are done, read the following aloud:
 > [!readaloud]
 > Tasha underlines something twice, hard enough to tear the paper.
 >
-> > "It went for the thing and you came along stuck to it, which of course you did, with that bloody clause of his in there," says Tasha. "Have you seen how he writes? Half a page on what it's allowed to fetch, this but not that, only if, except when, everything in twice in case we're thick, and by the bottom there's hardly anything in creation that'll fit through except what you've got on you. He ran the Circle of Eight! If a first-year handed me that, I'd make them eat it. And the jammy sod gets you lot out of it. Oh, who cares. Hold your arm up, does it move when you do that?"
+> > "That spell went for what's on you and you came along stuck to it, which of course you did, with that bloody clause of Mordenkainen's in there," says Tasha. "Have you seen how he writes? Half a page on what it's allowed to fetch, this but not that, only if, except when, everything in twice in case we're thick, and by the bottom there's hardly anything in creation that'll fit through except what you've got on you. He ran the Circle of Eight! If a first-year handed me that, I'd make them eat it. And the jammy sod gets you lot out of it. Oh, who cares. Hold your arm up, does it move when you do that?"
 
 > [!gamemaster]**How Close She Came**
 >
@@ -154,7 +154,7 @@ Then read the following aloud:
 > [!readaloud]
 > Tasha shuts her notebook, folds her arms and looks straight at you.
 >
-> > "You're going down a spider hole, and that lot call up demons for everything," says Tasha. "Anything that's been summoned has somebody holding its leash, and it hates that one far more than it'll ever hate you. So you leave the demon alone, because only a halfwit picks a fight with the one thing down there that wants what he wants. You break the hold on it, which means you go for whoever's got it until they lose their grip, and then you get out of its way, because it'll go straight through you to reach them. I'm telling you because I haven't finished with you, and it'd be a waste if you died first."
+> > "You're going down a spider hole, and that lot call up demons for everything," says Tasha. "Anything that's been summoned has somebody holding its leash, and it hates that one far more than it'll ever hate you. So you leave the demon alone, because only a halfwit picks a fight with something that wants the same bastard dead that he does. You break the hold on it, which means you go for whoever's got it until they lose their grip, and then you get out of its way, because it'll go straight through you to reach them. I'm telling you because I haven't finished with you, and it'd be a waste if you died first."
 
 > [!exploration]**The Leash**
 >
@@ -183,7 +183,7 @@ If Anya told the room about the forbidden tome, he asks between the two, "That b
 When she has answered, or if she has little to say, read the following aloud:
 
 > [!readaloud]
-> Mordenkainen fills her cup again and pulls the map closer.
+> Mordenkainen turns the map round so that Anya can see it.
 >
 > > "If you've written any of it down, I'd like to read it when you're back," says Mordenkainen. "Now, what do you make of this? The passage under the Sword Coast runs three hundred paces and stops at bare rock. There's dust on the floor everywhere except right in front of the rock, where somebody has swept it. I can't make sense of it. Why would anybody sweep there?"
 
@@ -221,7 +221,7 @@ If anybody else comes, with Anya or without her, he is brief with them. If Anya 
 Nobody helps with this. If a character looks for anything that spins silk as thick as a finger, they find it without a check. Read the following aloud:
 
 > [!readaloud]
-> An hour of pulling down books leaves a pile on the table, and in it is Volothamp Geddarm's *Guide to What Lives Underground*, printed, says the title page, *with the Corrections of Elminster of Shadowdale*. Under the heading *Spiderdragon* there is an entry, and below it a signed note in smaller type.
+> A pile of books has grown on the table over the past hour, and in it is Volothamp Geddarm's *Guide to What Lives Underground*, printed, says the title page, *with the Corrections of Elminster of Shadowdale*. Under the heading *Spiderdragon* there is an entry, and below it a signed note in smaller type.
 >
 > The entry reads:
 >
@@ -239,7 +239,7 @@ Nobody helps with this. If a character looks for anything that spins silk as thi
 >
 > A spiderdragon is a Monstrosity made by dark rites from a dragon and a spider. It feels through its web and barely sees, so anyone who keeps off the strands is hidden from it. Mark the outcome **Finding: It Feels the Web**.
 >
-> A character who makes a DC 15 Intelligence (Investigation) check also turns up the next page.
+> A character who makes a DC 15 Intelligence (Investigation) check also turns up the next page, and learns that it goes for whoever touched the web last, even past somebody nearer.
 
 On a success, read the following aloud:
 
@@ -274,7 +274,7 @@ Everybody finishes a Long Rest in **S7: Guest Quarters** or **S4**.
 Read the following aloud:
 
 > [!readaloud]
-> There are eggs, bread and a tall pot of coffee on the low table in the parlor. A row of packs stands by the marble platform, each with a coil of rope on top, and there's a box of lamps and oil beside them. Alustriel looks as though she slept in a chair.
+> There are eggs, bread and a tall pot of coffee on the low table in the parlor. A row of packs stands by the marble platform, each with a coil of rope on top, and there's a box of lamps beside them. Alustriel looks as though she slept in a chair.
 >
 > > "You have food for seven days, with rope and light," says Alustriel. "Please have something hot before you go."
 
@@ -291,11 +291,11 @@ Alustriel promised to do this for anyone who still wants it in the morning. **It
 > [!readaloud]
 > Alustriel puts down the coffee pot and sits where she can see your face.
 >
-> > "I said that I would, and I will," says Alustriel. "I want you to know first what you are asking for. When it is gone it will not come back, and I could not give it to you again. You will not be able to see his generals, or anything that belongs to them. Your friends may be fighting something right beside you while you look at empty air. Do you still want it off?"
+> > "I said that I would, and I will," says Alustriel. "I want you to know first what you are asking for. When it is gone it will not come back, and I could not give it to you again. You will not be able to see Vecna's generals, or anything that belongs to them. Your friends may be fighting something right beside you while you look at empty air. Do you still want it off?"
 > >
 > > "Leave it on," says Mordenkainen from behind his cup. "You're no use down there blind."
 
-He argues against it that once and then drops it.
+He argues against it that once and then drops it. If another character asks later, leave out his line. If this comes up at the portal, leave out the coffee pot and the cup.
 
 > [!gamemaster]**The Cost, in Full**
 >
@@ -322,7 +322,7 @@ Mark **The Link Is Gone** for each character who loses it. Nobody blames them, M
 The hunt needs at least one character who carries the Link. Before she casts, read the following aloud:
 
 > [!readaloud]
-> > "If every one of you gives it up, there is nobody left who can find these people," says Alustriel. "I will not go back on what I promised. I am asking whether one of you can bear to keep it. Talk it over, and take as long as you need."
+> > "If every one of you gives it up, there is nobody left who can find Vecna's generals," says Alustriel. "I will not go back on what I promised. I am asking whether one of you can bear to keep it. Talk it over, and take as long as you need."
 
 Stop the game here. Tell the players that the campaign can't go on without one character who carries the Link, and agree with them who keeps it. Then she casts for the rest.
 
@@ -350,7 +350,7 @@ If they were given it when they went home, read the following aloud:
 Then read the following aloud:
 
 > [!readaloud]
-> Tasha comes to the edge of the platform in yesterday's clothes, holding a cup.
+> Tasha comes to the edge of the platform in yesterday's clothes.
 >
 > > "Bring me a piece of that animal, and not more string, I've had string," says Tasha. "A fang, a leg, I don't care which. I need to know whether I can see it once it's dead, so don't go leaving it on the floor because it's heavy."
 >
