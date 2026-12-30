@@ -17,7 +17,7 @@
 > #### What This Event Reads
 >
 > - **Ritsi Lost** means that four characters land here.
-> - **Ritsi Kept** means that five do, because Ritsi holds the Link too. Nothing else changes.
+> - **Ritsi Kept** means that five do, because Ritsi holds the Link too.
 >
 > #### Before the Session
 >
@@ -56,7 +56,7 @@ After the box, give each player one thing of their own that is still there, such
 >
 > Then something takes hold of you around the middle and hauls. You don't go anywhere. It hauls again, harder, the way you'd go at a drawer that has stuck, and all that comes loose is your weight. You're still where you were, but you aren't resting on it anymore.
 >
-> Neverwinter has gone thin enough to see through, and what's showing through it is another room, with people in it. There's a smell of struck flint. When you can hear again, what you can hear is voices, three of them, a long way off and getting nearer. They aren't talking to you.
+> Neverwinter has gone thin enough to see through, and what's showing through it is another room, with people in it. There's a smell of struck flint. When you can hear again, what you can hear is voices, three of them, a long way off and getting nearer.
 
 ### In the Middle of a Row
 
@@ -106,7 +106,7 @@ Pause, and then read the second box aloud. Tasha's temper gets away from her as 
 > >
 > > "He'd have noticed." The bald man goes on writing.
 > >
-> > "That's what you told me. And I took your word for it, I put the whole lot away. That was weeks of work." She has come along the desk until she's at his elbow. "Then tonight you have us grab hold of every single thing he's got!"
+> > "That's what you told me. And I took your word for it, I put the whole lot away. That's weeks of work, that is, that's just gone." She has come along the desk until she's at his elbow. "Then tonight you have us grab hold of every single thing he's got!"
 > >
 > > "It was a gamble. I said so." He dips the pen. "You both agreed to it."
 >
@@ -198,8 +198,6 @@ They have just laid hands on a god's possessions, and now there are strangers in
 >
 > The bald man's pen goes right across his map, from one side to the other. The silver-haired woman has grabbed the nearest arm with both hands. She looks to see whose it is, finds the woman in the hat on the other end of it, and lets go.
 >
-> Something of yours is still rolling. It goes the whole way across the floor, taps against the foot of the wall and comes to a stop.
->
 > Then all three of them are coming around the desk at once, the silver-haired woman straight through the ink that's running off the edge.
 >
 > > "Who are you?" she demands. "How did you get in? This house is locked."
@@ -232,7 +230,7 @@ Ask her player what Anya does. Mordenkainen doesn't know her on sight. Until she
 > [!gamemaster]**Anya and Mordenkainen**
 >
 > - **What Kas knows:** He knows about the visit and what she asked, because the real archmage told the story at Alustriel's table years ago and Alustriel has repeated it to him. Nobody has told him how the archmage answered. He doesn't bring up the question or the answer.
-> - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas has never heard of it. He sees that Hyalma's name means something to Alustriel, but he can't tell what. He covers that by looking after Anya, and no check finds anything. Don't point it out.
+> - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas has never heard of it. He sees that Hyalma's name means something to Alustriel, but he can't tell what. He covers that by looking after Anya. Don't point it out.
 > - **What he gets from it:** His warmth is brief and convincing. It is also useful to him, because knowing one of the strangers vouches for the rest. He had no hand in Anya's coming to carry the Link, so when he says that it's odd, he means it.
 > - **Alustriel** knows Hyalma's name very well. The real Mordenkainen has told her all about his student and what Hyalma did for him in Barovia, so the name stops her. She looks to Mordenkainen and expects him to say something about it. When he doesn't, she keeps quiet, because she thinks that Barovia hurts him. What she knows comes out in the **Three Jars** Event.
 > - **Tasha** knows the name too, because Hyalma was one of the Wild Cards, the five who killed Strahd von Zarovich. She wants to know what his daughter, of all people, is doing on this floor. She doesn't suspect Mordenkainen of anything.
@@ -246,7 +244,7 @@ What happens next depends on what Anya does:
 - **She brings up the question she asked as a girl:** Read the first box if you haven't yet. He knows what she asked, and he can repeat it if she tests him. If she asks what he answered, he turns it around. "You've had years to work on it," he tells her. "What do you think now?" Read the second box when she has answered.
 - **She brings up Barovia or the staff:** Read the first box if you haven't yet. "Not now," he says. "Another time, when we can sit down to it." If she says what her father did there, he gives no sign that it's news to him. Alustriel asks the party something else at once, to spare him. The subject comes back in the **Three Jars** Event. Read the second box and go on.
 - **She shows that she heard the row:** The three are too busy to take it in. Go on as the other bullets say, and use **A Character Says What They Heard** after **The Question**.
-- **She does anything else, or says nothing to him:** Nothing is made of it. Go back to **Out of the Air**. If she speaks to him later in the Event, come back to these bullets then.
+- **She does anything else, or says nothing to him:** Go back to **Out of the Air**. If she speaks to him later in the Event, come back to these bullets then.
 
 If Anya has stood up by now, leave out his kneeling down and getting up again.
 
@@ -284,7 +282,7 @@ When her player has answered, or if they don't, read the following aloud:
 >
 > He gets to his feet, and the rest of you get the other voice again.
 >
-> > "Somebody else, then," he says. "Who sent you?"
+> > "That's one of you," he says. "It doesn't tell me who sent you."
 
 It takes some of the heat out of the room, but it doesn't answer the question. From here on, say "Mordenkainen" wherever a box says "the bald man". Go back to **Out of the Air** for anyone else's answer, and then on to **The Question**. If this comes later in the Event, use whatever names have been given and leave out his last speech.
 
@@ -322,7 +320,7 @@ If a character was hurt, undressed, soaked or half asleep when the spell took th
 > [!readaloud]
 > A thick gray blanket arrives in front of you. The silver-haired woman is on the other end of it, holding it out at the full stretch of her arms with her face turned to the wall.
 >
-> > "Put this round you, please," she says. "Are you hurt?"
+> > "You need not tell me anything until this is round you," she says. "Are you hurt?"
 
 If the character says no, she shuts her eyes, nods several times, and needs a moment before she can say anything else. If the character is hurt, she takes a *Potion of Healing* from the cupboard in S3 and gives it to them. Read the following aloud:
 
@@ -346,7 +344,7 @@ The three have been overheard and don't know it. Run this once, when a character
 > >
 > > "How much did you hear?" asks the bald man.
 
-If the characters answer him, he nods and asks nothing more about it. Tasha's guess is wrong, because it was the wording that made the spell slow. **S3: Workspace** explains it. Go back afterward to wherever the Event had got to. If the party keeps it to itself, nothing comes of it. The three never find out unless somebody tells them.
+If the characters answer him, he nods and asks nothing more about it. Tasha's guess is wrong, because it was the wording that made the spell slow. **S3: Workspace** explains it. Go back afterward to wherever the Event had got to. If the party keeps it to itself, the three never find out.
 
 ### The Question
 
@@ -357,7 +355,7 @@ Tasha sees it first. She points at whichever character looks least ready for a v
 >
 > > "Nobody sent that," she says. "Look at it. You wouldn't send somebody out like that, would you? No, they were just at home or something, and they've been pulled out of it."
 >
-> The silver-haired woman looks at the packs on the floor, and at the boots lying on their sides with nobody in them.
+> The silver-haired woman looks at the packs on the floor, and at the boots lying on their sides.
 >
 > > "Was it us?" she asks.
 > >
@@ -387,13 +385,13 @@ He listens to whatever the characters tell him and asks nothing more. When they 
 > >
 > > "They did not ask to be here," says the silver-haired woman.
 > >
-> > "It was on them before any of us touched them, though. So what is it?" The woman in the hat is walking around you to see you from the back. "Is it on all of them?"
+> > "It was on them before any of us touched them, though. So what is it?" The woman in the hat is walking around you to see you from the back. "I want to know what it is. Is it on all of them?"
 > >
 > > "Did it hurt you?" the silver-haired woman asks you.
 >
-> Behind you, the footsteps have stopped.
+> The woman in the hat has stopped walking.
 >
-> > "If he felt that," says the woman in the hat, and she isn't laughing now, "would he know where it went?" She's asking the bald man again. "Would he?"
+> > "If he felt that," she says, "would he know where it went?" She's asking the bald man again. "Would he?"
 > >
 > > "He might," he says. "We can't settle it tonight. Leave it."
 
@@ -408,13 +406,13 @@ Run this if the characters lie, dodge the question or say nothing. Tasha doesn't
 > [!readaloud]
 > The woman in the hat drops down on her heels in front of you.
 >
-> > "No, there's something on you," she says. "There's got to be, that spell was only after things that are his. I don't mean you work for him, you mightn't even know you've got it. Did one of his lot ever get hold of you? Have you been having funny dreams?"
+> > "No, there's something on you," she says. "There's got to be, that spell was only after things that are his. It didn't bring a chair, did it? I don't mean you work for him, you mightn't even know you've got it. Did one of his lot ever get hold of you? Have you been having funny dreams?"
 > >
 > > "You do not have to say tonight," the silver-haired woman tells you.
 > >
 > > "Yes, they do," says the woman in the hat. "What if he can follow it? He'd come straight here."
 
-If a character tells them now, run **If a Character Tells Them**. Tasha has worked out already that the spell found something on them, so start the second box there at "They did not ask to be here". If nobody does, Tasha doesn't need them to, because the spell has told her. Go on to **Names**.
+If a character tells them now, run **If a Character Tells Them**. Tasha has worked out already that the spell found something on them, so start the second box there at "They did not ask to be here". If nobody does, go on to **Names**.
 
 ### Names
 
@@ -423,7 +421,7 @@ If you have read the box below already, have Alustriel ask only "Will you tell m
 > [!readaloud]
 > The silver-haired woman looks at the mess on the floor, and then around at all of you.
 >
-> > "We have done nothing but shout at you and ask you things," she says. "I should have begun by telling you my name. I am Alustriel Silverhand, and this is my house. With me are Tasha and Mordenkainen." She hasn't looked at either of them. "May I have your names, in full if you will? I should like to get them right."
+> > "We have done nothing but shout at you and ask you things," she says. "I should have begun by telling you my name. I am Alustriel Silverhand. You are in my house, and tonight you are my guests. With me are Tasha and Mordenkainen." She hasn't looked at either of them. "May I have your names, in full if you will? I should like to get them right."
 
 Take the answers in whatever order they come. Alustriel says each first name back once to be sure that she has it right, and uses it from then on. If nobody gives a name, she doesn't press them, and she is just as kind. In that case skip the rest of this section.
 
@@ -473,7 +471,7 @@ The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read t
 > [!readaloud]
 > Tasha stops writing in her notebook and looks up.
 >
-> > "Dae Goltorah was one of them," she says. "She was there when they killed Strahd. Did you know those two were married?"
+> > "Dae Goltorah was there," she says. "When Strahd was killed, she was there, she was one of them. Did you know those two were married?"
 > >
 > > "No," says Alustriel.
 >
@@ -513,7 +511,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 > >
 > > "I have never seen it," says Alustriel. "He takes whoever knows something. What am I to tell their parents?"
 > >
-> > "It's all Barovia, though, isn't it?" Tasha twists around to look for Mordenkainen. "What's he want with Barovia? You'd know, you were there when you..."
+> > "It's all Barovia, though, isn't it? It's Barovia every time." Tasha twists around to look for Mordenkainen. "What's he want with it? You'd know, you were there when you..."
 > >
 > > "*Tasha!*" says Alustriel.
 >
@@ -523,7 +521,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 >
 > > "How did you come to be together," she asks you, "when Vecna got hold of you? Where were you?"
 
-- **If a character explains:** Their parents run Van Richten's Academy, Lord Neverember wrote to it for its best graduates, Anya was his Court Wizard already, and that is why these ones were beneath Neverwinter when the rite broke. Morana joined them afterward. Both women can see that it makes sense, and Alustriel's shoulders come down. "All right, yes, that would do it," says Tasha.
+- **If a character explains:** Their parents run Van Richten's Academy, Lord Neverember wrote to it for its best graduates, Anya was his Court Wizard already, and that is why these ones were beneath Neverwinter when the rite broke. Morana joined them afterward. Both women can see that it makes sense, and Alustriel's shoulders come down. "All right, yes, that would do it," says Tasha. "I still don't like it."
 - **If nobody explains:** The question goes with them into the **Three Jars** Event.
 - **The truth:** That is all there is to it. Nobody chose who would be beneath Neverwinter when the rite broke. Kas had his eye on Daelilah already, but he didn't put her there either, and he isn't sorry.
 - **Barovia:** Tasha nearly said that Mordenkainen was lost there once. Alustriel told her so in confidence. If a character asks, Alustriel says that it isn't hers to tell, and Mordenkainen says that it's old business. It comes out in the **Three Jars** Event.
@@ -565,7 +563,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 >
 > > "I don't," says Tasha. "I've read about them. Strahd had been in Barovia for centuries, nobody could shift him. Then a handful of people nobody's ever heard of go in and kill him! Anybody in our line knows about that."
 > >
-> > "I have never met them either," says Alustriel.
+> > "I have never met them either," says Alustriel. "When are they next expecting to hear from you? I would not like them to be left wondering where you are."
 
 If Rudolph asks about his father, Alustriel answers him. "I know his name from the council's treaties," she says. "He and I have never met."
 
@@ -583,7 +581,7 @@ Anyone can see by now that Alustriel and Tasha have fallen out, so asking about 
 
 > [!qna]**What were you arguing about?**
 >
-> > "Him," says Tasha, and points her pen at Mordenkainen. "For weeks I'm not allowed to look for Vecna, oh no, he'd notice. Then tonight it's everybody in with both hands! So now he might know we're here, and we've got bugger all to show for it." She isn't talking to you anymore. "What was the point of stopping me, then?"
+> > "Him," says Tasha, and points her pen at Mordenkainen. "For weeks I'm not allowed to look for Vecna, oh no, he'd notice. Then tonight it's everybody in with both hands! So now he might know we're here, and we've got bugger all to show for it." She isn't talking to you anymore. "Well, would he notice or wouldn't he?"
 > >
 > > "We have them," says Mordenkainen, with a nod at you. "I'd cast it again."
 > >
@@ -636,7 +634,7 @@ Run this when the party's questions slow down. The row breaks off here, unfinish
 > >
 > > "You're in the way," says Mordenkainen. "Go on through."
 >
-> She looks at him for a while. Then she turns around and goes through ahead of him. Alustriel is standing by the archway, and Tasha passes close enough to brush her sleeve. Neither of them says a word.
+> She looks at him for a while. Then she turns around and goes through ahead of him, past Alustriel, without a word to her.
 
 ### Concluding the Event
 
