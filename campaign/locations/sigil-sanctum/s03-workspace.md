@@ -30,7 +30,7 @@ When the party first has a quiet moment in the room, read the following aloud:
 > - **Tasha** has a sloping hand that blots and runs up the margin. She has struck out one clause and written her own above it.
 > - **Mordenkainen** writes a plain hand and corrects very little. The clause that Tasha struck out is his. He has struck out hers in turn and written his in again underneath.
 >
-> The sheet shows that the spell touched everything Vecna has a hold on, and that Tasha objected but signed it anyway. At worst it shows that Mordenkainen judged badly, and it proves nothing else. It names Vecna. If a character reads it after the party has landed in the **Somebody Else's Wish** Event, but before Alustriel has asked about Vecna, go to **The Question** in that Event.
+> The sheet shows that the spell touched everything Vecna has a hold on, and that Tasha objected but signed it anyway. At worst it shows that Mordenkainen judged badly, and it proves nothing else. It names Vecna. If a character reads it after the party has landed in the **Somebody Else's Wish** Event, but before Alustriel has asked about Vecna, go on with that Event from where it is. She asks about him in **The Question**, after **Names**.
 
 Show the player the page that follows. To read it aloud as it was cast, leave out the struck lines, the margin and the foot.
 
