@@ -263,7 +263,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 >
 > > "You are very welcome in this house," she says.
 > >
-> > "Stonepond killed Strahd von Zarovich," says the woman in the hat. "Him and the rest of the Wild Cards. Who'd send *his* daughter at us?" She turns to Mordenkainen. "And you know her?"
+> > "Stonepond? Of the Wild Cards?" says the woman in the hat. "The ones that killed the vampire? Who'd send *his* daughter at us?" She turns to Mordenkainen. "And you know her?"
 > >
 > > "I called on her father once, years ago, and she was there," he says. "No, I can't tell you why she's here. It's odd."
 > >
