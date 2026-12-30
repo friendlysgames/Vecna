@@ -335,7 +335,7 @@ Go straight on to **Nobody Sent That**, where the archway opens again.
 >
 > > "Nobody is going to stop you," she calls. "There is no street door that way, I am afraid. Would you wait there for me? I will not be long."
 
-She follows as soon as she has seen to the others. If the character stays in the parlor, the rest follow her in, and the Event goes on there from wherever it had got to. Leave out the desk, the ink, the packs and the archway in the boxes that follow. If Tasha goes looking for the Sunsword, she fetches it from the workspace.
+She follows as soon as she has seen to the others. If the character stays in the parlor, the rest follow her in, and the Event goes on there from wherever it had got to. Leave out the desk, the ink, the packs and the archway in the boxes that follow. If Tasha goes looking for the Sunsword, she fetches it from the workspace. In **When It Adds Up**, leave out the boot as well, sit Tasha down on a sofa, and have Mordenkainen sorting an armful of paper that he has brought in with him.
 
 #### A Character Is Badly Placed
 
@@ -379,7 +379,7 @@ If the characters answer him, he nods and asks nothing more about it. Tasha's gu
 
 ### Nobody Sent That
 
-Tasha sees it first. She points at whichever character looks least ready for a visit, in a nightshirt or holding a fork. Tasha's anger goes out of her, because now she has something to work out, and Alustriel is horrified at what they've done. Read the following aloud:
+Tasha sees it first. She points at whichever character looks least ready for a visit, in a nightshirt or holding a fork. Having something to work out takes Tasha's mind off the row, but it does nothing for her temper. Alustriel is horrified at what they've done. Read the following aloud:
 
 > [!readaloud]
 > The woman in the hat has stopped asking. She's looking at one of you, all the way down and back up again. She points.
@@ -494,9 +494,9 @@ If Morana says nothing, Alustriel tells Tasha to let her alone, and Tasha does. 
 
 Read this last, if at least two of the characters have turned out to be family of the four heroes. If not, go on to **The Question**. The two women need each other to think it through, and they forget for a moment that they aren't speaking. Read Tasha louder with every line. She's nearly out of patience with the whole day by the time she turns on Mordenkainen.
 
-- **Tasha's list:** Change it to match what has come up. If Rudolph gave his family name but not his mother's, she says "that one's Ireena Kolyana's nephew" in place of "that one's Goltorah's".
+- **Tasha's list:** Change it to match what has come up. If Rudolph gave his family name but not his mother's, she says "that one's Ireena Kolyana's nephew" in place of "that one's Goltorah's". If only two have come up, she says "But two?" in place of "But this many?"
 - **If somebody has said how the Academy came to send them:** Skip the box, use **How They Came to Be Together** and go on to **The Question**.
-- **If a character has told the three about the cult:** Leave out "The spell may have gone wrong" and the start of Tasha's answer, and pick it up at "Does he even care who killed Strahd?" End the box when Mordenkainen goes back to picking up paper.
+- **If a character has told the three about the cult:** Leave out "The spell may have gone wrong" and the start of Tasha's answer, and pick it up where she comes to a halt in front of Alustriel. End the box when Mordenkainen goes back to picking up paper.
 
 > [!readaloud]
 > Tasha is walking up and down among the packs.
@@ -539,7 +539,7 @@ None of the three has said his name until now. If a player chose a sound for the
 Run this if a character tells them about the cult in Neverwinter, the rite, the vision or the Link. Any one of them is enough. Read the following aloud:
 
 > [!readaloud]
-> Tasha looks at you, at the big sheet on the desk, and at you again.
+> Tasha looks out from under her hat at you, at the big sheet on the desk, and at you again.
 >
 > > "Does Vecna know about you?" Mordenkainen asks.
 
@@ -573,7 +573,7 @@ Then go on to **The First Questions**.
 Run this if the characters lie, dodge the question or say nothing. Tasha doesn't call anyone a liar. She works it out from the spell. Read the following aloud:
 
 > [!readaloud]
-> Tasha drops down on her heels in front of you.
+> Tasha shoves her hat back, comes over and drops down on her heels in front of you.
 >
 > > "Right, I'll do it, shall I?" she says. "That spell was only after things that are his. It didn't bring a chair, did it? So there's something on you. No, I don't think you work for him, you probably don't even know it's there. Did one of his lot ever get hold of you? Funny dreams? Anything?"
 > >
