@@ -54,7 +54,7 @@ After the box, give each player one thing of their own that is still there, such
 > [!readaloud]
 > The sound goes first. Whatever was making a noise near you a moment ago carries on making it, a kettle or a dog or the people next door, and you can't hear any of it.
 >
-> Then something takes hold of you around the middle and hauls. You don't go anywhere. It hauls again, harder, the way you'd go at a drawer that has stuck, and all that comes loose is your weight. You're still where you were, but you aren't resting on it any more.
+> Then something takes hold of you around the middle and hauls. You don't go anywhere. It hauls again, harder, the way you'd go at a drawer that has stuck, and all that comes loose is your weight. You're still where you were, but you aren't resting on it anymore.
 >
 > Neverwinter has gone thin enough to see through, and what's showing through it is another room, with people in it. There's a smell of struck flint. When you can hear again, what you can hear is voices, three of them, a long way off and getting nearer. They aren't talking to you.
 
@@ -112,7 +112,7 @@ Pause, and then read the second box aloud. Tasha's temper gets away from her as 
 >
 > She puts her hand down flat on the map, right under his pen. The nib runs up onto her knuckle and stops there.
 >
-> > "Yes, I agreed, I was there." She's getting louder. "But does he notice things or doesn't he? One look, you said, one look and he'd be on to us! Tonight was a thousand times that. So he's noticed, and you knew he would, you've had us bang on his fucking front door. Or he doesn't notice, and I could have been looking for him this whole time. It can't be both! Which is it?"
+> > "Yes, I agreed, I was there." She's getting louder. "But does he notice things or doesn't he? One look, you said, one look and he'd be on to us! Tonight was a thousand times that. So he's noticed, and you knew he would, you've had us bang on his fucking front door. Or, and hear me out, I could have been looking for him this whole time. Which one fucking is it?"
 > >
 > > "We go on to the next thing," says the bald man. "Move your hand."
 > >
@@ -137,13 +137,13 @@ Pause again, and then read the third box aloud. Alustriel is frightened and asha
 > [!readaloud]
 > There's hardly any Neverwinter left, only a smear of it around the edges, and the workspace looks solid enough to bark a shin on. The silver-haired woman has picked the big sheet up off the desk. She's holding it in front of her with both hands.
 >
-> > "Be angry with me, then," she says. "I chose tonight. His people have all stopped moving. Each evening since, I have gone up to bed and left the prisoners wherever they are. Tonight I got as far as the stairs."
+> > "Be angry with me, then," she says. "I could not leave the prisoners where they are for another night, not when the cults have all stopped moving. I told you both that it had to be tonight."
 > >
 > > "I know you did," says the woman in the hat. "That's why it's no use asking you. You'd have cast anything."
 > >
 > > "And if he kills them?" The sheet has begun to crumple in the silver-haired woman's hands, and she's much too loud for the room. "If he kills them all, tonight, because I would not wait, then what have I..."
 > >
-> > "They've been as good as dead since he took them," the woman in the hat says flatly. "We couldn't have got them out this morning either. What's it got to do with what I asked him?"
+> > "They've been as good as dead since he took them," the woman in the hat says flatly. "We couldn't have got them out this morning either. What's it got to do with what I asked?"
 >
 > It goes very quiet. The silver-haired woman lays the sheet on the desk and smooths the creases out of it with the side of her hand, all the way to the corners. It takes her some time. When she has done it her hands are perfectly steady.
 >
@@ -340,7 +340,7 @@ If the character says no, she shuts her eyes, nods several times, and needs a mo
 The three have been overheard and don't know it. Run this once, when a character says or shows that they heard the row, or says how long they were there. If it comes up before Alustriel has asked **The Question**, run that first, because the three are too busy asking to take it in. Alustriel is ashamed that anyone was listening, and Tasha is glad to have something else to think about. Mordenkainen wants to know what was heard. Read the following aloud, with their names if they have been given:
 
 > [!readaloud]
-> The silver-haired woman puts a hand out for the edge of the desk and keeps it there.
+> The silver-haired woman puts a hand out to the nearest of the packs and keeps it there.
 >
 > > "You were here," she says. "You were here all that time. You heard what I said to her." She doesn't look at the woman in the hat. "I am sorry that you had to listen to that."
 >
@@ -412,13 +412,13 @@ Run this if the characters lie, dodge the question or say nothing. Tasha doesn't
 > [!readaloud]
 > The woman in the hat drops down on her heels in front of you.
 >
-> > "No, there's something on you," she says. "It went out for what's his, and it fetched you. It didn't bring a chair. I don't mean you work for him, you mightn't even know you've got it. Did one of his lot ever get hold of you? Did you touch something? Have you been having funny dreams?"
+> > "No, there's something on you," she says. "That spell went out for what's his, and it fetched you. It didn't bring a chair. I don't mean you work for him, you mightn't even know you've got it. Did one of his lot ever get hold of you? Did you touch something? Have you been having funny dreams?"
 > >
-> > "You need not say," the silver-haired woman tells you. "You have only just arrived, and that was our doing."
+> > "You do not have to say," the silver-haired woman tells you. "You have only just arrived, and that was our doing."
 > >
 > > "Yes, they do," says the woman in the hat. "What if he can follow it? He'd come straight here."
 
-If a character tells them now, run **If a Character Tells Them**. If nobody does, Tasha doesn't need them to, because the spell has told her. Go on to **Names**.
+If a character tells them now, run **If a Character Tells Them**. Tasha has worked out already that the spell found something on them, so start the second box there at "These are *people*". If nobody does, Tasha doesn't need them to, because the spell has told her. Go on to **Names**.
 
 ### Names
 
@@ -453,7 +453,7 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 >
 > She doesn't get to the end of it. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, shoving packs out of the way. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
 >
-> > "This is his," she says. "This is Amanya's, it's the Sunsword." She turns around to Daelilah with it. "What are you doing here? How did Vecna get a hold on *you*?"
+> > "This is Amanya's," she says. "It is, it's the Sunsword." She turns around to Daelilah with it. "What are you doing here? How did Vecna get a hold on *you*?"
 > >
 > > "Gently, Tasha," says Alustriel. She has got her voice back, though there isn't much of it. "Daelilah, does your father know about this?"
 
@@ -475,13 +475,13 @@ If Daelilah gives only her first name, Tasha finds the sword anyway. "I know wha
 The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read the following aloud:
 
 > [!readaloud]
-> Tasha has her notebook open. Her pen is on the page, but it isn't moving.
+> Tasha stops writing in her notebook and looks up.
 >
 > > "Dae Goltorah was there," she says. "When Strahd was killed, she was there, she was one of them. Did you know those two were married?"
 > >
 > > "No," says Alustriel.
 >
-> She's still down on her knees, but she has moved. She has put herself between all of you and the archway. Tasha goes along your faces one after another, and then she does it again from the other end.
+> She's still down on the floor, but she has moved. She has put herself between all of you and the archway. Tasha goes along your faces one after another, and then she does it again from the other end.
 >
 > > "Somebody must have known you'd be together," she says.
 
@@ -513,7 +513,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 > >
 > > "This did not simply happen," says Alustriel.
 > >
-> > "No. So whose idea was it? His? Does he even care who killed Strahd? Or has somebody gone and handed them to him?" Tasha sits down on somebody's pack, knee to knee with her. "You've had your nose in his business longer than I have. Does he go in for families?"
+> > "No. So whose idea was it? Vecna's? Does he even care who killed Strahd? Or has somebody gone and handed them to him?" Tasha sits down on somebody's pack, knee to knee with Alustriel. "You've had your nose in his business longer than I have. Does he go in for families?"
 > >
 > > "I have never seen it," says Alustriel. "He takes whoever knows something. I do not understand this, Tasha. We have hidden from him in this house for weeks, and now I have fetched them into it. What am I to write to their parents?"
 > >
@@ -589,11 +589,11 @@ Anyone can see by now that Alustriel and Tasha have fallen out, so asking about 
 
 > [!qna]**What were you arguing about?**
 >
-> > "Him," says Tasha, and points her pen at Mordenkainen. "Well, him first. Vecna had no idea we existed, that was the good bit, and it might be gone now with bugger all to show for it. I'm not allowed to look for Vecna, oh no, he'd notice. Then tonight it's everybody in with both hands!" She isn't talking to you any more. "So when were you wrong? Then, or now?"
+> > "Him," says Tasha, and points her pen at Mordenkainen. "Well, him first. Vecna had no idea we existed, that was the good bit, and it might be gone now with bugger all to show for it. I'm not allowed to look for Vecna, oh no, he'd notice. Then tonight it's everybody in with both hands!" She isn't talking to you anymore. "So when were you wrong? Then, or now?"
 > >
 > > "There they are," says Mordenkainen, with a nod at you. "That's something to show for it. I'd cast it again."
 > >
-> > "I would not," says Alustriel. "I agreed with him until you landed on my floor." She has turned to you. "Vecna has a great many prisoners. I have looked for them for months, and I cannot find where he keeps them. If he felt what we did, he may be killing them while I sit here."
+> > "I would not," says Alustriel. "I agreed with him until you landed on my floor." She has turned to you. "Vecna has a great many prisoners. I have looked for them for months, and I cannot find where he keeps them. If he felt what we did, he may be killing them now."
 
 If a character asks Mordenkainen which it was, the scrying or the *Wish*, he goes past it with them as well.
 
@@ -609,7 +609,7 @@ If a character asks Mordenkainen which it was, the scrying or the *Wish*, he goe
 > >
 > > "We have seen no sign that he felt it," says Alustriel.
 > >
-> > "What would a sign look like, though? They asked, so I'm telling them. Nobody knows," says Tasha.
+> > "What would a sign look like, though?" says Tasha. "They asked, so I'm telling them. Nobody knows."
 > >
 > > "Assume he does," Mordenkainen tells you. "Don't sleep without a watch."
 
@@ -619,7 +619,7 @@ Vecna doesn't know. The three can't prove it either way, and it stays an open qu
 >
 > > "Tonight, if you want to go," says Alustriel at once. "There is a portal in the next room, and I will open it for you myself."
 > >
-> > "Not like that, they can't!" says Tasha. "Whatever he's put on them goes home with them. He might find them by it. I haven't even had a proper look at it yet!"
+> > "Not like that, they can't!" says Tasha. "Whatever Vecna's put on them goes home with them. He might find them by it. I haven't even had a proper look at it yet!"
 > >
 > > "Find out what you're in first," Mordenkainen tells you. "Then decide."
 > >
