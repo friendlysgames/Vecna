@@ -13,3 +13,11 @@ for f in sys.argv[1:]:
     t=W(open(f).read()); h=[i for i in range(len(t)-7) if tuple(t[i:i+8]) in S]
     if h: print('COPY',f.split('/')[-1],{' '.join(t[i:i+8]) for i in h})
 P
+# AND-CHAIN: clauses strung together with back-to-back "and"s (user ruling: a sign of AI, in speech and narration)
+python3 -I - "$@" <<'Q'
+import re,sys
+for f in sys.argv[1:]:
+    for n,l in enumerate(open(f).read().split('\n'),1):
+        for s in re.split(r'(?<=[.!?])["\s]+',l):
+            if len(re.findall(r', and ',s))>=2: print(f'AND-CHAIN {f.split("/")[-1]}:{n} {s.strip("> ")[:200]}')
+Q
