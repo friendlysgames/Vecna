@@ -67,7 +67,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 
 ### Notes for the Underdark, from writing Event 3
 
-- **Surrender.** If Alustriel told them, drow guards and soldiers lay down their weapons when their leader drops, on a character's call. Priestesses, driders, demons and spiders fight on.
+- **Surrender.** If Alustriel told them, Lolth's followers who **aren't drow** lay down their weapons when their leader drops, on a character's call. **Drow are pure fanatics and never surrender** (user ruling). Driders, demons and spiders fight on too.
 - **The leash.** If Tasha told them: the summoner (W3) holds her demon by Concentration. When that ends, the demon stays, attacks her first, and leaves alone anyone who hasn't harmed it. Build W3 so that this holds.
 - **The passage.** 300 paces from its mouth to bare rock, with swept dust in front of a door that can't be seen.
 - **Finding: It Feels the Web** may already be marked from the library. A DC 15 check there also says that it goes for whoever touched the web last.
