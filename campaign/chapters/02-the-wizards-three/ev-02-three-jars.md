@@ -90,7 +90,7 @@ If the party stayed in **S3: Workspace**, run the Event there, with the jars on 
 >
 > > "He has generals," says Alustriel. "There are several, on different worlds, and each of them holds up a different part of the work."
 > >
-> > "Find them, get rid of them, the whole thing sags," says Tasha. "Only we can't find a single one. We've had months, three of us! It's embarrassing."
+> > "Find them, get rid of them, the whole thing sags," says Tasha. "Only we can't find a single one. We've had weeks, three of us, and she'd had months before that! It's embarrassing."
 
 > [!qna]**What is this thing on us? Can you take it off?**
 >
@@ -136,9 +136,9 @@ The characters see the silk as plainly as the jar. To the three wizards the thir
 If a character speaks up now, run **What Silk?**. If nobody does, she turns to the character sitting nearest the third jar. Read the following aloud:
 
 > [!readaloud]
-> Tasha stops with the cup halfway to her mouth.
+> Tasha points her cup at you.
 >
-> > "What?" she says to you. "You keep looking at it. It's a jar. What's in the jar?"
+> > "Oi, you're nearest," she says. "Have a look. It's a jar. What's in the jar?"
 
 If the character answers with what's there, run **What Silk?**. If they say nothing or deny it, she moves the jar in front of each character in turn and asks, "Come on, what is it?" The Link shows itself as below, and she sees it happen. Run **What Silk?** from there.
 
@@ -157,7 +157,7 @@ Read the following aloud:
 > >
 > > "I see an empty jar," says Alustriel. She looks from the glass to your faces. "You all see it?"
 > >
-> > "Right. Right! Talk." Tasha has dragged a stool up to the table. "What colour? Is it one thread or a lot of them? How thick, show me on your own finger. Is it stuck to the glass? Is the end cut or torn? Come on, you've got eyes!"
+> > "Right. Right! Talk." Tasha has dragged a stool up to the table. "What color? Is it one thread or a lot of them? How thick, show me on your own finger. Is it stuck to the glass? Is the end cut or torn? Come on, you've got eyes!"
 
 Put her questions to the players one at a time and fast, and let them answer. Use her follow-ups below between their answers.
 
@@ -184,7 +184,7 @@ When the players have told her enough, or run out, read the following aloud:
 > [!readaloud]
 > Tasha looks down the notes that she has taken, taps the page twice with her pen and then pushes her stool back from the table.
 >
-> > "That's a spider," she says. "That's off a spider. If one bit of its leavings is as fat as your finger, I don't want to think about the arse it came out of. And I can't see it! I could walk into the thing and apologise to the wall."
+> > "That's a spider," she says. "That's off a spider. If one bit of its leavings is as fat as your finger, I don't want to think about the arse it came out of. And I can't see it! I could walk into the thing and apologize to the wall."
 > >
 > > "We could stand in the right cave," says Alustriel slowly, "all three of us, and think it empty."
 > >
@@ -204,7 +204,7 @@ When the players have told her enough, or run out, read the following aloud:
 
 ### Barovia
 
-Run this when the talk about the jars is over. Mordenkainen says they should go, Tasha brings up the last time that he was so sure, and Alustriel tells the rest to defend him. Tasha is attacking his judgment, because he is asking strangers to walk in on it. She isn't mocking him for losing his mind.
+Run this when the talk about the jars is over. Mordenkainen says they should go, Tasha brings up the last time that he was so sure, and Alustriel tells the rest to defend him. Tasha is attacking his judgment, because he is asking strangers to go down there on his word. She isn't mocking him for losing his mind.
 
 Read the following aloud:
 
@@ -213,26 +213,26 @@ Read the following aloud:
 >
 > > "You go at once," he says. "It's down there. I'm certain of it."
 > >
-> > "Oh, he's certain," says Tasha. "Well, that's us all sorted." She swings her boots to the floor and speaks to you. "Want to know what he's like when he's certain? He went into Barovia on his own to free it from Strahd. Knew just how it'd go. He had the whole thing wrong."
+> > "Oh, he's certain," says Tasha. "Well, that's us all sorted." She swivels round on her stool to face you. "Want to know what he's like when he's certain? He went into Barovia on his own to free it from Strahd. Knew just how it'd go. He had the whole thing wrong."
 > >
 > > "Tasha," says Alustriel. "Please."
 > >
-> > "No! They're being sent down a hole because he says so." Tasha carries straight on to you. "Strahd took him apart and threw him off a fucking waterfall. He lost his staff, he lost his book, and after that he lost his mind. That's what sure got him."
+> > "No! They're being sent down a hole because he says so." Tasha carries straight on to you. "Strahd took him apart and threw him off a fucking waterfall. He lost his staff, he lost his book, and after that he lost his mind. That's what being sure got him."
 > >
 > > "I told you that in confidence," says Alustriel, very low.
 > >
-> > "I know you did. What d'you want me to do, sit on it while they pack?"
+> > "I know you did," says Tasha. "What d'you want me to do, sit on it while they pack?"
 
 Then run one of the two boxes below.
 
 **If Anya hasn't said what her father did in Barovia:** Read the following aloud:
 
 > [!readaloud]
-> Alustriel's face is hot, and she has folded her hands tightly in her lap.
+> Alustriel is flushed, and she has folded her hands tightly in her lap.
 >
 > > "Then they will hear all of it," she says. "His own student went and found the staff. He put it back into his hands, and with it he gave him his mind again." She turns to Anya. "That was Hyalma Stonepond. That was your father."
 >
-> She looks across the room.
+> She looks across the table.
 >
 > > "I have been waiting all evening for you to tell her," she says to Mordenkainen. "I am sorry that I have done it for you."
 > >
@@ -241,7 +241,7 @@ Then run one of the two boxes below.
 **If Anya has said already:** Read the following aloud:
 
 > [!readaloud]
-> Alustriel's face is hot, and she has folded her hands tightly in her lap.
+> Alustriel is flushed, and she has folded her hands tightly in her lap.
 >
 > > "Then let the rest be said too," she says. "What Anya told us is true. Her father found the staff, and he gave this man back his mind. I have heard him tell it at my own table."
 > >
@@ -274,15 +274,15 @@ If nobody in the room has learned whose daughter Anya is, Alustriel says "That w
 Run this after **Barovia**. All three are on edge, and they talk fast. Read the following aloud:
 
 > [!readaloud]
-> Mordenkainen has pulled a map out of his coat and spread it over the bread.
+> Mordenkainen has pulled a map out of his cloak and spread it over the bread.
 >
 > > "Tonight," he says. "Dawn at the very latest. The way in won't stay open."
 > >
 > > "No," says Alustriel. "An hour ago they were at home. I have taken them out of it once without asking, and I will not push them down there the same night."
 > >
-> > "Vecna won't wait for them to have a lie in."
+> > "Vecna won't wait for them to have a lie in," says Mordenkainen.
 > >
-> > "They can hardly stand. Look at them."
+> > "They can hardly stand," says Alustriel. "Look at them."
 > >
 > > "Listen to the pair of you!" Tasha has climbed up off her stool. "He's got them marching, she's got them tucked up. They're sat right there! They've got mouths. Tell them how shit it all is and let them say."
 >
@@ -298,7 +298,7 @@ Wait for the players. Let them talk it over among themselves for as long as they
 
 #### Yes
 
-Read the following aloud:
+If the party agrees at breakfast or after coming back, skip the box and go straight to **The Chime of Exile**. Otherwise read the following aloud:
 
 > [!readaloud]
 > Alustriel shuts her eyes for a moment and nods.
@@ -307,7 +307,7 @@ Read the following aloud:
 > >
 > > "First light," says Mordenkainen. "Not a minute after."
 > >
-> > "After breakfast."
+> > "After breakfast," says Alustriel.
 >
 > Mordenkainen looks at her, folds up his map and goes through to the workspace.
 
@@ -335,16 +335,16 @@ Alustriel means what she said. Read the following aloud:
 > >
 > > "You're not," says Mordenkainen.
 > >
-> > "I am."
+> > "I am," says Alustriel.
 >
-> She goes to the marble platform and raises both hands. The air above it splits open, and you can smell the sea and the chimney smoke of Neverwinter. Before you step up, she takes a plain brass curtain ring off her finger.
+> She goes to the marble platform and raises both hands. The air above it splits open, and you can smell the sea and the chimney smoke of Neverwinter. She takes a plain brass curtain ring off her finger and holds it out to you.
 >
 > > "Hold this up and say my name, wherever you are," she says. "The way will open for you. You need not ever use it."
 
 The portal takes the party back to Neverwinter. That night, read the following aloud to all the players:
 
 > [!readaloud]
-> You're standing in the dark, and there's gray silk under your feet. It runs away in front of you, thick as your finger, then thick as your arm. It's pulled tight, and it hums. Somewhere far along it, something heavy shifts its weight.
+> You're standing in the dark, and there's gray silk under your feet. It runs away in front of you, thick as your finger, then thick as your arm. It's pulled tight. Somewhere far along it, something heavy shifts its weight.
 >
 > When you wake, the Link is there. It pulls straight down, through the floor, and it goes on pulling.
 
@@ -384,7 +384,7 @@ This comes out once the party has agreed to go. If they agree at breakfast or af
 
 ### Concluding the Event
 
-Nothing between the three wizards is settled. Run this once the party has given an answer or put it off. If they went home and came back, run it after **The Chime of Exile**. Read the following aloud:
+Run this once the party has agreed to go or put off its answer. If they went home and came back, run it after **The Chime of Exile**. At breakfast, skip it. Read the following aloud:
 
 > [!readaloud]
 > Alustriel points you to the staircase.

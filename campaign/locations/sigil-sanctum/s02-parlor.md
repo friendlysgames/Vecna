@@ -15,12 +15,12 @@ When the party first has a quiet moment in the room, read the following aloud:
 
 > [!exploration]**The Portal Platform**
 >
-> The marble platform is a portal, and it is invisible while shut.
+> There is a portal above the marble platform, and it is invisible while shut.
 >
 > - **Detect Magic:** shows an aura of conjuration on the platform. No check is needed.
 > - **Where it goes:** it opens on many places across the multiverse.
 > - **Opening it:** it answers to strong magic. The three wizards can open it.
-> - **The Link:** with Vecna's Link to steer by, it opens near whatever the Link is near.
+> - **The Link:** with Vecna's Link to steer by, it opens near whatever the Link pulls toward.
 
 > [!exploration]**The Plants**
 >
