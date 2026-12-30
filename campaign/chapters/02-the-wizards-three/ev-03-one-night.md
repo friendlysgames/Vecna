@@ -50,7 +50,7 @@ If somebody picks it up, read the following aloud:
 > [!readaloud]
 > Everything on your feet has turned bright green. Tasha, passing on her way to the stairs, looks at your feet and then at you.
 >
-> > "You were *told* about that shoe," says Tasha. "What did you think, we were having you on? It stays like that for seven days and nothing'll shift it, so don't bring your feet to me."
+> > "You were *told* about that shoe," says Tasha. "What did you think, we were taking the piss? It stays like that for seven days and nothing'll shift it, so don't bring your feet to me."
 
 > [!qna]**Who else lives here?**
 >
