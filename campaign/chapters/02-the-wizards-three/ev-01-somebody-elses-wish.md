@@ -59,9 +59,9 @@ After the box, give each player one thing of their own that is still there, such
 
 The other room is **S3: Workspace**. The three wizards are standing on the far side of the desk, with the cabinets behind them. The characters hang just above the open floor between the desk and the archway. They can see and hear everything in the room, but nobody in it can see or hear them.
 
-The row comes in three boxes. Stop after each to see if anyone wants to try something, and use **Half There** below for whatever they try. Nothing they do stops the row, so read the next box when they've finished. The boxes describe the three by their looks until Alustriel gives their names.
+The row comes in three boxes. Stop after each to see if anyone wants to try something, and use **Half There** below for whatever they try. Nothing they do stops the row, so read the next box when they've finished. The boxes describe the three by their looks until somebody says their names aloud.
 
-Anya knows the bald man as soon as she can see him, which is in the first box. Tell her player then who he is, as **Anya Recognizes Mordenkainen** below says.
+Anya gets a proper look at Mordenkainen only after the landing, so don't point him out to her player yet. If her player guesses who he is during the row, say that they're right.
 
 Read the first box in a low voice. Alustriel is full of dread and keeps herself busy, Tasha is holding her temper down hard, and Mordenkainen resents being questioned like a student.
 
@@ -211,7 +211,7 @@ They have just laid hands on a god's possessions, and now there are strangers in
 > >
 > > "One of you answer," the bald man snaps, "and be quick about it. Who sent you?"
 
-Turn to Anya's player first, before anyone else answers. Anya is face to face with Mordenkainen now. Ask what she does, and use **Anya Recognizes Mordenkainen** below.
+Before anyone else answers, turn to Anya's player and run **Anya Recognizes Mordenkainen** below.
 
 After that, pause for anyone else's answer. Any of the three will listen to it. Go on to **The Question**, whatever the characters say, and if they say nothing. If a character has told them here about the cult in Neverwinter, the rite, the vision or the Link, stop when Alustriel has sat down, leave out what she asks, and go to **If a Character Tells Them**. A character who only repeats what they overheard or read on the sheet hasn't told them any of that.
 
@@ -221,41 +221,57 @@ Use whichever of these the characters call for, at any time after the bang. None
 
 #### Anya Recognizes Mordenkainen
 
+Run this straight after the bang box. Read the following aloud to Anya's player:
+
+> [!readaloud]
+> The bald man is an arm's length away from you now, and he is as solid as you are. You can see the wax in his mustache, the gray in his beard and the two red stones that hold his cloak closed. You know him. This is Mordenkainen, who came to see your father in his study when you were a girl.
+>
+> He looks along the floor from one of you to the next, and he looks at you no longer than at anyone else.
+>
+> > "Well?" he says to all of you. "Somebody did."
+
+Ask her player what Anya does. Mordenkainen doesn't know her on sight. Until she says something to him, he is looking at a floor full of strangers, and he goes on asking who sent them.
+
 > [!gamemaster]**Anya and Mordenkainen**
 >
-> When the three first appear, in the first box of the row, tell Anya's player that the bald man is Mordenkainen, and that Anya has met him. She was a girl, and he had come to see her father in his study. Say it as a fact and leave the rest to her player.
->
-> - **What Kas knows:** He knows about the visit and what she asked, because the real archmage told the story at Alustriel's table years ago and Alustriel has repeated it to him. Nobody has told him how the archmage answered, so he never brings the answer up.
-> - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas says nothing about it here because he has never heard of it. Don't point that out.
+> - **What Kas knows:** He knows about the visit and what she asked, because the real archmage told the story at Alustriel's table years ago and Alustriel has repeated it to him. Nobody has told him how the archmage answered. He doesn't bring up the question or the answer.
+> - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas has never heard of it. He sees that Hyalma's name means something to Alustriel, but he can't tell what. He covers that by looking after Anya, and no check finds anything. Don't point it out.
 > - **What he gets from it:** His warmth is brief and convincing. It is also useful to him, because knowing one of the strangers vouches for the rest. He had no hand in Anya's coming to carry the Link, so when he says that it's odd, he means it.
-> - **Alustriel** is delighted, because this is the first thing tonight that isn't terrible. She doesn't mention Barovia, because she thinks that it hurts him.
+> - **Alustriel** knows Hyalma's name very well. The real Mordenkainen has told her all about his student and what Hyalma did for him in Barovia, so the name stops her. She looks to Mordenkainen and expects him to say something about it. When he doesn't, she keeps quiet, because she thinks that Barovia hurts him. What she knows comes out in the **Three Jars** Event.
 > - **Tasha** thinks it very unlikely and says so. She doesn't suspect him of anything.
 > - **Daelilah** has met him too, without knowing it. He is the cloaked stranger who saved her. He shows nothing at all when he looks at her, and no check finds anything. Say nothing about it to her player.
 
 What happens next depends on what Anya does:
 
-- **She shows that she knows him, says who she is, or mentions her father or the visit:** Read the two boxes below. If she doesn't say who she is, he can still place her, because he has heard that the girl was a tortle. If she has stood up by now, leave out his kneeling down and getting up again.
-- **She asks what he answered that day:** Read the first box if you haven't yet. Then he turns it around. "Never mind what I said," he tells her. "You've had years to work on it since. What do you think now?" Read the second box when she has answered.
-- **She brings up Barovia or the staff:** Read the first box if you haven't yet. "Not now," he says. "We'll talk about it another time." Alustriel asks the party something else at once, to spare him. The subject comes back in the **Three Jars** Event. Read the second box and go on.
+- **She says his name or greets him:** Read the two boxes below. He can place her without being told who she is, because he has heard that Hyalma's daughter is a tortle. If she has said his name aloud, use it in place of "the bald man".
+- **She says who she is, or names her father:** Read the two boxes below.
+- **She asks him about the question she asked as a girl:** Read the first box if you haven't yet. Then he turns it around. "Never mind what I said," he tells her. "You've had years to work on it since. What do you think now?" Read the second box when she has answered.
+- **She brings up Barovia or the staff:** Read the first box if you haven't yet. "Not now," he says. "We'll talk about it another time." If she says what her father did there, he gives no sign that it's news to him. Alustriel asks the party something else at once, to spare him. The subject comes back in the **Three Jars** Event. Read the second box and go on.
 - **She shows that she heard the row:** The three are too busy to take it in. Go on as the other bullets say, and use **A Character Says What They Heard** after **The Question**.
-- **She does anything else, or says nothing to him:** Nothing is made of it. Go back to **Out of the Air**. If she speaks to him later in the Event, come back to this section then.
+- **She does anything else, or says nothing to him:** Nothing is made of it. Go back to **Out of the Air**. If she speaks to him later in the Event, come back to these bullets then.
+
+If Anya has stood up by now, leave out his kneeling down and getting up again.
 
 > [!readaloud]
-> The bald man turns to Anya, and this time he looks at her properly. He comes past the other two and gets down on one knee in front of her. The snap has gone out of his voice.
+> The bald man breaks off and turns to Anya, and this time he looks at her properly. He gets down on one knee in front of her. The snap has gone out of his voice.
 >
 > > "You're Hyalma Stonepond's daughter," he says. "What in the hells are you doing here? Are you all right?"
-> >
-> > "Is this her?" The silver-haired woman has put a hand on his shoulder and is leaning over it to see. "Mordenkainen, is this the girl with the question?"
-> >
-> > "This is her," he says, and he is almost smiling.
-> >
-> > "He told me about you, years ago," the silver-haired woman says to Anya. "I have wondered ever since what became of you. I am so glad to..." She looks around at the packs and the spilled ink, and takes her hand off his shoulder.
-> >
-> > "Hold on, you know her?" asks the woman in the hat. "They come down out of thin air into a locked house, and one of them's somebody you've met? What are the odds of that?"
-> >
-> > "Once, in her father's study," says Mordenkainen. "It's as odd to me as it is to you."
 >
-> The woman in the hat starts working something out on her fingers. Mordenkainen has gone back to Anya.
+> The silver-haired woman has been talking to somebody else, and she stops in the middle of a word. She looks at Anya, in the middle of all that mess. Then she looks at the bald man and waits.
+>
+> > "Mordenkainen," she says after a moment. "That is Hyalma's daughter."
+> >
+> > "It is," says Mordenkainen. "Let her get her breath."
+>
+> The silver-haired woman starts to say something else to him, and doesn't. She turns to Anya instead, and has to clear her throat.
+>
+> > "You are welcome here," she says. "Whatever has brought you, you are very welcome in this house."
+> >
+> > "Hold on, you know her?" the woman in the hat asks Mordenkainen. "They come down out of thin air into a locked house, and one of them's somebody you've met? What are the odds of that?"
+> >
+> > "I met her once, in her father's study," says Mordenkainen. "It's as odd to me as it is to you."
+>
+> The woman in the hat starts working something out on her fingers. Mordenkainen has gone back to Anya, and the silver-haired woman has come closer to listen.
 >
 > > "How is your father?" he asks her.
 
