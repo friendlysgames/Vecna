@@ -65,6 +65,10 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Two versions are needed.** If Anya has already said in Event 1 what her father did, Kas has heard it.
 - **The *Wish*:** Alustriel's own clauses brought the party to her house. A player may have worked that out from the sheet in S3.
 
+### Open note: when Tasha uses somebody's name
+
+She calls no character by name until they have earned it (user ruling). **When and how is left open on purpose:** "leave it as a note, we'll figure it out as we go." An idea to come back to, not a ruling: one character at a time, each for something they did. Track who has earned it once somebody does.
+
 ### One Night
 
 The party has time for **two** of these before it sleeps **(new)**. The rest are missed, and later chapters don't depend on them.
