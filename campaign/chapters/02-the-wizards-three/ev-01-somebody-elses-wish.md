@@ -269,7 +269,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 >
 > > "You are welcome here," she says. "Whatever has brought you, you are very welcome in this house."
 > >
-> > "Hold on, Stonepond?" The woman in the hat has pushed in beside her to get a look at Anya. "Hyalma Stonepond, out of the Wild Cards? The people who killed Strahd von Zarovich?" She rounds on Mordenkainen. "They come down out of thin air into a locked house, and one of them's *his* daughter? And you've met her? What are the odds of that?"
+> > "Hold on, Stonepond?" The woman in the hat has pushed in beside her to get a look at Anya. "Hyalma Stonepond, out of the Wild Cards? The people who killed Strahd von Zarovich?" She looks from Anya to Mordenkainen. "They come down out of thin air into a locked house, and one of them's his daughter? And you've met her? What are the odds of that?"
 > >
 > > "I met her once, in her father's study," says Mordenkainen. "It's as odd to me as it is to you."
 >
@@ -367,7 +367,7 @@ Tasha sees it first. She points at whichever character looks least ready for a v
 
 None of the three has said his name until now. If a player chose a sound for the Link in **What the Eye Saw** or **The Tomb of the Exiles**, tell that player that it comes now.
 
-If a character asks who the three are before answering, use **Names** first and then come back here. Once the names are known, use them in the boxes below.
+If a character asks who the three are before answering, read the first box of **Names** and then come back here. The rest of **Names** waits until this section is done. Once the names are known, use them in the boxes below.
 
 #### If a Character Tells Them
 
@@ -397,7 +397,7 @@ He listens to whatever the characters tell him and asks nothing more. When they 
 
 If a character says that it didn't hurt, Alustriel looks down quickly at her hands, and it is plain to anyone watching how relieved she is. If a character says that it did, she tells them that she is sorry, once, and sees to them as **A Character Is Badly Placed** says.
 
-Mordenkainen has seen that these characters can go where the three of them can't. He says nothing about it until the **Three Jars** Event. Go on to **Names**, unless the characters have heard them.
+Mordenkainen has seen that these characters can go where the three of them can't. He says nothing about it until the **Three Jars** Event. Go on to **Names**.
 
 #### If Nobody Tells Them
 
@@ -416,14 +416,14 @@ If a character tells them now, run **If a Character Tells Them**. If nobody does
 
 ### Names
 
-If somebody in the room has said Mordenkainen's name aloud already, have Alustriel say "That is Tasha, and you have met Mordenkainen" in place of "That is Tasha, and he is Mordenkainen". Read the following aloud:
+If you have read the box below already, have Alustriel ask only "What are you called?" and go on from there. If somebody in the room has said Mordenkainen's name aloud already, have Alustriel say "That is Tasha, and you have met Mordenkainen" in place of "That is Tasha, and he is Mordenkainen". Read the following aloud:
 
 > [!readaloud]
 > The silver-haired woman looks from one of you to the next. She says:
 >
 > > "We have done nothing but shout and ask you things, when you do not even know who we are. My name is Alustriel Silverhand, and this is my house." She tips her head at the other two without looking around at them. "That is Tasha, and he is Mordenkainen. What are you called?"
 
-Take the answers in whatever order they come. Alustriel says each name back once to be sure that she has it right, and uses it from then on. If nobody gives a name, she doesn't press them, and she is just as kind. In that case skip the rest of this section.
+Take the answers in whatever order they come. Alustriel says each first name back once to be sure that she has it right, and uses it from then on. If nobody gives a name, she doesn't press them, and she is just as kind. In that case skip the rest of this section.
 
 Then read the boxes below in the order they are in, whatever order the players spoke in. Skip a character who gave no family name, unless the text says otherwise.
 
@@ -441,7 +441,7 @@ Then read the boxes below in the order they are in, whatever order the players s
 
 #### Stonepond
 
-If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mordenkainen** now, and leave out Mordenkainen's last speech. If it has, Alustriel says Anya's name back and smiles at her.
+If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mordenkainen** now. Use the three wizards' names in them, and leave out Mordenkainen's last speech. If it has come up, Alustriel only smiles at Anya, and you go on to the next name.
 
 #### Amanyova
 
@@ -458,12 +458,14 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 > >
 > > "Then take the sock off it, Tasha," says Alustriel.
 
-If Daelilah gives only her first name, Tasha sees the sword on the floor. "That's Amanya's," she says. "Who's got Amanya's sword?" If somebody tells her, read the box from "It is an honor". If Daelilah has the sword on her, leave out the search and the sock.
+- **Daelilah gives only her first name:** Tasha sees the sword on the floor. "That's Amanya's," she says. "Who's got Amanya's sword?" If somebody tells her, read the box from "It is an honor", without Tasha's "Got it". If nobody does, go on to the next name.
+- **Daelilah has the sword on her:** Leave out Tasha's search, and stop the box after "asked you first". Tasha is looking at Daelilah's side. "That's the Sunsword," she says. "That was there when the Wild Cards killed Strahd." If Daelilah gave only her first name, the sword is how they know whose daughter she is, so read Tasha's line first and then Alustriel's.
+- **Daelilah says that Ireena Kolyana is her mother:** "Both of them?" asks Tasha, and she has to sit down. Alustriel has shut her eyes. How Rudolph comes into it waits until his name is out.
 
 #### Ismarkovich
 
 > [!readaloud]
-> > "Ismarkovich," says Alustriel to Rudolph, and this time she is quicker. "Then you are Ismark's son."
+> > "Ismarkovich," Alustriel says back to Rudolph. "Then you are Ismark's son."
 >
 > Tasha has her notebook open and her pen ready.
 >
@@ -482,15 +484,15 @@ The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read t
 > >
 > > "Tasha," says Alustriel, but she is staring at Rudolph too.
 > >
-> > "Well, why did nobody say?" Tasha is feeling about on the floor for the notebook without taking her eyes off him. "I've read everything there is on those people. I know what Dae Goltorah had in her pockets. You'd think that somebody might have put in that she got married." She finds the notebook, sits back and looks at him all over again. "I pulled a face about your father just now. Forget I did that. What's he like?"
+> > "Well, why did nobody say?" Tasha is feeling about on the floor for the notebook without taking her eyes off him. "I've read everything there is on those people. I know what Dae Goltorah had in her pockets. You'd think that somebody might have put in that she got married." She finds the notebook, sits back and looks at him all over again. "I shut the book on your father just now. Forget I did that. What's he like?"
 > >
-> > "I owe him a letter as it is," Alustriel says faintly, to nobody. "I had not thought that it would be this one."
+> > "It is not a thing that anyone would put in a treaty," Alustriel says faintly, to nobody.
 
 If he doesn't say, Alustriel lets him off. "You need not answer her," she tells him. The two of them don't find out tonight that Ismark married Dae Goltorah.
 
 If a character says that Ismark fought Strahd too, it is news to both women. "He was there as well?" asks Tasha, and the notebook comes open again. "That isn't in anything I've read."
 
-If a character says that Ireena is Daelilah's mother, or that Daelilah and Rudolph are cousins, Tasha has the whole family in a moment. "So it's Amanya and Ireena Kolyana," she says to Daelilah, "and her brother's his father. You're all the one family." Alustriel looks from one cousin to the other and shuts her eyes.
+If it has come out by now that Ireena is Daelilah's mother, or that Daelilah and Rudolph are cousins, Tasha has the whole family in a moment. She points her pen at Daelilah and then at Rudolph. "Ireena Kolyana's daughter," she says, "and Ireena Kolyana's nephew. You're the one family." Alustriel looks from one cousin to the other and puts a hand over her mouth.
 
 #### Belasco
 
@@ -504,7 +506,7 @@ Tasha comes to Morana next, whether or not Morana has given her name. Read the f
 The answer is up to Morana's player. If she tells them that her father served Strahd, read the following aloud:
 
 > [!readaloud]
-> > "He *lived* with him?" Tasha drops down onto the floor next to Morana and gets her notebook open on her knee. "For how long? Is he still about? You'd know things that none of this lot would."
+> > "He served him? In the castle?" Tasha is down on the floor next to Morana with the notebook open on her knee. "For how long? Is he still about? You'd know things that none of this lot would."
 > >
 > > "Not tonight," Alustriel tells her, and then she speaks to Morana. "You are as welcome here as anyone. I hope that you know that."
 
@@ -585,11 +587,11 @@ If a player adds that Anya grew up with the other two, Tasha writes that down as
 >
 > Tasha answers:
 >
-> > "I don't. I know a few names, that's all. Strahd had been sitting in Barovia for centuries, and then a handful of people nobody had heard of went and killed him. Anyone who does what we do knows about that."
+> > "I don't. I've read about them, that's all. Strahd had been sitting in Barovia for centuries, and then a handful of people nobody had heard of killed him. Anyone who does what we do knows about that."
 > >
 > > "I had hoped to meet them one day," says Alustriel, and she looks around at the state of the floor. "I had thought that I would be the one to go to them."
 
-If Rudolph asks about his father, Alustriel answers him. "From his letters," she says, "and from the treaties. We have never met."
+If Rudolph asks about his father, Alustriel answers him. "Only from the treaties," she says, "and from what people say of him. We have never met."
 
 > [!qna]**What did you do to us?**
 >
