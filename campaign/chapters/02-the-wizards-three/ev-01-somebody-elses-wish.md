@@ -25,13 +25,13 @@
 >
 > #### The Truth of the Wish
 >
-> - The three cast one *Wish* together tonight, meant to cut Vecna off from the network that feeds him. It cost them one 9th-level spell slot between them, and none of them is tired or weakened. They have nothing to fear for themselves. Alustriel and Tasha are afraid of what it may have done to his prisoners.
+> - The three cast one *Wish* together tonight, meant to cut Vecna off from the network that feeds him. It cost them one 9th-level spell slot between them, and none of them is tired or weakened. They have nothing to fear for themselves. Alustriel is afraid of what it may have done to his prisoners.
 > - For a few moments nothing happened. They took it for a failure and began to argue, and then the party arrived in the room.
 > - Vecna didn't feel it. He knows nothing about the three wizards' work, the *Wish* or the Link. Nobody in the room can find that out tonight, so don't confirm it for the players.
 > - Mordenkainen is Kas in disguise. He chose the wording, and he knew that it would never find Vecna and would take hold of whoever carries the Link. The party doesn't surprise him, and he covers that by being practical.
 > - For weeks he has argued against scrying on Vecna, because he said that Vecna would notice. Then he wrote a spell that touched everything Vecna has a hold on. Tasha asks him how both can be right, and hers is the right question.
 > - He can't answer it honestly. He kept the others from looking because he wants Vecna reached through his servants, on a road that Kas has chosen. He pushed for the *Wish* because he wanted the party. So he goes past the question, as a proud man might.
-> - Tasha has begun to doubt his judgment. It hasn't crossed her mind that he meant any of it, and she doesn't suspect who he is.
+> - Tasha is angry because the one advantage they had may be gone for nothing, and because she took his word and lost weeks of work by it. The prisoners don't come into it for her. She has begun to doubt his judgment, and she won't build on a plan with a mistake under it. It hasn't crossed her mind that he meant any of it, and she doesn't suspect who he is.
 > - Alustriel chose the night. She takes his side on the facts, and she means it.
 > - He gives nothing away in this Event. A Wisdom (Insight) check finds a man who dislikes being questioned and wants to get on, whatever the result. Magic that reads him finds a living human archmage.
 
@@ -73,11 +73,13 @@ Anya knows the bald man as soon as she sees him. Tell her player now who he is, 
 > >
 > > "Then he knows that somebody's after him," the bald man says, "and he'll want to be finished before we can try again."
 > >
-> > "Finished with the people he's got, you mean," says the woman in the hat. "All of them. Tonight."
+> > "Then he will go through the people he is holding," says the silver-haired woman. "All of them, tonight."
 > >
 > > "It's possible," says the bald man.
 > >
-> > "Can we get to any of them before he does?" the silver-haired woman asks. "Even a few?"
+> > "And we'll have given ourselves away for nothing," says the woman in the hat.
+> >
+> > "Can we get any of them out before he does it?" the silver-haired woman asks. "Even a few?"
 > >
 > > "We'd have to know where he's keeping them," the bald man tells her, "and we don't."
 
@@ -86,15 +88,15 @@ Pause, and then read the second box aloud.
 > [!readaloud]
 > The woman in the hat says to him:
 >
-> > "We might know, if you'd let me look for him. I wanted to when I first got here."
+> > "We might know that and a lot more, if you'd let me look for him. I wanted to when I first got here."
 > >
 > > "He'd have noticed," says the bald man.
 > >
-> > "That's what you told me, and I listened to you," she says. "You said he'd feel it if I even looked at him, and then he'd know about us, and him not knowing was all we had. So I left it alone. They were taking people every night, for weeks, and I sat in this house and left it alone because you said it wasn't safe. And then tonight you have us put a hand on every single thing he owns, all at once."
+> > "That's what you told me, and I listened to you," she says. "You said he'd feel it if I even looked at him, and then he'd know about us, and him not knowing was all we had. So I left it alone. I could have weeks of work done by now, and I've got none, because you said it wasn't safe and I took your word for it. And then tonight you have us put a hand on every single thing he owns, all at once."
 > >
 > > "I said that it was a gamble," the bald man says. "I said so before we cast it, and you both agreed to it."
 > >
-> > "I did agree to it, I'm not saying I didn't." The woman in the hat hasn't raised her voice. "But if he'd have felt me looking, then he felt that, and you knew he was going to. And if he wouldn't, I could have been looking for him this whole time, and some of those people would still be alive. So which is it?"
+> > "I did agree to it, I'm not saying I didn't." The woman in the hat hasn't raised her voice. "But if he'd have felt me looking, then he felt that, and you knew he was going to. And if he wouldn't, you never had any reason to stop me, and I could have found him by now. So which is it?"
 > >
 > > "We took a chance and it hasn't come off," says the bald man. "What matters now is what we do about it."
 > >
@@ -109,19 +111,23 @@ Pause again, and then read the third box aloud.
 > [!readaloud]
 > The silver-haired woman takes her hand off the sheet of paper. She says:
 >
-> > "Then be angry with me. I was the one who said that it had to be tonight. It has all gone quiet out there, and if that means he is nearly ready, we had no more time to be careful in. I could not sit through another night of it."
+> > "Then be angry with me. I was the one who said that it had to be tonight. It has all gone quiet out there, and if that means he is nearly ready, we had no more time to be careful in. He still has all of those people, and I could not sit through another night of it."
 > >
 > > "I know you couldn't," says the woman in the hat. "So he put that in front of you, and you'd have cast it whatever it said."
 > >
+> > "And if he kills all of them because of it?" the silver-haired woman asks her.
+> >
+> > "They were his already," says the woman in the hat. "Nobody in this room was getting them out tonight, whatever we cast. It's got nothing to do with what I'm asking him."
+> >
 > > "This isn't helping anybody," the bald man says. "Going for him directly was always the long shot, he's too well hidden. But he isn't doing this alone. He has others holding the whole thing up for him, and that's where we ought to have started. I've been telling you both that for a while."
 > >
-> > "No," the woman in the hat tells him. "You've got something badly wrong, and it was either tonight or it was all those weeks before it, and you won't fucking say which. I'm not doing anything else on your word until you do."
+> > "No," the woman in the hat tells him. "You've got something badly wrong, and it was either tonight or it was all those weeks before it, and you won't fucking say which. So I don't know what else is wrong, and I'm not doing another thing on your word until I do."
 > >
 > > "Then he and I will do it without you," says the silver-haired woman.
 > >
 > > "You'd still go with him," the woman in the hat says. "After this."
 > >
-> > "You thought that it was wrong and you signed it," the silver-haired woman says to her. "You could have refused, and we could not have cast it. You let us go ahead, and now there may be people dying of it, and what you want is for somebody to tell you that you were right."
+> > "You thought that it was wrong and you signed it," the silver-haired woman says to her. "You could have refused, and we could not have cast it. Now there may be people dying of it, and you tell me that they were his already, and all you want is for somebody to say that you were right."
 > >
 > > "Is that what you think I'm doing?" asks the woman in the hat.
 > >
@@ -237,7 +243,7 @@ He listens to whatever the characters tell him and asks nothing more. When they 
 > >
 > > "It pulled them," says the silver-haired woman. "What have we done to these people?"
 > >
-> > "We didn't put it there," the woman in the hat says. "He did that."
+> > "It was on them before we touched them," the woman in the hat says. "I want to know what it is."
 > >
 > > "We dragged them here by it," the silver-haired woman says to her, and then she asks you, "Did it hurt you? Does it hurt now?"
 > >
@@ -258,7 +264,7 @@ Run this if the characters lie, dodge the question or say nothing. Tasha doesn't
 > >
 > > "They need not tell us," the silver-haired woman says. "They have only just got here."
 > >
-> > "They need to if he can find them by it," says the woman in the hat.
+> > "They need to if he can find this house by it," says the woman in the hat.
 
 If a character tells them now, run **If a Character Tells Them**. If nobody does, Tasha doesn't need them to, because the spell has told her. Go on to **Names**.
 
@@ -299,8 +305,8 @@ If her player answers, he hears all of it without interrupting. Read the followi
 >
 > Alustriel, Tasha and Mordenkainen have shared this house for weeks, and a few minutes ago they said things to each other that they can't take back. They are still raw. They want the same thing, and they don't trust each other's judgment about how to get it. More than one of them may answer the same question, and they contradict each other when they disagree.
 >
-> - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants to put right what was done to the party. She chose the night, and she holds herself to blame. She is kind to the characters and short with Tasha. If a character asks her whose fault the spell was, she says that it was hers.
-> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. She tells the party the worst of it straight out, because she thinks that they ought to know.
+> - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants to put right what was done to the party, and she can't stop thinking about the prisoners. She chose the night, and she holds herself to blame. She is kind to the characters and short with Tasha. If a character asks her whose fault the spell was, she says that it was hers.
+> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. What interests her about the party is what the spell found on them. She tells them unwelcome facts straight out, because she thinks it stupid to keep facts from people. She offers no sympathy, and she isn't unkind.
 > - **Mordenkainen** (Chaotic Neutral, Human, he/him) wants to get on to what happens next. He is civil if a character speaks to him, and he won't discuss himself or the scrying. He is Kas (Neutral Evil, Human vampire), and nothing here shows it.
 >
 > Conversation topics the three are willing to discuss include:
@@ -345,11 +351,11 @@ The sheet with the wording is on the desk. If a character asks to see it, Tasha 
 >
 > Tasha says:
 >
-> > "Whether we've just made it worse. He's got prisoners all over the place, and if he thinks somebody's coming for him he might not wait any longer to use them. And if he does, we did that, and we've got nothing to show for it."
+> > "Whether we've just made it worse. He didn't know about us, and now he might, and we'd got nothing to show for it. And Mordenkainen spent weeks telling me not to go near him and then wrote that, so I want to know which time he was wrong."
 > >
 > > "We've got something to show for it now," says Mordenkainen. "It was worth trying. I thought so before, and I still do."
 > >
-> > "I thought so too," Alustriel says. "I had not met these people then."
+> > "I thought so too, before I had met these people," Alustriel says. "And he has prisoners, a great many of them. If he did feel it, he may not let them live until the morning."
 
 If a character asks Mordenkainen which it was, the scrying or the *Wish*, he goes past it with them as well.
 
@@ -359,7 +365,7 @@ If a character asks Mordenkainen which it was, the scrying or the *Wish*, he goe
 >
 > > "That's for the three of us to settle, and we will. It needn't keep you sitting on the floor."
 > >
-> > "They can ask you if they want to," says Tasha. "They're the ones it happened to."
+> > "It's a perfectly good question," says Tasha, "and I'd like to hear the answer as well."
 
 > [!qna]**Does Vecna know about us now?**
 >
@@ -369,7 +375,7 @@ If a character asks Mordenkainen which it was, the scrying or the *Wish*, he goe
 > >
 > > "There is nothing to say that he felt anything," Alustriel tells her.
 > >
-> > "There's nothing to say he didn't," says Tasha. "Don't tell them they're safe if you don't know."
+> > "There's nothing to say he didn't," says Tasha. "They asked, and the answer is that we don't know."
 > >
 > > "Behave as if he does," Mordenkainen says to you. "If we're wrong about it, it's cost you a bit of trouble."
 
@@ -381,7 +387,7 @@ Vecna doesn't know. The three can't prove it either way, and it stays an open qu
 >
 > > "Yes. There is a portal in the next room, and I will open it for you tonight if you want me to."
 > >
-> > "I'd want to know if he can find them there first," says Tasha. "It's their necks."
+> > "It would go home with them, whatever it is he's put on them," says Tasha. "He might be able to find them by it, and I haven't had a proper look at it yet."
 > >
 > > "Hear what this is about, and then decide," Mordenkainen says to you.
 > >
