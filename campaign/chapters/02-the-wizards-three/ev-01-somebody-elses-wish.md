@@ -226,9 +226,9 @@ Run this straight after the bang box. Read the following aloud to Anya's player:
 > [!readaloud]
 > The bald man is an arm's length away from you now, and he is as solid as you are. You can see the wax in his mustache, the gray in his beard and the two red stones that hold his cloak closed. You know him. This is Mordenkainen, who came to see your father in his study when you were a girl.
 >
-> He looks along the floor from one of you to the next, and he looks at you no longer than at anyone else.
+> He looks along the floor from one of you to the next, and he spends no longer on you than on anyone else.
 >
-> > "Well?" he says to all of you. "Somebody did."
+> > "Well?" he says to all of you. "Somebody sent you."
 
 Ask her player what Anya does. Mordenkainen doesn't know her on sight. Until she says something to him, he is looking at a floor full of strangers, and he goes on asking who sent them.
 
@@ -245,7 +245,7 @@ What happens next depends on what Anya does:
 
 - **She says his name or greets him:** Read the two boxes below. He can place her without being told who she is, because he has heard that Hyalma's daughter is a tortle. If she has said his name aloud, use it in place of "the bald man".
 - **She says who she is, or names her father:** Read the two boxes below.
-- **She asks him about the question she asked as a girl:** Read the first box if you haven't yet. Then he turns it around. "Never mind what I said," he tells her. "You've had years to work on it since. What do you think now?" Read the second box when she has answered.
+- **She brings up the question she asked as a girl:** Read the first box if you haven't yet. He knows what she asked, and he can repeat it if she tests him. If she asks what he answered, he turns it around. "Never mind what I said," he tells her. "You've had years to work on it since. What do you think now?" Read the second box when she has answered.
 - **She brings up Barovia or the staff:** Read the first box if you haven't yet. "Not now," he says. "We'll talk about it another time." If she says what her father did there, he gives no sign that it's news to him. Alustriel asks the party something else at once, to spare him. The subject comes back in the **Three Jars** Event. Read the second box and go on.
 - **She shows that she heard the row:** The three are too busy to take it in. Go on as the other bullets say, and use **A Character Says What They Heard** after **The Question**.
 - **She does anything else, or says nothing to him:** Nothing is made of it. Go back to **Out of the Air**. If she speaks to him later in the Event, come back to these bullets then.
@@ -257,7 +257,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 >
 > > "You're Hyalma Stonepond's daughter," he says. "What in the hells are you doing here? Are you all right?"
 >
-> The silver-haired woman has been talking to somebody else, and she stops in the middle of a word. She looks at Anya, in the middle of all that mess. Then she looks at the bald man and waits.
+> The silver-haired woman has been talking to somebody else. At the name, she stops in the middle of a word. She looks at Anya, there among the packs and the spilled ink. Then she looks at the bald man and waits.
 >
 > > "Mordenkainen," she says after a moment. "That is Hyalma's daughter."
 > >
@@ -271,9 +271,9 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 > >
 > > "I met her once, in her father's study," says Mordenkainen. "It's as odd to me as it is to you."
 >
-> The woman in the hat starts working something out on her fingers. Mordenkainen has gone back to Anya, and the silver-haired woman has come closer to listen.
+> The woman in the hat starts working something out on her fingers. Mordenkainen has turned back to Anya, and the silver-haired woman has come closer to listen.
 >
-> > "How is your father?" he asks her.
+> > "How is your father?" he asks Anya.
 
 When her player has answered, or if they don't, read the following aloud:
 
@@ -414,7 +414,7 @@ If a character tells them now, run **If a Character Tells Them**. If nobody does
 
 ### Names
 
-If Mordenkainen's name is out already, have Alustriel say "That is Tasha, and you have met Mordenkainen" in place of "That is Tasha, and he is Mordenkainen". Read the following aloud:
+If somebody in the room has said Mordenkainen's name aloud already, have Alustriel say "That is Tasha, and you have met Mordenkainen" in place of "That is Tasha, and he is Mordenkainen". Read the following aloud:
 
 > [!readaloud]
 > The silver-haired woman looks from one of you to the next. She says:

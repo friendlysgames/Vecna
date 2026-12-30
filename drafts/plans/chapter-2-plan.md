@@ -57,6 +57,13 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 
 Mordenkainen sets out three sealed jars, each holding something taken from a place where the trail went cold. Two are false trails. Near the third, a twist of gray silk, the Link shows itself in each character **in whatever way that player chose in Chapter 1**. This replaces the map table, so the DM Guide and four setting pages change.
 
+### Notes for Event 2, from writing Event 1
+
+- **The third jar is empty to the wizards.** Only the party can see the gray silk in it. That is the proof that the generals are hidden from everyone but them.
+- **Alustriel tells Barovia's other half herself,** because in Event 1 Hyalma's name stopped her and she kept quiet. Kas saw that the name mattered and doesn't know why. Event 2 builds on that and doesn't repeat it.
+- **Two versions are needed.** If Anya has already said in Event 1 what her father did, Kas has heard it.
+- **The *Wish*:** Alustriel's own clauses brought the party to her house. A player may have worked that out from the sheet in S3.
+
 ### One Night
 
 The party has time for **two** of these before it sleeps **(new)**. The rest are missed, and later chapters don't depend on them.
