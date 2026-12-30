@@ -40,7 +40,7 @@ A few minutes have passed. There is bread, cheese, cold meat and a pot of someth
 If the party told the three about the cult in Neverwinter or the rite, read the following aloud as well. If they didn't, leave it out.
 
 > [!readaloud]
-> > "I am very glad that you broke that rite under Neverwinter," says Alustriel. "Please do not think that it is over, because there are hundreds more."
+> > "I am very glad that you broke that rite under Neverwinter," says Alustriel. "But it is not over, because there are hundreds more."
 > >
 > > "Hundreds that *she's* found," Tasha tells you, with her mouth full. "There could be thousands, couldn't there? Is that all the cheese?"
 > >
@@ -94,7 +94,7 @@ If the party stayed in **S3: Workspace**, run the Event there, with the jars on 
 >
 > > "He has generals," says Alustriel. "There are several of them on different worlds, and each one is keeping a part of his work standing."
 > >
-> > "Knock them out and the whole thing sags," says Tasha. "Only we can't find them, can we? Not one! Three of us, for weeks, and she'd had months on her own before that."
+> > "Knock them out and the whole thing sags," says Tasha. "Only we can't find them. Not one! Three of us, for weeks, and she'd had months on her own before that."
 
 > [!qna]**What is this thing on us? Can you take it off?**
 >
@@ -165,7 +165,7 @@ Read the following aloud:
 > >
 > > "Does it shine at all?" Alustriel has pulled her chair right up against the stool. "Ask them, Tasha."
 > >
-> > "Shine, yes! Does it? Does it catch the light?"
+> > "Shine, yes! Does it?" says Tasha. "Does it catch the light?"
 
 Put her questions to the players one at a time and fast, and let them answer. Use her follow-ups below between their answers.
 
@@ -225,7 +225,7 @@ Read the following aloud:
 >
 > > "You go at once," he says. "It's down there. I'm certain of it."
 > >
-> > "Oh, he's *certain*," says Tasha. "Well, thank fuck for that, stop everything, the great man's certain! What are we doing poking about in jars? Sling this lot down the nearest hole with a loaf and a candle, they'll be home for supper, because he has never, not once in his long and glorious life, been certain of something that turned round and bit his arse off." She swivels round on her stool to face you. "He went into Barovia on his own to free it from Strahd. He was certain about that and all. He had the whole thing wrong."
+> > "Oh, he's *certain*," says Tasha. "Well, thank fuck for that, stop everything, the great man's certain! What are we doing poking about in jars? Sling this lot down the nearest hole with a loaf and a candle, they'll be home for supper, because he has never, not once in his long and glorious life, been certain of something that turned round and bit his arse off." She swivels around on her stool to face you. "He went into Barovia on his own to free it from Strahd. He was certain about that and all. He had the whole thing wrong."
 > >
 > > "Tasha," says Alustriel. "Please."
 > >
@@ -298,11 +298,11 @@ Run this after **Barovia**. All three are on edge, and they talk fast. Read the 
 > >
 > > "Listen to you!" Tasha has climbed up off her stool. "Tonight, breakfast, who cares? They're sat right there! They've got mouths. Tell them how shit it all is and let them make up their own minds."
 >
-> Alustriel opens her mouth to answer her, and then she looks at you instead. She moves the map off the bread, draws a chair close and sits down on it.
+> Alustriel opens her mouth to answer her, and then she looks at you instead. She moves the map off the bread and pulls her chair closer to you.
 >
 > > "Tasha is right," says Alustriel, for the whole room to hear. "I was deciding it for you. There is a servant of his down there that none of us can see. We are asking you to find it and to stop it. It may kill you. You may say no, and I will take you home. What do you want to do?"
 >
-> Tasha looks at her, and then finds something to do with her pen.
+> Tasha looks up at her from her notes.
 
 > [!gamemaster]**The Way In**
 >
@@ -362,7 +362,7 @@ The portal takes the party back to Neverwinter. That night, read the following a
 >
 > When you wake, the Link is there. It pulls straight down, through the floor, and it goes on pulling.
 
-All the characters have had the same dream. The pull doesn't stop. The offer stands for as long as the party takes. When they use the ring, Alustriel opens the way, and nobody blames them for having left, Mordenkainen included. Go on from **Yes**.
+All the characters have had the same dream. The offer stands for as long as the party takes. When they use the ring, Alustriel opens the way, and nobody blames them for having left, Mordenkainen included. Go on from **Yes**.
 
 #### No Answer
 
@@ -382,7 +382,7 @@ She asks again at breakfast, at the end of the **One Night** Event. Use **Yes**,
 This comes out once the party has agreed to go. If they agree at breakfast or after coming back, run it then. Read the following aloud:
 
 > [!readaloud]
-> Mordenkainen comes back through the archway carrying a dome of dark metal, with long silver chimes trailing from its underside. They ring softly against each other as he walks. He sets it down in front of Alustriel, and she lifts it and holds it out to you.
+> Mordenkainen comes through the archway carrying a dome of dark metal, with long silver chimes trailing from its underside. They ring softly against each other as he walks. He sets it down in front of Alustriel, and she lifts it and holds it out to you.
 >
 > > "I want you to have this," she says. "It is mine, and it is called the *Chime of Exile*. It can send a creature off the world that it is standing on. Please save it for Vecna, for the very end, once his generals are gone."
 > >
