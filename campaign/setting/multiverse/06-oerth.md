@@ -22,7 +22,7 @@ Oerth, pronounced "orth" or "oyth," has four continents, among them Oerik. The F
 
 ## The Circle of Eight
 
-Some of the greatest spellcasters on Oerth formed the Circle of Eight to preserve the balance of the world. Mordenkainen, the archmage of Oerth, once led it, and Bigby and Otiluke were among its members. The Circle stopped an uprising Vecna organized, and that fueled Mordenkainen's lifelong hatred of the lich. The group later disbanded.
+Some of the greatest spellcasters on Oerth formed the Circle of Eight to preserve the balance of the world. Mordenkainen, the archmage of Oerth, once led it, and Bigby and Otiluke were among its members. When Vecna organized an uprising on Oerth, a servant of his killed every one of them except Mordenkainen. Mordenkainen saw the uprising stopped and brought them all back as clones, and he has hated the lich ever since. The Circle disbanded soon afterward.
 
 ## Vecna on Oerth
 
