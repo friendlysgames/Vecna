@@ -48,9 +48,9 @@ Run this as soon as **Three Jars** ends. If the party leaves for bed first, Alus
 If somebody picks it up, read the following aloud:
 
 > [!readaloud]
-> Everything on your feet has turned bright green. Tasha, on her way to the stairs with an armful of books, stops to look.
+> Everything on your feet has turned bright green. Tasha, passing on her way to the stairs, looks at your feet and then at you.
 >
-> > "Somebody told you," says Tasha. "Didn't somebody tell you? That's a week, that is, and don't come asking me to shift it, I've tried. I wore green for a week and one of those days was a funeral."
+> > "You were *told* about that shoe," says Tasha. "What did you think, we were having you on? It stays like that for seven days and nothing'll shift it, so don't bring your feet to me."
 
 > [!qna]**Who else lives here?**
 >
@@ -123,16 +123,16 @@ When the letter is done, or before the character leaves, read the following alou
 Read the following aloud:
 
 > [!readaloud]
-> Tasha's room smells of lamp oil and cold tea. Books lie open and face down across the floor, loose pages are pinned over one another on the wall, and the bed is still made, with a stack of notes on the pillow. Tasha is sitting on the floor in the middle of it.
+> Tasha's room smells of lamp oil and cold tea. Open books cover the floor, pages of notes are pinned across one wall, and the bed hasn't been slept in. Tasha sits on the floor in the middle of it, writing in her notebook, and doesn't look up.
 >
-> > "I did say about knocking," says Tasha, still reading. "Well, you're in now, shut it. Stand over there, no, there, by the lamp, I want a look at that thing. Sit if you've got to. Not on that! That's in order. Sort of an order."
+> > "I said don't knock, so either you're deaf or you thought I meant somebody else," says Tasha. "No, don't go, I want a look at what's on you. Shut that, stand by the lamp and don't touch anything."
 
 Give the player time to find a place and to answer her. Then read the following aloud:
 
 > [!readaloud]
-> Tasha drags a page of questions out from under her knee and licks her pencil.
+> Tasha turns to a page of questions and starts straight in.
 >
-> > "Right, the pull," says Tasha. "When did it get hold of you, before the light or after? Did it have you by one bit of you, or the whole lot at once? And what let go last? Don't tell me 'everything', somebody's always got a foot that's a second late."
+> > "When it got hold of you, was that before the light or after it?" says Tasha. "Did it take you by one part and drag the rest, or have all of you at once, and which part did it let go of last? If you say 'everything' I'll know you weren't paying attention, so think first."
 
 Ask the questions one at a time, and let the players make up the answers. Every answer is right. If a character says little or nothing, Tasha walks around them with the lamp, writes down what she sees, and you go on to the next box.
 
@@ -141,20 +141,20 @@ When the questions are done, read the following aloud:
 > [!readaloud]
 > Tasha underlines something twice, hard enough to tear the paper.
 >
-> > "See, it went for the thing and you came along stuck to it," says Tasha. "Which it would, with his bloody clause in there. Have you seen how he writes? No, course you haven't. Half a page on what it's allowed to fetch, this but not that, only if, except when, and by the end there's hardly anything in creation that fits except what you've got on you. If a student handed me that I'd make them eat it. And the jammy sod gets you lot out of it! Hold your arm up. Does it move when you do that?"
+> > "It went for the thing and you came along stuck to it, which of course you did, with that bloody clause of his in there," says Tasha. "Have you seen how he writes? Half a page on what it's allowed to fetch, this but not that, only if, except when, everything in twice in case we're thick, and by the bottom there's hardly anything in creation that'll fit through except what you've got on you. He ran the Circle of Eight! If a first-year handed me that, I'd make them eat it. And the jammy sod gets you lot out of it. Oh, who cares. Hold your arm up, does it move when you do that?"
 
 > [!gamemaster]**How Close She Came**
 >
 > Mordenkainen wrote the clause so that the *Wish* would bring him people who carry the Link. Tasha has worked out that it could hardly have brought anything else. If she went on to ask whether he meant it to, she would have him. She puts it down to bad writing and good luck, and the Link interests her far more. She never returns to the clause tonight.
 >
-> Play it as one rude woman complaining about a colleague. If a player asks her about the clause, she says that it was a dog's dinner and asks them to hold still.
+> Play it as one rude woman complaining about a colleague. If a player asks her about the clause, she says that it was badly written and tells them to hold still.
 
 Then read the following aloud:
 
 > [!readaloud]
-> Tasha shuts the notebook on her pencil and looks up properly for the first time.
+> Tasha shuts her notebook, folds her arms and looks straight at you.
 >
-> > "You're going down a spider hole, so there'll be demons, that lot can't boil water without calling something up," says Tasha. "Listen. Anything that's been summoned has got somebody holding its leash, and it hates that one a lot more than it hates you. You're just some people. That's the bastard who dragged it out of bed. So leave the big ugly thing alone and go for whoever's holding it, make them let go, and then get out of the road, because it'll go straight over you to get at them. Where's my pencil?"
+> > "You're going down a spider hole, and that lot call up demons for everything," says Tasha. "Anything that's been summoned has somebody holding its leash, and it hates that one far more than it'll ever hate you. So you leave the demon alone, because only a halfwit picks a fight with the one thing down there that wants what he wants. You break the hold on it, which means you go for whoever's got it until they lose their grip, and then you get out of its way, because it'll go straight through you to reach them. I'm telling you because I haven't finished with you, and it'd be a waste if you died first."
 
 > [!exploration]**The Leash**
 >
@@ -162,7 +162,7 @@ Then read the following aloud:
 
 > [!qna]**Do you ever sleep?**
 >
-> > "When it's done," says Tasha. "Which it isn't, is it? Look at it!"
+> > "Is that any of your fucking business?" says Tasha. "You're in my light."
 
 ### The Map
 
@@ -335,7 +335,7 @@ Then read the following aloud:
 > [!readaloud]
 > Tasha comes to the edge of the platform in yesterday's clothes, holding a cup.
 >
-> > "Bring me a bit of it," says Tasha. "Off the animal, not more string, I've had string. A tooth, a leg, whatever comes off. I want to know if I can see it once it's dead, and if I can't I want to know that and all, so don't just chuck it."
+> > "Bring me a piece of that animal, and not more string, I've had string," says Tasha. "A fang, a leg, I don't care which. I need to know whether I can see it once it's dead, so don't go leaving it on the floor because it's heavy."
 >
 > Mordenkainen waits until she has finished.
 >

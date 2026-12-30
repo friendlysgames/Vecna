@@ -67,6 +67,7 @@ Snappy, sarcastic and rude, and she couldn't care less who minds. She thinks alo
 
 - **With the party:** the sharpest she is with anyone. She talks over them, answers a stupid question as a stupid question, and doesn't soften anything. **She never uses a character's name until they have earned it.** Until then it's "you", "that one", or whatever she noticed first about them. The first time that she says somebody's name, the table should notice.
 - **Her sarcasm** is quick and thrown away while she's looking at something else. She never waits for the laugh. When a thing really interests her, she drops it and goes fast.
+- **She isn't scatty, cozy or lovable.** No lost pencils, no funny stories about herself, no chatty lessons. She's the cleverest person in the room and she knows it, she's bored, and she's a little frightening. Her rudeness is aimed at somebody and it has teeth. About demons she's exact, cold and certain.
 - **Under pressure:** she swears and gets louder.
 - **With Alustriel:** she argues, and carries on after she's been told to stop.
 - **At the end of her rope:** the sarcasm gets longer, more elaborate and ruder, and a "please" in it is an insult.
