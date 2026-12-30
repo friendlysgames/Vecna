@@ -15,7 +15,7 @@ Avernus is the first layer of the Nine Hells and the front line of the Blood War
 
 - **Type:** First layer of the Nine Hells.
 - **Ruler:** Archduke Zariel.
-- **War:** The Blood War, devils against demons.
+- **Wars:** The Blood War, devils against demons, and the war between Zariel and Tiamat.
 - **Sky:** Smoky twilight with no celestial bodies.
 - **Terrain:** Obsidian, sand and molten metal.
 - **Currency:** Soul coins and talons.
@@ -37,11 +37,11 @@ Zariel rules Avernus as archduke, a gender-neutral title in the Nine Hells. She 
 
 ## Tiamat's Domain
 
-Tiamat, the five-headed Queen of Evil Dragons, rules a domain of her own in Avernus. An ancient contract confines her to the Nine Hells, and only she and the Lords of the Nine know its terms. Her lair is a complex of caverns and vaults where she guards her hoard. Chromatic dragons and many evil humanoids follow her, and her abishai, draconic devils, act as her agents here. **Forces of Tiamat** describes her followers.
+Tiamat, the five-headed Queen of Evil Dragons, rules a domain of her own in Avernus. An ancient contract confines her to the Nine Hells, and only she and the Lords of the Nine know its terms. She and Zariel are at war. The contract gives Tiamat the right to her domain and says nothing that keeps an archduke from wanting it back, and neither has managed to dislodge the other. Her lair is a complex of caverns and vaults where she guards her hoard. Chromatic dragons and many evil humanoids follow her, and her abishai, draconic devils, act as her agents here. **Forces of Tiamat** describes her followers.
 
 ## Bargains and Soul Coins
 
-Devils deal in souls through contracts, in which the devil grants a mortal some measure of power and takes a price in return. Devils' currency is the soul coin, which holds a trapped soul. Each coin buys favors and bribes the unwilling, and it also rewards the faithful. The Red Belvedere, a casino in Avernus, has its own currency, talons, which it gives in exchange for soul coins. **The Red Belvedere** describes it.
+Devils deal in souls through contracts, in which the devil grants a mortal some measure of power and takes a price in return. Devils' currency is the soul coin, which holds a trapped soul. Each coin buys favors and bribes the unwilling, and it also rewards the faithful. The Red Belvedere, a casino in Avernus and the one neutral house where both sides of every war here drink, has its own currency, talons, which it gives in exchange for soul coins. **The Red Belvedere** describes it.
 
 ## In the Hunt
 
