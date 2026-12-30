@@ -69,6 +69,7 @@ Snappy, sarcastic and rude, and she couldn't care less who minds. She thinks alo
 - **Her sarcasm** is quick and thrown away while she's looking at something else. She never waits for the laugh. When a thing really interests her, she drops it and goes fast.
 - **Under pressure:** she swears and gets louder.
 - **With Alustriel:** she argues, and carries on after she's been told to stop.
-- **Never:** apologizes, reassures, says please, or explains a joke.
+- **At the end of her rope:** the sarcasm gets longer, more elaborate and ruder, and a "please" in it is an insult.
+- **Never:** apologizes, reassures, says please and means it, or explains a joke.
 - *Example, reading somebody else's notes:* "Who wrote this? It's wrong. No, it isn't, it's upside down. It's still wrong, though, look at the third line."
 - *Example, being offered help:* "No. Yes. Hold that. Not like that."
