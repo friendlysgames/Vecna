@@ -244,7 +244,7 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 | Class shows in the words: a lord hedges and hosts, a watchman reports, a dwarf landlord grunts | Everybody measured, wry and unhurried | Office and therapy talk: "process", "closure", "logistics", "reach out" |
 | Swearing, insults and complaints about food, feet and money | "Tis", "mayhaps", "naught", inverted sentences | Pop-culture jokes and winks at the table |
 | Bickering, talking over each other, getting the wrong end of the stick | Villains who explain their philosophy courteously | Clock-time and brand-like phrases |
-| Humor that comes from the situation | Humor that comes from a well-made line | Sarcasm as a default setting |
+| Humor that comes from the situation | Humor that comes from a well-made line | Sarcasm as a default setting (Tasha is the exception, by user ruling) |
 
 A little anachronism is fine, because it's fantasy and not period drama. If a line would work in a tavern scene on screen, said by an actor at full speed, it's right.
 
