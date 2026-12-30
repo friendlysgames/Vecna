@@ -27,14 +27,14 @@
 > #### The Truth of the Wish
 >
 > - The three cast one *Wish* together tonight, meant to cut Vecna off from the network that feeds him. It cost them one 9th-level spell slot between them, and none of them is tired or weakened. They have nothing to fear for themselves. Alustriel is afraid of what it may have done to his prisoners.
-> - The spell took hold of the party at once and needed a few minutes to finish, because it was moving people between planes against Vecna's grip. The three saw nothing happen in all that time. They took the spell for a failure and began to argue.
+> - The spell took hold of the party at once and needed a few minutes to finish, because Alustriel had written that it was to go no faster than was safe. The three saw nothing happen in all that time. They took the spell for a failure and began to argue.
 > - It touched everything Vecna has a hold on and could move only the party, because Vecna's Link is the one hold of his that his own magic doesn't guard. He doesn't know that it exists.
 > - The prisoners are people his cults have taken for their secrets, on many worlds, like the four beneath Neverdeath Graveyard. Alustriel has known about them for months from her divinations, though she has never been able to find where any of them are held.
 > - Vecna didn't feel it. He knows nothing about the three wizards' work, the *Wish* or the Link. Nobody in the room can find that out tonight, so don't confirm it for the players.
 > - Mordenkainen is Kas in disguise. He chose the wording, and he knew that it would never find Vecna and would take hold of whoever carries the Link. The bang makes him jump like anyone else. The party itself doesn't surprise him, and he covers that by being practical.
 > - For weeks he has argued against scrying on Vecna, because he said that Vecna would notice. Then he wrote a spell that touched everything Vecna has a hold on. Tasha asks him how both can be right, and hers is the right question.
 > - He can't answer it honestly. He kept the others from looking because he wants Vecna reached through his servants, on a road that Kas has chosen. He pushed for the *Wish* because he wanted the party. So he goes past the question, as a proud man might.
-> - Tasha is angry because the one advantage they had may be gone for nothing, and because she took his word and lost weeks of work by it. The prisoners don't come into it for her. She has begun to doubt his judgment, and she won't build on a plan with a mistake under it. It hasn't crossed her mind that he meant any of it, and she doesn't suspect who he is.
+> - Tasha is angry because the one advantage they had may be gone for nothing. She also lost weeks of work by taking his word. The prisoners don't come into it for her. She has begun to doubt his judgment, and she won't build on a plan with a mistake under it. It hasn't crossed her mind that he meant any of it, and she doesn't suspect who he is.
 > - Alustriel chose the night. She takes his side on the facts, and she means it.
 > - He gives nothing away in this Event. A Wisdom (Insight) check finds a man who dislikes being questioned and wants to get on, whatever the result. Magic that reads him finds a living human archmage.
 
@@ -48,7 +48,7 @@ Use the answers. A character arrives exactly as they were, whether that's wet, a
 
 The *Wish* takes hold of every character in the same instant, however far apart they are. There is no saving throw, and it does no harm. A character who was asleep is woken by it. Until the spell finishes, the characters are in two places at once and properly in neither.
 
-After the box, give each player one thing of their own that is still there, such as warm bathwater, a fork with something on it or a creaking bed. Mention it again before each part of the row, fainter every time. Read the following aloud:
+After the box, give each player one thing of their own that is still there, such as warm bathwater, a fork with something on it or the blanket they were under. Mention it again before each part of the row, fainter every time. Read the following aloud:
 
 > [!readaloud]
 > The sound goes first. Whatever you could hear a moment ago, a fire or a street or somebody talking, is still going on, and it makes no noise at all. Then something takes a firm grip around your middle and hauls.
@@ -57,7 +57,7 @@ After the box, give each player one thing of their own that is still there, such
 
 ### In the Middle of a Row
 
-The other room is **S3: Workspace**. The three wizards are standing on the far side of the desk, with the cabinets behind them. The characters hang just above the open floor between the desk and the archway. They can see and hear everything in the room, and nobody in the room can see or hear them.
+The other room is **S3: Workspace**. The three wizards are standing on the far side of the desk, with the cabinets behind them. The characters hang just above the open floor between the desk and the archway. They can see and hear everything in the room, but nobody in it can see or hear them.
 
 The row comes in three boxes. Stop after each to see if anyone wants to try something, and use **Half There** below for whatever they try. Nothing they do stops the row, so read the next box when they've finished. The boxes describe the three by their looks until Alustriel gives their names.
 
@@ -66,7 +66,7 @@ Anya knows the bald man as soon as she can see him, which is in the first box. T
 Read the first box in a low voice. Alustriel is full of dread and keeps herself busy, Tasha is holding her temper down hard, and Mordenkainen resents being questioned like a student.
 
 > [!readaloud]
-> The place you were in is still the stronger of the two, and the new room is as faint as breath on glass. You can see the others now, wherever in the city they were a moment ago. You can also see through them. The new room is high and bright, with an enormous desk in the middle of it and paper piled along the top.
+> The place you were in is still the stronger of the two, and the new room only shows through it faintly. You can see the others now, wherever in the city they were a moment ago. You can also see through them. The new room is high and bright, with an enormous desk in the middle of it and paper piled along the top.
 >
 > Three people are standing on the other side of the desk. One is a woman with dark red hair, in a ragged cloak and a wide black hat with a crooked tip. She is facing a bald man in blue, with a high collar, a waxed mustache and a pointed beard. At the end of the desk a tall woman in a pale blue gown, with silver hair down her back, is bent over a large sheet of paper, following the writing with one finger. You are right in front of them, and none of them has seen you. The woman in the hat is asking the bald man a question, and she takes it slowly:
 >
@@ -138,7 +138,7 @@ Pause again, and then read the third box aloud. Alustriel is frightened and asha
 > [!readaloud]
 > Hardly anything is left of Neverwinter except some color at the edges. The new room looks as solid as any you have ever stood in, though there is still no floor under your feet.
 >
-> The silver-haired woman has picked up the sheet of paper, and she keeps folding one corner of it down and up again.
+> The silver-haired woman has picked up the sheet of paper. She keeps folding one corner of it down and up again.
 >
 > > "Then be angry with me," she says. "I was the one who said that it had to be tonight. It has all gone quiet out there, and if that means he is nearly ready, then we had no time left to be careful. He still has all of those people, and I could not... I could not sit through another night of it."
 > >
@@ -148,7 +148,7 @@ Pause again, and then read the third box aloud. Alustriel is frightened and asha
 > >
 > > "They were his already," says the woman in the hat. "Nobody in this room was getting them out tonight, whatever we cast. It's got nothing to do with what I'm asking him."
 >
-> Nobody answers that. The silver-haired woman lays the sheet down and takes both hands away from it, and in the quiet you can hear the bald man writing on his map again.
+> Nobody answers that. The silver-haired woman lays the sheet down and takes both hands away from it. In the quiet you can hear the bald man writing on his map again.
 >
 > > "This isn't helping anybody," he says over the pen. "Cutting him off from all of it at once was always the long shot. But he isn't doing this alone. He has others holding the whole thing up for him, and that's where we ought to have started. I've been telling you both that for a while."
 > >
@@ -164,7 +164,7 @@ Pause again, and then read the third box aloud. Alustriel is frightened and asha
 >
 > > "You thought that it was wrong and you signed it," she says. "If you had refused, we could not have cast it. Now there may be people dying because of it, and you tell me that they were his already. All that you have wanted since it failed is for somebody to say that you were right."
 >
-> The woman in the hat starts to answer, and has to stop and start again.
+> The woman in the hat starts to answer, stops, and has to start again.
 >
 > > "Is that what you think I'm doing?"
 > >
@@ -211,7 +211,7 @@ They have just laid hands on a god's possessions, and now there are strangers in
 > >
 > > "One of you answer," the bald man snaps, "and be quick about it. Who sent you?"
 
-Pause for an answer. Any of the three will listen to it. If a character brings up Vecna, the cult or the Link here, go to **If a Character Tells Them**. Otherwise go on to **The Question**, whatever the characters say, and if they say nothing.
+Pause for an answer. Any of the three will listen to it. Then go on to **The Question**, whatever the characters say, and if they say nothing. If a character has told them here about the cult in Neverwinter, the rite, the vision or the Link, stop when Alustriel has sat down, leave out what she asks, and go to **If a Character Tells Them**. A character who only repeats what they overheard or read on the sheet hasn't told them any of that.
 
 ### Once They Have Landed
 
@@ -229,9 +229,9 @@ None of the three minds a drawn weapon or steps back from it. A spell that harms
 If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop. Read the following aloud:
 
 > [!readaloud]
-> The air in front of you turns solid, and the sounds from the other side of it go flat and distant. You can see all three of them through it. The silver-haired woman has one hand raised, and she says:
+> The air in front of you turns solid. The sounds from the other side of it go flat and distant, though you can see all three of them through it. The silver-haired woman has one hand raised, and she says:
 >
-> > "Please stop. Please. Nobody has laid a hand on you, and nobody will. I need to ask you some questions, and I will answer yours, but not while you are doing that."
+> > "Please stop. Please. Nobody has laid a hand on you, and nobody will. I need to ask you some questions. I will answer yours too, but not while you are doing that."
 
 #### A Character Tries to Leave
 
@@ -246,7 +246,7 @@ She follows as soon as she has seen to the others. If the character stays in the
 
 #### A Character Is Badly Placed
 
-If a character was hurt, undressed, soaked or half asleep when the spell took them, Alustriel sees to them as soon as she notices, and the questions wait. She fetches a blanket from the parlor. Mordenkainen turns his back without being asked, and Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
+If a character was hurt, undressed, soaked or half asleep when the spell took them, Alustriel sees to them as soon as she notices, and the questions wait. She fetches a blanket from the parlor. Mordenkainen turns his back without being asked. Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
 
 > [!readaloud]
 > The silver-haired woman kneels down with her face turned away and holds out a thick gray blanket. She says, hardly above a whisper:
@@ -262,7 +262,7 @@ If the character says no, she shuts her eyes, nods several times, and needs a mo
 
 #### A Character Says What They Heard
 
-The three have been overheard and don't know it. Run this once, when a character says or shows that they heard the row, or says how long they were there. If it comes up before Alustriel has asked **The Question**, run that first, because the three are too busy asking to take it in. Alustriel is ashamed of who was listening, and Tasha is glad to have something else to think about. Mordenkainen wants to know what was heard. Read the following aloud, with their names if they have been given:
+The three have been overheard and don't know it. Run this once, when a character says or shows that they heard the row, or says how long they were there. If it comes up before Alustriel has asked **The Question**, run that first, because the three are too busy asking to take it in. Alustriel is ashamed that anyone was listening, and Tasha is glad to have something else to think about. Mordenkainen wants to know what was heard. Read the following aloud, with their names if they have been given:
 
 > [!readaloud]
 > The silver-haired woman begins to say something polite, and stops.
@@ -273,7 +273,7 @@ The three have been overheard and don't know it. Run this once, when a character
 > >
 > > "How much did you hear?" the bald man asks you.
 
-If the characters answer him, he nods and asks nothing more about it. If the party keeps it to itself, nothing comes of it. The three never find out unless somebody tells them.
+If the characters answer him, he nods and asks nothing more about it. Tasha's guess is wrong, because it was the wording that made the spell slow. **S3: Workspace** explains it. Go back afterward to wherever the Event had got to. If the party keeps it to itself, nothing comes of it. The three never find out unless somebody tells them.
 
 ### The Question
 
@@ -301,7 +301,7 @@ If a character asks who the three are before answering, use **Names** first and 
 Run this if a character tells them about the cult in Neverwinter, the rite, the vision or the Link. Any one of them is enough. Read the following aloud:
 
 > [!readaloud]
-> None of the three says anything at first. The woman in the hat looks from you to the sheet of paper on the desk and back again, and her lips are moving. It is the bald man who speaks:
+> None of the three says anything at first. The woman in the hat looks from you to the sheet of paper on the desk and back again with her lips moving. It is the bald man who speaks:
 >
 > > "Does he know about you?"
 
@@ -380,8 +380,8 @@ If her player answers, he hears all of it without interrupting. Read the followi
 >
 > Alustriel, Tasha and Mordenkainen have shared this house for weeks, and a few minutes ago they said things to each other that they can't take back. They are still raw. They want the same thing, and they don't trust each other's judgment about how to get it. More than one of them may answer the same question, and they contradict each other.
 >
-> - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants to put right what was done to the party, and she can't stop thinking about the prisoners. She chose the night, and she holds herself to blame. She is kind to the characters and short with Tasha, and she talks to Tasha without looking at her. If a character asks her whose fault the spell was, she says that it was hers.
-> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. What interests her about the party is what the spell found on them, and she talks fast and brightly whenever it comes up. What Alustriel said to her hurt, and she doesn't mention it. She tells the characters unwelcome facts straight out, because she thinks it stupid to keep facts from people. She offers no sympathy, and she isn't unkind.
+> - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants to put right what was done to the party, and she can't stop thinking about the prisoners. She chose the night, and she holds herself to blame. She is kind to the characters. She is short with Tasha, and talks to her without looking at her. If a character asks her whose fault the spell was, she says that it was hers.
+> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. What interests her about the party is what the spell found on them. She talks fast and brightly whenever it comes up. What Alustriel said to her hurt, and she doesn't mention it. She tells the characters unwelcome facts straight out, because she thinks it stupid to keep facts from people. She offers no sympathy, and she isn't unkind.
 > - **Mordenkainen** (Chaotic Neutral, Human, he/him) wants to get on to what happens next. He is civil if a character speaks to him, and he won't discuss himself or the scrying. He is Kas (Neutral Evil, Human vampire), and nothing here shows it.
 >
 > Conversation topics the three are willing to discuss include:
@@ -422,7 +422,7 @@ If her player answers, he hears all of it without interrupting. Read the followi
 
 The sheet with the wording is on the desk. If a character asks to see it, Tasha hands it over. Show the player the page under **The Wording of the Spell** in **S3: Workspace**, which also says what each clause did.
 
-It was plain when the party landed that the three were in the middle of something, so asking about it doesn't give away how much a character heard.
+Anyone can see by now that Alustriel and Tasha have fallen out, so asking about it doesn't give away that a character heard the row.
 
 > [!qna]**What were you arguing about?**
 >
@@ -474,7 +474,7 @@ What Alustriel says about the portal is true, and she keeps her word on it. Mord
 
 ### Leaving It There
 
-Run this when the party's questions slow down. The row breaks off here, unfinished, and nobody has won it. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, and neither will be the first to say so. Read the following aloud:
+Run this when the party's questions slow down. The row breaks off here, unfinished. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, but neither will be the first to say so. Read the following aloud:
 
 > [!readaloud]
 > Alustriel gets to her feet. The hem of her gown is black with ink, and she doesn't seem to have noticed. She holds out a hand to whoever is nearest and says:
@@ -499,7 +499,7 @@ Alustriel goes through the archway last. If the party stays in the workspace, sh
 
 ## Overview
 
-A spell meant for somebody else drags the party out of Neverwinter. On the way, the characters overhear three wizards arguing, and then they land in front of them with a bang.
+A spell meant for somebody else drags the party out of Neverwinter. On the way, the characters overhear three wizards arguing before they land in the middle of the room with a bang.
 
 ## Summary
 

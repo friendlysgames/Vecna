@@ -26,36 +26,45 @@ When the party first has a quiet moment in the room, read the following aloud:
 >
 > One large sheet on the desk holds the words of the *Wish* that brought the party here. It is copied out in three hands and corrected in all of them. Any character who reads it can see who changed what. No check is needed.
 >
-> - **Alustriel** writes a round, even hand. Everything she has added is there to keep anyone from being hurt.
+> - **Alustriel** writes a round, even hand. Everything she has added is there to keep whatever the spell finds from harm.
 > - **Tasha** has a sloping hand that blots and runs up the margin. She has struck out one clause and written her own above it.
 > - **Mordenkainen** writes a plain hand and corrects very little. The clause that Tasha struck out is his. He has struck out hers in turn and written his in again underneath.
 >
-> Show the player the page below. To read it aloud as it was cast, leave out the struck lines, the margin and the foot.
+> The sheet shows that the spell touched everything Vecna has a hold on, and that Tasha objected but signed it anyway. At worst it shows that Mordenkainen judged badly, and it proves nothing else. It names Vecna. If a character reads it after the party has landed in the **Somebody Else's Wish** Event, but before Alustriel has asked about Vecna, go to **The Question** in that Event.
+
+Show the player the page that follows. To read it aloud as it was cast, leave out the struck lines, the margin and the foot.
+
+> [!readaloud]
+> We wish Vecna to be parted from the secrets that are sent to him, and from those who gather them for him. *(plain hand)*
 >
-> | Hand | Words |
-> |---|---|
-> | Plain | We wish Vecna to be parted from the secrets that are sent to him, and from those who gather them for him. |
-> | Sloping, struck out | <del>To that end, this spell is to take hold of Vecna himself.</del> |
-> | Plain, struck out | <del>To that end, this spell is to take hold of whatever Vecna has a hold on, wherever that may be.</del> |
-> | Plain | To that end, this spell is to take hold of whatever Vecna has a hold on, wherever that may be. |
-> | Sloping, in the margin | This could be anything. It ought to go for him. |
-> | Round | Whatever it takes hold of is to be drawn out of his reach and brought to safety, here in this house. |
-> | Round | It is to come to no harm on the way. |
-> | Round | Nothing that travels with it is to be left behind or lost. |
-> | Round | The drawing out is to be done with care, and no faster than is safe. It is not to stop until it is finished. |
-> | At the foot, one in each hand | A. S. / T. / M. |
+> ~~To that end, this spell is to take hold of Vecna himself.~~ *(sloping hand, struck out)*
 >
-> The sheet shows that the spell touched everything Vecna has a hold on, and that Tasha objected and signed it anyway. At worst it shows that Mordenkainen judged badly, and it proves nothing else. It names Vecna. If a character reads it after the party has landed in the **Somebody Else's Wish** Event, but before Alustriel has asked about Vecna, go to **The Question** in that Event.
+> ~~To that end, this spell is to take hold of whatever Vecna has a hold on, wherever that may be.~~ *(plain hand, struck out)*
+>
+> To that end, this spell is to take hold of whatever Vecna has a hold on, wherever that may be. *(plain hand)*
+>
+> This could be anything. It ought to go for him. *(sloping hand, in the margin)*
+>
+> Whatever it takes hold of is to be drawn out of his reach and brought to safety, here in this house. *(round hand)*
+>
+> It is to come to no harm on the way. *(round hand)*
+>
+> Whatever belongs with it is to come as well, and nothing is to be lost. *(round hand)*
+>
+> The drawing out is to be done with care, and no faster than is safe. It is not to stop until it is finished. *(round hand)*
+>
+> A. S., T., M. *(at the foot, one in each hand)*
 
 > [!gamemaster]**What the Wording Did**
 >
 > - **Mordenkainen's clause** took the party. Vecna's Link is a hold that Vecna has on them, and it is the only one that his own magic doesn't guard.
 > - **Alustriel's clauses** did the rest. They brought the characters to this house, unharmed and with their gear. They also made the spell slow, and kept it from letting go.
-> - **The prisoners** didn't come, because Vecna's magic guards them. The three took it for granted that no spell would move them. Alustriel had stolen secrets in mind when she wrote her clauses, and she never thought of people.
+> - **The prisoners** didn't come, because Vecna's magic guards them. The three took it for granted that no spell would move them. Alustriel had stolen secrets in mind when she wrote her clauses, and it never occurred to her that the spell might find other people to bring.
+> - **This house** seemed the right place to all three. They were expecting secrets, and a stolen secret is safest in a house that nobody knows about. Tasha let it pass for that reason.
 >
 > If a character works any of this out and says so to the three:
 >
-> - **Alustriel** reads her own lines again and sees that it was her kindness that brought them here.
+> - **Alustriel** reads her own lines again, sees that they brought the party here, and says so.
 > - **Tasha** is impressed, and wants to know what else that character has noticed.
 > - **Mordenkainen** agrees that it must be so, and moves on.
 >
@@ -89,4 +98,4 @@ If the character won't give it back, she doesn't argue. She has it back in its c
 
 For a few minutes the characters are only half in this room, and the three wizards can't see or hear them. A character can read the sheet or look at the map in that time, but can't touch anything. If one of them reads the sheet then, the row goes on, and **The Question** waits until the party has landed.
 
-The party lands in plain sight, on the floor between the desk and the archway, with all its gear and in the same moment. The bang throws loose paper off the desk, swings a cabinet door open and knocks the inkwell over. The ink runs through Tasha's part of the desk onto the floor. It misses the map, and it misses the sheet with the wording, which Alustriel has just laid down at her own end. The map has a long pen stroke across it afterward, because Mordenkainen jumped. Refer to the **Somebody Else's Wish** Event for full details.
+The party and all its gear land together, in plain sight, on the floor between the desk and the archway. The bang throws loose paper off the desk, swings a cabinet door open and knocks the inkwell over. The ink runs through Tasha's part of the desk onto the floor. It misses the map and the sheet with the wording, which Alustriel has just laid down at her own end. The map has a long pen stroke across it afterward, because Mordenkainen jumped. Refer to the **Somebody Else's Wish** Event for full details.
