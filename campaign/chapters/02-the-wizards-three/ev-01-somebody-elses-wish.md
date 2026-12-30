@@ -250,7 +250,7 @@ What happens next depends on what Anya does:
 - **She vouches for the others:** Read the two boxes below if you haven't yet. Mordenkainen hears her out and still wants to know who sent them. It doesn't open the archway, and it doesn't get anyone helped sooner.
 - **She does anything else, or says nothing to him:** Go back to **Out of the Air**. If she speaks to him later in the Event, come back to these bullets then.
 
-If Anya has stood up by now, leave out his kneeling down and getting up again. If Tasha has said "Nobody sent that" already, use whatever names have been given, and leave out "Who's got you into this?", "Who'd send *his* daughter at us?" and his last speech.
+If Anya has stood up by now, leave out his kneeling down and getting up again. If Tasha has said "Nobody sent that" already, use whatever names have been given, and leave out "Who's got you into this?" and "Who'd send *his* daughter at us?" End the second box at "I want to hear all of it."
 
 > [!readaloud]
 > The bald man turns his head and looks at Anya properly. He gets down on one knee among the packs and lowers his voice.
@@ -403,7 +403,7 @@ If Mordenkainen has shut the archway, read the following aloud:
 >
 > > "We should not have shut you in," she tells you. "It will stay open now."
 
-If anyone is hurt, undressed, soaked or half asleep, run **A Character Is Badly Placed** now. Then go on to **Names**, even if a character has told the three about the cult already.
+If anyone is hurt, undressed, soaked or half asleep, run **A Character Is Badly Placed** now. Then go on to **Names**. If a character has told the three about the cult already, they come back to it in **The Question**.
 
 ### Names
 
@@ -417,6 +417,8 @@ If somebody in the room has said Mordenkainen's name aloud already, have Alustri
 Take the answers in whatever order they come. Alustriel says each first name back once to be sure that she has it right, and uses it from then on. If nobody gives a name, she doesn't press them, and she is just as kind. In that case go straight to **The Question**. Whether or not the party answers, use the wizards' names in every box from here on, the ones in **Once They Have Landed** included.
 
 Then read the boxes below in the order they are in, whatever order the players spoke in. Skip a character who gave no family name, unless the text says otherwise.
+
+If a character has questions of their own before **The Question**, use **Where are we?** and **How do you know our parents?** from **The First Questions**. The other answers there name Vecna, so Alustriel promises them for a little later. If a character asks to go home, use the paragraph after **Can you send us home?** and leave out the answer itself.
 
 > [!gamemaster]**The Children of the Wild Cards**
 >
@@ -486,13 +488,15 @@ Tasha turns to Morana next, whether or not Morana has given her name. "What abou
 >
 > > "Nobody here blames you for him," she says. "I will help you just as I help the others."
 
-If Morana says nothing, Alustriel tells Tasha to let her alone, and Tasha does. If she says anything else, Tasha listens for Barovia in it and then leaves it. If Ritsi is here, Tasha asks her too.
+If Morana says nothing, Alustriel tells Tasha to let her alone, and Tasha does. If she says anything else, Tasha listens for Barovia in it and then leaves it. If Ritsi is here, Tasha asks her too, and a Barovian orphanage is one more piece of the same pattern.
 
 #### When It Adds Up
 
-Read this last, if at least two of the four heroes' names have come up. Change Tasha's list to match the ones that have. If Rudolph gave his family name but not his mother's, she says "that one's Ireena Kolyana's nephew" in place of "that one's Goltorah's". If somebody has said already how the Academy came to send them, skip the box, use **How They Came to Be Together** and go on to **The Question**. The two women need each other to think it through, and they forget for a moment that they aren't speaking.
+Read this last, if at least two of the characters have turned out to be family of the four heroes. If not, go on to **The Question**. The two women need each other to think it through, and they forget for a moment that they aren't speaking.
 
-If a character has told the three about the cult already, end the box when Mordenkainen is picking up paper.
+- **Tasha's list:** Change it to match what has come up. If Rudolph gave his family name but not his mother's, she says "that one's Ireena Kolyana's nephew" in place of "that one's Goltorah's".
+- **If somebody has said how the Academy came to send them:** Skip the box, use **How They Came to Be Together** and go on to **The Question**.
+- **If a character has told the three about the cult:** Leave out "The spell may have gone wrong" and the start of Tasha's answer, and pick it up at "Does he even care who killed Strahd?" End the box when Mordenkainen is picking up paper.
 
 > [!readaloud]
 > Tasha is walking up and down among the packs.
@@ -515,9 +519,9 @@ If a character has told the three about the cult already, end the box when Morde
 > >
 > > "I know," says Alustriel. It takes her a little while to get her voice down again. "I will do it."
 
-Tasha nearly said that Mordenkainen was lost in Barovia once. Alustriel told her so in confidence. If a character asks, Alustriel says that it isn't hers to tell, and Mordenkainen says that it's old business. It comes out in the **Three Jars** Event.
-
 Go straight on to **The Question**.
+
+If a character asks what Tasha was about to say, Alustriel says that it isn't hers to tell, and Mordenkainen says that it's old business. He was lost in Barovia once, and Alustriel told Tasha so in confidence. It comes out in the **Three Jars** Event.
 
 ### The Question
 
@@ -560,7 +564,9 @@ If a character says that it didn't hurt, Alustriel looks down quickly at her han
 
 Mordenkainen has seen that these characters can go where the three of them can't. He says nothing about it until the **Three Jars** Event.
 
-If the Wild Cards have come up and nobody has said how their children came to be together, Alustriel asks now. "How did you come to be together when Vecna got hold of you?" she says. Use **How They Came to Be Together**, and then go on to **The First Questions**.
+If the Wild Cards have come up and nobody has said how their children came to be together, Alustriel asks now. "How did you come to be together when Vecna got hold of you?" she says. Use **How They Came to Be Together** for the answer.
+
+Then go on to **The First Questions**.
 
 #### If Nobody Tells Them
 
@@ -579,9 +585,9 @@ If a character tells them now, run **If a Character Tells Them**. Tasha has work
 
 #### How They Came to Be Together
 
-Use this whenever a character explains it.
+Use this once the Wild Cards have come up and a character explains it, or has explained it already.
 
-- **If a character explains:** Their parents run Van Richten's Academy, Lord Neverember wrote to it for its best graduates, Anya was his Court Wizard already, and that is why these ones were beneath Neverwinter when the rite broke. Morana joined them afterward. Both women can see that it makes sense, and Alustriel's shoulders come down. "All right, yes, that would do it," says Tasha. "I still don't like it."
+- **If a character explains:** Their parents run Van Richten's Academy, Lord Neverember wrote to it for its best graduates, Anya was his Court Wizard already, and that is why these ones were beneath Neverwinter when the rite broke. Ritsi, if she is here, is a graduate too. Morana joined them afterward. Both women can see that it makes sense, and Alustriel's shoulders come down. "All right, yes, that would do it," says Tasha. "I still don't like it."
 - **If nobody explains:** The question goes with them into the **Three Jars** Event.
 - **The truth:** That is all there is to it. Nobody chose who would be beneath Neverwinter when the rite broke. Kas had his eye on Daelilah already, but he didn't put her there either, and he isn't sorry.
 

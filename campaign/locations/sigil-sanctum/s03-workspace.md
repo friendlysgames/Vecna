@@ -96,6 +96,6 @@ If the character won't give it back, she doesn't argue. She has it back in its c
 
 ### During Somebody Else's Wish
 
-For a few minutes the characters are only half in this room, and the three wizards can't see or hear them. A character can read the sheet or look at the map in that time, but can't touch anything. If one of them reads the sheet then, the row goes on, and **The Question** waits until the party has landed.
+For a few minutes the characters are only half in this room, and the three wizards can't see or hear them. A character can read the sheet or look at the map in that time, but can't touch anything. If one of them reads the sheet then, the row goes on.
 
 The party and all its gear land together, in plain sight, on the floor between the desk and the archway. The bang throws loose paper off the desk, swings a cabinet door open and knocks the inkwell over. The ink runs through Tasha's part of the desk onto the floor. It misses the map and the sheet with the wording, which Alustriel has just laid down at her own end. The map has a long pen stroke across it afterward, because Mordenkainen jumped. Refer to the **Somebody Else's Wish** Event for full details.
