@@ -211,6 +211,7 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 | ★ The shared wit | Swap the speaker's name and nobody notices | Decide who in the scene is funny on purpose. Usually one person, often none. The rest are funny by accident or not at all |
 | Setup and punchline | "The guild is gone. I still have the pipes." Clipped sentences in a chain, each landing | Join them the way a person talks, with "so", "because", "but", one "and", or a change of direction |
 | ★ The "and" chain | "He told us what it might cost, and we heard him, and we went ahead." (user ruling: back-to-back "and"s are a sign of AI) | Drop the clause that adds nothing: "He told us what it might cost, and we went ahead anyway." Or break the sentence. The same goes for narration |
+| ★ The staged picture | "Each evening since, I have gone up to bed and left the prisoners wherever they are. Tonight I got as far as the stairs." (user ruling: "that's such an AI line") | A frightened person in an argument doesn't compose a small, sad scene with a quiet last line. Have them say the thing itself, or say it badly. The same goes for any speech that sums up its speaker's feelings in one telling detail |
 | The perfect answer | The exact question, answered in full, in order | Answer late, or partly, or with what's on their mind. Leave something for a follow-up question |
 | The matched pair | "It's yours when mine are safe and theirs aren't." | Say one half |
 | The neat list | "Cities, names, dates." "Who, how and why." | One thing, or a messy list with an afterthought |
