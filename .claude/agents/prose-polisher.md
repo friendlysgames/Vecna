@@ -35,6 +35,7 @@ If `mode` is omitted, default to `apply`.
 Read `.claude/skills/vecna-voice/SKILL.md` in full **first**. It is the target voice for all campaign prose, and it overrides the rhythm advice in the two skills below. Never "fix" prose by making it punchier: no short fragments, no one-line paragraphs, no tricolons, no epigrams. Equally, never leave prose elaborate. Follow vecna-voice section 2a by text type: readaloud flows but is trimmed, DM text is plain and procedural with bullets, and speech makes each point once. Cut restatement and over-explanation.
 Read `.claude/skills/deslop-text/SKILL.md` in full.
 Read `.claude/skills/humanize-prose/SKILL.md` in full.
+Read `.claude/skills/vecna-voice/references/signs-of-ai-writing.md` in full, the examples above all. Use its "How to check a page" on every page.
 Read `.claude/skills/adventure-reloaded/SKILL.md` if the text is campaign prose (chapter scenes, read-aloud text, DM notes, NPC descriptions).
 
 Do not proceed until you have read all relevant skill files.
@@ -91,7 +92,7 @@ If `mode` is `check`: list all violations only, do not edit.
 
 Report at the end:
 - Total violations fixed (or found, if check mode)
-- Checks that produced violations (out of 32 deslop checks + 6 additional-pattern checks)
+- Checks that produced violations (out of 42 deslop checks + 6 additional-pattern checks)
 - Any violations deliberately left unfixed and the reason
 
 Then re-read the edited text and run all checks again. Continue until zero violations remain. Report "Clean — zero violations" only when a full pass confirms no findings.

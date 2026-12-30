@@ -124,6 +124,18 @@ These patterns make a draft read as machine-written. Each has a plain-narrator f
 | Knowing narrator | "the fraction of a degree that passes for his full attention" | "The old soldier tilts his head toward whoever spoke." |
 | Ominous one-line paragraphs | "He could be anywhere." / "No one mentions by whom." | Fold into the paragraph as ordinary information. |
 | Every sentence the same short length | a paragraph of 8-word sentences | Two or three long sentences and one short. |
+| ★ Puffed-up importance | "The gate stands as a testament to the city's enduring spirit." / "a pivotal moment" / "a turning point" | Say what changed because of it, or cut it. |
+| ★ The comment on the end | "The guards wear black, highlighting their loyalty." / "The market opens at midnight, a sign of the city's strange customs." | "The guards wear black." Every fact with its own caption is the commonest shape there is. An "-ing" for an action the characters can see is fine. |
+| ★ The sentence that explains the last one | "Someone has scratched the names off the tombs. It shows how deeply the family was hated." | "Someone has scratched the names off the tombs." |
+| ★ The correction nobody asked for | "This should be seen as a warning rather than a threat." / "It doesn't prove that he lied." | Cut it, unless players will really jump to that conclusion. Then say it once, in DM text. |
+| The same skeleton | Every bullet or NPC entry built alike, down to the clause at the end | Write each one for what it holds. |
+| ★ Dodging "is" and "has" | "The tower serves as a prison." / "The market boasts forty stalls." | "The tower is a prison." / "The market has forty stalls." |
+| ★ Vague connection | "The ring is associated with the Dolindar family." | "The ring belonged to Kevetta Dolindar." |
+| ★ Vague authority | "Many sages believe" / "it is widely held" | Name who says it, or state it. |
+| "Y rather than X" | "a warning rather than a prison" | Same fault as "Not X, but Y", turned around. Say what it is. |
+| A new name each time | "the lich", "the undead sorcerer", "the ancient spellcaster" | "The lich", three times. |
+
+**Read `references/signs-of-ai-writing.md` in full before writing or checking any page.** It works through real examples from Wikipedia's guide, has a part on **how AI argues** for every scene in which people disagree, and lists what people do that AI avoids (plain "there is", *very*, *perhaps*, a flat "the only"), which must **not** be edited out.
 
 The Ember narrator itself uses "Suddenly", "Just then", "seems", "appears to" and the occasional "as if". These are not tells when they carry real uncertainty or a real surprise.
 
@@ -212,6 +224,8 @@ Match the moment. A door is two sentences; an arrival is a paragraph or two; a c
 | Setup and punchline | "The guild is gone. I still have the pipes." Clipped sentences in a chain, each landing | Join them the way a person talks, with "so", "because", "but", one "and", or a change of direction |
 | ★ The "and" chain | "He told us what it might cost, and we heard him, and we went ahead." (user ruling: back-to-back "and"s are a sign of AI) | Drop the clause that adds nothing: "He told us what it might cost, and we went ahead anyway." Or break the sentence. The same goes for narration |
 | ★ The staged picture | "Each evening since, I have gone up to bed and left the prisoners wherever they are. Tonight I got as far as the stairs." (user ruling: "that's such an AI line") | A frightened person in an argument doesn't compose a small, sad scene with a quiet last line. Have them say the thing itself, or say it badly. The same goes for any speech that sums up its speaker's feelings in one telling detail |
+| ★ The debate | Quoting the other person back and knocking it down. Turning their last words around. Reviewing their conduct ("That was unkind of you, and you know it"). Conceding a point and then turning. Closing on a principle | Nobody in a row is trying to convince a judge. They want something, or they want to hurt. See part 2 of `references/signs-of-ai-writing.md` |
+| ★ The explained logic | "It can't be both!" (the user changed the speech so that she has a go at the man instead: "Or, and hear me out...") | Leave the reasoning half said. The table can follow it |
 | The perfect answer | The exact question, answered in full, in order | Answer late, or partly, or with what's on their mind. Leave something for a follow-up question |
 | The matched pair | "It's yours when mine are safe and theirs aren't." | Say one half |
 | The neat list | "Cities, names, dates." "Who, how and why." | One thing, or a messy list with an afterthought |
@@ -399,6 +413,6 @@ Vecna voice:
 
 1. Before drafting, read two or three passages of the same type (the Section 4–7 excerpts are verbatim from the Ember export, which is also at `01 - Ember.zip`; extract it to the scratchpad first).
 2. Draft generously, following the ten rules.
-3. Run `voicecheck.py`. Fix every `TELL`. Bring sentence averages and em-dash rates within range. **Don't game the numbers:** stringing clauses together with "and… and… and" to raise the average produces run-ons Ember never writes. A long Ember sentence carries one scene or thought with its details; if a joined sentence changes subject halfway, split it.
+3. Run `voicecheck.py`. Fix every `TELL`, and read every `warn`: it may be innocent. Bring sentence averages and em-dash rates within range. **Don't game the numbers:** stringing clauses together with "and… and… and" to raise the average produces run-ons Ember never writes. A long Ember sentence carries one scene or thought with its details; if a joined sentence changes subject halfway, split it.
 4. Read each paragraph's last sentence. If it sounds like the end of a chapter, rewrite it as the middle of one.
 5. Read each NPC's lines aloud. If a line would look good on a poster, rewrite it as something a person says.

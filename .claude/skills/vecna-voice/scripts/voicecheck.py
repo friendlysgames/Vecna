@@ -34,6 +34,21 @@ TELLS = [
     ("profound-but-empty abstraction", r"\b(?:the weight of|a testament to|palpable|tapestry|ineffable|unspoken (?:understanding|agreement|truth)|resonat(?:e|es|ed|ing) (?:with|through|deeply)|quiet (?:confidence|competence|authority|menace|dignity|strength|intensity|resolve))\b", "all", True),
     ("synonym triplet", r"\b(%s),? (%s),? (?:and |or )?(%s)\b" % ((r"careful|patient|deliberate|calm|measured|precise|cold|calculating|methodical|ruthless|efficient|steady|controlled|disciplined|meticulous|cunning|shrewd|ambitious|charming|warm|kind|gentle|patient|loyal|devoted|faithful",)*3), "all", True),
     ("colon reveal", r"\w: (?:it|he|she|they) (?:was|is|were|had)\b", "narration", False),
+    # From Wikipedia's "Signs of AI writing": see references/signs-of-ai-writing.md
+    ("puffed-up importance", r"\b(?:pivotal|crucial|vital|key|significant) (?:role|moment|part|turning point)\b|\bturning point\b|\bindelible\b|\bdeeply rooted\b|\b(?:enduring|lasting) (?:legacy|testament|spirit|symbol)\b|\bset(?:s|ting)? the stage for\b|\breflects? (?:a |the )?broader\b|\bevolving landscape\b", "all", True),
+    ("'-ing' tail that comments", r", (?:thus |thereby |further )?(?:highlighting|underscoring|emphasi[sz]ing|symboli[sz]ing|showcasing|fostering|cultivating|enhancing|cementing|solidifying|contributing to|ensuring)\b", "all", True),
+    ("not only X but Y", r"\bnot (?:only|just|merely|simply)\b[^.!?]{3,90}\b(?:but|it's|it is|they're)\b", "all", True),
+    ("not X. It's Y", r"\b(?:isn't|is not|wasn't|was not|aren't) [^.!?]{2,45}[.,;] (?:[Ii]t|[Tt]hat|[Tt]his|[Tt]hey)(?:'s| is| was|'re| are) ", "all", False),
+    ("sentence that explains the last one", r"(?:^|[.!?] )(?:This|That|It) (?:reflects|shows|indicates|suggests|demonstrates|symboli[sz]es|represents|underlines|speaks to)\b", "all", False),
+    ("comment on the end", r", (?:a|an|the) (?:sign|reminder|testament|symbol|reflection|mark|nod) (?:of|to|that)\b|, (?:reflecting|demonstrating|signal(?:l)?ing|reinforcing|preserving) ", "all", False),
+    ("correction nobody asked for", r"\bshould (?:not )?be (?:treated|seen|understood|read|regarded|confused|distinguished)\b|\b(?:does not|doesn't) (?:by itself )?(?:prove|establish|mean|imply)\b", "gm", False),
+    ("part of something wider", r"\bpart of (?:a|the) (?:wider|broader|larger)\b|\braises? (?:\w+ )?questions about\b", "all", False),
+    ("the challenges ending", r"\b(?:despite|in spite of) (?:these|its|their|the|such) (?:many )?(?:challenges|setbacks|difficulties)\b|\bfaces? (?:many |several |numerous |new )challenges\b", "all", True),
+    ("dodging 'is' or 'has'", r"\b(?:serves?|served|stands?|stood|functions?|functioned|acts?|acted) as (?:a|an|the)\b|\bboasts?\b", "gm", False),
+    ("vague connection", r"\b(?:associated with|in connection with|connected (?:to|with))\b", "all", False),
+    ("vague authority", r"\b(?:many|some|several|most) (?:scholars|sages|experts|historians|observers|critics)\b|\bwidely (?:held|believed|regarded|seen|considered)\b", "all", False),
+    ("Y rather than X", r"\brather than\b", "all", False),
+    ("AI vocabulary", r"\b(?:delv(?:e|es|ed|ing)|intricate|intricacies|interplay|meticulous(?:ly)?|vibrant|showcas\w+|garner\w*|bolster\w*|underscor(?:e|es|ed|ing)|multifaceted|align(?:s|ed)? with)\b", "all", False),
     ("telling the beat", r"\b(?:clearly|visibly|obviously) (?:embarrassed|nervous|upset|pleased|uncomfortable)\b|\bin a tone that\b", "narration", True),
 ]
 

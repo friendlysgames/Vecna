@@ -198,7 +198,7 @@ The page layout comes from `adventure-reloaded`. Ember adds:
 - **The name tag comes right after the name**, in the order alignment, species (with origin if it matters), pronouns: *Avwynn Taol (Neutral Good, Maziran Human, she/her)*. Take all three from the NPC's existing page. Never infer pronouns.
 - **Relationships are about tension.** Each connection names who, why, and what is unresolved between them. A relationship that is only "they are friends" is incomplete.
 - **NPC entries in `campaign/setting/npcs/` read like an Ember Notable Figure** (user ruling, session 5): an in-world scholar's third-person voice, long flowing sentences (20 to 27 words, hardly any under 8), hedging claim by claim, personality through deeds and reputation, no bullets or DM address in the article. Play advice goes in a `[!gamemaster]` DM Notes callout and the Roleplaying and Voice sections below it. See File Type 7 in `adventure-reloaded`.
-- **Historical figures** get the metadata line (Occupation / Period / Affiliation) and are narrated in past tense, then close on their legacy in the present.
+- **Historical figures** get the metadata line (Occupation / Period / Affiliation) and are narrated in past tense, then close on something of theirs that can still be found: a building, a debt, a grave, a law. Don't close on their "legacy" or importance.
 
 ---
 
