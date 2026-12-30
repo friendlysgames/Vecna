@@ -271,7 +271,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again. I
 > >
 > > "I called on her father once, years ago, and she was there," he says. "No, I can't tell you why she's here. It's odd."
 > >
-> > "Why would it be her, though?" The woman in the hat is frowning at Anya. "No, that doesn't make sense."
+> > "Well, that's no use to anybody." The woman in the hat is frowning at Anya. "Why *her*?"
 >
 > Mordenkainen has already gone back to Anya.
 >
@@ -299,7 +299,7 @@ A spell that harms no one works as normal, unless it would take somebody out of 
 > [!readaloud]
 > The woman in the hat gives the weapon a quick look and goes back to your face.
 >
-> > "Did he give you that?" she asks. "No, keep hold of it, I don't mind. I only want to know if you came from him. Did you?"
+> > "Put it away or don't, I'm not bothered," she says. "Did he send you?"
 
 **An attack, before or after:** Don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop, and the Event goes on from where it was. Read the following aloud:
 
@@ -371,7 +371,7 @@ The three have been overheard and don't know it. Run this once, when a character
 >
 > The woman in the hat has got a notebook open, and she's writing in it before anyone has told her anything.
 >
-> > "What was it like?" she asks. "Could you touch things? How long was it, from when it first got hold of you? Because it ought to have been quick. So something was hanging on to you, then, at the other end, it must have been. What was it?"
+> > "Yes, yes, she's very sorry," she says. "What was it like? Could you touch things? How long did it take, and don't tell me 'a while'. It ought to have been quick, so something was hanging on to you at the other end. What was it?"
 > >
 > > "How much did you hear?" asks the bald man.
 
@@ -439,20 +439,20 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 > [!readaloud]
 > > "Daelilah," Alustriel says back. "Daelilah Aman..."
 >
-> She stops. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, shoving packs out of the way. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
+> She stops. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, emptying packs onto the floor. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
 >
-> > "This is Amanya's," she says. "It is, it's the Sunsword." She turns around to Daelilah with it. "What are you doing here? That spell should never have gone near *you*!"
+> > "This is Amanya's," she says. "It's the Sunsword, and that one keeps it in a *bag*." She turns around to Daelilah with it. "What are you doing here? That spell should never have gone near you!"
 > >
 > > "Gently, Tasha," says Alustriel, rather hoarsely. "Daelilah, where is your father tonight?"
 
-If Daelilah gives only her first name, Tasha finds the sword anyway. "I know what this is, it's the Sunsword," she says. "Amanya had it. So whose is it now?" If somebody tells her, read on from "What are you doing here?" If nobody does, go on to the next name. If Daelilah has the sword on her, leave out the search.
+If Daelilah gives only her first name, Tasha finds the sword anyway. "This is the Sunsword," she says. "Amanya had it. Which of you pinched it?" If somebody tells her whose it is, read on from "What are you doing here?" If nobody does, go on to the next name. If Daelilah has the sword on her, leave out the search and the bag.
 
 #### Ismarkovich
 
 > [!readaloud]
 > > "Rudolph," says Alustriel. "There is an Ismark on the Council of Berez, Ismark Kolyanovich. He is Burgomaster of the town of Barovia. You must be his son."
 > >
-> > "Politics, then," says Tasha. "So he wasn't one of the Wild Cards."
+> > "Oh, *politics*," says Tasha, and goes back to her notebook. "Not a Wild Card, then."
 > >
 > > "No, but Ireena Kolyana is his sister," says Alustriel.
 >
@@ -471,18 +471,18 @@ The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read t
 >
 > She has moved, and she's standing between all of you and the archway. Tasha goes along your faces one after another, and then she does it again from the other end.
 >
-> > "Right, who else have we got?" she asks.
+> > "Right," she says. "Who's next?"
 
 If he doesn't say, Alustriel tells him that he needn't, and the two women don't find out tonight.
 
-If it comes out that Ireena is Daelilah's mother, that Daelilah and Rudolph are cousins, or that Ismark fought Strahd too, neither woman knew it. "No, that's worse, that makes it worse," says Tasha, and she writes it down.
+If it comes out that Ireena is Daelilah's mother, that Daelilah and Rudolph are cousins, or that Ismark fought Strahd too, neither woman knew it. "Oh, good, there's more," says Tasha, and she writes it down.
 
 #### Belasco
 
-Tasha turns to Morana next, whether or not Morana has given her name. "What about you?" she asks. "Who are your people?" She is looking for the pattern. If Morana says that her father served Strahd, read the following aloud:
+Tasha turns to Morana next, whether or not Morana has given her name. "And whose are you?" she asks. She is looking for the pattern. If Morana says that her father served Strahd, read the following aloud:
 
 > [!readaloud]
-> > "That's Barovia as well, then," says Tasha.
+> > "Barovia again," says Tasha.
 >
 > Her eyes meet Alustriel's, past Morana's shoulder. Alustriel moves over until she's directly in front of Morana.
 >
@@ -501,7 +501,7 @@ Read this last, if at least two of the characters have turned out to be family o
 > [!readaloud]
 > Tasha is walking up and down among the packs.
 >
-> > "That one's Stonepond's," she says. "That one's Amanya's, that one's Goltorah's. One, fine, that could be luck. How do we go after *him* and get the Wild Cards' children?"
+> > "That one's Stonepond's," she says. "That one's Amanya's, that one's Goltorah's. One, fine, that could be luck. How do we go after *him* and get the Wild Cards' bloody children?"
 > >
 > > "The spell may have gone wrong," says Alustriel.
 > >
@@ -550,7 +550,7 @@ Mordenkainen listens to whatever the characters tell him and asks nothing more. 
 > >
 > > "They did not ask to be here," says Alustriel.
 > >
-> > "It was on them before any of us touched them, though. So what is it?" Tasha is walking around you to see you from the back. "I want to know what it is. Is it on all of them?"
+> > "Well, I didn't put it on them. Stand still." Tasha is walking around you to see you from the back. "I want to know what it is. Is it on all of them?"
 > >
 > > "Did it hurt you?" Alustriel asks you.
 >
@@ -575,11 +575,11 @@ Run this if the characters lie, dodge the question or say nothing. Tasha doesn't
 > [!readaloud]
 > Tasha drops down on her heels in front of you.
 >
-> > "No, there's something on you," she says. "There's got to be, that spell was only after things that are his. It didn't bring a chair, did it? I don't mean you work for him, you mightn't even know you've got it. Did one of his lot ever get hold of you? Have you been having funny dreams?"
+> > "Right, I'll do it, shall I?" she says. "That spell was only after things that are his. It didn't bring a chair, did it? So there's something on you. No, I don't think you work for him, you probably don't even know it's there. Did one of his lot ever get hold of you? Funny dreams? Anything?"
 > >
 > > "You do not have to say tonight," Alustriel tells you.
 > >
-> > "Yes, they do," says Tasha. "What if he can follow it? He'd come straight here."
+> > "No, take your time," says Tasha. "He might be following it here this minute, but you take your time."
 
 If a character tells them now, run **If a Character Tells Them**. Tasha has worked out already that the spell found something on them, so start the second box there at "They did not ask to be here". If nobody does, go on to **The First Questions**.
 
@@ -598,7 +598,7 @@ Use this once the Wild Cards have come up and a character explains it, or has ex
 > Alustriel, Tasha and Mordenkainen have shared this house for weeks, and a few minutes ago they said things to each other that they can't take back. They are still raw. They want the same thing, and they don't trust each other's judgment about how to get it. More than one of them may answer the same question, and they contradict each other.
 >
 > - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants to put right what was done to the party, and she can't stop thinking about the prisoners. She chose the night, and she holds herself to blame. She is kind to the characters. She is short with Tasha, and talks to her without looking at her. If the names have come out, she is afraid of what she has brought these people into. If a character asks her whose fault the spell was, she says that it was hers.
-> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. What interests her about the party is what the spell found on them. She talks fast and brightly whenever it comes up. If the names have come out, she keeps going back to why it was these ones. What Alustriel said to her hurt, and she doesn't mention it. She tells the characters unwelcome facts straight out, because she thinks it stupid to keep facts from people. She offers no sympathy, and she isn't unkind.
+> - **Tasha** (Chaotic Neutral, she/her) wants to know if Vecna felt the spell, and she still wants her answer from Mordenkainen. Nearly everything else bores her. She is rude to the characters, answers them with her eyes on her notebook, and finishes their sentences if they're slow. She does answer, because she thinks it stupid to keep facts from people. She never uses a character's name. She says "you", "that one", or whatever they were busy with when the spell took them ("the one with the fork"). What the spell found on them does interest her, and then she forgets to be rude and talks fast. If the names have come out, she keeps going back to why it was these ones. What Alustriel said to her hurt, and she doesn't mention it. She offers no sympathy, and she doesn't mock anyone for being hurt or frightened.
 > - **Mordenkainen** (Chaotic Neutral, Human, he/him) wants to get on to what happens next. He is civil if a character speaks to him, and he won't discuss himself or the scrying. He is Kas (Neutral Evil, Human vampire), and nothing here shows it.
 >
 > Conversation topics the three are willing to discuss include:
@@ -620,13 +620,13 @@ Use this once the Wild Cards have come up and a character explains it, or has ex
 >
 > > "I used to govern Silverymoon, as its High Mage," says Alustriel. "Some months ago I began to find Vecna's cults on one world after another, and they were all doing the same work. It was more than I could stop alone, so I sent for Mordenkainen and Tasha. He led the Circle of Eight on Oerth, and she knows more about demons than anyone I have met."
 > >
-> > "And Vecna didn't know we were at it," says Tasha. "He probably does now."
+> > "And Vecna had no idea," says Tasha, writing. "So that was nice while it lasted."
 > >
-> > "He may not." Alustriel says this to you.
+> > "He may still have no idea." Alustriel says this to you.
 
 > [!qna]**How do you know our parents?**
 >
-> > "I don't," says Tasha. "I've read about them. Strahd had been in Barovia for centuries, nobody could shift him. Then a handful of people nobody's ever heard of go in and kill him! Anybody in our line knows about that."
+> > "I don't, I can read," Tasha says to her notebook. "They killed Strahd von Zarovich. He'd had that place for centuries, nobody could shift him. Did you think people wouldn't write it down?"
 > >
 > > "I have never met them either," says Alustriel. "When are they next expecting to hear from you? I would not like them to be left wondering where you are."
 
@@ -636,7 +636,7 @@ If Rudolph asks about his father, Alustriel answers him. "I know his name from t
 >
 > Tasha gets in before Alustriel can.
 >
-> > "We cast a *Wish*," she says. "On Vecna, not on you! He lives on secrets, his people get them out of other people and send them along. So we thought, right, cut the string. I said aim it at him. Mordenkainen said you'll never find him, aim it at whatever he's holding. So that's what we did, and we got you."
+> > "To you? Nothing. We did it to Vecna," she says. "It was a *Wish*. His people steal secrets and send them to him, so we thought, right, cut the string. I said aim it at him. Mordenkainen said no, you'll never find him, aim it at whatever he's holding. So we did, and look what turned up."
 > >
 > > "It never crossed my mind that there might be people at the other end," says Alustriel. "I read it over and over, and I should have thought of it. I am sorry."
 
@@ -658,15 +658,15 @@ If a character asks Mordenkainen which it was, the scrying or the *Wish*, he goe
 >
 > > "Leave that with us," says Mordenkainen. "You've more pressing things to worry about."
 > >
-> > "No, go on, tell them," says Tasha.
+> > "No, go on," says Tasha. "I'd love to hear it."
 
 > [!qna]**Does Vecna know about us now?**
 >
-> > "Maybe," says Tasha. "If he felt you go, he could have watched where you went, couldn't he?"
+> > "How should I know?" says Tasha. "If he felt you go, he could have watched you all the way here."
 > >
 > > "We have seen no sign that he felt it," says Alustriel.
 > >
-> > "What would a sign look like, though?" says Tasha. "We don't know if he did or not."
+> > "What, was he going to write to you?" says Tasha. "We don't know."
 > >
 > > "Assume he does," Mordenkainen tells you. "Set a watch when you sleep."
 
@@ -676,7 +676,7 @@ Vecna doesn't know. The three can't prove it either way, and it stays an open qu
 >
 > > "Tonight, if you want to go," says Alustriel at once. "There is a portal in the next room, and I will open it for you myself."
 > >
-> > "Not like that, they can't!" says Tasha. "Whatever Vecna's put on them goes home with them. He might find them by it. I haven't even had a proper look at it yet!"
+> > "No, they can't," says Tasha. "Whatever Vecna's put on them goes home with them, and then he's on the doorstep. I haven't even had a proper look at it yet!"
 > >
 > > "Find out what you're in before you decide," Mordenkainen tells you.
 > >

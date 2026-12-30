@@ -373,6 +373,7 @@ The plan is `drafts/plans/chapter-1-plan.md`. The user approved every row of its
 The plan is `drafts/plans/chapter-2-plan.md`, approved whole. The version written in sessions 10 and 11 was removed, and nothing from it counts: no map table, no silk that hums at lies, no lost agents, no shelf of eight items, no marching time for the war council. Don't bring any of it back.
 
 - **Frame.** The published chapter plus the changes in `drafts/chapter-2-the-wizards-three.md`. The frame was good. The writing was weak.
+- **Tasha (user ruling).** "Snappier. Sassier. More sarcastic. More 'can't give a f'. Especially with the players. Remember, they earn her calling them by their name." This holds for the whole campaign: she uses no character's name until they have earned it.
 - **Allegiance first, then injuries (user ruling).** When the party lands in Event 1, the three take it for Vecna's answer. Until Tasha works out that nobody sent them, nobody may leave and nobody gets help, however hurt. After that, Alustriel sees to them first of all.
 - **The wizards argue all through the chapter and the campaign.** They are allies who could never be an adventuring party. In Chapter 2 the rows run in order: whose fault the *Wish* was, then old history, then whether to send the party at all.
 - **Finding Ker-arach.** Mordenkainen has three possible places, and the party's Link picks the right one (three sealed jars).

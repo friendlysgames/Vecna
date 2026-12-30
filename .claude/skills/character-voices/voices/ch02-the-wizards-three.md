@@ -14,8 +14,10 @@ She ruled a city for a long time, and she still sounds like someone whose words 
 
 ## Tasha
 
-She thinks aloud. Bursts, questions, half-sentences, and a change of direction in the middle. She talks about the problem and forgets there are people attached to it. She asks things because she wants to know.
+Snappy, sarcastic and rude, and she couldn't care less who minds. She thinks aloud: bursts, questions, half-sentences, and a change of direction in the middle. The problem interests her. The people attached to it are in the way of it until they prove otherwise.
 
+- **With the party:** the sharpest she is with anyone. She talks over them, answers a stupid question as a stupid question, and doesn't soften anything. **She never uses a character's name until they have earned it.** Until then it's "you", "that one", or whatever she noticed first about them. The first time that she says somebody's name, the table should notice.
+- **Her sarcasm** is quick and thrown away while she's looking at something else. She never waits for the laugh. When a thing really interests her, she drops it and goes fast.
 - **Under pressure:** she swears and gets louder.
 - **With Alustriel:** she argues, and carries on after she's been told to stop.
 - **Never:** apologizes, reassures, says please, or explains a joke.
