@@ -26,18 +26,20 @@ If a character has Darkvision, read the following aloud:
 When a character comes to the gap in the south wall, read the following aloud:
 
 > [!readaloud]
-> The talk stops. A bowl is set down on wood, and a thick voice speaks, as friendly as a landlord's.
+> The talk stops. A bowl is set down on wood, and a thick voice speaks, slow and rather shy.
 >
-> > "Is that somebody wanting supper? Come and sit down, it's mushroom soup, and there's bread if Blan hasn't had it."
+> > "There's soup, if you want some. It's mushroom. There's bread."
 > >
-> > "I've had one bit," says a thinner voice. "I had the end, and it was all crust."
+> > "That's my bread," says a thinner voice.
+> >
+> > "It's the table's bread, Blan," says an old one. "Pass it up."
 
 If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
 > Three grimlocks are sitting at a long table laid for four, a broad one with a stoop and big hands, a thin one with a pinched face and a very old one in a shawl. All three have sightless white eyes and turn their faces toward you. A pot stands on the table, and a nook in the far corner is hung with sacks.
 
-The first voice is Ott's, and the second is Blan's. Ott is the broad grimlock, who carries things for the cult, and Blan is the thin one. Old Nessa is the old one, and she has run the kitchen longer than either of them has worked there. The servants are kind and wary, and they say the little they have to say in half-truths like every cultist in Web's Edge. Any cultist topic in the Area Overview can be put to them.
+The first voice is Ott's, the second is Blan's and the third is Old Nessa's. Ott is the broad grimlock, who carries things for the cult, and he is gentle and ashamed. Blan is the thin one, and he is frightened of nearly everything. Old Nessa has run the kitchen longer than either of them has worked there, and she runs the two of them as well. The servants are kind and wary. They will talk about soup with anybody, and they go short and quiet when a stranger asks about anything else. The Area Overview gives Ott, Blan and Old Nessa one answer each.
 
 > [!social]**The Servants**
 >
@@ -57,27 +59,27 @@ The servants' places at the table leave one seat unfilled. If a character goes t
 > [!readaloud]
 > > "Not that one, dear, that's where Sril goes," says an old voice.
 > >
-> > "They've got to sit somewhere, Nessa," says the thick one. "He won't be wanting it tonight, will he?"
+> > "They've got to sit somewhere, Nessa," says the thick one.
 > >
-> > "They can have the stool. I'm not having somebody else sat there when he's only down the passage."
+> > "They can have the stool. I'm not having somebody else in it when he's only down the passage."
 
 A character who sits somewhere else is served at once.
 
 > [!qna]**Sril?**
 >
-> > "He did the floor in the big hall. Six years he's swept that, and he'd do ours as well when he got back, nobody ever asked him to. He was always knocking something over, so when it started we thought he'd only get shouted at. And then they had hold of him. We were stood right by, the three of us, and I had the tray, and we never said a word to them. Have you had any bread yet?"
+> > "He did the floor in the big hall, for six years. He'd do mine as well when he got back. I never asked him to. He was always knocking something over, so when it started I thought he'd only get shouted at. Then they had hold of him. We were there, all three of us. I had the tray. I just went on holding the tray."
 
 Old Nessa says it, and she says it to the table. If a character tells them Sril is alive, none of the three answers.
 
 > [!qna]**The hall?**
 >
-> > "I do the carrying. I take in whatever I'm given, and I go as far as I'm told and leave it there, and then I come back here and Nessa's kept something hot for me. I don't stop in there. I couldn't tell you what it looks like, I've only got the smell to go on."
+> > "I do the carrying. I go in as far as they tell me, and I leave it there. I don't stay. I'd rather not talk about it, if you don't mind."
 
 Ott says it. He walks the cult's prisoners into W12 beside Jolera, or beside Makubli if she is gone, and he comes out alone. He doesn't say so. If Ott is dead, nobody says it, and Jolera or Makubli takes the prisoners in alone.
 
 > [!qna]**The desk?**
 >
-> > "That's hers, and she's away. I'd leave it shut, if it was me. I don't even like wiping the top."
+> > "That's hers. Don't. She'll know."
 
 Blan says it, and he says nothing more about it.
 
@@ -131,9 +133,9 @@ The thin voice is Blan's, and the servants keep eating. Maaltok is at 60 Hit Poi
 The servants say nothing either way, and when the group puts its question to them, read the following aloud:
 
 > [!readaloud]
-> > "What are you asking me for? I'm blind. You've got eyes, so have a look round, if you're going to, and go careful by that pot, because it's hot and I'm not making any more."
+> > "I'm blind, dear. What are you asking me for? You've got eyes. Look where you like, and then get out of my kitchen."
 
-Old Nessa says it, and the thread over the table stays silent, because none of it is a lie.
+Old Nessa says it, and the thread over the table stays silent, because none of it is a lie. If she is dead, the others don't answer.
 
 ### Slips and the Alarm
 

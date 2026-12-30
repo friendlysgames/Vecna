@@ -55,7 +55,7 @@ If Maaltok is dead or hiding, leave out the next passage, because Ott does not l
 > [!readaloud]
 > Keys jingle in the doorway, and a heavy tread comes to a stop in front of the bars.
 >
-> > "All cells full now. Never was full before. You all right in there?"
+> > "You in now. Dead ones out. Is better. Dead ones never talk. You talk?"
 
 #### Getting Out
 
@@ -81,6 +81,22 @@ If Maaltok is on guard and a character in a cell calls him over and offers to ar
 > - **Success:** he unlocks every cell and puts the ring in the character's hand, and the gear comes out of the chest. He goes back to W10 and says nothing of it to anybody.
 > - **Failure:** he is sorry, locks the door behind him and goes. He listens again at the next hour. A failed try is not a slip.
 
+If the check succeeds, read the following aloud:
+
+> [!readaloud]
+> Whoever is on the other side of the bars breathes in and out for a while. Then a key goes into the lock.
+>
+> > "You have to lift it a bit, it sticks. Here. That's all of them, and it does the chest as well. If they ask me, I'll have to say it was me. So go quickly, please."
+
+If it fails, read the following aloud:
+
+> [!readaloud]
+> The keys clink once and go still.
+>
+> > "I can't. They'd put me in there after you, or they'd put Blan in. I'm sorry. I'm sorry about all of it."
+
+If Blan is dead, leave out "or they'd put Blan in."
+
 > [!exploration]**Gertrude and the Bars**
 >
 > If a caught character shares **W6a: Gertrude** and any character has been kind to her, then at the end of the first hour she takes hold of the bars and bends them. She pulls her chain's staple out of the wall and takes her club. The other cells and the chest stay locked, and the key ring is still to be won.
@@ -89,7 +105,7 @@ If nobody finds a way out, the eight hours pass and the cultists come.
 
 #### Feeding Time
 
-At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If Jolera is dead or gone, Makubli comes in her place, and if Makubli is gone too, Ott comes alone. If Ott is dead, Jolera comes alone with the key ring, or Makubli if she is gone. If all three are dead or gone, Torkner comes alone. The one who comes has the ring, taking it from the trident or the floor of W11 if Ott doesn't have it. They take the character in W6b first. Read the following aloud:
+At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If Jolera is dead or gone, Makubli comes in her place, and if Makubli is gone too, Ott comes alone. If Ott is dead, Jolera comes alone with the key ring, or Makubli if she is gone. If all three are dead or gone, Torkner comes alone. The one who comes has the ring, taking it from the trident or the floor of W11 if Ott doesn't have it. They take the character in W6b first. If Jolera has come, read the following aloud:
 
 > [!readaloud]
 > The door opens, and two sets of feet cross the floor, one quick and one slow. They stop in front of your cell.
@@ -100,9 +116,29 @@ At the end of the eighth hour, Jolera Hartoph and Ott open the door from W5. If 
 >
 > > "Can you stand up? You can hold on to me, if you can't. I'm sorry. I wish they'd get somebody else to do it."
 > >
-> > "Don't talk to them, Ott," says the woman. "You'll go off your food again, and then I'll have Nessa on at me."
+> > "Don't talk to it, Ott," says the woman. "Get the other arm."
 
-The woman is Jolera, and the one with the key is Ott. If Ott is dead, read one set of quick feet and only the woman's first line, and Jolera turns the key herself. If Torkner comes alone, read only the door, the one set of feet and the key, and leave out every line. If Makubli comes in her place, he has her lines, so change "woman" to "man". If Ott comes alone, read one set of slow feet, leave out the woman's lines and keep his. Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
+The woman is Jolera, and the one with the key is Ott. If Makubli has come in her place, read the following aloud instead:
+
+> [!readaloud]
+> The door opens, and two sets of feet cross the floor, one quick and one slow. They stop in front of your cell.
+>
+> > "Good morning," says a hoarse voice, very pleasantly. "This one, please, Ott. It likes them rested."
+>
+> A key turns in the lock, and whoever is turning it leans in close.
+>
+> > "Can you stand up? You can hold on to me, if you can't. I'm sorry. I wish they'd get somebody else to do it."
+> >
+> > "He says that to all of them," says the hoarse voice.
+
+If one of them comes alone, read one set of feet, the key and only the lines that belong to whoever has come:
+
+- **Jolera alone:** only her first line. She turns the key herself.
+- **Makubli alone:** only his first line, without Ott's name. He turns the key himself.
+- **Ott alone:** only his own words.
+- **Torkner alone:** no words at all.
+
+Ott tells the truth, and the thread over the cells stays silent while he speaks. The character is taken to W12 in chains and hung alive in a cocoon beside the other captives. The others wait another eight hours, which is one more night on the clock, and then the next in order is taken: the character in W6c, then W6a, then W6d, and a fifth character last. A cell that is empty by then is passed over.
 
 If every character has been taken, they wake in cocoons at 1 Hit Point beside the captives in **W12: Sacred Web Hall**, with Ker-arach asleep in phase 1 and their gear still in the chest in W6. They get loose as **The Resonance Weaver** describes under If the Party Falls. If only some have been taken, the others can free them the same way as the captives. **The Resonance Weaver** starts as soon as a free character steps into the hall.
 

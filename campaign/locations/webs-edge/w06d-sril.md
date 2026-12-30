@@ -14,7 +14,7 @@ As soon as the door from W5 opens, Sril hears it, and his voice carries across t
 > [!readaloud]
 > The praying breaks off in the middle of a word, and a thin, glad voice rises from the east end of the room.
 >
-> > "Good morning! Is it morning? Sril has been praying ever since he woke up, you can ask Maaltok, he'll have heard. Is the priestess with you? He thought he heard more than one person, yes?"
+> > "Good morning! Is the priestess with you? Sril has been praying the whole time. He can begin again from the start, if she missed any."
 
 > [!social]**The Faithful Servant**
 >
@@ -30,11 +30,11 @@ As soon as the door from W5 opens, Sril hears it, and his voice carries across t
 
 > [!qna]**What did you do?**
 >
-> > "Sril was sweeping the big hall, and there was wax all over the floor by the web, a great puddle of it. So he got down and gave it a good scrub, and it was the Queen's handmaiden, having a rest. He did offer to go and fetch a softer rag. Everybody was watching, so it was a very good place to hold a test, yes?"
+> > "Sril was sweeping the big hall, and there was wax spilled on the floor by the web, a great puddle of it. He got down and scrubbed it. It was the Queen's handmaiden, having a rest. He did offer to fetch a softer rag. The whole house was watching, so it was a very good place to hold a test, yes?"
 
 > [!qna]**Why are you still here?**
 >
-> > "Because nobody has been down to say how he did. They'll be talking it over, and there are a lot of them, and they've all got their work to do as well. Did they say anything about it to you, when they sent you? It doesn't have to be the whole thing."
+> > "They haven't finished deciding. It's a great honor, to be talked about for a whole week. Sril did ask Maaltok if he had passed, and Maaltok kicked the door, so it can't be settled yet."
 
 ### Making Him Quiet
 
@@ -50,7 +50,7 @@ Sril's prayers are loud, and Maaltok is tired of them. If a character convinces 
 On a success, read the following aloud:
 
 > [!readaloud]
-> > "Oh! Oh, and he's been doing it out loud all week, he thought they'd want to hear it. That's much harder, being quiet, yes? He'll be very good at it. He's going to start now. Will you tell them that he's started?"
+> > "Oh! And he's been doing it out loud all week! Being quiet is much harder. Sril will be very good at it, yes? He's going to start now."
 >
 > He puts both hands over his mouth.
 
@@ -75,7 +75,7 @@ He slaps the thread in front of the cells on his way out, and that raises the al
 If Sril learns who the party really is, whether from a character or because he is told, read the following aloud:
 
 > [!readaloud]
-> > "But then who sent you? You can't have... No. No, Sril was telling you things! Maaltok! Somebody! There are strangers in here, come quick, there are strangers!"
+> > "But then who sent you? Sril was telling you things! Maaltok! Maaltok, there are strangers in here, come quick, there are strangers!"
 
 If he is still locked in, the thread is out of his reach and the stone muffles the shouting, so it rings nothing. It counts as a slip only if Maaltok is at the door to hear it. If Maaltok is dead or hiding, nobody is there to hear it, and it counts for nothing. If he is out, he slaps the nearest thread, and the alarm sounds.
 

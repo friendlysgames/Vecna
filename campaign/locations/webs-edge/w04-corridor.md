@@ -31,13 +31,13 @@ Nobody lives here, so a quiet slip in W4 has nobody to notice it. A Short Rest i
 On a success, read the following aloud:
 
 > [!readaloud]
-> Over the faint crackle of wax, a woman's voice carries down the passage, flat and tired.
+> Over the faint crackle of wax, a woman's voice carries down the passage, low and very clear.
 >
-> > "I'll read it out again from the top. We leave by the tunnel, and it's twenty miles northeast to the camp, and we stop once on the way."
+> > "Out by the tunnel. Twenty miles northeast to the camp, with one stop. We're at the gate at shift change, when half of them are asleep."
 > >
-> > "Twice," says a deeper voice. "I'm not doing twenty miles on this knee with only the one stop."
+> > "Two stops," says a deeper voice. "I'm not doing twenty miles on this knee with only the one."
 > >
-> > "Twice, then. And after that we're at the gate, and somebody goes in first, and I've still got a gap here where the name's meant to go."
+> > "Two stops. Who goes through the gate first, Bromtok?"
 >
 > Paper rustles, and for a while nobody says anything.
 >

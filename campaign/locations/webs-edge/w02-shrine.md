@@ -17,15 +17,15 @@ When a character stops at the gap or steps into the room, read the following alo
 > [!readaloud]
 > Two men are praying at the tops of their voices, and neither will stop for the other. The room smells of cold incense and wet wool, and the words bounce around a small space, one voice hoarse and quick and the other slow and gravelly. The hoarse voice breaks off in the middle of a line.
 >
-> > "You've gone back to the beginning. Torkner, I'd nearly finished, I was just going to have a sit down, and you've gone right back to the beginning."
+> > "You've gone back to the beginning. I was on the last line, Torkner, and you've gone right back to the beginning."
 >
-> > "I lost my place," says the gravelly voice. "Somebody was shouting."
+> > "I lost my place," says the gravelly voice. "You were shouting."
 >
 > > "I was praying!" says the hoarse one.
 >
-> > "Do it quieter, then. You go quiet enough when there's people talking out in the hall."
+> > "Do it quieter. You're quiet enough when there's people talking out in the hall."
 
-The hoarse, quick voice is Makubli's, and the slow, gravelly one is Torkner's. Makubli is the one who chats, and Torkner is the one who grumbles. If a character has Darkvision, read the following aloud:
+The hoarse, quick voice is Makubli's, and the slow, gravelly one is Torkner's. Makubli is the one who chats, and Torkner is the one who makes people wait for a few words. If a character has Darkvision, read the following aloud:
 
 > [!readaloud]
 > Two men are kneeling on either side of a squat stone altar, close enough to touch. One is a hobgoblin in a pointed hood and studded leather, with a broad sword across his knees. The other is a stocky duergar, bald, with a thick white beard and a scowl, in a long cloak fringed with little metal spider legs. A single thread of silk hangs over the altar between them.
@@ -45,7 +45,7 @@ On a failure, read the following aloud:
 > [!readaloud]
 > The gravelly voice stops, and the hoarse one carries on alone for half a line.
 >
-> > "Makubli. Shut up a minute, there's somebody out there."
+> > "Makubli. Shut up. Listen."
 
 ### The Greeting
 
@@ -59,13 +59,13 @@ A party that comes into the room is greeted. If the party has been noticed, or h
 The party answers with the reply from **A Night in the Sanctum**. Once it has, read the following aloud:
 
 > [!readaloud]
-> > "Come in, come in, you must have walked miles," says the hobgoblin. "It'll be Torkner that you want to see, I expect. I don't mind waiting outside, if that makes it easier for you to ask him things. I've never complained about him to any—"
+> > "It'll be Torkner you've come about," says the hobgoblin. "I'll wait outside, shall I, so that you can ask him things? I've never said a word against him."
 >
 > The thread over the altar begins to hum.
 >
-> > "I did mention it to Jolera. She'd asked me how I was getting on."
+> > "I've said one or two. That was to Jolera, and she did ask me."
 >
-> > "It's not me they've come about," says the duergar, from the other side of the altar. "I've got nothing to hide. They can go through my box if they like, I don't even lock it. Who sent you?"
+> > "It's not me they want," says the duergar, from the other side of the altar. "They can go through my box. It isn't locked." He looks you over for a while. "Who sent you?"
 
 Under the cover of a party sent by the priestesses, both men give way. They step back from the altar, and the party passes to the W5 doors with no check. Under any other cover the party answers who sent it with its story, which needs no roll, and the two men go back to praying and still suspect each other.
 
@@ -73,21 +73,21 @@ Under the cover of a party sent by the priestesses, both men give way. They step
 >
 > Makubli Khee (Hobgoblin, he/him) :: A hobgoblin assassin, red-skinned and hooded, who is friendly with everybody and trusts none of them.
 >
-> Makubli kneels with a broad sword etched with a spider laid across his knees. His voice is hoarse and quick, and he is the chatty one, polite and tired and watchful. He thinks the party was sent by the priestesses to check on Torkner. He says only true things, and he praises Torkner in a way that does the man no good.
+> Makubli kneels with a broad sword etched with a spider laid across his knees. His voice is hoarse and quick, and he is the chatty one, polite and watchful. He thinks the party was sent by the priestesses to check on Torkner. He says only true things, and he praises Torkner in a way that does the man no good.
 >
-> Any cultist topic in the Area Overview can be put to him.
+> He will talk about Torkner for as long as anybody likes. Asked about the silk, he gives the answer in the Area Overview, and any other question he turns into a remark about Torkner.
 
 > [!qna]**Torkner?**
 >
-> > "Oh, he's very devout. Nine years I've been kneeling across from him, and he's in here before I'm up, and in all that time I've never heard him say one kind word about Jolera, so he's honest, I'll give him that. They had him do a job for them when he first came. They haven't asked him to do another. Is it only him you're seeing, or is it the both of us?"
+> > "Oh, he's very devout. He's in here before I'm awake. I've knelt across from him for nine years, and I've never heard him say one kind word about Jolera, so he's honest, too. They gave him a job to do when he first came, and they haven't given him another. I wouldn't hold that against him."
 
 > [!social]**The Man With Nothing to Hide**
 >
 > Torkner Ironteeth (Duergar, he/him) :: A squat, scowling duergar mage who has no secrets and doesn't forgive anyone for looking.
 >
-> Torkner kneels with a book at his knee and a *Spell Scroll of Greater Invisibility* in his sleeve. His voice is slow and gravelly, and he is the sour one. He grumbles in short, true sentences and takes his time over them, and he thinks the party was sent to check on Makubli.
+> Torkner kneels with a book at his knee and a *Spell Scroll of Greater Invisibility* in his sleeve. His voice is slow and gravelly, and he is the sour one. He speaks in short, true sentences and takes his time over them, and he thinks the party was sent to check on Makubli.
 >
-> Any cultist topic in the Area Overview can be put to him.
+> Asked about the beast, he gives the answer in the Area Overview. Makubli is the only other thing he will talk about, and he meets any other question with a stare.
 
 > [!qna]**Makubli?**
 >
@@ -100,12 +100,14 @@ A character who tells one of the men that the party sees things his way makes th
 If the party sides with Makubli, read the following aloud:
 
 > [!readaloud]
-> > "Do you know, I'd started to think it was only me?" says the hobgoblin. "Come along, I'll take you through myself. You'll have to let Maaltok look at you, but I'll tell him that you're with me, and he won't be any bother."
+> > "Do you know, I'd started to think it was only me?" says the hobgoblin. "Come along, I'll take you through myself. Maaltok has to have his look at you, and then he'll do what I tell him."
 
 If the party sides with Torkner, read the following aloud:
 
 > [!readaloud]
-> > "Took somebody long enough," says the duergar. "Come on, then. I'll tell Maaltok to let you by, and after that you can manage. I've not finished in here."
+> The duergar thinks about it, and then he shuts his book.
+>
+> > "Good. Walk behind me. I'll tell Maaltok."
 
 ### Setting Them on Each Other
 
