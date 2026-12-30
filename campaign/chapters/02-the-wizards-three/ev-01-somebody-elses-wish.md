@@ -431,7 +431,7 @@ Then read the boxes below in the order they are in, whatever order the players s
 >
 > Twenty-six years ago, five people killed Strahd von Zarovich and freed Barovia. They were Hyalma Stonepond, Amanya, Ireena Kolyana, Ismark Kolyanovich and Dae Goltorah.
 >
-> - **What they know:** Alustriel and Tasha have never met any of the five. To them the heroes are Hyalma Stonepond, Amanya, Ireena Kolyana and Dae Goltorah. They know Ismark only as Ireena's twin brother and the Burgomaster of Barovia, with a seat on the Council of Berez that governs the country.
+> - **What they know:** Alustriel and Tasha have never met any of the five. To them the heroes are Hyalma Stonepond, Amanya, Ireena Kolyana and Dae Goltorah. They know Ismark only as Ireena's twin brother and as Burgomaster of the town of Barovia, with a seat on the Council of Berez, which governs the whole country.
 > - **What they don't:** Ismark fought beside the others and married Dae Goltorah, and Ireena is Daelilah's mother. Kas knows all of it and doesn't say so.
 > - **Barovian names:** Amanyova means Amanya's daughter, and Ismarkovich means Ismark's son. Neither is a surname.
 > - **What it does to them:** Each name worries both women more. Tasha gets quicker and sharper, because she wants the missing piece. Alustriel is afraid of what she has brought these people into.
