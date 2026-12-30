@@ -18,7 +18,7 @@
 > #### The Truth of the Evening
 >
 > - Mordenkainen is Kas. He wants the party gone in the morning with the Link still on them, because they can reach what he can't see.
-> - He likes Anya, as far as he likes anyone, and he is finding out what she is worth to him. Both are true.
+> - He likes Anya, as far as he likes anyone, and he is finding out what she is worth to him.
 > - Alustriel and Tasha mean everything that they say tonight.
 
 ### The Cabinets
@@ -26,13 +26,13 @@
 Run this as soon as **Three Jars** ends. If the party leaves for bed first, Alustriel calls them back from the foot of the stairs. Read the following aloud:
 
 > [!readaloud]
-> Alustriel takes a small key from her sleeve and opens the cabinets along the workspace wall, one after another. The shelves hold rings in saucers, folded cloth, bottles with paper labels and, on the bottom shelf, a single green shoe.
+> Alustriel goes along the workspace wall and opens the cabinets one after another. The shelves hold rings in saucers, folded cloth, bottles with paper labels and, on the bottom shelf, a single green shoe.
 >
 > > "Please take one each, and choose something that you will really use," says Alustriel. "I do not expect to have them back, so there is no need to be careful of them. And I would be grateful if you left the shoe where it is."
 
 > [!gamemaster]**The Loan**
 >
-> Each character borrows one magic item of Rare rarity or lower. Offer these. A player may ask for any other item of Rare rarity or lower instead, and Alustriel has it. A character can attune to an item during tonight's Long Rest if it asks for that.
+> Each character borrows one magic item of Rare rarity or lower. Offer these. A player may ask for any other item of Rare rarity or lower instead, and Alustriel has it. A character can attune to an item during tonight's Long Rest if the item requires it.
 >
 > | Character | Item | Alustriel says |
 > |---|---|---|
@@ -54,7 +54,7 @@ If somebody picks it up, read the following aloud:
 
 > [!qna]**Who else lives here?**
 >
-> > "Only the three of us at present," says Alustriel, turning the key in the last cabinet. "My wife, Malaina, is in Waterdeep. I miss her very much."
+> > "Only the three of us at present," says Alustriel. "My wife, Malaina, is in Waterdeep. I miss her very much."
 
 ### Before Bed
 
@@ -71,7 +71,7 @@ If somebody picks it up, read the following aloud:
 >
 > If the characters split up, play the first two scenes that somebody goes to. A character who goes anywhere else after that finds the person busy: Alustriel asks for a little while alone, Tasha's door stays shut, Mordenkainen says "Not now," and a reader in the library falls asleep over the books. That character can join one of the two scenes or go to bed.
 >
-> What is missed is missed. Nothing later depends on any of the four, and none of them needs a check to be worth playing.
+> Nothing later depends on any of the four, and none of them needs a check to be worth playing.
 
 ### The Letter
 
@@ -89,7 +89,7 @@ Let the player shape the letter. When the player mentions a name, or when the ta
 > [!readaloud]
 > Alustriel dips her pen and holds it over a clean sheet.
 >
-> > "Will you spell the name for me?" says Alustriel. "I once sent some people out from Silverymoon to hold a road for me, and several of them were killed. When I sat down to write to their families, I did not know what any of them were called. I had to ask their captain." She writes the first letter. "What will your people want to hear first?"
+> > "Will you spell the name for me?" says Alustriel. "I once sent some people out from Silverymoon to hold a road for me, and several of them were killed. When I sat down to write to their families, I did not know what any of them were called. I had to ask their captain." She takes the name down letter by letter. "What will your people want to hear first?"
 
 > [!social]**What She Does With It**
 >
@@ -127,14 +127,14 @@ Read the following aloud:
 >
 > > "I did say about knocking," says Tasha, still reading. "Well, you're in now, shut it. Stand over there, no, there, by the lamp, I want a look at that thing. Sit if you've got to. Not on that! That's in order. Sort of an order."
 
-Read the following aloud:
+Give the player time to find a place and to answer her. Then read the following aloud:
 
 > [!readaloud]
 > Tasha drags a page of questions out from under her knee and licks her pencil.
 >
 > > "Right, the pull," says Tasha. "When did it get hold of you, before the light or after? Did it have you by one bit of you, or the whole lot at once? And what let go last? Don't tell me 'everything', somebody's always got a foot that's a second late."
 
-Ask the questions one at a time, and let the players make up the answers. Every answer is right. If a character says little or nothing, Tasha walks around them with the lamp, writes down what she sees and carries on to the next box.
+Ask the questions one at a time, and let the players make up the answers. Every answer is right. If a character says little or nothing, Tasha walks around them with the lamp, writes down what she sees, and you go on to the next box.
 
 When the questions are done, read the following aloud:
 
@@ -145,7 +145,7 @@ When the questions are done, read the following aloud:
 
 > [!gamemaster]**How Close She Came**
 >
-> Mordenkainen wrote the clause so that the *Wish* would bring him people who carry the Link. Tasha has worked out that it could hardly have brought anything else. If she went on to ask whether he meant it to, she would have him. She puts it down to bad writing and good luck, and the Link interests her far more. She never returns to it tonight.
+> Mordenkainen wrote the clause so that the *Wish* would bring him people who carry the Link. Tasha has worked out that it could hardly have brought anything else. If she went on to ask whether he meant it to, she would have him. She puts it down to bad writing and good luck, and the Link interests her far more. She never returns to the clause tonight.
 >
 > Play it as one rude woman complaining about a colleague. If a player asks her about the clause, she says that it was a dog's dinner and asks them to hold still.
 
@@ -219,7 +219,7 @@ If anybody else comes, with Anya or without her, he is brief with them. If Anya 
 > [!readaloud]
 > Mordenkainen is measuring something on the map with his thumb, and he carries on measuring.
 >
-> > "It's three hundred paces from the mouth of the passage to bare rock," says Mordenkainen. "The dust there had been swept. I'd look for a door that I couldn't see. Get some sleep."
+> > "It's three hundred paces from the mouth of the passage to bare rock, and the dust there had been swept," says Mordenkainen, "so I'd look for a door that I couldn't see. Get some sleep."
 
 > [!gamemaster]**What He Is Doing**
 >
@@ -243,7 +243,7 @@ Nobody helps with this. If a character looks for anything that spins silk as thi
 On a success, read the following aloud:
 
 > [!readaloud]
-> > *It does not always eat at once. What it catches it may wind up and hang for later. I cut down a goatherd who had hung three days, and he lived to be very angry about his goats. Do not take a bundle for a corpse.*
+> > *It goes for whoever touched the web last. I have watched it pass close by one of my porters to get at another, who had touched the line after him.*
 
 If nobody succeeds, the page stays stuck to the one before it.
 
@@ -261,7 +261,7 @@ Everybody finishes a Long Rest in **S7: Guest Quarters** or **S4**.
 Read the following aloud:
 
 > [!readaloud]
-> There are eggs, bread and a tall pot of coffee on the low table in the parlor. Four packs stand in a row by the marble platform, each with a coil of rope on top, and there's a box of lamps and oil beside them. Alustriel looks as though she slept in a chair.
+> There are eggs, bread and a tall pot of coffee on the low table in the parlor. A row of packs stands by the marble platform, each with a coil of rope on top, and there's a box of lamps and oil beside them. Alustriel looks as though she slept in a chair.
 >
 > > "You have food for seven days, with rope and light," says Alustriel. "Please have something hot before you go."
 
@@ -289,7 +289,7 @@ He argues against it that once and then drops it.
 > - Can't feel, spend or keep powerful secrets.
 > - Can't perceive any of Vecna's generals, or anything that belongs to one, for the rest of the campaign.
 >
-> The character can still go with the party.
+> Powerful secrets that the party has already kept still count. The character can still go with the party.
 
 If the player still wants it, she casts *Wish* at once. One casting serves for everyone who has asked. Read the following aloud:
 
@@ -311,7 +311,7 @@ Stop the game here. Tell the players that the campaign can't go on without one c
 
 ### Leaving
 
-When the party is ready to go, read the following aloud:
+When the party is ready to go, read the following aloud. Give a fifth character one more thing to look after, and if the party never gave her its names, leave them out and have her point to each pack.
 
 > [!readaloud]
 > All three of them have come to the marble platform. Alustriel goes down the row of packs, tugging at the straps.
@@ -339,14 +339,14 @@ Then read the following aloud:
 >
 > Mordenkainen waits until she has finished.
 >
-> > "Stay together," says Mordenkainen. "Find it and kill it. Don't stop to look at things."
+> > "You'll stay together until you've found it and killed it," says Mordenkainen, "and you won't stop to look at things on the way."
 >
 > Alustriel raises both hands over the marble. The air splits open, and the gap swings round the way that the Link pulls until there's only black behind it.
 
 When the party steps through, read the following aloud:
 
 > [!readaloud]
-> You're standing in a passage of bare rock. It's dark beyond your lamps and cold enough to see your breath. The gap closes behind you. The loaf at the top of one of the packs is still warm.
+> You're standing in a passage of bare rock. It's dark beyond your lamps and cold enough to see your breath. The gap closes behind you.
 
 No secret is learned in this Event.
 
