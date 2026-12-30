@@ -221,9 +221,19 @@ If anybody else comes, with Anya or without her, he is brief with them. If Anya 
 Nobody helps with this. If a character looks for anything that spins silk as thick as a finger, they find it without a check. Read the following aloud:
 
 > [!readaloud]
-> An hour of pulling down books leaves a pile on the table. In a thin one with a split spine, a page is headed *Spiderdragon* in small brown handwriting.
+> An hour of pulling down books leaves a pile on the table, and in it is Volothamp Geddarm's *Guide to What Lives Underground*, printed, says the title page, *with the Corrections of Elminster of Shadowdale*. Under the heading *Spiderdragon* there is an entry, and below it a signed note in smaller type.
 >
-> > *I have seen one, once, and from nearer than I liked. It is a dragon and a spider in one animal. Somebody made it, with rites that I will not copy out. It has a dragon's weight to hang up, so it spins a heavy line, and I have measured a strand as thick as my finger. It has eyes enough, and they are very little use to it. It goes by the web. I threw a stone past its head and it never turned. I touched one strand with my stick and it was facing me before the stick came away. So keep off the line. A man standing on bare rock is nothing to it.*
+> The entry reads:
+>
+> > *Be warned, dear reader, for the spiderdragon is a dragon and a spider in a single animal, made by some person with a taste for dark rites (I did not stop to ask who). It spins a silk as thick as my finger, and I have had a long and exceedingly close opportunity to compare the two. I laid a hand upon one strand, purely in a spirit of scholarship, and the brute had turned on me before I could get the hand back. I then withdrew to the bare rock and maintained a heroic silence (save for the sobbing) while it plucked at its web to feel where I had gone, whereby I have established that it is stone blind. Keep off the strands, I pray, and it will not know that you are there! I rate it four daggers, having come away with my life and very nearly both of my boots.*
+> >
+> > *~Volo*
+>
+> The note in smaller type reads:
+>
+> > *Not blind, Volo. It has eyes, though poor ones, and it trusts what it feels in the web far above anything that they tell it. You were saved by getting off the silk, and the sobbing had no part in it.*
+> >
+> > *~Elminster*
 
 > [!exploration]**Finding: It Feels the Web**
 >
@@ -234,7 +244,19 @@ Nobody helps with this. If a character looks for anything that spins silk as thi
 On a success, read the following aloud:
 
 > [!readaloud]
-> > *It goes for whoever touched the web last. I have watched it pass close by one of my porters to get at another, who had touched the line after him.*
+> The next page comes unstuck from the back of this one. It carries the end of the entry, with one more note in smaller type under it.
+>
+> The entry goes on:
+>
+> > *A further warning, which I set apart for the discerning. The monster bears a peculiar grudge against authors, for it went straight past my porter, who stood much the nearer, in order to get at me (he had leaned upon the web first, and I only afterwards, to steady myself).*
+> >
+> > *~Volo*
+>
+> The note under it reads:
+>
+> > *It has no view of authors, Volo. A spiderdragon goes for whoever touched the web last, and it will pass a nearer man to reach that one. Had your porter laid a hand on the silk after you did, it would have gone for him.*
+> >
+> > *~Elminster*
 
 If nobody succeeds, the page stays stuck to the one before it.
 
@@ -255,6 +277,10 @@ Read the following aloud:
 > There are eggs, bread and a tall pot of coffee on the low table in the parlor. A row of packs stands by the marble platform, each with a coil of rope on top, and there's a box of lamps and oil beside them. Alustriel looks as though she slept in a chair.
 >
 > > "You have food for seven days, with rope and light," says Alustriel. "Please have something hot before you go."
+
+> [!qna]**Can we trust that book about the spiderdragon?**
+>
+> > "Volo does go to the places that he writes about, which is more than some authors do," says Alustriel. "Where he and Elminster disagree, please believe Elminster."
 
 If the party hasn't answered yet, she asks again. Use **Yes**, **Yes, on Conditions** or **No** from **Three Jars**. If they still won't answer, she takes them home and gives them the ring, as under **No**.
 
