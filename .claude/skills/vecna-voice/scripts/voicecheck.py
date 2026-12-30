@@ -42,6 +42,7 @@ TELLS = [
     ("sentence that explains the last one", r"(?:^|[.!?] )(?:This|That|It) (?:reflects|shows|indicates|suggests|demonstrates|symboli[sz]es|represents|underlines|speaks to)\b", "all", False),
     ("comment on the end", r", (?:a|an|the) (?:sign|reminder|testament|symbol|reflection|mark|nod) (?:of|to|that)\b|, (?:reflecting|demonstrating|signal(?:l)?ing|reinforcing|preserving) ", "all", False),
     ("correction nobody asked for", r"\bshould (?:not )?be (?:treated|seen|understood|read|regarded|confused|distinguished)\b|\b(?:does not|doesn't) (?:by itself )?(?:prove|establish|mean|imply)\b", "gm", False),
+    ("saying what isn't there", r"\b(?:and|but|though) (?:it|that|there|he|she|they) (?:isn't|aren't|wasn't|doesn't|don't|didn't|hasn't|haven't)\b|, (?:and )?not (?:at |to |from |with )?(?:him|her|them|you)\b|\b(?:He|She|They) (?:doesn't|don't|isn't|aren't|hasn't|haven't)\b|\bwhich (?:he|she) hasn't\b", "narration", False),
     ("part of something wider", r"\bpart of (?:a|the) (?:wider|broader|larger)\b|\braises? (?:\w+ )?questions about\b", "all", False),
     ("the challenges ending", r"\b(?:despite|in spite of) (?:these|its|their|the|such) (?:many )?(?:challenges|setbacks|difficulties)\b|\bfaces? (?:many |several |numerous |new )challenges\b", "all", True),
     ("dodging 'is' or 'has'", r"\b(?:serves?|served|stands?|stood|functions?|functioned|acts?|acted) as (?:a|an|the)\b|\bboasts?\b", "gm", False),

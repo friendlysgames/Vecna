@@ -82,6 +82,21 @@ DM text slips into this easily: "This doesn't prove that...", "It means nothing 
 
 "Not a mirror but a portal", "not a career, not a body of work... just an algorithmic moment", "a bridge... **rather than** a replacement" *(WP)*. The last form is the current one. Say what the thing is.
 
+### Saying what isn't there
+
+**The user's own catch, and Wikipedia's page doesn't have it:** "The woman in the hat begins to say something, **and it isn't a word**." The narrator describes a thing by what it is not, and leaves the reader to admire the gap. It passes for restraint, so writers and checkers both miss it. The page it came from had about twenty more:
+
+| The gap | What happens |
+|---|---|
+| "begins to say something, and it isn't a word" | "opens her mouth, shuts it and tries again" |
+| "walks up to her and doesn't stop where people usually stop" | "walks right up to her, until the brim of the hat is almost touching her circlet" |
+| "says this to you and not to her" | "says this to you" |
+| "She has got her voice back, though there isn't much of it" | "rather hoarsely" |
+| "He doesn't bark this time" | "lowers his voice" |
+| "gone black with ink, which she hasn't noticed" | "gone black with ink" |
+
+Go through every *not*, *n't*, *no*, *nobody*, *nothing* and *without* in the boxes. Keep it only if the players need the fact ("You can't hear any of it", "None of them glances up"). Otherwise write what the person does.
+
 ### Threes
 
 "Mythological image, magical weapons, and spirit of resistance" set against "contemporary values, modern aesthetics, and digital animation technology" *(WP)*: two matched threes in one sentence. Look for lists whose third item is vague, or was added to make the number. Write as many items as there are.
@@ -164,6 +179,7 @@ When the **user** says that a line sounds like AI, the line is wrong, whatever a
 3. For each sentence that says what something *means* or *shows*, cover it. If nothing is lost, cut it.
 4. Look for shapes that repeat: threes, matched halves, bullets with one skeleton.
 5. In an argument, ask of each reply: is this person trying to win a debate? Then rewrite it as somebody trying to get something, or to hurt.
-6. Leave everything in part 3 alone.
-7. **Before you cut a line for being neat, ask what the scene needs it for.** Two halves that make a choice plain ("either he notices, or he doesn't") may be the point of the speech. A person who repeats herself isn't keeping a rhythm.
-8. After a round of cuts, read each speaker's lines straight through. If somebody has become shorter and could now be anybody, put lines back.
+6. Read every negative in the boxes. Does it tell the players a fact, or only what somebody *isn't* doing?
+7. Leave everything in part 3 alone.
+8. **Before you cut a line for being neat, ask what the scene needs it for.** Two halves that make a choice plain ("either he notices, or he doesn't") may be the point of the speech. A person who repeats herself isn't keeping a rhythm.
+9. After a round of cuts, read each speaker's lines straight through. If somebody has become shorter and could now be anybody, put lines back.
