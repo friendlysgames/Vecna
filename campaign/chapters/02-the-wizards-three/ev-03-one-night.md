@@ -171,59 +171,50 @@ If Anya comes, read the following aloud:
 > [!readaloud]
 > Mordenkainen has the map held flat with two cups and the cheese knife. When he sees Anya, he moves his cloak off the chair beside his own, pours something hot into a clean cup and sets it in front of the seat.
 >
-> > "Will you sit with me, Anya?" says Mordenkainen. "What are you working on these days? Take as long as you like about it."
+> > "Will you sit with me, Anya?" says Mordenkainen. "What are you working on these days? I'd like to hear about it."
 
-Her player decides what the work is. Whatever it is, Mordenkainen is good company. He sits back, lets her finish, catches the clever part of it and is dry about the rest. Ask these three questions, one at a time, and wait for each answer.
+Her player decides what the work is. He doesn't solve it or advise her. He's interested, he remembers what she says and asks about it, and he's dry and friendly. Ask these one at a time.
 
-- "What put you on to it?"
-- "Where does it stick?"
-- "What have you tried that didn't work?"
+- "What's the hard part?" he asks.
+- "What have you tried so far?" he asks next.
 
-If Anya told the room about the forbidden tome, ask this one between the second and the third, in the same easy manner: "That book of yours, did it say how the thing is finished? I'd like to hear it again." He listens to whatever she says and moves on to the next question.
+If Anya told the room about the forbidden tome, he asks between the two, "That book of yours, did it say how the thing is finished?"
 
-When she has answered, read the following aloud:
-
-> [!readaloud]
-> Mordenkainen turns his cup a little on the table while he thinks.
->
-> > "You're pushing at it from the front," says Mordenkainen. "What would have to be true when it's finished? Start there and walk it backwards. Where does that put you?"
-
-If her player finds anything at all in that, read the following aloud:
+When she has answered, or if she has little to say, read the following aloud:
 
 > [!readaloud]
-> > "Yes," says Mordenkainen, and his whole face lifts. "That's it. That's very good, Anya."
+> Mordenkainen fills her cup again and pulls the map closer.
+>
+> > "If you've written any of it down, I'd like to read it when you're back," says Mordenkainen. "Now, what do you make of this? The passage under the Sword Coast runs three hundred paces and stops at bare rock. There's dust on the floor everywhere except right in front of the rock, where somebody has swept it. I can't make sense of it. Why would anybody sweep there?"
 
-Then read the following aloud:
+Let her player work it out. If she says that there's a hidden door, or that people come and go there, read the following aloud:
 
 > [!readaloud]
-> Mordenkainen turns the map over. The back is covered in small square writing in two columns. He slides it across to Anya and puts his finger on the last line. On the left it says *a door*, and on the right, *bare rock*.
->
-> > "I put down what I expect before I go and look," says Mordenkainen. "What I find goes next to it. Otherwise I'd swear afterward that I knew all along. Do you ever do that?"
-> >
-> > He waits for her answer before he taps the line again. "It's three hundred paces from the mouth of that passage to the rock. The dust in front of it had been swept. Who sweeps in front of a wall? I'd look for a door that I couldn't see."
+> > "A hidden door," says Mordenkainen, and he breaks into a smile. "Yes, people go in and out through that wall and sweep away their footprints. Well done, Anya."
 
-If Anya says little, he asks the first question, gives her all the time that she wants and then shows her the back of the map.
+If she has another idea, he takes it seriously but points out that it doesn't explain why only that patch was swept. Then, or if she has no answer, read the following aloud:
 
-> [!qna]**What do you think now? (only if she brings up what she asked him as a girl)**
+> [!readaloud]
+> > "I suspect there's a hidden door in that wall," says Mordenkainen. "People go in and out by it, and they sweep away their footprints."
+
+> [!qna]**What about what I asked you as a girl? (only if she brings it up)**
 >
-> He never raises it himself.
->
-> > "What do *you* think now?" says Mordenkainen, and waits.
+> > "I'd like to hear what you think about it now," says Mordenkainen, and waits.
 
 > [!qna]**Why didn't you tell me about my father?**
 >
-> > "It's not a story that I care to tell," says Mordenkainen gruffly. "He knows what he did. Ask him."
+> > "That was the worst time of my life, and I don't talk about it," says Mordenkainen gruffly. "If you want to hear it, ask your father."
 
 If anybody else comes, with Anya or without her, he is brief with them. If Anya isn't there, read the following aloud:
 
 > [!readaloud]
 > Mordenkainen is measuring something on the map with his thumb, and he carries on measuring.
 >
-> > "It's three hundred paces from the mouth of the passage to bare rock, and the dust there had been swept," says Mordenkainen, "so I'd look for a door that I couldn't see. Get some sleep."
+> > "The passage runs three hundred paces to bare rock, and somebody has swept the floor in front of it," says Mordenkainen. "There must be a hidden door in that wall. Get some sleep."
 
 > [!gamemaster]**What He Is Doing**
 >
-> He likes her, and he is finding out what she's worth to him. There is nothing to catch him in tonight. A character who makes a Wisdom (Insight) check finds a man who is enjoying her company, or a man who is busy.
+> He likes her as far as he likes anyone, and he is finding out what she's worth to him. He really doesn't know what's behind that wall. There is nothing to catch him in tonight. A character who makes a Wisdom (Insight) check finds a man who is enjoying her company, or a man who is busy.
 
 ### The Library
 
