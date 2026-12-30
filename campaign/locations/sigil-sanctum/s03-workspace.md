@@ -64,4 +64,4 @@ If the character won't give it back, she doesn't argue. She has it back in its c
 
 ### During Somebody Else's Wish
 
-The party lands on the floor between the desk and the cabinets, and its belongings land around it a few minutes later. The inkwell goes over then. The ink runs through Tasha's part of the desk and onto the floor, and it misses the map and the sheet with the wording. Refer to the **Somebody Else's Wish** Event for full details.
+The party lands on the floor between the desk and the cabinets, and its belongings land around it a few minutes later. The inkwell goes over then. The ink runs through Tasha's part of the desk onto the floor. It misses the map and the sheet with the wording. Refer to the **Somebody Else's Wish** Event for full details.
