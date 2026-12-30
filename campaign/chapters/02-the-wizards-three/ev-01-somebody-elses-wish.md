@@ -384,7 +384,7 @@ Tasha sees it first. She points at whichever character looks least ready for a v
 > [!readaloud]
 > The woman in the hat has stopped asking. She's looking at one of you, all the way down and back up again. She points.
 >
-> > "Nobody sent that," she says. "Look at it. You wouldn't send somebody out like that, would you? No, they were just at home or something, and they've been pulled out of it."
+> > "Nobody sent that," she says. "Look at it. What's it even *for*? He's not that hard up. No, it was sat at home somewhere, and somebody's dragged it out."
 >
 > The silver-haired woman looks at the packs on the floor, and at the boots lying on their sides.
 >
