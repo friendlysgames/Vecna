@@ -230,9 +230,9 @@ Ask her player what Anya does. Mordenkainen doesn't know her on sight. Until she
 > [!gamemaster]**Anya and Mordenkainen**
 >
 > - **What Kas knows:** He knows about the visit and what she asked, because the real archmage told the story at Alustriel's table years ago and Alustriel has repeated it to him. Nobody has told him how the archmage answered. He doesn't bring up the question or the answer.
-> - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas has never heard of it. He sees that Hyalma's name means something to Alustriel, but he can't tell what. He covers that by looking after Anya. Don't point it out.
+> - **What he doesn't know:** Hyalma gave the real archmage back his staff in Barovia, and with it his mind. Kas has never heard of it. When Alustriel asks if he means "that Hyalma", he says yes without knowing what she's talking about, and covers it by looking after Anya. Don't point it out.
 > - **What he gets from it:** His warmth is brief and convincing. It is also useful to him, because knowing one of the strangers vouches for the rest. He had no hand in Anya's coming to carry the Link, so when he says that it's odd, he means it.
-> - **Alustriel** knows Hyalma's name very well. The real Mordenkainen has told her all about his student and what Hyalma did for him in Barovia, so the name stops her. She looks to Mordenkainen and expects him to say something about it. When he doesn't, she keeps quiet, because she thinks that Barovia hurts him. What she knows comes out in the **Three Jars** Event.
+> - **Alustriel** knows Hyalma's name very well. The real Mordenkainen has told her all about his student and what Hyalma did for him in Barovia, so the name stops her, and she asks him outright if it's the same man. When all he says is yes, she lets it drop, because she thinks that Barovia hurts him. What she knows comes out in the **Three Jars** Event.
 > - **Tasha** knows the name too, because Hyalma was one of the Wild Cards, the five who killed Strahd von Zarovich. She wants to know what his daughter, of all people, is doing on this floor. She doesn't suspect Mordenkainen of anything.
 > - **The Wild Cards:** Kas knows perfectly well who they are. He says as little about them as he can, here and in **Names**.
 > - **Daelilah** has met him too, without knowing it. He is the cloaked stranger who saved her. He shows nothing at all when he looks at her, and no check finds anything. Say nothing about it to her player.
@@ -253,17 +253,17 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 >
 > > "You're Hyalma Stonepond's daughter," he says. "Is anything broken? Who's got you into this?"
 >
-> The silver-haired woman was asking somebody else a question, and she has stopped halfway through it. She looks at Anya. Then she looks at him and waits.
+> The silver-haired woman breaks off in the middle of a question to somebody else.
 >
-> > "Mordenkainen," she says to his back. "This is Hyalma's daughter."
+> > "Wait, Hyalma?" she says. "Mordenkainen, do you mean *that* Hyalma?"
 > >
-> > "Yes," says Mordenkainen. "She's had a fall. Find her something to sit on."
+> > "Yes," says Mordenkainen. "His daughter's had a fall. Find her something to sit on."
 >
-> The silver-haired woman comes a step nearer to him, looks at Anya again, and leaves whatever it was unsaid. She has to clear her throat.
+> The silver-haired woman looks at the back of his head for a moment. Then she clears her throat and turns to Anya.
 >
-> > "You are very welcome in this house," she tells Anya.
+> > "You are very welcome in this house," she says.
 > >
-> > "Hang on, Stonepond?" says the woman in the hat. "The one who killed Strahd von Zarovich, with the Wild Cards? Who'd send *his* daughter at us?" She turns to Mordenkainen. "And you know her?"
+> > "Stonepond killed Strahd von Zarovich," says the woman in the hat. "Him and the rest of the Wild Cards. Who'd send *his* daughter at us?" She turns to Mordenkainen. "And you know her?"
 > >
 > > "I called on her father once, years ago, and she was there," he says. "No, I can't tell you why she's here. It's odd."
 > >

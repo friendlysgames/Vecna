@@ -59,6 +59,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 
 ### Notes for Event 2, from writing Event 1
 
+- In Event 1 Alustriel asks him outright, "do you mean *that* Hyalma?", and he says yes without knowing what she means. When Barovia comes out here, she already believes that he has admitted to knowing what Hyalma did, so he has to keep up with a story that he is hearing for the first time.
 - **The third jar is empty to the wizards.** Only the party can see the gray silk in it. That is the proof that the generals are hidden from everyone but them.
 - **Alustriel tells Barovia's other half herself,** because in Event 1 Hyalma's name stopped her and she kept quiet. Kas saw that the name mattered and doesn't know why. Event 2 builds on that and doesn't repeat it.
 - **Two versions are needed.** If Anya has already said in Event 1 what her father did, Kas has heard it.
