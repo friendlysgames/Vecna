@@ -133,7 +133,7 @@ No other artifact is placed.
 
 | Item | Rarity | Attune | Where and from whom | If the party misses it |
 |---|---|---|---|---|
-| *Ring of Spell Storing* | Rare | Yes | The shelf in S3, Anya's first choice. Alustriel lends it | The party may take another item instead. The shelf stays open until the party leaves for Web's Edge |
+| *Ring of Spell Storing* | Rare | Yes | The cabinets in S3, Anya's first choice. Alustriel lends it | The party may take another item instead. The shelf stays open until the party leaves for Web's Edge |
 | *Cube of Force* | Rare | Yes | The shelf, Anya's second choice | As above |
 | *Plate Armor +1* | Rare | No | The shelf, Daelilah's first choice | As above |
 | *Arrow-Catching Shield* | Rare | Yes | The shelf, Daelilah's second choice | As above |
