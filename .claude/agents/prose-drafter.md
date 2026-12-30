@@ -1,7 +1,7 @@
 ---
 name: prose-drafter
 description: Use this agent to draft or rewrite campaign prose in place: the Players' Guide, DM Guide, multiverse and lore pages, NPC pages, faction pages, and chapter, event and location pages. Give it one target file plus a brief (scope, sidebars to add, what to keep, spoiler limits). It loads the style skills for the page's audience, verifies every NPC, faction and chapter name against the campaign files, drafts, and self-checks against the prose pipeline. It does not commit.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write

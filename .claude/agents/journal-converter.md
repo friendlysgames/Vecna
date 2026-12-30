@@ -1,7 +1,7 @@
 ---
 name: journal-converter
 description: Use this agent, only when the user has asked for a conversion, to turn planning or monolithic campaign text into Ember-style modular journal pages (one .md file per page). Give it the source file + line range, the target folder, and the page format to use. It moves text verbatim, adds only the specified new fields, and never adds sidebar callouts. It never converts from sources/adventure-veor.json.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write
