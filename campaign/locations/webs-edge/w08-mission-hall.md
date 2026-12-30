@@ -6,7 +6,7 @@
 >
 > - **Who is here:** nobody.
 > - **Light:** none. A character without Darkvision hears the argument in W7 and sees nothing, and a light is a slip.
-> - **The door:** every cultist knows where the secret door is. A cultist can tell the party if asked, in a half-truth.
+> - **The door:** every cultist knows where the secret door is. Makubli, Torkner or Grottenelle tells the party which end of the hall it is at, if asked, but only if that one has vouched for the party. Anybody else who is asked changes the subject.
 > - **Rules from the area:** slips, the silk and the alarm are in **Web's Edge: Area Overview**.
 
 When a character enters W8 from W3, read the following aloud:
@@ -19,13 +19,13 @@ If a character has Darkvision, read the following aloud:
 > [!readaloud]
 > A flat board is fixed to the right-hand wall, with three columns scratched across it under the headings Out, Back and Not Back. Names crowd the first two columns in several different hands. The third holds only three, written small and neatly in another hand: Hale, Tolland, Farrow.
 
-The three names belong to Corin Hale, Mirri Tolland and Dessa Farrow, Alustriel's three agents, who went into Web's Edge before the party posing as cultists, through the cult's own tunnel from the Underdark, and were caught. Dessa's body is in **W1: False Front**, and Hale's and Tolland's packs are in W12.
+The three names belong to Corin Hale, Mirri Tolland and Dessa Farrow, Alustriel's three agents, who went into Web's Edge before the party posing as cultists, through the cult's own tunnel from the Underdark, and were caught. Each of them went in under a false name. The silk made every false name useless, because it hummed as soon as the name was spoken, and the cult had the real ones out of all three before the end. Dessa's body is in **W1: False Front**, and Hale's and Tolland's packs are in W12.
 
 At the east end, a stretch of the wall is a door that opens into W12.
 
 > [!exploration]**The Secret Door**
 >
-> Any character who searches the east end of the hall and makes a successful DC 16 Intelligence (Investigation) check finds the door. If the check fails, the door stays hidden, and a cultist could point it out. If nobody searches, nobody finds it.
+> Any character who searches the east end of the hall and makes a successful DC 16 Intelligence (Investigation) check finds the door. A party that has been told which end it is at finds it with no check. If the check fails, the door stays hidden. If nobody searches, nobody finds it.
 
 When the door is opened, read the following aloud:
 

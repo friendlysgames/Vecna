@@ -27,7 +27,7 @@ If a character has Darkvision, read the following aloud:
 >
 > Maaltok (Chaotic Evil, Nalfeshnee, he/him) :: A dim, lonely demon who guards the cells and wants anything at all to happen.
 >
-> Maaltok demands the party's business and accepts whatever he is told. He shifts the trident from hand to hand and jingles the keys when he thinks, and he pauses a rude length of time before he answers. The cultists rarely stop to talk to him, so a visitor who stays is welcome and a visitor who offers a game is better. He never lies, because he can't be bothered, and he checks what he is told against the silk, as **The Thread** describes.
+> Maaltok demands the party's business and accepts whatever he is told. He shifts the trident from hand to hand and jingles the keys when he thinks, and he pauses a rude length of time before he answers. The cultists rarely stop to talk to him, so a visitor who stays is welcome and a visitor who offers a game is better. He never lies, because he can't be bothered, and he checks what he is told against the silk, as **The Thread** describes. The cultists dodge a stranger's questions, and Maaltok answers them, because it passes the time.
 >
 > Conversation topics Maaltok is willing to discuss include:
 >

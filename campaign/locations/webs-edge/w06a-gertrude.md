@@ -53,13 +53,21 @@ A character is kind to her by speaking gently, by asking whether she is hurt or 
 > [!readaloud]
 > She takes a long time over that.
 >
-> > "You don't talk like them. You're not from here."
->
+> > "Is this all of you?"
+
+What she says next depends on Maaltok, who is the guard she means. If he is on his feet in W5 or watching from the door, read the following aloud:
+
+> [!readaloud]
 > The chain drags as she moves along the bench, away from the bars, to give you room.
 >
 > > "Come over this way a bit. The one on guard can see that far from the door. He hasn't hurt me. But it's his job, and he'd have to stop you."
 
-The guard she means is Maaltok. She says it whether or not he is watching.
+If he is dead, hiding in W10 or sitting down, read the following aloud instead:
+
+> [!readaloud]
+> The chain drags as she moves along the bench, away from the bars, to give you room.
+>
+> > "I can't hear him walking. The one on guard. He walks up and down out there, all through the watch. What's happened to him?"
 
 ### What She Will Say
 
@@ -105,21 +113,21 @@ Gertrude tells her secret when any of the following happens:
 If Daelilah is the first to speak to her, Gertrude says all of it without stopping. Read the following aloud:
 
 > [!readaloud]
-> > "There's a camp northeast of here. Miners. We bring them their supplies. I've got a friend there, Rockzanna, and she found out that two of the ones in charge belong to this cult. They're going to pick a night and open the gate, and everybody who won't go over to Lolth gets killed. She was frightened. She thought they'd do her first if they heard that she knew. So she asked me to swear I wouldn't tell anyone, and I swore, and we went on in the morning."
+> > "There's a camp northeast of here. Miners. We stopped there with the wagons. I've got a friend, Rockzanna. She told me about two of the ones in charge. They're in this cult. They'll open the gate one night, and... No. They'll ask them first. Pray to Lolth or be killed. Then they'll kill them. Rockzanna thought she'd be the first, if they heard she knew. She made me swear not to tell. I swore. We went on in the morning."
 >
-> > "That was three weeks before they came for us. I was going to tell the others at the next stop. Then I thought, no, I gave my word, and we can always go round. I thought that at every stop. And it was the same people. It was the same ones she'd told me about, and I was the only one on the wagons who knew there was anything to watch for. They'd have slept in their boots, if I'd said. I keep trying to work out which stop it should have been."
+> > "That was three weeks before they came for us. I was going to tell the others at the next stop. Then I thought, no, I gave my word, and we can always go round. I thought that at every stop. And it was the same people. It was the same ones she'd told me about, and I was the only one on the wagons who knew there was anything to watch for. They'd have slept in their boots, if I'd said."
 
 For any other character, she tells it in two parts, with a pause between. Read the following aloud:
 
 > [!readaloud]
-> > "There's a camp northeast of here. Miners. We bring them their supplies. I've got a friend there, Rockzanna, and she found out that two of the ones in charge belong to this cult. They're going to pick a night and open the gate, and everybody who won't go over to Lolth gets killed. She was frightened. She thought they'd do her first if they heard that she knew. So she asked me to swear I wouldn't tell anyone, and I swore, and we went on in the morning."
+> > "There's a camp northeast of here. Miners. We stopped there with the wagons. I've got a friend, Rockzanna. She told me about two of the ones in charge. They're in this cult. They'll open the gate one night, and... No. They'll ask them first. Pray to Lolth or be killed. Then they'll kill them. Rockzanna thought she'd be the first, if they heard she knew. She made me swear not to tell. I swore. We went on in the morning."
 >
 > She stops there for a while.
 
 Wait until a character speaks or the silence has plainly run long, and then read the following aloud:
 
 > [!readaloud]
-> > "That was three weeks before they came for us. I was going to tell the others at the next stop. Then I thought, no, I gave my word, and we can always go round. I thought that at every stop. And it was the same people. It was the same ones she'd told me about, and I was the only one on the wagons who knew there was anything to watch for. They'd have slept in their boots, if I'd said. I keep trying to work out which stop it should have been."
+> > "That was three weeks before they came for us. I was going to tell the others at the next stop. Then I thought, no, I gave my word, and we can always go round. I thought that at every stop. And it was the same people. It was the same ones she'd told me about, and I was the only one on the wagons who knew there was anything to watch for. They'd have slept in their boots, if I'd said."
 
 > [!gamemaster]**A Powerful Secret**
 >

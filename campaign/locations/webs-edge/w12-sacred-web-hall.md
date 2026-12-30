@@ -52,7 +52,7 @@ Once a captive can speak, they speak as follows.
 
 > [!qna]**Dalzira**
 >
-> > "Has anybody been up close to it and looked? Because it goes quiet like that when it's asleep. I've been underneath it, I know what it sounds like when it's asleep. Would one of you go and stick something in it, please? I'm not getting up until somebody does."
+> > "Did you see it dead? Did you go right up to it? It goes quiet when it's asleep, too. I hung underneath it, I know what it sounds like asleep. If its head is still on, one of you has to go and take it off."
 
 > [!qna]**Nomi**
 >

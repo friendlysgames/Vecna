@@ -38,17 +38,17 @@ Threads of Ker-arach's silk hang in every room and hum, like a wet finger on the
 
 The silk can't hear a character with Vecna's Link anywhere west of the bone heap in W11, so a thread stays silent when such a character lies. That silence vouches for them. A character with the Link has Advantage on Charisma (Deception) checks against anyone who can see a thread, and every room from W1 to W11 has one. A creature without the Link sets a thread off when it lies.
 
-Any cultist will answer questions about the place, and each answer is a half-truth.
+The cultists talk freely about nothing: each other, the soup, whose turn it is. When a stranger asks something that matters, they dodge it or stop talking. The table gives the most that each topic gets, and from whom. Anybody else who is asked the same thing turns back to their work. The one exception is the warning about the bones, which any cultist gives. Maaltok, who is too bored to be careful, and Fernitha, who has something to sell, are not bound by any of this, and their answers are on their own pages.
 
-| Topic | A cultist says | What is true |
+| Topic | Who answers, and how | What is true |
 |---|---|---|
-| The silk | "It's the Queen's ear, that is, and it makes a noise if you tell it something that isn't so. You do get used to it. I don't talk half as much as I used to." | It hums at lies. The cultist can't say who else is listening |
-| The beast | "It's down in the big hall, and it gets its dinner brought to it. I'd sooner not say what it has. Have you had yours yet?" | Prisoners go to W12, and Ker-arach eats them |
-| Feeding | "You want a chit for that, and it gets you one of them out of the cells, and you walk them along to the hall. You don't have to stop in there with them. It doesn't take long." | A prisoner goes to the hall on a chit, and the escort leaves without them |
-| The attack | "It was going to be three nights off, when they told me about it. They've got to settle who's going in first, though, and they were still at that when I went to bed, and they were at it again when I got up." | The council in W7 marches on the third night and is stuck over who leads the way |
-| The priestesses | "They're off in Menzoberranzan until the attack, all of them. I've been sleeping right through, since they went. You're not going to tell them I said that, are you?" | They are away until the attack |
-| Talking near the hall | "Do your talking before you get to the bones, because it can hear you after that. I don't even like coughing down there. I hold it in till I'm back round the corner." | W12 is no place for talk, because Ker-arach listens |
-| A lie begun | "No, there's nobody down... Well, there's Maaltok. He's got the keys, and he'll want to know what you're there for. I'd forget my own head." | A cultist corrects a lie before it is finished |
+| The silk | Makubli, in W2: "That? That's the Queen's ear. Do say something to it, if you like. Tell it how much you've enjoyed meeting us." | It hums at lies. He wants to see whether the party will risk one |
+| The beast | Torkner, in W2, after a long wait: "It's at the far end. It eats." | Prisoners go to W12, and Ker-arach eats them |
+| Feeding | Shiroktu, in W7: "You buy a chit off the devil and you take one of them for a walk. I've done it twice. You come back on your own." | A prisoner goes to the hall on a chit, and the escort leaves without them |
+| The attack | Grottenelle, in W3: "It was three nights off when they told me. I only do the calling. They said I needn't go with them." | The council in W7 marches on the third night and is stuck over who leads the way |
+| The priestesses | Blan, in W10: "Menzoberranzan. I've been sleeping right through, since they went." | They are away until the attack |
+| Talking near the hall | Old Nessa, in W10: "Not a word once you're at the bones, dear. It hears you. I send Ott, he's quiet on his feet." | W12 is no place for talk, because Ker-arach listens |
+| A lie begun | Ott, in W10, asked who is at the cells: "There's nobody down... There's Maaltok. On the door." | A cultist corrects a lie before it is finished |
 
 ### Covers
 

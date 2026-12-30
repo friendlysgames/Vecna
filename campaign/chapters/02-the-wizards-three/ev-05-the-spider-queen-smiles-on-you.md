@@ -15,7 +15,7 @@
 
 ### The Silk in Play
 
-The silk does most of the work in this Event, so spend the first room teaching it. The cult's members have given up lying, and a character with the Link finds out within a few minutes that their own lies pass without a murmur. Let the players discover that on their own, and don't announce it. The first time a thread hums in front of the cult, read the following aloud:
+The silk does most of the work in this Event, so spend the first room teaching it. The cult's members have given up lying, and a character with the Link finds out within a few minutes that their own lies pass without a murmur. Let the players discover that on their own, and don't announce it. The cultists will chat about each other and the soup with anybody. When a stranger asks a question that matters, they dodge it or stop talking, and the Area Overview says how much each one gives away. The first time a thread hums in front of the cult, read the following aloud:
 
 > [!readaloud]
 > The thread overhead starts to hum. Everybody in the room stops what they're doing and looks at whoever spoke last.
@@ -64,19 +64,24 @@ A rung thread is the only thing that brings anybody. The passage to read when it
 If the party reaches the outer doors after the end of round 3, Makubli and Torkner are standing at them. Makubli stops the party, or Torkner does if Makubli is dead. If Makubli is alive, read the following aloud, and leave out the second voice if Torkner is dead:
 
 > [!readaloud]
-> > "That's as far as you go for now, I'm afraid," says a hoarse voice in front of the doors. "Somebody's rung, and nobody's to leave until they've found out what it was about. It wasn't anything to do with you, was it? Only you've come from that end."
+> > "Not just now, I'm afraid," says a hoarse voice in front of the doors, very friendly. "One of the threads has been rung, and I'm to keep everyone in until we know who it was for. I do hope it wasn't for you."
 > >
-> > "Don't you go talking to them on your own, Makubli," says a gravelly one. "I want to hear what they say."
+> > "Ask them where they were," says a gravelly one.
 
 If Torkner is alone, read the following aloud:
 
 > [!readaloud]
-> > "No," says a gravelly voice in front of the doors. "You can wait. I've been fetched away from my prayers to stand here, and I've got to go on standing here until somebody comes and tells me what it was. Was it you?"
+> > "No," says a gravelly voice in front of the doors. It is a while before he says anything else. "Where were you, when it rang?"
 
-If a character bluffs past them with a successful DC 20 Charisma (Deception) check, read the following aloud, whichever of them is speaking:
+If a character bluffs past them with a successful DC 20 Charisma (Deception) check, Makubli answers if he is alive. Read the following aloud:
 
 > [!readaloud]
-> > "All right, out you go. I'll have to tell them that I let you by, if I'm asked, so I hope you're who you say you are. Pull the door to behind you."
+> > "Then I mustn't keep you," says the hoarse voice. "If they ask me who went by, I'll have to describe you, of course. I'm good at faces."
+
+If Torkner is alone, read the following aloud:
+
+> [!readaloud]
+> > "Go on, then," says the gravelly voice. "Shut it after you."
 
 The pair doesn't follow past the doors. A party that fails the check fights the pair, as **W2: Shrine** describes.
 
@@ -85,10 +90,19 @@ When Maaltok reaches the room where the thread was rung, at the end of round 5, 
 > [!readaloud]
 > > "Who ring? All ring same time. Maaltok go wrong room first. Then I run. Was you? What you do?"
 
+If Maaltok is dead or has fled to W10, nobody comes and nobody speaks.
+
 If the council reaches it instead, Jolera speaks before anybody else does:
 
 > [!readaloud]
-> > "Is it these? Then get them down on the floor, and be careful how you do it, because they've got to be breathing when they go in to it. We were halfway down a page when that thing went off, and I'd like to get back to it."
+> > "These?" says a woman's voice, low and quite calm. "One of you stay on the way out. Put them on the floor, and stop when I say stop."
+
+If Jolera is dead or gone and the rest of the council still comes, Shiroktu speaks in her place:
+
+> [!readaloud]
+> > "There they are," says a woman's voice. "I want the one with the best boots."
+
+If Shiroktu is dead or gone as well, whoever is left attacks without a word. If the whole council is dead or gone, nobody comes.
 
 The room's page says how each group fights. Nobody else comes, and a group that is already fighting stays where it is.
 
