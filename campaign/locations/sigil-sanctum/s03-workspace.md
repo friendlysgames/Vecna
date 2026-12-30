@@ -36,7 +36,7 @@ When the party first has a quiet moment in the room, read the following aloud:
 >
 > Three sets of initials are at the foot of the page, and hers are among them.
 >
-> The sheet shows that Mordenkainen was careless, and it proves nothing else. It names Vecna in several places, though not in that clause. If a character reads it during the **Somebody Else's Wish** Event, go to **The Question** in that Event.
+> The sheet shows that the spell touched everything Vecna has a hold on at once, and that Tasha objected and signed it anyway. At worst it shows that Mordenkainen judged badly, and it proves nothing else. It names Vecna in several places, though not in that clause. If a character reads it during the **Somebody Else's Wish** Event, before Alustriel has asked about Vecna, go to **The Question** in that Event.
 
 > [!exploration]**The Cabinets**
 >
@@ -64,4 +64,4 @@ If the character won't give it back, she doesn't argue. She has it back in its c
 
 ### During Somebody Else's Wish
 
-The party lands on the floor between the desk and the cabinets, and its belongings land around it. The inkwell goes over, so one end of the desk and the floor below it are wet with ink. Refer to the **Somebody Else's Wish** Event for full details.
+The party lands on the floor between the desk and the cabinets, and its belongings land around it a few minutes later. The inkwell goes over then, so one end of the desk and the floor below it are wet with ink. Refer to the **Somebody Else's Wish** Event for full details.
