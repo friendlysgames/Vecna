@@ -12,7 +12,7 @@ The influences of the other Outer Planes converge in the Outlands, where portals
 
 ## The Planes in the Hunt
 
-- **Avernus** is the first layer of the Nine Hells, the home of devils and the front line of their Blood War against the demons of the Abyss. Archduke Zariel rules it, and Tiamat holds a domain of her own there. The party arrives in Chapter 8 through a portal from the Wizards Three's sanctum in Sigil to find a general of Vecna.
+- **Avernus** is the first layer of the Nine Hells, the home of devils and the front line of their Blood War against the demons of the Abyss. Archduke Zariel rules it, and Tiamat, with whom Zariel is at war, holds a domain of her own there. The party arrives in Chapter 8 through a portal from the Wizards Three's sanctum in Sigil to find a general of Vecna.
 - **Pandemonium** is a plane of overwhelming chaos, where howling winds blow through tunnels and caverns in solid rock. Late in the hunt, in Chapters 9 and 10, the party reaches it through a portal from the same sanctum.
 - Lolth, the Demon Queen of Spiders, rules the Demonweb Pits, a layer of the Abyss. The party meets her cultists in the Underdark beneath the Sword Coast in Chapter 2, and **Lolth's Forces** describes them.
 

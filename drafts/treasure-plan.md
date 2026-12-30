@@ -129,6 +129,8 @@ No other artifact is placed.
 
 ### Chapter 2: The Wizards Three (level 11)
 
+**To be settled with the Chapter 2 pages (session 12).** What must hold is section 2: by Chapter 3 the party has those items. Alustriel lends each character one item of Rare rarity or lower from her cabinets, and the "shelf" below is only a list of what suits whom. The places given for W2, W3 and W12 may move.
+
 | Item | Rarity | Attune | Where and from whom | If the party misses it |
 |---|---|---|---|---|
 | *Ring of Spell Storing* | Rare | Yes | The shelf in S3, Anya's first choice. Alustriel lends it | The party may take another item instead. The shelf stays open until the party leaves for Web's Edge |

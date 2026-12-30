@@ -6,11 +6,11 @@
 > - **Key members:** **Alustriel Silverhand**, **Tasha** and **Kas** (posing as "Mordenkainen").
 > - **Featured in:** **The Wizards Three** (Chapter 2), where the party meets them; the sanctum, between generals; and **The Betrayer Revealed** (Chapter 9), where Kas reveals himself.
 
-The Wizards Three are an alliance of three archmages, Alustriel Silverhand, Tasha and Mordenkainen, who banded together in Sigil to stop Vecna. They aren't a faction in any formal sense. Apart from a shared name and purpose, they have no emblem, no members beyond the three, no leader or hierarchy, and no ties to any faction or to the Lady of Pain.
+The Wizards Three are an alliance of three archmages, Alustriel Silverhand, Tasha and Mordenkainen, who banded together in Sigil to stop Vecna. They agree on that and on little else, and they argue about the rest. They aren't a faction in any formal sense. Apart from a shared name and purpose, they have no emblem, no members beyond the three, no leader or hierarchy, and no ties to any faction or to the Lady of Pain.
 
 ## Aims and Methods
 
-The alliance exists to protect the multiverse from Vecna's Ritual of Remaking. The party's hunt for his generals is the wizards' plan. They never found a general by themselves: the map table in the sanctum lit for the first one only when the party came near it, and after that **Vecna's Link** guides the party onward. What the wizards offer is an extensive library and a deep knowledge of the places the party visits. They may know nothing about a general, but they may know the place the party is heading for, and they brief the party on it. The wizards leave the party to decide how to act, as **The General Hunt** describes. **History of the Multiverse** tells how the alliance formed and describes the spell it cast against Vecna.
+The alliance exists to protect the multiverse from Vecna's Ritual of Remaking. The party's hunt for his generals is the wizards' plan. They never found a general by themselves. Mordenkainen had narrowed the first one to three places, and the party's Link picked the right one. After that the Link guides the party onward. What the wizards offer is an extensive library and a deep knowledge of the places the party visits. They may know nothing about a general, but they may know the place the party is heading for, and they brief the party on it. The wizards leave the party to decide how to act, as **The General Hunt** describes. **History of the Multiverse** tells how the alliance formed and describes the spell it cast against Vecna.
 
 ## The Sanctum
 

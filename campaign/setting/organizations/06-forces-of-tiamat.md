@@ -14,7 +14,7 @@ Greed, cruelty and devotion to a tyrannical goddess drive the legion. Tiamat hoa
 
 ## Avernus
 
-Tiamat holds a domain of her own in Avernus, the first layer of the Nine Hells, which Archduke Zariel rules. Her lair is a complex of caverns and vaults where she guards her hoard, and monuments and temples to her stand across the hellscape, as **Avernus** describes.
+Tiamat holds a domain of her own in Avernus, the first layer of the Nine Hells, which Archduke Zariel rules. The two are at war, and the abishai hold the borders of Tiamat's domain against Zariel's legions. Her lair is a complex of caverns and vaults where she guards her hoard, and monuments and temples to her stand across the hellscape, as **Avernus** describes.
 
 The abishai are draconic devils, mortals who won Tiamat's favor before death and whom she remade in her service. They manage her holdings and protect her lair. Because they stand outside the ordinary hierarchy of the Nine Hells, they answer to her in the end. Each kind of abishai bears the coloring of one of her five heads. Windfall runs the Red Belvedere, a casino dedicated to Tiamat with a tunnel to her lair, as **The Red Belvedere** describes.
 
@@ -27,4 +27,5 @@ The abishai are draconic devils, mortals who won Tiamat's favor before death and
 > [!gamemaster]**DM Notes**
 >
 > - **The pact with Vecna:** Windfall is a contracted general of Vecna, and Tiamat's alliance with him is a temporary business arrangement. **History of the Multiverse** tells how the pact came about. Tiamat may act out of annoyance at the disruption of her operations rather than loyalty to Vecna. An appeal to her self-interest and pride can sway her. See **The General Hunt**.
+> - **What Zariel doesn't know:** Zariel knows Tiamat is her enemy. She can't explain why the Dragon Queen has gone quiet and set her champion to forging, and she wants to know who is paying for it.
 > - **One god, many names:** Tiamat is the Scaled Tyrant of **Exandria** and the Takhisis of **Krynn**. Lord Soth rides for her as Takhisis and serves Vecna in secret, and she does not know. See **Krynn**.

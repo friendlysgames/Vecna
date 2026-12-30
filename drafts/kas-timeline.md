@@ -8,6 +8,8 @@ Items marked **(new)** were invented for this plan.
 
 ## 1. The rules
 
+**Quoted lines in this file are examples** (user ruling, session 12). The facts and the timing count. The wording doesn't, and nobody needs to repeat it.
+
 1. **Suspect, never prove.** Before Chapter 9 the players can build a real suspicion, and nothing they find settles it. Velgar gives the proof in Chapter 9, hours before the betrayal.
 2. **One tell per sanctum visit,** never two in a scene, and never the same kind twice running.
 3. **The tell comes from an NPC.** Someone in the sanctum says or does something. It never waits for a character to ask the right question.
@@ -43,8 +45,8 @@ The *Crown of Lies* hides him, and nothing the party can do before Chapter 9 pro
 | *See Invisibility*, Truesight, the *Lantern of Revealing* | They show Mordenkainen |
 | *Identify* or *Detect Magic* on him | Strong magic, as on any archmage. The circlet itself never shows |
 | A mirror, garlic, running water, an uninvited doorway | Nothing |
-| Healing magic or a Medicine check | He steps back out of reach and refuses to be fussed over. His words are in **A Night in the Sanctum** (Chapter 2, Event 3) |
-| The *Chime of Exile* | He spends a Legendary Resistance. Outwardly the note fades, and he holds out a hand for the Chime, looks it over and gives it back. His words are in **A Night in the Sanctum** (Chapter 2, Event 3) |
+| Healing magic or a Medicine check | He steps back out of reach and refuses to be fussed over. His words are in the Chapter 2 pages |
+| The *Chime of Exile* | He spends a Legendary Resistance. Outwardly the note fades, and he holds out a hand for the Chime, looks it over and gives it back. His words are in the Chapter 2 pages |
 | *Wish*, which Anya could cast from level 17 | It doesn't name him. The Dark Powers guard their bargain, and the answer that comes back is gray mist and a cold that smells of old iron. It gives the party the strongest reason to suspect him but proves nothing. Alustriel is troubled by it and starts to watch him |
 
 **A paladin's power against Undead** also does nothing until Chapter 9, because the Crown makes him count as a Humanoid.
@@ -59,16 +61,16 @@ The stages are **Quirks** (a difficult man), **Pattern** (the same oddities, aga
 
 | When | Kind | What happens | Insight |
 |---|---|---|---|
-| **Ch. 2**, the first meeting | Collar | Alustriel asks how he is bearing up after the *Wish*. He tugs at his collar first. "Well enough. Sit them down and let's begin." | He would rather not be asked how he feels |
+| **Ch. 2**, the briefing | Absence | In the middle of an argument Tasha throws an old grievance at him that the real archmage would answer at once. He turns it into an insult and never answers it | He would rather fight than talk about the past |
 | **Ch. 3**, at the portal | Stillness | While Alustriel gives the last instructions, he stops moving entirely and watches the party. Then: "Seven days. Don't use them all." | He was studying the party the way one studies tools before a job |
 | **The Debt Collector** | Absence | Malaina pours tea and sets honey beside his cup without asking. "You always take it." He thanks her formally. The cup is still full when the table is cleared **(new)** | He never meant to drink it |
 | **Ch. 4**, the briefing | Eagerness | At the news that the Cosmic Horror is dead: "Good. Good. How soon can you reach the next?" | The news pleases him more than the danger worries him |
 
 Chapter 2 also holds Malaina's private talk with Alustriel. A character who is paying attention, or listening in, can catch pieces of it with a DC 18 Wisdom (Perception) check, as her entry says.
 
-**Raina's secret (Chapter 2, W12).** When Ker-arach falls, the last voice in the web is Raina Kairls's, and the party learns that she was selling the Neverwinter cell to a man in gloves who gave no name and only wanted to know which night the rite was. It points at Kas, who wears gloves in every scene, and it proves nothing. If a character brings up the man in gloves in front of him, Tasha jokes and asks him to show his. He holds up his gloved hands and says that if somebody else wants Vecna dead, he would like to meet him. It is not a tell, and an accusation gets the answer for the current stage in section 5. Jerot's papers in Chapter 1 say only that Raina had a buyer.
+**Raina's secret (Chapter 2, W12).** When Ker-arach falls, the last voice in the web is Raina Kairls's, and the party learns that she was selling the Neverwinter cell to a man in gloves who gave no name and only wanted to know which night the rite was. It points at Kas, who wears gloves in every scene, and it proves nothing. If a character raises it, he treats the man as a stranger who also wants Vecna dead. It is not a tell, and an accusation gets the answer for the current stage in section 5. Jerot's papers in Chapter 1 say only that Raina had a buyer.
 
-**The humming (user ruling).** Malaina is overheard saying that Mordenkainen always hummed when he read, and that she hasn't heard it once since he arrived. The real archmage hums, and Kas doesn't. It's her remark and not something he does, so it doesn't count as his tell in Chapter 2, and it proves nothing. He never hums in any scene before Chapter 9. When the real Mordenkainen appears in Chapter 11, he can be humming.
+**The humming.** The real archmage hums when he reads, and Kas never does. Nobody remarks on it in Chapter 2 (user ruling, session 12). When the real Mordenkainen appears in Chapter 11, he can be humming.
 
 ### Pattern: DC 18
 
@@ -135,7 +137,7 @@ The Crown copies the archmage's voice as well as his face **(new)**, so this is 
 
 ### Part two: the story
 
-This happens on the evening the Interlude ends. Chapter 9 opens the next morning, so its council is a separate visit. "Mordenkainen" is alone at the map table, or with Alustriel if Anya isn't there. He has decided that the final council will go more smoothly if the party's wizard is on his side.
+This happens on the evening the Interlude ends. Chapter 9 opens the next morning, so its council is a separate visit. "Mordenkainen" is alone in the library, or with Alustriel if Anya isn't there. He has decided that the final council will go more smoothly if the party's wizard is on his side.
 
 > [!readaloud]
 > "Sit a moment." He pushes a chair out with one gloved hand. "I've been thinking of your father's study. You asked me why a ward holds when nobody is watching it. I explained it to you, and you understood it the first time. I remember thinking that this one was worth watching."
@@ -179,7 +181,7 @@ He is ready for it. Give the answer for the current stage, then let Alustriel, T
 
 The Doubt answer is true in every word, but he never answers his own question.
 
-In the Quirks stage, Alustriel asks what he did and offers to watch him, but she can't believe it, and Tasha can't see what he'd be up to. Their words are in **A Night in the Sanctum** (Chapter 2, Event 3). Alustriel's and Tasha's lines below are for the later stages.
+In the Quirks stage, Alustriel asks what he did and offers to watch him, but she can't believe it, and Tasha can't see what he'd be up to. Their words are in the Chapter 2 pages. Alustriel's and Tasha's lines below are for the later stages.
 
 - **Alustriel:** "I have trusted him for a very long time. I'm afraid I need more than a feeling, but I am listening."
 - **Tasha:** "He's insufferable. That isn't the same as sinister. I'd know."

@@ -14,9 +14,7 @@ Lolth, the Spider Queen, draws her worshipers mostly from the drow and from othe
 
 ## Web's Edge
 
-Web's Edge is a meeting place for Lolth's most dangerous covert operatives, deep in the Underdark and somewhere between Neverwinter and the ruins of Hellgate Keep. Magic conceals its exact location, and only the highest-ranking agents and clergy know it exists. Operatives from across the Underdark gather there to share intelligence and take orders from the Spider Queen's priestesses. New recruits learn sabotage as well as infiltration and assassination. Cultists and the creatures in Lolth's service guard the place. The priestesses are away in Menzoberranzan until the cult's attack, so nobody at the sanctum can vouch for anybody.
-
-Threads of silk run through every room and hum whenever anyone lies. The cult calls them the Queen's ear, and its members have given up lying and talk in careful half-truths. The threads cannot hear anyone who carries **Vecna's Link**, except in the Sacred Web Hall, where Ker-arach hears everyone.
+Web's Edge is a meeting place for Lolth's most dangerous covert operatives, deep in the Underdark and somewhere between Neverwinter and the ruins of Hellgate Keep. Magic conceals its exact location, and only the highest-ranking agents and clergy know it exists. Operatives from across the Underdark gather there to share intelligence and take orders from the Spider Queen's priestesses. New recruits learn sabotage as well as infiltration and assassination. Cultists and the creatures in Lolth's service guard the place.
 
 The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a temple where Lolth's most devoted agents commune with her through its web. They venerate Ker-arach as a sign of her favor. Ylellith, a yochlol, is among the Spider Queen's servants there.
 
@@ -33,5 +31,4 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 > [!gamemaster]**DM Notes**
 >
 > - **Two masters:** Ker-arach is a general of Vecna, the Resonance Weaver. Its psychic web carries the secrets stolen across the Underdark to Vecna's ritual, and Ker-arach has bent the work of Web's Edge to that end for months. The cultists believe they serve only Lolth and know nothing of this. See **The General Hunt** and **History of the Multiverse**.
-> - **The war council:** A council of cultists in the north of the sanctum plans to destroy a svirfneblin mining camp twenty miles northeast, at shift change. It marches three nights after the party first goes through the portal, or within the hour if Ker-arach falls while the council is still whole.
 > - **One god, many names:** Lolth is the Spider Queen of **Exandria**, where she is one of the Betrayer Gods. See **Exandria**.

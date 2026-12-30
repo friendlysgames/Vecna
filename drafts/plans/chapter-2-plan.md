@@ -1,0 +1,196 @@
+# Plan: Chapter 2, The Wizards Three (from scratch)
+
+## Context
+
+The first remix of Chapter 2 was removed because the writing was weak. The frame was never the problem: the published chapter plus the changes in your draft (`drafts/chapter-2-the-wizards-three.md`) still stands. This plan keeps that frame and rebuilds what happens inside it around two goals: **the wizards as people** and **player choices that matter**.
+
+The removed version is not used for anything. Items marked **(new)** are my invention. Approving the plan approves them, so strike what you dislike.
+
+## Your rulings
+
+| Topic | Ruling |
+|---|---|
+| Frame | The book plus your draft's changes |
+| Older Chapter 2 rulings | Only campaign-wide ones still count |
+| The wizards | They argue all through the chapter and the campaign. They're allies who could never be an adventuring party. Here the rows run in this order: whose fault the *Wish* was, then old history, then whether to send the party at all |
+| Finding Ker-arach | Mordenkainen has three possible places, and the party's Link picks the right one |
+| Time in the sanctum | One night |
+| Malaina | Fragments of open suspicion, overheard, as in your draft |
+| Web's Edge | Infiltrate in order to hunt |
+| The cult's secret | Proof that the web serves Vecna splits the cult |
+| Fernitha | All four of her reasons are true at once. Zariel and Tiamat are at war in Avernus, so layers 2 and 4 make her a double agent |
+| The heart of the chapter | Gertrude and the wizards |
+| The mine | A full event if the party goes, a short summary if it doesn't |
+| Powerful secrets | Three: Gertrude's silence, Fernitha's true purpose, Raina's buyer |
+| Method | One event at a time, read by you before the next begins |
+| **Campaign-wide: voices** | Example dialogue in the voices is only an example. Nobody needs to quote it. This includes "fixed lines" in NPC entries and quoted lines in the Kas timeline: their facts count, their wording doesn't |
+
+## The events
+
+| # | Event | Where | What it does |
+|---|---|---|---|
+| 1 | **Somebody Else's Wish** | Sanctum | The party lands in the middle of a row over who ruined the spell. Tasha blames Mordenkainen, and she's right. Alustriel defends him |
+| 2 | **Three Jars** | Sanctum | What Vecna is doing, why only the party can reach his generals, and which of three places is real. The row turns personal, then turns to whether anyone may ask this of strangers |
+| 3 | **One Night** | Sanctum | An evening. Each wizard can be found alone, and there isn't time for everybody. The party borrows its items and leaves in the morning |
+| 4 | **The Iron Door** | Underdark | The tunnel, the hidden door, and the party's choice of how to go in |
+| 5 | **Among the Faithful** | W1 to W11 | Open order. Keep the cover, study the beast, meet Gertrude and Fernitha, decide what to do about the cult |
+| 6 | **The Sacred Web Hall** | W12 | Ker-arach, at a time the party chooses |
+| 7 | **The Mine** (optional) | Underdark | The two traitors, Rockzanna, and Gertrude's chance to speak up |
+| 8 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
+
+## The Sigil half
+
+### Three people who can't work together
+
+| | Wants | Can't stand |
+|---|---|---|
+| **Alustriel** | Nobody sent who hasn't freely agreed | Being told there's no time to be decent |
+| **Tasha** | The truth about why the *Wish* failed | Being managed, and people being decided for |
+| **Mordenkainen (Kas)** | The party gone by morning and Ker-arach dead | Questions about himself |
+
+- **They are immensely powerful and unbothered.** The *Wish* cost one spell slot. Your draft and the book have them exhausted, but your campaign-wide ruling replaces that. What they lack is access: without the Link they would stand in the right cave and find it empty.
+- **An argument is an argument.** Nobody explains the plot to the party by quarreling. Information comes in answers to the party's questions, after the shouting.
+- **The personal row is this chapter's Kas tell (new).** Tasha throws an old grievance at Mordenkainen that the real one would answer at once. He turns it into an insult and never answers it. It looks like contempt and proves nothing. It replaces the collar tug in the timeline. The grievance itself comes from published lore, researched first and shown to you.
+- **The third row ends with the party.** Alustriel asks for an answer. If the party says yes, no or nothing, each has a result, and refusing earns more time, never a dead end.
+
+### The three jars (new)
+
+Mordenkainen sets out three sealed jars, each holding something taken from a place where the trail went cold. Two are false trails. Near the third, a twist of gray silk, the Link shows itself in each character **in whatever way that player chose in Chapter 1**. This replaces the map table, so the DM Guide and four setting pages change.
+
+### One Night
+
+The party has time for **two** of these before it sleeps **(new)**. The rest are missed, and later chapters don't depend on them.
+
+- **Alustriel:** what she has asked of people before, and what it cost them.
+- **Tasha:** she questions the party about the *Wish*. She is close to the truth and drops it because it bores her.
+- **Mordenkainen:** warm with Anya, whose memory of meeting him is already ruled. He's good company, which is the point.
+- **The library:** the party's own research on spiderdragons, which gives it one Finding for free (see below).
+
+Anya's Forbidden Text comes up in Event 2 only as something the DM reminds her player of. Whether she says it aloud is theirs. If she does, all three wizards react differently.
+
+## The Underdark half
+
+### Going in
+
+The door can be seen by *See Invisibility*, which the Link's blessing grants, so the party always has a way to find it. The party picks an approach, and each changes how rooms open: **visiting agents**, **hired swords for the raid**, **a captor with prisoners**, or **unseen**.
+
+**Cover** has three steps **(new)**: Trusted, Watched, Raised. Fixed acts move it, never a DM's guess. Raised doesn't end the chapter: the cult gathers in the north, and Ker-arach is awake and hungry.
+
+### The hunt: five Findings (new)
+
+The party are trained monster hunters, so the beast can be studied. Each Finding has at least two sources, one of which needs no check, and each has one fixed effect in the fight.
+
+| Finding | Where it shows | What it gives |
+|---|---|---|
+| It feels through the web and barely sees | The bones, the servants' habits, Gertrude | Staying off the strands hides the party from it |
+| It eats when the bell rings | The lizards, the pantry | The party chooses when it feeds, and strikes while it does |
+| Four anchor lines hold up the web | The mission hall, the summoner's drawings | Cutting them brings the web down and ends phase 1 sooner |
+| It keeps some prey alive in the silk | The cells, the servants, the dead elf | The living can be cut free first, which removes its healing in phase 2 |
+| The web isn't Lolth's | The hall's voices, Grottenelle's failed prayers, Fernitha | Proof for the cult |
+
+Fire destroys the web quickly and kills whoever is still alive in it. The text warns of that before anyone can do it.
+
+### Splitting the cult
+
+**Ylellith** already knows the web serves Vecna and is hiding it from Lolth, because she would be blamed **(new; your draft has her know of the network)**. Proof shown to the cult turns it on her.
+
+- **Grottenelle**, whose prayers are never answered, turns against the beast. She and her demon can hold the doors.
+- **Jolera** calls it blasphemy and turns on the party.
+- **Ylellith** is busy with her own side, so she isn't in the boss fight.
+
+### Fernitha, a double agent (new)
+
+**Zariel and Tiamat are at war in Avernus** (your ruling). Zariel doesn't need a spy to tell her Tiamat is an enemy. What she can't explain is why the Dragon Queen has gone quiet and set her champion to forging. Somebody outside Avernus is paying for it, and Zariel wants the name.
+
+So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her command in public and "defected" at the Red Belvedere, the one neutral house where both sides drink. Windfall took her in, because a turned officer of Zariel's is a prize.
+
+| Layer | Who believes it | What is true |
+|---|---|---|
+| **A deserter selling her sword** | The cult | It's the public story. They think any devil who hates the Hells is useful |
+| **1. Hell's saboteur** | Fernitha herself | She fought demons for centuries and can't sit among them without breaking something. She plans the raid so that it will fail. Neither mistress ordered it, and both would approve |
+| **2. Windfall's eyes** | Windfall | Windfall wants to know if Vecna's other works are on schedule, without asking him. Her abishai wear Tiamat's colors and would be known at once, so she sent Fernitha. She told her to watch the beast and report whether its web still runs, **and never said whose it is**. Fernitha's reports are honest |
+| **3. Oganath's favor** | Oganath | He tends the bar where she "defected", and they served on the same front. He asked her, if she ever met a certain half-elf, to remind him where the bar is. She smells the open bargain on Rudolph and tells only him |
+| **4. Zariel's officer** | Zariel | Her only real loyalty. She has followed the job this far and is **one name short**: she knows the web isn't Lolth's, and not that it is Vecna's |
+
+**The trade is the scene.** The party holds the one word she was sent to find. If a character tells her whose web it is, she tells the truth about herself, and that is the powerful secret, **Fernitha's true purpose**. If nobody does, she stays a hired sword with odd manners, and she can still be bargained with over the raid.
+
+**What she holds back.** She says that her other employer is Zariel's enemy in Avernus, and that she won't give the name because it would get her killed. She says it openly, so nobody feels cheated in Chapter 8. The Link still finds Windfall by itself.
+
+**What it can lead to (new, settled when those chapters are written).** Parting on good terms marks **Fernitha's Word**.
+
+- **Chapter 8:** she is back at the Red Belvedere, trusted by Windfall and on the party's side. Zariel now knows who is behind the forge, and her legion can draw Tiamat's forces away while the party goes below.
+- **Chapter 10:** Zariel owes a debt, and Lolth's army there is made of demons. Devils can take the field against them.
+- **If the party kills or exposes her,** Zariel never gets the name, and nobody in Avernus is waiting to help.
+
+### Gertrude
+
+She is in the first cell, and she can fight, vouch for the party's Findings, or wait until it's over. Her secret opens to kindness, never to a bargain. After the hall she is going to the mine, with the party or without it.
+
+- **The party goes:** Event 7. She has to say aloud, to the people she failed, what she kept quiet. The two traitors call her a liar.
+- **It doesn't:** a short summary. If the council was broken, she arrives in time. If it wasn't, the mine falls and she dies in it. The party is told both odds before it chooses.
+
+### What the party's choices change
+
+| Choice | Changes |
+|---|---|
+| Whom it sits with on the one night | What it knows going in, and who warms to it |
+| How it goes in | How each room opens, and how Cover moves |
+| What it finds and sabotages | The shape of the boss fight |
+| Whether it splits the cult | Who helps, and whether Ylellith fights |
+| Whether it gives Fernitha the name | The council fight, then Chapters 8 and 10 |
+| Fire or knives on the web | Who comes out of the silk alive, two miners included |
+| Whether it goes to the mine | Rockzanna, the miners and Gertrude |
+
+## Fights
+
+Party Power is 248 (four characters at level 11). Bruising is about 149, Bloody about 186. These are first estimates from the published cast. `encounter-builder` checks every number against 2024 data.
+
+| Fight | Power | Result |
+|---|---|---|
+| W2, Makubli and Torkner | 120 | Just under Bruising |
+| W3, Grottenelle and the glabrezu | 120 | Just under Bruising, half that if the summoning is stopped |
+| W5, Maaltok | 120 | Just under Bruising |
+| W7, the council with Fernitha | 295 | **Far too hard on purpose,** and the text says so plainly |
+| W7, without Fernitha | 180 | Bloody |
+| W12, Ker-arach | Bloody across both phases | See below |
+
+**Ker-arach, two phases.** Built with `boss-design`, tested by simulation as Kevetta was, and shown to you before its page is written.
+
+| | Phase 1: On the Web | Phase 2: On the Ground |
+|---|---|---|
+| Type | Hunter | Juggernaut |
+| What it always does | Strikes from the strands, then climbs out of reach | Hits hard and drinks from the living cocoons to heal |
+| What players can use | It goes for whoever last touched the web. Cut the anchors and it falls | Free or guard the cocoons and it can't heal |
+
+It never speaks. When it falls, the web lets go of the voices it was carrying, and one is Raina's: the third secret.
+
+**Treasure** stays what you said the party holds by Chapter 3: a borrowed item each, the *Chime of Exile*, and the finds in W3 and W12.
+
+## Files
+
+- **Plan and facts:** `drafts/plans/chapter-2-plan.md` (this plan), the Chapter 2 section of `vecna-facts.md` (replaced), `CLAUDE.md` (the voices ruling, the Chapter 2 row), the Chapter 2 rows of `drafts/kas-timeline.md` and `drafts/treasure-plan.md`.
+- **Chapter:** `campaign/chapters/02-the-wizards-three/`, with the same pages as Chapter 1: overview, flowchart, eight events, design notes.
+- **Locations:** `campaign/locations/sigil-sanctum/` (S1 to S8, reused all campaign) and `campaign/locations/webs-edge/` (W1 to W12).
+- **NPCs:** a new entry and voice for Fernitha (128). Entries 11 to 19 are corrected to this plan. The other named cultists go on the **Lolth's Forces** page, as Jerot's mages did on theirs.
+- **The war in Avernus:** the Avernus, Tiamat and Forces of Tiamat pages now say that Zariel rules the layer and Tiamat keeps her domain by contract, with no war between them. They gain it. The Red Belvedere stays neutral ground, which is why both sides use it.
+- **Stale facts from the removed version** (the map table, silk that hums at lies, the lost agents, the council's marching time): removed from DM Guide 12, NPC entries 11, 14 and 15, the Underdark page, **The Wizards Three** and **Lolth's Forces**.
+
+## Steps
+
+1. **Record the plan and rulings.** Clear the stale facts above.
+2. **Research** with `source-researcher` and the wiki bundle: the old grievance between Tasha and Mordenkainen, erinyes and unpaid bargains, Zariel and Tiamat, spiderdragons. You see the grievance before anyone writes it.
+3. **Event 1 and the sanctum rooms it uses.** `prose-drafter` writes every spoken line. The brief gives facts and what each person wants, never a line. **You read it. Nothing else starts until you're happy with how the three of them sound.**
+4. **Events 2 and 3** with the remaining sanctum rooms, one at a time, each waiting for you.
+5. **Fernitha's voice and entry,** then the boss and the fights, for your approval.
+6. **Events 4 to 8,** one at a time. Event 5 is the largest, so its rooms come in its own three parts: the entrance (W1 to W4), the cells (W5, W6), the north and the approach (W7 to W11).
+7. **Overview, flowchart and design notes** last, since they describe what was written.
+
+At each step I change what you point at and leave the rest alone. There is no polish pass over finished pages. Each finished piece is merged straight away, so you can read it in the viewer.
+
+## Verification
+
+- `scripts/writing/check.sh`, `voice_lines.py` and `repeats.py` on every new page, with no exceptions added. Anything doubtful is shown to you.
+- `overlap.py` against your draft and the book. The same check against the removed version (from git, without reading it), so nothing slips back in.
+- `consistency-checker` after Events 3, 6 and 8: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
+- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 8.
+- `python3 scripts/build-viewer.py`, then `viewer-check.js`.
