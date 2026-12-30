@@ -50,7 +50,7 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 
 - **They are immensely powerful and unbothered.** The *Wish* cost one spell slot. Your draft and the book have them exhausted, but your campaign-wide ruling replaces that. What they lack is access: without the Link they would stand in the right cave and find it empty.
 - **An argument is an argument.** Nobody explains the plot to the party by quarreling. Information comes in answers to the party's questions, after the shouting.
-- **The personal row is this chapter's Kas tell (new).** Tasha throws an old grievance at Mordenkainen that the real one would answer at once. He turns it into an insult and never answers it. It looks like contempt and proves nothing. It replaces the collar tug in the timeline. The grievance itself comes from published lore, researched first and shown to you.
+- **The personal row is this chapter's Kas tell (new).** Tasha throws an old grievance at Mordenkainen that the real one would answer at once. He turns it into an insult and never answers it. It looks like contempt and proves nothing. It replaces the collar tug in the timeline. **The old history is Barovia** (user, session 12): Mordenkainen went alone against Strahd, sure of himself, and lost his staff, his spellbook and his mind. Hyalma, Anya's father, gave him the staff back. Kas doesn't know that.
 - **The third row ends with the party.** Alustriel asks for an answer. If the party says yes, no or nothing, each has a result, and refusing earns more time, never a dead end.
 
 ### The three jars (new)

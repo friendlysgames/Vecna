@@ -61,7 +61,7 @@ The stages are **Quirks** (a difficult man), **Pattern** (the same oddities, aga
 
 | When | Kind | What happens | Insight |
 |---|---|---|---|
-| **Ch. 2**, the briefing | Absence | In the middle of an argument Tasha throws an old grievance at him that the real archmage would answer at once. He turns it into an insult and never answers it | He would rather fight than talk about the past |
+| **Ch. 2**, the briefing | Absence | In the middle of an argument Tasha brings up Barovia, where the real archmage lost his staff and his mind. He speaks of it as if it had happened to somebody else. The real man owes his mind to Anya's father, who gave him the staff back. Kas doesn't know that, and he never mentions the debt | He wants to be off the subject |
 | **Ch. 3**, at the portal | Stillness | While Alustriel gives the last instructions, he stops moving entirely and watches the party. Then: "Seven days. Don't use them all." | He was studying the party the way one studies tools before a job |
 | **The Debt Collector** | Absence | Malaina pours tea and sets honey beside his cup without asking. "You always take it." He thanks her formally. The cup is still full when the table is cleared **(new)** | He never meant to drink it |
 | **Ch. 4**, the briefing | Eagerness | At the news that the Cosmic Horror is dead: "Good. Good. How soon can you reach the next?" | The news pleases him more than the danger worries him |
@@ -205,7 +205,7 @@ He leaves the sanctum for days at a time for "research". He is raising **The Amb
 
 At the reveal, the DM can remind the players of the tells they actually saw. Tick them off as they're used.
 
-- [ ] Ch. 2: the old grievance Tasha threw at him, which he never answered
+- [ ] Ch. 2: Barovia, which he spoke of like a stranger, and the debt to Hyalma that he never mentioned
 - [ ] Ch. 3: the stillness at the portal
 - [ ] The Debt Collector: the full cup of tea
 - [ ] Ch. 4: "Good. Good."

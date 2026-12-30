@@ -283,6 +283,8 @@ If a character gives a name, Alustriel says it back once to be sure that she has
 >
 > Kas knows about the visit and what she asked, because the real archmage told the story at Alustriel's table years ago and Alustriel has repeated it to him. Nobody has told him how the archmage answered. He never brings the answer up, and he doesn't raise the visit himself.
 >
+> He also doesn't know what the real archmage owes her father. Hyalma gave him back his staff in Barovia, and with it his mind. Kas says nothing about it here because he has never heard of it. Don't point that out.
+>
 > If Anya says nothing to him, nothing is made of it.
 
 If Anya says something to him about that day, or about her father, read the following aloud:
