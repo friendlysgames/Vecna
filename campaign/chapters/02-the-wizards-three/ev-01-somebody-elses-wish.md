@@ -54,7 +54,7 @@ After the box, give each player one thing of their own that is still there, such
 > [!readaloud]
 > The sound goes first. Whatever was making a noise near you a moment ago carries on making it, a kettle or a dog or the people next door, and you can't hear any of it.
 >
-> Then something takes hold of you around the middle and hauls. You don't go anywhere. It hauls again, harder, the way you'd go at a drawer that has stuck, and all that comes loose is your weight. You're still where you were, but you aren't resting on it anymore.
+> Then something takes hold of you around the middle and hauls. You don't go anywhere. It hauls again, harder, the way you'd go at a drawer that has stuck, and all that comes loose is your weight. You're left floating just where you were.
 >
 > Neverwinter has gone thin enough to see through, and what's showing through it is another room, with people in it. There's a smell of struck flint. When you can hear again, what you can hear is voices, three of them, a long way off and getting nearer.
 
@@ -91,7 +91,7 @@ Read the first box in a low voice. Alustriel is full of dread and keeps herself 
 > >
 > > "And we've told him we're here," says the woman in the hat. "He didn't know anyone was looking! It's the only thing we had, and we've pissed it away for nothing."
 > >
-> > "Could we bring any of them out first?" The silver-haired woman asks the man, not her.
+> > "Could we bring any of them out first?" The silver-haired woman is asking the bald man.
 > >
 > > "Not without knowing where they are," he says.
 >
@@ -100,7 +100,7 @@ Read the first box in a low voice. Alustriel is full of dread and keeps herself 
 Pause, and then read the second box aloud. Tasha's temper gets away from her as he goes past the question, she is hurt when Alustriel answers for him, and Mordenkainen loses his own temper once and shuts it off.
 
 > [!readaloud]
-> The two places are about even now, and they don't fit. The desk runs straight through whatever is nearest to you in Neverwinter and comes out at the other side. There are two floors, one a foot or so above the other. The bald man has pulled a map toward him and begun to write on it.
+> The two places are about even now, one lying across the other. The desk runs straight through whatever is nearest to you in Neverwinter and comes out at the other side. There are two floors, one a foot or so above the other. The bald man has pulled a map toward him and begun to write on it.
 >
 > > "We'd probably know where they are," the woman in the hat says to him, "if you'd let me look for him when I got here."
 > >
@@ -145,7 +145,7 @@ Pause again, and then read the third box aloud. Alustriel is frightened and asha
 > >
 > > "They've been as good as dead since he took them," the woman in the hat says flatly. "We couldn't have got them out anyway. What's that got to do with what I asked?"
 >
-> Nobody answers. The silver-haired woman puts the sheet back down on the desk and goes on flattening it with the side of her hand, long after it's flat.
+> The silver-haired woman puts the sheet back down on the desk and goes on flattening it with the side of her hand, long after it's flat.
 >
 > > "That's enough," says the bald man, turning around. "I never gave tonight much of a chance. We take his people away from him, as I told you both at the start. He can't finish this without them."
 > >
@@ -155,17 +155,17 @@ Pause again, and then read the third box aloud. Alustriel is frightened and asha
 > >
 > > "With *him*?" The woman in the hat flings an arm out at the bald man. "You heard him! I asked him a perfectly simple thing, and he couldn't... You'd just trot along behind him?"
 >
-> The silver-haired woman walks up to her and doesn't stop where people usually stop. The brim of the hat is almost touching her circlet. Her voice is low and very polite.
+> The silver-haired woman walks right up to her, until the brim of the hat is almost touching her circlet. Her voice is low and very polite.
 >
 > > "We could not have cast it without you," she says. "If you thought that it was wrong, you had only to say no. People may be dying, and all that you want is for somebody to say that you were right."
 >
-> The woman in the hat begins to say something, and it isn't a word. She has to begin again.
+> The woman in the hat opens her mouth, shuts it and tries again.
 >
 > > "Is that what you think I'm doing?" she asks.
 > >
 > > "Yes," says the silver-haired woman.
 >
-> After that nobody says anything at all. The bald man has picked up his pen, but he isn't writing.
+> After that nobody says anything. The bald man has picked up his pen again and is looking down at his map.
 
 Pause once more, and let the silence go on for longer than is comfortable. If anyone tries something, use **Half There**. Then read **Out of the Air** without any warning.
 
@@ -249,13 +249,13 @@ What happens next depends on what Anya does:
 If Anya has stood up by now, leave out his kneeling down and getting up again.
 
 > [!readaloud]
-> The bald man turns his head and looks at Anya properly. He gets down on one knee among the packs, so that he isn't standing over her, and he doesn't bark this time.
+> The bald man turns his head and looks at Anya properly. He gets down on one knee among the packs and lowers his voice.
 >
 > > "You're Hyalma Stonepond's daughter," he says. "Is anything broken? Who's got you into this?"
 >
 > The silver-haired woman was asking somebody else a question, and she has stopped halfway through it. She looks at Anya. Then she looks at him and waits.
 >
-> > "Mordenkainen," she says, when he doesn't turn around. "This is Hyalma's daughter."
+> > "Mordenkainen," she says to his back. "This is Hyalma's daughter."
 > >
 > > "Yes," says Mordenkainen. "She's had a fall. Find her something to sit on."
 >
@@ -267,7 +267,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 > >
 > > "I called on her father once, years ago, and she was there," he says. "No, I can't tell you why she's here. It's odd."
 > >
-> > "Why would it be her, though?" The woman in the hat is frowning at Anya now, and not at him. "No, that doesn't make sense."
+> > "Why would it be her, though?" The woman in the hat is frowning at Anya. "No, that doesn't make sense."
 >
 > Mordenkainen has already gone back to Anya.
 >
@@ -276,7 +276,7 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 When her player has answered, or if they don't, read the following aloud:
 
 > [!readaloud]
-> Mordenkainen gives Anya as long as she wants. The woman in the hat starts to ask something, and he says "Wait" to her without looking around.
+> Mordenkainen gives Anya as long as she wants. The woman in the hat starts to ask something, and he says "Wait" to her over his shoulder.
 >
 > > "When this is dealt with, can you spare me an hour?" he asks Anya. "What are you working on these days? No, tell me then. I want to hear all of it."
 >
@@ -298,7 +298,7 @@ None of the three minds a drawn weapon or steps back from it. A spell that harms
 If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop. Read the following aloud:
 
 > [!readaloud]
-> The air in front of you turns solid. You can still see through it, but every sound from the other side has gone flat, like talk behind a closed window. The silver-haired woman is standing just beyond it with one arm held out. She doesn't raise her voice.
+> The air in front of you turns solid. You can still see through it, but every sound from the other side has gone flat, like talk behind a closed window. The silver-haired woman is standing just beyond it with one arm held out. Her voice is quite level.
 >
 > > "Stop that, please," she says. "Nobody here is going to hurt you, and I would like to talk to you."
 
@@ -336,7 +336,7 @@ The three have been overheard and don't know it. Run this once, when a character
 > [!readaloud]
 > The silver-haired woman puts a hand out to the nearest of the packs and keeps it there.
 >
-> > "You were here all that time?" she says. "Then you heard what I said to her." She doesn't look at the woman in the hat. "I am sorry that you had to listen to that."
+> > "You were here all that time?" she says. "Then you heard what I said to her." She glances at the woman in the hat and away again. "I am sorry that you had to listen to that."
 >
 > The woman in the hat has got a notebook open, and she's writing in it before anyone has told her anything.
 >
@@ -421,7 +421,7 @@ If you have read the box below already, have Alustriel ask only "Will you tell m
 > [!readaloud]
 > The silver-haired woman looks at the mess on the floor, and then around at all of you.
 >
-> > "We have done nothing but shout at you and ask you things," she says. "I should have begun by telling you my name. I am Alustriel Silverhand. You are in my house, and tonight you are my guests. With me are Tasha and Mordenkainen." She hasn't looked at either of them. "May I have your names, in full if you will? I should like to get them right."
+> > "We have done nothing but shout at you and ask you things," she says. "I should have begun by telling you my name. I am Alustriel Silverhand. You are in my house, and tonight you are my guests. With me are Tasha and Mordenkainen." She keeps her eyes on you. "May I have your names, in full if you will? I should like to get them right."
 
 Take the answers in whatever order they come. Alustriel says each first name back once to be sure that she has it right, and uses it from then on. If nobody gives a name, she doesn't press them, and she is just as kind. In that case skip the rest of this section.
 
@@ -445,11 +445,11 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 > [!readaloud]
 > > "Daelilah," Alustriel says back. "Daelilah Aman..."
 >
-> She doesn't get to the end of it. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, shoving packs out of the way. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
+> She stops. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, shoving packs out of the way. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
 >
 > > "This is Amanya's," she says. "It is, it's the Sunsword." She turns around to Daelilah with it. "What are you doing here? How did Vecna get a hold on *you*?"
 > >
-> > "Gently, Tasha," says Alustriel. She has got her voice back, though there isn't much of it. "Daelilah, does your father know about this?"
+> > "Gently, Tasha," says Alustriel, rather hoarsely. "Daelilah, does your father know about this?"
 
 If Daelilah gives only her first name, Tasha finds the sword anyway. "I know what this is, it's the Sunsword," she says. "Amanya had it. So whose is it now?" If somebody tells her, read on from "What are you doing here?" If nobody does, go on to the next name. If Daelilah has the sword on her, leave out the search.
 
@@ -501,7 +501,7 @@ If Morana says nothing, Alustriel tells Tasha to let her alone, and Tasha does. 
 Read this last, if at least two of the four heroes' names have come up. Change Tasha's list to match the ones that have. If Rudolph gave his family name but not his mother's, she says "that one's Ireena Kolyana's nephew" in place of "that one's Goltorah's". If somebody has said already how the Academy came to send them, skip the box and use the first bullet below. The two women need each other to think it through, and they forget for a moment that they aren't speaking.
 
 > [!readaloud]
-> Tasha is walking up and down among the packs, stepping over things without looking at them.
+> Tasha is walking up and down among the packs.
 >
 > > "That one's Stonepond's," she says. "That one's Amanya's, that one's Goltorah's. How do we go after Vecna and get the Wild Cards' *children*? One, fine, that could be luck. What are this many of them doing here?"
 > >
@@ -513,9 +513,9 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 > >
 > > "It's all Barovia, though, isn't it? It's Barovia every time." Tasha twists around to look for Mordenkainen. "What's he want with it? You'd know, you were there when you..."
 > >
-> > "*Tasha!*" says Alustriel.
+> > "*Tasha!*" snaps Alustriel.
 >
-> She hasn't spoken to anyone as hard as that all night. Tasha stops. After a moment she gets up off the pack and takes an interest in the ceiling, while Alustriel looks at the floor. Mordenkainen is over at the desk, picking up paper.
+> Tasha stops. After a moment she gets up off the pack and takes an interest in the ceiling, while Alustriel looks at the floor. Mordenkainen is over at the desk, picking up paper.
 >
 > It takes Alustriel a little while to get her voice down again.
 >
@@ -557,7 +557,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 > >
 > > "And Vecna didn't know we were at it," says Tasha. "He probably does now."
 > >
-> > "He may not." Alustriel says this to you and not to her.
+> > "He may not." Alustriel says this to you.
 
 > [!qna]**How do you know our parents?**
 >
@@ -581,7 +581,7 @@ Anyone can see by now that Alustriel and Tasha have fallen out, so asking about 
 
 > [!qna]**What were you arguing about?**
 >
-> > "Him," says Tasha, and points her pen at Mordenkainen. "For weeks I'm not allowed to look for Vecna, oh no, he'd notice. Then tonight it's everybody in with both hands! So now he might know we're here, and we've got bugger all to show for it." She isn't talking to you anymore. "Well, would he notice or wouldn't he?"
+> > "Him," says Tasha, and points her pen at Mordenkainen. "For weeks I'm not allowed to look for Vecna, oh no, he'd notice. Then tonight it's everybody in with both hands! So now he might know we're here, and we've got bugger all to show for it." She's talking to him by now. "Well, would he notice or wouldn't he?"
 > >
 > > "We have them," says Mordenkainen, with a nod at you. "I'd cast it again."
 > >
@@ -624,7 +624,7 @@ What Alustriel says about the portal is true, and she keeps her word on it. Mord
 Run this when the party's questions slow down. The row breaks off here, unfinished. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, but neither will be the first to say so. If the party's names made them forget it for a minute, they have both remembered. If the names came out and nobody explained why it was these ones, both of them are still thinking about it. Read the following aloud:
 
 > [!readaloud]
-> Alustriel gets up off the floor. The bottom few inches of her gown have gone black with ink, which she hasn't noticed. She offers a hand to whoever is nearest.
+> Alustriel gets up off the floor. The bottom few inches of her gown have gone black with ink. She offers a hand to whoever is nearest.
 >
 > > "Will you come through and sit somewhere better?" she asks. "You have had this in pieces, and you ought to be told it properly. The portal home is in there as well, if you would sooner go."
 >

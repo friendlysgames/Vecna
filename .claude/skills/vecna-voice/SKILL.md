@@ -128,6 +128,7 @@ These patterns make a draft read as machine-written. Each has a plain-narrator f
 | ★ The comment on the end | "The guards wear black, highlighting their loyalty." / "The market opens at midnight, a sign of the city's strange customs." | "The guards wear black." Every fact with its own caption is the commonest shape there is. An "-ing" for an action the characters can see is fine. |
 | ★ The sentence that explains the last one | "Someone has scratched the names off the tombs. It shows how deeply the family was hated." | "Someone has scratched the names off the tombs." |
 | ★ The correction nobody asked for | "This should be seen as a warning rather than a threat." / "It doesn't prove that he lied." | Cut it, unless players will really jump to that conclusion. Then say it once, in DM text. |
+| ★ Saying what isn't there | "She begins to say something, and it isn't a word." / "He doesn't stop where people usually stop." (user's catch) | Write what the person does: "She opens her mouth, shuts it and tries again." Keep a negative only when the players need the fact. |
 | The same skeleton | Every bullet or NPC entry built alike, down to the clause at the end | Write each one for what it holds. |
 | ★ Dodging "is" and "has" | "The tower serves as a prison." / "The market boasts forty stalls." | "The tower is a prison." / "The market has forty stalls." |
 | ★ Vague connection | "The ring is associated with the Dolindar family." | "The ring belonged to Kevetta Dolindar." |
