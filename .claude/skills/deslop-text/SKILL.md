@@ -8,19 +8,19 @@ You are reviewing written text for AI-generated writing patterns. These are the 
 ## How to run this review
 
 1. Identify the target. If the user specified a file, read it. If they pasted text, use that. If neither, ask.
-2. Run every check in the **30 warning signs** below against the text.
+2. Run every check in the **42 warning signs** below against the text.
 3. For each violation found, cite the specific phrase or sentence and state which warning sign it triggers.
 4. Suggest a concrete rewrite for each violation. Do not just say "remove this" — show what the sentence becomes.
 5. Report findings grouped by severity:
    - **High** — patterns that are instant AI tells (W1 filler phrases, W5 marketing language, W6 generic openings, W9 paired adjectives, W15 excited-to-announce)
    - **Medium** — patterns that weaken the writing even when not obviously AI (W3 em-dashes, W7 passive voice, W8 hedging, W11 mechanical transitions, W26 uncontracted forms)
    - **Low** — statistical patterns that only matter in aggregate (W20 "very", W28 repetitive words, W29 sentence length uniformity)
-6. End with a count: "X violations found across Y of 32 checks."
+6. End with a count: "X violations found across Y of 42 checks."
 7. If the user asks you to fix the text (not just review), apply all rewrites and present the cleaned version.
 
 ---
 
-## The 32 warning signs
+## The 42 warning signs
 
 ### W1 · Filler phrases
 
@@ -33,6 +33,7 @@ Target phrases:
 - "leverage" (as a verb), "utilize" (instead of "use")
 - "nuanced", "tapestry", "landscape" (used metaphorically)
 - "not only X but also Y"
+- "delve", "intricate", "interplay", "meticulous", "pivotal", "vibrant", "showcase", "foster", "garner", "bolster", "enhance", "align with". One may be chance, several together are not. The list is literal: synonyms of these words aren't suspect
 - "holistic", "robust", "cutting-edge"
 
 ### W2 · "Not X, it is Y" constructions
@@ -45,6 +46,8 @@ The pattern takes many forms:
 - Inverted/rhetorical: "Speed? No. Reliability."
 - With contractions: "It's not one big giveaway. It's a pile of small ones."
 - Softer forms: "less about X, more about Y"
+- Turned around, which newer models prefer: "Y rather than X"
+- Counting down: "no X, no Y, just Z"
 
 Flag any adjacent sentence pair where one negates and the next affirms the same subject, regardless of exact phrasing.
 
@@ -57,6 +60,8 @@ Dashes bolting parenthetical asides onto sentences. One em-dash per document is 
 Flag if: more than one dash-delimited aside per paragraph, or more than 3 em-dashes in the full document.
 
 Fix: if the aside matters, give it its own sentence. If not, cut it.
+
+The opposite is a sign too. Models told to avoid dashes fall back on commas and periods alone. Colons before lists, parentheses, question marks and the odd semicolon keep the punctuation human.
 
 ### W4 · Rhetorical questions
 
@@ -129,7 +134,7 @@ Fix: delete. The reader knows they are reading the post. If the structure is cle
 
 ### W11 · Mechanical transitions
 
-Formulaic transition words used to connect paragraphs.
+Formulaic transition words used to connect paragraphs. One on its own proves nothing, and human writers use them too. Flag a habit of opening sentences with them.
 
 Target: "Furthermore", "Moreover", "Additionally", "In conclusion", "That said", "With that in mind", "Having established that", "It is also worth mentioning".
 
@@ -191,9 +196,11 @@ Fix: vary sentence structure. Lead with the action, result, or situation.
 
 ### W20 · The word "very"
 
-"Very" weakens specificity. "Very fast" is less precise than "fast" or a specific measurement.
+"Very" piled up weakens a passage. Used now and then it is a sign of a **human** writer, along with "perhaps", "tends to" and "a bit", because AI text avoids small words of degree.
 
-Fix: delete "very" or replace with a specific descriptor.
+Flag if: it appears 3+ times in a short passage. Otherwise leave it alone.
+
+Fix: cut the ones that do nothing. Never strip them all.
 
 ### W21 · Corporate cliches
 
@@ -250,7 +257,7 @@ Same distinctive word (5+ characters, excluding stopwords) appearing too often. 
 - **Local clustering**: same word 3+ times within a single paragraph or short passage.
 - **Document saturation**: same word appearing more than 8 times per 2000 words, regardless of spacing. A word can pass every local check while still dominating the piece.
 
-Fix: use a synonym, restructure, or cut redundant sentences. For document-level saturation, the fix is often that the text is making the same point repeatedly (see also W31).
+Fix: restructure, use a pronoun, or cut redundant sentences. **Don't swap in a synonym** for the name of a person, place or thing: "the lich", "the undead sorcerer", "the ancient spellcaster" is an AI habit of its own (W40). For document-level saturation, the fix is often that the text is making the same point repeatedly (see also W31).
 
 ### W29 · Sentence length uniformity
 
@@ -330,13 +337,67 @@ Fix: merge into one sentence if both halves are worth keeping. Cut the second se
 
 ---
 
+W35 to W42 come from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing). `vecna-voice/references/signs-of-ai-writing.md` works through its examples. **Read it with this list,** because the shapes are easier to recognize than to describe.
+
+### W35 · Puffed-up importance
+
+Sentences that say how much something matters instead of what it did. "Stands as a testament to", "marked a turning point", "played a pivotal role", "reflects a broader", "setting the stage for", "deeply rooted", "lasting legacy".
+
+Newer models have dropped the showy words and kept the habit: "This reflects the importance of...", "The episode indicates that...", "forms part of the wider history of...". Any sentence that only explains the one before it belongs here.
+
+Fix: say what happened because of it. If nothing did, cut the sentence.
+
+### W36 · The "-ing" tail
+
+A participle phrase on the end of a sentence that comments on what was just said: ", highlighting the bond between them", ", ensuring that", ", reflecting its history", ", underscoring". The strongest form is a whole paragraph in which every fact has one. A noun phrase does it too: ", a sign of", ", a reminder that".
+
+Fix: cut the tail. If it holds a fact, give it its own verb. A participle for a visible action is fine ("He backs away, holding up both hands").
+
+### W37 · Dodging "is" and "has"
+
+"Serves as", "stands as", "functions as", "represents", "boasts", "features", "offers" where the plain verb would do.
+
+Fix: "is" and "has". A person can serve as captain.
+
+### W38 · Vague connection and vague authority
+
+"Associated with", "connected to", "in connection with" where the link could be named. "Many believe", "experts argue", "it is widely held" where nobody is named.
+
+Fix: say what the link is, and who says so.
+
+### W39 · The challenges ending
+
+A last paragraph in the shape "Despite its X, Y faces challenges", or one about what the future may hold.
+
+Fix: end on a concrete fact.
+
+### W40 · A new name each time
+
+The same person or thing gets a fresh synonym at each mention, so as not to repeat a word.
+
+Fix: pick one name and repeat it.
+
+### W41 · Corrections nobody asked for
+
+A warning against a conclusion that the reader wasn't drawing: "should be treated as X rather than Y", "this does not establish that", "not to be confused with". New in 2026 and now a strong sign.
+
+Fix: cut it, unless the reader is really likely to make the mistake. Then say it once.
+
+### W42 · The same skeleton
+
+Items in a list, or paragraphs in a row, that are all built the same way: "In 2012, he... In 2013, he... In 2014, he...", or bullets that each praise one thing "but" question another.
+
+Fix: write each item for what it holds. Some are shorter, and some don't need the last clause.
+
+---
+
 ## Severity classification
 
 **High** (instant AI tells — fix these first):
-W1 (filler phrases), W2 ("not X, it is Y"), W5 (marketing language), W6 (generic openings), W9 (paired adjectives), W15 (excited-to-announce), W16 (whether you're X or Y), W17 (faux-conversational pivots), W21 (corporate cliches), W24 (triple-value lists), W33 ("in the way that" vague comparisons), W34 (mutually dependent filler pairs)
+W1 (filler phrases), W2 ("not X, it is Y"), W5 (marketing language), W6 (generic openings), W9 (paired adjectives), W15 (excited-to-announce), W16 (whether you're X or Y), W17 (faux-conversational pivots), W21 (corporate cliches), W24 (triple-value lists), W33 ("in the way that" vague comparisons), W34 (mutually dependent filler pairs), W35 (puffed-up importance), W36 (the "-ing" tail), W41 (corrections nobody asked for)
 
 **Medium** (weaken the writing):
-W3 (em-dashes), W4 (rhetorical questions), W7 (passive voice), W8 (hedging), W10 (meta-references), W11 (mechanical transitions), W12 (bold emphasis), W13 (scare quotes), W14 (section-end summaries), W18 (exclamation clusters), W19 (repetitive "You"), W22 (hashtags), W23 (emoji), W25 (corporate slang), W26 (uncontracted forms), W30 (heading emoji), W32 (internet cliches)
+W3 (em-dashes), W4 (rhetorical questions), W7 (passive voice), W8 (hedging), W10 (meta-references), W11 (mechanical transitions), W12 (bold emphasis), W13 (scare quotes), W14 (section-end summaries), W18 (exclamation clusters), W19 (repetitive "You"), W22 (hashtags), W23 (emoji), W25 (corporate slang), W26 (uncontracted forms), W30 (heading emoji), W32 (internet cliches), W37 (dodging "is" and "has"), W38 (vague connection and authority), W39 (the challenges ending), W40 (a new name each time), W42 (the same skeleton)
 
 **Low** (statistical — matter in aggregate):
 W20 ("very"), W27 (typographic quotes), W28 (repetitive words), W29 (sentence length uniformity), W31 (repeated thematic points)
@@ -349,4 +410,7 @@ W20 ("very"), W27 (typographic quotes), W28 (repetitive words), W29 (sentence le
 - When fixing W5 (marketing language), the replacement must be specific and factual. "Powerful" cannot just become "strong" — it must become a concrete claim.
 - When fixing W2 ("not X, it is Y"), keep the Y. The positive statement is almost always the one that matters.
 - When multiple violations overlap in one sentence, rewrite the whole sentence once rather than fixing each pattern individually.
+- A flagged word is a symptom. Swapping it for another leaves the empty sentence in place, so ask what the sentence was for, then rewrite or cut it.
+- Leave human habits alone: plain "there is" and "it has", short ordinary words (*used*, *tried*, *died*), a flat "the only" or "the first", an occasional *very* or *perhaps*. AI text avoids them, so stripping them out makes a text sound more like AI.
+- Perfect grammar, formal language and plain prose prove nothing on their own.
 - A clean text is not a bland text. The goal is writing with a specific voice and specific claims, not writing with all personality removed.

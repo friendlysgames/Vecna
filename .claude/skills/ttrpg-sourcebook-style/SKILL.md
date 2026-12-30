@@ -116,7 +116,7 @@ Sourcebook prose is a functional document first. A DM may read it mid-session, u
 
 ## What to Avoid
 
-- **Back-to-back subject-verb-object sentences.** Vary the opener every time.
+- **Long runs of subject-verb-object sentences.** Vary the opener now and then. Don't do it with "-ing" phrases or by finding a new name for the subject, because both are AI tells (see `vecna-voice/references/signs-of-ai-writing.md`).
 - **Bare facts without consequence.** Every piece of information implies something about survival, power, danger, or change.
 - **Passive voice as a default.** Use it occasionally for effect, not habitually.
 - **Adjective stacking.** One precise adjective beats three vague ones.
