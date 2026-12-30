@@ -212,7 +212,7 @@ After that, pause for anyone else's answer. Any of the three will listen to it. 
 
 ### Once They Have Landed
 
-Use whichever of these the characters call for, at any time after the bang. None of them can turn into a fight.
+Use whichever of these the characters call for. The mood turns at one moment, when Tasha says "Nobody sent that" in **The Question**. Before it, the three believe that Vecna sent these people. After it, they know that they have dragged strangers out of their evening. Each part says where that makes a difference, and none of them can turn into a fight.
 
 #### Anya Recognizes Mordenkainen
 
@@ -288,34 +288,49 @@ It takes some of the heat out of the room, but it doesn't answer the question. F
 
 #### A Character Draws a Weapon or Casts a Spell
 
-None of the three minds a drawn weapon or steps back from it. A spell that harms no one works as normal. If a character draws a weapon, read the following aloud:
+None of the three minds a drawn weapon or steps back from it. A spell that harms no one works as normal, unless it would take somebody out of the room (see **A Character Tries to Leave**). If a character draws a weapon after "Nobody sent that", Tasha glances at it and goes on talking. If it happens before, read the following aloud:
 
 > [!readaloud]
 > The woman in the hat gives the weapon a quick look and goes back to your face.
 >
 > > "Did he give you that?" she asks. "No, keep hold of it, I don't mind. I only want to know if you came from him. Did you?"
 
-If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop. Read the following aloud:
+If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop. Read the following aloud, whether it happens before or after:
 
 > [!readaloud]
 > The air in front of you turns solid. You can still see through it, but every sound from the other side has gone flat, like talk behind a closed window. The silver-haired woman is standing just beyond it with one arm held out. Her voice is quite level.
 >
-> > "Stop that, please," she says. "Nobody here is going to hurt you, and I would like to talk to you."
+> > "That is enough, please," she says. "Nobody in this room is going to hurt you. When you have finished, you and I will talk."
 
 #### A Character Tries to Leave
 
-Nobody stops them. This room has no door to the street. The only way out is the open archway, and it leads to **S2: Parlor**. Read the following aloud:
+This room has no door to the street. The only way out is the open archway, and it leads to **S2: Parlor**.
+
+**Before "Nobody sent that":** Nobody leaves. When a character makes for the archway, Mordenkainen closes it with a *Wall of Force*, as a matter of course. If a character uses a spell or a magic item to get out of the room, one of the three stops it with *Counterspell*, and the slot or charge isn't expended. Kas knows perfectly well that nobody sent the party, but Mordenkainen would shut the way out, and it suits Kas to keep them here. Read the following aloud:
+
+> [!readaloud]
+> The bald man points at the archway. The air in it shuts with a thump, like the lid of a heavy chest. You can still see the room on the other side.
+>
+> > "That stays shut till one of you answers me," he says.
+> >
+> > "You have my word that you will come to no harm," says the silver-haired woman. "But this house has been a secret for a very long time, and I must know who you are before you leave it."
+
+Go straight on to **The Question**, where the archway opens again.
+
+**After it:** Nobody stops them. Read the following aloud:
 
 > [!readaloud]
 > Through the archway is a parlor, with deep old sofas and a broad staircase going up. There are ferns and flowers growing indoors, crowded around a raised marble platform. The silver-haired woman's voice comes through after you.
 >
 > > "Nobody is going to stop you," she calls. "There is no street door that way, I am afraid. Would you wait there for me? I will not be long."
 
-She follows as soon as she has seen to the others. If the character stays in the parlor, the rest follow her in, and the Event goes on there from wherever it had got to. Leave out the desk and the ink in the boxes that follow.
+She follows as soon as she has seen to the others. If the character stays in the parlor, the rest follow her in, and the Event goes on there from wherever it had got to. Leave out the desk, the ink and the packs in the boxes that follow. If Tasha goes looking for the Sunsword, she fetches it from the workspace.
 
 #### A Character Is Badly Placed
 
-If a character was hurt, undressed, soaked or half asleep when the spell took them, Alustriel sees to them as soon as she notices, and the questions wait. She fetches a blanket from the parlor. Mordenkainen turns his back without being asked. Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
+**Before "Nobody sent that":** The three help nobody, however hurt they are, because they want to know first whose side these people are on. If a character asks for help or points out somebody who is hurt, Alustriel looks at the injury and puts the question first. "I can see that," she says, "and I will come to it. First tell me who sent you." The spell harmed no one, so any injury is one that the character had already, and nobody dies of it in the minute that the questions take. The characters can use their own healing at any time.
+
+**After it:** This is the first thing that Alustriel does once she knows. Run it in the middle of **The Question**, before she sits down, for anyone who was hurt, undressed, soaked or half asleep when the spell took them. If a character is only hurt, go straight to the potion. For anyone else, she fetches a blanket from the parlor. Mordenkainen turns his back without being asked. Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
 
 > [!readaloud]
 > A thick gray blanket arrives in front of you. The silver-haired woman is on the other end of it, holding it out at the full stretch of her arms with her face turned to the wall.
@@ -360,7 +375,21 @@ Tasha sees it first. She points at whichever character looks least ready for a v
 > > "Was it us?" she asks.
 > >
 > > "Well, it must have been," says the woman in the hat. "Nothing else has happened here tonight, has it?"
+
+If Mordenkainen has shut the archway, read the following aloud:
+
+> [!readaloud]
+> The silver-haired woman looks over at the archway.
 >
+> > "Open that, please," she says to the bald man.
+>
+> He waves a hand at it. A draft comes through from the next room, with a smell of damp leaves.
+>
+> > "We should not have shut you in," she tells you. "It will stay open now."
+
+If anyone is hurt, undressed, soaked or half asleep, run **A Character Is Badly Placed** now, blanket first and then the potion. When they have been seen to, or if nobody needs it, read the following aloud:
+
+> [!readaloud]
 > The silver-haired woman sits down on the floor among your things, gown and all, so that her face is level with yours.
 >
 > > "I will answer anything that you ask me," she says. "Before that, I need to know about Vecna. Has he ever done anything to you, or have any of the people who serve him?"
@@ -617,11 +646,13 @@ Vecna doesn't know. The three can't prove it either way, and it stays an open qu
 > >
 > > "You need not wait for that," says Alustriel. "I will open it when you ask me to."
 
-What Alustriel says about the portal is true, and she keeps her word on it. Mordenkainen doesn't want the party to go. That becomes a row of its own in the **Three Jars** Event, so don't play it out here. If a character asks to go this minute, Alustriel says that she will open the portal, and asks **The Question** on the way to it if she hasn't asked it yet. The portal stands in S2, so the **Three Jars** Event then begins beside it.
+What Alustriel says about the portal is true, and she keeps her word on it. Mordenkainen doesn't want the party to go. That becomes a row of its own in the **Three Jars** Event, so don't play it out here. If a character asks to go home before Tasha has said "Nobody sent that", use **A Character Tries to Leave** instead. If a character asks after that to go this minute, Alustriel says that she will open the portal, and asks **The Question** on the way to it if she hasn't asked it yet. The portal stands in S2, so the **Three Jars** Event then begins beside it.
 
 ### Leaving It There
 
-Run this when the party's questions slow down. The row breaks off here, unfinished. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, but neither will be the first to say so. If the party's names made them forget it for a minute, they have both remembered. If the names came out and nobody explained why it was these ones, both of them are still thinking about it. Read the following aloud:
+Run this when the party's questions slow down. The row breaks off here, unfinished. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, but neither will be the first to say so. If the party's names made them forget it for a minute, they have both remembered. If the names came out and nobody explained why it was these ones, both of them are still thinking about it.
+
+If the Event has moved into the parlor already, skip the box. Alustriel asks everyone to sit down, and the **Three Jars** Event begins there. Otherwise read the following aloud:
 
 > [!readaloud]
 > Alustriel gets up off the floor. The bottom few inches of her gown have gone black with ink. She offers a hand to whoever is nearest.
