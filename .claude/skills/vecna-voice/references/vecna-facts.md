@@ -374,6 +374,7 @@ The plan is `drafts/plans/chapter-2-plan.md`, approved whole. The version writte
 
 - **Frame.** The published chapter plus the changes in `drafts/chapter-2-the-wizards-three.md`. The frame was good. The writing was weak.
 - **Tasha (user ruling).** "Snappier. Sassier. More sarcastic. More 'can't give a f'. Especially with the players. Remember, they earn her calling them by their name." This holds for the whole campaign: she uses no character's name until they have earned it. When that happens is left open, to be worked out as the campaign is written (user). Don't have her use a name without asking.
+- **Lolth's drow are pure fanatics (user ruling, session 12).** They never surrender. Only her followers who aren't drow can be talked into it, once their leader has fallen.
 - **Taking the Link off (user ruling, session 12).** If a player holds Alustriel to her promise in Event 3, the *Wish* works, and it works for good: that character has no Link for the rest of the campaign. They can still come along, but every general is hidden from them.
 - **Allegiance first, then injuries (user ruling).** When the party lands in Event 1, the three take it for Vecna's answer. Until Tasha works out that nobody sent them, nobody may leave and nobody gets help, however hurt. After that, Alustriel sees to them first of all.
 - **The wizards argue all through the chapter and the campaign.** They are allies who could never be an adventuring party. In Chapter 2 the rows run in order: whose fault the *Wish* was, then old history, then whether to send the party at all.

@@ -64,7 +64,7 @@ If somebody picks it up, read the following aloud:
 >
 > | Scene | Where | What it gives |
 > |---|---|---|
-> | **The Letter** | Alustriel, at her desk in **S3** | Which of Lolth's people will surrender |
+> | **The Letter** | Alustriel, at her desk in **S3** | Which of Lolth's people can be made to surrender |
 > | **The Pull** | Tasha, in **S6: Tasha's Quarters** | How to turn a summoned demon |
 > | **The Map** | Mordenkainen, in **S2** | What is at the end of the passage |
 > | **The Library** | **S1: Library** | The first Finding about the thing that spun the silk |
@@ -112,11 +112,11 @@ When the letter is done, or before the character leaves, read the following alou
 > [!readaloud]
 > Alustriel blots the page and turns her chair away from the desk.
 >
-> > "Before you go up, you should know something about Lolth's people," says Alustriel. "I lived beside the Underdark for many years, and I have fought drow. Their soldiers fight for whoever is standing over them. If that one falls, tell them to put down their weapons, and most of them will be glad to. The priestesses will not, and the driders will not either. Please do not turn your back on those."
+> > "Before you go up, you should know about Lolth's people," says Alustriel. "Some are not drow, and they follow whoever stands over them. If that one falls, tell them to drop their weapons, and most will. No drow will do that, not even the lowest soldier. I fought them for years, and they truly believe in her and are glad to die for her. If you offer one mercy, please do not turn your back."
 
 > [!exploration]**Who Gives Up**
 >
-> For the rest of this chapter, when the leader of a group of Lolth's followers drops to 0 Hit Points, a character who knows this can call on the others to surrender. It takes no action and no check. Drow guards and soldiers drop their weapons. Priestesses, driders, demons and spiders fight on.
+> For the rest of this chapter, when the leader of a group of Lolth's followers drops to 0 Hit Points, a character who knows this can call on the others to surrender. It takes no action and no check. Followers who aren't drow drop their weapons. **Drow never surrender,** whatever their rank. They fight to the death, and so do driders, demons and spiders.
 
 ### The Pull
 
