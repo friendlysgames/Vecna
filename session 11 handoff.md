@@ -1,36 +1,38 @@
 # Session 11 handoff
 
-**Chapter 2, The Wizards Three, is written but not finished.** All 36 pages are merged and in the viewer. The user rejected the dialogue in the events: it sounds like AI, and Tasha and Alustriel blend together. It is being rewritten one scene at a time, each shown to the user before it goes on a page, starting with Event 2. Two rule gaps are open too: signing Sril out on a chit raises the alarm (W6d), and the capture scene needs Maaltok even if he is dead or hiding (W6, area overview). Read this file, `CLAUDE.md` and every page of `campaign/guides/dm-guide/` before starting.
+**Chapter 2 is gone, and starts again from scratch.** The user had all of it removed: the 36 pages, both location journals, the plan, the design brief, the blueprint, the room layout, the fight review, the boss, its simulation and the voices draft. Don't restore it, continue it or copy from it unless the user asks. It is in git history, last whole at commit `daa341b`.
 
-## Where it is
-- `campaign/chapters/02-the-wizards-three/`: overview, seven events, flowchart, design notes.
-- `campaign/locations/alustriels-sanctum/` (S1 to S8, the party's home until Chapter 9) and `campaign/locations/webs-edge/` (W1 to W12, four cells).
-- The blueprint is `drafts/chapter-2-structure.md`. The pages win where they differ.
-- The Antigravity version of Chapter 2 was removed with the user's consent (PR 465). It isn't a source.
+Chapter 1 and Chapter 1.5 are finished and stay as they are.
 
-## Rulings made this session
-- No line on a page is taken from the voices. They are guidance (`scripts/writing/voice_lines.py` checks it).
-- Dialogue is ordinary talk, and people answer each other. No small gesture between every two lines. Alustriel finishes her sentences and never jokes. Tasha talks in bursts about the problem. Maaltok talks in broken speech.
-- The three archmages are very powerful and unbothered. What they lack is access to the generals, never strength.
+## What is left that touches Chapter 2
+- `drafts/chapter-2-the-wizards-three.md`: the older write-up in the old format, from before the remix pages.
+- `drafts/kas-timeline.md` and `drafts/treasure-plan.md`: campaign-wide plans. Their Chapter 2 rows were written for the removed version.
+- `campaign/setting/npcs/11` to `19`, places, factions, the DM Guide and the Players' Guide: some lines were matched to the removed version (the map table that lights only for the party, the three lost agents).
+- The Chapter 2 section of the facts sheet. Lines marked as user rulings still count. Check the rest with the user.
+
+## The user's rulings about the writing
+- The main session never writes dialogue. Agents do.
+- No line comes from the voices files. They are guidance.
+- Never get a check to pass by adding an exception.
+- Alustriel and Tasha must not sound alike. An argument has to be an argument, not two people explaining things to the players.
+- The three archmages are immensely powerful and unbothered. What they lack is access.
+- The players are all British, so British speech is fine.
+- Malaina's overheard remarks: only the humming.
+- Alustriel doesn't mention Anya's old question in Chapter 2. Anya's player would ask for the answer there and then.
+- Nobody thinks the map does anything with the party until somebody notices it.
+- The lost agents went in as cultists through a tunnel, and were caught.
 - Characters look like their official art (`drafts/plans/character-art.md`).
-- Kas's only tell in Chapter 2 is the collar. Malaina's remark about the humming stays, and he never hums before Chapter 9.
 
-## Added while writing, for the user to veto
-- A tunnel into the Underdark just outside Web's Edge's outer doors. Without it, Gertrude and the council had no way to the camp.
-- If the party left Gertrude locked up and tells Alustriel, she brings her to the sanctum and the party can still learn the secret.
-- If Anya writes down the forbidden text, Mordenkainen keeps the pages.
+## What went wrong, so that it doesn't happen again
+1. The main session wrote the dialogue itself, in bulk, against the Delegate rule.
+2. Readers were given lists of lines to skip, and findings were overruled.
+3. All 36 pages were written before the user had agreed how the people sound.
+4. A last pass over every page, meant to cure habits, told the writers to cut and shorten. It took the life out of scenes that worked, and was reported as an improvement.
 
-## How a chapter gets written (steps 1, 3 and 4 worked; writing the dialogue in bulk in step 2 did not)
-1. Plan, blueprint, boss and voices, each approved. Then two sample pages, approved.
-2. One brief per batch with every spoken line written in it. At most two agents at once.
-3. Read each batch, rewrite the speech, run `check.sh` and `voice_lines.py`, merge.
-4. A consistency check over the whole chapter, then report-only polish rounds until one finds nothing. Never give a reader a list of lines to skip.
-5. `node scripts/writing/viewer-check.js` on every page. If the network blocks the CDN, set `MARKED` to a local copy of the library.
+So: one scene at a time, read by the user before the next. Change what the user points at, and leave what works alone.
 
 ## Next
-Chapter 3, The Lambent Zenith's Last Voyage, with a plan first, when the user asks. The Interlude between Chapters 3 and 4 is The Debt Collector.
-- Chapter 3 reads: the Link's pull (cold, silver, no ground), Level 12, the street-door keys, the loans from the shelf. Kas's Chapter 3 tell is the stillness at the portal.
+A new plan for Chapter 2, from the beginning, when the user asks. Chapter 3 comes after it.
 - Still needed from the user: profiles for Sofya (49) and the Wild Cards (56 to 60), by Chapter 5.
 - Official art not checked yet: J'mon Sa Ord, Fall-from-Grace, Lorry Wanwillow.
-- Merge after every agent, so the user can read it in the viewer. Load `boss-design`, `dnd-monster-designer` and `cr2-encounter-builder` before any fight.
 - When all the writing is done, remind the user to make the repository private.

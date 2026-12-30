@@ -45,9 +45,9 @@ All content uses **2024 D&D 5th Edition** rules and terminology. Never default t
 | Path | Contents |
 |---|---|
 | `campaign/Chapter_by_chapter_remix_1.txt` | Master 11-chapter outline (`.txt`, skipped by viewer) |
-| `campaign/chapters/01-return-from-neverdeath-graveyard/`, `02-the-wizards-three/` | Finished chapters 1 and 2 |
+| `campaign/chapters/01-return-from-neverdeath-graveyard/` | Finished Chapter 1. Chapter 2 was removed and starts again from scratch |
 | `campaign/interludes/01-the-light-we-carried/` | Finished Chapter 1.5 |
-| `campaign/locations/` | `neverdeath-catacombs/`, `dolindar-tomb/`, `alustriels-sanctum/`, `webs-edge/` |
+| `campaign/locations/` | `neverdeath-catacombs/`, `dolindar-tomb/` |
 | `campaign/guides/dm-guide/`, `players-guide/` | DM Guide (always read first) & spoiler-free Players' Guide |
 | `campaign/setting/` | `multiverse/`, `organizations/` (9 factions), `places/` (10 pages), `npcs/` (entries 01–127) |
 | `drafts/` | Old-format drafts (never copy phrasing from them!), `treasure-plan.md`, `kas-timeline.md`, `plans/`, structure docs, boss drafts |

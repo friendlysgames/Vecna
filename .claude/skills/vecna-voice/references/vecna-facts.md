@@ -365,7 +365,7 @@ The plan is `drafts/plans/chapter-1-plan.md`. The user approved every row of its
 
 ## Chapter 2 (user rulings, session 10)
 
-The plan is `drafts/plans/chapter-2-plan.md`. The user approved every row of its rulings table and every item it marks **(new)**.
+**Chapter 2 was removed at the user's request (session 11), plan and structure included, and starts again from scratch.** What follows was settled for the removed version. Lines marked as user rulings still count. Check everything else with the user before using it.
 
 - **Version.** Chapter 2 is the best version of the chapter, not a record of the user's table. Valeria is out here too.
 - **Web's Edge is a caper.** Bluffing and sneaking work until somebody slips, and the horror is saved for the last hall. By CR 2.0 four level 11 characters can afford two Bruising fights and Ker-arach in one day, so every other room can be talked, tricked or sneaked past. Every page that has a fight carries a note for five characters, in case Ritsi was kept.
