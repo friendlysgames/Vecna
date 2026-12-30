@@ -269,11 +269,11 @@ If Anya has stood up by now, leave out his kneeling down and getting up again.
 >
 > > "You are welcome here," she says. "Whatever has brought you, you are very welcome in this house."
 > >
-> > "Hold on, Stonepond?" The woman in the hat has pushed in beside her to get a look at Anya. "Hyalma Stonepond, out of the Wild Cards? The people who killed Strahd von Zarovich?" She looks from Anya to Mordenkainen. "Who'd send his daughter at us? And how do you come to know her?"
+> > "Hold on, Stonepond?" The woman in the hat has pushed in beside her to get a look at Anya. "Hyalma Stonepond, out of the Wild Cards? The people who killed Strahd von Zarovich?" She looks from Anya to Mordenkainen. "Who'd send his daughter at us? And you know her?"
 > >
 > > "I met her once, in her father's study," says Mordenkainen. "It's as odd to me as it is to you."
 >
-> The woman in the hat frowns at that and says nothing. Mordenkainen has turned back to Anya, and the silver-haired woman has come closer to listen.
+> The woman in the hat nods, and then stands there frowning at the packs on the floor. Mordenkainen has turned back to Anya, and the silver-haired woman has come closer to listen.
 >
 > > "How is your father?" he asks Anya.
 
@@ -453,25 +453,25 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 > >
 > > "Gently," Alustriel tells her. She leans closer to Daelilah. "Does your father know about this?"
 
-If Daelilah gives only her first name, Tasha finds the sword anyway. "That's Amanya's," she says. "Whose is it now?" If somebody tells her, read on from "So what are you doing here?" If Daelilah has the sword on her, leave out the search.
+If Daelilah gives only her first name, Tasha finds the sword anyway. "That's Amanya's," she says. "Whose is it now?" If somebody tells her, read on from "So what are you doing here?" If nobody does, go on to the next name. If Daelilah has the sword on her, leave out the search.
 
 #### Ismarkovich
 
 > [!readaloud]
 > > "Ismarkovich," Alustriel says back to Rudolph. "You are Ismark Kolyanovich's son. I know his name from a good many treaties."
 > >
-> > "So he's politics. He isn't one of them," says Tasha, but she doesn't leave it there. "He's Ireena Kolyana's brother, though, and she is." She has noticed Rudolph's ears. "He's human, too. Who's your mother?"
+> > "So he's politics. He wasn't one of the Wild Cards," says Tasha, but she doesn't leave it there. "He's Ireena Kolyana's brother, though, and she was." She has noticed Rudolph's ears. "And he's human, so who's your mother?"
 
 The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read the following aloud:
 
 > [!readaloud]
-> Tasha doesn't write it down. She looks from Rudolph to the rest of you, one at a time.
+> Tasha has her notebook out, and she doesn't write anything in it. She looks from Rudolph to the rest of you, one at a time.
 >
-> > "She was there," she says. "Dae Goltorah was there when they killed him. Did you know that those two had married?"
+> > "She was there," she says to Alustriel. "Dae Goltorah was there when they killed Strahd. Did you know that those two had married?"
 > >
 > > "No," says Alustriel. She has got up onto her knees and moved, so that she is between all of you and the archway.
 > >
-> > "Who knew that you'd be together?" Tasha asks you. "Think. Somebody must have."
+> > "Somebody must have known that you'd be together," Tasha tells you.
 
 If he doesn't say, Alustriel tells him that he needn't, and the two women don't find out tonight.
 
@@ -482,9 +482,9 @@ If it comes out that Ireena is Daelilah's mother, that Daelilah and Rudolph are 
 Tasha turns to Morana next, whether or not Morana has given her name. "And you?" she asks. "Who are your people?" She is looking for the pattern. If Morana says that her father served Strahd, read the following aloud:
 
 > [!readaloud]
-> > "Strahd's," says Tasha slowly. "So that's Barovia as well."
+> > "He was Strahd's," says Tasha slowly. "So that's Barovia as well."
 >
-> She and Alustriel look at each other over the top of Morana's head.
+> She and Alustriel look at each other past Morana.
 >
 > > "Nobody here thinks that it is any fault of yours," Alustriel says to Morana. "You are as safe in this house as the others are, and I mean to keep you so."
 
@@ -492,7 +492,7 @@ If Morana says nothing, Alustriel tells Tasha to let her alone, and Tasha does. 
 
 #### When It Adds Up
 
-Read this last, if at least two of the four heroes' names have come up. Change Tasha's list to match the ones that have. The two women need each other to think it through, and they forget for a moment that they aren't speaking.
+Read this last, if at least two of the four heroes' names have come up. Change Tasha's list to match the ones that have. If Rudolph gave his family name but not his mother's, she says "Ireena Kolyana's brother" in place of "Goltorah". If somebody has said already how the Academy came to send them, skip the box and use the first bullet below. The two women need each other to think it through, and they forget for a moment that they aren't speaking.
 
 > [!readaloud]
 > Tasha is walking up and down between the packs.
@@ -505,17 +505,17 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 > >
 > > "Never," Alustriel tells her. "I do not know what this is. I do not know what we have done, Tasha. I have brought them to the one house that he must not find, and I shall have to tell their parents."
 > >
-> > "And it's all Barovia, every bit of it." Tasha has swung around to Mordenkainen. "That's where you were when you..."
+> > "And it's all Barovia, every bit of it." Tasha has swung around to Mordenkainen. "You know the place better than we do, from when you..."
 > >
 > > "Tasha." Alustriel's voice cracks across the room. "That is enough."
 >
 > Tasha shuts her mouth, and the two of them look anywhere but at each other. Mordenkainen is at the desk, gathering up the loose paper. It takes Alustriel a moment to get her voice down before she turns back to you.
 >
-> > "How did you come to be together, when Vecna got hold of you?" she asks. "What were you doing there?"
+> > "How did you come to be together, when Vecna got hold of you?" she asks. "Where were you?"
 
-- **If a character explains:** Their parents run Van Richten's Academy, Lord Neverember wrote to it for its best graduates, and that is why these ones were beneath Neverwinter when the rite broke. Both women can see that it makes sense, and Alustriel sits back down. "That would do it," says Tasha. "I still don't like it." If somebody has told them this already, leave out Alustriel's last question.
+- **If a character explains:** Their parents run Van Richten's Academy, Lord Neverember wrote to it for its best graduates, Anya was his Court Wizard already, and that is why these ones were beneath Neverwinter when the rite broke. Morana joined them afterward. Both women can see that it makes sense, and Alustriel's shoulders come down. "That would do it," says Tasha. "I still don't like it."
 - **If nobody explains:** The question goes with them into the **Three Jars** Event.
-- **The truth:** That is all there is to it. Nobody chose them, Kas included, though he isn't sorry.
+- **The truth:** That is all there is to it. Nobody chose who would be beneath Neverwinter when the rite broke. Kas had his eye on Daelilah already, but he didn't put her there either, and he isn't sorry.
 - **Barovia:** Tasha nearly said that Mordenkainen was lost there once. Alustriel told her so in confidence. If a character asks, Alustriel says that it isn't hers to tell, and Mordenkainen says that it's old business. It comes out in the **Three Jars** Event.
 
 ### The First Questions
@@ -563,7 +563,7 @@ Read this last, if at least two of the four heroes' names have come up. Change T
 >
 > > "I don't. I've read about them, that's all. Strahd had been sitting in Barovia for centuries, and then a handful of people nobody had heard of killed him. Anyone who does what we do knows about that."
 > >
-> > "I have never met them either," says Alustriel, "and the first that they hear from me will be that I have their children, and that Vecna had a hold on them before I did."
+> > "I have never met them either," says Alustriel. "The first that they hear from me will be that I have their children, and that Vecna had a hold on them before I did."
 
 If Rudolph asks about his father, Alustriel answers him. "Only from the treaties," she says, "and from what people say of him. We have never met."
 
@@ -629,7 +629,7 @@ What Alustriel says about the portal is true, and she keeps her word on it. Mord
 
 ### Leaving It There
 
-Run this when the party's questions slow down. The row breaks off here, unfinished. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, but neither will be the first to say so. If the party's names made them forget it for a minute, they have both remembered. If nobody has explained why it was these ones, both of them are still thinking about it. Read the following aloud:
+Run this when the party's questions slow down. The row breaks off here, unfinished. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. She and Tasha are still hurt, but neither will be the first to say so. If the party's names made them forget it for a minute, they have both remembered. If the names came out and nobody explained why it was these ones, both of them are still thinking about it. Read the following aloud:
 
 > [!readaloud]
 > Alustriel gets to her feet. The hem of her gown is black with ink, and she doesn't seem to have noticed. She holds out a hand to whoever is nearest and says:
