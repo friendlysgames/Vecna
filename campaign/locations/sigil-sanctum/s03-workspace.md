@@ -76,7 +76,7 @@ Show the player the page that follows. To read it aloud as it was cast, leave ou
 >
 > The dark dome with the silver chimes is the *Chime of Exile*. It comes out of its cabinet in the **Three Jars** Event.
 >
-> A cupboard below the cabinets holds one *Potion of Healing*. Alustriel gives it to a character who lands hurt in the **Somebody Else's Wish** Event. If nobody needs it, it stays where it is.
+> A cupboard below the cabinets holds one *Potion of Healing*. Alustriel gives it to a character who lands hurt in the **Somebody Else's Wish** Event, once she knows that Vecna didn't send them. If nobody needs it, it stays where it is.
 
 If a character helps themselves to an item before Alustriel has offered, she has noticed. She brings it up the next time that they speak, and the item counts as that character's loan. Read the following aloud:
 
