@@ -15,7 +15,7 @@
 > #### What This Event Reads
 >
 > - **Ritsi Lost** means that four characters land here.
-> - **Ritsi Kept** means that five do, because Ritsi holds the Link too. Say "five" wherever a wizard says "four". Nothing else changes.
+> - **Ritsi Kept** means that five do, because Ritsi holds the Link too. Nothing else changes.
 >
 > #### Before the Session
 >
@@ -27,9 +27,9 @@
 >
 > - The three cast one *Wish* together tonight, meant to cut Vecna off from the network that feeds him. It cost them one 9th-level spell slot between them, and none of them is tired, weakened or worried.
 > - For a few moments nothing happened. They took it for a failure and began to argue, and then the party arrived in the room.
-> - Mordenkainen is Kas in disguise. He chose the wording, and he knew that it would never find Vecna and would take hold of whoever carries the Link. The party doesn't surprise him, and he covers that by being irritable and practical.
+> - Mordenkainen is Kas in disguise. He chose the wording, and he knew that it would never find Vecna and would take hold of whoever carries the Link. The party doesn't surprise him, and he covers that by being practical.
 > - Tasha blames the wording and blames him for it, and she is right. She thinks that he was careless. It hasn't crossed her mind that he meant it, and she doesn't suspect who he is.
-> - Alustriel defends him and means every word.
+> - Alustriel took his side before the casting. She takes it now, and she means it.
 > - He gives nothing away in this Event. A Wisdom (Insight) check finds a man who is cross at the delay, whatever the result. Magic that reads him finds a living human archmage.
 
 ### A Quiet Evening
@@ -47,253 +47,120 @@ The *Wish* takes every character in the same instant, however far apart they are
 
 ### In the Middle of a Row
 
-The party lands in **S3: Workspace**, on the floor between the desk and the cabinets. A character who was asleep is woken by the landing.
+The party lands in **S3: Workspace**, on the floor between the desk and the cabinets. The three wizards are on the far side of the desk. A character who was asleep is woken by the landing.
 
-The row runs in four stretches. Read them one at a time, and stop after each to see if anyone wants to speak or act. If a character does, go to **If Somebody Breaks In**, and then read the next stretch or go on to **Names**. The boxes describe the three by their looks until Alustriel gives their names.
+The row comes in three boxes. Stop after each to see if anyone wants to speak or act. If a character does, go to **If Somebody Breaks In**, and then read the next box or go on to **Names**. The boxes describe the three by their looks until Alustriel gives their names.
 
 Anya knows the bald man as soon as she sees him. Tell her player now who he is, as **Anya and Mordenkainen** below says.
 
 > [!readaloud]
-> You come down in a heap on a hard floor, all of you together, in a bright, high room full of cabinets. Beside you is an enormous desk with paper hanging off its edges, and three people are standing around it having a row.
+> You land in a heap on a hard floor, all of you together, in a high, bright room full of cabinets. An enormous desk stands over you with paper hanging off its edges. There are three people on the far side of it, and only one of them is talking.
 >
-> The one shouting is a tall woman with dark red hair, in a ragged dark cloak and a wide black hat with a crooked point. She is at the far corner, jabbing a pen at a sheet of paper. Behind the desk is a bald man with a waxed mustache and a pointed beard, dressed in blue up to the chin, with his gloved hands flat on the wood. The third has long silver hair and a pale blue gown. She stands on your side of the desk, and her back is to you.
+> She has dark red hair, a ragged dark cloak and a wide black hat with a crooked point, and she has shouted herself hoarse. At the end of the desk a bald man with a waxed mustache and a pointed beard, dressed in blue up to the chin, has gone back to reading a large sheet of paper. The third is a tall woman with long silver hair and a pale blue gown. She has stopped answering, and she is the one being shouted at. The woman in the hat is telling her:
 >
-> The woman in the hat is at the top of her voice:
->
-> > "Because he's not in it! He's all over the rest of the page, and he's not in the one line that does anything! I told you that at supper, and you didn't even look round, you just said leave it. So we left it, and what have we got? Fuck all!"
->
-> The bald man looks at the pen and says:
->
-> > "Put that down. It's the only copy."
->
-> The woman with the pen holds on to it.
->
-> > "I know it's the only copy, I wrote half of it! Look. There. 'Whatever he has a hold on.' What is that? That could be anything. That could be his bloody slippers!"
->
-> The silver-haired woman cuts in:
->
-> > "You agreed to those words, Tasha. We all three agreed to them, and your initials are at the bottom of the page."
->
-> The woman in the hat rounds on her:
->
-> > "I put my initials on it so I could go to bed! I'd said it and said it by then, and nobody was listening, and you were doing the face."
->
-> The woman in the pale gown answers:
->
-> > "I was listening to you. If that is a face, then I am sorry for it."
->
-> > "That one! You're doing it now!" shouts the woman in the hat.
+> > "No, because I did say. I said it before supper. I said that line has to say him, it's the only one that does anything, and it doesn't say him, it says whatever he's got a hold on, and that could be fucking anything. And you said you were sure it was fine. You were doing your letters. You didn't get up and look at it, you just said you were sure it was fine, so I thought, well, I've told them, and I went and had my supper. And then we cast it, and nothing happened, and now you're telling me it's nobody's fault."
 
-Pause, and then read the second stretch aloud.
+Pause, and then read the second box aloud.
 
 > [!readaloud]
-> Your belongings come after you. Packs, boots, blades and armor drop out of the empty air and crash down all around you, and something heavy clips the corner of the desk and sends the inkwell over. The woman in the hat looks over the desk and straight down at you, and goes on at the same pitch.
+> Your belongings come down after you. Packs, boots, blades and armor drop out of the empty air and crash onto the floor all around you, and something heavy clips the corner of the desk and sends the inkwell over. The bald man lifts his sheet of paper clear of the ink. The woman in the hat is still going. The silver-haired woman leans over to see what fell, and then she walks away in the middle of the other one's sentence and comes around the desk to you, straight through the ink.
 >
-> > "There! That, look, that's what it went and got! Is that him? Does that look like him to you? How many of them are there?"
+> She holds out a hand to whoever is nearest and says:
 >
-> The bald man has lifted the sheet clear of the ink. He runs his eye along the floor and says:
+> > "I am so sorry, I had no idea that there was anybody there. Is anything broken? Sit up slowly, and let me look at you. This is my house, and nobody in it is going to do you any harm."
 >
-> > "Four. Move that book, it's getting wet."
->
-> The woman in the hat leans right out over the desk.
->
-> > "Four! Out of everybody there is! What are you? What does he want with you? No, stay down, don't move, I want to see how you landed."
->
-> The silver-haired woman hasn't looked round. She says:
->
-> > "You will not speak to him like that. He has been very patient with you this evening, and I should like to hear his answer."
->
-> The woman in the hat snaps:
->
-> > "I'm not talking to him. Turn round."
->
-> The woman in the pale gown stays where she is.
->
-> > "I will, when you have lowered your voice."
->
-> The woman in the hat nods past her, at you, and says:
->
-> > "Alustriel. Behind you."
+> Behind her, the woman in the hat gets a few more words out and then stops.
 
-Pause again. The third stretch is Alustriel's.
+Pause again. In the third box Tasha comes to see what the spell has brought.
 
 > [!readaloud]
-> The silver-haired woman turns around. She looks at you, and at the boots and buckles spread across her floor, and the color comes up in her face.
+> The woman in the hat has come around the desk as well. She crouches down among your packs, picks up a boot and looks inside it. She has stopped shouting, and she asks you:
 >
-> > "Oh. Oh, I do beg your pardon. You have been down there the whole time, and I have been standing here with my back to you."
+> > "Is this all yours? Only it came down after you did, there was a gap. Have a look and see if it's missed anything. Or if there's something here that isn't yours, that'd be better."
 >
-> She comes straight to you across the spilled ink, and it soaks into the hem of the blue gown. She asks:
+> The silver-haired woman doesn't turn around. She says:
 >
-> > "Is anyone hurt? You are in no danger from any of us. I am so sorry. That spell was never meant for you."
->
-> The woman in the hat puts in:
->
-> > "It must have been, a bit, or it wouldn't have got them."
->
-> The silver-haired woman tells her:
->
-> > "Not now, please."
+> > "Please put that down."
 
-If nobody speaks, the row picks up where it left off. Read the fourth stretch aloud.
-
-> [!readaloud]
-> The woman in the hat has come around the desk as well. She picks one of your packs up by its strap, sniffs it, puts it back and asks:
->
-> > "Where were you, just now? When it got you. Were you all in the same place? You weren't, were you? So it didn't just grab a room, it went and... it knew which ones it wanted. How did it know which ones it wanted?"
->
-> The silver-haired woman tells her:
->
-> > "You may ask them when they have had a chair and something to drink, and only if they do not mind it."
->
-> The bald man interjects:
->
-> > "Put them in the parlor. We need the desk."
->
-> > "What for?" asks the woman in the hat.
->
-> The man in blue says:
->
-> > "The next one."
->
-> The woman in the hat throws up her hands.
->
-> > "The next one! Did you hear that? He's not even going to say it! He's going to stand there and tidy up!"
->
-> The silver-haired woman steps between them and says:
->
-> > "There is nothing for him to say. Three people cast that spell, and I will not have it laid at his door because the line happens to be in his writing."
->
-> The woman in the hat shouts around her:
->
-> > "But it is in his writing! If it was in mine I'd never hear the fucking end of it!"
->
-> The silver-haired woman lets her finish, and goes on:
->
-> > "You moved every book in my library without a word to me, Tasha, and I have not mentioned it once."
->
-> > "They were wrong! You had Carceri in with the cookery!" snaps the woman in the hat.
->
-> The woman in the pale gown replies:
->
-> > "I could always find it."
->
-> The bald man is mopping the desk with a cloth. He asks:
->
-> > "Where are the atlases?"
->
-> The woman in the hat turns on him:
->
-> > "With the maps! Where would you put them?"
+Nothing is missing, and nothing has come that isn't the party's. If a character checks and says so, Tasha is glad to know it.
 
 If somebody has spoken by now, go on to **Names**. If nobody has, use **If Nobody Says Anything**.
 
 ### If Somebody Breaks In
 
-Use whichever of these the characters' actions call for. None of them can turn into a fight.
+Use whichever of these the characters' actions call for. None of them can turn into a fight. If the party's belongings haven't landed yet, they come down now.
 
 #### A Character Speaks or Shouts
 
-> [!readaloud]
-> The woman in the hat flaps a hand at the other two and says:
->
-> > "Shut up, both of you, they're talking. What was that? Say it again."
->
-> The silver-haired woman says to you:
->
-> > "Do go on, please. We ought to have asked you before now."
->
-> The bald man cuts in:
->
-> > "Get up off the floor first."
+If a character speaks up over the first box, read the following aloud. From the second box on the three are listening, and Alustriel answers them directly.
 
-If the character asked a question, use **The First Questions**. If they were only telling the three to be quiet, it works for a moment, and Alustriel goes straight to **Names**.
+> [!readaloud]
+> The woman in the hat breaks off and leans out over the desk to find out who said that. The silver-haired woman is quicker. She comes around it to you and says:
+>
+> > "I beg your pardon. We were not expecting anybody, and we have been making a great deal of noise. Would you say that again? I only caught the end of it."
+
+If the character asked a question, use **The First Questions**. If they were only telling the three to be quiet, it works, and Alustriel goes straight to **Names**.
 
 #### A Character Draws a Weapon or Casts a Spell
 
 None of the three minds a drawn weapon or steps back from it. A spell that harms no one works as normal, and Tasha asks to see it again. If a character draws a weapon, read the following aloud:
 
 > [!readaloud]
-> The woman in the hat laughs out loud and comes closer to get a better look. She says:
+> The woman in the hat laughs, and comes closer to get a proper look at it. She says:
 >
-> > "Ha! Straight off the floor with it! Were you holding that, or did it come down after you? Let me see. What do you mostly use it on?"
->
-> The bald man interjects:
->
-> > "Not next to the cabinets."
->
-> The silver-haired woman tells you:
->
-> > "You may keep it in your hand, if you would rather. It does not trouble us."
+> > "Who did you think we were? No, keep it out, nobody minds. You were quick with that."
 
 If a character attacks, don't roll Initiative. Alustriel has a *Wall of Force* up before the blow lands, and it stands between the party and all three wizards. She stops a harmful spell with *Counterspell*, so its slot isn't expended. Nothing reaches the wizards, nobody is hurt, and none of them strikes back. It goes the same way however often a character tries. She lets the wall drop when they stop. Read the following aloud:
 
 > [!readaloud]
-> The air in front of you turns solid, and the sounds from the other side of it go flat and distant. You can see all three of them through it. The silver-haired woman has not raised her voice, and she says:
+> The air in front of you turns solid, and the sounds from the other side of it go flat and distant. You can see all three of them through it. The silver-haired woman lowers her hand and says:
 >
-> > "I shall leave this here until you have had a moment. Nobody on this side of it means you any harm, and I would like you to be sure of that before we talk."
->
-> The woman in the hat comes right up to it, peers through and asks:
->
-> > "What was that going to do? Did anyone see? Ask them what it was going to do!"
+> > "I would like you to stop now. You cannot get at us through this, and we are not going to do anything to you. I will take it down as soon as you are ready to talk, and you may shout at me then, if you want to."
 
 #### A Character Tries to Leave
 
 Nobody stops them. This room has no door to the street. The only way out is the open archway, and it leads to **S2: Parlor**. Read the following aloud:
 
 > [!readaloud]
-> The next room is a parlor full of deep old sofas, with a broad staircase going up on one side. On the other, ferns and flowers grow thickly indoors around a raised marble platform. The voices carry after you through the arch. The silver-haired woman calls:
+> The next room is a parlor full of deep old sofas, with a broad staircase going up on one side. On the other, ferns and flowers grow thickly indoors around a raised marble platform. The silver-haired woman calls after you through the arch:
 >
-> > "Do look round, you are quite free to. That is only the parlor. I was about to ask you into it."
->
-> The bald man says to her:
->
-> > "Leave them. Their packs are in here."
+> > "It is only the parlor, but go and look, by all means. You are not shut in. I will come and find you in a moment."
+
+She does, as soon as she has seen to the others. If the character stays in the parlor, the rest follow her in, and the Event goes on there from **Names**.
 
 #### A Character Is Badly Placed
 
-If a character has landed hurt, undressed, soaked or half asleep, the row stops until Alustriel has seen to them. She fetches a blanket from the parlor. Mordenkainen turns his back without being asked, and Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
+If a character has landed hurt, undressed, soaked or half asleep, everything else stops until Alustriel has seen to them. She fetches a blanket from the parlor. Mordenkainen turns his back without being asked, and Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
 
 > [!readaloud]
-> The silver-haired woman crouches down and holds out a thick gray blanket, with her own face turned away. She says:
+> The silver-haired woman crouches down with her face turned away and holds out a thick gray blanket. She asks:
 >
-> > "Here. You are in my house, and nobody will come near you until you say so. There is no hurry at all."
+> > "Did you hurt yourself? Here, put this around you. They will keep facing the other way for as long as you like."
 
 If the character is hurt, she takes a *Potion of Healing* from the cupboard in S3 and gives it to them. Read the following aloud:
 
 > [!readaloud]
-> The silver-haired woman uncorks a small bottle, holds it out and says:
+> The silver-haired woman pulls the cork out of a small bottle, puts the bottle in your hand and says:
 >
-> > "Drink this, please, all of it. Then sit where I can see you, and tell me if it has not helped."
+> > "Finish the bottle, if you can. If it still hurts after that, tell me, and I will see to it myself."
 
 #### If Nobody Says Anything
 
-The three run on until Tasha notices. Read the following aloud, and go on to **Names**.
+Alustriel doesn't press them. Read the following aloud, and go on to **Names**.
 
 > [!readaloud]
-> The woman in the hat breaks off and looks at you.
+> The silver-haired woman looks around at all of you and waits a little. Then she says:
 >
-> > "They've gone quiet. Have they been quiet the whole time? Is that us, or are they always like it?"
->
-> The silver-haired woman answers:
->
-> > "They are waiting for us to finish, and I think that we have."
->
-> The bald man says:
->
-> > "Then ask them who they are."
+> > "You need not say anything yet. I will tell you who we are, and you can make up your minds after that."
 
 ### Names
 
 > [!readaloud]
-> The woman in the hat opens her mouth to say more. The silver-haired woman lifts one hand to stop her, and says to you:
+> The bald man has gone back to his reading, and the woman in the hat is counting your packs. The silver-haired woman says to you:
 >
-> > "My name is Alustriel Silverhand, and this is my house. That is Tasha, and that is Mordenkainen. We have behaved very badly in front of you, and I apologize for it. Would you tell me what you are called?"
->
-> Tasha adds:
->
-> > "And where you were standing."
+> > "Will you tell me your names? I am Alustriel Silverhand. That is Tasha, and that is Mordenkainen, at the desk. They have been staying with me for some weeks now, and I am afraid that you came in on the worst of it."
 
-If a character gives a name, Alustriel says it back once to be sure that she has it right, and uses it from then on. If nobody does, she says, "Then keep it, and tell me when you would like to," and carries on just as kindly.
+If a character gives a name, Alustriel says it back once to be sure that she has it right, and uses it from then on. If nobody does, she says, "It will keep," and carries on just as kindly.
 
 > [!gamemaster]**Anya and Mordenkainen**
 >
@@ -306,16 +173,16 @@ If a character gives a name, Alustriel says it back once to be sure that she has
 If Anya says something to him about that day, or about her father, read the following aloud:
 
 > [!readaloud]
-> Mordenkainen leaves what he was doing and comes around the desk to stand in front of Anya. He says:
+> Mordenkainen puts the sheet down and comes around the desk to Anya. He says:
 >
-> > "Hyalma's daughter. Yes, in his study. That was a good question. What are you working on now?"
+> > "Stonepond. Yes, I remember what you asked me. And you kept at it, I see. What are you reading these days?"
 
 If her player answers, he hears all of it without interrupting. Read the following aloud:
 
 > [!readaloud]
-> Mordenkainen asks her:
+> Mordenkainen thinks about that, and tells her:
 >
-> > "Have you got that written down? Bring it to me later. I'd like to read it."
+> > "There are books in this house that you'll want, then. Find me later on and I'll show you where she keeps them."
 >
 > He nods to her and goes back to the desk.
 
@@ -323,11 +190,11 @@ If her player answers, he hears all of it without interrupting. Read the followi
 
 > [!social]**Three People in One House**
 >
-> Alustriel, Tasha and Mordenkainen have shared this house for weeks, and each of them is heartily sick of the other two. They want the same thing and could never go about it together. All three talk to the party at once, and any answer from one of them is likely to set off another.
+> Alustriel, Tasha and Mordenkainen have shared this house for weeks, and each of them is heartily sick of the other two. They want the same thing and could never go about it together. With strangers in the room they behave, more or less. They talk to the party and not much to each other.
 >
-> - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants nobody blamed and nobody frightened. She answers the person before she answers the question. The angrier she is, the more polite she gets, and she uses that to win.
-> - **Tasha** (Chaotic Neutral, she/her) hasn't had a result this interesting in weeks. She wants to know why the spell did what it did, and she asks the party more than she tells it. She can't bear to be soothed.
-> - **Mordenkainen** (Chaotic Neutral, Human, he/him) wants the party on its feet and the evening moving. He gives orders, answers in a line and won't discuss himself. He is Kas (Neutral Evil, Human vampire), and nothing here shows it.
+> - **Alustriel Silverhand** (Chaotic Good, Human, she/her) wants nobody blamed and nobody frightened. She is ashamed of what the party walked in on, and she is kind to the characters and short with Tasha. If a character asks her whose fault the spell was, she says that three people cast it.
+> - **Tasha** (Chaotic Neutral, she/her) hasn't had a result this interesting in weeks, and she asks the party more than she tells it. She also gives it her side of the row whenever she gets the chance. When something interests her she talks faster and lower.
+> - **Mordenkainen** (Chaotic Neutral, Human, he/him) reads the sheet and leaves the talking to the others. He is civil if a character speaks to him, and he won't discuss himself. He is Kas (Neutral Evil, Human vampire), and nothing here shows it.
 >
 > Conversation topics the three are willing to discuss include:
 >
@@ -342,88 +209,46 @@ If her player answers, he hears all of it without interrupting. Read the followi
 >
 > Alustriel answers:
 >
-> > "In my house, and the house is in Sigil. It is a city, and a safe enough one if you are careful."
->
-> Tasha leans in and asks:
->
-> > "Have you been? You haven't, have you? Don't look up when you go out. There's streets on the ceiling."
->
-> Alustriel corrects her:
->
-> > "There is no ceiling, Tasha."
->
-> Tasha shrugs.
->
-> > "Well, there's streets where it ought to be. I was sick in a flowerpot."
+> > "In Sigil. It is a city, and it is a very long way from wherever you were this evening."
 
 > [!qna]**Who are you?**
 >
-> Alustriel speaks for all three:
+> Tasha says:
 >
-> > "I was once High Mage of Silverymoon. Tasha knows more about demons than anyone I have ever met. Mordenkainen led the Circle of Eight, on Oerth, and he..."
->
-> Mordenkainen interrupts:
->
-> > "They've got my name. Move on."
->
-> Tasha tells you:
->
-> > "We're not friends, if that's what you're asking. She wrote to us, so we came. I thought it'd be a tenday."
->
-> Alustriel turns to her and says:
->
-> > "I think of you both as friends. I have told you so."
+> > "Wizards. I do demons, mostly. She was High Mage of Silverymoon for I don't know how long, and he ran the Circle of Eight, but that's on Oerth, so you won't have heard of it. We don't normally live like this. She wrote and asked me to come and help her with something, so I came, and that was weeks ago."
 
 > [!qna]**What did you do to us?**
 >
-> Tasha gets in first:
+> Tasha goes and takes the sheet of paper away from Mordenkainen. She tells you, on her way back with it:
 >
-> > "It was a *Wish*. One *Wish*, with three of us on it, and it was supposed to go after somebody else. Then it didn't do anything, and we thought that was that, and then it did you. I don't know why it's you. I'd really like to know why it's you."
+> > "It was a *Wish*. All three of us cast it, and it was for somebody else, it wasn't supposed to go anywhere near you. And it didn't do anything. We stood about for a bit. And I'd told them there was a line in it that was wrong, so we were having that out, and then there was a crash and it was you."
 >
-> Mordenkainen looks you over and says:
+> She holds the sheet out to whoever is nearest, with her finger on the place, and says:
 >
-> > "They're in one piece."
->
-> Tasha stares at him.
->
-> > "Is that it? You pull them halfway across the bloody planes, and that's all you've got to say to them?"
->
-> Alustriel cuts in:
->
-> > "We pulled them, all three of us. I am sorry for it, and if you find that anything is missing, or that anything hurts, I would like you to come to me about it."
+> > "You read it. Go on, only that line. Who would you say that was for?"
+
+If a character takes the sheet, **S3: Workspace** says what is on it. Vecna's name is there in several places, though not in that line. Once the character has read it, go to **The Question**. If nobody takes it, Tasha puts it back on the desk.
 
 > [!qna]**Can you send us home?**
 >
-> Alustriel says at once:
+> Alustriel says:
 >
-> > "Yes, of course. There is a portal in the next room, and it will take you back whenever you like. I will open it for you myself."
+> > "Yes, and tonight, if that is what you want. You only have to tell me, and I will open the portal for you. It is in the next room."
 >
-> Mordenkainen objects:
+> Mordenkainen looks up from the desk and says to you:
 >
-> > "Not tonight."
->
-> Alustriel answers him:
->
-> > "Tonight, if they ask me for it."
->
-> Mordenkainen shakes his head and says:
->
-> > "Sit them down first. Then ask them."
->
-> Tasha puts in:
->
-> > "Can I have them in between? I only want to look at them."
+> > "I'd hear what this was about first. You can still go home afterward."
 
-What Alustriel says about the portal is true, and she keeps her word on it. Mordenkainen's objection becomes a row of its own in the **Three Jars** Event, so don't play it out here. If a character asks to go this minute, Alustriel says that she will open the portal, and asks **The Question** on the way to it. The portal stands in S2, so the **Three Jars** Event then begins beside it.
+What Alustriel says about the portal is true, and she keeps her word on it. Mordenkainen doesn't want the party to go. That becomes a row of its own in the **Three Jars** Event, so don't play it out here. If a character asks to go this minute, Alustriel says that she will open the portal, and asks **The Question** on the way to it. The portal stands in S2, so the **Three Jars** Event then begins beside it.
 
 ### The Question
 
-Ask this when the party's own questions slow down, when a character asks who "he" is, or when somebody asks to leave. Read the following aloud:
+Ask this when the party's own questions slow down, when a character asks who "he" is or reads the sheet, or when somebody asks to leave. Read the following aloud:
 
 > [!readaloud]
-> Alustriel draws a chair out from the desk, but she doesn't sit in it. She says:
+> Alustriel waits until nobody else is talking. She says to you:
 >
-> > "There is something that I must ask you, and you need not answer. Has any of you ever had anything to do with Vecna? With him, or with the people who serve him?"
+> > "I should like to ask you something, and you may tell me that it is none of my business. That spell was meant for Vecna. Do you know the name? I wondered if he had ever done you any harm, or if his people had."
 
 None of the three has said his name until now. If a player chose a sound for the Link in **What the Eye Saw** or **The Tomb of the Exiles**, tell that player that it comes now.
 
@@ -432,65 +257,44 @@ None of the three has said his name until now. If a player chose a sound for the
 Run this if a character tells her about the cult in Neverwinter, the rite, the vision or the Link. Any one of them is enough. Read the following aloud:
 
 > [!readaloud]
-> For the first time since you landed, all three of them are quiet at once. Ink drips off the edge of the desk. Then Tasha's whole face lights up, and she says to Alustriel:
+> For the first time since you landed, none of the three has anything to say. Ink drips off the edge of the desk. Then Mordenkainen asks you:
 >
-> > "It worked. Oh, you're joking. It worked! He's got a hold on them! It went out and it got what he's got a hold on, and that's them, it did every single thing we told it to!"
+> > "Was anyone else with you when it happened?"
+
+He listens to whatever the characters tell him and asks nothing more. When they have answered, or if they don't, read the following aloud:
+
+> [!readaloud]
+> Tasha has sat down on the floor in front of you with the sheet across her knees. She isn't loud at all now, and she is talking very fast:
 >
-> She snatches the sheet off the desk and shakes it at Mordenkainen, who says:
+> > "So he's got a hold on you. Can you feel it? I mean now, is it there now? Because that's what it went for. We told it to get whatever he had a hold on, and it went all that way, and it left everybody else where they were and came back with you. It worked. I'd have sworn to you that it hadn't."
 >
-> > "Then we can use it."
->
-> Tasha shouts at him:
->
-> > "Don't you 'use it' me! It's a beautiful piece of work, and you pointed it at the wrong end of him! One word, that's all it wanted! It'd have gone straight down his throat! And you said... what was it you said? 'Leave it.' You said 'leave it'!"
->
-> Alustriel interrupts her:
->
-> > "Vecna has done these people some harm, and you are waving a piece of paper about."
->
-> > "I'm allowed to be pleased! I've been in this house for weeks!" Tasha says.
+> Alustriel is standing behind her. She hasn't said anything since you answered her.
 
 #### If Nobody Tells Her
 
 Run this if the characters lie, dodge the question or say nothing. Tasha doesn't call anyone a liar. She works it out from the spell. Read the following aloud:
 
 > [!readaloud]
-> Tasha has pulled the sheet toward her and is following a line of it with one inky finger. She says:
+> Tasha has the sheet in front of her again. She reads one line of it under her breath, goes back and reads it a second time, and then says to you:
 >
-> > "No, hang on, that can't be right. It doesn't just take whoever's nearest. It wants something he's got a hold on, it says so, it's in that horrible writing. So he's got a hold on you. He has, hasn't he? What is it? Is it on you, or is it in you?"
->
-> Alustriel cuts in:
->
-> > "They do not have to tell us that."
->
-> Tasha goes on, louder:
->
-> > "I know they don't have to, I'm only asking! But it worked! Do you see? It wasn't a dud at all, it worked!"
->
-> Mordenkainen says:
->
-> > "Then we can use it."
->
-> Tasha snaps at him:
->
-> > "You can shut up, it's still your bloody line and it's still wrong. It should have said him. I wrote it in for you!"
+> > "It must be something, though. It wouldn't have touched you otherwise. All it knows how to do is go and get whatever he's got a hold on, so if it's got you, then he has. Has anything odd happened to you lately? You might not have noticed. I don't know if you would."
+
+If a character tells her now, run **If a Character Tells Her**. If nobody does, she doesn't need them to, because the spell has told her.
 
 #### Leaving It There
 
-The row breaks off here, unfinished, and nobody has won it. Read the following aloud:
+The row breaks off here, unfinished, and nobody has won it. Tasha has forgotten about it for now. Alustriel has worked out what she will have to ask of the party, and she keeps that to herself until the **Three Jars** Event. Read the following aloud:
 
 > [!readaloud]
-> Alustriel takes the sheet out of Tasha's hand and lays it on the dry end of the desk. She says to you:
+> Tasha gets up and spreads the sheet out on the dry end of the desk. She calls over her shoulder:
 >
-> > "Come through and sit down, all of you, please. There is a good deal to tell you, and I would like you to be comfortable while you hear it."
+> > "Alustriel, come and look at this. It's done exactly what it says."
 >
-> Mordenkainen drops an inky cloth on the desk and walks out through the archway, saying:
+> Alustriel goes around the desk and reads the line that she is pointing to, and it takes her some time. Then she looks up and says to you:
 >
-> > "Bring your packs."
+> > "Will you let me find you something to eat? There is a thing that I have to tell you about. It will take a while, and I do not think that you will like it. The portal is in there too, so you can get up and go whenever you want."
 >
-> Tasha goes after him, holding on to her hat, and calls:
->
-> > "Where are you going? We haven't finished! Which bit of it did you think was good? No, go on, show me, I want to know which bit."
+> Mordenkainen has gone ahead through the archway. Tasha leaves the sheet where it is and asks you, on her way past, which of you it took first.
 
 ### Concluding the Event
 
