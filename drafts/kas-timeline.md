@@ -205,7 +205,7 @@ He leaves the sanctum for days at a time for "research". He is raising **The Amb
 
 At the reveal, the DM can remind the players of the tells they actually saw. Tick them off as they're used.
 
-- [ ] Ch. 2: the collar, when Alustriel asked how he was
+- [ ] Ch. 2: the old grievance Tasha threw at him, which he never answered
 - [ ] Ch. 3: the stillness at the portal
 - [ ] The Debt Collector: the full cup of tea
 - [ ] Ch. 4: "Good. Good."
