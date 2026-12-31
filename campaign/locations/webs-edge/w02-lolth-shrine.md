@@ -46,4 +46,4 @@ If Torkner puts his hands up, read the following aloud:
 > [!gamemaster]**What Changes Here**
 >
 > - **Watched:** Torkner asks who sent the party, and any answer will do. **The Two at Prayer** in the **Two at Prayer** Event has his words.
-> - **Empty:** The shrine is empty at **Raised**, once the two have left, or after the fight has ended by **The turn** or **Another way out**.
+> - **Empty:** The shrine is empty at **Raised**, once the two have left, or after the fight has ended by **The turn**. After **Another way out**, Makubli stays until she has talked with the party, and then she goes to **W10**.

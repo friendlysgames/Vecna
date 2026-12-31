@@ -8,6 +8,9 @@ tools:
   - Edit
   - Glob
   - Grep
+skills:
+  - adventure-reloaded
+  - foundry-journal
 ---
 
 You convert *Vecna: Eve of Ruin* remix text into Ember-style modular pages. Work from the repository root. The caller names the source file, line range, target folder and page format (for example, an NPC profile from the profiles file into an NPC page per `adventure-reloaded` File Type 7).

@@ -16,7 +16,7 @@
 > All of it is in **S2: Parlor**, at the low table.
 >
 > - **Three Jars on the Table** starts when the questions slow down.
-> - **Barovia** starts when Mordenkainen says that they should go.
+> - **Barovia** starts when the talk about the jars is over.
 > - **Whether to Ask** starts as soon as Barovia is over.
 > - **The Chime of Exile** starts once the party has said yes.
 >
@@ -91,9 +91,9 @@ If the party stayed in **S3: Workspace**, run the Event there, with the jars on 
 >
 > Alustriel and Tasha are still hurt. Alustriel is very polite to Tasha and brief with her, and Tasha mostly talks about her instead of to her.
 >
-> - **Alustriel** wants a yes or a no that is freely given. She'll tell them anything that she knows about the rite and the generals. She won't tell what Mordenkainen once told her about Barovia, until Tasha does it for her.
+> - **Alustriel** wants a yes or a no that is freely given. She'll tell them anything that she knows about the rite and the generals. She won't repeat what Mordenkainen once told her about Barovia, though Tasha will.
 > - **Tasha** wants to know whether Vecna noticed the *Wish*. She'll tell them how bad it is, and what the three don't know. She holds nothing back, and that includes things that aren't hers to tell.
-> - **Mordenkainen** wants the party on its way tonight. He'll tell them where he went and what he found there. He won't talk about himself, and he doesn't say that he won't.
+> - **Mordenkainen** wants the party on its way tonight. He'll tell them where he went and what he found there. He won't talk about himself, and he turns such questions aside without saying that he's doing it.
 >
 > Let the players ask as much as they like. When the questions slow down, or when someone asks where the party would have to go, run **Three Jars on the Table**.
 

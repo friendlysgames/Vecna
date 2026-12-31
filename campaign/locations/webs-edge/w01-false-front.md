@@ -62,7 +62,7 @@ When the first pair of doors opens, read the following aloud:
 > [!readaloud]
 > The two rusty doors swing apart together, smooth and silent on their hinges, and the sounds from the other side grow much louder.
 
-If the party is stuck and the two agents are dead or gone, the old sweeper opens the northeast doors from inside after ten minutes. He holds them while he sweeps the sill. Read the following aloud:
+If the party is stuck and the two agents are dead or gone, the old sweeper opens the northeast doors from inside after ten minutes. Read the following aloud:
 
 > [!readaloud]
 > The northeast doors swing open from the far side. An old, blind grimlock in a gray tunic stands between them with a broom. He puts his back to one door, holds the other with his foot and begins sweeping the sill.

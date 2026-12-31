@@ -131,7 +131,9 @@ All skill files live in `.claude/skills/`. Load a skill before doing its task; n
 
 ## Agents
 
-Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encounter-builder`, `prose-drafter`, `prose-polisher`, `journal-converter`, `rules-lookup`. They have been retargeted to this repo: the source adventure, the chapter layout and the Vecna rules. `source-researcher` and `consistency-checker` return exact quotes with file and line; reject reports that only paraphrase. `journal-converter` runs only when you ask for a conversion. The agents' own `model:` lines now apply, because the stale sonnet-4-6 pin in `.claude/settings.json` was removed.
+Defined in `.claude/agents/`: `source-researcher`, `consistency-checker`, `encounter-builder`, `prose-drafter`, `prose-polisher`, `journal-converter`, `rules-lookup`. They have been retargeted to this repo: the source adventure, the chapter layout and the Vecna rules. `source-researcher` and `consistency-checker` return exact quotes with file and line; reject reports that only paraphrase. `journal-converter` runs only when you ask for a conversion.
+
+**Skills are loaded, not requested** (user ruling, session 12, after briefs that told agents to skip their reading). Each writing, checking, encounter and conversion agent names its required skills in the `skills:` field of its file, so they should be in its context in full before it starts. That can fail without a word (it did in session 12), so every brief also lists them, with an order to read any that isn't there. A brief adds to them and never tells an agent to skip one. Write every brief with `python3 -I scripts/writing/brief.py write` or `check`, which fills in the voices, the facts, the standing rules and the Eight Habits, and then add what is to be written. An agent's report ends with one line for each skill, and a report without those lines goes back. The agents' own `model:` lines now apply, because the stale sonnet-4-6 pin in `.claude/settings.json` was removed.
 
 ---
 

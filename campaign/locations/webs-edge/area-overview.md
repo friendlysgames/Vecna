@@ -14,7 +14,7 @@ The rooms are cut from rough rock. Ceilings are 20 feet high and hung with stala
 
 ### Illumination
 
-There's no light in the house. A lamp doesn't give anybody away, because some visitors need one, but everyone in sight looks up at it.
+There's no light in the house. A lamp doesn't make anybody suspect, because some visitors need one, but everyone in sight looks up at it.
 
 ### Terrain
 
@@ -67,7 +67,7 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 |---|---|---|
 | **W1: False Front** | The cult's false robbers' den, with three locked sets of doors | **Watched**, **Raised**, Torkner's death |
 | **W2: Lolth Shrine** | Makubli and Torkner at prayer, shelves of offerings | **Watched**, **Raised**, the two leaving |
-| **W3: Summoning Chamber** | Grottenelle, her circle, her table | **The Demon Came**, **Grottenelle Knows**, **The Cult Is Split**, **Raised** |
+| **W3: Summoning Chamber** | Grottenelle, her circle, her table | **Watched**, **The Demon Came**, **Grottenelle Knows**, **The Cult Is Split**, **Raised** |
 | **W4: Corridor** | The doors to the lizards, open along one side to W3 | **Grottenelle Knows**, **Watched**, **Raised** |
 | **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Raised** |
 | **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Makubli's Word** gets the party in |

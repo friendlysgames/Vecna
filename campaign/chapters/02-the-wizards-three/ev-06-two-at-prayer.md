@@ -123,7 +123,7 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 >
 > She uses the statistics of an **Assassin**.
 >
-> - **Wants:** The party on her side against Torkner, and something got out of her prisoner before the council asks.
+> - **Wants:** The party on her side against Torkner, and something out of her prisoner before the council asks.
 > - **Knows:** The greeting that opens the doors, where the council sits, and that the prisoner is in the cells.
 > - **Won't say:** That Gertrude knows nothing. A character who reads her sees what she's afraid of, as **What Makubli Hides** says.
 
@@ -135,7 +135,7 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 >
 > - **Wants:** The council told about the burned caravan by somebody else.
 > - **Knows:** The raid, the mine twenty miles off, and the two people he has inside it.
-> - **Won't say:** Anything to the council about the caravan in his own name, because they'd say he's been nursing it. The party gets him to ask them for that by taking his side.
+> - **Won't say:** Anything to the council about the caravan in his own name, because they'd say he's been nursing it. If the party takes his side, he asks them to tell it.
 
 > [!qna]**Who's in the cells?**
 >
@@ -211,7 +211,7 @@ If nobody has remarked on the prisoner by the time the party turns to leave, rea
 > [!readaloud]
 > The duergar's voice goes up behind you.
 >
-> > "Hang about, you," he says to the hobgoblin. "Five weeks you've had that prisoner under lock and key, and I've not had one word out of you about it, so you can tell me now, with these stood here listening. What's she bloody said?"
+> > "Hang about, you," he says to the hobgoblin. "Five weeks you've had that prisoner locked up, and I've not had one word out of you. You can tell me now, while these are stood here. What's she bloody said?"
 >
 > The hobgoblin turns her back on everyone and starts tidying the shelves, moving the little bone idols about one at a time.
 

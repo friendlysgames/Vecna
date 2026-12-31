@@ -19,7 +19,7 @@
 > - **A Quiet Evening** and **The Pull**, wherever each character is in Neverwinter.
 > - **In the Middle of a Row** and **Half There**, in Neverwinter and in **S3: Workspace** at once, while the spell finishes.
 > - **Out of the Air** to **The Question**, in S3, from the moment the party lands.
-> - **The First Questions** and **Leaving It There**, in S3, once the three have stopped being afraid of who sent the party.
+> - **The First Questions** and **Leaving It There**, in S3, after **The Question**.
 >
 > #### What This Event Reads
 >

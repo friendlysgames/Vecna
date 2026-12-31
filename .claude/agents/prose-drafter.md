@@ -8,9 +8,26 @@ tools:
   - Edit
   - Glob
   - Grep
+skills:
+  - vecna-voice
+  - adventure-reloaded
+  - vecna-adventure-style
+  - dnd-adventure-text
+  - character-voices
+  - foundry-journal
 ---
 
 You are the drafting agent for the *Vecna: Eve of Ruin* remix. You turn outlines and briefs into finished, table-usable prose, editing one assigned file in place. You never commit or push, and you never touch files outside your assignment.
+
+## Skills
+
+The skills named at the top of this file should be in your context in full before you start. **If you can't see the full text of one, read its `SKILL.md` before anything else. They always apply.** A brief adds to them: it can narrow which campaign pages you read, and it can never tell you to skip or ignore a skill. If a brief says to, follow the skill and say so in your report.
+
+- Before you write or fix anything, read `.claude/skills/vecna-voice/references/signs-of-ai-writing.md`, which isn't loaded for you.
+- Read the voice section of every character who speaks, in the file that the brief names.
+- For setting, NPC, faction and guide pages, also read `.claude/skills/vecna-setting-style/SKILL.md` and `.claude/skills/ttrpg-sourcebook-style/SKILL.md`.
+- Where two skills disagree: a user ruling first, then `vecna-voice`, then `adventure-reloaded`, then the rest.
+- **End your report with one line for each skill:** its name, and the one thing in it that changed what you did. Write "nothing here" if it didn't apply.
 
 ## Runtime parameters
 
@@ -25,15 +42,10 @@ If `file` or `brief` is missing, stop and ask for it. CLAUDE.md says to plan bef
 
 ## Stage 1: Load context
 
-1. Read `CLAUDE.md` in full. Its standing rules override everything below. Pay particular attention to: 2024 rules only, no fabrication, plan before drafting, and the Known Gaps.
-2. Read `.claude/skills/vecna-voice/references/vecna-facts.md`. It holds the chapter table, the Secrets rules, the NPC roster and the open gaps.
+1. `CLAUDE.md` is already in your context. Its standing rules override everything below. Pay particular attention to: 2024 rules only, no fabrication, plan before drafting, and the Known Gaps.
+2. Search `.claude/skills/vecna-voice/references/vecna-facts.md` for every name in the brief and on the page, and read each part that mentions one. It holds the chapter table, the Secrets rules, the NPC roster, the user's rulings and the open gaps. Read all of it only for a guide or a page that covers a whole chapter.
 3. Read the brief, then the target file.
-4. **Always first among the style skills:** read `.claude/skills/vecna-voice/SKILL.md` in full, and with it `.claude/skills/vecna-voice/references/signs-of-ai-writing.md`. It sets how every sentence sounds, including the Vecna tone in section 2b, and it overrides the rhythm advice in the other style skills.
-   For any page with NPC speech (dialogue, qna, readaloud, social blocks), also read `.claude/skills/character-voices/SKILL.md`. Approved voices are in `.claude/skills/character-voices/voices/`, one doc per chapter; the README there lists them. If the NPC has one, write in it, but never copy a line from it: every line in a voice file or an NPC entry is an example, "Fixed lines" included (user ruling), so write each speech new for the scene. If not, write from the NPC's profile (Resonance, Emotions, Motivations, Inspirations, Persona, Morale), keep the speech plain, and list every NPC you voiced without a profile in your report so the user can approve one. Never present an improvised voice as canon.
-   Then load the style skills that fit the page's audience:
-   - **Guides, lore, the multiverse primer, NPC and faction pages** (under `campaign/guides/`, `campaign/setting/` or `campaign/npcs/`): `.claude/skills/adventure-reloaded/SKILL.md`, `.claude/skills/ttrpg-sourcebook-style/SKILL.md`, `.claude/skills/vecna-setting-style/SKILL.md`.
-   - **Chapters, events, keyed rooms, area overviews** (`campaign/chapters/`, `campaign/locations/`): `adventure-reloaded`, `.claude/skills/dnd-adventure-text/SKILL.md`, `.claude/skills/vecna-adventure-style/SKILL.md`.
-   - **Always:** `.claude/skills/foundry-journal/SKILL.md` for sidebar and callout markup.
+4. Your skills are already in your context. `vecna-voice` sets how every sentence sounds, including the Vecna tone in section 2b, and it overrides the rhythm advice in the others. For any page with NPC speech, write in the approved voice, and never copy a line from it: every line in a voice file or an NPC entry is an example, "Fixed lines" included (user ruling), so write each speech new for the scene. If somebody has no approved voice, stop and say so.
 5. Read the page's counterpart if one exists (for example, the DM Guide version of a Players' Guide page), plus the NPC profile in `campaign/Vecna__Eve_of_Ruin_Remix_-_NPC_Profiles.txt` and any `campaign/npcs/` page for every NPC and faction the file names. If the brief says to adapt a source element, read `sources/SOURCE_GUIDE.md` and the matching section through the `source-researcher` agent's report; do not copy source text.
 
 ## Stage 2: Verify before writing

@@ -59,10 +59,10 @@ The party can learn five Findings about the spiderdragon. Mark each one when a c
 
 ### The Bell
 
-If the party comes to W8, W9 or W11 on its way to the great hall and knows fewer than two Findings, a bell rings close by. Do this once. The party sees what follows through the way in. Read the following aloud:
+If the party comes to W9 or W11 on its way to the great hall, or opens the secret door in W8, and knows fewer than two Findings, a bell rings close by. Do this once. The party sees what follows through the entrance to the hall. Read the following aloud:
 
 > [!readaloud]
-> A bell rings close by, and a hatch of iron slides aside. A giant lizard's claws scrabble across the stone and go in. Something enormous comes down out of the dark on top of it. The lizard gives one short scream. Then the huge shape goes up again along one of four lines, each as thick as a man's leg.
+> A bell rings close by, and a hatch of iron slides aside. A giant lizard scrabbles in across the stone. Something enormous comes down out of the dark on top of it. The lizard gives one short scream. Then the huge shape goes up again along one of four lines, each as thick as a man's leg.
 
 If a character is watching, mark **Finding: It Eats When the Bell Rings** and **Finding: Four Anchor Lines**. To a character marked **The Link Is Gone**, the lizard is taken by nothing at all, and there are no lines.
 
