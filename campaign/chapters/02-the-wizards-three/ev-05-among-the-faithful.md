@@ -23,7 +23,7 @@
 The rooms have no set order. The **Web's Edge** pages hold each room's layout, people and checks. This Event sets the rules that cover the house as a whole.
 
 - **No clock.** The raid on the mine doesn't leave while the party is here. A room says so when something in it takes ten minutes or an hour.
-- **Resting.** The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** is where it left it when it returns.
+- **Resting.** The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
 - **Dark.** There's no light in the house. A lamp doesn't give anybody away, because some visitors need one, but everyone in sight looks up at it.
 - **Locks.** The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells are locked.
 
@@ -66,7 +66,7 @@ This is for you. Don't explain it to the players.
 
 ### Showing the Cult the Truth
 
-The party can tell one person whose web it is, or it can tell everyone.
+The party can tell one person whose web it is, or it can tell the council.
 
 - **One person:** A person who believes it loses sight of the web and stops serving it. That person tells nobody.
 - **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. **W7: Meeting Room** has the scene.
@@ -88,6 +88,8 @@ When **Cover** reaches **Raised**, read the following aloud:
 
 > [!readaloud]
 > A shriek goes up somewhere to the north. A second voice takes it up, then a third, and you hear feet running across stone. The hum in the rock climbs higher and higher until the dust on the floor begins to move.
+
+A character marked **The Link Is Gone** doesn't hear the hum, so leave the last sentence out for that player here too.
 
 At **Raised**, everybody who can fight is in W7 and W8. That is far too much for four characters of level 11. The way through W9 and the way through W11 are both empty. The spiderdragon is awake.
 
