@@ -150,6 +150,15 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 
 She is in the first cell, and she can fight, vouch for the party's Findings, or wait until it's over. Her secret opens to kindness, never to a bargain. After the hall she is going to the mine, with the party or without it.
 
+**Whether to tell her whose the beast is (agreed, session 12).** She thinks that it's Lolth's, so she can see it.
+
+- **They tell her before the fight:** If she believes it, she can't see the beast any more. She can still carry captives out or hold the doors.
+- **They say nothing:** She fights it beside them, with her club if they gave it back. **Ker-arach gets no extra Hit Points for this** (user: "If they're smart, reward them").
+- **Somebody says it during the fight:** She loses sight of the beast on the spot, and it can still hurt her. The others have to tell her where it is.
+- **They admit it afterward:** It lands hard, because she knows what keeping quiet can cost. She doesn't leave them. She wants to know what else they haven't told her.
+- **They never admit it:** Nothing punishes them.
+- **The players know the rule before they talk to her.** The DM tells them, so that nobody blinds an ally by accident.
+
 - **The party goes:** Event 7. She has to say aloud, to the people she failed, what she kept quiet. The two traitors call her a liar.
 - **It doesn't:** a short summary. If the council was broken, she arrives in time. If it wasn't, the mine falls and she dies in it. The party is told both odds before it chooses.
 
@@ -178,7 +187,7 @@ Party Power is 248 (four characters at level 11). Bruising is about 149, Bloody 
 | W7, without Fernitha | 180 | Bloody |
 | W12, Ker-arach | Bloody across both phases | See below |
 
-**The design is in `drafts/ker-arach-boss.md`, waiting for the user's approval.** **Ker-arach, two phases.** Built with `boss-design`, tested by simulation as Kevetta was, and shown to you before its page is written.
+**The design is in `drafts/ker-arach-boss.md`, approved.** **Ker-arach, two phases.** Built with `boss-design`, tested by simulation as Kevetta was, and shown to you before its page is written.
 
 | | Phase 1: On the Web | Phase 2: On the Ground |
 |---|---|---|
