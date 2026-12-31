@@ -213,4 +213,4 @@ The party meets the summoner of Web's Edge, whose rite won't work.
 
 ## Summary
 
-The cult's summoner has been reading the same rite for hours, and her candles won't light. She called the spiderdragon here in the first place, and her table is covered in drawings of its web.
+We found a very small woman standing on a box in the cult's house, reading a summoning rite. She wanted her chalk circle checked, because her candles wouldn't light.

@@ -44,7 +44,7 @@ If Torkner puts his hands up, read the following aloud:
 > [!gamemaster]**What Cover Changes**
 >
 > - **Trusted:** Nothing changes.
-> - **Watched:** After greeting the party, the duergar asks, "And who was it sent you down here?" Any answer will do.
+> - **Watched:** Torkner asks who sent the party, and any answer will do. **Two at Prayer** has his words.
 > - **Raised:** The shrine is empty.
 
 For the full sequence, refer to the **Two at Prayer** Event.
