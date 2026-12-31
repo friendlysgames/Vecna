@@ -20,9 +20,9 @@
 
 ### How the House Runs
 
-The rooms have no set order. The **Web's Edge** pages hold the rooms. This Event sets the rules that cover the house as a whole. The people whom the party can meet have Events of their own, listed under **Whom the Party Can Meet**.
+The rooms have no set order, and the **Web's Edge** pages describe each one. This Event gives the rules for the whole house. The people whom the party can meet have Events of their own, listed under **Whom the Party Can Meet**.
 
-- **No clock.** The raid on the mine doesn't leave while the party is here. A room says so when something in it takes ten minutes or an hour.
+- **No clock.** The raid on the mine doesn't leave while the party is here. Where something takes ten minutes or an hour, the room page says so.
 - **Resting.** The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
 - **Dark.** There's no light in the house. A lamp doesn't give anybody away, because some visitors need one, but everyone in sight looks up at it.
 - **Locks.** The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells are locked.
@@ -113,7 +113,7 @@ The party can learn two powerful secrets in Web's Edge.
 
 ### Concluding the Event
 
-The Event ends when a character steps into **W12: Sacred Web Hall**. Until then, the party can go back over any room and take as long as it likes.
+The Event ends when a character steps into **W12: Sacred Web Hall**. Until then, the party can go back over any room.
 
 > [!gamemaster]**Event Outcomes**
 >

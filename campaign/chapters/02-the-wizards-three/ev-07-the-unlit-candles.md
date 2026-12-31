@@ -18,7 +18,7 @@
 
 Read the box on the **W3** page first. That page also has the table, the circle, and the fight.
 
-Her circle is perfect. The rite fails because she stops in the middle to pray and waits for Lolth's answer, and it never comes. It never comes because the web, which is Vecna's, drinks up every prayer that's said in this house. A scrap of its gray silk lies under a glass on her table, and it shivers each time she prays. She has never seen it move, because she prays with her eyes shut.
+Her circle is perfect. The rite fails because she stops in the middle to pray and waits for Lolth's answer. No answer comes, because the web is Vecna's and drinks up every prayer said in this house. A scrap of its gray silk lies under a glass on her table, and it shivers each time she prays. She has never seen it move, because she prays with her eyes shut.
 
 When the party can first see her, read the following aloud:
 
@@ -30,16 +30,16 @@ She doesn't turn around when the party comes in. Read the following aloud:
 > [!readaloud]
 > The small woman keeps a finger on her page and speaks with her back to you.
 >
-> > "Mind the chalk. Are any of you any good with a circle? Come and check mine, because I've been over it that often I can't see it any more."
+> > "Mind the chalk. Are any of you any good with a circle? Come and check mine, because I've been over it that often I can't see it anymore."
 
 Then read one round of the rite going wrong:
 
 > [!readaloud]
-> She finds her place and reads on, giving every word the same weight.
+> She finds her place and reads on.
 >
 > > "By five points and five flames I open the floor. Mother of spiders, you who sit under all things, tell me that the way is yours and that I may use it."
 >
-> She shuts her eyes, folds her hands and waits. After a long moment she opens them and looks across at the candles, which are still unlit.
+> She shuts her eyes, folds her hands and waits. After a long moment she opens her eyes and looks across at the candles, which are still unlit.
 >
 > > "Hang on. Five candles, all stood an inch inside the point, all with new wicks... damn. Right, from the top."
 
@@ -89,7 +89,7 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 
 > [!qna]**What's wrong with it?**
 >
-> > "Don't know. Chalk's right, candles are right, and I've had every word back off the page twice. I don't know."
+> > "Don't know. Chalk's right, candles are right, and I've checked every word back against the page twice. I don't know."
 
 > [!qna]**How do we get through the doors?**
 >
@@ -97,7 +97,7 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 
 > [!exploration]**Reading Her**
 >
-> A character who makes a successful DC 14 Wisdom (Insight) check sees that she isn't worried about the circle. She's worried that nobody's listening.
+> A character who makes a successful DC 14 Wisdom (Insight) check sees that what frightens her is that nobody's listening to her prayers.
 
 ### Checking the Circle
 
@@ -108,7 +108,7 @@ A character who makes a successful DC 15 Intelligence (Arcana) check finds nothi
 >
 > > "Leave her out? You don't leave her out, it's her floor we're opening." She counts along the lines of the page with her thumb, and then counts them again. "Though it'd scan. It'd scan without. Stand back off the chalk."
 >
-> She reads it from the top to the bottom without a stop. One after another, all five candles light by themselves. The air inside the circle turns thick and brown, and a demon taller than two of you stands up out of the floor, clicking a huge pair of pincers. The woman nods.
+> She reads it from top to bottom without stopping. One after another, all five candles light by themselves. The air inside the circle turns thick and brown, and a demon taller than two of you stands up out of the floor, clicking a huge pair of pincers. The woman nods.
 >
 > > "There. Don't touch it, don't talk to it, and nobody step over that line."
 
@@ -124,7 +124,7 @@ If a character is caught reaching for the dagger on her table, read the followin
 She gives the dagger to anyone who has helped her, by finding what stops the rite or by showing her the silk. Read the following aloud:
 
 > [!readaloud]
-> She holds the dagger out by the blade, handle first.
+> She holds the dagger out to you, handle first.
 >
 > > "Here. It's good steel, I've tested it, and you've been more use than anyone else down here."
 
@@ -137,7 +137,7 @@ If a character tells her that the silk moves when she prays, she wants to see fo
 >
 > The small woman pulls the glass toward her until her nose is nearly on it. She prays again, this time with her eyes open, and the silk shivers from one end to the other. She stops, and it stops. She says, "The candles need trimming," in her ordinary voice, and it lies still. She whispers two words of a prayer, and it jumps.
 >
-> > "Every time. So it's going in there. I say it, and that has it, before it's got anywhere." She taps the table beside the glass. "And where's it go after that? It's not stopping in a scrap that size. It goes back up the line, to whatever's on the end."
+> > "Every time. So my praying's going in there. I say it, and that thing has it before it's got anywhere." She taps the table beside the glass. "And where's it go after that? It's not stopping in a scrap that size. It goes back up the line, to whatever's on the end."
 >
 > She stands very still on her box.
 >
@@ -150,9 +150,11 @@ If a character tells her whose web it is, she believes it, because it fits what 
 >
 > > "Who's had it? It was just in here. Which one of you took it?"
 >
-> To you the silk is still there, stuck to the side of the glass beside her fingers. She goes through the whole thing once more, slowly, running a fingertip round the inside and then over the cloth underneath. Her finger passes straight across the silk.
+> To you the silk is still there, stuck to the side of the glass beside her fingers. She searches once more, slowly, running a fingertip round the inside and then over the cloth underneath. Her finger passes straight across the silk.
 >
 > > "There's nothing in it..."
+
+For a character marked **The Link Is Gone**, leave out the parts of that box where the silk can be seen.
 
 From now on she can't see or feel the silk. Don't explain this to the players, and she has no explanation either.
 
@@ -160,7 +162,7 @@ If nobody tells her whose web it is, she goes back to her book with the glass in
 
 ### What She Does Next
 
-She wants the thing on the end of the web dead. She's no friend of the party and no kinder than before: she's been made a fool of. **Cover** doesn't move, and these things are now fixed:
+She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now fixed:
 
 - **The north way:** She holds the north way into the great hall for the party, with the glabrezu.
 - **The demon:** If it isn't here yet, she reads the rite once more without the prayer, and it comes. Mark **The Demon Came**.
@@ -168,7 +170,7 @@ She wants the thing on the end of the web dead. She's no friend of the party and
 - **The beast:** She won't fight it, and she says that she wouldn't be able to find it.
 
 > [!readaloud]
-> > "Every day for six months I've stood on this box and said thank you to it," the small woman says, without raising her voice. "I want it dead. That doesn't make us friends, and getting yourselves out again is your own lookout. I'll have the north way shut behind you. Don't ask me in after it, though. I had my finger on that silk and couldn't feel it, so I'd not be able to find the rest."
+> > "Every day for six months I've stood on this box and said thank you to it," the small woman says quietly. "I want it dead. That doesn't make us friends, and getting yourselves out again is your own lookout. I'll hold the north way behind you. Don't ask me in after it, though. I had my finger on that silk and couldn't feel it, so I'd not be able to find the rest."
 
 If a character says that the web is Vecna's without showing her the silk, read the following aloud:
 
@@ -186,7 +188,7 @@ If there's nothing for it to tell, read the following aloud when a character fir
 > [!readaloud]
 > The demon looks down at you over its pincers and speaks in a deep voice, sounding bored.
 >
-> > "So many little people, and not one of you worth the bending down."
+> > "So there are more little people down here. I'd have to bend right down to do anything about you, which is too much trouble."
 
 If it sees through a character and she doesn't know about the web, read the following aloud:
 

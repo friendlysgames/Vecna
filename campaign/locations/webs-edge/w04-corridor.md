@@ -9,7 +9,7 @@
 When the party comes in, read the following aloud:
 
 > [!readaloud]
-> A short corridor runs east to a pair of heavy iron doors. The floor is worn smooth, and long drag marks run along it toward those doors. The middle of the left-hand wall is open onto another chamber. There's a smell of raw meat, and it's coming from under the iron doors.
+> A short corridor runs east to a pair of heavy iron doors. The floor is worn smooth, and long drag marks run along it toward those doors. The middle of the north wall is open onto another chamber. A smell of raw meat comes from under the iron doors.
 
 If the summoner is still at work, read the following aloud as well:
 
