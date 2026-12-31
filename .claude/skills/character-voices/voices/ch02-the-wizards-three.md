@@ -95,13 +95,13 @@ Slow, short, plain sentences with gaps between them. She answers the question sh
 
 ## Fernitha
 
-**The hired sword** is warm and lazy, gets your name early, uses it, and talks cheerfully about her price. She flirts with everybody: whoever she's working with, the servants, strangers, whoever has just threatened her. She's superb at it. She knows how she looks and takes her time about it, and the other person usually enjoys it. She pays attention to what somebody has actually got, such as their hands or their terrible hat. She stands a bit too close and leaves the door open for them to flirt back or laugh it off. It's useful to her too, since somebody who's being flirted with isn't looking at the papers on the wall. She's amused, direct and British, and she really does like people.
+**The hired sword** is warm and lazy, terrific company, and talks cheerfully about her price. She enjoys a room full of people as a gambler enjoys a full table. She gets your name early, because contracts are written with names, and she remembers it. She flirts with everybody: whoever she's working with, the servants, strangers, whoever has just threatened her. She's superb at it. She knows how she looks and takes her time about it, and the other person usually enjoys it. When she admires somebody's hands or their terrible hat, she's working out what they're worth to her. She stands a bit too close and leaves the door open for them to flirt back or laugh it off, and meanwhile they aren't looking at the papers on the wall. She's amused, direct and British. She keeps a bargain to the letter and doesn't lie about the terms, but if nobody asks about the catch, she lets them sign and compliments the signature.
 
-**The officer** drops the endearments and the bargaining, speaks formally enough to sound sworn to something, and lets her disgust show. She doesn't flirt at all. When she changes over, the flirting stops in the middle of what she's doing.
+**The officer** is colder than the act and more dangerous. She's disciplined and exact, absolutely loyal to Zariel and the war, and contemptuous of anybody who's no use. She drops the endearments and the bargaining, speaks formally enough to sound sworn to something, and lets her disgust with the demons show. She doesn't flirt at all. When she changes over, the flirting stops in the middle of what she's doing. What she says sounds perfectly reasonable, which is why it's frightening.
 
 - **Under pressure:** the sword offers a deal and pulls up a chair. The officer just refuses, in a full sentence.
-- **Alone with somebody she respects:** she won't haggle, and tells them something true about what they're walking into.
-- **Flirting, the limits:** she doesn't push anybody who isn't enjoying it, she drops it at once with somebody frightened or hurt, and it's never crude or explicit. No innuendo that needs explaining, and no polished lines.
+- **Alone with somebody she respects:** she won't haggle, and tells them something true about what they're walking into. It's competence that she respects, and nothing else.
+- **Flirting, the limits:** she never pushes anybody who isn't willing, since what isn't given freely is worth nothing to a devil. With somebody frightened or hurt she drops it at once and makes them an offer, because that's when people say yes. It's never crude or explicit. No innuendo that needs explaining, and no polished lines.
 - **With demons:** she doesn't flirt. She can't make herself, and a sharp character might notice.
 - **The officer isn't Alustriel.** She's formal, and she still uses contractions. Her sentences are orders and questions.
 - **Never:** takes offense at being called bought while she's the sword, or jokes about loyalty once she's the officer.
@@ -116,8 +116,8 @@ Slow, short, plain sentences with gaps between them. She answers the question sh
 
 *As the officer, examples:*
 
-- *Muddy road:* "Take your hand off my arm, please. I can walk perfectly well. Stay on your own side."
-- *New recruit:* "Don't take his money. He'll want things from you afterward, and you'll find it hard to refuse. Is there anyone at home? I can get you there."
+- *Muddy road:* "We can't carry him and still make the crossing by dark. Give his water to somebody who can walk, and his boots, if they fit anyone. Sit him where he can see the road, and if he's alive when we come back through, we'll collect him."
+- *New recruit:* "You're easy to like, so I'm giving you the prisoners. Take them their food, sit with them a while, let them tell you about home. At the end of the week I'll want to know which two are fondest of each other, so write it down if you think you'll forget."
 
 *The charmer was approved by the user (session 12), out of three, and the user then asked for more flirting. The change from one side to the other has to be heard at the table: it comes when somebody tells her whose web it is.*
 
