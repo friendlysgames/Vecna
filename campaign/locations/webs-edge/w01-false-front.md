@@ -26,7 +26,7 @@ When the party comes in, read the following aloud:
 > - **Spotting it:** A character within 5 feet who makes a successful DC 18 Intelligence (Investigation) check sees that a stone is fake and trapped.
 > - **Has seen one go off, or casts *Detect Magic*:** The character automatically succeeds.
 > - **Touching:** A creature that touches a ruby makes a DC 20 Dexterity saving throw, taking 54 (12d8) Lightning damage on a failed save, or half as much on a successful one.
-> - **Once each:** Each trap goes off once. It can't be disarmed.
+> - **Once each:** Each trap goes off once, and it can't be disarmed. The cult sets it again between visitors.
 > - **Setting it off safely:** *Mage Hand* or a thrown stone does it.
 >
 > The first character who works out that the rubies are trapped, or sets one off safely, gains Heroic Inspiration. The party earns this once.
@@ -62,10 +62,10 @@ When the first pair of doors opens, read the following aloud:
 > [!readaloud]
 > The two rusty doors swing apart together, smooth and silent on their hinges, and the sounds from the other side grow much louder.
 
-If the party is stuck and the two agents are dead or gone, the old sweeper opens the northeast doors from inside after ten minutes. Read the following aloud:
+If the party is stuck and the two agents are dead or gone, the old sweeper opens the northeast doors from inside after ten minutes. If the party has seized or hurt him, it's Roltharni instead. Read the following aloud:
 
 > [!readaloud]
-> The northeast doors swing open from the far side. An old, blind grimlock in a gray tunic stands between them with a broom. He puts his back to one door, holds the other with his foot and begins sweeping the sill.
+> The northeast doors swing open from the far side. A blind grimlock in a gray tunic stands between them with a broom. He puts his back to one door, holds the other with his foot and begins sweeping the sill.
 
 > [!gamemaster]**What Changes Here**
 >

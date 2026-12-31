@@ -87,6 +87,6 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 
 This is for you. Don't explain it to the players.
 
-Inside the house, only the great hall, W8 and Grottenelle's table have silk. When somebody nearby knowingly tells a lie, it glows and gives a thin, high hum, quite unlike the low one in the rock. Outside the great hall, it doesn't react to a lie from anyone who carries **Vecna's Link**.
+Inside the house, only the great hall, W8 and Grottenelle's table have silk. When somebody within 30 feet of it knowingly tells a lie, it glows and gives a thin, high hum, quite unlike the low one in the rock. Outside the great hall, it doesn't react to a lie from anyone who carries **Vecna's Link**.
 
 **Among the Faithful** says who can see the silk.

@@ -206,7 +206,7 @@ If a character then tells Torkner that the prisoner knows nothing, read the foll
 >
 > > "Right. He went for a walk. You never saw nothin', I never saw nothin', and I owe you one. Ask us whatever you like about this place, only keep your trap shut after."
 
-Makubli now answers anything the party asks about the house, and they have **Makubli's Word**. **Cover** doesn't move, and nobody comes looking for Torkner.
+Makubli now answers anything the party asks about the house, and they have **Makubli's Word**, even if they took Torkner's side before. **Cover** doesn't move, and nobody comes looking for Torkner.
 
 If nobody has remarked on the prisoner by the time the party turns to leave, read the following aloud:
 

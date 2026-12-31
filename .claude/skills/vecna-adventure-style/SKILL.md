@@ -80,7 +80,7 @@ H3 headings are in-fiction names, never mechanical labels: `### The Hospitality 
 
 Ember's workhorse sentence (over 1,100 uses in the corpus):
 
-> **Any character who** [trigger action] **and makes a successful** [check] **check** [learns / determines / recalls / notices] [the fact].
+> **A character who** or **Any character who** [trigger action] **and makes a successful** [check] **check** [learns / determines / recalls / notices] [the fact].
 
 Adapted to 2024 notation:
 
