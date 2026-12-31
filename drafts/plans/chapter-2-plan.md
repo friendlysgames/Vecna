@@ -106,7 +106,7 @@ The party are trained monster hunters, so the beast can be studied. Each Finding
 | It feels through the web and barely sees | The bones, the servants' habits, Gertrude | Staying off the strands hides the party from it |
 | It eats when the bell rings | The lizards, the pantry | The party chooses when it feeds, and strikes while it does |
 | Four anchor lines hold up the web | The mission hall, the summoner's drawings | Cutting them brings the web down and ends phase 1 sooner |
-| It keeps some prey alive in the silk | The cells, the servants, the dead elf | The living can be cut free first, which removes its healing in phase 2 |
+| It keeps some prey alive in the silk | The cells, the servants, the dead elf | Half of the living can be cut free first, which leaves it only one place to drink from in phase 2 |
 | The web isn't Lolth's | The hall's voices, Grottenelle's failed prayers, Fernitha | Proof for the cult |
 
 Fire destroys the web quickly and kills whoever is still alive in it. The text warns of that before anyone can do it.
@@ -180,8 +180,8 @@ Party Power is 248 (four characters at level 11). Bruising is about 149, Bloody 
 | | Phase 1: On the Web | Phase 2: On the Ground |
 |---|---|---|
 | Type | Hunter | Juggernaut |
-| What it always does | Strikes from the strands, then climbs out of reach | Hits hard and drinks from the living cocoons to heal |
-| What players can use | It goes for whoever last touched the web. Cut the anchors and it falls | Free or guard the cocoons and it can't heal |
+| What it always does | Comes down from the web to strike, and climbs away up an anchor line when a second character hits it | Pins somebody, rears up, crashes down on the spot, and drinks from the living cocoons to heal |
+| What players can use | It goes for whoever last touched the web. Cut or guard the anchors and it can't get away | Free or guard the cocoons and it can't heal |
 
 It never speaks. When it falls, the web lets go of the voices it was carrying, and one is Raina's: the third secret.
 
