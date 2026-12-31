@@ -37,7 +37,7 @@ A character at the **W1** end of the alcove hears them with no check. Read the f
 >
 > The hobgoblin bows very low over her folded hands.
 >
-> > "Oi, you've missed your bit. Get it said, she's listenin', and have a look at the dust on them shelves while you're down there."
+> > "Oi, you've missed your bit. Get it said, she's listenin'."
 
 ## The Two at Prayer
 
@@ -50,7 +50,7 @@ The two notice the party when a character shows a light, says something or steps
 >
 > The duergar climbs to his feet a knee at a time, scowling.
 >
-> > "The Spider Queen smiles on you, and you'll not let her put words in your mouth. She's burnt the food going to a mine we're meant to be raiding, without asking me, who has people inside it."
+> > "The Spider Queen smiles on you, and you'll not let her put words in your mouth. She's burnt the food going to a mine we're meant to be raiding, without asking me, when it's my people inside it."
 
 Then read the part that matches the party's way in.
 
@@ -73,7 +73,7 @@ Then read the part that matches the party's way in.
 > [!readaloud]
 > The hobgoblin walks right past the duergar to look at the rope and whoever is tied up in it.
 >
-> > "These talk, do they? What've they told you? Go on, how d'you get 'em goin'? Is it the feet? We've got one downstairs could do with whatever you're doin'."
+> > "These talk, do they? What've they told you? Go on, how d'you get 'em goin'? Is it the feet? We've got one locked up could do with whatever you're doin'."
 
 **Unseen.** If the party stays off the floor without a light or a word, the two carry on praying and arguing. A party that they do notice hears the greetings above, and its **Cover** starts at **Watched**.
 
@@ -84,7 +84,7 @@ Everyone who comes into the shrine leaves something: a drop of blood, a trinket,
 > [!readaloud]
 > The duergar looks from the shelves to your empty hands.
 >
-> > "You'll leave her something before you go. I don't care what. I left a good buckle the first time, and it cost me ninepence."
+> > "You'll leave her something before you go. I don't care what. I left a good buckle the first time, and it cost me nine coppers."
 
 > [!qna]**Who's in the cells?**
 >
@@ -115,7 +115,7 @@ The party can promise one of them, but never both. Whoever hears them promise th
 **Takes Makubli's side.** She's pleased, and she wants something for it: the party talks to her prisoner and gets something out of Gertrude before the council asks. Mark **Makubli's Word**. The guard in **W5: Guardian Chamber** lets them into the cells.
 
 > [!readaloud]
-> > "Knew you was sound," says the hobgoblin, and drops her voice about halfway. "Do us a favour, then. Get down them cells before that lot up north start askin', and have somethin' out of her. Anythin', I don't care if it's her mum's name. Please? Tell the guard Makubli sent you."
+> > "Knew you was sound," says the hobgoblin, and lowers her voice, though not by much. "Do us a favor, then. Get down them cells before that lot up north start askin', and have somethin' out of her. Anythin', I don't care if it's her mum's name. Please? Tell the guard Makubli sent you."
 >
 > The duergar turns his back on all of you and kneels down again.
 >
@@ -124,7 +124,7 @@ The party can promise one of them, but never both. Whoever hears them promise th
 **Takes Torkner's side.** He wants the council to hear about the caravan from somebody else. Mark **Torkner's Word**. The council in **W7: Meeting Room** takes the party for hired swords without a question.
 
 > [!readaloud]
-> > "The council needs to hear about that caravan, and it had better not come from me," says the duergar. "They'll say I've been nursing it, which I have, for five bloody weeks. You tell them. Say Torkner sent you."
+> > "Somebody's got to tell the council that she set fire to that food caravan, and it had better not be me," says the duergar. "They'll say I've been nursing it, which I have, for five bloody weeks. You tell them. Say Torkner sent you."
 >
 > The hobgoblin spits on the floor.
 >
