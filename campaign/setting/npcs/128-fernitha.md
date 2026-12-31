@@ -8,7 +8,7 @@
 > - **Featured in:** **The Wizards Three** (Chapter 2), **The Dragon Queen's Pride** (Chapter 8), **The Underdark and Web's Edge**.
 > - **Stat block:** **Erinyes** (CR 12).
 
-Fernitha is a lawful evil erinyes who sells her sword to the cult at Web's Edge. She wears black armor and a tall horned helm, folds red feathered wings behind her, and smiles widely. In the council room (area W7) she is planning a raid on a mine of deep gnomes with **Jolera Hartoph** and the orc mages **Bromtok** and **Shiroktu**, with the point of her sword resting on the table and papers pinned all over the wall behind her. She has built the raid to fail, and she says it's a lovely plan. She flirts with nearly everybody she meets and she is very good at it. She is also still one of Zariel's officers. She knows that the web isn't Lolth's, but she doesn't know that it is Vecna's.
+Fernitha is a lawful evil erinyes who sells her sword to the cult at Web's Edge. She wears black armor and a tall horned helm, folds red feathered wings behind her, and smiles widely. In the council room (area W7) she is planning a raid on a mine of deep gnomes with **Jolera Hartoph** and the orc mages **Bromtok** and **Shiroktu**, with the point of her sword resting on the table and papers pinned all over the wall behind her. She has built the raid to fail, and she says it's a lovely plan. She flirts with nearly everybody she meets and she is superb at it. She is also still one of Zariel's officers. She knows that the web isn't Lolth's, but she doesn't know that it is Vecna's.
 
 ## Background
 
@@ -22,7 +22,7 @@ Windfall wants to know whether Vecna's other works are on schedule without askin
 
 ## Personality
 
-Fernitha as the hired sword is warm, lazy and nosy, and she really does like people. She gets a name early and uses it, and she is cheerful about what she costs. She flirts with the assassin she is planning a raid with, with the servants, with the party and with whoever has just threatened her. She takes her time over it, and the other person usually enjoys it. She notices what somebody has actually got, such as their hands, their nerve or their terrible hat, stands a bit too close, and leaves the door open for them to flirt back or laugh it off. It is useful to her too, since somebody who is being flirted with isn't looking at the papers on the wall.
+Fernitha as the hired sword is warm, lazy and nosy, and she really does like people. She gets a name early and uses it, and she is cheerful about what she costs. She flirts with the assassin she is planning a raid with, with the servants, with the party and with whoever has just threatened her. She is superb at it. She knows how she looks and takes her time about it, and the other person usually enjoys it. She notices what somebody has actually got, such as their hands or their terrible hat. She stands a bit too close and leaves the door open for them to flirt back or laugh it off. It is useful to her too, since somebody who is being flirted with isn't looking at the papers on the wall.
 
 If somebody isn't enjoying it, she doesn't push. With somebody frightened or hurt she drops it at once, and she is never crude or explicit. She can't stand demons and can't make herself flirt with one, which a sharp character might notice.
 
@@ -67,7 +67,8 @@ The officer doesn't flirt at all. When Fernitha learns whose web it is, the flir
 - **Signature phrases:** "What's your name, then?" "Deal?"
 - **Never:** As the sword she takes no offense at being called bought, and she is never crude. As the officer she never flirts or jokes about loyalty. She doesn't flirt with demons.
 - **Sample lines:**
-  - *The sword, in a tavern:* "Shift your coat up, I want to sit there. Look at your arms! What do you do, lift things? Hang on, I'll get us a drink. What's your name, then?"
-  - *The sword, over cards:* "Davy, sweetheart, you've got a king up your sleeve. No, leave it, I won't make a fuss. You've lovely hands, did you know that? Give us half and I never saw it. Deal?"
+  - *The sword, caught being stared at:* "It's all right, you can stare. I would. Now what's your name? I want to try it out."
+  - *The sword, sitting down by a stranger:* "I've been over there with some very dull people, and you've got a lovely mouth. I'd like to sit here and look at it for a bit. Do you mind?"
+  - *The sword, to a card cheat:* "I'm not going to tell them. But after this you're buying me a drink, and you're going to show me how you did that. Are you blushing?"
   - *The officer, on a muddy road:* "Take your hand off my arm, please. I can walk perfectly well. Stay on your own side."
   - *The officer, to a new recruit:* "Don't take his money. He'll want things from you afterward, and you'll find it hard to refuse. Is there anyone at home? I can get you there."
