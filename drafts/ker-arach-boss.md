@@ -147,5 +147,5 @@ At 0 Hit Points, or when the fourth line goes, the web tears loose and brings it
 - **Defense.** AC 17 and 184 Hit Points in phase 1, where CR 11 expects 17 and 190. AC 15 once it's on the floor, which is the Hunter's weakness.
 - **Healing.** If nobody frees or guards the captives, it undoes 40% of the party's damage in phase 2. The template asks for 25% to 40%.
 - **Damage each round.** Phase 1 is about 95 over three rounds if everything lands on different targets. Phase 2 is about 65: 20 for the pin and 66 for the crash from its second turn on, against one target each. CR 11 expects 80.
-- **Danger to one character.** Pin Down and Crash Down on the same person average 86, enough to drop anyone but Daelilah from full. It takes a whole round in which nobody gets them clear.
+- **Danger to one character.** Pin Down and Crash Down on the same person average 86 if the save fails. In the simulation that drops Morana (80 Hit Points) from full. Rudolph's Evasion and Anya's ward keep them up, and Daelilah has 97. It takes a whole round in which nobody gets them clear.
 - **Source.** The published Spiderdragon (CR 11, AC 17, 152 Hit Points) has the breath, the bite, the claws and the webbing. The two templates give the rest.
