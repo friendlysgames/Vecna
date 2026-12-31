@@ -14,7 +14,7 @@ The rooms are cut from rough rock. Ceilings are 20 feet high and hung with stala
 
 ### Illumination
 
-There's no light in the house. A lamp doesn't make anybody suspect, because some visitors need one, but everyone in sight looks up at it.
+There's no light in the house. A lamp doesn't make anybody suspicious, because some visitors need one, but everyone in sight looks up at it.
 
 ### Terrain
 
@@ -45,7 +45,7 @@ The party can't rest inside the house. It can take a Short Rest in the passage o
 
 ### Enemies
 
-Nobody attacks the party on sight. **Cover** decides how the house treats it, and each room has its own fight.
+Nobody attacks the party on sight. **Cover** decides how the house treats it, and the fights are on the room pages.
 
 ### The Ways Through
 
