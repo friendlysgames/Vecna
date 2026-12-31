@@ -93,6 +93,30 @@ Slow, short, plain sentences with gaps between them. She answers the question sh
 
 *What her secret must contain: Rockzanna told her that two of the camp's leaders belong to the cult and mean to kill every miner who won't convert. Gertrude promised to say nothing, and said nothing, and then her caravan died.*
 
+## Fernitha
+
+**The hired sword** is warm and lazy, gets your name early, uses it, and talks cheerfully about her price. She flirts with everybody: whoever she's working with, the servants, strangers, whoever has just threatened her. She's good at it, it's easy and unhurried, and it's fun for whoever it's aimed at. She pays attention to what somebody has actually got (their hands, their nerve, their terrible hat), stands a bit too close, and leaves the door open for them to flirt back or laugh it off. It's also a tool, because people who are being flirted with don't look at the papers on the wall. She's warm, amused, direct and British, and she really does like people.
+
+**The officer** drops the endearments and the bargaining, speaks formally enough to sound sworn to something, and lets her disgust show. She doesn't flirt at all. It stops in the middle, and that's how the table hears the change.
+
+- **Under pressure:** the sword offers a deal and pulls up a chair. The officer refuses in a full sentence and doesn't offer anything.
+- **Alone with somebody she respects:** she won't haggle, and tells them something true about what they're walking into.
+- **Flirting, the limits:** she doesn't push anybody who isn't enjoying it, she drops it at once with somebody frightened or hurt, and it's never crude or explicit. No innuendo that needs explaining, and no polished lines.
+- **With demons:** she doesn't flirt. She can't make herself, and it's the one thing that a sharp character might notice.
+- **Never:** takes offense at being called bought while she's the sword, or jokes about loyalty once she's the officer.
+
+*As the hired sword, examples:*
+
+- *Tavern:* "Shift your coat, I'm sitting here. Look at the arms on you, what do you do all day, throw barrels? No, don't tell me, let me get a drink in and guess. What's your name, then? Go on, I'm nosy."
+- *Card game:* "Davy, sweetheart, there's a king up your sleeve. I've been watching your hands all night, they're very nice, that's how I saw. Half the pot and I never noticed. Deal?"
+
+*As the officer, examples:*
+
+- *Muddy road:* "Take your hand off my arm. I've put up with that from a lot of people because I had to, and I don't have to with you. Walk on your own side."
+- *New recruit:* "Don't take his money. I mean it. Once you've had it he'll think he can ask you for anything, and you'll hear yourself saying yes. I can get you home. Have you got people there?"
+
+*The charmer was approved by the user (session 12), out of three, and the user then asked for more flirting. The change from one side to the other has to be heard at the table: it comes when somebody tells her whose web it is.*
+
 ## Ylellith
 
 Quiet and exact, like a servant with the run of a great house. She corrects people. She speaks to Ker-arach more gently than to anyone, and she doesn't seem to notice what it costs her.
