@@ -20,20 +20,10 @@
 
 ### How the House Runs
 
-The rooms have no set order, and the **Web's Edge** pages describe each one. This Event gives the rules for the whole house. The people whom the party can meet have Events of their own, listed under **Whom the Party Can Meet**.
+The rooms have no set order, and the **Web's Edge** pages describe each one. The people whom the party can meet have Events of their own, listed under **Whom the Party Can Meet**.
 
 - **No clock.** The raid on the mine doesn't leave while the party is here. Where something takes ten minutes or an hour, the room page says so.
-- **Resting.** The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
-- **Dark.** There's no light in the house. A lamp doesn't give anybody away, because some visitors need one, but everyone in sight looks up at it.
-- **Locks.** The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells are locked.
-
-### The Ways Through
-
-Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: Corridor** are open to each other, so the party can cross between the first two.
-
-- **North:** W3 leads to **W8: Mission Hall**, which has **W7: Meeting Room** beside it. A secret door at the east end of W8 opens into the hall.
-- **East:** W4 leads to **W9: Fodder Chamber**, whose far doors open into the hall.
-- **South:** **W5: Guardian Chamber** has the cells of W6 behind it. From W5, **W11: Passageway** runs straight into the hall, past **W10: Barrack of the Faithful**.
+- **The house itself.** The **Web's Edge Area Overview** has the light, the locks, resting, the ways to the great hall and where the silk is.
 
 ### Inside the House
 
@@ -67,11 +57,19 @@ The party can learn five Findings about the spiderdragon. Mark each one when a c
 | **It Keeps Some Prey Alive** | Some of the people it has taken are still living. | W6, W10 | The party can get three of the living out first. |
 | **The Web Isn't Lolth's** | The web gives what it gathers to Vecna, and Lolth gets none of it. | W3, Sril in W6, Fernitha in W7, W8 | The party can split the cult. |
 
+### The Bell
+
+If the party comes to W8, W9 or W11 on its way to the great hall and knows fewer than two Findings, a bell rings close by. Do this once. The party sees what follows through the way in. Read the following aloud:
+
+> [!readaloud]
+> A bell rings close by, and a hatch of iron slides aside. A giant lizard's claws scrabble across the stone and go in. Something enormous comes down out of the dark on top of it. The lizard gives one short scream. Then the huge shape goes up again along one of four lines, each as thick as a man's leg.
+
+If a character is watching, mark **Finding: It Eats When the Bell Rings** and **Finding: Four Anchor Lines**. To a character marked **The Link Is Gone**, the lizard is taken by nothing at all, and there are no lines.
+
 ### The Silk
 
 This is for you. Don't explain it to the players.
 
-- **Where it is.** Inside the house, only the great hall, W8 and Grottenelle's table have silk. When somebody nearby knowingly tells a lie, it glows and gives a thin, high hum, quite unlike the low one in the rock. Outside the great hall, it doesn't react to a lie from anyone who carries **Vecna's Link**.
 - **Who sees it.** The cult can see the web because they take it for Lolth's. **Vecna's Link** in the DM Guide gives the rule on who can see a general. Let the players work out what that means here.
 - **The Link Is Gone.** A character with this mark can't see the silk, hear it or perceive it in any other way.
 

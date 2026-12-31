@@ -2,14 +2,13 @@
 
 > [!gamemaster]**The False Front**
 >
-> W1 measures 40 feet across and about 105 feet from north to south, with rough walls and a 20-foot ceiling hung with stalactites. There's no light here or anywhere else in Web's Edge. The iron door from the passage is in the middle of the west wall.
+> W1 measures 40 feet across and about 105 feet from north to south. The iron door from the passage is in the middle of the west wall.
 >
 > The cult has dressed this cave to look like an old robbers' den that everyone has given up. The five skeletons are two dwarves, an elf, a gnome and a tiefling. They were adventurers who got this far decades ago, and the cult laid them out here.
 >
 > - **W2: Lolth Shrine** opens off the southwest corner with no door. If the two agents are still there, a low chant comes from it.
 > - **The three pairs of doors:** The northeast pair leads to **W3: Summoning Chamber**, the east pair to **W4: Corridor** and the southeast pair to **W5: Guardian Chamber**.
 > - **Going out:** The iron door opens from inside with a push.
-> - **The Link Is Gone:** Nothing changes in this room.
 
 When the party comes in, read the following aloud:
 
@@ -25,6 +24,7 @@ When the party comes in, read the following aloud:
 > Both rubies are glass, fixed to the floor and trapped.
 >
 > - **Spotting it:** A character within 5 feet who makes a successful DC 18 Intelligence (Investigation) check sees that a stone is fake and trapped.
+> - **Has seen one go off, or casts *Detect Magic*:** The character automatically succeeds.
 > - **Touching:** A creature that touches a ruby makes a DC 20 Dexterity saving throw, taking 54 (12d8) Lightning damage on a failed save, or half as much on a successful one.
 > - **Once each:** Each trap goes off once. It can't be disarmed.
 > - **Setting it off safely:** *Mage Hand* or a thrown stone does it.
@@ -36,7 +36,7 @@ If a ruby goes off, read the following aloud:
 > [!readaloud]
 > A blue-white bolt leaps out of the red stone with a crack that bangs around the whole cave. Dust sifts down from the stalactites, and a sharp, burnt smell spreads from the spot.
 
-The bang brings the two agents from **W2** to look, if they're still there. Everybody who comes here has touched a ruby once, so the agents are amused, and **Cover** doesn't move. A party that was unseen until now has been seen, and its **Cover** starts at **Watched**.
+The bang brings the two agents from **W2** to look, if they're still there. Everybody who comes here has touched a ruby once, so the agents are amused, and **Cover** doesn't move. A party that was unseen until now has been seen, and its **Cover** starts at **Watched**. Run **The Two at Prayer** in the **Two at Prayer** Event.
 
 > [!exploration]**The Three Pairs of Doors**
 >
@@ -62,10 +62,15 @@ When the first pair of doors opens, read the following aloud:
 > [!readaloud]
 > The two rusty doors swing apart together, smooth and silent on their hinges, and the sounds from the other side grow much louder.
 
-> [!gamemaster]**What Cover Changes**
+If the party is stuck and the two agents are dead or gone, the old sweeper opens the northeast doors from inside after ten minutes. He holds them while he sweeps the sill. Read the following aloud:
+
+> [!readaloud]
+> The northeast doors swing open from the far side. An old, blind grimlock in a gray tunic stands between them with a broom. He puts his back to one door, holds the other with his foot and begins sweeping the sill.
+
+> [!gamemaster]**What Changes Here**
 >
-> - **Trusted:** Nothing changes.
 > - **Watched:** A blind servant sits beside the iron door and listens to everyone who goes by.
 > - **Raised:** All three pairs of doors stand open, and nobody's here. Tell the players that the doors are open when they come in.
+> - **Makubli killed Torkner:** He's in a barrel by the wagon.
 
-For the full sequence, refer to the **Among the Faithful** Event.
+Run **Inside the House** in the **Among the Faithful** Event when the party first gets past the doors.

@@ -1,0 +1,92 @@
+# Web's Edge: Area Overview
+
+> [!gamemaster]**Area Map Context**
+>
+> Web's Edge is the cult's house. The party comes in from the passage, through the iron door in the middle of the west wall of **W1: False Front**. **The Iron Door** Event sets **Cover** there. **Among the Faithful** runs the party's time inside, and **Two at Prayer**, **The Unlit Candles**, **The Cells** and **The War Council** hold its scenes. **The Sacred Web Hall** Event begins at W12.
+
+## Gameplay Details
+
+The areas of Web's Edge have the following features unless a room says otherwise.
+
+### Levels & Elevation
+
+The rooms are cut from rough rock. Ceilings are 20 feet high and hung with stalactites, except in W9 and W12, where they're 50 feet high.
+
+### Illumination
+
+There's no light in the house. A lamp doesn't give anybody away, because some visitors need one, but everyone in sight looks up at it.
+
+### Terrain
+
+The doors are iron, and they turn on oiled hinges without a sound. Only the doors between W4 and W9 scrape, because they drag on the floor. The air is cool and very still, and it smells of incense and raw meat. A low hum runs through the rock and never stops. A character marked **The Link Is Gone** doesn't hear it.
+
+*Nondetection* covers the whole house.
+
+### Locks
+
+The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells are locked.
+
+### Resting
+
+The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
+
+### Inhabitants
+
+**Living in the house:**
+
+- **Grottenelle Stonecutter**, the high summoner.
+- Three blind grimlock servants in gray tunics: the old sweeper, Roltharni and Sharlotte. None of them ever speaks.
+
+**Visiting:** Makubli Khee, Torkner Ironteeth, Fernitha, Jolera Hartoph, Bromtok and Shiroktu.
+
+**Guards:** Maaltok at the cells, and Ylellith at the web.
+
+**Prisoners:** Gertrude and Sril Brayspoke.
+
+### Enemies
+
+Nobody attacks the party on sight. **Cover** decides how the house treats it, and each room has its own fight.
+
+### The Ways Through
+
+Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: Corridor** are open to each other, so the party can cross between the first two.
+
+- **North:** W3 leads to **W8: Mission Hall**, which has **W7: Meeting Room** beside it. A secret door at the east end of W8 opens into the hall.
+- **East:** W4 leads to **W9: Fodder Chamber**, whose far doors open into the hall.
+- **South:** **W5: Guardian Chamber** has the cells of W6 behind it. From W5, **W11: Passageway** runs straight into the hall, past **W10: Barrack of the Faithful**.
+
+### What Carries
+
+- A fight in W2 isn't heard.
+- A fight or a shout in W3 is heard in W4, W7 and W8.
+- Whatever happens in W1 is heard by whoever is in W2.
+
+### Rooms at a Glance
+
+| Room | What is there | What changes it |
+|---|---|---|
+| **W1: False Front** | The cult's false robbers' den, with three locked sets of doors | **Watched**, **Raised**, Torkner's death |
+| **W2: Lolth Shrine** | Makubli and Torkner at prayer, shelves of offerings | **Watched**, **Raised**, the two leaving |
+| **W3: Summoning Chamber** | Grottenelle, her circle, her table | **The Demon Came**, **Grottenelle Knows**, **The Cult Is Split**, **Raised** |
+| **W4: Corridor** | The doors to the lizards, open along one side to W3 | **Grottenelle Knows**, **Watched**, **Raised** |
+| **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Raised** |
+| **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Makubli's Word** gets the party in |
+| **W7: Meeting Room** | The war council | **Raised**, **The Cult Is Split** |
+| **W8: Mission Hall** | Silk, and a secret door to the hall | **Raised**, **The Cult Is Split** |
+| **W9: Fodder Chamber** | Four giant lizards | **Raised** (no people) |
+| **W10: Barrack of the Faithful** | Five bedrolls | The two agents come here when they leave W2 |
+| **W11: Passageway** | A great heap of bones | **Raised** (no people) |
+| **W12: Sacred Web Hall** | Ker-arach, Ylellith | **Raised**, **The Cult Is Split** |
+
+### What Changes Everywhere
+
+- **Raised:** Everyone who can fight is in W7 and W8. W1's doors stand open. W9 and W11 are empty of people.
+- **The Cult Is Split:** The two sides fight in W7 and W8, and the rest of the house is empty of the cult.
+
+### The Silk
+
+This is for you. Don't explain it to the players.
+
+Inside the house, only the great hall, W8 and Grottenelle's table have silk. When somebody nearby knowingly tells a lie, it glows and gives a thin, high hum, quite unlike the low one in the rock. Outside the great hall, it doesn't react to a lie from anyone who carries **Vecna's Link**.
+
+**Among the Faithful** says who can see the silk.

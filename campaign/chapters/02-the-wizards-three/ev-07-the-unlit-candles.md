@@ -11,6 +11,12 @@
 >
 > At **Raised**, she's in **W7: Meeting Room** with the council and this Event doesn't happen.
 >
+> #### Where It Happens
+>
+> - **The Rite**, in **W3: Summoning Chamber**: when the party comes in or crosses **W4**.
+> - **The Silk**, at her table.
+> - **The Demon**, once it has come.
+>
 > #### What This Event Reads
 >
 > - **Cover**, which changes how she greets the party. The **W3** page says how.
@@ -19,6 +25,8 @@
 Read the box on the **W3** page first. That page also has the table, the circle, and the fight.
 
 Her circle is perfect. The rite fails because she stops in the middle to pray and waits for Lolth's answer. No answer comes, because the web is Vecna's and drinks up every prayer said in this house. A scrap of its gray silk lies under a glass on her table, and it shivers each time she prays. She has never seen it move, because she prays with her eyes shut.
+
+### The Rite
 
 When the party can first see her, read the following aloud:
 
@@ -54,9 +62,13 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 
 > [!social]**Grottenelle Stonecutter**
 >
-> Deep gnome high summoner (Chaotic Evil) :: A brisk, exact craftswoman who trusts what she has counted and measured herself.
+> Grottenelle Stonecutter (Chaotic Evil, Svirfneblin, she/her) :: A brisk, exact craftswoman who trusts what she has counted and measured herself.
 >
 > She uses the statistics of a **Mage**. She'll talk as long as nobody touches the chalk, and she keeps working while she does it. The **W3** page says what happens if somebody does, and has the fight.
+>
+> - **Wants:** Another pair of eyes on her circle.
+> - **Knows:** The web's shape and measurements, the raid and the password.
+> - **Won't say:** That the first circle went wrong, and that nobody answers her. The silk gives her away, and so does **Reading Her**.
 
 > [!qna]**What are you calling, and what for?**
 >
@@ -98,10 +110,19 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 > [!exploration]**Reading Her**
 >
 > A character who makes a successful DC 14 Wisdom (Insight) check sees that what frightens her is that nobody's listening to her prayers.
+>
+> - **Has seen her pray and look at the candles:** The character automatically succeeds.
 
 ### Checking the Circle
 
-A character who makes a successful DC 15 Intelligence (Arcana) check finds nothing wrong with the circle, and sees that the rite would work with the prayer left out. If a character says so, read the following aloud:
+> [!exploration]**The Rite on the Page**
+>
+> A character who makes a successful DC 15 Intelligence (Arcana) check finds nothing wrong with the circle, and sees that the rite would work with the prayer left out.
+>
+> - **Has seen the silk shiver while she prays:** The character has Advantage on this check.
+> - **Can cast a spell that summons a creature:** The character has Advantage on this check.
+
+If a character says that the prayer should be left out, read the following aloud:
 
 > [!readaloud]
 > The small woman takes her finger off the page for the first time.
@@ -129,6 +150,11 @@ She gives the dagger to anyone who has helped her, by finding what stops the rit
 > > "Here. It's good steel, I've tested it, and you've been more use than anyone else down here."
 
 ### The Silk
+
+If nobody has remarked on the silk by the time the party turns to leave, read the following aloud:
+
+> [!readaloud]
+> Behind you, the small woman starts the rite again. When she reaches the prayer, the upturned glass rattles against the table. She puts her hand flat on it, with her eyes still shut. The rattling stops when she stops.
 
 If a character tells her that the silk moves when she prays, she wants to see for herself. Read the following aloud:
 
@@ -165,7 +191,7 @@ If nobody tells her whose web it is, she goes back to her book with the glass in
 She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now fixed:
 
 - **The north way:** She holds the north way into the great hall for the party, with the glabrezu.
-- **The demon:** If it isn't here yet, she reads the rite once more without the prayer, and it comes. Mark **The Demon Came**.
+- **The demon:** If it isn't here yet and the chalk is whole, she reads the rite once more without the prayer, and it comes. Mark **The Demon Came**.
 - **The raid:** She calls off the demon's part in it, because she needs it herself.
 - **The beast:** She won't fight it, and she says that she wouldn't be able to find it.
 
@@ -178,6 +204,12 @@ If a character says that the web is Vecna's without showing her the silk, read t
 > > "And how d'you know that?" she asks. "No, I'm not having your word for it. Bring me something I can check."
 
 If the party does nothing here, she goes on reading, and the rite never works.
+
+What each choice closes:
+
+- **Help her with the rite:** The demon is with the council in **W7**, and in any fight here.
+- **Ruin the circle:** No demon comes for anyone, so she holds the north way alone.
+- **Show her the silk:** The raid loses its demon.
 
 ### The Demon
 
