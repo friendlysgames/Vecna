@@ -14,13 +14,13 @@ When the party comes in, read the following aloud:
 > [!readaloud]
 > A pentagram in white chalk covers most of the floor, with a stubby unlit candle standing at each of its five points. The room smells of brimstone and burnt sugar. In the southwest corner there's a table under a cloth patterned with spiders, heaped with books and papers, with a box on the floor in front of it.
 
-**Among the Faithful** has the scene with Grottenelle.
+**The Unlit Candles** Event has the scene with Grottenelle.
 
 ## On the Table
 
 > [!exploration]**What Lies on It**
 >
-> - A *Dagger +2* that she uses to trim candlewicks. A character takes it unnoticed with a successful DC 13 Dexterity (Sleight of Hand) check. On a failure, she tells them to put it back. **Among the Faithful** has her words, and says when she gives it away.
+> - A *Dagger +2* that she uses to trim candlewicks. A character takes it unnoticed with a successful DC 13 Dexterity (Sleight of Hand) check. On a failure, she tells them to put it back. **The Unlit Candles** has her words, and says when she gives it away.
 > - Oils and incense worth 500 gp.
 > - Her drawings of the web.
 > - A scrap of gray silk under an upturned glass. To a character marked **The Link Is Gone**, the glass is empty.
@@ -99,4 +99,4 @@ A character who answers in Grottenelle's voice makes a DC 14 Charisma (Deception
 > - **Watched:** She asks who sent the party before she asks for help with the circle. The name of anyone in the house will do.
 > - **Raised:** She has skipped the prayer in the rush, and the glabrezu is here. Both are in **W7** with the council. The table is as she left it.
 
-For the full sequence, refer to the **Among the Faithful** Event.
+For the full sequence, refer to **The Unlit Candles** Event.

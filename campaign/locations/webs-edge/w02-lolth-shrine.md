@@ -16,7 +16,7 @@ When a character can see into the alcove, read the following aloud:
 >
 > Everyone who comes into the shrine leaves something: a drop of blood, a trinket, a coat button. Leaving anything at all is enough. A character who refuses, or who walks out without leaving anything, has insulted Lolth, and **Cover** gets one step worse.
 
-**Among the Faithful** has the scene with the two agents.
+The **Two at Prayer** Event has the scene with the two agents.
 
 > [!hazard]**The Shrine Fight**
 >
@@ -47,4 +47,4 @@ If Torkner puts his hands up, read the following aloud:
 > - **Watched:** After greeting the party, the duergar asks, "And who was it sent you down here?" Any answer will do.
 > - **Raised:** The shrine is empty.
 
-For the full sequence, refer to the **Among the Faithful** Event.
+For the full sequence, refer to the **Two at Prayer** Event.
