@@ -70,7 +70,7 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 ***Legendary Resistance (1/Day).*** If Ker-arach fails a saving throw, it can choose to succeed instead.
 
-***Quarry.*** When a creature other than Ker-arach touches or damages the web or one of its anchor lines, that creature becomes Ker-arach's quarry until another creature does so or until the end of Ker-arach's next turn.
+***Quarry.*** When a creature other than Ker-arach touches or damages the web or one of its anchor lines, or knowingly tells a lie aloud in the hall on its turn, that creature becomes Ker-arach's quarry until another creature does so or until the end of Ker-arach's next turn.
 
 ***Reactive.*** Ker-arach can take up to three Reactions per round but only one per turn. If an effect would prevent it from taking Reactions, it instead loses one of them until the start of its next turn.
 
@@ -108,7 +108,7 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 >
 > Over the course of combat, Ker-arach will prioritize:
 >
-> - **Its quarry.** It comes down beside whoever touched the silk last, bites that character, and claws the two nearest to them. If it has no quarry, it goes for whoever damaged it last.
+> - **Its quarry.** It comes down beside whoever touched the silk or lied last, bites that character, and claws the two nearest to them. If it has no quarry, it goes for whoever damaged it last.
 > - **Pluck** before anything else, every turn that it has a quarry. It attacks the quarry while they're Prone.
 > - **Snare** when it has no quarry, on somebody it didn't attack.
 > - **Silk Barb** in place of a Claw attack when fewer than three characters are in reach.
@@ -195,6 +195,7 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 - **Size.** A cavern 100 feet square and 50 feet high. The web is a round sheet 60 feet across that fills the middle of it, with strands down to the floor here and there. The floor is bare rock.
 - **The four anchor lines** run from the edge of the web to a stalagmite in each corner, as thick as a man's leg (AC 15; HP 20; Immunity to Poison and Psychic damage).
+- **Lies.** When anyone knowingly tells a lie aloud in the hall, the whole web hums and gives off a pale light. This only draws Ker-arach's attention. It doesn't trigger Twitch, because nobody has touched the silk. Once the web has fallen, nothing happens.
 - **When a line is destroyed,** the whole web lurches. Ker-arach takes 10 (3d6) Bludgeoning damage and is on the ground. Until the end of its next turn, it can't use Climb Away or Spiderling Breath, and its Multiattack makes one Claw attack fewer.
 - **When the fourth is destroyed,** phase 1 ends, whatever Hit Points it had left.
 - **Strands.** *Dexterity Saving Throw:* DC 17, any creature other than Ker-arach that enters the web for the first time on a turn or starts its turn there. *Failure:* The target has the Restrained condition, ending it the same way as Snare.
@@ -241,6 +242,7 @@ The web catches fire if it takes 20 Fire damage or more on a single turn. At the
 
 ## How it teaches
 
+- The first lie lights up the web, and the beast turns its head toward the liar.
 - The first Climb Away shows which way it runs.
 - The first line they destroy throws it to the ground.
 - The first Drink closes its wounds in front of everyone.
@@ -249,6 +251,8 @@ The web catches fire if it takes 20 Fire damage or more on a single turn. At the
 
 - **Harder:** 207 Hit Points (18d12 + 90) in each phase. The party loses 50% instead of 46%, if it cuts and frees.
 - **Easier:** Drink restores 25 Hit Points, and Claw deals 15 (2d8 + 6) damage. The party loses 42%.
+
+**Lying to draw it off** neither helps nor hurts on average: the party loses 46% to 47% either way. It lets the players choose whom the beast goes for. When it's used to pull the beast off somebody who is badly hurt, a character drops in 39% of fights instead of 42%.
 
 ## Against the two templates
 
