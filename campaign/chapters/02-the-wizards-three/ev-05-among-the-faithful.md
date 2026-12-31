@@ -1,0 +1,128 @@
+# Among the Faithful
+
+> [!gamemaster]**DM's Summary**
+>
+> This Exploration Event occurs when the party goes through the iron door into Web's Edge. In this Event, the party can:
+>
+> - Move through Web's Edge under a story or unseen.
+> - Study the spiderdragon and learn how to beat it.
+> - Meet Gertrude and Fernitha and learn a powerful secret from each.
+> - Choose whether to show the cult whose web it really is.
+> - Decide when and how to go into the great hall.
+>
+> The Event ends when a character steps into **W12: Sacred Web Hall**.
+>
+> #### What This Event Reads
+>
+> - **Cover**, as **The Iron Door** set it.
+> - **Finding: It Feels the Web**, if it's marked.
+> - **The Link Is Gone** decides what a character can perceive of the silk.
+
+### How the House Runs
+
+The rooms have no set order. The **Web's Edge** pages hold each room's layout, people and checks. This Event sets the rules that cover the house as a whole.
+
+- **No clock.** The raid on the mine doesn't leave while the party is here. A room says so when something in it takes ten minutes or an hour.
+- **Resting.** The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** is where it left it when it returns.
+- **Dark.** There's no light in the house. A lamp doesn't give anybody away, because some visitors need one, but everyone in sight looks up at it.
+- **Locks.** The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells are locked.
+
+### The Ways Through
+
+Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: Corridor** are open to each other, so the party can cross between the first two.
+
+- **North:** W3 leads to **W8: Mission Hall**, which has **W7: Meeting Room** beside it. A secret door at the east end of W8 opens into the hall.
+- **East:** W4 leads to **W9: Fodder Chamber**, whose far doors open into the hall.
+- **South:** **W5: Guardian Chamber** has the cells of W6 behind it. From W5, **W11: Passageway** runs straight into the hall, past **W10: Barrack of the Faithful**.
+
+### Inside the House
+
+The first time the party gets past the doors of W1, read the following aloud. If **Cover** is already **Raised**, use the **Raised** box under **When Cover Changes** instead.
+
+> [!readaloud]
+> The air on this side of the doors is cool and very still, and it smells of incense and raw meat. Somewhere farther in, bare feet cross a stone floor while a broom scrapes back and forth. People are talking in low voices, too far off for you to make out the words. Under everything there's a faint, low hum in the rock that never stops.
+
+The hum is the web. A character marked **The Link Is Gone** doesn't hear it, so leave the last sentence out for that player.
+
+### Studying the Beast
+
+The party can learn five Findings about the spiderdragon. Mark each one when a character learns it, and don't tell the players that there are five.
+
+| Finding | What's true | Where to learn it | In the hall |
+|---|---|---|---|
+| **It Feels the Web** | The spiderdragon feels through its strands. | The sanctum's library, Gertrude in W6, W10, W11 | The party can choose where it stands, and the beast is slow to notice it. |
+| **It Eats When the Bell Rings** | A bell calls the beast to feed. | W9, W10 | The party can bring it down to the floor before the fight. |
+| **Four Anchor Lines** | Four lines anchor the web. | W3, W8 | The lines take half as much cutting. |
+| **It Keeps Some Prey Alive** | Some of the people it has taken are still living. | W6, W10 | The party can get three of the living out first. |
+| **The Web Isn't Lolth's** | The web gives what it gathers to Vecna, and Lolth gets none of it. | W3, Sril in W6, Fernitha in W7, W8 | The party can split the cult. |
+
+### The Silk
+
+This is for you. Don't explain it to the players.
+
+- **Where it is.** Inside the house, only the great hall, W8 and Grottenelle's table have silk. When somebody nearby knowingly tells a lie, it glows and gives a thin, high hum, quite unlike the low one in the rock. Outside the great hall, it doesn't react to a lie from anyone who carries **Vecna's Link**.
+- **Who sees it.** The cult can see the web because they take it for Lolth's. **Vecna's Link** in the DM Guide gives the rule on who can see a general. Let the players work out what that means here.
+- **The Link Is Gone.** A character with this mark can't see the silk, hear it or perceive it in any other way.
+
+### Showing the Cult the Truth
+
+The party can tell one person whose web it is, or it can tell everyone.
+
+- **One person:** A person who believes it loses sight of the web and stops serving it. That person tells nobody.
+- **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. **W7: Meeting Room** has the scene.
+- **The council, without proof:** They take it for an open insult to Lolth. **Cover** gets one step worse, and nobody changes sides.
+- **Nobody:** The cult goes on as it is, and Ylellith, the demon who tends the web, is at the web when the party gets there.
+
+When the house splits, the summoner's side turns on the beast. Jolera Hartoph calls this blasphemy, and Ylellith takes her side. The two sides fight each other in the north. Nobody has time for the party, so **Cover** stops mattering. Ylellith isn't at the web when the party gets there.
+
+### When Cover Changes
+
+**The Iron Door** gives the rules for **Cover**, and each room says what changes there. The boxes below tell the players that the house has turned against them.
+
+The first time the party comes into an occupied part of the house at **Watched**, read the following aloud:
+
+> [!readaloud]
+> The talk ahead of you stops as you come in, and a door that was standing open is pushed shut. A little way behind you, somebody's bare feet are following. Whenever you stop, they stop too.
+
+When **Cover** reaches **Raised**, read the following aloud:
+
+> [!readaloud]
+> A shriek goes up somewhere to the north. A second voice takes it up, then a third, and you hear feet running across stone. The hum in the rock climbs higher and higher until the dust on the floor begins to move.
+
+At **Raised**, everybody who can fight is in W7 and W8. That is far too much for four characters of level 11. The way through W9 and the way through W11 are both empty. The spiderdragon is awake.
+
+### The Secrets
+
+The party can learn two powerful secrets in Web's Edge. The room pages say how each one comes out.
+
+- **Gertrude's silence**, in W6.
+- **Fernitha's true purpose**, in W7.
+
+### Concluding the Event
+
+The Event ends when a character steps into **W12: Sacred Web Hall**. Until then, the party can go back over any room and take as long as it likes.
+
+> [!gamemaster]**Event Outcomes**
+>
+> Mark each outcome that occurs. The room pages say when. Later events read them.
+>
+> - **It Feels the Web**, **It Eats When the Bell Rings**, **Four Anchor Lines**, **It Keeps Some Prey Alive** and **The Web Isn't Lolth's**: a character has learned the Finding. Read by **The Sacred Web Hall** Event.
+> - **Makubli's Word**: marked in W2. Read by W5.
+> - **Torkner's Word**: marked in W2. Read by W7.
+> - **The Demon Came**: marked in W3. Read by W7 and **The Sacred Web Hall** Event.
+> - **Grottenelle Knows**: marked in W3. Read by W7, W8 and **The Sacred Web Hall** Event.
+> - **Gertrude Freed**: marked in W6. Read by **The Sacred Web Hall** Event and **The Mine** Event.
+> - **Fernitha's Word**: marked in W7. Read by later chapters.
+> - **The Cult Is Split**: marked in W7. Read by **The Sacred Web Hall** Event.
+
+> [!gamemaster]**Next Steps**
+>
+> Proceed to **The Sacred Web Hall** Event when a character steps into W12.
+
+## Overview
+
+The party goes among the people of Web's Edge to find out how the spiderdragon can be beaten.
+
+## Summary
+
+We got through the iron door into the cult's home, where there isn't a light anywhere. The spiderdragon is somewhere in here, and we need to learn all we can before we face it. Which of these people can we get to talk?
