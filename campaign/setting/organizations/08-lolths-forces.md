@@ -31,4 +31,5 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 > [!gamemaster]**DM Notes**
 >
 > - **Two masters:** Ker-arach is a general of Vecna, the Resonance Weaver. Its psychic web carries the secrets stolen across the Underdark to Vecna's ritual, and Ker-arach has bent the work of Web's Edge to that end for months. The cultists believe they serve only Lolth and know nothing of this. See **The General Hunt** and **History of the Multiverse**.
+> - **What Lolth does about it:** She learns the truth when Ker-arach falls, from **Ylellith** or from the cult's survivors. She sends her legions to **Pandesmos** under the balor **Camlash**, and they are the third army in the war there in Chapter 10, against **Vecna's Last Guard** and **The Ambush Force** both.
 > - **One god, many names:** Lolth is the Spider Queen of **Exandria**, where she is one of the Betrayer Gods. See **Exandria**.

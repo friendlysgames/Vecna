@@ -48,7 +48,7 @@ Level 18. With Vecna's network shattered, the party returns to Sigil, and **Kas*
 
 ## Chapter 10: The War of Pandesmos
 
-Level 19. Arriving in the howling madness of **Pandemonium**, the party finds a chaotic battle raging on Carapace Ridge between Kas's Ambush Force (undead and mercenaries) and Vecna's Last Guard (aberrations and constructs). The heroes must fight through the warzone to the entrance of Vecna's ritual site, the Cave of Shattered Reflection. **Kas** himself stands as the final gatekeeper. In a climactic confrontation, the party must defeat him to finally learn the secrets needed to face the Whispered One.
+Level 19. Arriving in the howling madness of **Pandemonium**, the party finds a chaotic battle raging on Carapace Ridge between three armies: Kas's Ambush Force (undead and mercenaries), Vecna's Last Guard (aberrations and constructs) and the legions of Lolth, who found out in Chapter 2 that Vecna had been using her hidden sanctum. The heroes must fight through the warzone to the entrance of Vecna's ritual site, the Cave of Shattered Reflection. **Kas** himself stands as the final gatekeeper. In a climactic confrontation, the party must defeat him to finally learn the secrets needed to face the Whispered One.
 
 ## Chapter 11: The Spire of Secrets
 
