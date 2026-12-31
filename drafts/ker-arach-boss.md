@@ -221,7 +221,8 @@ The web catches fire if it takes 20 Fire damage or more on a single turn. At the
 ## Other cases
 
 - **The *Chime of Exile*** (DC 20) uses up its Legendary Resistance first. If it fails after that, it's gone for up to a minute and comes back where it was. Everything that the party cuts or frees meanwhile counts.
-- **A character whose Link is gone** can't see it, the web or the lines, and has the Blinded condition as far as they're concerned. They do see people hanging in the air, and can be told where to cut.
+- **Who can see it.** It is hidden from Vecna's enemies. A cultist who believes the truth and turns against him can't see it, the web or the lines any more. Truesight shows all of it to anyone, Fernitha and Grottenelle's glabrezu included.
+- **A character whose Link is gone** can't see it, the web or the lines, and has the Blinded condition as far as they're concerned. *True Seeing* ends that for an hour. They do see people hanging in the air, and can be told where to cut.
 - **If the party leaves,** it doesn't follow. By the next day it has mended the web and has all its Hit Points back. It is in phase 1 again, and two of the captives are dead.
 - **When it dies,** the web lets go of the voices that it was carrying, and the last one is Raina's.
 
