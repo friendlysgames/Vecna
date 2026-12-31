@@ -255,6 +255,6 @@ At each step I change what you point at and leave the rest alone. There is no po
 
 - `scripts/writing/check.sh`, `voice_lines.py` and `repeats.py` on every new page, with no exceptions added. Anything doubtful is shown to you.
 - `overlap.py` against your draft and the book. The same check against the removed version (from git, without reading it), so nothing slips back in.
-- `consistency-checker` after Events 3, 6 and 8: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
+- `consistency-checker` after Events 3, 10 and 12: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
 - A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 12.
 - `python3 scripts/build-viewer.py`, then `viewer-check.js`.

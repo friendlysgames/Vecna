@@ -46,7 +46,7 @@ The hum is the web. A character marked **The Link Is Gone** doesn't hear it, so 
 
 ### Whom the Party Can Meet
 
-Run each of these when the party gets there. They can come in any order, and the party can miss any of them. Come back to this Event afterward.
+Run each of these Events when the party reaches its room. They can come in any order, and the party can miss any of them. Come back to this Event afterward.
 
 | Event | Where | Who |
 |---|---|---|

@@ -13,7 +13,7 @@
 >
 > #### What This Event Reads
 >
-> - **Cover** and the way in that the party chose in **The Iron Door**.
+> - **Cover** and the way in that the party chose in **The Iron Door**. The **W2** page says what changes with **Cover**.
 
 Read the box on the **W2** page first. That page also has the rule for the shelves, and the fight.
 
@@ -65,9 +65,16 @@ The two notice the party when a character shows a light, says something or steps
 >
 > > "The Spider Queen smiles on you, and you'll not let her put words in your mouth. She's burnt the food going to a mine we're meant to be raiding, without asking me, when it's my people inside it."
 
+If **Cover** is **Watched**, read the following aloud. Any answer will do:
+
+> [!readaloud]
+> The duergar looks you over from your boots up.
+>
+> > "And who was it sent you down here?"
+
 Then read the part that matches the party's way in.
 
-**Visiting agents.** Neither of them asks where the party comes from. They want an outsider's opinion.
+**Visiting agents.** At **Trusted**, neither of them asks who sent the party. They want an outsider's opinion.
 
 > [!readaloud]
 > > "You've come from somewhere they run things properly, I should hope," says the duergar. "Would your people let a sergeant burn a caravan on her own say-so?"
@@ -187,4 +194,4 @@ The party meets two of the cult's agents, who can't stand each other.
 
 ## Summary
 
-There were two of them on their knees at the shrine, praying and arguing about a caravan that one of them had burned. Each of them wanted us on their side.
+We came on two of the cult's people on their knees at the shrine. Between prayers, they were arguing about food that one of them had set on fire.
