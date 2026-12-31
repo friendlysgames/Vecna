@@ -95,7 +95,7 @@ At **Raised**, everybody who can fight is in W7 and W8. That is far too much for
 
 ### At the Shrine
 
-Run this scene in **W2: Lolth Shrine**, where **Makubli Khee** and **Torkner Ironteeth** are praying.
+Run this scene in **W2: Lolth Shrine**, where **Makubli Khee** and **Torkner Ironteeth** are praying. Read the box on the **W2** page first.
 
 > [!gamemaster]**What They're Arguing About**
 >
@@ -252,7 +252,7 @@ Ten minutes after the party first came into **W1**, the two finish, nod and leav
 
 ### At the Circle
 
-Run this scene in **W3: Summoning Chamber**, where **Grottenelle Stonecutter** has been reading the same rite aloud for hours.
+Run this scene in **W3: Summoning Chamber**, where **Grottenelle Stonecutter** has been reading the same rite aloud for hours. Read the box on the **W3** page first.
 
 Her circle is perfect. The rite fails because she stops in the middle to pray and waits for Lolth's answer, and it never comes. It never comes because the web, which is Vecna's, drinks up every prayer that's said in this house. A scrap of its gray silk lies under a glass on her table, and it shivers each time she prays. She has never seen it move, because she prays with her eyes shut.
 
@@ -292,7 +292,7 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 >
 > Deep gnome high summoner (Chaotic Evil) :: A brisk, exact craftswoman who trusts what she has counted and measured herself.
 >
-> She uses the statistics of a **Mage**. She'll talk as long as nobody touches the chalk, and she keeps working while she does it.
+> She uses the statistics of a **Mage**. She'll talk as long as nobody touches the chalk, and she keeps working while she does it. The **W3** page says what happens if somebody does, and has the fight.
 
 > [!qna]**What are you calling, and what for?**
 >
@@ -337,7 +337,7 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 
 #### Checking the Circle
 
-A character who makes a successful DC 15 Intelligence (Arcana) check finds nothing wrong with the circle. The rite stops at the prayer and waits for an answer, and it would work with the prayer left out. If a character says so, read the following aloud:
+A character who makes a successful DC 15 Intelligence (Arcana) check finds nothing wrong with the circle, and sees that the rite would work with the prayer left out. If a character says so, read the following aloud:
 
 > [!readaloud]
 > The small woman takes her finger off the page for the first time.
