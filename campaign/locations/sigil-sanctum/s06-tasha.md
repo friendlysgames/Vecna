@@ -20,3 +20,7 @@ When the party first has a quiet moment in the room, read the following aloud:
 > [!exploration]**Touching Things**
 >
 > If a character takes or moves anything in this room, Tasha knows, and she tells that character so within the day. This includes the silver mirror and the traveling spellbook.
+
+> [!exploration]**Later Visits**
+>
+> The notes on the wall follow the hunt. After each general, a character who looks finds that general there, with a drawing made from whatever the party told her and a list of what she still wants to know. By the time it has ended four generals, the notes have gone around the corner and started up the ceiling.

@@ -26,6 +26,6 @@ When the party first has a quiet moment in the room, read the following aloud:
 >
 > Any character who looks after the plants, or tries to, finds that they need no tending. No check is needed.
 
-### During Three Jars
+### In Chapter 2
 
-The wizards and the party sit down here. Mordenkainen sets his three sealed jars on the low table. Refer to the **Three Jars** Event for full details.
+In the **Three Jars** Event, the wizards and the party sit down here, and Mordenkainen sets his three sealed jars on the low table. In **One Night**, the party eats breakfast here and leaves by the portal. Refer to those Events for full details.

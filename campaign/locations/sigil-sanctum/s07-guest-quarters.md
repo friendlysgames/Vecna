@@ -22,3 +22,7 @@ When the party first has a quiet moment in the room, read the following aloud:
 > [!exploration]**Room for More**
 >
 > When the party needs more than two beds, the extra ones are made up and waiting by the time they come upstairs.
+
+> [!exploration]**Later Visits**
+>
+> The room belongs to the party for the rest of the hunt. From its second stay on, there is a pair of slippers by each bed in that character's size, and anything torn that was left behind has been mended.

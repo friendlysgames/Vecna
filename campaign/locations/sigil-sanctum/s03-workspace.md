@@ -22,6 +22,36 @@ When the party first has a quiet moment in the room, read the following aloud:
 > - **Tasha's middle:** notebooks full of demons, questions and crossings-out. She has also written in the margins of several books that aren't hers.
 > - **Mordenkainen's end:** a map, and lists of routes and distances in a plain hand.
 
+> [!exploration]**The Cabinets**
+>
+> The cabinets aren't locked. They hold magic items of every rarity up to Rare, and a few things that are rarer. In the **One Night** Event, Alustriel lends each character one item of Rare rarity or lower, and she doesn't ask for it back. After that she lends nothing more unless an Event says so.
+>
+> On the bottom shelf is a single green shoe. **One Night** says what it does.
+>
+> A cupboard below the cabinets holds one *Potion of Healing*. If nobody has needed it, it's still there on any later visit.
+
+If a character helps themselves to an item before **One Night**, she has noticed. She brings it up the next time that they speak, and the item counts as that character's loan. Read the following aloud:
+
+> [!readaloud]
+> Alustriel stops you on your way past and says:
+>
+> > "I see that you have found something in the cabinets. I meant to offer you one, so please keep it. I would only ask that you come to me first another time. Some of those are not safe to pick up."
+
+If what they took is the *Chime of Exile* or is rarer than Rare, or if the character has had their loan already, she asks for it back. A character who hasn't had a loan yet can still borrow something else. Read the following aloud, and leave out her second sentence if the loan has been made:
+
+> [!readaloud]
+> Alustriel holds out her hand and says:
+>
+> > "I am afraid that I must have that one back, please. Come and choose another with me later, and I will tell you what they do."
+
+If the character won't give it back, she doesn't argue. She has it back in its cabinet by magic before the next Event begins, and she never speaks of it.
+
+### In Chapter 2
+
+What follows is true only during that chapter.
+
+#### The Spell on the Desk
+
 > [!exploration]**The Wording of the Spell**
 >
 > One large sheet on the desk holds the words of the *Wish* that brought the party here. It is copied out in three hands and corrected in all of them. Any character who reads it can see who changed what. No check is needed.
@@ -70,31 +100,12 @@ Show the player the page that follows. To read it aloud as it was cast, leave ou
 >
 > A character who read the sheet while half there knows the wording when the bang comes. If they let that show, use **A Character Says What They Heard** in the Event.
 
-> [!exploration]**The Cabinets**
+> [!gamemaster]**The Chime and the Potion**
 >
-> The cabinets aren't locked. Alustriel lends each character one magic item of Rare rarity or lower from them, and she doesn't ask for it back. She makes the offer in the **One Night** Event.
->
-> The dark dome with the silver chimes is the *Chime of Exile*. It comes out of its cabinet in the **Three Jars** Event.
->
-> A cupboard below the cabinets holds one *Potion of Healing*. Alustriel gives it to a character who lands hurt in the **Somebody Else's Wish** Event, once she knows that Vecna didn't send them. If nobody needs it, it stays where it is.
+> - **The Chime of Exile** is the dark dome with the silver chimes in the box above. It comes out of its cabinet in the **Three Jars** Event. From then on, leave it out of the box.
+> - **The Potion of Healing** goes to a character who lands hurt in the **Somebody Else's Wish** Event, once Alustriel knows that Vecna didn't send them.
 
-If a character helps themselves to an item before Alustriel has offered, she has noticed. She brings it up the next time that they speak, and the item counts as that character's loan. Read the following aloud:
-
-> [!readaloud]
-> Alustriel stops you on your way past and says:
->
-> > "I see that you have found something in the cabinets. I meant to offer you one, so please keep it. I would only ask that you come to me first another time. Some of those are not safe to pick up."
-
-If what they took is the *Chime of Exile* or is rarer than Rare, she asks for it back, and the character can still borrow something else. Read the following aloud:
-
-> [!readaloud]
-> Alustriel holds out her hand and says:
->
-> > "I am afraid that I must have that one back, please. Come and choose another with me later, and I will tell you what they do."
-
-If the character won't give it back, she doesn't argue. She has it back in its cabinet by magic before the next Event begins, and she never speaks of it.
-
-### During Somebody Else's Wish
+#### During Somebody Else's Wish
 
 For a few minutes the characters are only half in this room, and the three wizards can't see or hear them. A character can read the sheet or look at the map in that time, but can't touch anything. If one of them reads the sheet then, the row goes on.
 

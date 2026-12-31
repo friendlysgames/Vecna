@@ -15,7 +15,7 @@ When the party first has a quiet moment in the room, read the following aloud:
 
 > [!exploration]**The Table**
 >
-> When Alustriel wants a dining table, the low table grows into one with room for everybody. She is famous for her dinners.
+> When Alustriel wants a dining table, the low table grows into one with room for everybody. She is famous for her dinners, and she gives one whenever the party is home for an evening.
 
 > [!exploration]**Under the Sofas**
 >
