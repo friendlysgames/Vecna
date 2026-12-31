@@ -13,7 +13,7 @@ A dragon and a spider in one animal, thirty feet long. It barely sees. It hears 
 ## The Tell
 
 - **Phase 1:** It always climbs away when a second character hits it, and always up an anchor line that's still standing. Players who cut the lines, or stand at the foot of them, will find that it has nowhere to go.
-- **Phase 2:** It heals each time it drinks from somebody living in the silk. Players who cut those people loose, or stand beside them, will find that the damage finally sticks.
+- **Phase 2:** It heals each time it drinks from somebody living in the silk. Players who stand beside those people, or better, cut them loose, will find that the damage finally sticks.
 
 ## Difficulty
 
@@ -21,15 +21,15 @@ A dragon and a spider in one animal, thirty feet long. It barely sees. It hears 
 
 | What the party does | Hit points lost | Rounds | Fights with somebody at 0 |
 |---|---|---|---|
-| No Findings, and it only hits the beast | 58% | 6.8 | 65% |
-| No Findings, cuts the lines | 51% | 6.2 | 52% |
-| No Findings, cuts the lines and frees the captives | 47% | 5.7 | 45% |
-| The same, knowing one Finding | 39% to 42% | about 5 | 31% to 40% |
-| The same, knowing the web and the anchor lines | 34% | 5.2 | 34% |
-| The same, knowing all four that matter here | 27% | 4.2 | 17% |
-| No Findings, and it burns the web | 41% | 3.1 | 21% |
+| No Findings, and it only hits the beast | 61% | 6.7 | 67% |
+| No Findings, cuts the lines | 49% | 5.8 | 46% |
+| No Findings, cuts the lines and frees the captives | 46% | 5.4 | 43% |
+| The same, knowing one Finding | 38% to 41% | about 5 | 28% to 40% |
+| The same, knowing the web and the anchor lines | 35% | 5.1 | 33% |
+| The same, knowing all four that matter here | 27% | 4.1 | 16% |
+| No Findings, and it burns the web | 39% | 3.1 | 17% |
 
-The party won at least 95 of every 100 fights in each line. The simulation is simple. It leaves out *Stunning Strike*, control spells, the *Chime of Exile* and characters who guard a line or a captive, which would all help the party. It also leaves out the push on its bite, and Ylellith, who would help Ker-arach.
+The party won at least 94 of every 100 fights in each line. The simulation is simple. It leaves out *Stunning Strike*, control spells, the *Chime of Exile* and characters who guard a line or a captive, which would all help the party. It also leaves out the push on its bite, and Ylellith, who would help Ker-arach.
 
 ## Running two phases
 
@@ -74,23 +74,27 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 ***Reactive.*** Ker-arach can take up to three Reactions per round but only one per turn. If an effect would prevent it from taking Reactions, it instead loses one of them until the start of its next turn.
 
-***Second Phase.*** When Ker-arach drops to 0 Hit Points or its fourth anchor line is destroyed, it doesn't die. The web falls, all conditions on Ker-arach end, and each creature within 10 feet of it is subjected to the following effect. *Dexterity Saving Throw:* DC 17. *Failure:* 14 (4d6) Piercing damage from spilling spiderlings. *Success:* Half damage only. Ker-arach then uses the **On the Ground** stat block, starting with its Hit Points reduced by 14 (4d6) from the fall. Its next turn is its first in that phase.
+***Second Phase.*** When Ker-arach drops to 0 Hit Points or its fourth anchor line is destroyed, it doesn't die. The web falls, and all conditions on Ker-arach end. It then uses the **On the Ground** stat block, starting with its Hit Points reduced by 14 (4d6) from the fall. Its next turn is its first in that phase.
 
 ***Web Walker.*** Ker-arach ignores movement restrictions caused by webs, and it knows the location of any other creature in contact with the same web.
 
 #### Actions
 
-***Multiattack.*** Ker-arach makes one Bite attack and two Claw attacks, each against a different target.
+***Multiattack.*** Ker-arach makes one Bite attack and two Claw attacks, each against a different target. It can replace any of these attacks with a Silk Barb attack.
 
 ***Bite.*** *Melee Attack Roll:* +10, reach 10 ft. *Hit:* 17 (2d10 + 6) Piercing damage plus 13 (2d12) Poison damage. If the target is a Large or smaller creature, Ker-arach pushes the target up to 10 feet straight away from itself.
 
 ***Claw.*** *Melee Attack Roll:* +10, reach 10 ft. *Hit:* 19 (3d8 + 6) Slashing damage.
 
+***Silk Barb.*** *Ranged Attack Roll:* +8, range 60 ft. *Hit:* 13 (2d8 + 4) Piercing damage, and the target's Speed is 0 until the start of Ker-arach's next turn.
+
 ***Spiderling Breath (Recharge 5–6; Requires Web).*** While in its web, Ker-arach exhales a torrent of biting spiderlings. *Dexterity Saving Throw:* DC 17, each creature in a 30-foot Cone. *Failure:* 22 (4d10) Piercing damage plus 22 (4d10) Poison damage. *Success:* Half damage only.
 
 #### Bonus Actions
 
-***Snare.*** *Dexterity Saving Throw:* DC 17, Ker-arach's quarry or, if it has no quarry, one creature it can see within 30 feet. *Failure:* The target has the Restrained condition. The target or a creature within 5 feet of it can take an action to make a DC 17 Strength (Athletics) or Dexterity (Acrobatics) check, ending the effect on a success.
+***Pluck.*** *Strength Saving Throw:* DC 17, Ker-arach's quarry. *Failure:* The target is pulled up to 30 feet straight toward Ker-arach and has the Prone condition.
+
+***Snare.*** *Dexterity Saving Throw:* DC 17, one creature Ker-arach can see within 30 feet that it hasn't attacked this turn. *Failure:* 10 (3d6) Slashing damage, and the target has the Restrained condition. The target or a creature within 5 feet of it can take an action to make a DC 17 Strength (Athletics) or Dexterity (Acrobatics) check, ending the effect on a success.
 
 #### Reactions
 
@@ -105,7 +109,9 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 > Over the course of combat, Ker-arach will prioritize:
 >
 > - **Its quarry.** It comes down beside whoever touched the silk last, bites that character, and claws the two nearest to them. If it has no quarry, it goes for whoever damaged it last.
-> - **Snare** on its quarry, every turn.
+> - **Pluck** before anything else, every turn that it has a quarry. It attacks the quarry while they're Prone.
+> - **Snare** when it has no quarry, on somebody it didn't attack.
+> - **Silk Barb** in place of a Claw attack when fewer than three characters are in reach.
 > - **Climb Away** as soon as it can. It takes the nearest line that nobody is guarding.
 > - **Spiderling Breath** from the web, whenever it's available.
 >
@@ -148,7 +154,7 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 ***Reactive.*** Ker-arach can take up to three Reactions per round but only one per turn. If an effect would prevent it from taking Reactions, it instead loses one of them until the start of its next turn.
 
-***Starving.*** If Ker-arach ends its turn without having used Drink on that turn, attack rolls against it have Advantage until the end of its next turn.
+***Starving.*** While there is no bunch of captives that Ker-arach could use Drink on, attack rolls against it have Advantage.
 
 #### Actions
 
@@ -160,22 +166,25 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 #### Bonus Actions
 
-***Drink.*** Ker-arach feeds through a thread on one bunch of living captives that is wrapped in silk within 60 feet of itself and has no hostile creature within 5 feet of it. Ker-arach regains 30 Hit Points.
+***Drink.*** Ker-arach feeds through a thread on one bunch of living captives that is wrapped in silk within 60 feet of itself and has no hostile creature within 5 feet of it. Ker-arach regains 35 Hit Points.
+
+***Hatch.*** Ker-arach tugs a thread, and spiderlings pour from one bunch of living captives that is wrapped in silk within 60 feet of itself. *Dexterity Saving Throw:* DC 17, each hostile creature within 15 feet of that bunch. *Failure:* 17 (5d6) Piercing damage. *Success:* Half damage only.
 
 #### Reactions
 
-***Closing Wounds.*** *Trigger:* Ker-arach takes damage, and it used Drink on its last turn. *Response:* Ker-arach reduces the damage it takes by 8.
+***Closing Wounds.*** *Trigger:* Ker-arach takes damage while there is a bunch of captives it could use Drink on. *Response:* Ker-arach reduces the damage it takes by 8.
 
 ***Gulp (1/Day).*** *Trigger:* Ker-arach becomes Bloodied. *Response:* Ker-arach uses Drink.
 
 > [!hazard]**Ker-arach Tactics: On the Ground**
 >
-> At the start of combat, Ker-arach pins the nearest character and rears up over them, where everyone can see it. It then drinks.
+> At the start of combat, Ker-arach pins the nearest character and rears up over them, where everyone can see it. It then uses Hatch on the bunch with the most characters near it.
 >
 > Over the course of combat, Ker-arach will prioritize:
 >
 > - **Crash Down, then Pin.** It doesn't move off while it's reared up, and it brings its weight down even if the space under it is empty.
-> - **Drink** every turn, from the nearest bunch that nobody is standing beside. The thread goes taut and dark, and everyone sees the wounds close.
+> - **Drink** every turn after its first, from the nearest bunch that nobody is standing beside. The thread goes taut and dark, and everyone sees the wounds close.
+> - **Hatch** if somebody is standing beside every bunch that's left.
 > - **Closing Wounds** against the biggest hits.
 >
 > It doesn't pick out the weakest character, and it doesn't hit back at whoever hurts it.
@@ -188,7 +197,7 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 - **The four anchor lines** run from the edge of the web to a stalagmite in each corner, as thick as a man's leg (AC 15; HP 20; Immunity to Poison and Psychic damage).
 - **When a line is destroyed,** the whole web lurches. Ker-arach takes 10 (3d6) Bludgeoning damage and is on the ground. Until the end of its next turn, it can't use Climb Away or Spiderling Breath, and its Multiattack makes one Claw attack fewer.
 - **When the fourth is destroyed,** phase 1 ends, whatever Hit Points it had left.
-- **Strands.** *Dexterity Saving Throw:* DC 17, any creature other than Ker-arach that enters the web for the first time on a turn or starts its turn there. *Failure:* The target has the Restrained condition, with the same way out as Snare.
+- **Strands.** *Dexterity Saving Throw:* DC 17, any creature other than Ker-arach that enters the web for the first time on a turn or starts its turn there. *Failure:* The target has the Restrained condition, ending it the same way as Snare.
 - **The captives.** Two dozen cocoons hang in the web, and six people in them are alive, in two bunches of three: three drow in one, a duergar and two deep gnomes in the other. They have the Paralyzed condition and have to be carried. A creature within 5 feet of a bunch can take an action to cut it loose. Each of them survives being drunk from once, and dies the second time. When the web falls, the cocoons come down slowly enough for the living to survive, 30 feet apart in the middle of the hall.
 
 ## What the Findings do
@@ -224,13 +233,27 @@ The web catches fire if it takes 20 Fire damage or more on a single turn. At the
 
 ## Adjusting the fight
 
-- **Harder:** 207 Hit Points (18d12 + 90) in each phase. The party loses 52% instead of 47%, if it cuts and frees.
-- **Easier:** Drink restores 20 Hit Points, and Claw deals 15 (2d8 + 6) damage. The party loses 43%.
+- **Harder:** 207 Hit Points (18d12 + 90) in each phase. The party loses 50% instead of 46%, if it cuts and frees.
+- **Easier:** Drink restores 25 Hit Points, and Claw deals 15 (2d8 + 6) damage. The party loses 42%.
+
+## Against the two templates
+
+| Template asks for | On the Web (Hunter) | On the Ground (Juggernaut) |
+|---|---|---|
+| Primary strike | Bite, which pushes | Crash Down, which everyone sees coming |
+| Secondary strike with a condition | Silk Barb, at range | Pin |
+| Two Bonus Actions | Snare (short range, damage and a condition), Pluck (long range, always before it attacks) | Drink (heals), Hatch (keeps up the pressure in an area) |
+| Required reactions | Climb Away (breaks off), Twitch (hunts) | Gulp (emergency healing), Closing Wounds (shows that this isn't working) |
+| Third reaction, optional | None | None |
+
+**One change from the Hunter:** its template has a reaction that follows whoever runs away. Twitch follows whoever touches the web, because that's how this one hunts.
+
+**Why Hatch comes out of the captives:** cutting them loose stops the healing and the spiderlings together, so freeing them is never a mistake. Standing guard only stops the healing.
 
 ## The numbers
 
 - **Defense.** AC 17 and 184 Hit Points in phase 1, where CR 11 expects 17 and 190. AC 15 once it's on the floor, which is the Hunter's weakness.
-- **Healing.** If nobody frees or guards the captives, it undoes 40% of the party's damage in phase 2. The template asks for 25% to 40%.
-- **Damage each round.** Phase 1 is about 95 over three rounds if everything lands on different targets. Phase 2 is about 65: 20 for the pin and 66 for the crash from its second turn on, against one target each. CR 11 expects 80.
+- **Healing.** If nobody frees or guards the captives, it undoes 36% of the party's damage in phase 2. The template asks for 25% to 40%.
+- **Damage each round.** Phase 1 is about 100 over three rounds if everything lands on different targets. Phase 2 is about 75: 20 for the pin, 66 for the crash from its second turn on, against one target each, and one Hatch that catches two characters. CR 11 expects 80.
 - **Danger to one character.** Pin and Crash Down on the same person average 86 if the save fails. In the simulation that drops Morana (80 Hit Points) from full. Rudolph's Evasion and Anya's ward keep them up, and Daelilah has 97. It takes a whole round in which nobody gets them clear.
 - **Source.** The published Spiderdragon (CR 11, AC 17, 152 Hit Points) has the breath, the bite, the claws and the webbing. The two templates give the rest.
