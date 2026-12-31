@@ -14,7 +14,7 @@ When the party comes in, read the following aloud:
 > [!readaloud]
 > A pentagram in white chalk covers most of the floor, with a stubby unlit candle standing at each of its five points. The room smells of brimstone and burnt sugar. In the southwest corner there's a table under a cloth patterned with spiders, heaped with books and papers, with a box on the floor in front of it.
 
-When the party comes in or crosses **W4**, run **The Rite** in **The Unlit Candles** Event. At her table, run **The Silk**. Once the demon has come, run **The Demon**.
+When the party comes in, or when she notices somebody crossing **W4**, run **The Rite** in **The Unlit Candles** Event. At her table, run **The Silk**. Once the demon has come, run **The Demon**.
 
 ## On the Table
 
@@ -63,7 +63,7 @@ The circle is perfect. The rite stops in the middle for a prayer and waits for a
 On a failure, or if it's done openly, she calls for the council and attacks. The party is caught, and **Cover** gets one step worse. Nobody comes through from **W7** before the fight is over. If she sees it done, read the following aloud:
 
 > [!readaloud]
-> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and calls through to the north, a word at a time.
+> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and calls through to the north, very clearly.
 >
 > > "Council, I want you in here. There's a scuff right through my chalk, about a hand wide, and that's a whole morning gone."
 
@@ -77,6 +77,7 @@ On a failure, or if it's done openly, she calls for the council and attacks. The
 > - **Grottenelle** stays behind the demon. She casts *Fireball* at characters who are away from it, then *Cone of Cold*.
 > - **The glabrezu** grabs the nearest character with its pincers. It uses *Power Word Stun* on whoever has hurt it most.
 > - **The turn:** The first time the demon is Bloodied, it casts *Darkness* over the table and goes for whoever hurt it most.
+> - **If the demon never comes:** The first time she's Bloodied, she uses *Misty Step* to reach the north opening. If nobody has called on her to give up by the end of her next turn, she runs to **W7**, and **Cover** gets one step worse.
 > - **Another way out:** The candles. A creature beside one can snuff it with a Utilize action. When three of the five are out, the demon is dragged back into the circle and gone. It costs her nothing but the demon.
 > - **The leash:** She holds the demon by Concentration. If that ends, it turns on her first. It leaves alone anybody who hasn't harmed it, and when she's dead it steps back into the circle and goes.
 > - **Giving up:** Once she's alone and Bloodied, she drops the book if a character calls on her to. She stays where the party puts her. If they let her go, she goes to the council, and **Cover** gets one step worse.
@@ -95,6 +96,8 @@ If she gives up, read the following aloud:
 
 ### The Noise
 
+If she called for the council, two of them come to the north opening a minute after the fight ends. If the party is still in the room, **Cover** goes to **Raised**. If she has been killed, the council misses her after an hour, and **Cover** gets one step worse then.
+
 If she has already called for the council, **Cover** has moved and you can skip this. Otherwise the council hears the fight and takes it for the rite working at last. A minute after it ends, read the following aloud:
 
 > [!readaloud]
@@ -110,7 +113,7 @@ If she has already called for the council, **Cover** has moved and you can skip 
 > [!gamemaster]**What Changes Here**
 >
 > - **Watched:** She asks who sent the party before she asks for help with the circle. The name of anyone in the house will do.
-> - **The Demon Came:** The glabrezu stands in the circle until **Raised**.
+> - **The Demon Came:** The glabrezu stands in the circle until **Raised**, or until **Grottenelle Knows**, when it stands with her.
 > - **Grottenelle Knows:** She has moved to the north opening, toward **W8**.
 > - **The Cult Is Split:** The room is empty, and the table is as she left it.
 > - **Raised:** She's in **W7** with the council, and the table is as she left it. If the chalk is whole, she skipped the prayer in the rush, so the glabrezu has come and is there with her.

@@ -13,7 +13,7 @@
 >
 > #### Where It Happens
 >
-> - **The Rite**, in **W3: Summoning Chamber**: when the party comes in or crosses **W4**.
+> - **The Rite**, in **W3: Summoning Chamber**: when the party comes in, or when she notices somebody crossing **W4**.
 > - **The Silk**, at her table.
 > - **The Dagger**, at her table: when a character is caught reaching for it, or has helped her.
 > - **The Demon**, once it has come.
@@ -76,7 +76,7 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 >
 > - **Wants:** Another pair of eyes on her circle.
 > - **Knows:** The web's shape and measurements, the raid and the password.
-> - **Won't say:** That the first circle went wrong, and that nobody answers her. The silk gives her away, and so does **Reading Her**.
+> - **Won't say:** That nobody answers her prayers. **Reading Her** shows it, and she says so herself in **The Silk**. She never admits that the first circle went wrong.
 
 > [!qna]**What are you calling, and what for?**
 >
