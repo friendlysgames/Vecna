@@ -4,7 +4,7 @@
 >
 > S8 is on the upper floor, and it is dark. Kas sleeps here as Mordenkainen.
 >
-> - **Way out:** a door to **S4: Lounge** with *Arcane Lock*. Picking it takes a DC 30 Dexterity (Sleight of Hand) check with Thieves' Tools.
+> - **Way out:** a door to **S4: Lounge** with *Arcane Lock*, which no tool can pick. *Knock* opens it for 10 minutes, and everybody in the house hears the knock.
 > - **Who is here:** nobody, unless an Event says otherwise.
 > - **Rules from the area:** see **Sigil Sanctum: Area Overview**.
 

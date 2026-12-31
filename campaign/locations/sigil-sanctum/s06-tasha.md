@@ -11,7 +11,7 @@
 When the party first has a quiet moment in the room, read the following aloud:
 
 > [!readaloud]
-> Books lie open all over the floor, some of them weighted down with other books. Notes cover one wall, pinned edge over edge. Bunches of dried herbs hang near a silver mirror, and a fat little spellbook with a strap round it sits on the pillow. A narrow path of bare boards leads from the door to the bed.
+> Books lie open all over the floor, some of them weighted down with other books. Notes cover one wall, pinned edge over edge. Bunches of dried herbs hang near a silver mirror, and a fat little spellbook with a strap around it sits on the pillow. A narrow path of bare boards leads from the door to the bed.
 
 > [!exploration]**The Wall of Notes**
 >

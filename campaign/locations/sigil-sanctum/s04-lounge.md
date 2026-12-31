@@ -11,7 +11,7 @@
 When the party first has a quiet moment in the room, read the following aloud:
 
 > [!readaloud]
-> There is a fireplace at each of two sides of the room, and big sofas are pulled up to both. A low table stands among them with a few old wine rings on its top. One sofa cushion is squashed quite flat, and somebody has left a book face down on its arm.
+> The room has two fireplaces, and big sofas are pulled up to both. A low table stands among them with a few old wine rings on its top. One sofa cushion is squashed quite flat, and somebody has left a book face down on its arm.
 
 > [!exploration]**The Table**
 >

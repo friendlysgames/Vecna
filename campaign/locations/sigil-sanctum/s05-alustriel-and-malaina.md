@@ -11,7 +11,7 @@
 When the party first has a quiet moment in the room, read the following aloud:
 
 > [!readaloud]
-> One side of the room is very tidy, with letters tied in bundles and a pen laid beside the ink. The other side has boots on it: a pair by the bed, another under the chair and a single one by the window. A leather bracer lies on a cloth with a needle still stuck through it. The chair has been turned to face the door.
+> One side of the room is very tidy, with letters tied in bundles and a pen laid beside the ink. The other side has boots all over it: a pair by the bed, another under the chair and a single one by the window. A leather bracer lies on a cloth with a needle still stuck through it. The chair has been turned to face the door.
 
 > [!exploration]**The Letters**
 >
