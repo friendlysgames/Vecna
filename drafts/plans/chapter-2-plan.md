@@ -175,7 +175,7 @@ Party Power is 248 (four characters at level 11). Bruising is about 149, Bloody 
 | W7, without Fernitha | 180 | Bloody |
 | W12, Ker-arach | Bloody across both phases | See below |
 
-**Ker-arach, two phases.** Built with `boss-design`, tested by simulation as Kevetta was, and shown to you before its page is written.
+**The design is in `drafts/ker-arach-boss.md`, waiting for the user's approval.** **Ker-arach, two phases.** Built with `boss-design`, tested by simulation as Kevetta was, and shown to you before its page is written.
 
 | | Phase 1: On the Web | Phase 2: On the Ground |
 |---|---|---|
