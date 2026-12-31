@@ -36,7 +36,7 @@ If a ruby goes off, read the following aloud:
 > [!readaloud]
 > A blue-white bolt leaps out of the red stone with a crack that bangs around the whole cave. Dust sifts down from the stalactites, and a sharp, burnt smell spreads from the spot.
 
-The bang brings the two agents from **W2** to look, if they're still there. Everybody who comes here has touched a ruby once, so the agents are amused, and **Cover** doesn't move. A party that was unseen until now has been seen, and its **Cover** starts at **Watched**. Run **The Two at Prayer** in the **Two at Prayer** Event.
+The bang brings the two agents from **W2** to look, if they're still there. Everybody who comes here has touched a ruby once, so the agents are amused, and **Cover** doesn't move. If they come, a party that was unseen until now has been seen, and its **Cover** starts at **Watched**. Run **The Two at Prayer** in the **Two at Prayer** Event.
 
 > [!exploration]**The Three Pairs of Doors**
 >
@@ -45,7 +45,7 @@ The bang brings the two agents from **W2** to look, if they're still there. Ever
 > A character can learn the greeting in these ways:
 >
 > - **Watching the agents:** Ten minutes after the party comes in, the two agents in **W2** finish praying and leave by the southeast doors, saying it aloud. No check is needed.
-> - **Knowing it:** A successful DC 14 Wisdom (Religion) or Intelligence (History) check recalls it.
+> - **Knowing it:** A character who makes a successful DC 14 Wisdom (Religion) or Intelligence (History) check recalls it.
 > - **Being greeted:** Anybody here who greets the party says it.
 > - **The iron door:** A character who read the Undercommon letters around it already has the words.
 >
@@ -71,6 +71,6 @@ If the party is stuck and the two agents are dead or gone, the old sweeper opens
 >
 > - **Watched:** A blind servant sits beside the iron door and listens to everyone who goes by.
 > - **Raised:** All three pairs of doors stand open, and nobody's here. Tell the players that the doors are open when they come in.
-> - **Makubli killed Torkner:** He's in a barrel by the wagon.
+> - **Makubli killed Torkner:** His body is in a barrel by one of the wagons.
 
 Run **Inside the House** in the **Among the Faithful** Event when the party first gets past the doors.

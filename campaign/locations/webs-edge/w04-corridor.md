@@ -36,3 +36,5 @@ If the summoner is still at work, read the following aloud as well:
 > - **Watched:** A servant stands at the west doors. He asks nothing, but he follows the party.
 > - **Grottenelle Knows:** Nobody watches the opening, and crossing needs no check.
 > - **Raised:** The corridor is empty, and the west doors stand open. The east doors stay shut because of the lizards.
+
+For the full sequence, refer to the **Among the Faithful** Event.

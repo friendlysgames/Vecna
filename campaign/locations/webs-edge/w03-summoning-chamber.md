@@ -20,7 +20,7 @@ When the party comes in or crosses **W4**, run **The Rite** in **The Unlit Candl
 
 > [!exploration]**What Lies on It**
 >
-> - A *Dagger +2* that she uses to trim candlewicks. A character takes it unnoticed with a successful DC 13 Dexterity (Sleight of Hand) check. On a failure, she tells them to put it back. **The Dagger** in **The Unlit Candles** Event has her words, and says when she gives it away.
+> - A *Dagger +2* that she uses to trim candlewicks. A character who makes a successful DC 13 Dexterity (Sleight of Hand) check takes it unnoticed. On a failure, she tells them to put it back. **The Dagger** in **The Unlit Candles** Event has her words, and says when she gives it away.
 >   - **While she's praying, her eyes are shut:** The character automatically succeeds.
 > - Oils and incense worth 500 gp.
 > - Her drawings of the web.
@@ -41,7 +41,7 @@ The scrap comes from the web, and it shivers whenever somebody in the room prays
 
 The silk also answers lies, as the **Web's Edge Area Overview** says. This scrap reaches 30 feet. A lie from a character marked **The Link Is Gone** sets it off, though that character can't see the light or hear the hum.
 
-When a character who carries Vecna's Link comes within reach of the silk, read the following aloud to them:
+When a character who carries Vecna's Link comes up to the table, read the following aloud to them:
 
 > [!readaloud]
 > As you come up to the table, your Link wakes. Whatever has set it off is under that upturned glass.
@@ -50,7 +50,7 @@ Ask that player how their Link shows itself, in the way that they chose for it.
 
 ## The Circle
 
-The circle is perfect. The rite stops in the middle for a prayer and waits for an answer, and it works only if the prayer is left out.
+The circle is perfect. The rite stops in the middle for a prayer and waits for an answer, and it works only if the prayer is left out. **Checking the Circle** in **The Unlit Candles** Event says how a character can find that out.
 
 ### Ruining It
 
@@ -63,9 +63,9 @@ The circle is perfect. The rite stops in the middle for a prayer and waits for a
 On a failure, or if it's done openly, she calls for the council and attacks. The party is caught, and **Cover** gets one step worse. Nobody comes through from **W7** before the fight is over. If she sees it done, read the following aloud:
 
 > [!readaloud]
-> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and shouts toward the north at the top of her voice.
+> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and calls through to the north, a word at a time.
 >
-> > "Council! In here, now! They've been through my chalk, and that's a whole morning gone!"
+> > "Council, I want you in here. There's a scuff right through my chalk, about a hand wide, and that's a whole morning gone."
 
 ## The Fight
 
@@ -84,18 +84,18 @@ On a failure, or if it's done openly, she calls for the council and attacks. The
 If the candles light during the fight, read the following aloud:
 
 > [!readaloud]
-> She rattles through the last lines without stopping for breath, and all five candles light at once. A demon with huge pincers rises inside the circle. The small woman stares up at it with her mouth open, then scrambles around behind it.
+> The small woman rattles through the last lines without stopping for breath, and all five candles light at once. A demon with huge pincers rises inside the circle. She stares up at it with her mouth open, then scrambles around behind it.
 
 If she gives up, read the following aloud:
 
 > [!readaloud]
-> The book hits the floor, and she holds up both small hands.
+> The book hits the floor, and the small woman holds up both hands.
 >
 > > "Hang on, hang on. I've counted, and there's only me left. Tell me where you want me stood."
 
 ### The Noise
 
-If she has already shouted for the council, **Cover** has moved and you can skip this. Otherwise the council hears the fight and takes it for the rite working at last. A minute after it ends, read the following aloud:
+If she has already called for the council, **Cover** has moved and you can skip this. Otherwise the council hears the fight and takes it for the rite working at last. A minute after it ends, read the following aloud:
 
 > [!readaloud]
 > > "Has it come, then?" a man's voice calls from somewhere to the north.
@@ -114,3 +114,5 @@ If she has already shouted for the council, **Cover** has moved and you can skip
 > - **Grottenelle Knows:** She has moved to the north opening, toward **W8**.
 > - **The Cult Is Split:** The room is empty, and the table is as she left it.
 > - **Raised:** She's in **W7** with the council, and the table is as she left it. If the chalk is whole, she skipped the prayer in the rush, so the glabrezu has come and is there with her.
+
+For the full sequence, refer to **The Unlit Candles** Event.
