@@ -14,6 +14,13 @@
 >
 > The party is Level 11. This Event follows Chapter 1.5, **The Light We Carried**, or comes straight after **Home Again** if Ritsi lived.
 >
+> #### Where It Happens
+>
+> - **A Quiet Evening** and **The Pull**, wherever each character is in Neverwinter.
+> - **In the Middle of a Row** and **Half There**, in Neverwinter and in **S3: Workspace** at once, while the spell finishes.
+> - **Out of the Air** to **The Question**, in S3, from the moment the party lands.
+> - **The First Questions** and **Leaving It There**, in S3, once the three have stopped being afraid of who sent the party.
+>
 > #### What This Event Reads
 >
 > - **Ritsi Lost** means that four characters land here.
@@ -97,7 +104,7 @@ Read the first box in a low voice. Alustriel is full of dread and keeps herself 
 >
 > She looks at him a little longer. Then she puts her finger back at the top of the sheet.
 
-Pause, and then read the second box aloud. Tasha's temper gets away from her as he goes past the question, she is hurt when Alustriel answers for him, and Mordenkainen loses his own temper once and shuts it off.
+Pause here. Ask each player what their character does, and use **Half There** for whatever they try. Then read the second box aloud. Tasha's temper gets away from her as he goes past the question, she is hurt when Alustriel answers for him, and Mordenkainen loses his own temper once and shuts it off.
 
 > [!readaloud]
 > The two places are about even now, one lying across the other. The desk runs straight through whatever is nearest to you in Neverwinter and comes out at the other side. There are two floors, one a foot or so above the other. The bald man has pulled a map toward him and begun to write on it.
@@ -132,7 +139,7 @@ Pause, and then read the second box aloud. Tasha's temper gets away from her as 
 >
 > The silver-haired woman looks down at the sheet and doesn't answer.
 
-Pause again, and then read the third box aloud. Alustriel is frightened and ashamed until Tasha's answer about the prisoners, and after that she wants to hurt her, while Mordenkainen only wants it over.
+Pause again and go around the table once more. Then read the third box aloud. Alustriel is frightened and ashamed until Tasha's answer about the prisoners, and after that she wants to hurt her, while Mordenkainen only wants it over.
 
 > [!readaloud]
 > There's hardly any Neverwinter left, only a smear of it around the edges, and the workspace looks solid enough to bark a shin on. The silver-haired woman has picked the big sheet up off the desk. She's holding it in front of her with both hands.

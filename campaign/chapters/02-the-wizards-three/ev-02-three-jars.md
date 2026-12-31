@@ -11,6 +11,15 @@
 > - Agree to go, set conditions, refuse or sleep on it.
 > - Receive the *Chime of Exile*.
 >
+> #### Where It Happens
+>
+> All of it is in **S2: Parlor**, at the low table.
+>
+> - **Three Jars on the Table** starts when the questions slow down.
+> - **Barovia** starts when Mordenkainen says that they should go.
+> - **Whether to Ask** starts as soon as Barovia is over.
+> - **The Chime of Exile** starts once the party has said yes.
+>
 > #### What This Event Reads
 >
 > - **What the party told the three** about the rite in Neverwinter changes Alustriel's opening.
@@ -81,6 +90,10 @@ If the party stayed in **S3: Workspace**, run the Event there, with the jars on 
 > Alustriel answers in full and watches how each character takes it. Tasha answers fast and rudely, with her eyes on her notebook, and she talks over anyone who is slow. Mordenkainen stands, says what has to be done and waits for it to be done.
 >
 > Alustriel and Tasha are still hurt. Alustriel is very polite to Tasha and brief with her, and Tasha mostly talks about her instead of to her.
+>
+> - **Alustriel** wants a yes or a no that is freely given. She'll tell them anything that she knows about the rite and the generals. She won't tell what Mordenkainen once told her about Barovia, until Tasha does it for her.
+> - **Tasha** wants to know whether Vecna noticed the *Wish*. She'll tell them how bad it is, and what the three don't know. She holds nothing back, and that includes things that aren't hers to tell.
+> - **Mordenkainen** wants the party on its way tonight. He'll tell them where he went and what he found there. He won't talk about himself, and he doesn't say that he won't.
 >
 > Let the players ask as much as they like. When the questions slow down, or when someone asks where the party would have to go, run **Three Jars on the Table**.
 
@@ -266,7 +279,7 @@ If nobody in the room has learned whose daughter Anya is, Alustriel leaves out t
 >
 > Kas is hearing about the staff for the first time, unless Anya has said it already. The real Mordenkainen is ashamed of what happened to him and very proud of Hyalma. Kas agrees with the story and moves to the next job, with no word for Hyalma or for Anya.
 >
-> - **A character who reads him** can make a DC 16 Wisdom (Insight) check, with Advantage from the Link. On a success, the character learns that he wants to be off the subject. On a failure, he seems impatient.
+> - **A character who reads him** can make a DC 16 Wisdom (Insight) check, with Advantage from the Link. On a success, the character learns that he wants to be off the subject. On a failure, he seems impatient. A character who has asked him outright about Hyalma and had no real answer succeeds automatically.
 > - Neither result proves anything. Don't draw the players' attention to it.
 > - If nobody says anything more about Hyalma, he never raises it again.
 
