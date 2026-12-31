@@ -6,7 +6,7 @@
 >
 > The cult has dressed this cave to look like an old robbers' den that everyone has given up. The five skeletons are two dwarves, an elf, a gnome and a tiefling. They were adventurers who got this far decades ago, and the cult laid them out here.
 >
-> - **W2:** **W2: Lolth Shrine** opens off the southwest corner with no door. If the two agents are still there, a low chant comes from it.
+> - **W2: Lolth Shrine** opens off the southwest corner with no door. If the two agents are still there, a low chant comes from it.
 > - **The three pairs of doors:** The northeast pair leads to **W3: Summoning Chamber**, the east pair to **W4: Corridor** and the southeast pair to **W5: Guardian Chamber**.
 > - **Going out:** The iron door opens from inside with a push.
 > - **The Link Is Gone:** Nothing changes in this room.
@@ -14,7 +14,7 @@
 When the party comes in, read the following aloud:
 
 > [!readaloud]
-> A long, rough cave stretches away to the north and south, with stalactites hanging from a ceiling twenty feet up. Broken wagons and burst barrels lie about the floor under patches of gray mold. There are five skeletons in rusted gear, two of them short and broad, and one with horns on its skull. Two sit against the north wall, each beside a red stone as big as a fist. Three pairs of double doors, brown with rust, lead farther in.
+> A long, rough cave stretches away to the north and south, with stalactites hanging from a ceiling twenty feet up. Broken wagons and burst barrels lie about the floor under patches of gray mold. There are five skeletons in rusted gear, two of them short and broad, and one with horns on its skull. Two of the skeletons sit against the north wall, each beside a red stone as big as a fist. Three sets of double doors, brown with rust, lead farther in.
 
 > [!exploration]**What Gives It Away**
 >

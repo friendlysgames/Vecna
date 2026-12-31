@@ -76,6 +76,26 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
 
+### W2 and W3, worked out before writing (proposed, waiting for the user)
+
+**W2, Lolth Shrine.** Makubli and Torkner are praying side by side and arguing under their breath.
+
+- **The argument:** The two traitors in the mine are Torkner's, and placing them took him years. Makubli burned a caravan that was on its way to that same mine. If the miners have noticed, his work is wasted. He's right to be angry. She says that cutting off their supplies was the point.
+- **What Makubli hides:** Her prisoner, Gertrude, knows nothing. Makubli has worked that out and hasn't told anyone.
+- **What the party can do:** Listen, talk to either, set one against the other, pray, or fight. They leave by the southeast doors after ten minutes and say the password aloud.
+- **What can be learned:** The password, the prisoners in W6, the raid being planned in W7, and that a visitor who leaves nothing on the shelves is insulting Lolth.
+- **The fight:** An Assassin (CR 8) and a Mage (CR 6), Power 120 against 248. If Makubli falls, Torkner can be talked into surrender. He isn't drow.
+
+**W3, Summoning Chamber.** Grottenelle has read the same rite aloud for hours, and no demon has come.
+
+- **Her secret:** She led the rite that brought Ker-arach. Everyone calls it her triumph. She knows that the circle went wrong, and Lolth hasn't answered her since.
+- **On her table:** Her drawings of the web, made because she's trying to work out what she did. They show the four anchor lines (**Finding: Four Anchor Lines**, no check). There's also a piece of gray silk under glass. A character marked **The Link Is Gone** sees an empty glass.
+- **If the party shows her proof that the web is Vecna's:** She goes through it properly and believes it. The silk is gone from under the glass while she's looking at it, and only for her. That's how the players see the rule at work.
+- **The demon:** If nobody stops the rite, a glabrezu comes ten minutes after the party arrives, or on her first turn in a fight. Smudging the chalk stops it. She holds it by Concentration, and if that ends it attacks her first (**The leash**). It has Truesight, so it sees through any illusion that the party is wearing.
+- **A real service:** Helping her finish the circle moves **Cover** from Watched back to Trusted, once.
+- **The fight:** A Mage (CR 6) and a Glabrezu (CR 9), Power 120, or 50 if the demon never comes. W3 is open to W7, so the council hears it.
+- **Treasure:** *Dagger +2* on the table (DC 13 Sleight of Hand), oils worth 500 gp.
+
 ### Open note: when Tasha uses somebody's name
 
 She calls no character by name until they have earned it (user ruling). **When and how is left open on purpose:** "leave it as a note, we'll figure it out as we go." An idea to come back to, not a ruling: one character at a time, each for something they did. Track who has earned it once somebody does.
