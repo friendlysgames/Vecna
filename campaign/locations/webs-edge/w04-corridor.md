@@ -14,7 +14,7 @@ When the party comes in, read the following aloud:
 If the summoner is still at work, read the following aloud as well:
 
 > [!readaloud]
-> Someone is reading aloud beyond the opening, in a low, even voice. A very small woman in a dark hooded robe stands at a table there, close to the corridor, with her back to you.
+> Someone is reading aloud beyond the opening, in a low, even voice. It's a very small woman in a dark hooded robe, who stands at a table close to the corridor with her back to you.
 
 > [!exploration]**The East Doors**
 >
