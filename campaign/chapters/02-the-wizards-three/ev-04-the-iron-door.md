@@ -23,12 +23,12 @@
 The passage runs straight from where the portal closed to the wall, three hundred paces (about 750 feet). There's no light except what the party brings. Read the following aloud:
 
 > [!readaloud]
-> The passage goes on ahead of you, narrow enough that your lamps light both walls at once. It's cold down here and very quiet, so that you can hear each other breathe. Dust covers the floor, and it's full of old tracks from boots and bare feet going both ways. Among them is one set of claw marks, pressed much deeper than the rest, that only goes forward.
+> The passage goes on ahead of you, straight and narrow. It's cold down here and very quiet, so that you can hear each other breathe. Dust covers the floor, and it's full of old tracks from boots and bare feet going both ways. Among them are long double lines where people's heels have been dragged, and those only go forward.
 
 When the party has gone a short way, read the following aloud to the characters who carry the Link:
 
 > [!readaloud]
-> A thread of gray silk hangs from the roof ahead of you, finer than a hair, and it lifts a little as you breathe toward it. There are more of them farther down the passage. As you come within reach of the first one, your Link shows itself.
+> A thread of gray silk hangs from the roof ahead of you, finer than a hair, and it stirs at the slightest breath. There are more of them farther down the passage. Close to the first one, your Link shows itself.
 
 Ask each of those players how their Link shows itself, in the way that they chose for it. A character marked **The Link Is Gone** sees no threads and walks straight into them.
 
@@ -36,8 +36,8 @@ The threads are loose ends, a long way from the web itself. Touching or breaking
 
 > [!exploration]**The Tracks**
 >
-> - **No check:** The boots and bare feet go toward the wall and back again. The claws only go toward it.
-> - **The claws:** A character who makes a successful DC 15 Wisdom (Survival) check reads that a single creature made them, bigger than a horse, a long time ago.
+> - **No check:** The boots and bare feet go toward the wall and back again. The drag marks only go toward it.
+> - **The drag marks:** A character who makes a successful DC 15 Wisdom (Survival) check reads that at least five people have been dragged in over the past month, and that most of them were small and wore boots with hobnails, as miners do.
 > - **Where they end:** Every track stops at the edge of a patch where the floor has been swept.
 
 ### The Wall
@@ -47,14 +47,14 @@ Read the following aloud:
 > [!readaloud]
 > The passage ends at a wall of bare rock. The floor in front of it has been swept clean from one side to the other, and the dust starts again a few paces back, where all the tracks stop.
 
-Only a character with the Link can see what's in the wall. That character needs *See Invisibility*, which the Link lets them cast once per Long Rest, or another way of seeing invisible things. Without the Link, no magic shows the door, which is why Mordenkainen found rock. A character who can't see it can still walk through once it's open.
+Only a character with the Link can see what's in the wall. That character needs *See Invisibility*, which the Link lets them cast once per Long Rest, or another way of seeing invisible things. Without the Link, no magic shows the door, which is why Mordenkainen found rock. A character who can't see it can still walk through once it's open. If nobody can see invisible things today, the door still opens for the sweeper.
 
 A character who casts *Detect Magic* senses strong abjuration magic in the wall ahead.
 
 When a character with the Link can see invisible things here, read the following aloud:
 
 > [!readaloud]
-> There's an iron door in the rock, plain and well oiled, with no handle. Above it a spider the size of your hand is carved into the stone, and each of its eight legs ends in a small worn hollow. Letters run round the edge of the door. Beside it, a sheet of paper is pinned to the rock.
+> There's an iron door in the rock, plain and well oiled, with no handle. Above it a spider the size of your hand is carved into the stone, and each of its eight legs ends in a small worn hollow. Letters run around the edge of the door. Beside it, a sheet of paper is pinned to the rock.
 
 The letters are Undercommon and read *the Spider Queen smiles on you*. This is the greeting that visitors use, and any character who can read Undercommon has it.
 
@@ -65,12 +65,12 @@ The notice is as invisible as the door. It's written in Undercommon with Common 
 
 ### The Sweeper
 
-The door opens from inside ten minutes after the first character reaches the swept floor. A servant comes out with a broom. He's a grimlock, old, blind and unarmed, in a clean gray tunic, and nobody here uses any name for him. He never speaks. He sweeps wherever he can smell or hear that the dust has been disturbed, which includes the last visitors' tracks and the party's. When he has finished, he touches the eight hollows in their order, the door opens and he goes back in. He has done this for years, and he's good at it.
+The door opens from inside ten minutes after the first character reaches the swept floor. A servant comes out with a broom. He's a grimlock, old, blind and unarmed, in a clean gray tunic, and nobody here uses any name for him. He never speaks. He sweeps wherever he can smell or hear that the dust has been disturbed, which includes the last visitors' tracks and the party's. When he has finished, he touches the eight hollows in their order, the door opens and he goes back in. He has done this for years.
 
 When he comes out, read the following aloud:
 
 > [!readaloud]
-> A piece of the rock swings inward without a sound, and an old grimlock steps out with a broom. He has no eyes, and his gray tunic is clean. He stops, lifts his face and sniffs, then he starts to sweep in long, even strokes, working his way out from the wall.
+> Part of the wall swings inward without a sound, and an old grimlock steps out with a broom. He has no eyes, and his gray tunic is clean. He stops, lifts his face and sniffs, then he starts to sweep in long, even strokes, working his way out from the wall.
 
 If the party opens the door before he comes out, he's standing just inside it with his broom. Characters there are within his reach, so use **If they step up to him** or **If they slip past him** below.
 
@@ -81,13 +81,13 @@ If the party opens the door before he comes out, he's standing just inside it wi
 > - **If they watch:** Any character who watches him finish learns the order of the hollows, with no check. A character who can't see the door sees him touch eight places on bare rock and can learn them too.
 > - **If they follow him in:** He shuts the door behind him, so they have to be close. They make the group Stealth check. On a success they're inside unseen.
 > - **If they slip past him:** This works the same way as following him in.
-> - **If they step up to him:** He takes them for visitors, because nobody else has ever come here. He bows, sweeps round their feet and holds the door.
+> - **If they step up to him:** He takes them for visitors. He bows, sweeps around their feet and holds the door.
 > - **If they seize or hurt him:** He struggles without making a sound. He's missed within the hour, and **Cover** starts at **Watched**. Finding him or his body later doesn't move it again. He uses the Grimlock stat block and doesn't fight to kill.
 > - **If they do nothing:** He sweeps, goes in and shuts the door. The door is still there.
 
 ### Opening It
 
-A character who can see the door can try to open it without him.
+A character who can see the door can try to open it without him. So can a character who can't see it but learned the eight places by watching him.
 
 > [!exploration]**The Iron Door**
 >
@@ -107,18 +107,18 @@ The people inside don't all know each other. Agents come and go, betrayal is exp
 | **Visiting agents** of the Spider Queen | A reason to be strangers here and to say very little about themselves | Something with a spider on it, a hood, dark clothes | **Trusted** |
 | **Hired swords** | A reason to walk straight to the council room at the north end, as the notice asks | Weapons in plain sight and the notice's words about the work | **Trusted** |
 | **A captor with prisoners** | A reason to bring in people who don't want to be there, and to ask where prisoners go | A rope round somebody's wrists | **Trusted** |
-| **Unseen** | A chance to look around before anyone knows about them | Dark clothes and no lamps | No Cover until somebody sees them, then **Watched** |
+| **Unseen** | A chance to look around before anyone knows about them | Dark clothes and no lamps | No Cover until somebody sees them, or something on the **Cover** list happens, then **Watched** |
 
-The things that help make the story look right, but they don't change where **Cover** starts. The sweeper doesn't count as somebody seeing an unseen party. A party that he has bowed in can still use any of the first three stories. If the party has already seized him or broken the door, use that **Cover** in place of the table.
+The things that help make the story look right, but they don't change where **Cover** starts. The sweeper doesn't count as somebody seeing an unseen party. A party that he has bowed in can still use any of the first three stories. If the party has already seized him or broken the door, use that **Cover** in place of the table, and the worse of the two if they've done both.
 
 > [!gamemaster]**Cover**
 >
 > The whole party shares one **Cover**. It has three steps: **Trusted**, **Watched** and **Raised**.
 >
-> It moves one step for each of these, and only these:
+> It gets one step worse for each of these, and only these:
 >
-> - A fight that somebody escapes from or hears.
-> - A body or a missing person who is found.
+> - A fight that an enemy escapes from, or that somebody outside it hears.
+> - A body that is found, or a person who is missed.
 > - An open insult to Lolth, or a refusal to honor her.
 > - Being caught in a lie by someone who knows better.
 > - Harming the web.
@@ -129,13 +129,13 @@ The things that help make the story look right, but they don't change where **Co
 > | **Watched** | Somebody follows them, doors that were open are shut, and people ask who sent them. |
 > | **Raised** | Everyone able to fight gathers in the north, the spiderdragon is awake and hungry, and nobody talks. |
 >
-> **Cover** drops from **Watched** to **Trusted** once, if the party does the cult a real service. It never drops from **Raised**. Each room of Web's Edge says what changes there at each step.
+> **Cover** goes back from **Watched** to **Trusted** once, if the party does the cult a real service. It never goes back from **Raised**. Each room of Web's Edge says what changes there at each step.
 
 ### The Way Back
 
 Alustriel's ring opens a portal anywhere outside the iron door. Inside the door, the wards stop it.
 
-The passage is safe for a Short Rest. It isn't safe for a Long Rest, because the sweeper comes out before the party can finish one, and his broom leads him to wherever they've disturbed the dust.
+The passage is safe for a Short Rest. It isn't safe for a Long Rest, because the sweeper comes out before the party can finish one, and his broom leads him to wherever they've disturbed the dust. The rest is broken. Use **If they step up to him**.
 
 No secret is learned in this Event.
 

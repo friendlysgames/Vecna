@@ -11,7 +11,7 @@
 When the party first has a quiet moment in the room, read the following aloud:
 
 > [!readaloud]
-> Books go all the way up to the ceiling, and a spiral stair winds up past them. Slips of paper in a sloping hand poke out between the volumes. One says NOT HERE, underlined twice, and an answer in a round hand is stuck over it.
+> Books go all the way up to the ceiling, and a spiral stair winds up past them. Slips of paper in a sloping hand poke out between the volumes. One says NOT HERE, underlined twice, and somebody has stuck an arrow over it that points back at the same shelf.
 
 > [!exploration]**Research**
 >

@@ -26,9 +26,9 @@ The walls can't be broken by anything short of a *Wish* or a god. Every creature
 
 ### The Way In and Out
 
-The house has no street door. The portal in **S2: Parlor** is the way in and out, and it answers to strong magic. With Vecna's Link to steer by, it opens near whatever the Link is near.
+The house has no street door. The portal in **S2: Parlor** is the way in and out, and it answers to strong magic. With Vecna's Link to steer by, it opens near whatever the Link pulls toward.
 
-Alustriel's brass curtain ring opens the portal from anywhere. Whoever has it holds it up and says her name.
+Alustriel's brass curtain ring opens the portal from anywhere that isn't warded against it. Whoever has it holds it up and says her name.
 
 ### Magic in Sigil
 
