@@ -148,3 +148,34 @@ Full sentences, polite and pleased, about himself as "Sril", with a "yes?" when 
 - *Example, about a leaking roof:* "It only leaks on the one side. Sril sleeps on the other side, yes?"
 - *Example, being given the wrong job:* "They must have had a reason. Sril will find out what it was."
 
+## Makubli Khee
+
+Loud, quick and working class, a sergeant who has had to get tired people moving. She talks in jobs: who's lifting what, how long it'll take, what it's worth. She starts with "Right" or "Oi", drops the ends off words, says "we" when she means "you", and swears without noticing ("bollocks", "sod it", "for fuck's sake"). If she wants something, she asks for it straight out and then asks again.
+
+- **Under pressure:** she talks faster and louder, piles on detail about things that don't matter, and volunteers somebody else for the awkward part.
+- **Never:** says she doesn't know, asks how anybody is feeling, or uses a long word where a short one will do.
+- *Example, at a broken cart:* "Right, it's the axle, so that's us walking. Get the heavy stuff off first. No, the heavy stuff, what're you fartin' about with the cushions for?"
+- *Example, at a bad inn:* "Oi. There's somethin' been livin' in this bed and I'm not payin' full whack to share it. Half. Half, and you can bring us another blanket."
+- *Example, somebody late with money:* "You said Friday. I've had Friday, I've had the one after, and I've walked all the way over here in the wet, so what've you got on you now?"
+
+## Torkner Ironteeth
+
+Sour, grudging and careful, with the manner of a master tradesman who thinks everybody else botches things. His sentences run long, because he goes back over how much trouble he took, how long ago it was and what he said at the time. He remembers exact numbers of months and coins. He calls people "you" with a lot of weight on it. His swearing is slow and heavy ("bloody", "bastard", "shite"), one word at a time.
+
+- **Under pressure:** he stops grumbling and asks small, exact questions, one after another, about who was there, who saw and what they said.
+- **Never:** laughs, admits that luck helped him, or forgives a mistake because nothing came of it.
+- *Example, at a card game:* "I've sat here since supper watching you hold them under the table, and I said nothing, because I wanted to be sure. Now get your bloody hands up on the table, both of them, and leave them there while I count what's left."
+- *Example, buying cheese:* "That isn't the one I had last time. Last time it came out of the back, off the bottom shelf, and it was two coppers less, so go and have a look."
+- *Example, somebody late with money:* "Seven months. I didn't chase you, did I? I let you get your feet under you, I asked after your bloody mother, and now I'm told you've been in here most nights since harvest, standing other people drinks."
+
+## Grottenelle Stonecutter
+
+A craftswoman who knows her trade, brisk and matter-of-fact, with no polish for anybody. She uses contractions like anybody else. What marks her is that she checks things: she counts them, measures them, puts her own hand on them and trusts that over what she's been told. She doesn't ask leave first ("Hang on", "Give it here", "Let's see"), and she says what she found, with the figure, before she says what she wants done. She rarely swears, and when she does it's a single quiet "damn" at herself.
+
+- **Under pressure:** she starts again from the beginning, counting it off more slowly, and tells whoever's talking to hang on until she's finished.
+- **Never:** guesses, takes anybody's word for a thing she could check, raises her voice or cries.
+- *Example, at a card game:* "Hang on, leave the money where it is. I've counted what's down and what's still held and it comes to thirty-three, out of a deck of thirty-six, so I want everybody's sleeves and a look under that bench."
+- *Example, at a bad inn:* "You said it was dry. I've had my hand on all four walls and that one's wet up to about here, so I'll see another room before I pay you anything."
+- *Example, at a broken cart:* "Don't hit it yet, shift over and let's see. It's gone about an inch from an old repair, and whoever did that one never got the pin all the way through. Was it you?"
+
+*Makubli, Torkner and Grottenelle were approved by the user (session 12).*

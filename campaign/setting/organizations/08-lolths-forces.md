@@ -26,6 +26,12 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 
 **Maaltok** (demon, he/him) guards the prison cells of Web's Edge. He once served the demon lord Graz'zt and left him for Lolth after Graz'zt suffered setbacks in the Abyss. He is dim, bored and resentful of the work, and he takes his orders from the priestesses.
 
+**Grottenelle Stonecutter** (chaotic evil, svirfneblin, she/her) is the high summoner of Web's Edge, a tiny woman with long pale hair and a dark hooded robe. She led the rite that brought Ker-arach six months ago. The faithful call it her triumph. She knows that the circle went wrong, and that Lolth hasn't answered a prayer of hers since.
+
+**Makubli Khee** (chaotic evil, hobgoblin, she/her) wrecks supply caravans for the cult. She destroyed the one that Gertrude was guarding and brought Gertrude back as a prisoner. She has found out that Gertrude knows nothing useful, and she hasn't told anyone.
+
+**Torkner Ironteeth** (chaotic evil, duergar, he/him) is a mage and illusionist who has lived for years among deep gnomes under false faces. He placed the two traitors in the mine that the cult means to attack. He and Makubli can't stand each other, and he has good reason, since the caravan that she burned was on its way to that mine.
+
 **Ker-arach** (spiderdragon, it/its) is a monstrous creature with no persona beyond that of a beast. It doesn't communicate or negotiate, and it fights to the death to defend itself and its lair. The cultists of Web's Edge serve and protect it.
 
 > [!gamemaster]**DM Notes**

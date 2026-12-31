@@ -76,7 +76,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
 
-### W2 and W3, worked out before writing (proposed, waiting for the user)
+### W2 and W3 (outline and voices approved, session 12)
 
 **W2, Lolth Shrine.** Makubli and Torkner are praying side by side and arguing under their breath.
 
@@ -90,9 +90,10 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 
 - **Her secret:** She led the rite that brought Ker-arach. Everyone calls it her triumph. She knows that the circle went wrong, and Lolth hasn't answered her since.
 - **On her table:** Her drawings of the web, made because she's trying to work out what she did. They show the four anchor lines (**Finding: Four Anchor Lines**, no check). There's also a piece of gray silk under glass. A character marked **The Link Is Gone** sees an empty glass.
-- **If the party shows her proof that the web is Vecna's:** She goes through it properly and believes it. The silk is gone from under the glass while she's looking at it, and only for her. That's how the players see the rule at work.
-- **The demon:** If nobody stops the rite, a glabrezu comes ten minutes after the party arrives, or on her first turn in a fight. Smudging the chalk stops it. She holds it by Concentration, and if that ends it attacks her first (**The leash**). It has Truesight, so it sees through any illusion that the party is wearing.
-- **A real service:** Helping her finish the circle moves **Cover** from Watched back to Trusted, once.
+- **Why no demon comes (added while writing):** Her circle is perfect. The rite stops for Lolth's answer, and none comes, because the web drinks up every prayer that's said in the house. The scrap of silk shivers each time she prays, and she has never seen it, because she prays with her eyes shut. So the proof is there in the room, and she can check it herself.
+- **If the party shows her, and says whose web it is:** She goes through it properly and believes it. The silk is gone from under the glass while she's looking at it, and only for her. That's how the players see the rule at work.
+- **The demon:** The rite works only without the prayer. That happens if the party works it out, on her first turn in a fight, or once Cover is Raised, because she skips the prayer in her hurry. Scuffing the chalk stops it for the day. She holds it by Concentration, and if that ends it attacks her first (**The leash**). It has Truesight, so it sees through any illusion that the party is wearing.
+- **A real service:** Helping her make the rite work moves **Cover** from Watched back to Trusted, once.
 - **The fight:** A Mage (CR 6) and a Glabrezu (CR 9), Power 120, or 50 if the demon never comes. W3 is open to W7, so the council hears it.
 - **Treasure:** *Dagger +2* on the table (DC 13 Sleight of Hand), oils worth 500 gp.
 
