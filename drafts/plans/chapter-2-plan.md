@@ -72,6 +72,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **The passage.** 300 paces from its mouth to bare rock, with the floor swept in front of a door that can't be seen.
 - **Finding: It Feels the Web** may already be marked from the library. A DC 15 check there also says that it goes for whoever touched the web last.
 - **The Link Is Gone** may be marked for a character, for good. Every room with something of Ker-arach's in it needs a line for that.
+- **Sril can't find the web** (user ruling, session 12). He overheard in the silk that it answers to Vecna, he was outraged for Lolth, and it was gone. He's the clue that lets the players work out who can see a general, one cell along from Gertrude. He never connects the two himself.
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
 
@@ -108,19 +109,19 @@ The party are trained monster hunters, so the beast can be studied. Each Finding
 | It eats when the bell rings | The lizards, the pantry | The party chooses when it feeds, and strikes while it does |
 | Four anchor lines hold up the web | The mission hall, the summoner's drawings | Cutting them brings the web down and ends phase 1 sooner |
 | It keeps some prey alive in the silk | The cells, the servants, the dead elf | Half of the living can be cut free first, which leaves it only one place to drink from in phase 2 |
-| The web isn't Lolth's | The hall's voices, Grottenelle's failed prayers, Fernitha | Proof for the cult |
+| The web isn't Lolth's | The hall's voices, Sril, Grottenelle's failed prayers, Fernitha | Proof for the cult |
 
 Fire destroys the web quickly and kills whoever is still alive in it. The text warns of that before anyone can do it.
 
 ### Splitting the cult
 
-**Ylellith** already knows the web serves Vecna and is hiding it from Lolth, because she would be blamed **(new; your draft has her know of the network)**. Proof shown to the cult turns it on her.
+**Ylellith** is devoted to Lolth and has no idea that the web serves Vecna. **She finds out during the fight** (user ruling, session 12). If anyone tells her before that, she calls it slander, so proof shown to the cult splits it around her.
 
 **The proof shows itself.** The generals are hidden from Vecna's enemies (user ruling, session 12). A cultist who believes the proof and turns against him loses sight of the beast and its web on the spot.
 
 - **Grottenelle**, whose prayers are never answered, turns against the beast and can't see it any more. She and her demon can hold the doors. The glabrezu has Truesight and still sees it.
 - **Jolera** calls it blasphemy and turns on the party. She doesn't believe it, so she still sees the beast.
-- **Ylellith** is busy with her own side, so she isn't in the boss fight.
+- **Ylellith** takes Jolera's side. She's busy with the split when the boss fight starts, so she isn't there to mend the lines.
 
 ### Fernitha, a double agent (new)
 

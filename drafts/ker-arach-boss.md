@@ -208,11 +208,20 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 | **It eats when the bell rings** | If a character rings the bell first, it starts the fight on the floor with a giant lizard, and can't take Climb Away until the end of its first turn |
 | **Four anchor lines hold up the web** | They know where the lines are frayed. Each has 10 Hit Points, and cutting there doesn't trigger Twitch or make anybody its quarry |
 | **It keeps some prey alive** | They can tell the living from the dead at a glance, and get one bunch down before the fight starts. The other can't be reached without touching the silk |
-| **The web isn't Lolth's** | Nothing here. It decides whether Ylellith is in the room |
+| **The web isn't Lolth's** | Nothing in the fight itself. It decides whether Ylellith is there to mend the lines |
 
 ## Ylellith
 
-**If the cult has split,** she's busy elsewhere. **If it hasn't,** she's at the foot of the web. She doesn't attack anyone who leaves her alone. On each of her turns in phase 1 she goes to a cut line and mends it, unless a creature is standing within 5 feet of the cut end. After she has lost 75 Hit Points, or when phase 2 starts, she sinks into a crack in the floor and is gone. She fights back against a character who attacks her (Yochlol).
+She is devoted to Lolth and believes that the web is Lolth's. **She finds out during the fight** (user ruling).
+
+**Phase 1.** If the cult has split, she's busy elsewhere. If it hasn't, she's at the foot of the web. She doesn't attack anyone who leaves her alone. On each of her turns she goes to a cut line and mends it, unless a creature is standing within 5 feet of the cut end. She fights back against a character who attacks her (Yochlol). After she has lost 75 Hit Points, she sinks into a crack in the floor and is gone.
+
+**How she finds out, and what she does then (proposed, not yet approved).** When the web comes down, the voices in it spill out, and she hears whom the secrets were meant for. If she was busy elsewhere, the crash brings her running in time to hear it. Ker-arach vanishes in front of her.
+
+- **Her side:** She forgets the party. She wants the thing dead, and she can't see it.
+- **If a character tells her where it is,** she attacks that spot on her next turn.
+- **If nobody does,** she hunts for it around the hall and hits nothing.
+- **When it's dead,** she leaves to tell the Queen. She doesn't thank anyone.
 
 ## Fire
 
