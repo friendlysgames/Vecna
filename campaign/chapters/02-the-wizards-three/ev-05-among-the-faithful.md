@@ -12,6 +12,12 @@
 >
 > The Event ends when a character steps into **W12: Sacred Web Hall**.
 >
+> #### Where It Happens
+>
+> - **Inside the House**, in **W1: False Front**: when the party first gets past the doors.
+> - **The Bell**, in **W8: Mission Hall**, **W9: Fodder Chamber** or **W11: Passageway**: on the way to the great hall, if the party knows fewer than two Findings.
+> - **When Cover Changes**, anywhere in the house: when **Cover** gets worse.
+>
 > #### What This Event Reads
 >
 > - **Cover**, as **The Iron Door** set it.
@@ -62,7 +68,7 @@ The party can learn five Findings about the spiderdragon. Mark each one when a c
 If the party comes to W9 or W11 on its way to the great hall, or opens the secret door in W8, and knows fewer than two Findings, a bell rings close by. Do this once. The party sees what follows through the entrance to the hall. Read the following aloud:
 
 > [!readaloud]
-> A bell rings close by, and a hatch of iron slides aside. A giant lizard scrabbles in across the stone. Something enormous comes down out of the dark on top of it. The lizard gives one short scream. Then the huge shape goes up again along one of four lines, each as thick as a man's leg.
+> A bell rings close by, and an iron hatch slides aside. A giant lizard scrabbles in across the stone, and something enormous drops out of the dark on top of it. The lizard gives one short scream, then the huge shape goes back up along one of four lines, each as thick as a man's leg.
 
 If a character is watching, mark **Finding: It Eats When the Bell Rings** and **Finding: Four Anchor Lines**. To a character marked **The Link Is Gone**, the lizard is taken by nothing at all, and there are no lines.
 

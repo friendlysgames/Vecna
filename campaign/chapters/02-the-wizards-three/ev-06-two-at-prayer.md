@@ -55,7 +55,7 @@ If a character speaks up or steps in, stop here and go to **The Two at Prayer**.
 >
 > > "So your lot keep their noses clean," says the hobgoblin. "An' we got a prisoner out of it, didn't we? Marched her back here meself, an' me feet are still in bits."
 >
-> > "You did. And what has she said, in all the weeks you've had her to yourself?"
+> > "You did," the duergar says. "And what has she said, in all the weeks you've had her to yourself?"
 >
 > The hobgoblin bows very low over her folded hands.
 >
@@ -151,9 +151,11 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 
 > [!qna]**What's the beast like?**
 >
-> > "Seen it the once. Bloody great legs comin' over the top of me, and I'd rather not have another look, ta."
-> >
-> > The duergar frowns at her. "You'll call it what it is, which is a blessing on this house, and you'll stand well back from it like I do."
+> > "Seen it the once," says the hobgoblin. "Bloody great legs comin' over the top of me, and I'd rather not have another look, ta."
+>
+> The duergar frowns at her.
+>
+> > "You'll call it what it is, which is a blessing on this house, and you'll stand well back from it like I do."
 
 > [!qna]**How do we get through the doors?**
 >
@@ -185,7 +187,7 @@ The party can promise one of them, but never both. Whoever hears them promise th
 
 > [!exploration]**Reading Makubli**
 >
-> A character who makes a successful DC 14 Wisdom (Insight) check sees that Makubli is afraid of being asked about the prisoner.
+> Any character who watches Makubli and makes a successful DC 14 Wisdom (Insight) check sees that she is afraid of being asked about the prisoner.
 >
 > - **Has already talked with Gertrude:** The character automatically succeeds.
 > - **Heard her answer Torkner about the prisoner:** The character has Advantage on this check.
