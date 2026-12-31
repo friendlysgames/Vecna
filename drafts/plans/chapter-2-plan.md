@@ -157,7 +157,7 @@ She is in the first cell, and she can fight, vouch for the party's Findings, or 
 - **Somebody says it during the fight:** She loses sight of the beast on the spot, and it can still hurt her. The others have to tell her where it is.
 - **They admit it afterward:** It lands hard, because she knows what keeping quiet can cost. She doesn't leave them. She wants to know what else they haven't told her.
 - **They never admit it:** Nothing punishes them.
-- **The players know the rule before they talk to her.** The DM tells them, so that nobody blinds an ally by accident.
+- **Nobody explains the rule to the players** (user: "They need to figure it out. Not have it spelled out by me OOC"). Event 5 has to show it in play. They already know that three archmages couldn't see the silk, and at Web's Edge they find a whole cult that can. If they blind Gertrude by accident, that's how they learn it.
 
 - **The party goes:** Event 7. She has to say aloud, to the people she failed, what she kept quiet. The two traitors call her a liar.
 - **It doesn't:** a short summary. If the council was broken, she arrives in time. If it wasn't, the mine falls and she dies in it. The party is told both odds before it chooses.

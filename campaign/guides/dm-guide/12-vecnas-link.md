@@ -15,6 +15,8 @@ The magic around Vecna's generals hides them from his enemies. It covers each ge
 - **Truesight:** It shows a general to anyone, and whoever sees one that way can fight it as normal. *True Seeing* gives Truesight for 1 hour, with a range of 120 feet. It doesn't help anybody find a general, or the way to one. Only the Link does that.
 - **The Link:** Whoever carries it sees the generals as they are.
 
+Don't explain any of this to the players. Let them work it out from who can see a general and who can't.
+
 ## The Blessing
 
 Each character gains the Link as a *blessing*, as the *Dungeon Master's Guide* describes. Each player decides how it manifests: a phantom smell, a sound only they hear when Vecna's name is spoken, or a faint phantom pain in a left hand or eye. Vecna is unaware of the Link, so he has no reason to sever or track it.
