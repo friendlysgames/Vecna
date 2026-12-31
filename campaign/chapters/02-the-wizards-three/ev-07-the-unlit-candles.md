@@ -64,7 +64,7 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 >
 > Grottenelle Stonecutter (Chaotic Evil, Svirfneblin, she/her) :: A brisk, exact craftswoman who trusts what she has counted and measured herself.
 >
-> She uses the statistics of a **Mage**. She'll talk as long as nobody touches the chalk, and she keeps working while she does it. The **W3** page says what happens if somebody does, and has the fight.
+> She uses the statistics of a **Mage**. She'll talk as long as nobody touches the chalk, and she keeps working while she does it. The **W3** page says what happens if somebody does.
 >
 > - **Wants:** Another pair of eyes on her circle.
 > - **Knows:** The web's shape and measurements, the raid and the password.
@@ -154,9 +154,9 @@ She gives the dagger to anyone who has helped her, by finding what stops the rit
 If nobody has remarked on the silk by the time the party turns to leave, read the following aloud:
 
 > [!readaloud]
-> Behind you, the small woman starts the rite again. When she reaches the prayer, the upturned glass rattles against the table. She puts her hand flat on it, with her eyes still shut. The rattling stops when she stops.
+> Behind you, the small woman starts the rite again. When she reaches the prayer, the upturned glass rattles against the table. She puts her hand flat on it, with her eyes still shut. The rattling stops when her prayer does.
 
-If a character tells her that the silk moves when she prays, she wants to see for herself. Read the following aloud:
+If a character tells her that the silk moves when she prays, she wants to see for herself. If she has put a book on the glass, she takes it off first. Read the following aloud:
 
 > [!readaloud]
 > > "Does it, now? We'll see."
@@ -207,8 +207,8 @@ If the party does nothing here, she goes on reading, and the rite never works.
 
 What each choice closes:
 
-- **Help her with the rite:** The demon is with the council in **W7**, and in any fight here.
-- **Ruin the circle:** No demon comes for anyone, so she holds the north way alone.
+- **Help her with the rite:** The demon stands in the circle and joins any fight here. At **Raised**, it goes to the council in **W7** with her.
+- **Ruin the circle:** No demon comes for anyone. If she turns against the beast as well, she holds the north way alone.
 - **Show her the silk:** The raid loses its demon.
 
 ### The Demon

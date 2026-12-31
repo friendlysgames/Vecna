@@ -29,12 +29,10 @@ If the summoner is still at work, read the following aloud as well:
 >
 > - **Crossing unseen:** The party makes a group DC 12 Dexterity (Stealth) check.
 > - **Waiting for her to read:** A party with no light that waits until she reads crosses with no check.
-> - **Failure:** She turns around. Go to **W3**.
+> - **Failure:** She hears them and speaks to them. Go to **W3** and run **The Rite** in **The Unlit Candles** Event.
 
 > [!gamemaster]**What Changes Here**
 >
 > - **Watched:** A servant stands at the west doors. He asks nothing, but he follows the party.
 > - **Grottenelle Knows:** Nobody watches the opening, and crossing needs no check.
 > - **Raised:** The corridor is empty, and the west doors stand open. The east doors stay shut because of the lizards.
-
-If she turns around, run **The Rite** in **The Unlit Candles** Event.

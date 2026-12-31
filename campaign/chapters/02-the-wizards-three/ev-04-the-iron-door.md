@@ -95,7 +95,7 @@ A character who can see the door can try to open it without him. So can a charac
 >
 > - **The order:** A character who has watched the sweeper, or knows the order from someone who did, touches the hollows and the door opens. No check is needed.
 > - **The worn hollows:** The hollows are worn unevenly. A character who makes a successful DC 18 Intelligence (Investigation) check reads the order from the wear.
->   - **Watched the sweeper from too far away to be sure:** The character has Advantage on this check.
+>   - **Saw only part of what the sweeper does at the door:** The character has Advantage on this check.
 >   - **Holds a light low, so that it falls across the hollows:** The character has Advantage on this check.
 > - **Thieves' Tools:** A successful DC 22 Dexterity (Sleight of Hand) check with Thieves' Tools opens the door.
 > - **Knock:** The spell opens it. Its loud knock brings the sweeper to the other side of the door, and it doesn't move **Cover**.

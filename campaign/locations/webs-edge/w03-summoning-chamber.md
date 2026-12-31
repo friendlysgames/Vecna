@@ -21,7 +21,7 @@ When the party comes in or crosses **W4**, run **The Rite** in **The Unlit Candl
 > [!exploration]**What Lies on It**
 >
 > - A *Dagger +2* that she uses to trim candlewicks. A character takes it unnoticed with a successful DC 13 Dexterity (Sleight of Hand) check. On a failure, she tells them to put it back. **The Dagger** in **The Unlit Candles** Event has her words, and says when she gives it away.
-> - **While she's praying, her eyes are shut:** The character automatically succeeds.
+>   - **While she's praying, her eyes are shut:** The character automatically succeeds.
 > - Oils and incense worth 500 gp.
 > - Her drawings of the web.
 > - A scrap of gray silk under an upturned glass. To a character marked **The Link Is Gone**, the glass is empty.
@@ -113,4 +113,4 @@ If she has already shouted for the council, **Cover** has moved and you can skip
 > - **The Demon Came:** The glabrezu stands in the circle until **Raised**.
 > - **Grottenelle Knows:** She has moved to the north opening, toward **W8**.
 > - **The Cult Is Split:** The room is empty, and the table is as she left it.
-> - **Raised:** She has skipped the prayer in the rush, so the glabrezu has come. She and the demon are in **W7** with the council. The table is as she left it.
+> - **Raised:** She's in **W7** with the council, and the table is as she left it. If the chalk is whole, she skipped the prayer in the rush, so the glabrezu has come and is there with her.
