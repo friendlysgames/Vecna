@@ -22,3 +22,7 @@ When the party first gets inside and can see, read the following aloud:
 > [!gamemaster]**If He Finds Out**
 >
 > If Kas learns that somebody has been in, he says nothing about it that day, and he changes the lock.
+
+> [!gamemaster]**From Chapter 9 On**
+>
+> The room is as it was, because Kas leaves with only what he is wearing. The spellbooks and the letters are the real Mordenkainen's.

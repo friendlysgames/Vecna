@@ -40,11 +40,28 @@ Alustriel's brass curtain ring opens the portal from anywhere that isn't warded 
 
 ### Inhabitants
 
-**Alustriel Silverhand** lives here with her wife, **Malaina**, who is away in Waterdeep until the end of Chapter 2. **Tasha** has a room upstairs, and so does **Mordenkainen**, who is Kas in disguise.
+**Alustriel Silverhand** lives here with her wife, **Malaina**, who comes and goes. **Tasha** has a room upstairs. So does **Mordenkainen**, who is Kas in disguise. Between generals, any of them can turn up in the lower rooms or the lounge at most hours of the day.
 
 ### Rests
 
-A Long Rest is safe here at any time.
+A Long Rest is safe here at any time. The party has the guest quarters and the lounge for as long as the hunt goes on.
+
+### Coming Back
+
+The sanctum is the party's base between generals. Whenever the characters return, the following holds:
+
+- They can take a Long Rest, use the library and talk to anyone who is at home.
+- What they left in **S7: Guest Quarters** is where they left it.
+- The portal takes them to the next general when they're ready, and the ring brings them back.
+- If a chapter has something happen here, its Event says so and comes before anything on the room pages.
+
+### What Changes
+
+| When | What is different |
+|---|---|
+| Chapter 2, until the party returns from its first general | Malaina is away in Waterdeep |
+| Chapter 2 on, until Chapter 9 | As the room pages describe it |
+| Chapter 9, **The Betrayer Revealed** | Kas shows himself and attacks here. From then on he is gone from the house, and that chapter says what is left standing |
 
 ### Rooms at a Glance
 

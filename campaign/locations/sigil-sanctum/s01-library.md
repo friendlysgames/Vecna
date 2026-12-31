@@ -15,10 +15,14 @@ When the party first has a quiet moment in the room, read the following aloud:
 
 > [!exploration]**Research**
 >
-> A character who spends an hour on one topic learns one true, useful fact about it and has Advantage on one Intelligence check about it before their next Long Rest. No check is needed.
+> A character who spends an hour on one topic has Advantage on one Intelligence check about it before their next Long Rest. No check is needed. If the topic is the party's next general or the place where it hides, the chapter in play says what else the hour turns up.
 
 > [!exploration]**Two Systems**
 >
-> A character who studies the shelves finds two systems. Only Alustriel can follow hers, and Tasha's, begun a few weeks ago, is fighting it.
+> A character who studies the shelves finds two systems. Only Alustriel can follow hers, and Tasha's is fighting it.
 >
 > A character who looks for Volo's *Guide to What Lives Underground* finds it.
+
+> [!exploration]**Later Visits**
+>
+> The two systems go on fighting for as long as Tasha lives here. Each time the party comes back there are more slips and more arrows, and by the time it has ended four generals, Tasha holds one whole shelf. Alustriel has put a vase on it.
