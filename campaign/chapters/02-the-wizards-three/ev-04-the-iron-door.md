@@ -38,6 +38,8 @@ The threads are loose ends, a long way from the web itself. Touching or breaking
 >
 > - **No check:** The boots and bare feet go toward the wall and back again. The drag marks only go toward it.
 > - **The drag marks:** A character who makes a successful DC 15 Wisdom (Survival) check reads that at least five people have been dragged in over the past month, and that most of them were small and wore boots with hobnails, as miners do.
+>   - **Has lived or worked around a mine:** The character automatically succeeds.
+>   - **Trained at Van Richten's Academy:** The character has Advantage on this check.
 > - **Where they end:** Every track stops at the edge of a patch where the floor has been swept.
 
 ### The Wall
@@ -93,6 +95,8 @@ A character who can see the door can try to open it without him. So can a charac
 >
 > - **The order:** A character who has watched the sweeper, or knows the order from someone who did, touches the hollows and the door opens. No check is needed.
 > - **The worn hollows:** The hollows are worn unevenly. A character who makes a successful DC 18 Intelligence (Investigation) check reads the order from the wear.
+>   - **Watched the sweeper from too far away to be sure:** The character has Advantage on this check.
+>   - **Holds a light low, so that it falls across the hollows:** The character has Advantage on this check.
 > - **Thieves' Tools:** A successful DC 22 Dexterity (Sleight of Hand) check with Thieves' Tools opens the door.
 > - **Knock:** The spell opens it. Its loud knock brings the sweeper to the other side of the door, and it doesn't move **Cover**.
 > - **Wrong order:** Nothing happens the first time. The second time, a bell rings once inside and the sweeper comes out to see to the door. If the party has seized him, nobody answers.
@@ -108,6 +112,8 @@ The people inside don't all know each other. Agents come and go, betrayal is exp
 | **Hired swords** | A reason to walk straight to the council room at the north end, as the notice asks | Weapons in plain sight and the notice's words about the work | **Trusted** |
 | **A captor with prisoners** | A reason to bring in people who don't want to be there, and to ask where prisoners go | A rope round somebody's wrists | **Trusted** |
 | **Unseen** | A chance to look around before anyone knows about them | Dark clothes and no lamps | No Cover until somebody sees them, or something on the **Cover** list happens, then **Watched** |
+
+**What it closes:** Once somebody inside has heard one story, telling a different one counts as being caught in a lie.
 
 The things that help make the story look right, but they don't change where **Cover** starts. The sweeper doesn't count as somebody seeing an unseen party. A party that he has bowed in can still use any of the first three stories. If the party has already seized him or broken the door, use that **Cover** in place of the table, and the worse of the two if they've done both.
 

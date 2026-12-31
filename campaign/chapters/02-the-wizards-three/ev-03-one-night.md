@@ -71,6 +71,8 @@ If somebody picks it up, read the following aloud:
 >
 > If the characters split up, play the first two scenes that somebody goes to. A character who goes anywhere else after that finds the person busy: Alustriel asks for a little while alone, Tasha's door stays shut, Mordenkainen says "Not now," and a reader in the library falls asleep over the books. That character can join one of the two scenes or go to bed.
 >
+> **What it closes:** The scenes that aren't played don't come back. Whatever they'd have given, the party finds out the hard way.
+>
 > Nothing later depends on any of the four, and none of them needs a check to be worth playing.
 
 ### The Letter
@@ -240,6 +242,9 @@ Nobody helps with this. If a character looks for anything that spins silk as thi
 > A spiderdragon is a Monstrosity made by dark rites from a dragon and a spider. It feels through its web and barely sees, so anyone who keeps off the strands is hidden from it. Mark the outcome **Finding: It Feels the Web**.
 >
 > A character who makes a DC 15 Intelligence (Investigation) check also turns up the next page, and learns that it goes for whoever touched the web last, even past somebody nearer.
+>
+> - **Reads on instead of playing a second scene:** The character automatically succeeds.
+> - **Trained at Van Richten's Academy:** The character has Advantage on this check.
 
 On a success, read the following aloud:
 

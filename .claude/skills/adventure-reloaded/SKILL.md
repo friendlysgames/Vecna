@@ -55,7 +55,9 @@ All folder and slug names are **illustrative until the content exists**. Folders
 
 **Chapters** are complete narrative units built around one general or threat, ending when the party has removed it and Vecna's Link points onward. Chapter 1 is the opening in Neverwinter, chapter 9 is Kas's betrayal, and chapter 11 is the finale.
 
-**Events** are discrete moments within a chapter: a confrontation, a discovery, a choice, a combat phase.
+**Events** are discrete moments within a chapter: a confrontation, a discovery, a choice.
+
+**Scenes happen in events, and fights happen in locations** (user ruling, session 12). An event page holds everything about meeting people: who they are, what is said, what the party can do about it, and the outcomes. A room page holds the layout, the description, checks, treasure and the fight, with any words shouted during it. **Scenes in different locations that aren't immediately related go in different events.** A large location has one event for the place itself and one for each scene in it. Chapter 1's finished pages stay as they are.
 
 ---
 
@@ -112,6 +114,27 @@ Other rules:
 
 ---
 
+## Eight Habits
+
+Taken from a full reading of Ember's Chapter 1 (session 12). Every new event and room carries them. `python3 -I scripts/writing/structure.py <pages>` lists what a page is missing. It is a reminder and not a gate: when a habit doesn't fit, leave it out and say so in the report.
+
+1. **Some characters already know.** Under each check, say who succeeds without rolling and who has Advantage. Ember does this about 150 times in one chapter. Use, in this order: something the party found or did earlier, by name; a language, a tool or a kind of spell; a proficiency; training the party is known to have. **DM Guide: The Party** has the facts. Write it for "a character who", never as if a named character were there or willing. Wording: `vecna-adventure-style` section 4.
+   > - **Read the letters around the iron door:** The character automatically succeeds.
+   > - **Can cast a Conjuration spell:** The character has Advantage on this check.
+2. **A way on when the players are stuck.** Wherever they have to work something out, write one nudge that happens in the story: somebody says something, something moves, a room shows it again. Give the moment ("if nobody has remarked on it by the time they leave"). It repeats a clue and never gives the answer. **The DM never explains a rule of the story out of character** (user ruling).
+3. **Point to the scene, not the page.** An event that uses a location lists its scenes with their rooms and what starts each. The room page names the scene's heading: "run **At the Table** in **The War Council**".
+4. **The location's overview comes first.** Write it before the rooms. It gives the light, sound, ceilings, doors, who lives there and what changes everywhere. Each room then says only what is different.
+5. **Rooms change with what has happened.** Each room ends with **What Changes Here**: one line for each outcome that alters it, alarm steps included. A room that nothing alters says nothing.
+6. **Every fight has a way to end it.** Besides killing: something in the room that can be broken, shut, cut or used; a person who can be talked down; a door to get out by. Write what happens afterward for each. Give the fight one turn in the middle as well, at a fixed moment ("when the first of them falls", "at the start of round 3"), never rolled.
+7. **A choice says what it closes.** Where a choice is made, tell the DM what it opens, what it rules out, and which page feels it.
+8. **A short summary before each conversation.** One `[!social]` block per person, before their questions: what they want, what they know, what they won't say and what gets it out of them. Then the DM can run the talk in any order.
+
+**Where Ember goes wrong, and we don't:** decisions left to the DM, moments rolled at random, the same tactics written twice, notes about the writing left on the page, and facts that disagree between two pages.
+
+**Length of a box.** Ember's players hear about 100 words before they can act, and so do ours. Past 200, look for a place to stop: a question that needs an answer, a choice, something to look at.
+
+---
+
 ## File Type Specifications
 
 ### 1. Chapter Overview (`overview.md`)
@@ -164,7 +187,13 @@ One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-
 >
 > - [Bullet: what can happen, 3–6 items]
 >
-> [Optional H4 subsections: #### Combat Phases, #### Matters of Punctuality, etc.]
+> #### Where It Happens
+>
+> - **[Scene heading]**, in **[Room]**: [what starts it]
+>
+> #### What This Event Reads
+>
+> - **[Outcome]**: [what it changes here]
 
 ### [Scene Name]
 
@@ -180,12 +209,11 @@ One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-
 >
 > [NPC Name] ([Alignment], [Ancestry], [pronouns]) :: [one-line summary]
 >
-> [Personality and behaviour.]
+> [How they behave, in a sentence.]
 >
-> Conversation topics [Name] is willing to discuss include:
-> - [Topic]
->
-> Any character who makes a successful DC N [Skill] check [reveals X].
+> - **Wants:** [from the party, now]
+> - **Knows:** [what they'll tell]
+> - **Won't say:** [what they hold back, and what gets it out of them]
 
 > [!qna]**[Terse question]**
 >
@@ -255,7 +283,7 @@ One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-
 
 ### 3. Area Overview (`area-overview.md`)
 
-First page of every Location Journal. Covers all persistent location features.
+First page of every Location Journal. Covers all persistent location features. **Write it before any room.**
 
 ```markdown
 # [Location Name] — Area Overview
@@ -289,6 +317,12 @@ During the **[Event Name]** Event, the following also inhabit the area:
 During the **[Event Name]** Event, the following enemies are present:
 - [Creature]
 
+### Rooms at a Glance
+
+| Room | What is there | What it can change |
+|---|---|---|
+| **[A1: Name]** | [creatures, finds] | [outcome or alarm step that alters it] |
+
 ### [Named Location-Wide Mechanic]
 
 [Prose description.]
@@ -300,40 +334,43 @@ During the **[Event Name]** Event, the following enemies are present:
 
 ### 4. Keyed Room (`[code]-[room-name].md`)
 
-One file per keyed area entry. File naming: lowercase, zero-padded area code, hyphenated room name. Examples: `a01-entry-hall.md`, `a16-master-bedroom.md` (illustrative).
+One file per keyed area entry. File naming: lowercase, zero-padded area code, hyphenated room name. Examples: `a01-entry-hall.md`, `a16-master-bedroom.md` (illustrative). **No conversations here:** they are in the event.
 
 ```markdown
-# [Area Code] — [Room Name]
+# [Area Code]: [Room Name]
+
+> [!gamemaster]**[The Room]**
+>
+> [Size, ways in and out, anything that differs from the area overview. Who is here.]
 
 > [!readaloud]
-> [Opening narration. No heading precedes this block — it is the first element of the page.
-> Second person, present tense. 2–4 sentences of what the PCs perceive on entry. NPC
-> greeting as a nested > > blockquote if one is present.]
+> [What the characters perceive on entry. Leave out anybody who may not be here: the event has them.]
 
-[One DM sentence of context — what is happening, who is here, what changes.]
-
-> [!social]**[Epithet]**
->
-> [NPC Name] ([Alignment], [Ancestry], [pronouns]) :: [one-line summary]
->
-> [Personality and behaviour. Topics list. Checks.]
-
-> [!qna]**[Terse question]**
->
-> > [NPC's answer.]
+[Which scene happens here: "run **[Heading]** in the **[Event Name]** Event".]
 
 > [!exploration]**[Title]**
 >
-> [Check and what it reveals.]
-
-> [!hazard]**[Title]**
+> Any character who [does something here] and makes a successful DC N [Ability] ([Skill]) check [learns X].
 >
-> [Danger, trap, or encounter mechanics.]
+> - **[Found or did something earlier]:** The character automatically succeeds.
+> - **[Knows or can do something]:** The character has Advantage on this check.
+>
+> [What the players get if nobody succeeds and they are stuck.]
 
-### [Event Name] — Event-Conditional Section
+> [!hazard]**[The Fight]**
+>
+> **Creatures:** [who, with stat blocks, and how hard it is]
+>
+> - **[Who]:** [what they do first, then what they prefer]
+> - **The turn:** [what changes at a fixed moment]
+> - **Another way out:** [what in the room, or what said, ends it]
+> - **Afterward:** [for each way it can end]
 
-[Content that only applies during a specific event. Close with:
-"Refer to the **[Event Name]** Event for full details."]
+> [!gamemaster]**What Changes Here**
+>
+> - **[Outcome or alarm step]:** [what is different]
+
+For the full sequence, refer to the **[Event Name]** Event.
 ```
 
 ### 5. Design Notes (`design-notes.md`)
@@ -503,7 +540,8 @@ Events, rooms, and overviews call out to each other by **bold name**, never file
 | Event → next event | `If the party found the hidden entrance, proceed to the **[Event Name]** Event.` |
 | Event → keyed room | `For the full area, see **A1 — [Room Name]** in the **[Location Name]** journal.` |
 | Event → Area Overview | `Refer to the **[Location Name] Area Overview** for adversary rosters and map features.` |
-| Keyed room → event | `During the **[Event Name]** Event, a squad sweeps this room on Beat 4. Refer to the **[Event Name]** Event for the timeline.` |
+| Keyed room → scene | `Run **[Scene Heading]** in the **[Event Name]** Event.` |
+| Event → scene in a room | `**[Scene Heading]**, in **A1: [Room Name]**, when the party [does something].` |
 | Chapter → chapter | `This outcome leads into **Chapter [N]**. See the **Chapter [N] Overview** for entry conditions.` |
 
 ---
@@ -526,21 +564,21 @@ When a chapter is only partly run, the DM advances the party at the chapter's cl
 
 ## NPC Profiles in Event and Area Files
 
-For a named NPC who appears within an event or keyed room, their roleplaying profile goes in a `[!social]` block at the point where the party first encounters them. Use the epithet as the block title. The first line of the block body is the NPC header: `Name (Alignment, Ancestry, pronouns) :: one-line summary`.
+For a named NPC who appears within an event, their roleplaying profile goes in a `[!social]` block at the point where the party first encounters them. Use the epithet as the block title. The first line of the block body is the NPC header: `Name (Alignment, Ancestry, pronouns) :: one-line summary`.
 
 ```markdown
 > [!social]**[Epithet]**
 >
 > [NPC Name] ([Alignment], [Ancestry], [pronouns]) :: [one-line summary]
 >
-> [Personality and behaviour, drawn from the NPC's Persona and Motivations.]
+> [How they behave, drawn from the NPC's Persona and Motivations, in a sentence or two.]
 >
-> Conversation topics [Name] is willing to discuss include:
-> - [Topic]
-> - [Topic the NPC deflects]
+> - **Wants:** [from the party, now]
+> - **Knows:** [what they'll tell anyone who asks]
+> - **Won't say:** [what they hold back, and what gets it out of them]
 >
-> Any character who succeeds on a DC N Insight check senses that [Name] is withholding
-> [something specific, decided in the text].
+> Any character who [does something] and makes a successful DC N Wisdom (Insight) check
+> sees that [Name] is holding back [something specific, decided in the text].
 ```
 
 **Resonance** is the most important dimension; it tells the DM what the players should feel toward the NPC (it is the first field in every Vecna profile). State it in the one-line summary or the opening sentence of the personality section. **Persona** in the Vecna profiles follows the pattern "To the world… To those they trust… Deep down…" (public face, trusted face, inner truth).
