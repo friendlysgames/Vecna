@@ -13,7 +13,7 @@
 >
 > #### Where It Happens
 >
-> All of it is in **S2: Parlor**, at the low table.
+> All of it is in **S2: Parlor**, at the low table, or in **S3: Workspace** if the party stayed there.
 >
 > - **Three Jars on the Table** starts when the questions slow down.
 > - **Barovia** starts when the talk about the jars is over.
