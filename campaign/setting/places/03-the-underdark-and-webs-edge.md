@@ -4,7 +4,7 @@
 >
 > - **Role:** The subterranean realm and hidden sanctum where the party hunts the Resonance Weaver, a general of Vecna.
 > - **Featured in:** **The Wizards Three** (Chapter 2, level 11).
-> - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**. The dais attunes to the party's connection to Vecna and carries them to Web's Edge, where they arrive about fifty feet from the hidden entrance.
+> - **How reached:** A portal from the Wizards Three's sanctum in **Sigil, the City of Doors**. The dais attunes to the party's connection to Vecna and carries them to Web's Edge, where they arrive at the mouth of a passage, three hundred paces from the hidden entrance.
 > - **Rule, darkness:** The Underdark has almost no natural light, and Web's Edge has no natural or magical light source at all. Characters need darkvision or a light of their own.
 
 The Underdark is the subterranean realm beneath **Faerûn**, and Web's Edge is a hidden sanctum deep within it.
