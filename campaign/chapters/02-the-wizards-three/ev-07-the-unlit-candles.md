@@ -15,6 +15,7 @@
 >
 > - **The Rite**, in **W3: Summoning Chamber**: when the party comes in or crosses **W4**.
 > - **The Silk**, at her table.
+> - **The Dagger**, at her table: when a character is caught reaching for it, or has helped her.
 > - **The Demon**, once it has come.
 >
 > #### What This Event Reads
@@ -31,7 +32,14 @@ Her circle is perfect. The rite fails because she stops in the middle to pray an
 When the party can first see her, read the following aloud:
 
 > [!readaloud]
-> A very small woman with long pale hair and a long, dark, hooded robe stands on the box at the table, reading aloud in a low, even voice.
+> A very small woman with long pale hair and a long, dark, hooded robe stands on a box at the table, reading aloud in a low, even voice.
+
+If **Cover** is **Watched**, read the following aloud before she asks for help. The name of anyone in the house will do:
+
+> [!readaloud]
+> The small woman stops reading and puts a finger on her place.
+>
+> > "Hang on, stop where you are. Who was it sent you in? Let's have a name before I let anybody round my circle."
 
 She doesn't turn around when the party comes in. Read the following aloud:
 
@@ -54,7 +62,7 @@ Then read one round of the rite going wrong:
 If a character is watching the table while she prays, read the following aloud to each one who isn't marked **The Link Is Gone**:
 
 > [!readaloud]
-> A scrap of gray silk lies under an upturned glass among the papers. As the woman prays it shivers, though nothing has touched the glass, and it goes on shivering until she stops.
+> A scrap of gray silk lies under an upturned glass among the papers. As the woman prays, it shivers, though nothing has touched the glass, and it goes on shivering until she stops.
 
 No check is needed. To a character marked **The Link Is Gone**, the glass is empty.
 
@@ -72,20 +80,20 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 
 > [!qna]**What are you calling, and what for?**
 >
-> > "A glabrezu. Big thing, four arms, two of them pincers. Council wants it out front when they go into the mine."
+> > "A glabrezu," says the small woman. "Big thing, four arms, two of them pincers. Council wants it out front when they go into the mine."
 
 > [!qna]**Aren't those your own people?**
 >
-> > "They're deep gnomes, same as me, I had noticed. It doesn't trouble me. Pass us that candle end if you're stood there."
+> > "They're deep gnomes, same as me, I had noticed," she says. "It doesn't trouble me. Pass us that candle end if you're stood there."
 
-That last part about not being troubled is a lie, so unless she's marked **Grottenelle Knows**, read the following aloud as she says it (a character marked **The Link Is Gone** sees only that she puts a book down on the glass):
+What she says about not being troubled is a lie, so unless she's marked **Grottenelle Knows**, read the following aloud as she says it (a character marked **The Link Is Gone** sees only that she puts a book down on the glass):
 
 > [!readaloud]
 > As she says it, the silk under the glass gives a thin hum, and a pale light from it lies across her papers. She puts a book on top of the glass and goes on working.
 
 > [!qna]**Why did it light up?**
 >
-> > "It does that when anybody within thirty foot of it tells a lie. Don't know why, and it's a nuisance, so the book stops there."
+> > "It does that when anybody within thirty foot of it tells a lie," she says, squaring up the book. "Don't know why, and it's a nuisance, so the book stops there."
 
 > [!qna]**Did you bring the beast here?**
 >
@@ -93,23 +101,23 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 
 > [!qna]**What are these drawings?**
 >
-> > "That's what it's sat in. I've been up there with a knotted cord and paced it off, and it all hangs on those four lines."
+> > "That's what it's sat in," says the small woman. "I've been up there with a knotted cord and paced it off, and it all hangs on those four lines."
 
 > [!qna]**What's under the glass?**
 >
-> > "Bit of silk off the big web. I cut it to see what it's made of. It weighs next to nothing, I've had it on the scales."
+> > "Bit of silk off the big web," she says. "I cut it to see what it's made of. It weighs next to nothing, I've had it on the scales."
 
-> [!qna]**What's wrong with it?**
+> [!qna]**What's wrong with the rite?**
 >
-> > "Don't know. Chalk's right, candles are right, and I've checked every word back against the page twice. I don't know."
+> > "Don't know," says the small woman, and runs her finger back up the page. "Chalk's right, candles are right, and I've checked every word back against the page twice. I don't know."
 
 > [!qna]**How do we get through the doors?**
 >
-> > "Greet them. Stand close and say the Spider Queen smiles on you. It's no great secret down here."
+> > "Greet them," she says. "Stand close and say the Spider Queen smiles on you. It's no great secret down here."
 
 > [!exploration]**Reading Her**
 >
-> A character who makes a successful DC 14 Wisdom (Insight) check sees that what frightens her is that nobody's listening to her prayers.
+> Any character who watches her and makes a successful DC 14 Wisdom (Insight) check sees that what frightens her is that nobody's listening to her prayers.
 >
 > - **Has seen her pray and look at the candles:** The character automatically succeeds.
 
@@ -117,7 +125,7 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 
 > [!exploration]**The Rite on the Page**
 >
-> A character who makes a successful DC 15 Intelligence (Arcana) check finds nothing wrong with the circle, and sees that the rite would work with the prayer left out.
+> Any character who checks the circle against her page and makes a successful DC 15 Intelligence (Arcana) check finds nothing wrong with the circle, and sees that the rite would work with the prayer left out.
 >
 > - **Has seen the silk shiver while she prays:** The character has Advantage on this check.
 > - **Can cast a spell that summons a creature:** The character has Advantage on this check.
@@ -159,9 +167,9 @@ If nobody has remarked on the silk by the time the party turns to leave, read th
 If a character tells her that the silk moves when she prays, she wants to see for herself. If she has put a book on the glass, she takes it off first. Read the following aloud:
 
 > [!readaloud]
-> > "Does it, now? We'll see."
+> > "Does it, now?" says the small woman. "We'll see."
 >
-> The small woman pulls the glass toward her until her nose is nearly on it. She prays again, this time with her eyes open, and the silk shivers from one end to the other. She stops, and it stops. She says, "The candles need trimming," in her ordinary voice, and it lies still. She whispers two words of a prayer, and it jumps.
+> She pulls the glass toward her until her nose is nearly on it. She prays again, this time with her eyes open, and the silk shivers from one end to the other. She stops, and it stops. She says, "The candles need trimming," in her ordinary voice, and it lies still. She whispers two words of a prayer, and it jumps.
 >
 > > "Every time. So my praying's going in there. I say it, and that thing has it before it's got anywhere." She taps the table beside the glass. "And where's it go after that? It's not stopping in a scrap that size. It goes back up the line, to whatever's on the end."
 >
@@ -188,7 +196,7 @@ If nobody tells her whose web it is, she goes back to her book with the glass in
 
 ### What She Does Next
 
-She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now fixed:
+She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now settled:
 
 - **The north way:** She holds the north way into the great hall for the party, with the glabrezu.
 - **The demon:** If it isn't here yet and the chalk is whole, she reads the rite once more without the prayer, and it comes. Mark **The Demon Came**.
