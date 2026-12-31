@@ -32,7 +32,7 @@ Then read one round of the rite going wrong:
 >
 > > "By five points and five flames I open the floor. Mother of spiders, you who sit under all things, tell me that the way is yours and that I may use it."
 >
-> She shuts her eyes, folds her hands and waits. After a long moment she opens them and looks across at the candles, which are as cold as before.
+> She shuts her eyes, folds her hands and waits. After a long moment she opens them and looks across at the candles, which are still unlit.
 >
 > > "Hang on. Five candles, all stood an inch inside the point, all with new wicks... damn. Right, from the top."
 
@@ -46,7 +46,7 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 When a character who carries Vecna's Link comes within reach of the silk, read the following aloud to them:
 
 > [!readaloud]
-> Something under the glass on the table makes your Link show itself.
+> As you come up to the table, your Link wakes. Whatever has set it off is under that upturned glass.
 
 Ask that player how their Link shows itself, in the way that they chose for it.
 
@@ -119,9 +119,9 @@ A **Glabrezu** has arrived, and she holds it by Concentration. The council is de
 A scuff through the chalk stops the rite for the rest of the day. A character who makes a successful DC 15 Dexterity (Sleight of Hand) check does it without her seeing. On a failure, or if it's done openly, she calls for the council and attacks. The party is caught, and **Cover** gets one step worse. Nobody comes through from **W7** before the fight is over. Read the following aloud:
 
 > [!readaloud]
-> The small woman looks down at the broken line, and her face goes dark. She snatches up her book and shouts toward the north, far louder than you'd think she could.
+> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and shouts toward the north, far louder than you'd think she could.
 >
-> > "Council! In here, now! That was a whole morning's work, you clumsy bastards!"
+> > "Council! In here, now! They've been through my chalk, and that's a whole morning gone!"
 
 ### The Dagger
 
@@ -177,7 +177,7 @@ She wants the thing on the end of the web dead. She's no friend of the party and
 - **The beast:** She won't fight it, and she says that she wouldn't be able to find it.
 
 > [!readaloud]
-> > "All that time I've stood on this box saying thank you to it," the small woman says, without raising her voice. "I want it dead. I'm not your mate, and I don't care if you come out again, so long as it doesn't. I'll have the north way shut behind you. And don't ask me in after it, because I'd not be able to find the fucking thing."
+> > "Every day for six months I've stood on this box and said thank you to it," the small woman says, without raising her voice. "I want it dead. That doesn't make us friends, and getting yourselves out again is your own lookout. I'll have the north way shut behind you. Don't ask me in after it, though. I had my finger on that silk and couldn't feel it, so I'd not be able to find the rest."
 
 If a character says that the web is Vecna's without showing her the silk, read the following aloud:
 
@@ -193,7 +193,7 @@ The glabrezu has Truesight out to 120 feet. It leaves the party alone if Grotten
 If there's nothing for it to tell, read the following aloud when a character first comes near it:
 
 > [!readaloud]
-> The demon looks down at you over its pincers and speaks in a deep voice, sounding amused.
+> The demon looks down at you over its pincers and speaks in a deep voice, sounding bored.
 >
 > > "So many little people, and not one of you worth the bending down."
 
@@ -224,14 +224,14 @@ If she gives up, read the following aloud:
 > [!readaloud]
 > The book hits the floor, and she holds up both small hands.
 >
-> > "All right, stop. I've counted you and I've counted me. Stop."
+> > "All right, hang on. I've counted who's left and there's only one on my side, so I'm stopping."
 
 ### The Noise
 
 If she has already shouted for the council, **Cover** has moved and you can skip this. Otherwise the council hears the fight and takes it for the rite working at last. A minute after it ends, read the following aloud:
 
 > [!readaloud]
-> From somewhere to the north, a man's voice calls down to ask whether it has arrived.
+> > "Has it come, then?" a man's voice calls from somewhere to the north.
 
 A character who answers in Grottenelle's voice makes a DC 14 Charisma (Deception or Performance) check. On a failure, or if nobody answers, **Cover** gets one step worse.
 
