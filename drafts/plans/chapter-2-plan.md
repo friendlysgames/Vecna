@@ -72,6 +72,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **The passage.** 300 paces from its mouth to bare rock, with the floor swept in front of a door that can't be seen.
 - **Finding: It Feels the Web** may already be marked from the library. A DC 15 check there also says that it goes for whoever touched the web last.
 - **The Link Is Gone** may be marked for a character, for good. Every room with something of Ker-arach's in it needs a line for that.
+- **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
 
 ### Open note: when Tasha uses somebody's name
@@ -115,8 +116,10 @@ Fire destroys the web quickly and kills whoever is still alive in it. The text w
 
 **Ylellith** already knows the web serves Vecna and is hiding it from Lolth, because she would be blamed **(new; your draft has her know of the network)**. Proof shown to the cult turns it on her.
 
-- **Grottenelle**, whose prayers are never answered, turns against the beast. She and her demon can hold the doors.
-- **Jolera** calls it blasphemy and turns on the party.
+**The proof shows itself.** The generals are hidden from Vecna's enemies (user ruling, session 12). A cultist who believes the proof and turns against him loses sight of the beast and its web on the spot.
+
+- **Grottenelle**, whose prayers are never answered, turns against the beast and can't see it any more. She and her demon can hold the doors. The glabrezu has Truesight and still sees it.
+- **Jolera** calls it blasphemy and turns on the party. She doesn't believe it, so she still sees the beast.
 - **Ylellith** is busy with her own side, so she isn't in the boss fight.
 
 ### Fernitha, a double agent (new)

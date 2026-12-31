@@ -304,7 +304,7 @@ He argues against it that once and then drops it. If another character asks late
 > - No longer has Advantage on Wisdom (Insight) checks from the Link.
 > - No longer has *See Invisibility* from it.
 > - Can't feel, spend or keep powerful secrets.
-> - Can't perceive any of Vecna's generals, or anything that belongs to one, for the rest of the campaign.
+> - Can't perceive any of Vecna's generals, or anything that belongs to one, for the rest of the campaign. Truesight, such as from *True Seeing*, shows them for as long as it lasts.
 >
 > Powerful secrets that the party has already kept still count. The character can still go with the party.
 

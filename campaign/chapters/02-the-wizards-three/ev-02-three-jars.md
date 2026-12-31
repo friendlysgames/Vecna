@@ -25,7 +25,7 @@
 > - Mordenkainen followed the traffic in stolen secrets to three places where the trail went cold. He went to each one and brought something back in a sealed jar.
 > - The gray ash and the seawater are false trails, laid to be found.
 > - The third trail leads to Ker-arach, the spiderdragon. Nobody in the room knows its name or its shape.
-> - Vecna's generals are hidden from everyone except those who carry Vecna's Link.
+> - Vecna's generals, and everything that belongs to them, are hidden from his enemies. The three wizards know whose the trail is and are against him, so they can't see the silk. The party sees it because of Vecna's Link.
 > - Mordenkainen is Kas. Everything that he says about the jars is true.
 
 ### Sitting Down
@@ -186,6 +186,7 @@ Put her questions to the players one at a time and fast, and let them answer. Us
 > - **Movement:** It moves only when the jar or a hand moves it.
 > - **Magic:** *Detect Magic* shows nothing on it.
 > - **The wizards:** They can't see it, smell it or feel it, out of the jar or in. A wizard's fingers find nothing to take hold of.
+> - **Truesight:** It shows the silk to anyone. None of the three has looked that way, because until the party speaks up they have no idea that anything is hidden. If a character suggests *True Seeing* now, the wizard who casts it sees the silk. It wouldn't have led them to the general, because only the Link does that.
 
 When the players have told her enough, or run out, read the following aloud:
 
