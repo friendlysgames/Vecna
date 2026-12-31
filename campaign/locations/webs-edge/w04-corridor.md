@@ -19,6 +19,9 @@ If the summoner is still at work, read the following aloud as well:
 > [!exploration]**The East Doors**
 >
 > The doors aren't locked. They're kept shut because four giant lizards live behind them, in **W9**. A character who makes a successful DC 12 Strength (Athletics) check opens them quietly. On a failure they scrape. Anyone in **W3** looks around, and the lizards come up to the doors. **Cover** doesn't move.
+>
+> - **Puts oil or grease under them first:** The character automatically succeeds.
+> - **Pushes raw meat under the doors first:** The character has Advantage on this check.
 
 > [!hazard]**Past the Summoner**
 >
@@ -28,10 +31,10 @@ If the summoner is still at work, read the following aloud as well:
 > - **Waiting for her to read:** A party with no light that waits until she reads crosses with no check.
 > - **Failure:** She turns around. Go to **W3**.
 
-> [!gamemaster]**What Cover Changes**
+> [!gamemaster]**What Changes Here**
 >
-> - **Trusted:** Nothing changes.
 > - **Watched:** A servant stands at the west doors. He asks nothing, but he follows the party.
+> - **Grottenelle Knows:** Nobody watches the opening, and crossing needs no check.
 > - **Raised:** The corridor is empty, and the west doors stand open. The east doors stay shut because of the lizards.
 
-For the full sequence, refer to the **Among the Faithful** Event.
+If she turns around, run **The Rite** in **The Unlit Candles** Event.

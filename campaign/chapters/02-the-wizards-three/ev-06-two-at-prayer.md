@@ -11,6 +11,10 @@
 >
 > The two are here for the first ten minutes after the party comes into **W1: False Front**, or for as long as the party talks to them. At **Raised**, the shrine is empty and this Event doesn't happen.
 >
+> #### Where It Happens
+>
+> - **The Two at Prayer**, in **W2: Lolth Shrine**: when somebody comes near. The argument can be heard from W1's end of the alcove.
+>
 > #### What This Event Reads
 >
 > - **Cover** and the way in that the party chose in **The Iron Door**. The **W2** page says what changes with **Cover**.
@@ -43,6 +47,11 @@ A character at the **W1** end of the alcove hears them with no check. Read the f
 > > "I was winnin' us the fight, wasn't I? Gnomes with nothin' in their bellies can't swing a pick at nobody."
 >
 > > "They're not bloody stupid," the duergar says. "They're going to want to know where all that food's got to, which means counting every sack they have left, then counting their own people. They'll put somebody on every door, and it's whoever came to them last that they'll be having a good long look at."
+
+If a character speaks up or steps in, stop here and go to **The Two at Prayer**. Otherwise read on.
+
+> [!readaloud]
+> The hobgoblin shrugs with her head still bowed.
 >
 > > "So your lot keep their noses clean," says the hobgoblin. "An' we got a prisoner out of it, didn't we? Marched her back here meself, an' me feet are still in bits."
 >
@@ -108,6 +117,26 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 
 ### What They Can Tell
 
+> [!social]**The Sergeant**
+>
+> Makubli Khee (Chaotic Evil, Hobgoblin, she/her) :: A loud, quick agent who wants the raid to go ahead with her at the front.
+>
+> She uses the statistics of an **Assassin**.
+>
+> - **Wants:** The party on her side against Torkner, and something got out of her prisoner before the council asks.
+> - **Knows:** The greeting that opens the doors, where the council sits, and that the prisoner is in the cells.
+> - **Won't say:** That Gertrude knows nothing. A character who reads her sees what she's afraid of, as **What Makubli Hides** says.
+
+> [!social]**The Old Hand**
+>
+> Torkner Ironteeth (Chaotic Evil, Duergar, he/him) :: A sour, careful agent who spent years getting his people into the mine.
+>
+> He uses the statistics of a **Mage**.
+>
+> - **Wants:** The council told about the burned caravan by somebody else.
+> - **Knows:** The raid, the mine twenty miles off, and the two people he has inside it.
+> - **Won't say:** Anything to the council about the caravan in his own name, because they'd say he's been nursing it. The party gets him to ask them for that by taking his side.
+
 > [!qna]**Who's in the cells?**
 >
 > > "Big cyclops girl, eats like a cart horse," says the hobgoblin. "She's mine. Why, what's it to you?"
@@ -134,7 +163,7 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 
 The party can promise one of them, but never both. Whoever hears them promise the other stops talking to them.
 
-**Takes Makubli's side.** She's pleased, and she wants something for it: the party talks to her prisoner and gets something out of Gertrude before the council asks. Mark **Makubli's Word**. The guard in **W5: Guardian Chamber** lets them into the cells.
+**Takes Makubli's side.** Torkner won't speak to them again, and **Torkner's Word** can't be had. She's pleased, and she wants something for it: the party talks to her prisoner and gets something out of Gertrude before the council asks. Mark **Makubli's Word**. The guard in **W5: Guardian Chamber** lets them into the cells.
 
 > [!readaloud]
 > > "Knew you was sound," says the hobgoblin, and lowers her voice, though not by much. "Do us a favor, then. Get down them cells before that lot up north start askin', and have somethin' out of her. Anythin', I don't care if it's her mum's name. Please? Tell the guard Makubli sent you."
@@ -143,7 +172,7 @@ The party can promise one of them, but never both. Whoever hears them promise th
 >
 > > "I'll remember which of you said it."
 
-**Takes Torkner's side.** He wants the council to hear about the caravan from somebody else. Mark **Torkner's Word**. The council in **W7: Meeting Room** takes the party for hired swords without a question.
+**Takes Torkner's side.** Makubli won't speak to them again, and **Makubli's Word** can't be had. He wants the council to hear about the caravan from somebody else. Mark **Torkner's Word**. The council in **W7: Meeting Room** takes the party for hired swords without a question.
 
 > [!readaloud]
 > > "Somebody's got to tell the council that she set fire to that food caravan, and it had better not be me," says the duergar. "They'll say I've been nursing it, which I have, for five bloody weeks. You tell them. Say Torkner sent you."
@@ -154,7 +183,14 @@ The party can promise one of them, but never both. Whoever hears them promise th
 
 ### What Makubli Hides
 
-A character who makes a successful DC 14 Wisdom (Insight) check sees that Makubli is afraid of being asked about the prisoner. If a character then tells Torkner that the prisoner knows nothing, read the following aloud:
+> [!exploration]**Reading Makubli**
+>
+> A character who makes a successful DC 14 Wisdom (Insight) check sees that Makubli is afraid of being asked about the prisoner.
+>
+> - **Has already talked with Gertrude:** The character automatically succeeds.
+> - **Heard her answer Torkner about the prisoner:** The character has Advantage on this check.
+
+If a character then tells Torkner that the prisoner knows nothing, read the following aloud:
 
 > [!readaloud]
 > The duergar turns and looks at the hobgoblin for a long moment.
@@ -169,6 +205,15 @@ A character who makes a successful DC 14 Wisdom (Insight) check sees that Makubl
 > > "Right. He went for a walk. You never saw nothin', I never saw nothin', and I owe you one. Ask us whatever you like about this place, only keep your trap shut after."
 
 Makubli now answers anything the party asks about the house, and they have **Makubli's Word**. **Cover** doesn't move, and nobody comes looking for Torkner.
+
+If nobody has remarked on the prisoner by the time the party turns to leave, read the following aloud:
+
+> [!readaloud]
+> The duergar's voice goes up behind you.
+>
+> > "Hang about, you," he says to the hobgoblin. "Five weeks you've had that prisoner under lock and key, and I've not had one word out of you about it, so you can tell me now, with these stood here listening. What's she bloody said?"
+>
+> The hobgoblin turns her back on everyone and starts tidying the shelves, moving the little bone idols about one at a time.
 
 ### If Nobody Speaks to Them
 

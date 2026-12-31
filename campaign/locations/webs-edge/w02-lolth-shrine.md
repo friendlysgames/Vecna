@@ -2,7 +2,7 @@
 
 > [!gamemaster]**The Lolth Shrine**
 >
-> W2 is an alcove about 30 feet wide and 35 feet deep, open to the southwest corner of **W1: False Front**, with no door. The ceiling is 20 feet high and there's no light.
+> W2 is an alcove about 30 feet wide and 35 feet deep, open to the southwest corner of **W1: False Front**, with no door.
 >
 > - **Who is here:** **Makubli Khee**, a hobgoblin, and **Torkner Ironteeth**, a duergar, kneeling side by side at their prayers.
 > - **The carving:** A spider is carved in the ceiling. A character notices it with a successful DC 15 Wisdom (Perception) check.
@@ -16,15 +16,17 @@ When a character can see into the alcove, read the following aloud:
 >
 > Everyone who comes into the shrine leaves something: a drop of blood, a trinket, a coat button. Leaving anything at all is enough. A character who refuses, or who walks out without leaving anything, has insulted Lolth, and **Cover** gets one step worse.
 
-The **Two at Prayer** Event has the scene with the two agents.
+When somebody comes near the two, run **The Two at Prayer** in the **Two at Prayer** Event.
 
 > [!hazard]**The Shrine Fight**
 >
-> **Creatures:** **Makubli Khee** (**Assassin**) and **Torkner Ironteeth** (**Mage**). This is a little under Bruising for four characters of level 11. The doors are thick, so nobody else hears it.
+> **Creatures:** **Makubli Khee** (**Assassin**) and **Torkner Ironteeth** (**Mage**). This is a little under Bruising for four characters of level 11.
 >
 > - **Makubli** goes for whoever wears the least armor. She uses Cunning Action to hide among the barrels in **W1** and shoots from there.
 > - **Torkner** casts *Fireball* if he can catch two or more characters, then *Cone of Cold*. He uses *Misty Step* to stay out of reach. He saves his scroll for the raid and doesn't read it here.
 > - **Each for themselves:** They don't protect each other.
+> - **The turn:** The first time either of them is Bloodied, the other runs for the southeast doors. If Makubli runs, Torkner gives up when a character calls on him to. If Torkner runs, Makubli runs too on her next turn. If either gets through the doors, **Cover** gets one step worse, once.
+> - **Another way out:** If a character says during the fight that the prisoner knows nothing, Torkner stops and Makubli goes for him. They fight each other and leave the party alone unless they're attacked. After two rounds he's dead and she has half her Hit Points. She wants quiet, on the same terms as **What Makubli Hides** in the **Two at Prayer** Event: **Makubli's Word**, no change to **Cover** and nobody looking for Torkner.
 >
 > **Ending it**
 >
@@ -41,10 +43,7 @@ If Torkner puts his hands up, read the following aloud:
 >
 > Torkner has a *Spell Scroll of Greater Invisibility*.
 
-> [!gamemaster]**What Cover Changes**
+> [!gamemaster]**What Changes Here**
 >
-> - **Trusted:** Nothing changes.
-> - **Watched:** Torkner asks who sent the party, and any answer will do. **Two at Prayer** has his words.
-> - **Raised:** The shrine is empty.
-
-For the full sequence, refer to the **Two at Prayer** Event.
+> - **Watched:** Torkner asks who sent the party, and any answer will do. **The Two at Prayer** in the **Two at Prayer** Event has his words.
+> - **Empty:** The shrine is empty at **Raised**, once the two have left, or after the fight has ended by **The turn** or **Another way out**.
