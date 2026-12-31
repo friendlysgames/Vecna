@@ -22,11 +22,11 @@ Windfall wants to know whether Vecna's other works are on schedule without askin
 
 ## Personality
 
-Fernitha as the hired sword is warm, lazy, nosy and terrific company. She enjoys a room full of people as a gambler enjoys a full table, since everyone has a skill, a grudge, a name or a soul that she can use. She gets the name early, because contracts are written with names, and she remembers every one. She flirts superbly with the assassin she is planning a raid with, the servants, the party and whoever has just threatened her. She knows how she looks and takes her time about it. When she admires somebody's hands or their terrible hat, she is working out what they're worth to her. It keeps their eyes off the papers on the wall, too.
+Fernitha as the hired sword is warm, lazy, nosy and terrific company. She enjoys people, which is a different thing from liking them. Everyone has something that she can use, whether that's a skill, a grudge or a soul. She gets the name early, because contracts are written with names, and she remembers every one. She flirts superbly with the assassin she is planning a raid with, the servants, the party and whoever has just threatened her. She knows how she looks and takes her time about it. When she admires somebody's hands or their terrible hat, she is working out what they're worth to her. While she does it, they aren't looking at the papers on the wall.
 
 What isn't given freely is worth nothing to a devil, so she never pushes anybody who isn't willing. With somebody frightened or hurt she stops flirting at once and makes an offer, since that is when people say yes. She keeps a bargain to the letter and doesn't lie about the terms. If there's a catch and nobody asks, she lets them sign and compliments the signature.
 
-The officer is colder and more dangerous: disciplined, exact and contemptuous of anybody who is no use. She respects competence and nothing else. When Fernitha learns whose web it is, the flirting stops in the middle of whatever she was doing. She is wrecking their raid because she loathes demons. The miners and the prisoners don't concern her, and she would sell the key to a cell without asking why it was wanted. Neither Zariel nor Windfall ordered the wrecking, though both would approve.
+The officer is disciplined and exact, and contemptuous of anybody who is no use. She is wrecking the cult's raid because she loathes demons. The miners and the prisoners don't concern her, and she would sell the key to a cell without asking why it was wanted. Neither Zariel nor Windfall ordered the wrecking, though both would approve.
 
 ## Connections
 
@@ -42,7 +42,7 @@ The officer is colder and more dangerous: disciplined, exact and contemptuous of
 > - **Flirting with the party:** If a character flirts back, she enjoys it and keeps going. If a character laughs it off, she laughs with them. If a character dislikes it, she stops and talks business. If one is frightened or hurt, she stops and makes them an offer. A character who watches her with a demon sees that the flirting stops while she deals with it.
 > - **Bargains:** She can be bargained with over the raid, over looking the other way and over Gertrude in the cells. She names a price, takes it and keeps to the exact terms. A catch that nobody asks about stays in.
 > - **Rudolph:** When she can get **Rudolph Ismarkovich** alone, she gives him the message word for word: Oganath tends bar at the Red Belvedere, he hasn't forgotten and is still waiting, and he would sooner Rudolph came in and talked about it. She adds that those terms are far too generous. She doesn't ask what the bargain was.
-> - **The name:** If anyone tells her that the web is Vecna's, she stops pretending with them and tells the truth about herself, because the name is worth it. She would leave every one of them dead in that building to get it home, and says so plainly if asked. This is the powerful secret **Fernitha's true purpose**. She also says that her other employer is Zariel's enemy in Avernus and that she won't give the name, because it would get her killed. If nobody tells her, she stays a hired sword.
+> - **The name:** If anyone tells her that the web is Vecna's, she stops pretending with them and tells the truth about herself. She would leave every one of them dead in that building to get it home, and says so plainly if asked. This is the powerful secret **Fernitha's true purpose**. She also says that her other employer is Zariel's enemy in Avernus and that she won't give the name, because it would get her killed. If nobody tells her, she stays a hired sword.
 > - **In a fight:** In the council room she fights for whoever will keep her cover, badly on purpose, and leaves when three have fallen. She never dies for the cult.
 > - **If the party tells on her:** The cult turns on her. She kills whoever she must, gets out, and never forgives the party.
 > - **Afterward:** Parting on good terms marks the outcome **Fernitha's Word**, and she is an ally for as long as the war needs it. She can turn up again at the Red Belvedere in Chapter 8, and Zariel owes a debt that could be paid in Chapter 10. If she is killed or exposed, neither happens.
@@ -50,7 +50,7 @@ The officer is colder and more dangerous: disciplined, exact and contemptuous of
 ## Roleplaying
 
 - **Resonance.** The charmer and the officer. The players meet good company who names her price. Once they give her Vecna's name, she talks like an officer.
-- **Emotions.** Amusement, appetite for what people have got and relish for a bargain. Under them are loathing for demons, loyalty to Zariel and impatience for the one name she lacks.
+- **Emotions.** Enjoyment of people, which isn't liking, and relish for a bargain. Under them are loathing for demons, loyalty to Zariel and impatience for the one name she lacks.
 - **Motivations.** To bring Zariel the name of whoever is paying Windfall. To wreck the raid. To keep her cover, and to stay alive.
 - **Inspirations.** Bronn (Game of Thrones), a sellsword who is cheerful about being bought. The Devil as Elizabeth Hurley plays her (Bedazzled), delightful company with a contract in her hand.
 
@@ -58,7 +58,7 @@ The officer is colder and more dangerous: disciplined, exact and contemptuous of
 
 *The charmer on top and the officer underneath.*
 
-- **Sound:** As the sword, low, warm and unhurried, with a laugh close to it. She comes in near to talk. As the officer, level and clear, from where she stands.
+- **Sound:** As the sword, low, warm and unhurried, with a laugh close to it. She comes in near to talk. As the officer, level and clear, and she stays where she is.
 - **Sentence shape:** The sword rambles cheerfully, asks questions and waits to hear the answers. The officer speaks in full, formal sentences.
 - **Word choice:** The sword uses names, "sweetheart" and "gorgeous", and talks freely about money. The officer drops the endearments and the bargaining.
 - **Swearing:** Easy and good-humored from the sword. From the officer it is rare and meant.
