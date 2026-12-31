@@ -77,6 +77,8 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **The web answers lies (user, session 12).** Silk at Web's Edge hums and glows when somebody knowingly lies within 30 feet: in W8, in W12, and the scrap in W3. The rule is on the facts sheet. The cult thinks that Lolth enjoys it. Silk outside the hall is deaf to anyone who carries the Link. W8 and W12 need a box for the first lie, and W12 one for the first lie that a character tells.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
 
+**Where things go (user ruling, session 12):** scenes happen in events, and fights happen in locations. Every scene in W5 to W12 is written on its event page. The room pages hold layout, checks, treasure, Cover and fights.
+
 ### W2 and W3 (outline and voices approved, session 12)
 
 **W2, Lolth Shrine.** Makubli and Torkner are praying side by side and arguing under their breath.
