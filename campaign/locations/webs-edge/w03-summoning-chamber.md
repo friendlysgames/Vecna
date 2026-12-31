@@ -18,7 +18,7 @@ When the party comes in, read the following aloud:
 
 Her circle is perfect. The rite fails because she stops in the middle to pray and waits for Lolth's answer, and it never comes. It never comes because the web, which is Vecna's, drinks up every prayer that's said in this house. A scrap of its gray silk lies under a glass on her table, and it shivers each time she prays. She has never seen it move, because she prays with her eyes shut.
 
-The silk also answers lies. When somebody within 30 feet knowingly tells one, it hums and gives off a pale light. It doesn't react to a lie told by a character who carries Vecna's Link, and it does to anybody else's, a character marked **The Link Is Gone** included. That character sees and hears nothing.
+The silk also answers lies. When somebody within 30 feet knowingly tells one, it hums and gives off a pale light. A lie told by a character who carries Vecna's Link doesn't set it off. Anybody else's does, including a lie from a character marked **The Link Is Gone**, though that character can't see the light or hear the hum.
 
 She doesn't turn around when the party comes in. Read the following aloud:
 
@@ -84,7 +84,7 @@ That last part about not being troubled is a lie, so unless she's marked **Grott
 
 > [!qna]**Why did it light up?**
 >
-> > "It does that when somebody close by tells a lie, within thirty foot or so. Don't know why, and it's a nuisance, so the book stops there."
+> > "It does that when anybody within thirty foot of it tells a lie. Don't know why, and it's a nuisance, so the book stops there."
 
 > [!qna]**Did you bring the beast here?**
 >
