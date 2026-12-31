@@ -56,7 +56,7 @@ The circle is perfect. The rite stops in the middle for a prayer and waits for a
 A scuff through the chalk stops the rite for the rest of the day. A character who makes a successful DC 15 Dexterity (Sleight of Hand) check does it without her seeing. On a failure, or if it's done openly, she calls for the council and attacks. The party is caught, and **Cover** gets one step worse. Nobody comes through from **W7** before the fight is over. If she sees it done, read the following aloud:
 
 > [!readaloud]
-> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and shouts toward the north, far louder than you'd think she could.
+> The small woman stops reading. She stares at the broken line and then at you, snatches up her book and shouts toward the north at the top of her voice.
 >
 > > "Council! In here, now! They've been through my chalk, and that's a whole morning gone!"
 
@@ -75,14 +75,14 @@ A scuff through the chalk stops the rite for the rest of the day. A character wh
 If the candles light during the fight, read the following aloud:
 
 > [!readaloud]
-> She rattles through the last lines without stopping for breath, and all five candles light at once. A demon with huge pincers rises inside the circle. The small woman stares up at it with her mouth open, then scrambles round behind it.
+> She rattles through the last lines without stopping for breath, and all five candles light at once. A demon with huge pincers rises inside the circle. The small woman stares up at it with her mouth open, then scrambles around behind it.
 
 If she gives up, read the following aloud:
 
 > [!readaloud]
 > The book hits the floor, and she holds up both small hands.
 >
-> > "All right, hang on. I've counted who's left and there's only one on my side, so I'm stopping."
+> > "Hang on, hang on. I've counted, and there's only me left. Tell me where you want me stood."
 
 ### The Noise
 
@@ -97,6 +97,6 @@ A character who answers in Grottenelle's voice makes a DC 14 Charisma (Deception
 >
 > - **Trusted:** Nothing changes.
 > - **Watched:** She asks who sent the party before she asks for help with the circle. The name of anyone in the house will do.
-> - **Raised:** She has skipped the prayer in the rush, and the glabrezu is here. Both are in **W7** with the council. The table is as she left it.
+> - **Raised:** She has skipped the prayer in the rush, so the glabrezu has come. She and the demon are in **W7** with the council. The table is as she left it.
 
 For the full sequence, refer to **The Unlit Candles** Event.

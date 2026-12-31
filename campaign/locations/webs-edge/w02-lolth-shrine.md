@@ -10,7 +10,7 @@
 When a character can see into the alcove, read the following aloud:
 
 > [!readaloud]
-> Shelves are cut into the rock walls of this alcove from floor to ceiling, and every one is packed with small things. You see bloody trinkets wrapped in silk, shriveled fingers, little bone idols and dead spiders as long as your forearm.
+> Shelves are cut into the rock walls of this alcove from floor to ceiling, and every one is crammed full. You see bloody trinkets wrapped in silk, shriveled fingers, little bone idols and dead spiders as long as your forearm.
 
 > [!exploration]**The Shelves**
 >
@@ -30,12 +30,12 @@ The **Two at Prayer** Event has the scene with the two agents.
 >
 > - **Makubli falls first:** If a character calls on Torkner to give up, he puts his hands up. He answers the questions from the scene and stays where the party puts him. If they let him go, he goes to the council, and **Cover** gets one step worse.
 > - **Torkner falls first:** Makubli runs for the southeast doors. If she gets through, **Cover** gets one step worse.
-> - **Missed:** If either of them is killed, the council misses them after an hour, and **Cover** gets one step worse then. This happens once for both.
+> - **Missed:** If either of them is killed, the council misses them after an hour, and **Cover** gets one step worse then. This happens only once, even if both die.
 
 If Torkner puts his hands up, read the following aloud:
 
 > [!readaloud]
-> > "They're up. Look, both of them," says the duergar. "Now which of you saw her on the floor? Just the one of you? And has anybody else been in here since?"
+> > "They're up. Look, both my hands," says the duergar. "Now which of you was it that dropped her? And did anybody else see you do it?"
 
 > [!exploration]**What They Carry**
 >

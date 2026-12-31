@@ -40,11 +40,11 @@ A character at the **W1** end of the alcove hears them with no check. Read the f
 >
 > The hobgoblin keeps her eyes shut and whispers back, not very softly.
 >
-> > "I was winnin' us a fight. Hungry gnomes can't hold a pick up, can they? Sod all left to eat, sod all left to do for us."
+> > "I was winnin' us the fight, wasn't I? Gnomes with nothin' in their bellies can't swing a pick at nobody."
 >
-> > "Hungry gnomes count things," the duergar says. "They count sacks and they count heads, and then they stand a man on every door and take a good long look at whoever's newest."
+> > "They're not bloody stupid," the duergar says. "They're going to want to know where all that food's got to, which means counting every sack they have left, then counting their own people. They'll put somebody on every door, and it's whoever came to them last that they'll be having a good long look at."
 >
-> > "So your lot keep their noses clean," says the hobgoblin. "An' we got a prisoner out of it, didn't we? Marched her back here meself, on me own blisters."
+> > "So your lot keep their noses clean," says the hobgoblin. "An' we got a prisoner out of it, didn't we? Marched her back here meself, an' me feet are still in bits."
 >
 > > "You did. And what has she said, in all the weeks you've had her to yourself?"
 >
@@ -84,7 +84,7 @@ Then read the part that matches the party's way in.
 **Hired swords.** Makubli wants them on her side of the raid, and Torkner wants to know the price.
 
 > [!readaloud]
-> > "You're here for the raid? Lovely," says the hobgoblin. "You come in behind me, we're in, we're out, and everybody gets paid."
+> > "You're here for the raid? Lovely," says the hobgoblin. "You come in behind me, it'll be quick as you like, an' everybody gets paid."
 >
 > > "What have they promised you?" the duergar asks. "Because it comes out of the same share as mine, and I've been waiting on mine a very long while."
 
@@ -110,7 +110,7 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 
 > [!qna]**Who's in the cells?**
 >
-> > "Big cyclops girl, one eye, eats like a cart horse," says the hobgoblin. "She's mine. Why, what's it to you?"
+> > "Big cyclops girl, eats like a cart horse," says the hobgoblin. "She's mine. Why, what's it to you?"
 
 > [!qna]**What's this raid?**
 >
@@ -118,13 +118,13 @@ Everyone who comes into the shrine leaves something, as **W2** says. If a charac
 
 > [!qna]**Who's in charge here?**
 >
-> > "Council, up the north end," says the hobgoblin. "They sit on their arses an' decide stuff, and then muggins here does it."
+> > "Council, up the north end," says the hobgoblin. "They sit on their arses an' decide stuff, an' then muggins here does it."
 
 > [!qna]**What's the beast like?**
 >
 > > "Seen it the once. Bloody great legs comin' over the top of me, and I'd rather not have another look, ta."
 > >
-> > The duergar frowns at her. "It's a blessing on this house, and you'll call it one. I make a point of keeping well back from it."
+> > The duergar frowns at her. "You'll call it what it is, which is a blessing on this house, and you'll stand well back from it like I do."
 
 > [!qna]**How do we get through the doors?**
 >
@@ -157,14 +157,14 @@ The party can promise one of them, but never both. Whoever hears them promise th
 A character who makes a successful DC 14 Wisdom (Insight) check sees that Makubli is afraid of being asked about the prisoner. If a character then tells Torkner that the prisoner knows nothing, read the following aloud:
 
 > [!readaloud]
-> The duergar laughs, once, and pushes himself up off his knees.
+> The duergar turns and looks at the hobgoblin for a long moment.
 >
-> > "Nothing. All that food, and what you've carried home for it is nothing. I'm off to the council, and you can come or you can stop here."
+> > "All that food, and she doesn't know a bloody thing. I'm off to the council, and you can come or you can stop here."
 
 **Makubli kills him.** It's over before anyone can stop it, unless a player says at once that their character steps in. That starts the fight in **W2** against both of them. If nobody steps in, read the following aloud:
 
 > [!readaloud]
-> The hobgoblin's sword is out before he has taken a second step, and it goes in under his beard. The duergar folds down among the shelves and doesn't get up. She drags him out into the big cave by his boots, stuffs him into a barrel and comes back wiping her hands.
+> The hobgoblin's sword is out before he has taken a second step, and it goes in under his beard. The duergar drops dead among the shelves. She drags him out into the big cave by his boots, stuffs him into a barrel and comes back wiping her hands.
 >
 > > "Right. He went for a walk. You never saw nothin', I never saw nothin', and I owe you one. Ask us whatever you like about this place, only keep your trap shut after."
 
