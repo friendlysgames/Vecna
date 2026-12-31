@@ -34,6 +34,8 @@ His patience is the quality most often remarked upon, and it is the one thing th
 
 His neighbors in Dragon's Pride are **Krysocol**, **Vitia** and **Vertu**. The jeweler drinks at his bar after a slow day and tips extravagantly, and Oganath tolerates the monologues that come with it. He sends a tired customer to the two erinyes at Virtuous Vices, and they send their guests back to him afterward for a cold drink. He declines to discuss any of the three, or any other proprietor's goods, with a patron who asks.
 
+**Fernitha** is an old comrade from the Avernus front, where the two served together. She drinks at his bar as a deserter from Zariel's legions, and he has never said that he believes the story or that he doesn't. He asked her one favor: if she ever met a certain half-elf, she might remind him where the bar is.
+
 **Rudolph Ismarkovich** is the only customer he treats differently. The other members of the party are patrons, and he has no interest in their business. His dealings with Rudolph are a private matter between a holder and a signer, conducted with the same courtesy as everything else he does, and without the threats that other devils would have used. The pit fiends who enforce the house rules are the only devils in the casino he does not outrank, and a party that starts a fight in the cantina will meet one before it ever meets him.
 
 > [!gamemaster]**DM Notes**
