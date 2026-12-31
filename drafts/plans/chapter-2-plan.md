@@ -74,6 +74,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **The Link Is Gone** may be marked for a character, for good. Every room with something of Ker-arach's in it needs a line for that.
 - **Sril can't find the web** (user ruling, session 12). He overheard in the silk that it answers to Vecna, he was outraged for Lolth, and it was gone. He's the clue that lets the players work out who can see a general, one cell along from Gertrude. He never connects the two himself.
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
+- **The web answers lies (user, session 12).** Silk at Web's Edge hums and glows when somebody knowingly lies within 30 feet: in W8, in W12, and the scrap in W3. The rule is on the facts sheet. The cult thinks that Lolth enjoys it. Silk outside the hall is deaf to anyone who carries the Link. W8 and W12 need a box for the first lie, and W12 one for the first lie that a character tells.
 - **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 8 answers that.
 
 ### W2 and W3 (outline and voices approved, session 12)
@@ -230,7 +231,7 @@ It never speaks. When it falls, the web lets go of the voices it was carrying, a
 - **Locations:** `campaign/locations/sigil-sanctum/` (S1 to S8, reused all campaign) and `campaign/locations/webs-edge/` (W1 to W12).
 - **NPCs:** a new entry and voice for Fernitha (128). Entries 11 to 19 are corrected to this plan. The other named cultists go on the **Lolth's Forces** page, as Jerot's mages did on theirs.
 - **The war in Avernus:** the Avernus, Tiamat and Forces of Tiamat pages now say that Zariel rules the layer and Tiamat keeps her domain by contract, with no war between them. They gain it. The Red Belvedere stays neutral ground, which is why both sides use it.
-- **Stale facts from the removed version** (the map table, silk that hums at lies, the lost agents, the council's marching time): removed from DM Guide 12, NPC entries 11, 14 and 15, the Underdark page, **The Wizards Three** and **Lolth's Forces**.
+- **Stale facts from the removed version** (the map table, the lost agents, the council's marching time): removed from DM Guide 12, NPC entries 11, 14 and 15, the Underdark page, **The Wizards Three** and **Lolth's Forces**.
 
 ## Steps
 
