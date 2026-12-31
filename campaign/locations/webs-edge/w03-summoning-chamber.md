@@ -20,7 +20,7 @@ When the party comes in, read the following aloud:
 
 > [!exploration]**What Lies on It**
 >
-> - A *Dagger +2* that she uses to trim candlewicks. A character takes it unnoticed with a successful DC 13 Dexterity (Sleight of Hand) check. On a failure, she tells them to put it back.
+> - A *Dagger +2* that she uses to trim candlewicks. A character takes it unnoticed with a successful DC 13 Dexterity (Sleight of Hand) check. On a failure, she tells them to put it back. **Among the Faithful** has her words, and says when she gives it away.
 > - Oils and incense worth 500 gp.
 > - Her drawings of the web.
 > - A scrap of gray silk under an upturned glass. To a character marked **The Link Is Gone**, the glass is empty.
@@ -66,7 +66,7 @@ A scuff through the chalk stops the rite for the rest of the day. A character wh
 >
 > **Creatures:** **Grottenelle Stonecutter** (**Mage**), and the **Glabrezu** once it has come. With the demon this is a little under Bruising for four characters of level 11. Without it the fight is easy.
 >
-> - **First turn:** If the chalk is whole and the demon isn't here, she uses her action to read the rite, and skips the prayer in her hurry. The candles light and the glabrezu appears in the circle, which surprises her too. It acts straight after her.
+> - **First turn:** If the chalk is whole and the demon isn't here, she uses her action to read the rite, and skips the prayer in her hurry. The candles light and the glabrezu appears in the circle, which surprises her too. It acts straight after her. Mark **The Demon Came**.
 > - **Grottenelle** stays behind the demon. She casts *Fireball* at characters who are away from it, then *Cone of Cold*.
 > - **The glabrezu** grabs the nearest character with its pincers. It uses *Power Word Stun* on whoever has hurt it most.
 > - **The leash:** She holds the demon by Concentration. If that ends, it turns on her first. It leaves alone anybody who hasn't harmed it, and when she's dead it steps back into the circle and goes.
