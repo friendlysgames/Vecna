@@ -95,7 +95,7 @@ Slow, short, plain sentences with gaps between them. She answers the question sh
 
 ## Fernitha
 
-**The hired sword** is warm and lazy, gets your name early, uses it, and talks cheerfully about her price. She flirts with everybody: whoever she's working with, the servants, strangers, whoever has just threatened her. She's good at it and doesn't hurry, and the other person usually enjoys it. She pays attention to what somebody has actually got (their hands, their nerve, their terrible hat), stands a bit too close, and leaves the door open for them to flirt back or laugh it off. It's useful to her too, since somebody who's being flirted with isn't looking at the papers on the wall. She's amused, direct and British, and she really does like people.
+**The hired sword** is warm and lazy, gets your name early, uses it, and talks cheerfully about her price. She flirts with everybody: whoever she's working with, the servants, strangers, whoever has just threatened her. She's superb at it. She knows how she looks and takes her time about it, and the other person usually enjoys it. She pays attention to what somebody has actually got, such as their hands or their terrible hat. She stands a bit too close and leaves the door open for them to flirt back or laugh it off. It's useful to her too, since somebody who's being flirted with isn't looking at the papers on the wall. She's amused, direct and British, and she really does like people.
 
 **The officer** drops the endearments and the bargaining, speaks formally enough to sound sworn to something, and lets her disgust show. She doesn't flirt at all. When she changes over, the flirting stops in the middle of what she's doing.
 
@@ -106,10 +106,13 @@ Slow, short, plain sentences with gaps between them. She answers the question sh
 - **The officer isn't Alustriel.** She's formal, and she still uses contractions. Her sentences are orders and questions.
 - **Never:** takes offense at being called bought while she's the sword, or jokes about loyalty once she's the officer.
 
-*As the hired sword, examples:*
+*As the hired sword, examples (chosen by the user):*
 
-- *Tavern:* "Shift your coat up, I want to sit there. Look at your arms! What do you do, lift things? Hang on, I'll get us a drink. What's your name, then?"
-- *Card game:* "Davy, sweetheart, you've got a king up your sleeve. No, leave it, I won't make a fuss. You've lovely hands, did you know that? Give us half and I never saw it. Deal?"
+- *Tavern, to somebody caught looking at her wings:* "It's all right, you can stare. I would. Now what's your name? I want to try it out."
+- *Tavern, sitting down by a stranger:* "I've been over there with some very dull people, and you've got a lovely mouth. I'd like to sit here and look at it for a bit. Do you mind?"
+- *Tavern, turning her chair to face them:* "Hello. What were you thinking about, just then?" *(She waits.)* "No, take your time."
+- *Card game, low, two fingers on a cheat's cuff:* "I'm not going to tell them. But after this you're buying me a drink, and you're going to show me how you did that. Are you blushing?"
+- *Card game, to a different cheat:* "Look at me a minute." *(She waits until they do.)* "There you are. You've had an ace off this table, sweetheart, and it was beautifully done."
 
 *As the officer, examples:*
 
