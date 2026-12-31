@@ -123,6 +123,8 @@ Fire destroys the web quickly and kills whoever is still alive in it. The text w
 - **Jolera** calls it blasphemy and turns on the party. She doesn't believe it, so she still sees the beast.
 - **Ylellith** takes Jolera's side. She's busy with the split when the boss fight starts, so she isn't there to mend the lines.
 
+**What it sets up (user, session 12).** Lolth learns that Vecna used her most secret house, and that brings her into the war in Pandesmos as the third side. It happens in every version of the chapter: Ylellith tells her, alive or from the Abyss, or the cult's survivors do.
+
 ### Fernitha, a double agent (new)
 
 **Zariel and Tiamat are at war in Avernus** (your ruling). Zariel doesn't need a spy to tell her Tiamat is an enemy. What she can't explain is why the Dragon Queen has gone quiet and set her champion to forging. Somebody outside Avernus is paying for it, and Zariel wants the name.

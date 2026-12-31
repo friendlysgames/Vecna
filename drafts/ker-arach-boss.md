@@ -214,14 +214,17 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 She is devoted to Lolth and believes that the web is Lolth's. **She finds out during the fight** (user ruling).
 
-**Phase 1.** If the cult has split, she's busy elsewhere. If it hasn't, she's at the foot of the web. She doesn't attack anyone who leaves her alone. On each of her turns she goes to a cut line and mends it, unless a creature is standing within 5 feet of the cut end. She fights back against a character who attacks her (Yochlol). After she has lost 75 Hit Points, she sinks into a crack in the floor and is gone.
+**Phase 1.** If the cult has split, she's busy elsewhere. If it hasn't, she's at the foot of the web. She doesn't attack anyone who leaves her alone. On each of her turns she goes to a cut line and mends it, unless a creature is standing within 5 feet of the cut end. She fights back against a character who attacks her (Yochlol). After she has lost 75 Hit Points, she sinks into a crack in the floor and stays there until the web comes down.
 
-**How she finds out, and what she does then (proposed, not yet approved).** When the web comes down, the voices in it spill out, and she hears whom the secrets were meant for. If she was busy elsewhere, the crash brings her running in time to hear it. Ker-arach vanishes in front of her.
+**When the web comes down,** the voices in it spill out, and she hears whom the secrets were meant for. If she was busy elsewhere, the crash brings her running in time to hear it. Ker-arach vanishes in front of her.
 
 - **Her side:** She forgets the party. She wants the thing dead, and she can't see it.
 - **If a character tells her where it is,** she attacks that spot on her next turn.
 - **If nobody does,** she hunts for it around the hall and hits nothing.
 - **When it's dead,** she leaves to tell the Queen. She doesn't thank anyone.
+- **If she's killed,** her body melts and she reforms in the Abyss. She tells the Queen from there. If she died before the web came down, the cult's survivors carry the news instead.
+
+Whichever way it goes, **Lolth learns that Vecna used her house.** That brings her legions to Pandesmos in Chapter 10.
 
 ## Fire
 
