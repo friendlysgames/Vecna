@@ -332,7 +332,7 @@ If a character gives her that reason, read the following aloud:
 > [!readaloud]
 > The small woman lets you get to the end, while her eyebrows creep up toward her hair.
 >
-> > "Because I've found out whose it is? Give over. What's in my head's got no business with what's on my table."
+> > "Because I've found out whose it is? Give over. I find things out all day long, and I've not had one thing vanish on me for it."
 >
 > She drags a pair of brass scales out from behind the books, blows the dust off one pan and squints along the beam until she's happy that it's level.
 >
@@ -341,7 +341,7 @@ If a character gives her that reason, read the following aloud:
 A character who can see the silk can do it. If nobody does, she leaves the scales out and waits until somebody will. When the silk goes on the pan, read the following aloud:
 
 > [!readaloud]
-> The scrap of gray silk comes away from the glass and goes down flat on the brass. The pan dips, only a little. The small woman stoops until her nose is level with the rim, and she stares into the pan for a long moment.
+> The scrap of gray silk comes away from the glass and goes down flat on the brass, and the pan dips a little. The small woman grips the edge of the table with both hands and stares into the pan for a long moment.
 >
 > > "Take it off again," she says.
 >
@@ -350,23 +350,23 @@ A character who can see the silk can do it. If nobody does, she leaves the scale
 She never sees or feels the silk, only the pan moving. For a character marked **The Link Is Gone**, the pan is empty too, so leave out the silk when you read to that player. Then read the following aloud:
 
 > [!readaloud]
-> The small woman holds both hands up in front of her face, turns them over and lets out a long, shaky breath. Then her mouth goes thin.
+> The small woman presses the heels of her hands into her eyes and lets out a long, shaky breath. When she takes them away, her mouth has gone thin.
 >
-> > "So my eyes are all right, and so are my fingers. It's the knowing that does it." She lines the box of weights up with the edge of the table. "Anybody in this house finds out and wants that thing dead, they've lost it, there and then. We could never have stopped it, not one of us. Did he mean it to work like that?"
+> > "Same mark both times, so it's there, and the fault's in me." She shoves the scales away from her. "Anybody in this house who finds out whose it is and wants that thing dead is going to go the same road. Not one of us could ever have stopped it. Did he mean it to work like that?"
 
 Nobody has to answer her. If nobody does, she carries straight on. Read the following aloud:
 
 > [!readaloud]
 > The small woman points north with a brass weight.
 >
-> > "Watch what you're doing with that council," she says. "Every one you talk round loses sight of the beast, sat right there in front of the others, and the ones who don't believe you will still have it plain as day. You'll get two who've prayed side by side for years, one pointing straight at it and the other calling her a liar. Have a think about that before you go in and say it."
+> > "Go careful with that council," she says. "I know that lot, and they'll not all swallow it. Say one of them does. He gets up from the table, walks through to the big hall and finds it empty, and the rest of them can still see the thing hanging there, so what d'you reckon they'll call him?"
 
 If a character gives her any other reason, a curse or a spell on her included, read the following aloud. They can try again.
 
 > [!readaloud]
 > The small woman tips the weights out of their box and counts them back in, one at a time, touching each with a fingertip.
 >
-> > "If something had got at my eyes, I'd be missing other things and all. I've got every weight, five candles and the lot of you, so that doesn't hold up. What else have you got?"
+> > "No, that won't do. I've got every weight, all five candles and the lot of you, so it's not my eyes going. It's just the one thing I'm short of. Have another go."
 
 ### The Order
 
@@ -399,7 +399,7 @@ When the character has given the order, say the same words back as Grottenelle, 
 >
 > The demon heaves a sigh, examines the tip of one pincer and recites the whole order back to her at its leisure, ending with her part.
 >
-> > "Certainly, little witch," it says in its deep, bored voice. "Not a scratch on your tiny friends. I'd shake hands on it, but you'd come right off the floor."
+> > "Certainly, little witch," it says in its deep, bored voice. "Your tiny friends are quite safe from me. I can't think what I'd do with anything so small."
 
 If the party doesn't want the demon, or nobody will word the order, read the following aloud:
 

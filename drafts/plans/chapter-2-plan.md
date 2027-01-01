@@ -154,7 +154,7 @@ Fire destroys the web quickly and kills whoever is still alive in it. The text w
 |---|---|
 | **Grottenelle** | For the party, if **Grottenelle Knows** or **Grottenelle Doubts** is marked |
 | **Makubli** | She believes what she sees, and she never liked the beast. She runs the believers' side of the fighting. With **Makubli's Word**, she also speaks up for the party |
-| **Torkner** | He calls it a lie. Years of his work went into a raid that the web asked for. He stands with Jolera. With **Torkner's Word**, he vouched for the party, so he goes for it first. He isn't drow, so he can give up once Jolera has fallen |
+| **Torkner** | He calls it a lie. He spent years getting two people into that mine for Lolth, long before the beast came. If the house turns on itself there's no raid, and his two are stuck in there. He stands with Jolera. With **Torkner's Word**, he vouched for the party, so he goes for it first. He isn't drow, so he can give up once Jolera has fallen |
 | **Jolera** | She still sees the web. Intruders have cursed her people. She's drow and never surrenders |
 | **Ylellith** | She calls it slander and sides with Jolera. She's busy when the boss fight starts, so she isn't there to mend the lines. She learns the truth when the web falls |
 | **Bromtok and Shiroktu** | They follow whoever speaks for the party. If nobody does, they stand with Jolera |
@@ -162,6 +162,8 @@ Fire destroys the web quickly and kills whoever is still alive in it. The text w
 | **Maaltok** | He stays at the cells to see who wins |
 
 If Makubli has killed Torkner, he's missing and nobody has asked why. If either of them fell or left in W2, leave them out.
+
+**Times that have to agree.** Torkner's people went into the mine over years. The beast came six months ago. Plans for the raid began weeks ago, and so did Gertrude's time in the cells. Ylellith came recently, and Sril was jailed a week ago. So nobody can say that the web or the beast asked for Torkner's work.
 
 **If Cover is still Trusted or Watched,** proof that the council can check is enough to split the house. The believers take the party for the faithful who uncovered a blasphemy. They hand over the prisoners, and the party leaves when it likes.
 
