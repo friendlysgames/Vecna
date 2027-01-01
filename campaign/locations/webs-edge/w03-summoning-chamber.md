@@ -14,7 +14,7 @@ When the party comes in, read the following aloud:
 > [!readaloud]
 > A pentagram in white chalk covers most of the floor, with a stubby unlit candle standing at each of its five points. The room smells of brimstone and burnt sugar. In the southwest corner there's a table under a cloth patterned with spiders, heaped with books and papers, with a box on the floor in front of it.
 
-When the party comes in, or when she notices somebody crossing **W4**, run **The Rite** in **The Unlit Candles** Event. At her table, run **The Silk**, and **Telling Her Whose It Is** when a character tells her. If the party works out why she can't see the silk any more, run **Telling Her Why She Can't See It** and then **The Order**. Once the demon has come, run **The Demon**.
+When the party comes in, or when she notices somebody crossing **W4**, run **The Rite** in **The Unlit Candles** Event. At her table, run **The Silk**, and **Telling Her Whose It Is** when a character tells her. If the party works out why she can't see the silk anymore, run **Telling Her Why She Can't See It** and then **The Order**. Once the demon has come, run **The Demon**.
 
 ## On the Table
 
