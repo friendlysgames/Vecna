@@ -8,6 +8,7 @@
 > - See her drawings of the web.
 > - Work out why her rite keeps failing, and help her or ruin it.
 > - Show her what the silk on her table does when she prays, and tell her whose it is.
+> - Work out why she can't see the silk anymore, and give her demon its orders.
 >
 > At **Raised**, she's in **W7: Meeting Room** with the council and this Event doesn't happen.
 >
@@ -16,6 +17,8 @@
 > - **The Rite**, in **W3: Summoning Chamber**: when the party comes in, or when she notices somebody crossing **W4**.
 > - **The Silk**, at her table.
 > - **Telling Her Whose It Is**, at her table: when a character tells her that the beast or its web isn't Lolth's, or that it's Vecna's.
+> - **Telling Her Why She Can't See It**, at her table: once **Grottenelle Knows** is marked, when a character tells her why the silk has vanished.
+> - **The Order**, at her table: after she's been told why, if the glabrezu is here or can still come.
 > - **The Dagger**, at her table: when a character is caught reaching for it, or has helped her.
 > - **The Demon**, once it has come.
 >
@@ -303,7 +306,7 @@ From now on she can't see or feel the silk. Don't explain this to the players, a
 
 This applies only once **Grottenelle Knows** is marked. She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now settled:
 
-- **The north way:** She holds the north way into the great hall for the party, with the glabrezu.
+- **The north way:** She holds the north way into the great hall for the party, with the glabrezu unless **The Order** sends it into the hall.
 - **The demon:** If it isn't here yet and the chalk is whole, she reads the rite once more without the prayer, and it comes. Mark **The Demon Came**.
 - **The raid:** She calls off the demon's part in it, because she needs it herself.
 - **The beast:** She won't fight it, and she says that she wouldn't be able to find it.
@@ -318,6 +321,94 @@ What each choice closes:
 - **Tell her that it isn't Lolth's, or whose it is:** The raid loses its demon.
 - **Let her test the silk without ever giving her the name:** She never says what happened that night, so the party doesn't learn her secret.
 - **Keep the name from her:** She doesn't help in the great hall, but she can still see the beast.
+- **Take the demon into the great hall:** She's alone at the north way.
+
+### Telling Her Why She Can't See It
+
+This applies once **Grottenelle Knows** is marked, when a character tells her why the silk has vanished for her. The players have to work the reason out for themselves. They have it right if they say that she can't see it because she knows whose it is and has turned against him. If she has gone to the north opening, she walks back to her table to hear them out. Telling her costs nothing: this part has no mark of its own, and **Cover** doesn't move.
+
+If a character gives her that reason, read the following aloud:
+
+> [!readaloud]
+> The small woman lets you get to the end, while her eyebrows creep up toward her hair.
+>
+> > "Because I've found out whose it is? Give over. What's in my head's got no business with what's on my table."
+>
+> She drags a pair of brass scales out from behind the books, blows the dust off one pan and squints along the beam until she's happy that it's level.
+>
+> > "Somebody's had that silk or it's still here, and I can find out which. One of you that can see it, put it on there. Middle of the pan, laid flat."
+
+A character who can see the silk can do it. If nobody does, she leaves the scales out and waits until somebody will. When the silk goes on the pan, read the following aloud:
+
+> [!readaloud]
+> The scrap of gray silk comes away from the glass and goes down flat on the brass. The pan dips, only a little. The small woman stoops until her nose is level with the rim, and she stares into the pan for a long moment.
+>
+> > "Take it off again," she says.
+>
+> The silk comes off, and the pan rises. When it goes back on, the pan dips to exactly the same mark, and her eyes follow it all the way down.
+
+She never sees or feels the silk, only the pan moving. For a character marked **The Link Is Gone**, the pan is empty too, so leave out the silk when you read to that player. Then read the following aloud:
+
+> [!readaloud]
+> The small woman holds both hands up in front of her face, turns them over and lets out a long, shaky breath. Then her mouth goes thin.
+>
+> > "So my eyes are all right, and so are my fingers. It's the knowing that does it." She lines the box of weights up with the edge of the table. "Anybody in this house finds out and wants that thing dead, they've lost it, there and then. We could never have stopped it, not one of us. Did he mean it to work like that?"
+
+Nobody has to answer her. If nobody does, she carries straight on. Read the following aloud:
+
+> [!readaloud]
+> The small woman points north with a brass weight.
+>
+> > "Watch what you're doing with that council," she says. "Every one you talk round loses sight of the beast, sat right there in front of the others, and the ones who don't believe you will still have it plain as day. You'll get two who've prayed side by side for years, one pointing straight at it and the other calling her a liar. Have a think about that before you go in and say it."
+
+If a character gives her any other reason, a curse or a spell on her included, read the following aloud. They can try again.
+
+> [!readaloud]
+> The small woman tips the weights out of their box and counts them back in, one at a time, touching each with a fingertip.
+>
+> > "If something had got at my eyes, I'd be missing other things and all. I've got every weight, five candles and the lot of you, so that doesn't hold up. What else have you got?"
+
+### The Order
+
+This applies once she's been told the right reason, if the glabrezu is here or can still come. **What She Does Next** says when it can. If it isn't here yet, she calls it first, as that section says. If there's no demon and the chalk is ruined, skip this part.
+
+Read the following aloud:
+
+> [!readaloud]
+> The small woman looks across at the demon, sizes it up from its hooves to its horns, and turns back to you.
+>
+> > "Now then. That thing sees through anything, so it won't go blind like I have. I can send it into the big hall with you and hold the north way by myself." She raps a knuckle against her forehead. "You want to know what's up with it first, mind. It does what it's told and stops there, and if you've left something out it won't let on. I've got hold of it in here, too. If somebody knocks me about while you're in there, it's loose, and I'm the first one it comes for."
+
+If the party wants the demon, read the following aloud:
+
+> [!readaloud]
+> > "You're the ones who'll be stood next to it, so you can have the wording," the small woman says. "Pick one of you. Say the whole order out, and I'll pass it on how you said it, without tidying it up."
+
+Write down the exact words and who said them. Don't tell the players what they've left out. The order protects the people in the silk if it forbids the demon to harm them, or if it lets the demon fight nothing but the beast and its web.
+
+> [!qna]**What else ought to be in it?**
+>
+> > "Couldn't tell you," says the small woman. "I've not set foot in that hall since I paced the web off, and that's months back. I don't know who's in there now, or what."
+
+When the character has given the order, say the same words back as Grottenelle, and then read the following aloud:
+
+> [!readaloud]
+> The small woman turns to the demon and gives it your words, in the order that you said them. Then she jerks her thumb at you.
+>
+> > "And you don't hurt any of this lot," she tells it. "That bit's from me."
+>
+> The demon heaves a sigh, examines the tip of one pincer and recites the whole order back to her at its leisure, ending with her part.
+>
+> > "Certainly, little witch," it says in its deep, bored voice. "Not a scratch on your tiny friends. I'd shake hands on it, but you'd come right off the floor."
+
+If the party doesn't want the demon, or nobody will word the order, read the following aloud:
+
+> [!readaloud]
+> The small woman shrugs and pulls her hood straight.
+>
+> > "Suit yourselves. It stops with me, then, and I'll be glad of it if anybody comes."
+
+Once the order is given, mark **The Demon Goes With Them**, and mark **The Captives Are Spared** if the order protects the people in the silk. The glabrezu then goes into the great hall with the party and isn't at the north way with her. If the party turned it down, it stays with her as before.
 
 ### The Demon
 
@@ -346,6 +437,8 @@ If it sees through a character and she doesn't know about the web, read the foll
 > - **A powerful secret**: Grottenelle's failed circle, on the party's list.
 > - **Grottenelle Knows**: she has turned against the beast. Read by **The War Council** and **The Sacred Web Hall** Events.
 > - **Grottenelle Doubts**: she knows that the beast isn't Lolth's and has no name for its owner. Read by **The War Council** Event.
+> - **The Demon Goes With Them**: she has sent the glabrezu into the great hall with the party. Read by **The Sacred Web Hall** Event.
+> - **The Captives Are Spared**: the demon's order protects the people in the silk. Read by **The Sacred Web Hall** Event.
 
 > [!gamemaster]**Next Steps**
 >
