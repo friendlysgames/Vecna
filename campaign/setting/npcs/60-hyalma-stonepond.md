@@ -24,11 +24,11 @@ When danger threatens, he trusts his head over his heart, and he is more tactica
 
 ## Connections
 
-His daughter **Anya** is his greatest student, and the bond between the two is unbreakable. He is very proud of her, and he loves all his children deeply without being overprotective, although he would not want anything to happen to any of them. He is godfather to **Daelilah Amanyova**, of whom he is as protective as he is of his own family. He is proud of who she is, and he supports her as she finds herself and grows comfortable with what she finds.
+His daughter **Anya** is his greatest student, and the bond between the two is unbreakable. He is very proud of her, and he loves all his children deeply without being overprotective, although he would not want anything to happen to any of them. **Amanya** is his best friend, and Hyalma is godfather to Amanya's daughter, **Daelilah Amanyova**. He is as protective of her as he is of his own family. He is proud of who she is, and he supports her as she finds herself and grows comfortable with what she finds.
 
 **Dae Goltorah** is his friend and as good as his sister, and with her as Headmistress and him as Dean the two of them run the school together. They love each other and love just as much to hate each other, and they are forever at each other's throats, chiefly because Dae teases him without mercy. Between Hyalma and her son **Rudolph Ismarkovich** there is a bond with a fair measure of mischief in it, shaped by what Dae is to each of them. Hyalma welcomes the young man's somewhat wild nature and is quick to correct him when he steps out of line.
 
-**Amanya** and **Ireena Kolyana**, Daelilah's parents, and **Ismark Kolyanovich**, Rudolph's father, fought Strahd at Hyalma's side and are all on the Academy's staff today. **Sofya Kovachi** is an old friend who traveled with the band for a time and is counted an honorary member of it.
+Amanya, Daelilah's mother **Ireena Kolyana** and Rudolph's father **Ismark Kolyanovich** all fought Strahd at Hyalma's side and are on the Academy's staff today. **Sofya Kovachi** is an old friend who traveled with the band for a time and is counted an honorary member of it.
 
 He and Mordenkainen have stayed close, two practitioners of the same art who send each other books and news of any larger threat that comes to their notice. For all his own mastery, Hyalma holds that the archmage is without a doubt his senior and his superior in intellect and power. Mordenkainen's last letter came before the council in Sigil had formed, but he travels widely and months of silence between them are ordinary, so Hyalma thinks nothing of it. He has no idea that the man who sits on that council under his teacher's name is **Kas**.
 
@@ -44,7 +44,7 @@ He and Mordenkainen have stayed close, two practitioners of the same art who sen
 > - **Teasing:** Childish teasing works on him every time, while clever remarks slide past. If the party joins in with **Dae**, he rises to it at once and grumbles at every one of them. It costs the party nothing, and he answers their next question as generously as the last.
 > - **Danger and plans:** If the party proposes a plan that the innocent would pay for, he says so and helps them find another.
 > - **Morana:** She is a guest and a stranger to him. He treats her as he treats anyone who might want a guide, with a welcome and whatever he knows that could help. He asks her nothing about her father.
-> - **Escher and Amanya:** He doesn't know that Amanya once spent a night with **Escher Belasco**.
+> - **Escher and Amanya:** Amanya once spent a night with **Escher Belasco** and never told anyone. Hyalma is his best friend and doesn't know either.
 
 ## Roleplaying
 
