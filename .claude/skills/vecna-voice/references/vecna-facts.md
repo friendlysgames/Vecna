@@ -388,7 +388,7 @@ The plan is `drafts/plans/chapter-2-plan.md`, approved whole. The version writte
 - **Zariel and Tiamat are at war in Avernus.** The Red Belvedere is neutral ground.
 - **Fernitha** has four reasons, all true: she can't help sabotaging demons, she reports to Windfall, she does Oganath a favor, and she is Zariel's officer in earnest. Windfall never told her whose the web is, so she is one name short. **Her voice is the charmer** (user's choice): easy, amused and frank about being for sale, superb at flirting, and a devil all the way down: she *enjoys* people, which is different from liking them. Under the act is an officer of Zariel's, colder still.
 - **The mine** is a full event if the party goes and a short summary if it doesn't.
-- **Three powerful secrets:** Gertrude's silence, Fernitha's true purpose, Raina's buyer. Raina sold the night of the rite to a man in gloves, who is Kas. It proves nothing before Chapter 9.
+- **Four powerful secrets:** Grottenelle's failed circle (added by the user, session 12: the rite that everyone calls her triumph went wrong, and she has told nobody), Gertrude's silence, Fernitha's true purpose, Raina's buyer. Raina sold the night of the rite to a man in gloves, who is Kas. It proves nothing before Chapter 9.
 - **The heart of the chapter** is Gertrude and the wizards.
 - **Method.** One event at a time. The user reads each before the next begins.
 

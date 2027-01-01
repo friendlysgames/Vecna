@@ -202,6 +202,10 @@ If a character tells her that the beast or its web isn't Lolth's, names nobody, 
 >
 > > "Who've you had that off?" she asks. She looks from one of you to the next, and then down at the chalk. "My circle went wrong, the night I did the calling. I don't know where. I've been back through it line by line and I've not found it. So whose is it?"
 
+> [!gamemaster]**A Powerful Secret**
+>
+> Tell the players, "You have learned a powerful secret." Name it flatly and add it to the party's list as **Grottenelle's failed circle**. The rite that everyone at Web's Edge calls her triumph went wrong, and she has known it since that night. She has never told anyone. The party can learn this once.
+
 If nobody gives her the name, read the following aloud:
 
 > [!readaloud]
@@ -278,6 +282,8 @@ If a character tells her that it's Vecna's and she has done the test, or has jus
 >
 > > "Every secret we've got hold of, we've stood and said it out loud to that web," she says. "To him. He's had the lot, hasn't he?" Her fingers stop. "And that spider... I fetched that for him, didn't I? They've been telling me for months what a good job I made of it."
 
+If the party hasn't learned it yet, this is **Grottenelle's failed circle**, as the box under **Not Lolth's, Before the Test** says.
+
 Then read the following aloud:
 
 > [!readaloud]
@@ -310,6 +316,7 @@ What each choice closes:
 - **Help her with the rite:** The demon stands in the circle and joins any fight here. At **Raised**, it goes to the council in **W7** with her.
 - **Ruin the circle:** No demon comes for anyone. If she turns against the beast as well, she holds the north way alone.
 - **Tell her that it isn't Lolth's, or whose it is:** The raid loses its demon.
+- **Let her test the silk first, and never give her the name:** She never says what happened that night, and the party doesn't learn her secret.
 - **Keep the name from her:** She doesn't help in the great hall, but she can still see the beast.
 
 ### The Demon
@@ -336,6 +343,7 @@ If it sees through a character and she doesn't know about the web, read the foll
 >
 > - **Finding: Four Anchor Lines** and **Finding: The Web Isn't Lolth's**: read by **The Sacred Web Hall** Event.
 > - **The Demon Came**: the glabrezu is in the house. Read by **The War Council** and **The Sacred Web Hall** Events.
+> - **A powerful secret**: Grottenelle's failed circle, on the party's list.
 > - **Grottenelle Knows**: she has turned against the beast. Read by **The War Council** and **The Sacred Web Hall** Events.
 > - **Grottenelle Doubts**: she knows that the beast isn't Lolth's and has no name for its owner. Read by **The War Council** Event.
 

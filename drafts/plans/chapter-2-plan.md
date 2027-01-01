@@ -21,7 +21,7 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 | Fernitha | All four of her reasons are true at once. Zariel and Tiamat are at war in Avernus, so layers 2 and 4 make her a double agent |
 | The heart of the chapter | Gertrude and the wizards |
 | The mine | A full event if the party goes, a short summary if it doesn't |
-| Powerful secrets | Three: Gertrude's silence, Fernitha's true purpose, Raina's buyer |
+| Powerful secrets | Four: Grottenelle's failed circle (added by the user, session 12), Gertrude's silence, Fernitha's true purpose, Raina's buyer |
 | Method | One event at a time, read by you before the next begins |
 | **Campaign-wide: voices** | Example dialogue in the voices is only an example. Nobody needs to quote it. This includes "fixed lines" in NPC entries and quoted lines in the Kas timeline: their facts count, their wording doesn't |
 
