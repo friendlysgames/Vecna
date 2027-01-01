@@ -316,7 +316,7 @@ What each choice closes:
 - **Help her with the rite:** The demon stands in the circle and joins any fight here. At **Raised**, it goes to the council in **W7** with her.
 - **Ruin the circle:** No demon comes for anyone. If she turns against the beast as well, she holds the north way alone.
 - **Tell her that it isn't Lolth's, or whose it is:** The raid loses its demon.
-- **Let her test the silk first, and never give her the name:** She never says what happened that night, and the party doesn't learn her secret.
+- **Let her test the silk without ever giving her the name:** She never says what happened that night, so the party doesn't learn her secret.
 - **Keep the name from her:** She doesn't help in the great hall, but she can still see the beast.
 
 ### The Demon
