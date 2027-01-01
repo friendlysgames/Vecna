@@ -227,6 +227,26 @@ She is devoted to Lolth and believes that the web is Lolth's. **She finds out du
 
 Whichever way it goes, **Lolth learns that Vecna used her house.** That brings her legions to Pandesmos in Chapter 10.
 
+## Grottenelle's demon
+
+If **The Demon Goes With Them** is marked in **The Unlit Candles**, the glabrezu is in the hall with the party (**Glabrezu**, CR 9). It acts right after the last character. Its Truesight shows it the beast, the web and the lines.
+
+- **What it does.** It goes for Ker-arach with its pincers. In phase 1 it casts *Fly* on itself on its first turn. Pulling on the web counts as touching it, so it can become the quarry.
+- **The order.** It does what the order says and nothing more. Grottenelle always adds that it mustn't hurt the party.
+- **If the order didn't name the people in the silk,** it goes after them as soon as the web falls, because the beast is feeding on them. On each of its turns it kills one bunch, the nearest first, and it doesn't attack Ker-arach until there's none left. It can't reach a bunch that has a character within 5 feet of it, since the order says not to hurt them. It leaves alone anyone who has been cut loose.
+- **If the order did name them,** it asks. When Ker-arach first uses Drink, it speaks to the character who worded the order, in that character's mind, and offers to put a stop to it. If that character agrees, it does as above.
+- **The leash.** Grottenelle holds it by Concentration at the north door. At **Raised**, if the cult isn't split, the council attacks her there, and the leash breaks at the end of round 2. The demon leaves the hall by the north door and goes for her. Then it comes back for anyone who has harmed it, once the fight with Ker-arach is over. If the cult is split, her own side protects her and the leash holds.
+- **If it dies,** it reforms in the Abyss.
+
+Ker-arach's numbers don't change (the user's ruling for Gertrude: a party that's clever enough to bring help has earned it). 5,000 simulated fights a line, a little rougher than the table above:
+
+| | It cuts the lines and frees people | It only hits the beast |
+|---|---|---|
+| No demon | 45% | 58% |
+| The demon stays, and the captives are spared | 33% | 41% |
+| The demon kills the captives | 30% | 42% |
+| The leash breaks after round 2 | 38% | 52% |
+
 ## Fire
 
 The web catches fire if it takes 20 Fire damage or more on a single turn. At the end of the next round it falls, burning, and phase 1 ends. *Dexterity Saving Throw:* DC 17, each creature under the web. *Failure:* 22 (4d10) Fire damage. *Success:* Half damage only. **Whoever is still in a cocoon dies.** Then there's nobody left to drink from. The cries from the cocoons start as soon as the first strand catches, and there's one round in which to cut people down. A character who tested the silk, or who can tell the living from the dead, knows all of this beforehand.

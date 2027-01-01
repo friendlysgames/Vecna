@@ -148,9 +148,33 @@ Fire destroys the web quickly and kills whoever is still alive in it. The text w
 
 **The proof shows itself.** The generals are hidden from Vecna's enemies (user ruling, session 12). A cultist who believes the proof and turns against him loses sight of the beast and its web on the spot.
 
-- **Grottenelle**, whose prayers are never answered, turns against the beast and can't see it any more. She and her demon can hold the doors. The glabrezu has Truesight and still sees it.
-- **Jolera** calls it blasphemy and turns on the party. She doesn't believe it, so she still sees the beast.
-- **Ylellith** takes Jolera's side. She's busy with the split when the boss fight starts, so she isn't there to mend the lines.
+**Who goes where (approved by the user, session 12).** The silk in W8 hangs beside the council table. Half the room watches it vanish, and the other half still sees it there. To them, the believers have been bewitched by the strangers who just walked in.
+
+| Who | Side |
+|---|---|
+| **Grottenelle** | For the party, if **Grottenelle Knows** or **Grottenelle Doubts** is marked |
+| **Makubli** | She believes what she sees, and she never liked the beast. She runs the believers' side of the fighting. With **Makubli's Word**, she also speaks up for the party |
+| **Torkner** | He calls it a lie. Years of his work went into a raid that the web asked for. He stands with Jolera. With **Torkner's Word**, he vouched for the party, so he goes for it first. He isn't drow, so he can give up once Jolera has fallen |
+| **Jolera** | She still sees the web. Intruders have cursed her people. She's drow and never surrenders |
+| **Ylellith** | She calls it slander and sides with Jolera. She's busy when the boss fight starts, so she isn't there to mend the lines. She learns the truth when the web falls |
+| **Bromtok and Shiroktu** | They follow whoever speaks for the party. If nobody does, they stand with Jolera |
+| **Fernitha** | She has her name. She gets it out alive and helps whoever makes that easiest |
+| **Maaltok** | He stays at the cells to see who wins |
+
+If Makubli has killed Torkner, he's missing and nobody has asked why. If either of them fell or left in W2, leave them out.
+
+**If Cover is still Trusted or Watched,** proof that the council can check is enough to split the house. The believers take the party for the faithful who uncovered a blasphemy. They hand over the prisoners, and the party leaves when it likes.
+
+**If Cover is Raised,** they know that the party are outsiders who came to kill the beast. Proof isn't enough by itself: somebody in the house has to speak for the party, either Grottenelle or Makubli. If nobody does, there's no split and the whole council attacks. If somebody does, the believers need the party, because nobody who wants the beast dead can find it. They offer a truce:
+
+- They deal with Jolera's side and keep the north closed behind the party.
+- The party kills the beast, and leaves within the hour. After that, anyone still here is an intruder.
+- The prisoners come into it only if the party asks. They were food for the beast, so the house has no more use for them.
+
+**The fights still need balancing** when The War Council is written. Jolera, Bromtok and Shiroktu need approved voices first.
+
+- **Grottenelle**, whose prayers are never answered, turns against the beast and can't see it any more.
+- **If the party explains why the silk vanished,** she tests it on her scales, believes it, and warns them what the truth will do to the council. If her demon is here, she offers to send it into the great hall. The party words the order. The rules for the demon are in `drafts/ker-arach-boss.md`.
 
 **What it sets up (user, session 12).** Lolth learns that Vecna used her most secret house, and that brings her into the war in Pandesmos as the third side. It happens in every version of the chapter: Ylellith tells her, alive or from the Abyss, or the cult's survivors do.
 
