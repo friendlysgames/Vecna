@@ -391,6 +391,8 @@ The plan is `drafts/plans/chapter-2-plan.md`, approved whole. The version writte
 - **The mine** is a full event if the party goes and a short summary if it doesn't.
 - **Three powerful secrets:** Grottenelle's failed circle (added by the user, session 12: the rite that everyone calls her triumph went wrong, and she has told nobody), Gertrude's silence, Fernitha's true purpose. **Raina's buyer is a clue and not a powerful secret** (user). Raina sold the night of the rite to a man in gloves, who is Kas. It proves nothing before Chapter 9.
 - **The heart of the chapter** is Gertrude and the wizards.
+- **Sril can become an ally (user, session 12).** If a character tells him why he can't feel the web, he works against the beast until it's dead and can speak for the party at the council (**Sril Believes**).
+- **The hum in the rock at Web's Edge belongs to the web.** It stops for anyone who loses sight of the web: Sril, Grottenelle, and Gertrude if she's told.
 - **Method.** One event at a time. The user reads each before the next begins.
 
 ## Open gaps (do not resolve silently)

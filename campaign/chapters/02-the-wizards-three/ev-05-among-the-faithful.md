@@ -84,7 +84,7 @@ This is for you. Don't explain it to the players.
 The party can tell one person whose web it is, or it can tell the council.
 
 - **One person:** A person who believes it loses sight of the web and stops serving it. That person tells nobody.
-- **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. At **Raised**, somebody in the house also has to speak up for the party: Grottenelle, if **Grottenelle Knows** or **Grottenelle Doubts** is marked, or Makubli, if the party has **Makubli's Word**. **The War Council** has the scene.
+- **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. At **Raised**, somebody in the house also has to speak up for the party: Grottenelle, if **Grottenelle Knows** or **Grottenelle Doubts** is marked, Makubli, if the party has **Makubli's Word**, or Sril, if **Sril Believes** is marked and he's there. **The War Council** has the scene.
 - **The council, without proof:** They take it for an open insult to Lolth. **Cover** gets one step worse, and nobody changes sides.
 - **Nobody:** The cult goes on as it is, and Ylellith, the demon who tends the web, is at the web when the party gets there.
 

@@ -159,6 +159,7 @@ Fire destroys the web quickly and kills whoever is still alive in it. The text w
 | **Ylellith** | She calls it slander and sides with Jolera. She's busy when the boss fight starts, so she isn't there to mend the lines. She learns the truth when the web falls |
 | **Bromtok and Shiroktu** | They follow whoever speaks for the party. If nobody does, they stand with Jolera |
 | **Fernitha** | She has her name. She gets it out alive and helps whoever makes that easiest |
+| **Sril** | If **Sril Believes** is marked and the party brings him, he speaks for it. They jailed him for saying that the hall was empty, and now they see it for themselves |
 | **Maaltok** | He stays at the cells to see who wins |
 
 If Makubli has killed Torkner, he's missing and nobody has asked why. If either of them fell or left in W2, leave them out.
@@ -167,7 +168,7 @@ If Makubli has killed Torkner, he's missing and nobody has asked why. If either 
 
 **If Cover is still Trusted or Watched,** proof that the council can check is enough to split the house. The believers take the party for the faithful who uncovered a blasphemy. They hand over the prisoners, and the party leaves when it likes.
 
-**If Cover is Raised,** they know that the party are outsiders who came to kill the beast. Proof isn't enough by itself: somebody in the house has to speak for the party, either Grottenelle or Makubli. If nobody does, there's no split and the whole council attacks. If somebody does, the believers need the party, because nobody who wants the beast dead can find it. They offer a truce:
+**If Cover is Raised,** they know that the party are outsiders who came to kill the beast. Proof isn't enough by itself: somebody in the house has to speak for the party, Grottenelle, Makubli or Sril. If nobody does, there's no split and the whole council attacks. If somebody does, the believers need the party, because nobody who wants the beast dead can find it. They offer a truce:
 
 - They deal with Jolera's side and keep the north closed behind the party.
 - The party kills the beast, and leaves within the hour. After that, anyone still here is an intruder.
@@ -203,6 +204,14 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 - **Chapter 8:** she is back at the Red Belvedere, trusted by Windfall and on the party's side. Zariel now knows who is behind the forge, and her legion can draw Tiamat's forces away while the party goes below.
 - **Chapter 10:** Zariel owes a debt, and Lolth's army there is made of demons. Devils can take the field against them.
 - **If the party kills or exposes her,** Zariel never gets the name, and nobody in Avernus is waiting to help.
+
+### The Cells (outline approved by the user, session 12)
+
+- **Maaltok** is bored, lonely and sick of the smell of two dead prisoners. Company or shifting the bodies gets the party in with no check. He has Truesight, sees through any disguise and doesn't care. Badly hurt, he offers to change sides and leave. He's the one exception to "demons fight to the death".
+- **Gertrude** opens to kindness, with no check. She knows that the beast moves only when something touches the web, and that the elf came back from the hall alive. The party can walk her through the house as the beast's next meal.
+- **The hum stops** for anyone who believes the truth and turns against Vecna: Sril, Gertrude if she's told, and Grottenelle. Two people a few cells apart lose the same thing. That's the best chance in the chapter for the players to work the rule out.
+- **Sril can become an ally (user).** Somebody has to tell him why he lost the web: he learned whose it was and was loyal enough to Lolth to hate it. **Sril Believes.** He keeps quiet, he knows the four lines and where they're frayed, and he can speak for the party at the council. He can't feel the web, so in the great hall he walks into it. He can't keep a secret. He's Lolth's again once the beast is dead.
+- **Telling Makubli** that Gertrude knows nothing, or about the traitors, gets Gertrude killed.
 
 ### Gertrude
 
