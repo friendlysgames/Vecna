@@ -4,7 +4,8 @@
 >
 > This Social Event occurs in **W5: Guardian Chamber** and **W6: Holding Cells**, when the party comes to the cult's prison. In this Event, the party can:
 >
-> - Get past **Maaltok**, the bored demon who guards the cells.
+> - Get past **Maaltok**, the demon who guards the cells and misses nothing.
+> - Tell Maaltok whose the web is, and lose him to Vecna.
 > - Earn the trust of **Gertrude**, learn her secret and free her.
 > - Learn from **Sril Brayspoke**, who can't find the web anymore, and maybe win him over.
 > - Decide whether to tell Gertrude whose the beast is.
@@ -15,6 +16,7 @@
 > #### Where It Happens
 >
 > - **Maaltok's Door**, in **W5: Guardian Chamber**: when somebody comes near him.
+> - **Telling Maaltok Whose It Is**, in **W5: Guardian Chamber**: when a character tells him that the web is Vecna's.
 > - **Gertrude**, in **W6: Holding Cells**: when the party comes to the first cell.
 > - **Sril Brayspoke**, in **W6: Holding Cells**: when anybody comes near the fourth cell.
 > - **What They Tell Makubli**, in **W2** or **W10**: when the party comes back to her.
@@ -30,6 +32,10 @@ Read the **W5** and **W6** pages first. They have the rooms, the keys, the locks
 
 ### Maaltok's Door
 
+> [!gamemaster]**He Has Read Them Already**
+>
+> Maaltok has Truesight, and he sees at once that the party aren't Lolth's, because they look at everything in the room as if it might matter. He keeps that from everybody, the party included, until he speaks into a character's mind. He's working out who will win, and he can't be fooled. Nothing said at this door moves **Cover**.
+
 Maaltok walks up and down in front of the barred door, as he has done all day. When the party comes near, read the following aloud:
 
 > [!readaloud]
@@ -38,95 +44,137 @@ Maaltok walks up and down in front of the barred door, as he has done all day. W
 Then he challenges them. Read the following aloud:
 
 > [!readaloud]
-> The demon stops and moves his trident to the other hand. The keys jingle. He stares at you for so long that a string of spit reaches the floor.
+> The demon stops and moves his trident to the other hand. The keys jingle. His small eyes travel over each of you, from your boots up to your faces, and stay there while a string of spit reaches the floor.
 >
-> > "Who you. What want," he grunts, and he thumps his own chest. "Maaltok guard. No priestess say, nobody go in. Is rule."
+> > "New face," he grunts, and he thumps his own chest. "Maaltok not see before. I guard door. No priestess say, nobody go in. Who you?"
 
 If **Cover** is **Watched**, read the following aloud too:
 
 > [!readaloud]
 > Maaltok lowers his tusks until they're level with your faces.
 >
-> > "Who send?" he asks. "Priestess send? Say priestess."
+> > "Feet follow you. Bare feet, Maaltok hear," he says. "Priestess send you? Which one?"
 
-If a character is disguised or invisible, he says what he sees and doesn't care, and **Cover** doesn't move. Read the following aloud:
+If a character is disguised or invisible, he says what he sees, and **Cover** doesn't move. Fill the gap in his line with the color of that character's real eyes. Read the following aloud:
 
 > [!readaloud]
 > Maaltok points the trident straight at one of you and squints along it.
 >
-> > "Maaltok see you, under. Real face," he says, and yawns. "Lot come with pretend face. Maaltok no care."
+> > "Maaltok see under. Under one got [color] eye," he says, and he yawns. "Many come with other face. I not care."
 
-> [!social]**The Bored Guard**
+> [!social]**The Judge on the Door**
 >
-> Maaltok (Chaotic Evil, Nalfeshnee, he/him) :: A dim, lonely demon stuck on the dullest post in the house.
+> Maaltok (Chaotic Evil, Nalfeshnee, he/him) :: A judge of the Abyss stuck on guard duty, who understands far more than he sounds like he does.
 >
-> He uses the statistics of a **Nalfeshnee**. He states his rule, and he forgets it when he's enjoying himself.
+> He uses the statistics of a **Nalfeshnee**. Aloud he speaks broken Common, and he's never confused. Play him flat and blunt, without a funny voice. He moves the trident from hand to hand while he thinks.
 >
-> - **Wants:** Something to happen. Somebody to talk to, though he'd never say so. The two dead ones gone.
-> - **Knows:** Who's in the cells; that the beast won't eat what's already dead and likes its food wriggling; that the council talks all day about a mine; that the cyclops is meant for the beast soon.
-> - **Won't say:** That it bothers him that nobody asks him into the council. He grumbles that they don't, and calls their talk stupid.
+> - **Wants:** To be on the winning side when it's over, somebody worth talking to, and the two dead ones gone.
+> - **Knows:** Who's in the cells, and that neither live prisoner is what the house takes them for. Nobody here has had an answer from Lolth in six months. The raid on the mine is planned to go in by the wrong tunnel.
+> - **Won't say:** That he knows they're intruders, until he has decided that one of them is fit to use.
 
 > [!qna]**Who's in there?**
 >
-> Maaltok counts them off on his claws.
+> Maaltok holds up four claws, very close to your face.
 >
-> > "Big one, one eye, no talk. Blind one shout all night. Two dead. Stink."
+> > "Four cell," he says. "Big one, one eye. Blind one, shout. Two dead. You count now."
 
 > [!qna]**What does it eat?**
 >
 > Maaltok wiggles his thick fingers in the air.
 >
-> > "Wriggle ones. Spider-thing like wriggle. Dead one, no, it turn nose. Big one eye go soon."
+> > "Spider-thing eat wriggle one," he says. "Dead one, it not want. Big one eye go soon. You wriggle good."
 
 > [!qna]**What's the council doing?**
 >
-> Maaltok jerks his snout toward the north and curls his lip.
+> Maaltok jerks his snout toward the north.
 >
-> > "Talk. Mine, mine, mine, all day. Maaltok hear through rock. They no ask Maaltok. Stupid talk."
+> > "Talk mine, all day. Maaltok hear through rock," he grunts. "Not ask Maaltok. Not ask you also."
+
+#### Fit to Use
+
+His voice changes the first time a character gives him a real question or quarrel, tells him something that he hadn't worked out, speaks to him in Abyssal or says straight what the party is after. No check is needed. From then on he speaks into that character's mind, out to 120 feet, in whole sentences.
+
+Turn to that player, tell them that the voice is in their head and drop the broken voice for a quick, ordinary one. The others hear nothing unless the character asks him to include them. Anything that he grunts aloud is still broken Common.
+
+When it happens, read the following aloud to that player:
+
+> [!readaloud]
+> Maaltok goes on leaning on his trident and scratching one tusk with a claw. His jaws don't move. The voice is inside your head, quick and perfectly clear.
+>
+> > "I knew you weren't one of hers before you were halfway across the floor," says Maaltok. "Her people hurry through here with their eyes down because of the stink, and you looked at everything as though you might need it later.
+> >
+> > "Keep your face still, your friends can't hear this. That's the first thing anybody's given me in weeks that was worth the bother."
+
+> [!qna]**What do you want?**
+>
+> He watches the passage while he talks to you.
+>
+> > "What have you got?" Maaltok asks. "I've stayed too long on a losing side once, and I very nearly got eaten for it. So who do you think's going to win this, and what do I get if I help them along?"
+
+> [!qna]**What's the council planning?**
+>
+> Maaltok's ear twitches toward the north wall.
+>
+> > "They're going in by the wrong tunnel," he tells you. "Whoever drew it up isn't stupid, because every distance is right. So it's meant to go wrong. Somebody at that table wants a lot of them dead, and I'd love to know which one."
+
+> [!qna]**What's wrong with the prisoners?**
+>
+> He turns the trident over in his fist.
+>
+> > "The big one knows nothing about what the red one keeps asking her," says Maaltok. "She's keeping her mouth shut about something else.
+> >
+> > "The blind one's the bloody nuisance. He says the great hall's empty, and he isn't lying. I can hear the web from here, so what's happened to him? I've had a week of it and I can't make it fit."
+
+> [!qna]**Does Lolth answer anybody here?**
+>
+> Maaltok spits on the floor.
+>
+> > "Nobody, not for six months," he says in your head. "They come past telling each other how pleased she is. Ask one of them what she actually said, and they're suddenly wanted somewhere else. I've watched them all at it. What I don't know is why she stopped."
 
 #### Past Maaltok
 
 Any one of these gets the party through the door. They all still work at **Watched**.
 
-**Makubli's Word.** No check is needed. Read the following aloud:
+**Makubli's Word.** No check is needed, since it's a good excuse and she'll get the blame. Read the following aloud:
 
 > [!readaloud]
-> At Makubli's name, Maaltok lets out a long groan and hooks a claw round the bolt.
+> At Makubli's name, Maaltok hooks a claw round the bolt and drags it back.
 >
-> > "Red one. Red one talk too much," he grumbles, and drags the bolt back. "Go. No feed nobody."
+> > "Red one send you. Good," he grunts. "Something go wrong, is red one fault. Not Maaltok."
 
-**Keeping him company.** A character who talks with him for a few minutes about something he likes (fights, food, the Abyss, how dull this post is) gets in with no check. He enjoys it. Read the following aloud:
+**Company.** No check is needed once a character has given him something worth his attention, as in **Fit to Use**. When that character asks to go in, read the following aloud to them:
 
 > [!readaloud]
-> Maaltok plants the butt of his trident and leans his whole weight on it. His tail thumps the floor.
+> Still facing the long passage, Maaltok reaches behind him and slides back the bolt with one claw.
 >
-> > "Abyss good. Every day fight. Somebody lose leg," he says, grinning round his tusks. "Here, nothing. One no talk. One no stop. You fight? Tell. I like bleeding part."
-
-When the character asks to go in, he has forgotten the rule. Read the following aloud:
-
-> [!readaloud]
-> > "In? Yes, go," says Maaltok, and he pulls the bolt without looking at it. He stops with the door half open. A moment later he shrugs, which lifts both wings. "Come back after. Maaltok want hear end."
+> > "In you go," says the voice in your head. "If either of the live ones says anything about that hall, bring it to me before you take it anywhere else."
 
 **The smell.** No check is needed for a party that offers to shift the two bodies. They have to go somewhere he can't smell them. He doesn't care where, and the lizards in **W9: Fodder Chamber** would eat them. He unlocks W6b and W6c. Read the following aloud:
 
 > [!readaloud]
-> > "You take? Both?" Maaltok's little eyes light up, and he has the bolt back before anybody can answer. "Far. Far, so Maaltok no smell. Lizard like. Go, pick up. No drip."
+> Maaltok's little eyes light up, and he has the bolt back before anybody can say more.
+>
+> > "Take two, not one," he says. "Far, so Maaltok not smell. Lizard eat. No drip on floor."
 
 If Gertrude sees the elf dragged out like rubbish, she won't speak to anybody who did it until they do something decent for him. Bringing her his holy symbol from the chest is enough, and so is laying him out properly somewhere safe from the lizards. If it happens in front of her, read the following aloud:
 
 > [!readaloud]
 > As the elf's heels scrape across the floor, the chains in the first cell pull tight. The cyclops watches him all the way to the door. Then she turns her whole body to the wall.
 
-**A prisoner for him.** If the party came in as a captor with prisoners, he's pleased and wants to lock them up himself, in with one of the bodies. If the party lets him, read the following aloud:
+**A prisoner for him.** If the party came in as a captor with prisoners, he sees that the prisoner is no prisoner, or that the rope is tied wrong. He locks them up anyway, in with one of the bodies, since it's an excuse for everybody. If the party lets him, read the following aloud:
 
 > [!readaloud]
-> Maaltok takes the end of the rope in one huge fist and hauls it, with whoever is on the other end, through the barred door. A cell clangs shut on the prisoner and one of the dead.
+> Maaltok takes the end of the rope and flicks the knot with one claw.
 >
-> > "Good catch. Maaltok lock, is Maaltok job," he says, puffing out his chest. "Your catch. Come look when you want."
+> > "Bad knot. One pull, hand come out," he grunts.
+>
+> He hauls the rope through the barred door, with whoever is on the other end, and a cell clangs shut on the prisoner and one of the dead.
+>
+> > "Maaltok lock anyway," he calls back. "Your catch. Come look when you want."
 
 The captor can go into W6 whenever they like, and Maaltok doesn't search anybody.
 
-**Claiming a priestess.** A character who claims to be a priestess, or to come from one, makes a DC 13 Charisma (Deception) check.
+**Claiming a priestess.** A character who claims to be a priestess, or to come from one, makes a DC 13 Charisma (Deception) check. He knows that it's a lie. The check decides whether it's good enough for him to repeat.
 
 > [!exploration]**In a Priestess's Name**
 >
@@ -135,45 +183,106 @@ The captor can go into W6 whenever they like, and Maaltok doesn't search anybody
 On a success, read the following aloud:
 
 > [!readaloud]
-> Maaltok's ears go flat, and he gets the bolt back in a hurry.
+> Maaltok tilts one ragged ear toward you and reaches for the bolt.
 >
-> > "Priestess say. Good. Go," he mutters. "Tell her Maaltok ask. Tell her Maaltok guard hard."
+> > "Say again, slow," he grunts. "Somebody ask, Maaltok say same words."
 
-On a failure, he wants the priestess to come and say so herself, and **Cover** gets one step worse. Read the following aloud:
+He draws the bolt as soon as they've repeated it.
+
+On a failure, that character can't try this again, though the other ways still work. Read the following aloud:
 
 > [!readaloud]
 > Maaltok puts his wide back against the bars and folds his arms round the trident.
 >
-> > "Priestess say it to Maaltok. Her mouth," he says. "Fetch."
+> > "Bad one," he says. "Priestess not tell Maaltok why. She walk past. You stand, talk."
 
-**Threatening to report him.** He's afraid of looking useless. A character who threatens to report him makes a DC 15 Charisma (Intimidation) check.
+**Threatening to report him.** A character who threatens to report him makes a DC 15 Charisma (Intimidation) check.
 
 > [!exploration]**Reporting Him**
 >
-> - **Has heard him complain that nobody asks him:** The character has Advantage on this check.
+> - **Uses something true, that he left Graz'zt or that he has let strangers stand here talking:** The character has Advantage on this check.
 
-On a success, he hands over the keys, sulks and tells nobody. Read the following aloud:
-
-> [!readaloud]
-> Maaltok works the ring off his trident with clumsy claws and drops it at your feet.
->
-> > "No tell. Maaltok good guard," he mumbles. "Take. Say nothing. Maaltok say nothing."
->
-> He stumps over to the bench, sits down and pulls his wings round himself.
-
-On a failure, he laughs, and the other ways still work. Read the following aloud:
+On a success, he respects the threat and gives up the keys. Read the following aloud:
 
 > [!readaloud]
-> Maaltok roars with laughter until the keys rattle.
+> Maaltok grins round his tusks, works the ring off his trident and drops it at your feet.
 >
-> > "Tell! Go tell," he says, wiping his snout. "Bring them all down here. Maaltok wait."
+> > "Good one. That true thing," he says. "Take key."
+>
+> He stumps over to the bench and sits down.
+
+On a failure, the other ways still work. Read the following aloud:
+
+> [!readaloud]
+> Maaltok bends until his snout is nearly touching you.
+>
+> > "Go tell," he says. "Priestess ask who you. What you say then?"
 
 **The keys, or a fight.** The **W5** page has both.
 
 If the party turns to leave without getting in, read the following aloud:
 
 > [!readaloud]
-> > "Stink bad!" Maaltok calls after you in a hurry, waving his trident. "Maaltok smell all day. Elf worst one. Nobody come move."
+> > "Two dead in there!" Maaltok calls after you, waving his trident. "Elf eight day. Bugbear one day. Stink. Nobody come move."
+
+### Telling Maaltok Whose It Is
+
+Everybody else who learns that the web is Vecna's turns against Vecna. Maaltok goes over to him.
+
+He believes the character at once, because it's the one thing that he couldn't work out. If he hasn't spoken into that character's mind before, he does now. He's in a good mood, so he lets the others hear too, and every box here that speaks in your head is read to the whole table. Read the following aloud:
+
+> [!readaloud]
+> The jingling stops. Maaltok lays his free hand flat against the rock and leaves it there, while the hum carries on under his claws as it always has.
+>
+> > "Vecna," says a voice inside your head. "That's the piece I didn't have."
+>
+> He glances through the bars toward the fourth cell, and a low laugh shakes his belly.
+
+A character marked **The Link Is Gone** can't hear the hum, so leave that part out for that player. Maaltok has just worked out what's wrong with Sril. Don't explain it to the players.
+
+> [!qna]**What's so funny?**
+>
+> He's still looking toward the fourth cell.
+>
+> > "Oh, you'll get there," says Maaltok.
+
+He admires anybody who could rob Lolth in her own temple, and he makes up his mind in about a breath. Then he pays the party. Read the following aloud:
+
+> [!readaloud]
+> Maaltok works the ring of keys off his trident and drops it at your feet. He hauls back the bolt and props the trident against the wall.
+>
+> > "Six months, in her own house, and I'm the only one who noticed anything was off. Bloody good work! I owe you for this, so there's your keys and your door.
+> >
+> > "You didn't ask, but there's a hidden door at the east end of the mission hall that lets you into the great hall. I've seen it in the wall."
+>
+> He squeezes sideways through the doors to the northwest, and you hear him whistling through his tusks until he's gone.
+
+He's leaving to find his new master. Mark **Maaltok Defects**. **Cover** doesn't move.
+
+**If they only say that it isn't Lolth's,** he wants the name. Read the following aloud:
+
+> [!readaloud]
+> > "No, it isn't hers, I'd got that far on my own," says Maaltok in your head. "Whose is it, then? Come on, you can't give me half."
+
+**If they argue with him,** he wants proof that Vecna can lose. They haven't got any yet, so nothing that they say keeps him. Read the following aloud:
+
+> [!readaloud]
+> > "Has he lost anything?" the voice asks. "I don't care how nasty he is. Show me somebody who's beaten him. No? Then I've got a long walk ahead of me."
+
+**If Ker-arach is already dead,** that's his proof. He takes no master and gives no directions. Read the following aloud instead of the payment:
+
+> [!readaloud]
+> Maaltok drops the keys on the floor, draws the bolt and leans his trident against the wall.
+>
+> > "You killed it? So he can be beaten," says the voice in your head. "I'm not signing on with anybody yet. I'll watch how the rest of it goes."
+>
+> He squeezes through the doors to the northwest and doesn't come back.
+
+Don't mark **Maaltok Defects** for that.
+
+**If they attack him before he's gone,** run **The Guard's Fight** on the **W5** page. If he dies, he wakes in the Abyss and goes to Vecna from there, so mark **Maaltok Defects** all the same.
+
+**If they let him go,** he does nothing against them in this chapter.
 
 ### Gertrude
 
@@ -333,10 +442,10 @@ From then on she stops apologizing, wiping her eye and starting her questions tw
 - **She walks free.** **Cover** gets one step worse as soon as anybody in the house sees her.
 - **She goes out to the passage.** She waits outside the iron door.
 
-If the party tells Maaltok that she's going to the beast, read the following aloud:
+If the party tells Maaltok that she's going to the beast, he knows that she isn't. He says what would be right if she were. Read the following aloud:
 
 > [!readaloud]
-> > "Good. Big one go," says Maaltok, and he grins and waves the trident toward the long passage. "One less to look at."
+> > "Good. Chain stay on," says Maaltok, and he waves the trident toward the long passage. "Take alive. Spider-thing like wriggle."
 
 She'll fight the beast beside them, carry captives out of the web or hold a door. When she's free, read the following aloud:
 
@@ -511,14 +620,25 @@ At **Trusted**, Maaltok treats it like every other day. Read the following aloud
 >
 > > "Sril did tell," he mutters. "Sril did."
 
-Nothing else happens, and from then on he only mutters. At **Watched**, Maaltok comes to see. Read the following aloud:
+Nothing else happens, and from then on he only mutters. At **Watched**, Maaltok has to be seen to come. If he hasn't spoken into anybody's mind yet, read the following aloud:
 
 > [!readaloud]
-> Maaltok ducks in through the barred door with the trident first. He sniffs toward the fourth cell, then turns his tusks on you.
+> Maaltok ducks in through the barred door with the trident first. He turns his head back toward the passage and bellows, so that it carries.
 >
-> > "What blind one find? What you do in here?" he asks. "Say quick."
+> > "What go on in here? Blind one shout. Shit!" He swings his tusks round to you. "What you do? Say loud."
 
-The party needs a reason good enough for him, which is any of the ways past him that it hasn't used. Without one, run **The Guard's Fight** on the **W5** page. If Maaltok isn't there, nobody comes.
+The party needs a reason good enough for him, which is any of the ways past him that it hasn't used. Without one, he picks the side that he thinks is winning today, which is the house. Run **The Guard's Fight** on the **W5** page.
+
+If he has spoken into somebody's mind, he only comes to shut Sril up. Read this to that character, along with anybody whom he includes:
+
+> [!readaloud]
+> Maaltok shoves his head and one shoulder through the barred door.
+>
+> > "Quiet! Maaltok break teeth!" he roars at the fourth cell.
+>
+> His eyes slide to you, and the voice is in your head. "Get a move on, will you? I can't go on not noticing you all day."
+
+If Maaltok isn't there, nobody comes.
 
 #### A Test for Sril
 
@@ -587,6 +707,7 @@ Mark **Finding: Four Anchor Lines**.
 - **Drag the elf out like rubbish:** Gertrude won't speak to them until they put it right.
 - **Tell Makubli the truth about her:** Gertrude dies unless she's freed first.
 - **Tell Gertrude whose the beast is:** She can't fight it.
+- **Tell Maaltok whose the web is:** He's gone, and Vecna has gained a clever servant.
 - **Let Sril out unconvinced:** The house hears who did it.
 - **Win Sril over:** They gain a witness who can't keep anything to himself.
 
@@ -598,6 +719,7 @@ Mark **Finding: Four Anchor Lines**.
 > - **Gertrude Knows**: she can't perceive the beast or its web. Read by **The Sacred Web Hall** Event.
 > - **A Promise to Gertrude**: a character has promised to go to the mine. Read by **The Mine** Event.
 > - **Sril Believes**: he has turned against the beast. Read by **The War Council** Event.
+> - **Maaltok Defects**: he was told whose the web is, and he has gone over to Vecna. Read by **The War of Pandesmos** in Chapter 10.
 > - **Finding: It Keeps Some Prey Alive**, **Finding: It Feels the Web**, **Finding: The Web Isn't Lolth's** and **Finding: Four Anchor Lines**: read by **The Sacred Web Hall** Event.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
