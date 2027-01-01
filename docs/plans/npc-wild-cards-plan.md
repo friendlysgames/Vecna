@@ -4,7 +4,7 @@ The user sends one profile at a time. This file keeps each profile as sent, the 
 
 | File | Wild Card | State |
 |---|---|---|
-| 56 | Amanya | Waiting for the profile |
+| 56 | Amanya | Waiting for the profile. Hyalma is his best friend |
 | 57 | Ireena Kolyana | Waiting for the profile |
 | 58 | Ismark Kolyanovich | Waiting for the profile |
 | 59 | Dae Goltorah | Waiting for the profile |
@@ -45,6 +45,7 @@ The user sends one profile at a time. This file keeps each profile as sent, the 
 - The weight that lifted was Strahd, and the trauma the Wild Cards went through because of him.
 - He doesn't know for sure that Anya read the forbidden tome.
 - Childish teasing is what gets to him.
+- Amanya and Hyalma are best friends, and Hyalma is Daelilah's godfather. The player had left the friendship out. It goes in Amanya's entry too.
 
 ### Open
 
