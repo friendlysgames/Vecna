@@ -69,8 +69,8 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 | **W2: Lolth Shrine** | Makubli and Torkner at prayer, shelves of offerings | **Watched**, **Raised**, the two leaving |
 | **W3: Summoning Chamber** | Grottenelle, her circle, her table | **Watched**, **The Demon Came**, **The Demon Goes With Them**, **Grottenelle Doubts**, **Grottenelle Knows**, **The Cult Is Split**, **Raised** |
 | **W4: Corridor** | The doors to the lizards, open along one side to W3 | **Grottenelle Knows**, **Watched**, **Raised** |
-| **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Raised** |
-| **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Makubli's Word** gets the party in |
+| **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Watched**, **Raised**, **The Cult Is Split**, Maaltok leaving or dying |
+| **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Raised**, **Gertrude Is Free**, **Sril Believes**, what the party tells Makubli |
 | **W7: Meeting Room** | The war council | **Raised**, **The Cult Is Split** |
 | **W8: Mission Hall** | Silk, and a secret door to the hall | **Raised**, **The Cult Is Split** |
 | **W9: Fodder Chamber** | Four giant lizards | **Raised** (no people) |
