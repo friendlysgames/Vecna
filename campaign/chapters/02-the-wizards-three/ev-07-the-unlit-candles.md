@@ -184,7 +184,14 @@ Once this test has been done in front of a character, mark **Finding: The Web Is
 
 ### Telling Her Whose It Is
 
-What she does depends on what she's told, and on whether she has done the test in **The Silk**. The circle going wrong is what she has been afraid of for six months, so hearing that the beast isn't Lolth's doesn't surprise her. Vecna's name is news to her, and far worse. If she has done the test and nobody says anything about whose web it is, she goes back to her book with the glass in front of her and reads with her eyes open. A character can still tell her later.
+The circle going wrong is what she has been afraid of for six months, so hearing that the beast isn't Lolth's doesn't surprise her. Vecna's name is news to her, and far worse. Pick the part by what she's told and by whether she has done the test in **The Silk**:
+
+| She's told | Before the test | After the test |
+|---|---|---|
+| It isn't Lolth's, with no name | **Not Lolth's, Before the Test** | **Not Lolth's, After the Test** |
+| It's Vecna's | **Vecna's, Before the Test** | **Vecna's, After the Test** |
+
+If she has done the test and nobody says anything about whose web it is, go to **If Nobody Gives Her a Name**.
 
 #### Not Lolth's, Before the Test
 
@@ -202,7 +209,7 @@ If nobody gives her the name, read the following aloud:
 >
 > > "Then give us something I can put a rule to, or a weight," the small woman says. "What've you got?"
 
-She can still see the silk. She only loses sight of it once she has the name, so don't explain any of this to the players. Go on to **If Nobody Gives Her a Name**.
+She can still see the silk, and loses sight of it only once she has the name. Don't explain this to the players. Go on to **If Nobody Gives Her a Name**.
 
 #### Not Lolth's, After the Test
 
@@ -222,16 +229,16 @@ Mark **Grottenelle Doubts** and read the following aloud:
 > [!readaloud]
 > The small woman slides her book under the spider cloth, out of sight. She draws the glass to the edge of the table, sits down on her box and rests her chin beside it.
 
-Unless she's attacked, she calls no demon today, and she doesn't pray. A glabrezu that has already come stays with her. She doesn't turn on the beast, she tells nobody, and she still sees everything. If the council is shown proof later, she's the first to stand up for the party. A character can give her the name at any time, and **Grottenelle Knows** then replaces this mark.
+Unless she's attacked, she calls no demon today, and she doesn't pray. A glabrezu that has already come stays with her. She doesn't turn on the beast, she tells nobody, and she still sees everything. If the council is shown proof later, she's the first to stand up for the party. A character can give her the name at any time. Run the **Vecna's** part that fits, and **Grottenelle Knows** then replaces this mark.
 
 #### Vecna's, Before the Test
 
 If a character tells her that it's Vecna's and she hasn't done the test, read the following aloud:
 
 > [!readaloud]
-> The small woman goes completely still. She shuts her book without marking the place, looks over at the north opening, and speaks hardly above a breath.
+> The small woman goes completely still. She looks over at the north opening and speaks hardly above a breath.
 >
-> > "Keep your voice down," she says. "All them secrets. We've been saying them out to it for months." She lays her own small hand on the table beside the glass, lifts it away and nods at the spot. "I'm not having it off you just like that. Hand there, and tell me again."
+> > "Keep your voice down," she says. "That's a piece of it sat right there." She lays her own small hand on the table beside the glass, lifts it away and nods at the spot. "I'm not having it off you just like that. Hand there, and tell me again."
 
 If there's a book on the glass, she takes it off before the character answers. The silk stays dark for anything said by a character who carries **Vecna's Link**, true or not, and she doesn't know that.
 
@@ -249,16 +256,27 @@ A character marked **The Link Is Gone** who lies to her here sets off the silk. 
 >
 > > "That's a lie, that is," she says. "I don't know what you're after. Get your hand off my table."
 
-If the silk stayed dark, or the character won't say it again, go to **The Silk**. Read the box that begins with "Does it, now?", starting where she pulls the glass toward her. Stop before "She stands very still on her box", because she already has the name. Mark **Finding: The Web Isn't Lolth's**, then go on to **Vecna's, After the Test**.
+If the silk stayed dark, or the character won't say it again, she tests it herself. Read the following aloud:
+
+> [!readaloud]
+> The small woman starts a prayer to Lolth under her breath, and she keeps her eyes open all the way into it. Under the glass, the scrap of gray silk begins to quiver. She breaks off halfway through a line, and the quivering dies away.
+>
+> > "I'm stood on a box," she tells the glass.
+>
+> The silk stays exactly as it is. She takes up the prayer again from the word where she left it, and the scrap starts to twitch.
+>
+> > "That's him getting them, then," she says. "I've been on at her for months, and she's not had one."
+
+For a character marked **The Link Is Gone**, the glass is empty, so leave out what the silk does. Mark **Finding: The Web Isn't Lolth's**, then go on to **Vecna's, After the Test**.
 
 #### Vecna's, After the Test
 
-If a character tells her that it's Vecna's and she has done the test, or has just done it in the part above, she believes it, because it fits what she has measured. Mark **Grottenelle Knows** and read the following aloud:
+If a character tells her that it's Vecna's and she has done the test, or has just done it in the box above, she believes it, because it fits what she has measured. Mark **Grottenelle Knows** and read the following aloud:
 
 > [!readaloud]
 > The small woman looks from the silk to her drawings, and counts something off on her fingers.
 >
-> > "Every secret we've got hold of, we've stood and said out loud to that web," she says. "He collects them. So he's had the lot, hasn't he, every word." Her fingers stop. "That great spider. I stood in my circle and called it in, and it was him I called it in for."
+> > "Every secret we've got hold of, we've stood and said it out loud to that web," she says. "To him. He's had the lot, hasn't he?" Her fingers stop. "And that spider... I fetched that for him, didn't I? They've been telling me for months what a good job I made of it."
 
 Then read the following aloud:
 
@@ -269,7 +287,7 @@ Then read the following aloud:
 >
 > To you the silk is still there, stuck to the side of the glass beside her fingers. She searches once more, slowly, running a fingertip round the inside and then over the cloth underneath. Her finger passes straight across the silk.
 >
-> > "There's nothing in it..."
+> > "Hang on. That's twice I've been round it..."
 
 For a character marked **The Link Is Gone**, leave out the parts of that box where the silk can be seen.
 
