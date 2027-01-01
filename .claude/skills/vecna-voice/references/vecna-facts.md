@@ -392,6 +392,7 @@ The plan is `drafts/plans/chapter-2-plan.md`, approved whole. The version writte
 - **Three powerful secrets:** Grottenelle's failed circle (added by the user, session 12: the rite that everyone calls her triumph went wrong, and she has told nobody), Gertrude's silence, Fernitha's true purpose. **Raina's buyer is a clue and not a powerful secret** (user). Raina sold the night of the rite to a man in gloves, who is Kas. It proves nothing before Chapter 9.
 - **The heart of the chapter** is Gertrude and the wizards.
 - **Sril can become an ally (user, session 12).** If a character tells him why he can't feel the web, he works against the beast until it's dead and can speak for the party at the council (**Sril Believes**).
+- **Maaltok is clever (user, session 12).** Intelligence 19, a judge of the Abyss stuck on guard duty. Broken Common out of contempt, perfect sentences by telepathy. He can be told about Vecna, and with Truesight he goes on seeing the web.
 - **The hum in the rock at Web's Edge belongs to the web.** It stops for anyone who loses sight of the web: Sril, Grottenelle, and Gertrude if she's told.
 - **Method.** One event at a time. The user reads each before the next begins.
 

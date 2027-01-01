@@ -207,6 +207,8 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 
 ### The Cells (outline approved by the user, session 12)
 
+- **Maaltok is clever (user, session 12; replaces the next point where they differ).** A nalfeshnee has Intelligence 19, and his kind are the judges of the Abyss. He's a judge stuck on guard duty. His Common is broken because he won't make the effort. Once he decides that somebody is fit to use, he speaks straight into their mind in perfect sentences. He knows at once that the party are intruders, says nothing and works out who will win. He doesn't get fooled: he wants an excuse that he can use later. His new voice and the page wait for the user's approval.
+- **Maaltok can be told about Vecna (user).** He has Truesight, so he still sees the web whatever he believes. What he does with the news isn't settled yet.
 - **Maaltok** is bored, lonely and sick of the smell of two dead prisoners. Company or shifting the bodies gets the party in with no check. He has Truesight, sees through any disguise and doesn't care. Badly hurt, he offers to change sides and leave. He's the one exception to "demons fight to the death".
 - **Gertrude** opens to kindness, with no check. She knows that the beast moves only when something touches the web, and that the elf came back from the hall alive. The party can walk her through the house as the beast's next meal.
 - **The hum stops** for anyone who believes the truth and turns against Vecna: Sril, Gertrude if she's told, and Grottenelle. Two people a few cells apart lose the same thing. That's the best chance in the chapter for the players to work the rule out.
