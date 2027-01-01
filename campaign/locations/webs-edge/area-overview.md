@@ -81,7 +81,7 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 ### What Changes Everywhere
 
 - **Raised:** Everyone who can fight is in W7 and W8. W1's doors stand open. W9 and W11 are empty of people.
-- **The Cult Is Split:** The two sides fight in W7 and W8, and the rest of the house is empty of the cult.
+- **The Cult Is Split:** The two sides fight in W7 and W8, and the rest of the house is empty of the cult, apart from Maaltok at the cells.
 
 ### The Silk
 

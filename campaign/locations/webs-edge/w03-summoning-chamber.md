@@ -24,6 +24,7 @@ When the party comes in, or when she notices somebody crossing **W4**, run **The
 >   - **While she's praying, her eyes are shut:** The character automatically succeeds.
 > - Oils and incense worth 500 gp.
 > - Her drawings of the web.
+> - A small pair of brass scales with a box of weights.
 > - A scrap of gray silk under an upturned glass. To a character marked **The Link Is Gone**, the glass is empty.
 
 ### The Drawings

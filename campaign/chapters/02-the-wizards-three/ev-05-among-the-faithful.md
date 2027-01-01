@@ -84,11 +84,16 @@ This is for you. Don't explain it to the players.
 The party can tell one person whose web it is, or it can tell the council.
 
 - **One person:** A person who believes it loses sight of the web and stops serving it. That person tells nobody.
-- **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. **The War Council** has the scene.
+- **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. At **Raised**, somebody in the house also has to speak up for the party: Grottenelle, if **Grottenelle Knows** or **Grottenelle Doubts** is marked, or Makubli, if the party has **Makubli's Word**. **The War Council** has the scene.
 - **The council, without proof:** They take it for an open insult to Lolth. **Cover** gets one step worse, and nobody changes sides.
 - **Nobody:** The cult goes on as it is, and Ylellith, the demon who tends the web, is at the web when the party gets there.
 
-When the house splits, the summoner's side turns on the beast. Jolera Hartoph calls this blasphemy, and Ylellith takes her side. The two sides fight each other in the north. Nobody has time for the party, so **Cover** stops mattering. Ylellith isn't at the web when the party gets there.
+When the house splits, Grottenelle and Makubli turn on the beast. Everyone who believes the truth loses sight of it, so they need the party to find it for them. Jolera Hartoph still sees the web and calls this blasphemy, and Torkner and Ylellith take her side. The two sides fight each other in the north. Ylellith isn't at the web when the party gets there.
+
+How the believers treat the party depends on **Cover** at that moment:
+
+- **Trusted** or **Watched:** They take the party for faithful who have uncovered a blasphemy. They hand over the prisoners, and the party can leave when it likes.
+- **Raised:** They know that the party are outsiders who came to kill the beast. They offer a truce that lasts until an hour after it's dead. They hand over the prisoners only if the party asks for them.
 
 ### When Cover Changes
 
