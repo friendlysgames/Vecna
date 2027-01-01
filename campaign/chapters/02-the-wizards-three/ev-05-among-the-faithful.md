@@ -6,7 +6,7 @@
 >
 > - Move through Web's Edge under a story or unseen.
 > - Study the spiderdragon and learn how to beat it.
-> - Meet Gertrude and Fernitha and learn a powerful secret from each.
+> - Meet Grottenelle, Gertrude and Fernitha and learn a powerful secret from each.
 > - Choose whether to show the cult whose web it really is.
 > - Decide when and how to go into the great hall.
 >
@@ -110,8 +110,9 @@ At **Raised**, everybody who can fight is in W7 and W8. That is far too much for
 
 ### The Secrets
 
-The party can learn two powerful secrets in Web's Edge.
+The party can learn three powerful secrets in Web's Edge before it goes into the great hall.
 
+- **Grottenelle's failed circle**, in **The Unlit Candles**.
 - **Gertrude's silence**, in **The Cells**.
 - **Fernitha's true purpose**, in **The War Council**.
 
