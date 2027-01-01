@@ -128,6 +128,7 @@ The things that help make the story look right, but they don't change where **Co
 > - An open insult to Lolth, or a refusal to honor her.
 > - Being caught in a lie by someone who knows better.
 > - Harming the web.
+> - A prisoner who is seen walking free.
 >
 > | Step | What happens in Web's Edge |
 > |---|---|
