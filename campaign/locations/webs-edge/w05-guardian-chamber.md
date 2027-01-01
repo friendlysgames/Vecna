@@ -6,7 +6,7 @@
 >
 > - **Ways out:** The northeast side lies open to **W11: Passageway**. A door of iron bars in the southwest wall leads to **W6: Holding Cells**. It's shut with a bolt on this side and isn't locked.
 > - **Who is here:** **Maaltok**, a nalfeshnee, who walks up and down in front of the bars with a trident. A ring of keys swings from it.
-> - **Truesight:** He has Truesight out to 120 feet, so he sees through any disguise, illusion or invisibility.
+> - **Truesight:** He has Truesight out to 120 feet, so he sees through any illusion or invisibility. His nose tells him about the rest: a character in a plain disguise smells wrong to him.
 > - **The bench:** A stone bench runs along the east wall.
 
 When the party first comes in, read the following aloud:

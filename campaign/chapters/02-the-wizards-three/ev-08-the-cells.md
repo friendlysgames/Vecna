@@ -34,7 +34,7 @@ Read the **W5** and **W6** pages first. They have the rooms, the keys, the locks
 
 > [!gamemaster]**He Has Read Them Already**
 >
-> Maaltok has Truesight, and he sees at once that the party aren't Lolth's, because they look at everything in the room as if it might matter. He keeps that from everybody, the party included, until he speaks into a character's mind. He's working out who will win, and he can't be fooled. Nothing said at this door moves **Cover**.
+> Maaltok has Truesight, and he knows at once that the party aren't Lolth's, because none of them smells of the house's incense or of anything that lives down here. He keeps that from everybody, the party included, until he speaks into a character's mind. He's working out who will win, and he can't be fooled. Nothing said at this door moves **Cover**.
 
 Maaltok walks up and down in front of the barred door, as he has done all day. When the party comes near, read the following aloud:
 
@@ -55,12 +55,12 @@ If **Cover** is **Watched**, read the following aloud too:
 >
 > > "Feet follow you. Bare feet, Maaltok hear," he says. "Priestess send you? Which one?"
 
-If a character is disguised or invisible, he says what he sees, and **Cover** doesn't move. Fill the gap in his line with the color of that character's real eyes. Read the following aloud:
+If a character is disguised or invisible, he lets them know that it hasn't worked, and **Cover** doesn't move. Read the following aloud:
 
 > [!readaloud]
 > Maaltok points the trident straight at one of you and squints along it.
 >
-> > "Maaltok see under. Under one got [color] eye," he says, and he yawns. "Many come with other face. I not care."
+> > "Hide not work. Maaltok see you good," he says, and he yawns. "Many come with other face. I not care."
 
 > [!social]**The Judge on the Door**
 >
@@ -76,34 +76,28 @@ If a character is disguised or invisible, he says what he sees, and **Cover** do
 >
 > Maaltok holds up four claws, very close to your face.
 >
-> > "Four cell," he says. "Big one, one eye. Blind one, shout. Two dead. You count now."
+> > "Four cell," he says. "Big one, one eye. Blind one, shout. Two dead."
 
 > [!qna]**What does it eat?**
 >
 > Maaltok wiggles his thick fingers in the air.
 >
-> > "Spider-thing eat wriggle one," he says. "Dead one, it not want. Big one eye go soon. You wriggle good."
-
-> [!qna]**What's the council doing?**
->
-> Maaltok jerks his snout toward the north.
->
-> > "Talk mine, all day. Maaltok hear through rock," he grunts. "Not ask Maaltok. Not ask you also."
+> > "Spider-thing eat wriggle one," he says. "Dead one, it not want. Big one go soon. You wriggle good."
 
 #### Fit to Use
 
-His voice changes the first time a character gives him a real question or quarrel, tells him something that he hadn't worked out, speaks to him in Abyssal or says straight what the party is after. No check is needed. From then on he speaks into that character's mind, out to 120 feet, in whole sentences.
+His voice changes the first time a character gives him a real question or quarrel, tells him something that he hadn't worked out, speaks to him in Abyssal or says straight what the party is after. Asking him one of the questions above isn't enough. No check is needed. From then on he speaks into that character's mind, out to 120 feet, in whole sentences.
 
 Turn to that player, tell them that the voice is in their head and drop the broken voice for a quick, ordinary one. The others hear nothing unless the character asks him to include them. Anything that he grunts aloud is still broken Common.
 
 When it happens, read the following aloud to that player:
 
 > [!readaloud]
-> Maaltok goes on leaning on his trident and scratching one tusk with a claw. His jaws don't move. The voice is inside your head, quick and perfectly clear.
+> Maaltok leans on his trident and scratches one tusk with a claw. His jaws don't move. The voice is inside your head, quick and perfectly clear.
 >
-> > "I knew you weren't one of hers before you were halfway across the floor," says Maaltok. "Her people hurry through here with their eyes down because of the stink, and you looked at everything as though you might need it later.
+> > "I knew you weren't one of hers as soon as I got a whiff of you," says Maaltok. "Her people all reek of that temple incense and whatever they've been cutting up, and you don't smell of either.
 > >
-> > "Keep your face still, your friends can't hear this. That's the first thing anybody's given me in weeks that was worth the bother."
+> > "Keep your face still, your friends can't hear this. What you just said is the first thing anybody's given me in weeks that was worth the bother."
 
 > [!qna]**What do you want?**
 >
@@ -161,12 +155,12 @@ If Gertrude sees the elf dragged out like rubbish, she won't speak to anybody wh
 > [!readaloud]
 > As the elf's heels scrape across the floor, the chains in the first cell pull tight. The cyclops watches him all the way to the door. Then she turns her whole body to the wall.
 
-**A prisoner for him.** If the party came in as a captor with prisoners, he sees that the prisoner is no prisoner, or that the rope is tied wrong. He locks them up anyway, in with one of the bodies, since it's an excuse for everybody. If the party lets him, read the following aloud:
+**A prisoner for him.** If the party came in as a captor with prisoners, he sees that the prisoner is no prisoner. He locks them up anyway, in with one of the bodies, since it's an excuse for everybody. If the party lets him, read the following aloud:
 
 > [!readaloud]
-> Maaltok takes the end of the rope and flicks the knot with one claw.
+> Maaltok takes the end of the rope and flicks it with one claw.
 >
-> > "Bad knot. One pull, hand come out," he grunts.
+> > "Not prisoner," he grunts. "Maaltok see thousand prisoner. This not one."
 >
 > He hauls the rope through the barred door, with whoever is on the other end, and a cell clangs shut on the prisoner and one of the dead.
 >
@@ -251,7 +245,7 @@ He admires anybody who could rob Lolth in her own temple, and he makes up his mi
 > [!readaloud]
 > Maaltok works the ring of keys off his trident and drops it at your feet. He hauls back the bolt and props the trident against the wall.
 >
-> > "Six months, in her own house, and I'm the only one who noticed anything was off. Bloody good work! I owe you for this, so there's your keys and your door.
+> > "Six months, robbing her in her own house! Bloody good work," says the voice in your head. "And I'm the only one of this lot who noticed anything was off. I owe you for the name, so there's your keys and your door.
 > >
 > > "You didn't ask, but there's a hidden door at the east end of the mission hall that lets you into the great hall. I've seen it in the wall."
 >
@@ -475,7 +469,7 @@ If they say no, or say nothing, she'll go by herself when the beast is dead. Rea
 > [!readaloud]
 > Gertrude nods and goes on nodding for a little while.
 >
-> > "That's all right," she says. "I know the road."
+> > "I'll go by myself, then," she says. "I've walked it enough times."
 
 #### Telling Her Whose It Is
 
