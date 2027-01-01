@@ -248,7 +248,7 @@ Ritual of Remaking. Psychic webs. The Apparatus and transpossession. Soul Siphon
   - **The Chapter 2 spell is the *Wish*, cast in Chapter 2 after the Neverwinter ritual** (user ruling, session 5: "chapter 2 is right"). The outline's line 7 and DM 08 (the Eve of Ruin bullet moved to The Present Day) now say so.
   - **Ylellith does not know about Vecna** (confirmed in session 12: she is devoted to Lolth, and she finds out during the fight with Ker-arach). **Sril** overheard it a week ago, turned against Vecna for Lolth's sake, and can't perceive the web any more. **This is why Lolth fights at Pandesmos (user):** Ylellith turns on Ker-arach when the web falls and tells Lolth afterward, and Lolth sends Camlash's legions, the third side of the war in Chapter 10. She also wants a claim on what's made in the Cave. Her one line is "Enemies! Enemies in the sacred hall!" and the Web's Edge cultists know nothing of Vecna's use of the web.
   - **Ker-arach** keeps a profile and an entry with no lines, as a general (an exception to the roster rule).
-  - **Inspirations for Shanzezim, Ylellith, Maaltok and Sril** are approved: Ben Gunn crossed with Doc Brown; Mrs. Danvers; the Gamorrean guards in Jabba's palace; Renfield.
+  - **Inspirations for Shanzezim, Ylellith, Maaltok and Sril** are approved: Ben Gunn crossed with Doc Brown; Mrs. Danvers; for Maaltok, the Gamorrean guards in Jabba's palace (replaced in session 12 by a hanging judge made to stand at a door); Renfield.
 - **Voices:** drafted per chapter in `.claude/skills/character-voices/voices/chNN-slug.md`, approved by the user, then carried into the entry's Voice section.
 
 ## NPC roster by chapter (session 5 target)

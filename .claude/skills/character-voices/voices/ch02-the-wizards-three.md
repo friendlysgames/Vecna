@@ -132,12 +132,58 @@ Quiet and exact, like a servant with the run of a great house. She corrects peop
 
 ## Maaltok
 
-Broken speech (user ruling). No articles, bare verbs, six words or fewer at a time, "Maaltok" about as often as "I". He states a rule, then forgets it when he's enjoying himself. He's bored and he's lonely, and he doesn't know that the second one shows.
+A nalfeshnee with Intelligence 19, from the kind that judges the Abyss and decides what becomes of each damned soul. He counts himself nobility, and he sorts everybody he meets into fit to eat, fit to use or fit to serve. He left Graz'zt for Lolth when he saw which way things were going, nobody trusts him for it, and he's been put on a prison door. He's the cleverest one in the building and he knows exactly how badly he's being wasted. He has no conscience at all. He wants a case worth hearing, somebody worth talking to, and to be on the winning side when it's over.
 
-- **Under pressure:** he shouts one or two words.
-- **Never:** says please or thank you, explains himself, or sounds clever by accident.
-- *Example, about rain:* "Water come down. Maaltok stand in it. Is all right."
-- *Example, about soup:* "Is hot. Too hot. Give more."
+**Aloud, in Common.** Broken speech. No articles, bare verbs, about six words at a time, and "Maaltok" about as often as "I". He won't learn the language of people he'd sooner eat, so this is all the Common they get. He is never confused. What he says is exact: how many, who, what's wrong with it. He says the thing he's noticed and stops, with no riddles and no folk wisdom. The DM plays him flat and blunt, without a funny voice.
+
+**Mind to mind, and in Abyssal.** Once he's decided that somebody is fit to use, or when they speak Abyssal, he talks like a grown, educated man: whole sentences, "I", ordinary contractions. He questions people like a judge who has already read the papers, so he starts partway in and asks about the bit they hoped to skip. For the first time in months he's interested, and a vague answer makes him impatient. He wants to know what each side stands to lose and what there is in it for him. He's vain about being a judge, which comes out as taking it for granted that people will answer him.
+
+- **Under pressure:** quicker and plainer, and he starts to bargain. Anything stronger than he is frightens him, and he has a sensible reason ready for why he shouldn't be the one to face it. Aloud he drops to one or two words.
+- **Swearing:** now and then, plain and short. Aloud it's a single "shit". Mind to mind he says "fuck" or "bloody" when somebody is wasting his time.
+- **Never:** says please, makes a speech of his thanks, lectures, makes sayings, uses courtroom words, purrs or gushes. Aloud he never manages a proper sentence, however much it matters.
+
+*Firewood delivered short.*
+
+- *Aloud:* "Nine bundles. You say twelve. Maaltok count. Count again, I wait."
+- *Mind to mind:* "You're three short, and you weren't even worried when I started counting, so you do this a lot. Who else do you do it to, and what do you clear in a week? I want some of that."
+
+*Two carters arguing over a broken wheel.*
+
+- *Aloud:* "You break it. Not him. You hit post. Pay."
+- *Mind to mind:* "Stop telling me about the ruts, I watched you hit the post. What I can't work out is why he hasn't punched you yet. Do you lend him money? Has he got a reason to be frightened of your family? Come on, I need to know which of you is any use."
+
+*Somebody offers him a chair.*
+
+- *Aloud:* "Chair small. Maaltok break it. Bring bench. Not that bench, leg split."
+- *Mind to mind:* "Forget the bench and sit where I can see you. You've been working up to asking me something since you came in, so ask it. If it's about money I want to hear the sum first."
+
+*Under pressure, by telepathy, when somebody much bigger is on the stairs about a debt.*
+
+- "She's nearly up, so listen. I can't beat her, I've watched her fight, and if she kills me you'll never find out where the money went. Go out there and tell her I left yesterday. I'll give you a third. Fine, half! Are you going or not?"
+
+*Leaving the chandler for the rope-maker, who pays better, to the person who told him about the job.*
+
+- "You were right about the money, she's offered me half as much again. I start tonight. I owe you for that, so take this now: he weighs his wax with a thumb on the scale, and he's done it to you twice that I saw. Do you want the dates?"
+
+*Meeting a man after years, who had one mule then and owns a string of wagons now.*
+
+- "Look at you! I had you down to be begging by your second winter, and I'm not often that far out. Who's doing your accounts? Whoever it is, I'm better, and I've got two of your rivals' prices in my head that you can have this afternoon."
+
+**The change from one to the other.** It should come in the middle of ordinary business, while his face and body carry on as before. Nobody announces it and he doesn't explain it. The DM turns to the one player, says that this is in their head, and drops the broken voice completely for a normal, quick speaking voice. The first sentence should be long and well made, and about something that character did or said that they thought the guard had missed. The other players hear nothing, and see him looking at one of them. If he grunts something aloud in the same minute, it goes straight back to broken Common, which lets the table hear that both are him.
+
+**When he changes sides.** Making up his mind is quick. He asks for whatever he's missing, a name or proof that the other side can lose. Once he's decided, he's brisk, cheerful and honestly grateful, which shows in how fast he hands things over and how much he throws in unasked. He admires anybody who could rob Lolth in her own temple for months without being caught. He feels no shame, since changing masters is what an intelligent person does.
+
+**In Chapter 10.** He speaks into their minds from the start, having sorted them long ago. He has the rank he always wanted and still nobody to talk to, and it's made him vainer and more bored. He's something like pleased to see them, which he wouldn't admit, though he brings up his count of Vecna's lost generals very early. He's ready to change sides again, but he has more to sell now, so he haggles for a better price first.
+
+**Apart from Lord Malignus:** Malignus gives slow verdicts without a contraction and means his creed; Maaltok talks fast and asks what's in it for him.
+
+**Apart from Lyraelle:** she explains patiently, as if to slow students; Maaltok interrupts to get to the price.
+
+**Apart from the glabrezu:** the glabrezu is lazy, polite and amused by how small people are, and can't be bothered with them. Maaltok is blunt, hungry for an answer and doesn't care how big somebody is so long as they're useful.
+
+**Apart from Fernitha:** she enjoys people, takes her time over them and flirts while she works out the price. Maaltok doesn't enjoy anybody, asks for what he wants in the second sentence and has dropped them in his head as soon as they stop being useful.
+
+*Approved by the user (session 12). It replaces the dim guard.*
 
 ## Sril Brayspoke
 
