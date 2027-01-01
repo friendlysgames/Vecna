@@ -300,7 +300,7 @@ Then read the following aloud:
 
 For a character marked **The Link Is Gone**, leave out the parts of that box where the silk can be seen.
 
-From now on she can't see or feel the silk. Don't explain this to the players, and she has no explanation either.
+From now on she can't see or feel the silk, and the hum in the rock has stopped for her too. She doesn't mention the hum. Don't explain this to the players, and she has no explanation either.
 
 ### What She Does Next
 
