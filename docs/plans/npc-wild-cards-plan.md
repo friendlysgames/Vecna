@@ -8,7 +8,7 @@ The user sends one profile at a time. This file keeps each profile as sent, the 
 | 57 | Ireena Kolyana | Waiting for the profile |
 | 58 | Ismark Kolyanovich | Waiting for the profile |
 | 59 | Dae Goltorah | Waiting for the profile |
-| 60 | Hyalma Stonepond | Profile and answers in |
+| 60 | Hyalma Stonepond | Entry written and checked. Waiting for the user to read it, then the voice |
 
 ## 60. Hyalma Stonepond
 
