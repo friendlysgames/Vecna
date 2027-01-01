@@ -33,7 +33,7 @@ Read the **W5** and **W6** pages first. They have the rooms, the keys, the locks
 Maaltok walks up and down in front of the barred door, as he has done all day. When the party comes near, read the following aloud:
 
 > [!readaloud]
-> You hear keys before you see anything, jingling, stopping, then jingling again over the thud of heavy feet. A huge shaggy demon is pacing in front of a barred door. He's blue-black, with a boar's face crowded with yellow tusks, curling horns, folded bat wings and a long tail that drags behind him. A ring of iron keys swings from the trident in his fist.
+> You hear keys jingling, stopping, then jingling again over the thud of heavy feet. A huge shaggy demon is pacing in front of a barred door. He's blue-black, with a boar's face crowded with yellow tusks, curling horns, folded bat wings and a long tail that drags behind him. A ring of iron keys swings from the trident in his fist.
 
 Then he challenges them. Read the following aloud:
 
@@ -49,6 +49,13 @@ If **Cover** is **Watched**, read the following aloud too:
 >
 > > "Who send?" he asks. "Priestess send? Say priestess."
 
+If a character is disguised or invisible, he says what he sees and doesn't care, and **Cover** doesn't move. Read the following aloud:
+
+> [!readaloud]
+> Maaltok points the trident straight at one of you and squints along it.
+>
+> > "Maaltok see you, under. Real face," he says, and yawns. "Lot come with pretend face. Maaltok no care."
+
 > [!social]**The Bored Guard**
 >
 > Maaltok (Chaotic Evil, Nalfeshnee, he/him) :: A dim, lonely demon stuck on the dullest post in the house.
@@ -57,14 +64,7 @@ If **Cover** is **Watched**, read the following aloud too:
 >
 > - **Wants:** Something to happen. Somebody to talk to, though he'd never say so. The two dead ones gone.
 > - **Knows:** Who's in the cells; that the beast won't eat what's already dead and likes its food wriggling; that the council talks all day about a mine; that the cyclops is meant for the beast soon.
-> - **Won't say:** That it bothers him that nobody asks him into the council.
-
-If a character is disguised or invisible, he says what he sees and doesn't care, and **Cover** doesn't move. Read the following aloud:
-
-> [!readaloud]
-> Maaltok points the trident straight at one of you and squints along it.
->
-> > "Maaltok see you. Real one, under," he says, and yawns. "Half who come wear pretend face. I no care."
+> - **Won't say:** That it bothers him that nobody asks him into the council. He grumbles that they don't, and calls their talk stupid.
 
 > [!qna]**Who's in there?**
 >
@@ -82,25 +82,25 @@ If a character is disguised or invisible, he says what he sees and doesn't care,
 >
 > Maaltok jerks his snout toward the north and curls his lip.
 >
-> > "Talk. Mine, mine, mine, all day. Maaltok hear through rock. Nobody say, Maaltok, what you think?"
+> > "Talk. Mine, mine, mine, all day. Maaltok hear through rock. They no ask Maaltok. Stupid talk."
 
 #### Past Maaltok
 
-Any one of these gets the party through the door. At **Watched**, company and shifting the bodies still work, and so does **Makubli's Word**.
+Any one of these gets the party through the door. They all still work at **Watched**.
 
 **Makubli's Word.** No check is needed. Read the following aloud:
 
 > [!readaloud]
 > At Makubli's name, Maaltok lets out a long groan and hooks a claw round the bolt.
 >
-> > "Red one. Red one talk too much," he grumbles, and drags the bolt back. "Go. Don't feed nobody."
+> > "Red one. Red one talk too much," he grumbles, and drags the bolt back. "Go. No feed nobody."
 
 **Keeping him company.** A character who talks with him for a few minutes about something he likes (fights, food, the Abyss, how dull this post is) gets in with no check. He enjoys it. Read the following aloud:
 
 > [!readaloud]
 > Maaltok plants the butt of his trident and leans his whole weight on it. His tail thumps the floor.
 >
-> > "Abyss good. Every day fight. Somebody lose leg," he says happily. "Here, nothing. One no talk. One no stop. You fight? Tell. I like bleeding part."
+> > "Abyss good. Every day fight. Somebody lose leg," he says, grinning round his tusks. "Here, nothing. One no talk. One no stop. You fight? Tell. I like bleeding part."
 
 When the character asks to go in, he has forgotten the rule. Read the following aloud:
 
@@ -110,7 +110,7 @@ When the character asks to go in, he has forgotten the rule. Read the following 
 **The smell.** No check is needed for a party that offers to shift the two bodies. They have to go somewhere he can't smell them. He doesn't care where, and the lizards in **W9: Fodder Chamber** would eat them. He unlocks W6b and W6c. Read the following aloud:
 
 > [!readaloud]
-> > "You take? Both?" Maaltok's little eyes light up, and he has the bolt back before anybody can answer. "Far. Far, so Maaltok no smell. Lizard like. Go, pick up, don't drip."
+> > "You take? Both?" Maaltok's little eyes light up, and he has the bolt back before anybody can answer. "Far. Far, so Maaltok no smell. Lizard like. Go, pick up. No drip."
 
 If Gertrude sees the elf dragged out like rubbish, she won't speak to anybody who did it until they do something decent for him. Bringing her his holy symbol from the chest is enough, and so is laying him out properly somewhere safe from the lizards. If it happens in front of her, read the following aloud:
 
@@ -122,7 +122,7 @@ If Gertrude sees the elf dragged out like rubbish, she won't speak to anybody wh
 > [!readaloud]
 > Maaltok takes the end of the rope in one huge fist and hauls it, with whoever is on the other end, through the barred door. A cell clangs shut on the prisoner and one of the dead.
 >
-> > "Good catch. Maaltok lock, is Maaltok job," he says proudly. "Your catch. Come look when you want."
+> > "Good catch. Maaltok lock, is Maaltok job," he says, puffing out his chest. "Your catch. Come look when you want."
 
 The captor can go into W6 whenever they like, and Maaltok doesn't search anybody.
 
@@ -173,11 +173,11 @@ On a failure, he laughs, and the other ways still work. Read the following aloud
 If the party turns to leave without getting in, read the following aloud:
 
 > [!readaloud]
-> > "Stink bad, yes?" Maaltok calls after you in a hurry, waving his trident. "Maaltok smell all day. Elf worst one. Nobody come move."
+> > "Stink bad!" Maaltok calls after you in a hurry, waving his trident. "Maaltok smell all day. Elf worst one. Nobody come move."
 
 ### Gertrude
 
-Gertrude is the heart of the chapter, so give her time and let her silences run. She's slow and plain, and she talks about watches and roads. She takes the party for more of the cult until something shows her otherwise.
+Give Gertrude time and let her silences run. She's slow and plain, and she talks about watches and roads. She takes the party for more of the cult until something shows her otherwise.
 
 > [!social]**The Caravan Guard**
 >
@@ -209,11 +209,11 @@ No check is needed for any of these. Each one reaches her.
 
 > [!exploration]**What Reaches Her**
 >
-> - **If** a character does something decent for the elf, such as pulling his blanket up or asking his name.
-> - **If** a character gives her water or food.
-> - **If** a character takes off a shackle before asking her for anything.
-> - **If** a character gives her the salt from the chest.
-> - **If** a character tells her about somebody that they failed to help themselves.
+> - Doing something decent for the elf, such as pulling his blanket up or asking his name.
+> - Giving her water or food.
+> - Taking off a shackle before asking her for anything.
+> - Giving her the salt from the chest.
+> - Telling her about somebody whom the character failed to help.
 
 If somebody does something for the elf, read the following aloud:
 
@@ -238,7 +238,7 @@ For any other kindness, read the following aloud:
 
 > [!exploration]**Reading Her**
 >
-> Any character who watches her and makes a successful DC 12 Wisdom (Insight) check sees that the cell isn't what's crushing her. It's something she did, or didn't do.
+> Any character who watches her and makes a successful DC 12 Wisdom (Insight) check sees that something she did, or didn't do, weighs on her far more than the cell does.
 >
 > - **Has been the only one left alive, as Daelilah has:** The character automatically succeeds.
 
@@ -247,16 +247,14 @@ Demands, threats and bargains get nothing from her. Kindness still works afterwa
 > [!readaloud]
 > Gertrude turns her face to the wall.
 >
-> > "Red one does that," she says. "Most days. You can leave me in here. I'm in here."
+> > "Red one does that," she says. "Most days. She goes away after a bit."
 
 > [!qna]**Who's the elf?**
 >
 > Gertrude looks through the bars into the next cell for a long moment before she answers.
 >
-> > "Fernil. They took him to the spider. Four days, then they brought him back, still breathing, because that lot up north had thought of something to ask him."
->
-> The chain clinks.
->
+> > "Fernil. They took him to the spider. Four days, then they brought him back, still breathing, because that lot up north had thought of something to ask him.
+> >
 > > "He had two more days. Told me his name so somebody'd have it. I say a bit over him at night. I don't know the right words for an elf, so I say what we say at change of watch."
 
 This gives **Finding: It Keeps Some Prey Alive**.
@@ -326,7 +324,7 @@ When somebody gives her the club, read the following aloud:
 > [!readaloud]
 > The club looks smaller in Gertrude's hand than it did against the chest. She weighs it, rolls her shoulders and stands up to her full height. She looks you in the face, one of you after another.
 >
-> > "Right," she says. "Who am I standing in front of?"
+> > "Right," she says. "Who's at the back?"
 
 From then on she stops apologizing, wiping her eye and starting her questions twice. The party can do any of these with her:
 
@@ -338,7 +336,7 @@ From then on she stops apologizing, wiping her eye and starting her questions tw
 If the party tells Maaltok that she's going to the beast, read the following aloud:
 
 > [!readaloud]
-> > "Good. Big one go," says Maaltok, and he waves the trident cheerfully toward the long passage. "One less to look at."
+> > "Good. Big one go," says Maaltok, and he grins and waves the trident toward the long passage. "One less to look at."
 
 She'll fight the beast beside them, carry captives out of the web or hold a door. When she's free, read the following aloud:
 
@@ -368,7 +366,7 @@ If they say no, or say nothing, she'll go by herself when the beast is dead. Rea
 > [!readaloud]
 > Gertrude nods and goes on nodding for a little while.
 >
-> > "It's a long walk," she says. "I've done it before."
+> > "That's all right," she says. "I know the road."
 
 #### Telling Her Whose It Is
 
@@ -397,7 +395,7 @@ If a character tells her before they've been kind to her or freed her, she takes
 > [!readaloud]
 > > "Is that what I say back to the red one?" Gertrude asks the floor. "So she can have me for it?"
 
-Telling her only that it isn't Lolth's changes nothing either. The party can decide to keep it from her, and nothing punishes that. She fights the beast where it stands.
+Telling her only that it isn't Lolth's changes nothing either. If the party keeps it from her, she can still fight the beast.
 
 #### What They Tell Makubli
 
@@ -412,7 +410,7 @@ If they bring her something made up, read the following aloud:
 > [!readaloud]
 > Makubli smacks her own thigh hard enough to make the buckles jump.
 >
-> > "Get in! Five bleedin' weeks I've had, an' you lot walk down there once," she says. "Right, she can stop breathin' some other day. Don't you tell nobody else, I wanna see their faces."
+> > "Get in! Five bleedin' weeks I've had, an' you lot walk down there once," she says. "Right, she can hang on till tonight, then. An' don't you tell nobody else, I wanna see their faces."
 
 If they tell her either of the things that get Gertrude killed, read the following aloud:
 
@@ -464,7 +462,7 @@ At **Raised**, he's heard the alarm. Read the following aloud instead:
 >
 > Sril rubs his fingertips together in front of his face.
 >
-> > "Oh, it was lovely. Sril heard it humming all day. It smelled of dust and old meat, and it clung to the fingers, so a careful servant could find every place that wanted mending. Months of that! Then Sril was in the middle of a knot, and it stopped. All of it, all at once."
+> > "Oh, it was lovely. Sril heard it humming all day. It smelled of dust and old meat, and it clung to the fingers, so a careful servant could find every place that wanted mending. Months of that! Then Sril was in the middle of a knot, and it all stopped."
 
 > [!qna]**What did you hear before it stopped?**
 >
@@ -482,7 +480,7 @@ Mark **Finding: The Web Isn't Lolth's**. Sril never connects what he heard with 
 >
 > Sril waves warmly toward the first cell.
 >
-> > "She is taking the same test. Sril has told her so, and told her again, so that she need not be sad. She was here first, so she must be further along than Sril."
+> > "She is taking the same test. Sril has told her so, and told her again, so that she need not be sad."
 
 > [!exploration]**Reading Him**
 >
@@ -497,7 +495,7 @@ If nobody has asked what he heard by the time the party turns to leave, read the
 
 #### If Sril Hears the Wrong Thing
 
-He screams for the guard if he hears that the party aren't Lolth's, or that they mean to free Gertrude or kill the beast. Read the following aloud:
+Until **Sril Believes** is marked, he screams for the guard if he hears that the party aren't Lolth's, or that they mean to free Gertrude or kill the beast. Read the following aloud:
 
 > [!readaloud]
 > Sril flings himself at the bars and screams until his voice cracks.
@@ -527,7 +525,7 @@ The party needs a reason good enough for him, which is any of the ways past him 
 If a character tells him that something is part of his test, he does it with no check. He'll pray louder, keep quiet or stay where he is. While he prays loudly, nothing else said in W6 can be made out. Read the following aloud:
 
 > [!readaloud]
-> > "Part of the test?" Sril clasps his hands under his chin. "Oh, thank you for telling him. Sril will do it ever so well."
+> > "Part of the test?" Sril clasps his hands under his chin. "Oh, thank you for telling Sril. Sril will do it ever so well."
 
 #### If They Let Him Out
 
@@ -545,7 +543,7 @@ If he gets away, **Cover** gets one step worse.
 The players have to work this out for themselves. They have it right if they say that he can't feel the web because he found out whose it is and turned against it, or against Vecna. When a character tells him that, read the following aloud:
 
 > [!readaloud]
-> Sril goes completely still. The rocking stops, and his open hands stay where they are on his knees. When he speaks, it's one word at a time.
+> Sril goes completely still. His hands drop into his lap and stay there. When he speaks, it's one word at a time.
 >
 > > "Sril heard whose it was," he says. "Sril hated it. Then it was gone."
 
@@ -575,7 +573,7 @@ If Sril believes, and then learns that the party aren't Lolth's, or has already 
 Once **Sril Believes** is marked, he tells them about the web as soon as somebody asks how to bring it down, or when his question about what to do gets no answer. Read the following aloud:
 
 > [!readaloud]
-> > "There are four big lines, one to each corner," says Sril, drawing them in the air. "Every one has a bad place where it frays. Sril tied them up over and over, so Sril knows where. Cut there."
+> > "There are four big lines, one to each corner," says Sril, drawing them in the air. "Every one has a bad place where it frays. Sril tied them up over and over, so Sril can show you where to cut."
 
 Mark **Finding: Four Anchor Lines**.
 

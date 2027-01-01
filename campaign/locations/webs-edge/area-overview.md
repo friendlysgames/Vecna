@@ -24,7 +24,7 @@ The doors are iron, and they turn on oiled hinges without a sound. Only the door
 
 ### Locks
 
-The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells are locked.
+The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells in W6, the shackles and the chest there are locked.
 
 ### Resting
 

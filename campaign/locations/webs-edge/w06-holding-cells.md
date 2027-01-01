@@ -24,9 +24,9 @@ Run **Gertrude** and **Sril Brayspoke** in **The Cells** Event for the two priso
 
 > [!exploration]**Locks, Bars and the Chest**
 >
-> - **Cells and shackles:** The keys open each one, and so does a successful DC 15 Dexterity (Sleight of Hand) check with Thieves' Tools.
-> - **Bending the bars:** A successful DC 20 Strength (Athletics) check bends them. Maaltok hears it and comes to look, if he's in **W5**. The party needs one of the ways past him that it hasn't used, as **Maaltok's Door** has them, or it's **The Guard's Fight** on the **W5** page.
-> - **The chest:** The keys open it, and so does a successful DC 20 Dexterity (Sleight of Hand) check with Thieves' Tools.
+> - **Cells and shackles:** The keys open each one. A character can also pick a lock with Thieves' Tools and a successful DC 15 Dexterity (Sleight of Hand) check.
+> - **Bending the bars:** A character who tries to force them makes a DC 20 Strength (Athletics) check, and bends them on a success. Maaltok hears it and comes to look, if he's in **W5**. The party needs one of the ways past him that it hasn't used (see **Past Maaltok** in **The Cells** Event), or it's **The Guard's Fight** on the **W5** page.
+> - **The chest:** The keys open it. A character can also pick the lock with Thieves' Tools and a successful DC 20 Dexterity (Sleight of Hand) check.
 >
 > **In the chest:** 150 GP in mixed coin, the elf's plain wooden holy symbol of Corellon, the bugbear's dented helmet, and a small sack of good salt with a bit of red thread round its neck. The salt is Gertrude's. She was taking it to a friend.
 >
@@ -56,6 +56,7 @@ The bugbear died of thirst, because nobody fed her. A character who looks at her
 > - **Maaltok lets the party in:** He draws the bolt, leaves the door standing open and goes back to walking up and down in W5.
 > - **Raised:** There's no guard. Both prisoners are still here, locked in, and Sril is calling out to be told what's going on.
 > - **Gertrude Is Free:** W6a stands empty and her club is gone, unless she's waiting in her cell as **Getting Her Out** describes.
+> - **Sril Believes:** He can wait in his cell without a sound until the party takes him to the council.
 > - **Sril is out:** W6d stands empty, and nobody is praying.
 > - **The bodies are moved:** W6b and W6c are empty, and the smell begins to clear.
 > - **An hour after Makubli gets the wrong answer:** Gertrude is dead in her cell, unless she's been freed. **What They Tell Makubli** in **The Cells** Event says which answers do it.

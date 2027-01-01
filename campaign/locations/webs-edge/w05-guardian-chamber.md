@@ -20,7 +20,7 @@ When somebody comes near, run **Maaltok's Door** in **The Cells** Event.
 
 > [!exploration]**The Keys**
 >
-> One ring of keys opens all four cells, the shackles and the chest in **W6**. A character who makes a successful DC 16 Dexterity (Sleight of Hand) check takes it unnoticed. On a failure, Maaltok feels it, he's delighted, and the fight starts.
+> One ring of keys opens all four cells, the shackles and the chest in **W6**. A character who tries to lift the ring off his trident makes a DC 16 Dexterity (Sleight of Hand) check. On a success, they take it unnoticed. On a failure, Maaltok feels it, he's delighted, and the fight starts.
 >
 > - **Somebody is keeping him company:** The character has Advantage on this check.
 
@@ -31,7 +31,7 @@ When somebody comes near, run **Maaltok's Door** in **The Cells** Event.
 > - **First turn:** He uses *Horror Nimbus* if two or more characters are within 15 feet, then makes three Rend attacks against different characters.
 > - **Pursuit:** When somebody he can see ends a move within 120 feet, he uses his Reaction to teleport next to them. A character who runs for help, or who shoots at him from **W11**, brings him along.
 > - **The noise:** He shouts with joy. Nobody comes, because he shouts at his prisoners all day. If **Makubli** and **Torkner** are already in **W10: Barrack of the Faithful**, they do hear it, and **Cover** gets one step worse when the fight ends.
-> - **The turn:** The first time he's Bloodied, he stops, steps back and offers to change sides. He left the demon lord Graz'zt when Graz'zt started losing, and he can count. He wants to walk out through the iron door and never see this place again.
+> - **The turn:** The first time he's Bloodied, he stops, steps back and offers to change sides. He left the demon lord Graz'zt when Graz'zt started losing, and he can see that he's losing here too. He wants to walk out through the iron door and never see this place again.
 > - **Another way out:** Take his offer. He's the one exception to what Alustriel told the party about demons.
 >
 > **Ending it**
@@ -46,24 +46,25 @@ When Maaltok makes his offer, read the following aloud:
 > [!readaloud]
 > Maaltok lurches back until his wings scrape the wall, and he lifts the trident crosswise in both fists. Black blood drips from his tusks.
 >
-> > "Stop! Stop now. Maaltok count," he pants. "You many. Maaltok one. Bad number."
+> > "Stop! Stop now. Maaltok count," he pants. "You many. Maaltok one. Maaltok lose."
 >
 > He points the butt of the trident west.
 >
-> > "Graz'zt start losing, Maaltok go. Now go again. Iron door, out. I never come back. Yes?"
+> > "Graz'zt start losing, Maaltok go. Now go again. Iron door, out. Maaltok no come back. Good?"
 
 If the party lets him go, read the following aloud:
 
 > [!readaloud]
 > The keys and the trident hit the floor together with a great clang. Maaltok edges toward the doors with his empty hands held out wide.
 >
-> > "Maaltok tell nobody," he grunts. "Who I tell? Nobody here talk to Maaltok."
+> > "Maaltok tell nobody," he grunts. "Not priestess. Not council. Nobody."
 >
 > He squeezes through the doorway sideways, and the sound of his heavy feet fades away.
 
 > [!gamemaster]**What Changes Here**
 >
-> - **Watched:** He asks who sent the party, and he wants it to be a priestess. Company and shifting the bodies still work on him.
+> - **Makubli's Word:** He draws the bolt for the party as soon as they say her name.
+> - **Watched:** He asks who sent the party, and he wants it to be a priestess. Every way past him still works.
 > - **Raised:** He has gone to **W7: Meeting Room** for the fight he's been hoping for, and he has taken the keys. W5 is empty, and the bolt on the barred door is open.
 > - **The Cult Is Split:** He's back at the bars, because he doesn't know yet who's winning. He gives the keys to the first person who asks for them.
 > - **He has left or died:** The keys are on the floor.
