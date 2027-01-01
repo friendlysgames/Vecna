@@ -15,6 +15,7 @@
 >
 > - **The Rite**, in **W3: Summoning Chamber**: when the party comes in, or when she notices somebody crossing **W4**.
 > - **The Silk**, at her table.
+> - **Telling Her Whose It Is**, at her table: when a character tells her that the beast or its web isn't Lolth's, or that it's Vecna's.
 > - **The Dagger**, at her table: when a character is caught reaching for it, or has helped her.
 > - **The Demon**, once it has come.
 >
@@ -76,7 +77,7 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 >
 > - **Wants:** Another pair of eyes on her circle.
 > - **Knows:** The web's shape and measurements, the raid and the password.
-> - **Won't say:** That nobody answers her prayers. **Reading Her** shows it, and she says so herself in **The Silk**. She never admits that the first circle went wrong.
+> - **Won't say:** That nobody answers her prayers. **Reading Her** shows it, and she says so herself in **The Silk**. She admits that the first circle went wrong only to somebody who tells her that the beast isn't Lolth's.
 
 > [!qna]**What are you calling, and what for?**
 >
@@ -130,6 +131,8 @@ What she says about not being troubled is a lie, so unless she's marked **Grotte
 > - **Has seen the silk shiver while she prays:** The character has Advantage on this check.
 > - **Can cast a spell that summons a creature:** The character has Advantage on this check.
 
+If the party does nothing about the rite, she goes on reading, and it never works.
+
 If a character says that the prayer should be left out, read the following aloud:
 
 > [!readaloud]
@@ -177,7 +180,87 @@ If a character tells her that the silk moves when she prays, she wants to see fo
 >
 > > "Six months I've not had a word back. Who's on the end of it?"
 
-If a character tells her whose web it is, she believes it, because it fits what she has just measured. Mark **Finding: The Web Isn't Lolth's** and **Grottenelle Knows**. Then read the following aloud:
+Once this test has been done in front of a character, mark **Finding: The Web Isn't Lolth's**, whether or not anybody gives her a name.
+
+### Telling Her Whose It Is
+
+What she does depends on what she's told, and on whether she has done the test in **The Silk**. The circle going wrong is what she has been afraid of for six months, so hearing that the beast isn't Lolth's doesn't surprise her. Vecna's name is news to her, and far worse. If she has done the test and nobody says anything about whose web it is, she goes back to her book with the glass in front of her and reads with her eyes open. A character can still tell her later.
+
+#### Not Lolth's, Before the Test
+
+If a character tells her that the beast or its web isn't Lolth's, names nobody, and she hasn't done the test, read the following aloud:
+
+> [!readaloud]
+> The small woman breaks off in the middle of a word and turns right round on her box.
+>
+> > "Who've you had that off?" she asks. She looks from one of you to the next, and then down at the chalk. "My circle went wrong, the night I did the calling. I don't know where. I've been back through it line by line and I've not found it. So whose is it?"
+
+If nobody gives her the name, read the following aloud:
+
+> [!readaloud]
+> She runs her eye along the table, over the drawings, the heaped books and the upturned glass.
+>
+> > "Then give us something I can put a rule to, or a weight," the small woman says. "What've you got?"
+
+She can still see the silk. She only loses sight of it once she has the name, so don't explain any of this to the players. Go on to **If Nobody Gives Her a Name**.
+
+#### Not Lolth's, After the Test
+
+If a character tells her that it isn't Lolth's, names nobody, and she has done the test, read the following aloud:
+
+> [!readaloud]
+> The small woman flaps a hand at you before you've got to the end.
+>
+> > "I got that far on my own," she says. "It's the name I'm short of. Have you got one or not?"
+
+If nobody gives her the name, go on to **If Nobody Gives Her a Name**.
+
+#### If Nobody Gives Her a Name
+
+Mark **Grottenelle Doubts** and read the following aloud:
+
+> [!readaloud]
+> The small woman slides her book under the spider cloth, out of sight. She draws the glass to the edge of the table, sits down on her box and rests her chin beside it.
+
+Unless she's attacked, she calls no demon today, and she doesn't pray. A glabrezu that has already come stays with her. She doesn't turn on the beast, she tells nobody, and she still sees everything. If the council is shown proof later, she's the first to stand up for the party. A character can give her the name at any time, and **Grottenelle Knows** then replaces this mark.
+
+#### Vecna's, Before the Test
+
+If a character tells her that it's Vecna's and she hasn't done the test, read the following aloud:
+
+> [!readaloud]
+> The small woman goes completely still. She shuts her book without marking the place, looks over at the north opening, and speaks hardly above a breath.
+>
+> > "Keep your voice down," she says. "All them secrets. We've been saying them out to it for months." She lays her own small hand on the table beside the glass, lifts it away and nods at the spot. "I'm not having it off you just like that. Hand there, and tell me again."
+
+If there's a book on the glass, she takes it off before the character answers. The silk stays dark for anything said by a character who carries **Vecna's Link**, true or not, and she doesn't know that.
+
+If the character says it again with a hand on the table, and the silk stays dark, read the following aloud:
+
+> [!readaloud]
+> The glass stays dark. The small woman goes on watching it well after you've finished.
+>
+> > "That says you think it's so," she tells you, without looking up. "You could think it and be wrong. I've got to see it myself." She folds her hands and fixes both eyes on the glass.
+
+A character marked **The Link Is Gone** who lies to her here sets off the silk. **Cover** gets one step worse, and she takes nothing that character says about the web as true, though somebody else can still tell her. Read the following aloud, leaving out the light and the hum for the liar:
+
+> [!readaloud]
+> A pale light comes up off the glass, with a thin, high hum. The small woman watches it until it dies, and then she turns her head toward the hand on her table.
+>
+> > "That's a lie, that is," she says. "I don't know what you're after. Get your hand off my table."
+
+If the silk stayed dark, or the character won't say it again, go to **The Silk**. Read the box that begins with "Does it, now?", starting where she pulls the glass toward her. Stop before "She stands very still on her box", because she already has the name. Mark **Finding: The Web Isn't Lolth's**, then go on to **Vecna's, After the Test**.
+
+#### Vecna's, After the Test
+
+If a character tells her that it's Vecna's and she has done the test, or has just done it in the part above, she believes it, because it fits what she has measured. Mark **Grottenelle Knows** and read the following aloud:
+
+> [!readaloud]
+> The small woman looks from the silk to her drawings, and counts something off on her fingers.
+>
+> > "Every secret we've got hold of, we've stood and said out loud to that web," she says. "He collects them. So he's had the lot, hasn't he, every word." Her fingers stop. "That great spider. I stood in my circle and called it in, and it was him I called it in for."
+
+Then read the following aloud:
 
 > [!readaloud]
 > She reaches for the glass to have another look, and stops with her hand on it. She turns the glass over, holds it up and feels around inside it with two fingers.
@@ -192,11 +275,9 @@ For a character marked **The Link Is Gone**, leave out the parts of that box whe
 
 From now on she can't see or feel the silk. Don't explain this to the players, and she has no explanation either.
 
-If nobody tells her whose web it is, she goes back to her book with the glass in front of her and reads with her eyes open. A character can still tell her later.
-
 ### What She Does Next
 
-She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now settled:
+This applies only once **Grottenelle Knows** is marked. She wants the thing on the end of the web dead. She's been made a fool of, and she's no friendlier to the party than before. **Cover** doesn't move, and these things are now settled:
 
 - **The north way:** She holds the north way into the great hall for the party, with the glabrezu.
 - **The demon:** If it isn't here yet and the chalk is whole, she reads the rite once more without the prayer, and it comes. Mark **The Demon Came**.
@@ -206,22 +287,16 @@ She wants the thing on the end of the web dead. She's been made a fool of, and s
 > [!readaloud]
 > > "Every day for six months I've stood on this box and said thank you to it," the small woman says quietly. "I want it dead. That doesn't make us friends, and getting yourselves out again is your own lookout. I'll hold the north way behind you. Don't ask me in after it, though. I had my finger on that silk and couldn't feel it, so I'd not be able to find the rest."
 
-If a character says that the web is Vecna's without showing her the silk, read the following aloud:
-
-> [!readaloud]
-> > "And how d'you know that?" she asks. "No, I'm not having your word for it. Bring me something I can check."
-
-If the party does nothing here, she goes on reading, and the rite never works.
-
 What each choice closes:
 
 - **Help her with the rite:** The demon stands in the circle and joins any fight here. At **Raised**, it goes to the council in **W7** with her.
 - **Ruin the circle:** No demon comes for anyone. If she turns against the beast as well, she holds the north way alone.
-- **Show her the silk:** The raid loses its demon.
+- **Tell her that it isn't Lolth's, or whose it is:** The raid loses its demon.
+- **Keep the name from her:** She doesn't help in the great hall, but she can still see the beast.
 
 ### The Demon
 
-The glabrezu has Truesight out to 120 feet. It leaves the party alone if Grottenelle already knows about the web. If she doesn't, it sees through any illusion or borrowed shape a character is wearing and tells her at once. That's a lie found out, and **Cover** gets one step worse. She doesn't attack over it.
+The glabrezu has Truesight out to 120 feet. It leaves the party alone if **Grottenelle Doubts** or **Grottenelle Knows** is marked. Otherwise it sees through any illusion or borrowed shape a character is wearing and tells her at once. That's a lie found out, and **Cover** gets one step worse. She doesn't attack over it.
 
 If there's nothing for it to tell, read the following aloud when a character first comes near it:
 
@@ -244,6 +319,7 @@ If it sees through a character and she doesn't know about the web, read the foll
 > - **Finding: Four Anchor Lines** and **Finding: The Web Isn't Lolth's**: read by **The Sacred Web Hall** Event.
 > - **The Demon Came**: the glabrezu is in the house. Read by **The War Council** and **The Sacred Web Hall** Events.
 > - **Grottenelle Knows**: she has turned against the beast. Read by **The War Council** and **The Sacred Web Hall** Events.
+> - **Grottenelle Doubts**: she knows that the beast isn't Lolth's and has no name for its owner. Read by **The War Council** Event.
 
 > [!gamemaster]**Next Steps**
 >
