@@ -14,7 +14,7 @@ When the party comes in, read the following aloud:
 > [!readaloud]
 > A pentagram in white chalk covers most of the floor, with a stubby unlit candle standing at each of its five points. The room smells of brimstone and burnt sugar. In the southwest corner there's a table under a cloth patterned with spiders, heaped with books and papers, with a box on the floor in front of it.
 
-When the party comes in, or when she notices somebody crossing **W4**, run **The Rite** in **The Unlit Candles** Event. At her table, run **The Silk**, and **Telling Her Whose It Is** when a character tells her. Once the demon has come, run **The Demon**.
+When the party comes in, or when she notices somebody crossing **W4**, run **The Rite** in **The Unlit Candles** Event. At her table, run **The Silk**, and **Telling Her Whose It Is** when a character tells her. If the party works out why she can't see the silk any more, run **Telling Her Why She Can't See It** and then **The Order**. Once the demon has come, run **The Demon**.
 
 ## On the Table
 
@@ -116,6 +116,7 @@ If she has already called for the council, **Cover** has moved and you can skip 
 > - **Watched:** She asks who sent the party before she asks for help with the circle. The name of anyone in the house will do.
 > - **The Demon Came:** The glabrezu stands in the circle until **Raised**, or until **Grottenelle Knows**, when it stands with her.
 > - **Grottenelle Doubts:** She sits on her box with the glass in front of her and doesn't read.
+> - **The Demon Goes With Them:** The glabrezu is with the party, and she's alone at the north opening.
 > - **Grottenelle Knows:** She has moved to the north opening, toward **W8**.
 > - **The Cult Is Split:** The room is empty, and the table is as she left it.
 > - **Raised:** She's in **W7** with the council, and the table is as she left it. If the chalk is whole and **Grottenelle Doubts** isn't marked, she skipped the prayer in the rush, so the glabrezu has come and is there with her.
