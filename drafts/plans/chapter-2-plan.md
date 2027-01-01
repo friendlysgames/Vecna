@@ -21,7 +21,7 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 | Fernitha | All four of her reasons are true at once. Zariel and Tiamat are at war in Avernus, so layers 2 and 4 make her a double agent |
 | The heart of the chapter | Gertrude and the wizards |
 | The mine | A full event if the party goes, a short summary if it doesn't |
-| Powerful secrets | Four: Grottenelle's failed circle (added by the user, session 12), Gertrude's silence, Fernitha's true purpose, Raina's buyer |
+| Powerful secrets | Three: Grottenelle's failed circle (added by the user, session 12), Gertrude's silence, Fernitha's true purpose. Raina's buyer is a clue and not a powerful secret, because Vecna already has it (user) |
 | Method | One event at a time, read by you before the next begins |
 | **Campaign-wide: voices** | Example dialogue in the voices is only an example. Nobody needs to quote it. This includes "fixed lines" in NPC entries and quoted lines in the Kas timeline: their facts count, their wording doesn't |
 
@@ -227,7 +227,7 @@ Party Power is 248 (four characters at level 11). Bruising is about 149, Bloody 
 | What it always does | Comes down from the web to strike, and climbs away up an anchor line when a second character hits it | Pins somebody, rears up, crashes down on the spot, and drinks from the living cocoons to heal |
 | What players can use | It goes for whoever last touched the web. Cut or guard the anchors and it can't get away | Free or guard the cocoons and it can't heal |
 
-It never speaks. When it falls, the web lets go of the voices it was carrying, and one is Raina's: the third secret.
+It never speaks. When it falls, the web lets go of the voices it was carrying, and one is Raina's. What she says is a clue to Kas. It isn't a powerful secret, because Vecna already has it.
 
 **Treasure** stays what you said the party holds by Chapter 3: a borrowed item each, the *Chime of Exile*, and the finds in W3 and W12.
 
