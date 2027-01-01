@@ -207,7 +207,7 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 
 ### The Cells (outline approved by the user, session 12)
 
-- **Maaltok is clever (user, session 12; replaces the next point where they differ).** A nalfeshnee has Intelligence 19, and his kind are the judges of the Abyss. He's a judge stuck on guard duty. His Common is broken because he won't make the effort. Once he decides that somebody is fit to use, he speaks straight into their mind in perfect sentences. He knows at once that the party are intruders, says nothing and works out who will win. He doesn't get fooled: he wants an excuse that he can use later. His new voice and the page wait for the user's approval.
+- **Maaltok is clever (user, session 12; replaces the next point where they differ).** A nalfeshnee has Intelligence 19, and his kind are the judges of the Abyss. He's a judge stuck on guard duty. His Common is broken because he won't make the effort. Once he decides that somebody is fit to use, he speaks straight into their mind in perfect sentences. He knows at once that the party are intruders, says nothing and works out who will win. He doesn't get fooled: he wants an excuse that he can use later. His new voice is approved.
 - **Told about Vecna, Maaltok defects to him (user, session 12: "completely opposite of everyone else ... He defects. Again.").**
   - He believes it at once. He had noticed that nobody gets an answer from Lolth, and he lacked only the name. He's impressed: somebody has robbed her in her own temple for six months.
   - He's grateful. He opens the cells, hands over the keys and quits his post on the spot. He doesn't fight the party, because Vecna hasn't hired him yet.
@@ -217,7 +217,7 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
   - **Attacking him** starts the fight in W5. If he dies, he wakes in the Abyss and goes to Vecna from there.
   - He isn't in the fight with Ker-arach, and he's gone if the cult splits later.
   - **Chapter 10:** he's an officer of Vecna's Last Guard, at the Ossuary Spire. By then the party has killed most of the generals, and he's ready to defect again.
-- **Maaltok** is bored, lonely and sick of the smell of two dead prisoners. Company or shifting the bodies gets the party in with no check. He has Truesight, sees through any disguise and doesn't care. Badly hurt, he offers to change sides and leave. He's the one exception to "demons fight to the death".
+- **Getting past him:** company, or shifting the bodies, with no check. Badly hurt in a fight, he offers to change sides and leave. He's the one exception to "demons fight to the death".
 - **Gertrude** opens to kindness, with no check. She knows that the beast moves only when something touches the web, and that the elf came back from the hall alive. The party can walk her through the house as the beast's next meal.
 - **The hum stops** for anyone who believes the truth and turns against Vecna: Sril, Gertrude if she's told, and Grottenelle. Two people a few cells apart lose the same thing. That's the best chance in the chapter for the players to work the rule out.
 - **Sril can become an ally (user).** Somebody has to tell him why he lost the web: he learned whose it was and was loyal enough to Lolth to hate it. **Sril Believes.** He keeps quiet, he knows the four lines and where they're frayed, and he can speak for the party at the council. He can't feel the web, so in the great hall he walks into it. He can't keep a secret. He's Lolth's again once the beast is dead.

@@ -24,7 +24,7 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 
 **Ylellith** (yochlol, she/her) is one of Lolth's most powerful demonic servants. She represents Lolth at Web's Edge, where she also handles Ker-arach and keeps it from devouring cultists who are still useful.
 
-**Maaltok** (demon, he/him) guards the prison cells of Web's Edge. He once served the demon lord Graz'zt and left him for Lolth after Graz'zt suffered setbacks in the Abyss. He is dim, bored and resentful of the work, and he takes his orders from the priestesses.
+**Maaltok** (demon, he/him) guards the prison cells of Web's Edge. He once served the demon lord Graz'zt and left him for Lolth after Graz'zt suffered setbacks in the Abyss. The priestesses take him for a fool because of his Common. He is the cleverest person in the house, and he's bored.
 
 **Grottenelle Stonecutter** (chaotic evil, svirfneblin, she/her) is the high summoner of Web's Edge, a tiny woman with long pale hair and a dark hooded robe. She led the rite that brought Ker-arach six months ago. The faithful call it her triumph. She knows that the circle went wrong, and that Lolth hasn't answered a prayer of hers since.
 
