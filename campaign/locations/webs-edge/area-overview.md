@@ -69,7 +69,7 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 | **W2: Lolth Shrine** | Makubli and Torkner at prayer, shelves of offerings | **Watched**, **Raised**, the two leaving |
 | **W3: Summoning Chamber** | Grottenelle, her circle, her table | **Watched**, **The Demon Came**, **The Demon Goes With Them**, **Grottenelle Doubts**, **Grottenelle Knows**, **The Cult Is Split**, **Raised** |
 | **W4: Corridor** | The doors to the lizards, open along one side to W3 | **Grottenelle Knows**, **Watched**, **Raised** |
-| **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Watched**, **Raised**, **The Cult Is Split**, Maaltok leaving or dying |
+| **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Watched**, **Raised**, **The Cult Is Split**, **Maaltok Defects**, his leaving or dying |
 | **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Raised**, **Gertrude Is Free**, **Sril Believes**, what the party tells Makubli |
 | **W7: Meeting Room** | The war council | **Raised**, **The Cult Is Split** |
 | **W8: Mission Hall** | Silk, and a secret door to the hall | **Raised**, **The Cult Is Split** |
@@ -81,7 +81,7 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 ### What Changes Everywhere
 
 - **Raised:** Everyone who can fight is in W7 and W8. W1's doors stand open. W9 and W11 are empty of people.
-- **The Cult Is Split:** The two sides fight in W7 and W8, and the rest of the house is empty of the cult, apart from Maaltok at the cells.
+- **The Cult Is Split:** The two sides fight in W7 and W8, and the rest of the house is empty of the cult, apart from Maaltok at the cells, if he's still there.
 
 ### The Silk
 
