@@ -61,7 +61,7 @@ The party can learn five Findings about the spiderdragon. Mark each one when a c
 | **It Eats When the Bell Rings** | A bell calls the beast to feed. | W9, W10 | The party can bring it down to the floor before the fight. |
 | **Four Anchor Lines** | Four lines anchor the web. | W3, W8 | The lines take half as much cutting. |
 | **It Keeps Some Prey Alive** | Some of the people it has taken are still living. | W6, W10 | The party can get three of the living out first. |
-| **The Web Isn't Lolth's** | The web gives what it gathers to Vecna, and Lolth gets none of it. | W3, Sril in W6, Fernitha in W7, W8 | The party can split the cult. |
+| **The Web Isn't Lolth's** | Lolth gets nothing that the web gathers. It all goes to Vecna. | W3, Sril in W6, Fernitha in W7, W8 | The party can split the cult. |
 
 ### The Bell
 
