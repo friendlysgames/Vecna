@@ -68,7 +68,7 @@ The stages are **Quirks** (a difficult man), **Pattern** (the same oddities, aga
 
 Chapter 2 also holds Malaina's private talk with Alustriel. A character who is paying attention, or listening in, can catch pieces of it with a DC 18 Wisdom (Perception) check, as her entry says.
 
-**Raina's secret (Chapter 2, W12).** When Ker-arach falls, the last voice in the web is Raina Kairls's, and the party learns that she was selling the Neverwinter cell to a man in gloves who gave no name and only wanted to know which night the rite was. It points at Kas, who wears gloves in every scene, and it proves nothing. If a character raises it, he treats the man as a stranger who also wants Vecna dead. It is not a tell, and an accusation gets the answer for the current stage in section 5. Jerot's papers in Chapter 1 say only that Raina had a buyer.
+**Raina's buyer (Chapter 2, W12). A clue, not a powerful secret, because Vecna already has it (user).** When Ker-arach falls, the last voice in the web is Raina Kairls's, and the party learns that she was selling the Neverwinter cell to a man in gloves who gave no name and only wanted to know which night the rite was. It points at Kas, who wears gloves in every scene, and it proves nothing. If a character raises it, he treats the man as a stranger who also wants Vecna dead. It is not a tell, and an accusation gets the answer for the current stage in section 5. Jerot's papers in Chapter 1 say only that Raina had a buyer.
 
 **The humming.** The real archmage hums when he reads, and Kas never does. Nobody remarks on it in Chapter 2 (user ruling, session 12). When the real Mordenkainen appears in Chapter 11, he can be humming.
 

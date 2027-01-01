@@ -238,7 +238,7 @@ The web catches fire if it takes 20 Fire damage or more on a single turn. At the
 - **Gertrude.** If she's in the fight and nobody has told her whose the beast is, she sees it and fights it. Ker-arach's numbers don't change: a party that was clever enough to bring her has earned the help. If somebody says it during the fight and she believes it, she can't see the beast any more, and it can still hurt her.
 - **A character whose Link is gone** can't see it, the web or the lines, and has the Blinded condition as far as they're concerned. *True Seeing* ends that for an hour. They do see people hanging in the air, and can be told where to cut.
 - **If the party leaves,** it doesn't follow. By the next day it has mended the web and has all its Hit Points back. It is in phase 1 again, and two of the captives are dead.
-- **When it dies,** the web lets go of the voices that it was carrying, and the last one is Raina's.
+- **When it dies,** the web lets go of the voices that it was carrying, and the last one is Raina's. It's a clue to Kas. It isn't a powerful secret, because Vecna already has it.
 
 ## How it teaches
 
