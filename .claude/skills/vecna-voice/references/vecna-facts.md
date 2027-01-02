@@ -393,6 +393,7 @@ The plan is `drafts/plans/chapter-2-plan.md`, approved whole. The version writte
 - **The heart of the chapter** is Gertrude and the wizards.
 - **Sril can become an ally (user, session 12).** If a character tells him why he can't feel the web, he works against the beast until it's dead and can speak for the party at the council (**Sril Believes**).
 - **Maaltok is clever (user, session 12).** Intelligence 19, a judge of the Abyss stuck on guard duty. Broken Common out of contempt, perfect sentences by telepathy. **Told about Vecna, he defects to him** (user). He goes on hearing and seeing the web, because he isn't against Vecna. He's back in Chapter 10 as an officer of Vecna's Last Guard at the Ossuary Spire, ready to defect again. This happens only if the party told him.
+- **Jolera Hartoph (user, session 12)** is a drow with white skin. She was going to be given to the spiders for it, until a priestess saw the six dark spots on her brow and said that she was marked. Nothing changes her mind about Lolth. **Bromtok and Shiroktu** are orc twins and mages who owe Lolth's people a home. They can be swayed. Shiroktu has noticed that the raid is planned wrong.
 - **The hum in the rock at Web's Edge belongs to the web.** It stops for anyone who loses sight of the web: Sril, Grottenelle, and Gertrude if she's told.
 - **Method.** One event at a time. The user reads each before the next begins.
 
