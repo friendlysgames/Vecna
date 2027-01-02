@@ -23,7 +23,7 @@
 The passage runs straight from where the portal closed to the wall, three hundred paces (about 750 feet). There's no light except what the party brings. Read the following aloud:
 
 > [!readaloud]
-> The passage goes on ahead of you, straight and narrow. It's cold down here and very quiet, so that you can hear each other breathe. Dust covers the floor, and it's full of old tracks from boots and bare feet going both ways. Among them are long double lines where people's heels have been dragged, and those only go forward.
+> The passage runs on ahead of you, straight and narrow. It's cold down here and very quiet, so that you can hear each other breathe. Dust covers the floor, and it's full of old tracks from boots and bare feet going both ways. Among them are long double lines where people's heels have been dragged, and those only go forward.
 
 When the party has gone a short way, read the following aloud to the characters who carry the Link:
 

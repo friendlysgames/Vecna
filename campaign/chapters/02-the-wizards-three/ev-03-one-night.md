@@ -210,7 +210,7 @@ If she has another idea, he takes it seriously but points out that it doesn't ex
 If anybody else comes, with Anya or without her, he is brief with them. If Anya isn't there, read the following aloud:
 
 > [!readaloud]
-> Mordenkainen is measuring something on the map with his thumb, and he carries on measuring.
+> Mordenkainen keeps measuring something on the map with his thumb.
 >
 > > "The passage runs three hundred paces to bare rock, and somebody has swept the floor in front of it," says Mordenkainen. "There must be a hidden door in that wall. Get some sleep."
 
