@@ -49,18 +49,18 @@ The party can come by **W8**'s hidden door, **W9**'s doors or **W11**. Ylellith 
 
 #### Ylellith Sees Strangers
 
-If Ylellith is here and the party isn't bringing her a meal, she sees through it the moment she sees any of them, whatever they say or wear. A hidden or Invisible character isn't seen until that ends. A party that's still unseen can run **Before the Fight**. When she sees one of them, read the following aloud:
+If Ylellith is here and the party isn't bringing her a meal, she knows them for strangers the moment she sees one of them, whatever they say or wear. She can't see a hidden or Invisible character until that ends, so a party that stays unseen can run **Before the Fight**. When she sees one of them, read the following aloud:
 
 > [!readaloud]
-> A bright yellow creature stands below the web, shaped like a candle burned down to a column, with many long arms and one red-rimmed eye near the top. She looks straight at you and shrieks the same few words again and again.
+> A bright yellow creature stands below the web, shaped like a candle burned down to a column, with many long arms and one red-rimmed eye near the top. She looks straight at you and starts to shriek.
 >
-> > "Not one of hers!" shrieks the yellow creature. "Not one of hers! Not one of hers!"
+> > "Not one of hers!" she shrieks. "Not one of hers! Not one of hers!"
 
 She's shouting in Abyssal. For a character who doesn't speak it, leave out the words. Roll Initiative.
 
 #### Sent to Feed It
 
-If **Sent to Feed It** is marked and the party has Gertrude or a lizard with it, Ylellith is waiting by the web. She knows that they're strangers, and she isn't fooled. The beast is hungry, so she takes the meal first.
+If **Sent to Feed It** is marked and the party has Gertrude or a lizard with it, Ylellith is waiting by the web. She isn't fooled, but the beast is hungry, so she takes the meal first.
 
 > [!social]**The Keeper at Supper**
 >
@@ -77,7 +77,7 @@ When the party comes in with its meal, read the following aloud:
 > [!readaloud]
 > A bright yellow creature stands beside the web, shaped like a candle burned down to a column, with many long arms and one red-rimmed eye. She speaks before you're properly through the door.
 >
-> > "Not over there," says the yellow creature. "Bring it to the middle, please, where I can see its feet. Walk beside it, not in front."
+> > "Not over there," she says. "Bring it to the middle, please, where I can see its feet. Walk beside it, not in front."
 
 If the meal is Gertrude in her chains, read the following aloud:
 
@@ -86,7 +86,7 @@ If the meal is Gertrude in her chains, read the following aloud:
 >
 > > "These aren't locked," says the creature.
 >
-> Gertrude takes a long moment over it.
+> Gertrude looks at the chain for a long moment.
 >
 > > "No," says Gertrude. "They're not."
 
@@ -99,9 +99,9 @@ When the party reaches the web, read the following aloud:
 >
 > Then she shrieks.
 
-The shriek is the same as in **Ylellith Sees Strangers**. It also counts as ringing the bell: Ker-arach comes down to the meal, and **It Eats When the Bell Rings** in **What the Findings Do** applies, even if the party never learned it. Gertrude takes her club from whoever has it, at no cost to anybody's turn, and shrugs off the chains.
+The shriek is the same as in **Ylellith Sees Strangers**. It also counts as ringing the bell: Ker-arach comes down to the meal, and **It Eats When the Bell Rings** under **What the Findings Do** on the **Ker-arach** page applies, even if the party never learned it. If Gertrude is the meal, she shrugs off the chains and takes her club from whoever has it, at no cost to anybody's turn. Roll Initiative.
 
-If the party stops short, attacks her or tells her a lie, the shriek or the web's light comes at once, and the beast doesn't come down to feed. If they only stand still, she asks once more and then shrieks.
+If the party attacks her or tells her a lie, the shriek or the web's light comes at once, and the beast doesn't come down to feed. If they only stand still, she asks once more and then shrieks.
 
 #### Nobody at the Web
 
@@ -109,7 +109,7 @@ If Ylellith isn't here, nobody gives the alarm, and Ker-arach hasn't noticed the
 
 ### Before the Fight
 
-The party has time for **three** things, or **one** at **Raised**, because the beast is awake and moving. A few quiet words and drawing weapons are free. An attack or a touch on the silk starts the fight at once.
+The party has time for **three** things. At **Raised** the beast is awake and moving, so there's time for only **one**. A few quiet words and drawing weapons are free. An attack or a touch on the silk starts the fight at once.
 
 | Thing | Result |
 |---|---|
@@ -117,20 +117,20 @@ The party has time for **three** things, or **one** at **Raised**, because the b
 | **Cut down the low bunch** (**It Keeps Some Prey Alive**) | The three drow are cut loose, and Ker-arach can't drink from them |
 | **Tell a character marked The Link Is Gone where things are** | For this fight, that character can aim for any line or bunch that was pointed out |
 | **Look the beast over** | Tell the players that it's 25 feet up, that it reaches 10 feet and that its feet rest on the silk |
-| **Ring the bell** | It starts the fight. The hatch in **W9**'s doors slides aside, a giant lizard scrabbles in and Ker-arach drops on it |
+| **Ring the bell** | It starts the fight. The rope slides the hatch open, a giant lizard goes through and Ker-arach drops on it |
 
-Anybody who pulls the rope can ring the bell. The Ker-arach page says what ringing it does to the fight.
+Ringing the bell doesn't need the Finding. The **Ker-arach** page says what it does to the fight.
 
 When the things are used up, or the party starts something, read the following aloud. Characters marked **The Link Is Gone** don't get it.
 
 > [!readaloud]
-> A long tremor runs out along the strands, from the middle of the web to the rock on every side. The creature lifts its front legs and turns its long neck toward you.
+> A long tremor runs out along the strands, from the middle of the web to the rock on every side. The creature lifts its front legs and turns its neck toward you.
 
 Roll Initiative. If the party only waits, the tremor comes after a minute.
 
 ### During the Fight
 
-Read each box at its moment. **The First Lie** box is under **The Web** on the **W12** page.
+Read each box at its moment. The box for the first lie told in the hall is under **The Web** on the **W12** page.
 
 The first time a line is destroyed, read the following aloud. If Ker-arach is already on the floor, leave out the fall.
 
@@ -140,14 +140,14 @@ The first time a line is destroyed, read the following aloud. If Ker-arach is al
 If Ker-arach has used Climb Away twice and nobody has gone for a line, read the following aloud:
 
 > [!readaloud]
-> The creature hauls itself up into the web again. The line that it climbed jerks under the weight, and grit and loose threads shower down from the place where it's fixed to the rock.
+> The creature hauls itself up into the web again. The line that it climbed jerks under the weight, and grit and loose threads shower down from where it's fixed to the rock.
 
 The first time Ylellith mends a line, read the following aloud:
 
 > [!readaloud]
 > The yellow creature gathers the cut ends in several arms and works them together, and the silk begins to close.
 >
-> > "Hold still for me," she murmurs up into the web. "I've nearly got it. There."
+> > "There now, don't fret," she murmurs up into the web. "I've nearly got it."
 
 The first time Gertrude hits, read the following aloud:
 
@@ -161,7 +161,7 @@ If the leash breaks, read the following aloud:
 > [!readaloud]
 > The demon stops with one pincer raised. Then it folds both pincers and starts toward the hidden door.
 >
-> > "Do excuse me," says the demon, sounding bored. "Somebody has just let go of me, and I know exactly where she's standing."
+> > "You'll have to manage without me," says the demon, sounding bored. "Somebody has just let go of me, and I owe her a visit."
 
 If a character tells Gertrude whose the beast is during the fight, and that character has done her a kindness or helped free her, read the following aloud:
 
@@ -172,14 +172,14 @@ If a character tells Gertrude whose the beast is during the fight, and that char
 
 Mark **Gertrude Knows**. From now on, run her from the second **Gertrude** row under **Who Else Can Be Here** on the **W12** page. Ker-arach can still hurt her. Don't explain it to the players.
 
-If Ker-arach has drunk twice and nobody has gone to the captives, read the following aloud:
+If Ker-arach has drunk once and nobody has gone to the captives, read the following aloud:
 
 > [!readaloud]
-> The thread between the creature and one bunch of people goes taut and dark again. The three bundles shudder, and the faces in them turn a little grayer.
+> The thread between the creature and one bunch of people goes taut and dark. The three bundles shudder, and the faces in them turn a little grayer.
 
 #### The Demon and the Captives
 
-If **The Captives Are Spared** isn't marked, read the following aloud when the web falls:
+This needs the glabrezu in the hall. If **The Captives Are Spared** isn't marked, read the following aloud when the web falls:
 
 > [!readaloud]
 > The demon looks past the huge creature to the people lying in their silk, and strolls over to them, opening a pincer.
@@ -189,7 +189,7 @@ If **The Captives Are Spared** isn't marked, read the following aloud when the w
 If **The Captives Are Spared** is marked, the demon speaks the first time Ker-arach uses Drink. Read the following aloud to the character who worded the order, and to nobody else:
 
 > [!readaloud]
-> The demon goes on working its pincers without looking at you. Its deep voice is inside your head.
+> The demon keeps slashing at the huge creature and doesn't look round. You hear its deep voice inside your head.
 >
 > > "Forgive me for troubling you when you're busy," says the demon. "It's drinking from those people, and your order keeps me off them. I could put a stop to the drinking very quickly, if you'd like. You need only say yes."
 
@@ -197,7 +197,7 @@ If the character agrees, the demon does as **The order didn't name the people in
 
 ### The Web Comes Down
 
-This happens when phase 1 ends. If the web is burning, use the fire rules on the Ker-arach page first, and leave out the first sentence of the box. Read this to every player, the characters marked **The Link Is Gone** included:
+This happens when phase 1 ends. If the web is burning, use the fire rules on the Ker-arach page first, and leave out the first sentence of the box. A character marked **The Link Is Gone** hears none of it. They see the people in the air come gently down to the floor. Read the following aloud to everybody else:
 
 > [!readaloud]
 > The web comes down slowly, one side after another, and settles over the floor. As it falls, the whole hall fills with voices, hundreds of them, all talking at once.
@@ -218,9 +218,9 @@ This happens when phase 1 ends. If the web is burning, use the fire rules on the
 >
 > > "For the Whispered One."
 
-The captives come down with it, as the **W12** page says. A Gertrude who has the beast in front of her can't follow any of this in the din, and nothing changes for her.
+The captives come down with it, as the **W12** page says. A Gertrude who can still see the beast can't make out a word in the din, and nothing changes for her. If the glabrezu is here, see **The Demon and the Captives** above.
 
-Run Ker-arach's second phase. Then run **Ylellith Hears It** if she's alive. If **Ylellith Is Held** is marked, Fernitha lets her go now.
+If Ylellith is alive, run **Ylellith Hears It** now, and then go on with Ker-arach's second phase. If **Ylellith Is Held** is marked, Fernitha lets her go now.
 
 #### Ylellith Hears It
 
@@ -247,9 +247,9 @@ Then read the following aloud:
 
 > [!gamemaster]**Ylellith's Side**
 >
-> She isn't on the party's side. She has forgotten about them. She never says Vecna's name.
+> She isn't on the party's side. She no longer cares what they're doing. She never says Vecna's name.
 >
-> - **A character tells her:** She strikes that spot on her next turn, and she keeps asking.
+> - **A character tells her:** She strikes that spot on her next turn, with Disadvantage, and she keeps asking.
 > - **Nobody does:** She hunts round the hall and hits nothing.
 >
 > Lolth learns that Vecna used her house, whether Ylellith lives or not. The cult's survivors carry the news if she can't.
@@ -259,10 +259,12 @@ Then read the following aloud:
 > [!readaloud]
 > The huge creature rears up once and comes down on its side. Its legs scrape at the rock, curl in underneath it and stop.
 
-A character marked **The Link Is Gone** doesn't get that box. Then read the following aloud:
+Then read the following aloud:
 
 > [!readaloud]
 > The hum in the rock stops.
+
+A character marked **The Link Is Gone** gets neither of those two boxes.
 
 Read the next two boxes only to the players whose characters carry **Vecna's Link**.
 
@@ -274,20 +276,20 @@ Read the next two boxes only to the players whose characters carry **Vecna's Lin
 
 #### The Last Voice
 
-Anyone in the hall hears this. Read the following aloud:
+A character marked **The Link Is Gone** hears nothing. Read the following aloud to everybody else:
 
 > [!readaloud]
-> The last of the silk gives up one more voice, a woman's, high and very quick.
+> One more voice comes out of the silk, a woman's, high and very quick.
 >
 > > "It's Raina. Raina Kairls, you can have that for nothing," she says, and laughs.
 > >
 > > "Only the night? That's all you're after? Four nights from now, under the graveyard, once the gates are locked."
 > >
-> > "I've got names and all, if that's not enough. I can do you who brings the candles. There's a back way, I'll draw it."
+> > "I've got names and all, if that's not enough. I can do you who brings the candles."
 > >
-> > "What d'you want it for, though?" she asks, and laughs again. "No, fine. Don't say."
+> > "Can you count it out where I can see? You'll be all day with them gloves on," she says, and laughs again. "There's a back way, I'll draw it you, that's no trouble."
 > >
-> > "Could you take your gloves off to count it? Only I'd like to see it counted."
+> > "What d'you want it for, though?" she asks. "No, fine. Don't say."
 
 > [!gamemaster]**The Man in Gloves**
 >
@@ -304,13 +306,13 @@ If Ylellith is alive and was here for the fall, read the following aloud:
 
 ### Afterward
 
-If **The Demon Goes With Them** is marked and the leash broke, the demon comes back as soon as Ker-arach is dead and attacks anybody who has harmed it. If nobody has, it doesn't come back.
+If **The Demon Goes With Them** is marked and the leash broke, the demon comes back as soon as Ker-arach is dead and attacks anybody who has harmed the demon. If nobody has, it doesn't come back.
 
 If the house hasn't split, go to **Getting Out** first. The captives haven't come round yet, so run the scenes with them once they're out.
 
 #### The Captives
 
-The captives come round within the hour. The drow leave without a word to find whoever's left of the cult. When the duergar can talk, read the following aloud:
+Whoever's still alive comes round within the hour. Any drow leave without a word to find whoever's left of the cult. If the duergar is alive, read the following aloud when he can talk:
 
 > [!readaloud]
 > The duergar sits up, picks silk out of his beard and looks round at all of you.
@@ -375,7 +377,7 @@ If Pell is alive and Gertrude isn't here, read the following aloud:
 
 Mark **Pell Lives**.
 
-If the captives burned or were drunk dry, or the demon killed them, Pell is dead. If Gertrude is here, read the following aloud:
+If Pell's bunch burned, was drunk dry or was killed by the demon, he's dead. If Gertrude is here, read the following aloud:
 
 > [!readaloud]
 > Gertrude turns one of the bodies over very gently and stays on her knees beside it.
@@ -418,7 +420,7 @@ Nobody comes. With **The Believers' Thanks** the party has as long as it likes, 
 
 #### If the House Hasn't Split
 
-The council comes at a run one minute after the beast dies, everybody who's still alive and in the house, all of them armed. They see strangers standing over their goddess's dead beast. Talking won't help now. Use **The Council at Raised** on the **W7** page. They come by **W9**'s doors, and by **W8**'s too unless Grottenelle is holding the north way for the party. Read the following aloud as the beast stops moving:
+If everybody on the council is already dead or gone, nobody comes. Otherwise the council comes at a run one minute after the beast dies, everybody who's still alive and in the house, all of them armed. They see strangers standing over their goddess's dead beast. Talking won't help now. Use **The Council at Raised** on the **W7** page. They come by **W9**'s doors, and by **W8**'s too unless Grottenelle is holding the north way for the party. Read the following aloud as the beast stops moving:
 
 > [!readaloud]
 > Somewhere to the north, a shout goes up, and a second voice answers it. A pair of iron doors scrapes open, and you hear a great many feet running on stone.
@@ -426,8 +428,6 @@ The council comes at a run one minute after the beast dies, everybody who's stil
 - **The way out:** The way through **W11**, **W5** and **W1** is open, and it's about 250 feet to the iron door. A party that leaves at once gets there ahead of the council. Alustriel's ring doesn't work until they're outside the door. There it takes one action, and everybody within 10 feet can go through the portal.
 - **The captives:** They can't walk yet. Each character can carry one of them and still keep up, and one character can carry both deep gnomes. Gertrude can carry everybody who's left. The cult takes back any drow who are left behind, and kills the others.
 - **The heap:** Searching it takes the whole minute. The council reaches the hall as the character finishes.
-
-If everybody on the council is already dead or gone, nobody comes.
 
 ### If the Party Runs
 
@@ -462,4 +462,4 @@ The party faces the spiderdragon at the heart of Web's Edge.
 
 ## Summary
 
-We went into the great hall and killed the thing on the end of the web. When it died, our Link let go for a moment, and then it started pulling somewhere else.
+We killed the thing that lived in the web in the great hall. Our Link let go for a moment when it died, and then it started pulling somewhere else.

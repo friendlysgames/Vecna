@@ -19,7 +19,7 @@
 > | Way in | Where it opens |
 > |---|---|
 > | **W8**'s hidden door | The west wall, right at the edge of the web |
-> | **W9**'s doors | The west wall, at the foot of the web. The hatch and the bell rope are here |
+> | **W9**'s doors | The west wall, at the foot of the web. The hatch is here, and the bell rope hangs on the **W9** side |
 > | **W11** | The west wall, 60 feet south of the web, on bare rock |
 
 When the party first looks in, read the box for the way that it came. A character marked **The Link Is Gone** gets **The Empty Cave** instead of both this box and the next.
@@ -51,7 +51,7 @@ Then read the following aloud:
 > [!readaloud]
 > The hall is a long, high cave of bare rock. Toward the north end, people are hanging in the air far above the floor. Some are curled up and some are stretched out, and there's nothing above or below any of them.
 
-Run **Going In** in **The Sacred Web Hall** Event as soon as somebody has looked.
+Run **Going In** in **The Sacred Web Hall** Event as soon as a character steps in.
 
 ## The Web
 
@@ -91,7 +91,7 @@ No ally needs a stat block to act. Each one does one thing a round, after the la
 | Who | When | What they do each round |
 |---|---|---|
 | **Gertrude** (**Cyclops Sentry**, 138 Hit Points) | **Gertrude Is Free**, and the party brought her | Deals 18 Bludgeoning damage to Ker-arach whenever it's on the ground, even if it has her Grappled |
-| **Gertrude**, who can't perceive it | **Gertrude Knows** | Once the web is down, cuts one bunch loose and carries the three to **W11**, if somebody has told her where they are |
+| **Gertrude**, who can't perceive it | **Gertrude Knows** | Once the web is down, cuts one bunch loose and carries the three to **W11** |
 | **The glabrezu** (**Glabrezu**, 189 Hit Points) | **The Demon Goes With Them** | Deals 25 Slashing damage to Ker-arach whenever it can reach it. It can fly |
 | **Ylellith** (**Yochlol**) | The house hasn't split, and **Ylellith Is Held** isn't marked. Either way, she's here once the web falls | See **Ylellith**, below. She acts right after Ker-arach |
 | **Sril Brayspoke** (**Grimlock**) | Somebody brought him | Walks straight into the web |
@@ -121,9 +121,9 @@ No ally needs a stat block to act. Each one does one thing a round, after the la
 > - **Enough:** After she has lost 75 Hit Points, she sinks into a crack in the floor and stays there until the web comes down.
 >
 > #### Once the Web Is Down
-> She learns whose the web was, and Ker-arach vanishes for her. **The Web Comes Down** in **The Sacred Web Hall** Event has the scene.
+> She learns whose the web was, and Ker-arach vanishes for her. **Ylellith Hears It** in **The Sacred Web Hall** Event has the scene.
 >
-> - **A character tells her where it is:** On her next turn she attacks that spot, with Disadvantage because she can't see her target.
+> - **A character tells her where it is:** On her next turn she attacks that spot, with Disadvantage because she can't see her target. She keeps asking.
 > - **Nobody tells her:** She hunts for it around the hall and hits nothing.
 > - **If she's killed:** Her body melts, and she reforms in the Abyss.
 
@@ -147,8 +147,9 @@ No ally needs a stat block to act. Each one does one thing a round, after the la
 
 > [!gamemaster]**What Changes Here**
 >
-> - **Raised:** Ker-arach is awake and moving, so the party gets one thing in **Before the Fight** instead of three. If the house hasn't split, the demon's leash is in danger.
-> - **The Cult Is Split** or **Ylellith Is Held:** Ylellith isn't at the web. The crash brings her running by **W8**'s door when the web comes down. Nobody else of the cult comes in.
+> - **Raised:** Ker-arach is awake and moving, so the party gets one thing in **Before the Fight** instead of three. If the house hasn't split and the demon is fighting here, its leash breaks at the end of round 2.
+> - **Sent to Feed It:** If the party brings a meal, Ylellith is waiting by the web.
+> - **The Cult Is Split** or **Ylellith Is Held:** Ylellith isn't at the web. The fall brings her running by **W8**'s door when the web comes down. Nobody else of the cult comes in during the fight.
 > - **After the fight:** The web is down and the hum has stopped. The heaps are where they were.
 
 For the full sequence, refer to **The Sacred Web Hall** Event.
