@@ -72,7 +72,7 @@ Read the following aloud:
 >
 > The young miner puts his hand halfway up.
 >
-> > "I did, Ivridda. I was sat on the end there when he..." says the young miner.
+> > "Me! I heard him, I heard all of it, I was sat on the end there and the first thing he says..." says the young miner.
 >
 > > "Don't tell me. It's her it's about," says Ivridda, and points. "Turn round and tell her."
 
@@ -81,7 +81,7 @@ Then read the following aloud:
 > [!readaloud]
 > The young miner turns round, and he has to tip his head a long way back to find Gertrude's eye.
 >
-> > "He says you sold the wagons," says the young miner, and his voice cracks in the middle. "He says you walked your lot up to somebody that was waiting for 'em, and took the money, and now ten of 'em's dead."
+> > "He says you sold the wagons," says the young miner, and his voice cracks in the middle. "Sold! Walked your own lot up to somebody that was waiting, and got paid for it, and now ten of them's fucking dead."
 >
 > An old man gets up off his basket and comes round the fire until he's standing by Gertrude's knee.
 >
@@ -89,7 +89,7 @@ Then read the following aloud:
 >
 > Before she can answer, a gray-haired woman leans out of a lower bunk.
 >
-> > "What did you get for it?" says the woman. "No, I want to know. I've give you my own supper when you've come in late, so what was it they paid you?"
+> > "I gave you my own supper the last time you came in late," says the woman. "I would like to know what they paid you. No, do not look at him. What did you get for it?"
 
 Read the following aloud, without rushing it:
 
@@ -172,7 +172,7 @@ Read the following aloud:
 > [!readaloud]
 > The young miner has been shifting from one foot to the other. Now he gets the pick off his shoulder and holds it across his chest.
 >
-> > "Ten, though," says the young miner, much too loud. "Say what you like about bosses. That's ten people, and you're stood here."
+> > "Ten, though!" says the young miner, much too loud. "Say what you like about bosses, I don't care about bosses. That's ten people, ten, and you're stood here."
 >
 > Gertrude turns toward him, shuts her eye and gives him the names, with a gap after each one.
 >
@@ -180,7 +180,7 @@ Read the following aloud:
 >
 > Partway through, the head of the pick sinks to the floor. By the last name the young miner is sitting on the rock beside it, red to the ears, and the cave is silent.
 >
-> > "I only said what he said," the young miner mumbles.
+> > "It was him that said it," the young miner mumbles. "I only... it was him."
 
 The names don't win the room over. Let the silence last before you go on.
 
@@ -261,7 +261,7 @@ Let a player say something here if one wants to. Then read the following aloud:
 >
 > People start coming round the fire to find their own names. The gray-haired woman pushes in among them and works down the page with her thumb.
 >
-> > "That's me," says the woman. "That's my blanket I've been paying off." Her thumb goes on across the paper and reaches the edge. "There's nothing after it."
+> > "Here is my name," says the woman. "Here is the blanket I have been paying for." Her thumb goes on across the paper and reaches the edge. "There is nothing after it."
 
 Then read the following aloud:
 
@@ -283,7 +283,7 @@ Either paper is enough by itself. If the party shows the list of miners, read th
 > [!readaloud]
 > The young miner is nearest, so the list goes to him. He reads it out well, one name after another, saying where there's a little hooked mark. Partway down he stops, and reads the next one again to himself.
 >
-> > "That's me," says the young miner. "I've got one. What's it for, Vundrick? What's the hook for?"
+> > "That's my name. That's got a hook on it," says the young miner. "What's the hook for, Vundrick? What's the fucking hook for?"
 >
 > Vundrick looks at him for a long time.
 >
@@ -303,7 +303,7 @@ If the party shows only the letter, read the following aloud:
 > [!readaloud]
 > The letter goes to the old man, who's still stood by Gertrude's knee. He holds it out at arm's length and reads it slowly, with the two names, the day and the low gallery. Then he lowers it.
 >
-> > "I stood here and said I'd believe her," says the old man. "And you let me ask it, Molgara. You stood there with this in your head and let me ask her."
+> > "And me stood here telling her I'd believe her, like there were summat to weigh up," says the old man. "You let me ask her that, Molgara. You stood there with all this in your head and you let me."
 
 Go to **Molgara Goes**.
 
@@ -318,7 +318,7 @@ Mark **Ivridda Believes** and read the following aloud. If a character is holdin
 >
 > Molgara sets off toward the heavy door, feeling for the key at her neck. Ivridda is busy getting to her feet and shouting for somebody to run down to the shift. The gray-haired woman is still staring at the flat stone.
 >
-> > "Store's there," says a woman with a ladle. "Molgara? You've gone past it. Molgara!"
+> > "Store's this side," says a woman with a ladle. "Molgara, you've walked right past it. Molgara!"
 
 Molgara has stopped explaining herself, and nobody stops her in time. She's into the low gallery. End the Event here. A character who goes after her is right behind her when the next Event begins.
 

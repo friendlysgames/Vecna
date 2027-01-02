@@ -37,7 +37,7 @@ The road ends at the camp, where one young miner sits guard with a hammer. Read 
 > [!readaloud]
 > A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands. He looks at your boots first, and then all the way up Gertrude.
 >
-> > "Big Gert?" says the guard. "No. We thought you'd turned back. We had the lot of you down as never coming!"
+> > "Big Gert?" says the guard. "Fuck me. We had you down as turned back, all of you! I've been telling folk you were never coming. I told them this morning."
 
 > [!social]**The Woman Who Does the Props**
 >

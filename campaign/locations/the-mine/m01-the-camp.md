@@ -53,9 +53,9 @@ When the fighting starts, read the following aloud:
 > [!readaloud]
 > Bowls hit the floor all round the fire. Gnomes snatch up picks, shovels and pot hooks, and they crowd in between you and the two at the back.
 >
-> > "Not them! You don't touch them!" an old man shouts, with a shovel held across his chest.
+> > "Not them, them's our own! You leave them be!" an old man shouts, with a shovel held across his chest.
 > >
-> > "Put it down!" yells a woman with a ladle. "Put it down, there's people here!"
+> > "Not near the pot!" yells a woman with a ladle. "Put it down, there's people here!"
 
 When Ivridda reaches the bell, read the following aloud:
 

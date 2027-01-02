@@ -168,7 +168,7 @@ She leaves his word alone and goes after where he got it. If the party doesn't h
 > [!readaloud]
 > Molgara waits until Thulwar has both feet back on the floor.
 >
-> > "Nine days down there in the dark," says Molgara. "I don't like to think about it. I'm very glad to have you home, Thulwar, and I wouldn't call you a liar for anything. Which part of that did you see for yourself, and which part were you told, and who by?"
+> > "Nine days is a long time to be gone, and I'm very glad to have you back, Thulwar," says Molgara. "You heard us stop the search, and we did stop it. Did you see any of the rest yourself, and who was it told you?"
 >
 > > "I never saw nothing, it was black. I heard you, though," says Thulwar. He jerks a thumb back your way. "Rest I got off them."
 
@@ -272,7 +272,7 @@ If the players are stuck, read the following aloud:
 > [!readaloud]
 > The old man is still muttering on his basket and shaking his head.
 >
-> > "In my own camp," says the old man. "Lolth!"
+> > "And sat supping with us all along, as if it were nowt," says the old man. "Lolth!"
 >
 > He spits in the fire after the name and carries on muttering. The woman next to him leans over and spits after it too. Three feet away, Molgara and Vundrick are looking into the flames.
 
@@ -287,9 +287,9 @@ A character asks the two bosses to curse the Spider Queen, or dares them to. Rea
 >
 > The old man doesn't wait for them. He hawks and spits into the fire.
 >
-> > "Rot her eight legs off," says the old man. "There. I've said worse over a stubbed toe."
+> > "Rot her eight legs off," says the old man. "There. I've said worse than that over nowt but a stubbed toe."
 >
-> > "May she choke on her own bloody web," says the woman with the ladle, and spits after him.
+> > "Shift your foot. May she choke on her own bloody web," says the woman with the ladle, and spits after him.
 >
 > It travels on round the fire from one to the next, some shouting it and some mumbling, until it gets to Vundrick.
 
@@ -357,7 +357,7 @@ If the party holds up the letter, read this instead:
 >
 > Vundrick has come to peer over Ivridda's shoulder.
 >
-> > "You've put the food days in," says Vundrick. He sounds hurt. "I told you to leave them off, in case anybody..."
+> > "Now, look... you've put the days in," says Vundrick. He sounds hurt. "Molgara. I asked you. I said leave the food days off, bugger it, 'cause if anybody ever saw..."
 
 Go to **What Becomes of It**.
 
