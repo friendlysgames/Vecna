@@ -158,4 +158,4 @@ Gertrude walks into a camp that had given up on her.
 
 ## Summary
 
-We got to the mine. They'd given up on the caravan, and on Gertrude with it, and she has something to tell them.
+We got to the mine. They'd given up on the caravan, and on Gertrude with it. She has something to tell them.

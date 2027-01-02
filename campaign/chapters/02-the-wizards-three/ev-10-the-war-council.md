@@ -595,8 +595,8 @@ Without the handwriting, nobody believes it, and she's amused. **Cover** doesn't
 >
 > - **The Good Plan**: the council has mended all three faults. Read by **The Burned Wagons** and **The Raid** Events.
 > - **The Raid Waits**: the raid goes a day late. Read by **The Burned Wagons** and **The Raid** Events.
-> - **No Raid**: Jolera is dead, the cult has split or Ker-arach is dead. Read by **The Burned Wagons** and **Who Sold the Wagons** Events.
-> - **The Traitors' Names**: the party has read Vundrick and Molgara on the papers. Read by **Who Sold the Wagons** Event.
+> - **No Raid**: Jolera is dead, the cult has split or Ker-arach is dead. Read by **The Burned Wagons** and **Show Ivridda** Events.
+> - **The Traitors' Names**: the party has read Vundrick and Molgara on the papers. Read by every Event at the camp.
 > - **Sent to Feed It**: Jolera has asked them to take a meal to the hall, and they agreed. Read by **The Sacred Web Hall** Event.
 > - **Shiroktu Is Warned**: she knows who spoiled the plan. Read by **Whose Web It Is** and **The Raid** Events.
 > - **Written Down**: Fernitha has a true answer on paper. Read by Chapter 8.
