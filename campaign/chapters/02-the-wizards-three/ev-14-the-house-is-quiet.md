@@ -149,7 +149,9 @@ Alustriel's ring doesn't work until the party is outside the iron door.
 
 > [!gamemaster]**Next Steps**
 >
-> - **The party sets out for the mine,** tonight or after a night in Sigil: proceed to **Who Sold the Wagons**.
+> Run **Will They Go?** in **Who Sold the Wagons** before the party decides.
+>
+> - **The party sets out for the mine,** tonight or after a night in Sigil: go on with **Who Sold the Wagons**.
 > - **The party isn't going:** proceed to **What They Say Behind Doors**.
 
 ## Overview

@@ -1,0 +1,55 @@
+# M1: The Camp
+
+> [!gamemaster]**The Room**
+>
+> The camp is one cave about 90 feet across, with a ceiling 40 feet up, so Gertrude can stand in it. The main road comes in from the south, and a guard sits at its mouth. The low gallery leaves on the north side.
+>
+> Bunks are cut into the walls in rows. In the middle is a long cooking fire with a big pot. Near it are the flat stone where the pay is counted and a bell on a post. The store has a locked door, and **Molgara** keeps the key.
+>
+> If Torkner got here before the party, use the arrival box for that in **Who Sold the Wagons** instead of the one below.
+
+> [!readaloud]
+> The road opens into a wide, round cave, with lamps burning on hooks all the way round it. Bunks are cut into the walls in rows, one above another, and blankets and boots hang out of most of them.
+>
+> A long fire runs down the middle under a big black pot, and the place smells of smoke and thin soup. Small gray people are mending straps and picking through baskets of stone, and their clothes hang loose on them. Beside the fire there's a flat stone, a bell on a post and a heavy door with a lock on it. On the far side, a low tunnel leads away to the north.
+
+Run **The Lamp at the Road's End** in the **Who Sold the Wagons** Event as the party comes in. **The Meeting** and **What the Party Can Do** are held here, around the fire.
+
+> [!hazard]**Somebody Draws a Blade**
+>
+> **Creatures:** About twenty-five miners (**Commoner**), **Ivridda** and **Rockzanna** (a **Tough** each), **Molgara** and **Vundrick** (a **Cultist Fanatic** each). Four characters of level 11 can easily kill people here.
+>
+> - **The miners:** Every miner here picks up something heavy and stands in front of the bosses, because as far as they know these are their people. Nobody wants to kill a stranger. They shove, hold arms and swing for legs.
+> - **Molgara and Vundrick:** They stay behind the others and cast nothing unless a character gets through to them.
+> - **Ivridda and Rockzanna:** Ivridda makes for the bell. Rockzanna gets in the way and tries to pull weapons out of hands.
+> - **Gertrude:** She puts down whatever she's holding and sits on the floor. Nothing gets her to hit a miner.
+> - **The turn:** At the start of round 2, Ivridda rings the bell with a hammer. Everybody in the camp stops at that, unless somebody's dead.
+> - **Another way out:** A character can put their weapon down or back out along the south road. The miners don't follow past the guard's lamp.
+> - **Afterward:** Ivridda has both sides put down what they're holding and hears them anyway. Run **The Meeting**. The party now needs to show her one more thing than it did before.
+> - **If a character kills a miner, Molgara or Vundrick:** There's no meeting. The camp drives the party out, and Molgara is believed. If she's the one who died, Vundrick is believed.
+>
+> Dropping a miner to 0 Hit Points with a melee attack and choosing to knock them out isn't a killing. A spell that covers an area very likely is one.
+
+When the fighting starts, read the following aloud:
+
+> [!readaloud]
+> Bowls hit the floor all round the fire. Gnomes snatch up picks, shovels and pot hooks, and they crowd in between you and the two at the back.
+>
+> > "Not them! You don't touch them!" an old man shouts, with a shovel held across his chest.
+> >
+> > "Put it down!" yells a woman with a ladle. "Put it down, there's people here!"
+
+When Ivridda reaches the bell, read the following aloud:
+
+> [!readaloud]
+> A gnome woman swings a hammer at the bell on the post, and hits it again before the first note has died.
+>
+> > "Stop it! All of you!" she bellows. "Picks on the floor. Yours and all, whatever that is. I can't hear a bloody thing."
+
+> [!gamemaster]**What Changes Here**
+>
+> - **No Raid:** Nobody is coming up either tunnel. Molgara doesn't know it and goes on waiting, which leads to **Nobody Comes**.
+> - **Ivridda Believes:** The whole camp is on its feet, Vundrick is held by the fire and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
+> - **Ivridda Isn't Sure:** Nobody leaves the camp before the change of shift, and miners sit watching both bosses. Go on to **Nobody Comes** or **The Raid**.
+
+For the full sequence, refer to the **Who Sold the Wagons** Event.
