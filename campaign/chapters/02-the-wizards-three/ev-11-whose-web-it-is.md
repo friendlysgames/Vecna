@@ -469,13 +469,13 @@ If one asks Shiroktu, read the following aloud:
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Cult Is Split**: Jolera's knife is out. Read by every room of Web's Edge and by **The Sacred Web Hall** Event.
-> - **No Raid**: the cult has split. Read by **The Mine** Event.
-> - **Bromtok Lives**: he's still alive when the fighting in the north is over. Don't mark it if the party left him for the beast. Read by **The Sacred Web Hall** Event.
+> - **The Cult Is Split**: Jolera's knife is out. Read by every room of Web's Edge and by **The Sacred Web Hall** and **The House Is Quiet** Events.
+> - **No Raid**: the cult has split. Read by **Who Sold the Wagons** Event.
+> - **Bromtok Lives**: he's still alive when the fighting in the north is over. Don't mark it if the party left him for the beast. Read by **The House Is Quiet** Event.
 > - **Maaltok Defects**: he was here and heard the name. Read by **The War of Pandesmos** in Chapter 10.
-> - **Torkner's Bargain**: a character has promised that his two will walk out of the mine alive. Read by **The Mine** Event.
-> - **The Believers' Thanks** or **The Truce**: how the believers see the party. Read by **The Sacred Web Hall** Event.
-> - **The Twins Are Gone**: Shiroktu was told alone, and she has taken her brother away. Read by **The Mine** Event.
+> - **Torkner's Bargain**: a character has promised that his two will walk out of the mine alive. Read by **Who Sold the Wagons** and **What They're Owed** Events.
+> - **The Believers' Thanks** or **The Truce**: how the believers see the party. Read by **The House Is Quiet** Event.
+> - **The Twins Are Gone**: Shiroktu was told alone, and she has taken her brother away. Read by **The Raid** Event.
 
 > [!gamemaster]**Next Steps**
 >
