@@ -435,8 +435,8 @@ If it sees through a character and she doesn't know about the web, read the foll
 > - **Finding: Four Anchor Lines** and **Finding: The Web Isn't Lolth's**: read by **The Sacred Web Hall** Event.
 > - **The Demon Came**: the glabrezu is in the house. Read by **The War Council** and **The Sacred Web Hall** Events.
 > - **A powerful secret**: Grottenelle's failed circle, on the party's list.
-> - **Grottenelle Knows**: she has turned against the beast. Read by **The War Council** and **The Sacred Web Hall** Events.
-> - **Grottenelle Doubts**: she knows that the beast isn't Lolth's and has no name for its owner. Read by **The War Council** Event.
+> - **Grottenelle Knows**: she has turned against the beast. Read by **Whose Web It Is** and **The Sacred Web Hall** Events.
+> - **Grottenelle Doubts**: she knows that the beast isn't Lolth's and has no name for its owner. Read by **Whose Web It Is** Event.
 > - **The Demon Goes With Them**: she has sent the glabrezu into the great hall with the party. Read by **The Sacred Web Hall** Event.
 > - **The Captives Are Spared**: the demon's order protects the people in the silk. Read by **The Sacred Web Hall** Event.
 

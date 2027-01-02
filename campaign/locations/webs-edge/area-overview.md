@@ -2,7 +2,7 @@
 
 > [!gamemaster]**Area Map Context**
 >
-> Web's Edge is the cult's house. The party comes in from the passage, through the iron door in the middle of the west wall of **W1: False Front**. **The Iron Door** Event sets **Cover** there. **Among the Faithful** runs the party's time inside, and **Two at Prayer**, **The Unlit Candles**, **The Judge on the Door**, **The Cells** and **The War Council** hold its scenes. **The Sacred Web Hall** Event begins at W12.
+> Web's Edge is the cult's house. The party comes in from the passage, through the iron door in the middle of the west wall of **W1: False Front**. **The Iron Door** Event sets **Cover** there. **Among the Faithful** runs the party's time inside, and **Two at Prayer**, **The Unlit Candles**, **The Judge on the Door**, **The Cells**, **The War Council**, **Whose Web It Is** and **One Name Short** hold its scenes. **The Sacred Web Hall** Event begins at W12.
 
 ## Gameplay Details
 

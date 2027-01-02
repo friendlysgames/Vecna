@@ -32,6 +32,10 @@ The Sacred Web Hall is both the lair of Ker-arach, the spiderdragon, and a templ
 
 **Torkner Ironteeth** (chaotic evil, duergar, he/him) is a mage and illusionist who has lived for years among deep gnomes under false faces. He placed the two traitors in the mine that the cult means to attack. He and Makubli can't stand each other, and he has good reason, since the caravan that she burned was on its way to that mine.
 
+**Jolera Hartoph** (chaotic evil, drow, she/her) leads the raid on the deep gnomes' mine. She was born with white skin and was going to be given to the spiders for it, until a priestess saw the six dark spots across her brow and said that she was marked. She has belonged to Lolth ever since. Her work is to live in a small place until everybody knows her, and then to let the others in.
+
+**Bromtok** (he/him) and **Shiroktu** (she/her) (both chaotic evil, orc) are twins and mages. Their clan had no use for wizards and threw them out. Lolth's people gave them books and a roof, and they pay what they owe. Shiroktu has noticed that the plan for the raid is wrong, and she wants to know who did it.
+
 **Ker-arach** (spiderdragon, it/its) is a monstrous creature with no persona beyond that of a beast. It doesn't communicate or negotiate, and it fights to the death to defend itself and its lair. The cultists of Web's Edge serve and protect it.
 
 > [!gamemaster]**DM Notes**

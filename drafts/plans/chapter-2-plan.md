@@ -38,10 +38,12 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 | 7 | **The Unlit Candles** | W3 | Grottenelle, her rite, and the silk on her table |
 | 8 | **The Judge on the Door** | W5 | Maaltok, who can be talked past, or told the truth and lost to Vecna |
 | 9 | **The Cells** | W6 | Gertrude and Sril |
-| 10 | **The War Council** | W7 | Fernitha, Jolera and the raid. The cult can split here |
-| 11 | **The Sacred Web Hall** | W12 | Ker-arach, at a time the party chooses |
-| 12 | **The Mine** (optional) | Underdark | The two traitors, Rockzanna, and Gertrude's chance to speak up |
-| 13 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
+| 10 | **The War Council** | W7, W8 | The raid, Jolera's questions, Fernitha's prices, and what Shiroktu has noticed |
+| 11 | **Whose Web It Is** | W7, W8 | The party tells the council. The cult can split |
+| 12 | **One Name Short** | Wherever she's told | Fernitha hears the name and stops pretending |
+| 13 | **The Sacred Web Hall** | W12 | Ker-arach, at a time the party chooses |
+| 14 | **The Mine** (optional) | Underdark | The two traitors, Rockzanna, and Gertrude's chance to speak up |
+| 15 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
 
 ## The Sigil half
 
@@ -80,7 +82,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Sril can't find the web** (user ruling, session 12). He overheard in the silk that it answers to Vecna, he was outraged for Lolth, and it was gone. He's the clue that lets the players work out who can see a general, one cell along from Gertrude. He never connects the two himself.
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **The web answers lies (user, session 12).** Silk at Web's Edge hums and glows when somebody knowingly lies within 30 feet: in W8, in W12, and the scrap in W3. The rule is on the facts sheet. The cult thinks that Lolth enjoys it. Silk outside the hall is deaf to anyone who carries the Link. W8 and W12 need a box for the first lie, and W12 one for the first lie that a character tells.
-- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 13 answers that.
+- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 15 answers that.
 
 **Where things go (user rulings, session 12):** scenes happen in events, and fights happen in locations. Scenes in different locations that aren't immediately related go in different events. Every scene in W5 to W12 is written on its event page. The room pages hold layout, checks, treasure, Cover and fights.
 
@@ -224,6 +226,24 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 - **Sril can become an ally (user).** Somebody has to tell him why he lost the web: he learned whose it was and was loyal enough to Lolth to hate it. **Sril Believes.** He keeps quiet, he knows the four lines and where they're frayed, and he can speak for the party at the council. He can't feel the web, so in the great hall he walks into it. He can't keep a secret. He's Lolth's again once the beast is dead.
 - **Telling Makubli** that Gertrude knows nothing, or about the traitors, gets Gertrude killed.
 
+### The War Council, Whose Web It Is and One Name Short (outline approved by the user, session 12)
+
+**Event 10, The War Council.** The raid leaves tomorrow.
+
+- **What's wrong with the plan,** all of it Fernitha's doing: it goes in by the low gallery, where the roof stands on new props and Bromtok's spells would bring it down on his own side. It goes in at the shift change, when both shifts are awake. The demon walks in last and blocks the way out.
+- **Jolera questions them.** True answers work best. If she isn't satisfied, they say it again beside the silk, which is deaf to anyone with the Link, so they pass.
+- **Point out the faults** and the council trusts them, but the raid is a good one: **The Good Plan**. Talk them into waiting and it leaves a day late: **The Raid Waits**. Say nothing and it walks into its own trap. Jolera dead, or the cult split, and it never leaves: **No Raid**.
+- **Shiroktu** knows that it's wrong. **Fernitha** sells three things, each for one true answer, and writes the answers down. Windfall reads them before Chapter 8 (**Written Down**).
+- **The traitors' names,** Vundrick and Molgara, are on the papers in W7.
+
+**Event 11, Whose Web It Is.** They say it, they need proof, and at Raised somebody has to speak for them. The silk vanishes for some and stays for others. They argue, and both sides have proof. Jolera stabs Bromtok in the middle of a sentence, and the party can save him. Then they stay and fight beside the believers, and meet Ker-arach without a rest, or go straight for the beast, and some of the believers die.
+
+**Event 12, One Name Short.** Fernitha stops flirting in the middle of a word. Her secret. What she offers: leaving the fight, keeping Ylellith busy, or getting Gertrude out. She can't take the silk to Zariel, who is against Vecna and would see nothing, so she asks a character to sign a statement, and there's a catch that she'll explain if she's asked. Oganath's message, if Rudolph is alone with her. Exposing her costs an ally in Chapters 8 and 10.
+
+**The mine has three endings:** the raid never leaves, it leaves with a bad plan (late or not), or it leaves with a good one.
+
+**Fights:** the council without Fernitha is 180 (Bloody), with her 295. After a split, Jolera and Torkner are 120 against a party of 248 or more, a little under Bruising.
+
 ### Gertrude
 
 She is in the first cell, and she can fight, vouch for the party's Findings, or wait until it's over. Her secret opens to kindness, never to a bargain. After the hall she is going to the mine, with the party or without it.
@@ -235,9 +255,9 @@ She is in the first cell, and she can fight, vouch for the party's Findings, or 
 - **Somebody says it during the fight:** She loses sight of the beast on the spot, and it can still hurt her. The others have to tell her where it is.
 - **They admit it afterward:** It lands hard, because she knows what keeping quiet can cost. She doesn't leave them. She wants to know what else they haven't told her.
 - **They never admit it:** Nothing punishes them.
-- **Nobody explains the rule to the players** (user: "They need to figure it out. Not have it spelled out by me OOC"). Events 5 to 10 have to show it in play. They already know that three archmages couldn't see the silk, and at Web's Edge they find a whole cult that can. If they blind Gertrude by accident, that's how they learn it.
+- **Nobody explains the rule to the players** (user: "They need to figure it out. Not have it spelled out by me OOC"). Events 5 to 12 have to show it in play. They already know that three archmages couldn't see the silk, and at Web's Edge they find a whole cult that can. If they blind Gertrude by accident, that's how they learn it.
 
-- **The party goes:** Event 12. She has to say aloud, to the people she failed, what she kept quiet. The two traitors call her a liar.
+- **The party goes:** Event 14. She has to say aloud, to the people she failed, what she kept quiet. The two traitors call her a liar.
 - **It doesn't:** a short summary. If the council was broken, she arrives in time. If it wasn't, the mine falls and she dies in it. The party is told both odds before it chooses.
 
 ### What the party's choices change
@@ -293,7 +313,7 @@ It never speaks. When it falls, the web lets go of the voices it was carrying, a
 3. **Event 1 and the sanctum rooms it uses.** `prose-drafter` writes every spoken line. The brief gives facts and what each person wants, never a line. **You read it. Nothing else starts until you're happy with how the three of them sound.**
 4. **Events 2 and 3** with the remaining sanctum rooms, one at a time, each waiting for you.
 5. **Fernitha's voice and entry,** then the boss and the fights, for your approval.
-6. **Events 4 to 13,** one at a time. Events 5 to 10 share Web's Edge, and its rooms come in three parts: the entrance (W1 to W4), the cells (W5, W6), the north and the approach (W7 to W11).
+6. **Events 4 to 15,** one at a time. Events 5 to 12 share Web's Edge, and its rooms come in three parts: the entrance (W1 to W4), the cells (W5, W6), the north and the approach (W7 to W11).
 7. **Overview, flowchart and design notes** last, since they describe what was written.
 
 At each step I change what you point at and leave the rest alone. There is no polish pass over finished pages. Each finished piece is merged straight away, so you can read it in the viewer.
@@ -302,6 +322,6 @@ At each step I change what you point at and leave the rest alone. There is no po
 
 - `scripts/writing/check.sh`, `voice_lines.py` and `repeats.py` on every new page, with no exceptions added. Anything doubtful is shown to you.
 - `overlap.py` against your draft and the book. The same check against the removed version (from git, without reading it), so nothing slips back in.
-- `consistency-checker` after Events 3, 11 and 13: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
-- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 13.
+- `consistency-checker` after Events 3, 13 and 15: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
+- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 15.
 - `python3 scripts/build-viewer.py`, then `viewer-check.js`.
