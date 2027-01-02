@@ -47,7 +47,7 @@ The road ends at the camp, where one young miner sits guard with a hammer. Read 
 >
 > - **Wants:** For nobody to look at her, and then not to have been a coward.
 > - **Knows:** That two of the bosses are Lolth's, since she's the one who found it out.
-> - **Won't say:** That she told Gertrude. A long silence gets it out of her, or somebody naming her.
+> - **Won't say:** That she told Gertrude. It takes hearing Gertrude keep quiet for her, in front of the whole camp, to get it out of her. Somebody naming her first takes it out of her hands.
 
 #### Rockzanna Comes at a Run
 
@@ -73,7 +73,15 @@ Let the players get a word in if they want one. Then read the following aloud:
 >
 > > "That's no bloody good, is it? It's not as if they've got far to look," Rockzanna whispers.
 
-This is where the players learn that Rockzanna asked for the promise, if they didn't know.
+This is where the players learn that Rockzanna asked for the promise, if they didn't know. At the meeting she puts herself forward: run **Rockzanna Gets Up** in **Who Sold the Wagons**.
+
+A character who's close by can ask her why she hasn't gone to Ivridda. She answers under her breath.
+
+> [!qna]**Why not tell Ivridda?**
+>
+> Rockzanna keeps hold of the two fingers and checks who's near before she answers.
+>
+> > "Have you tried telling that woman something quiet? I'd have had to bawl it at her three times, with the pair it's about stood there watching my mouth and all. And one of them says who works where. He'd only have to send me down the far end by myself, wouldn't he?"
 
 #### Thulwar Comes Home
 

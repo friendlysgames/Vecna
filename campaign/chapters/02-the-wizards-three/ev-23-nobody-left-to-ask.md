@@ -16,7 +16,8 @@
 > - **Somebody Has to Say It:** when the bell stops.
 > - **If Nobody Has Mentioned the Wagons:** straight after the accusation, if the camp hasn't heard that they burned.
 > - **Molgara Answers:** after the accusation, and after the question about the food if it was asked.
-> - **What Were They Called?:** after Molgara's questions.
+> - **Who Told You?:** after Molgara's questions, if somebody has said that Gertrude was told.
+> - **What Were They Called?:** after that.
 > - **Ivridda Turns to Them:** straight after that.
 > - **Proving It:** from then on, or sooner if a character finds the way.
 >
@@ -155,7 +156,7 @@ If no character tells her and Thulwar isn't here, the camp doesn't learn it. In 
 >
 > > "That was a fair thing to ask people who've just come up that road," says Molgara. "You've all gone very quiet about it. Before anybody here takes your word about us, I think they'd like to know what you saw down there."
 
-Then leave out the whole of **What Were They Called?** and go on to **Ivridda Turns to Them**.
+Then run **Who Told You?** if it applies, leave out the whole of **What Were They Called?** and go on to **Ivridda Turns to Them**.
 
 ### Molgara Answers
 
@@ -179,7 +180,7 @@ She leaves his word alone and goes after where he got it. If the party doesn't h
 >
 > > "How long have you been as frightened as this, Rockzanna?" she asks. "You could've come to anybody. You could've come to me, any shift you liked. I do wish you had."
 
-This is the only time before **Proving It** that her voice changes.
+Her voice softens like this only when she's speaking to Rockzanna.
 
 #### Then She Turns to the Strangers
 
@@ -225,6 +226,43 @@ Then read the following aloud:
 > Molgara turns so that the back bunks can hear her.
 >
 > > "Not one of us knew those wagons had burned until you came. You knew," says Molgara. "There's eleven down on my run sheet for that caravan, and somebody sold them. So who's likelier, people who've been down here all along, or the one who walked away from it and whoever she's had round her since?"
+
+### Who Told You?
+
+Run this if a character or **Thulwar** has said that Gertrude was told, and Rockzanna is still on her bunk. If nobody has said it, skip this.
+
+> [!social]**The One Who Got the Promise**
+>
+> Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, listening to strangers being asked to give her up.
+>
+> - **Wants:** Not to have somebody else answering for her.
+> - **Knows:** That Molgara and Vundrick are Lolth's, because she found it out herself.
+> - **Won't say:** That she told Gertrude, until the party is asked who told them and doesn't give her name.
+
+Read the following aloud:
+
+> [!readaloud]
+> Molgara comes a step nearer and drops her voice to a friendly pitch.
+>
+> > "Say Gertrude was told. Somebody did the telling, and I'd like to help them," says Molgara. "Who was it?"
+
+Let the players answer. If a character gives her name, run **Naming Rockzanna** in **Show Ivridda**. If they give any other answer, or none, read the following aloud:
+
+> [!readaloud]
+> Rockzanna gets up off the end of her bunk. She marches over to the fire and drags the trailing end of a man's blanket out of it.
+>
+> > "You're on fire, you dozy sod," says Rockzanna, and stamps on the wool. "It was me. I told Gert about her and him, that they're the Spider Queen's, and I made her swear. So leave these buggers alone."
+
+Then read the following aloud:
+
+> [!readaloud]
+> Molgara watches until the last of the smoke has gone.
+>
+> > "Thank you, Rockzanna. I'm glad we've had it from one of our own," says Molgara. "You've not been sleeping, have you? When we've finished here, come through to the stores and tell me all of it."
+
+Play this as it sounds. She has the name she's been after all night, and she's kind about it. Rockzanna doesn't explain what got her up, which was hearing somebody hold her name back for her, and you shouldn't have her say so. Nobody cheers.
+
+Mark **Rockzanna Stood Up**.
 
 ### What Were They Called?
 
@@ -383,7 +421,8 @@ End the Event here. A character who goes after her is right behind her when the 
 - **Make the accusation:** Thulwar doesn't climb the crate. He can still say what he heard in **Show Ivridda**.
 - **Leave it to Thulwar:** He's used up what he has to say, and it can't count a second time.
 - **Leave it unsaid with Thulwar gone:** Rockzanna says it herself, so the party can no longer name her or keep her out of it.
-- **Name Rockzanna while Molgara is asking:** She never gets to stand up by herself.
+- **Name Rockzanna before she gets up:** She never gets to stand up by herself.
+- **Hold her name back when Molgara asks for it:** She puts herself forward.
 - **Ask for the curse, or show a paper:** Both bosses are exposed at once, and **Show Ivridda** isn't run.
 
 If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
@@ -394,7 +433,8 @@ If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
 >
 > - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
-> - **Rockzanna Stood Up**: she spoke for herself when nobody else would. Read by **Show Ivridda** and **What They're Owed**.
+> - **Rockzanna Stood Up**: she put herself forward. Read by **Show Ivridda** and **What They're Owed**.
+> - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
 
 > [!gamemaster]**Next Steps**
 >

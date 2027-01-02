@@ -23,7 +23,8 @@
 > - **Molgara Has a Name for It:** after the names.
 > - **Proving It:** while her six get ready to leave, or sooner if a character tries it.
 > - **Thulwar's Question:** if nothing has been proved.
-> - **Ivridda Turns to Them:** last.
+> - **Ivridda Turns to Them:** last, if nothing has been proved.
+> - **Who Told Her?:** when Ivridda has sat the camp down.
 >
 > #### What This Event Reads
 >
@@ -355,15 +356,62 @@ If nothing has been proved, read the following aloud:
 >
 > > "Sit down. Nobody's going nowhere," says Ivridda. "You and all, Molgara. He can wait."
 >
-> She watches until the last of them has sat, and then she turns to you.
+> She watches until the last of them has sat.
+
+#### Who Told Her?
+
+If a character has named Rockzanna, skip to **Over to the Strangers**.
+
+> [!social]**The Woman Who Waited**
 >
-> > "I've had one tale off her and another off Gert, and I was asleep for the man himself," says Ivridda. "Give me something I can get hold of, or somebody that saw. Which one of you's talking?"
+> Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, who has watched the whole room come round to Gertrude without her.
+>
+> - **Wants:** Not to leave Gertrude carrying it any longer.
+> - **Knows:** That Molgara and Vundrick are Lolth's, because she found it out herself.
+> - **Won't say:** Nothing now. Gertrude keeping quiet for her has got it out of her, and Ivridda's question gives her the opening.
+
+The room is on Gertrude's side, so this costs her less to say than it would have earlier. What it costs her is having sat there so long. Read the following aloud:
+
+> [!readaloud]
+> Ivridda runs her eye along the bunks.
+>
+> > "I'm not having it second hand," says Ivridda, much too loud. "I know Gert won't say, so I'm not asking her. Whoever told her, get up where I can see your mouth."
+
+Then read the following aloud:
+
+> [!readaloud]
+> Rockzanna is up at once. On the way out she kicks a dropped pick handle clear of the gangway.
+>
+> > "Who leaves that lying there? Pick your shit up," says Rockzanna. "It was me. Molgara and Vundrick are the Spider Queen's, I told Gert, and I should've said so the minute you had picks on her."
+>
+> > "I didn't want you to," says Gertrude, after a long gap. "They'd stopped being cross."
+
+Then read the following aloud:
+
+> [!readaloud]
+> Molgara presses a hand to her chest.
+>
+> > "I'm so pleased you've said, Rockzanna. You've had that by yourself all this while," says Molgara. "When Ivridda's finished with us, come and find me. I want to hear every bit of it from you."
+
+Play this as it sounds. She has the name she's been after all night, and she's kind about it. Rockzanna doesn't explain that it was watching Gertrude that got her up, and you shouldn't have her say so. Nobody cheers.
+
+Mark **Rockzanna Stood Up**.
+
+#### Over to the Strangers
+
+Read the following aloud:
+
+> [!readaloud]
+> Ivridda chews on that with her eyes on Molgara, and then she turns to you.
+>
+> > "I've had it off Gert, I've had it off Rockzanna, and I was asleep for Needles," says Ivridda. "Give me something I can get hold of, or somebody that saw. Which one of you's talking?"
 
 ### What Each Choice Closes
 
 - **Back the six or question their number, or show a paper:** The camp is convinced at once. **Show Ivridda** doesn't happen.
 - **Let Ivridda sit the camp down:** The six stay, so Vundrick has nothing to stop. A paper still works.
-- **Name Rockzanna:** She never gets to stand up by herself. Run **Naming Rockzanna** in **Show Ivridda** as soon as it happens.
+- **Name Rockzanna before she gets up:** She never gets to stand up by herself. Run **Naming Rockzanna** in **Show Ivridda** as soon as it happens.
+- **Keep her name to yourselves:** She puts herself forward when Ivridda asks.
 - **Say that the needle man is one of the cult:** It counts once, in **Show Ivridda**.
 - **Draw a blade:** Run **Somebody Draws a Blade** on the **M1** page. A death ends the meeting.
 
@@ -374,6 +422,7 @@ If nothing has been proved, read the following aloud:
 > - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
+> - **Rockzanna Stood Up**: she put herself forward. Read by **Show Ivridda** and **What They're Owed**.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
 > [!gamemaster]**Next Steps**

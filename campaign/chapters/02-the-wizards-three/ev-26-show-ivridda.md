@@ -26,7 +26,7 @@
 > | The meeting was **She Has to Answer** or **Blame the Needle Man** | What a character said there for Gertrude counts under **Speaking for Gertrude** |
 > | The meeting was **Blame the Needle Man** | Molgara has already said that the needle man sold the wagons. It changes **How Did the Needle Man Know?** If a character made that point at the meeting, it counts for one from the start |
 > | **The Salt Came Home** | Rockzanna doesn't wait for a silence |
-> | **Rockzanna Stood Up** | If she has done it already, in **Nobody Left to Ask** or **Open the Store**, it counts for one from the start |
+> | **Rockzanna Stood Up** | If she did it at the meeting, it counts for one from the start. After **Who Sold the Wagons**, **She Has to Answer** and **Blame the Needle Man** she always has, unless she was named |
 > | **Rockzanna Was Named** | If a character named her at the meeting, it counts for one from the start |
 
 ### What the Party Can Do
@@ -49,8 +49,8 @@ Ivridda needs to be shown two things. Count each row below once, and count nothi
 | Tell Vundrick what his nine were for, whose the beast was or that Torkner's dead | One, and mark **Vundrick Breaks** |
 | Ask Vundrick straight out | Nothing by itself |
 | Speak for Gertrude | One, on a success |
-| Name Rockzanna | One, and mark **Rockzanna Was Named** |
-| Say nothing | Rockzanna stands up. One, and mark **Rockzanna Stood Up** |
+| Name Rockzanna, before she has stood up | One, and mark **Rockzanna Was Named** |
+| Say nothing, before she has stood up or been named | Rockzanna stands up. One, and mark **Rockzanna Stood Up** |
 
 When Ivridda has enough, go to **Ivridda Believes**. If the party has run out of things to say and she still hasn't, go to **Ivridda Isn't Sure**.
 
@@ -266,17 +266,17 @@ If a character names her as the one who told Gertrude, mark **Rockzanna Was Name
 
 #### Rockzanna Stands Up
 
-Skip this if she's been named or has already stood up. Otherwise nobody has to name her, and she stands up by herself in either of these cases:
+Skip this if she's been named or has already stood up. At a meeting with **Gertrude** at it, one or the other has always happened, so this is only for the meetings without her. Otherwise nobody has to name her, and she stands up by herself in either of these cases:
 
 - The party says nothing. Let the silence run for a while first. If **The Salt Came Home** is marked, she doesn't wait for a silence, and gets up as soon as Ivridda has asked the party what it's got.
 - The party has done everything it means to do, and Ivridda still needs more. Run this before you decide how Ivridda answers.
 
-Read the following aloud. If Gertrude isn't here, end the speech at "frightened".
+Read the following aloud:
 
 > [!readaloud]
 > The fire spits. Rockzanna steps out from among the bunks with her arms folded tight.
 >
-> > "Somebody lift that pot, it's catching," she says. "Not by the rim, you'll have it over. ... It was me. I found it out, and I told Gert. I made her swear, because I was frightened, and she's stood there eating shit for it."
+> > "Somebody lift that pot, it's catching," she says. "Not by the rim, you'll have it over. ... It was me. I found it out, and I told Gert. I made her swear, because I was frightened."
 
 If she was being held back, she shakes the two off before she speaks.
 
