@@ -13,7 +13,25 @@
 >
 > A long fire runs down the middle under a big black pot, and the place smells of smoke and thin soup. Small gray people are mending straps and picking through baskets of stone, and their clothes hang loose on them. Beside the fire there's a flat stone, a bell on a post and a heavy door with a lock on it. On the far side, a low tunnel leads away to the north.
 
-As the party comes in, run **The Lamp at the Road's End** in **Big Gert** if Gertrude is with them, **Strangers at the Lamp** in **Where's Gert?** if she isn't, or **A Crowd With Picks** in **Hired Killers** if Torkner got here first. The camp meets around the fire, in **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man** or **Nobody Left to Ask**, and then **Show Ivridda**.
+As the party comes in, run **The Lamp at the Road's End** in **Big Gert** if Gertrude is with them, **Strangers at the Lamp** in **Where's Gert?** if she isn't, or **A Crowd With Picks** in **Hired Killers** if Torkner got here first. The camp meets around the fire, in **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man**, **Nobody Left to Ask**, **Open the Store** or **What Roof Fall?**, and then **Show Ivridda**.
+
+> [!exploration]**The Store**
+>
+> The heavy door has an iron lock, and **Molgara** wears the only key. She has told everybody, **Vundrick** included, that there's almost nothing left behind it.
+>
+> Behind the door are three full sacks of barley, two sides of salt pork and a crate of dried fruit. She has kept them back to feed the nine miners on the march to Web's Edge. Behind the sacks, a spider of black stone the size of a fist stands in a niche with a small lamp burning in front of it.
+>
+> - **Opening it:** The key does it, and so does a successful DC 15 Dexterity (Sleight of Hand) check with Thieves' Tools, or ten blows of Ivridda's hammer.
+
+> [!exploration]**The Pay Book**
+>
+> The pay book lies on the flat stone. It has a line for everybody in the camp, with what they're owed and what they owe, carried forward week by week in Molgara's neat hand. Every line stops on the day that the raid was due. She never ruled the next page, since there'd be nobody left to pay.
+>
+> A character who reads the book sees it with no check. Anybody who is only told what's in the book has to ask to see the last page.
+
+> [!exploration]**The Crew Board**
+>
+> The crews are chalked up on a board by the low tunnel, and **Vundrick** ticks off each name as its owner goes down. His tick has a little hook on the end. Two names were wiped off nine days ago.
 
 > [!hazard]**Somebody Draws a Blade**
 >

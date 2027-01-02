@@ -23,7 +23,7 @@ The council's scenes are in **The War Council** Event. Run **What They Hear** if
 >
 > The table and the north wall hold maps of a mine, a list of its miners with a mark against the strongest, sheets of orders and a letter.
 >
-> Any character who can read them for a minute learns the day of the raid, which is tomorrow morning, the tunnel it uses, which is the low gallery, and the hour, which is the change of shift. The letter comes from two of the cult who work inside the mine, and it names **Vundrick** and **Molgara**. It also gives the days when the camp's supplies come up the road. The marks on the list of miners are in Vundrick's hand. No check is needed. Mark **The Traitors' Names**.
+> Any character who can read them for a minute learns the day of the raid, which is tomorrow morning, the tunnel it uses, which is the low gallery, and the hour, which is the change of shift. The letter comes from two of the cult who work inside the mine, and it names **Vundrick** and **Molgara**. It also gives the days when the camp's supplies come up the road. The marks on the list of miners are small ticks with a hook on the end, in Vundrick's hand, and two of the marked names have already been crossed out. No check is needed. Mark **The Traitors' Names**.
 
 > [!exploration]**What's Wrong With the Plan**
 >
