@@ -30,7 +30,7 @@
 
 **Gertrude** and **Thulwar** both know the road. Without either of them, the party needs a map from **W7: Meeting Room**. The mine is twenty miles off, and the walk takes eight hours.
 
-- **The party goes tonight:** It arrives with most of a day to spare. One shift is asleep and the other is down the low gallery. If the meeting ends with nobody running, the party can take a Long Rest at the camp afterward.
+- **The party goes tonight:** It arrives with most of a day to spare. One shift is asleep and the other is down the low gallery. If neither boss has run for it by the end of the meeting, the party can take a Long Rest at the camp afterward.
 - **The party slept in Sigil first:** It arrives about an hour before the change of shift. That's the hour the two bosses expect the raid.
 - **Gertrude went ahead by herself,** because the party slept in Sigil without **A Promise to Gertrude**: She's sitting beside the road just short of the guard's lamp, and she's been there all day trying to get the words in order. She gets up and walks in with them.
 
@@ -38,7 +38,17 @@ If **No Raid** is marked, nobody is coming, and the two bosses don't know it unl
 
 ### Will They Go?
 
-Run this before the party decides, in the passage outside the iron door or in the sanctum. If **Gertrude** is alive and with them, and **A Promise to Gertrude** isn't marked, read the following aloud:
+Run this before the party decides, in the passage outside the iron door or in the sanctum.
+
+> [!social]**The Guard Going Back**
+>
+> Gertrude (Chaotic Neutral, Cyclops, she/her) :: A caravan guard on her way to say what she should have said five weeks ago.
+>
+> - **Wants:** To get to the mine and warn them, with company if she can get it.
+> - **Knows:** The road, what she was told and what happened to her caravan.
+> - **Won't say:** Who told her, once she's in front of the camp. Nothing gets that out of her.
+
+If **Gertrude** is alive and with them, and **A Promise to Gertrude** isn't marked, read the following aloud:
 
 > [!readaloud]
 > Gertrude has been looking down the road for some minutes. She turns her eye on you.

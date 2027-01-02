@@ -40,7 +40,7 @@ Food is short, because the wagons never came. Everybody is thinner than they sho
 
 ### Enemies
 
-None. The camp takes up whatever's to hand if somebody draws a blade, and **M1: The Camp** has that.
+None. The camp takes up whatever's to hand if somebody draws a blade. **M1: The Camp** has the fight.
 
 ## Areas
 
@@ -58,5 +58,5 @@ The gallery has a second way in, which comes out on a side tunnel that nobody in
 
 | Room | What is there | What changes it |
 |---|---|---|
-| **M1: The Camp** | Bunks, the cooking fire, the pay stone, the locked store, the bell | **No Raid**, **Ivridda Believes**, **Ivridda Isn't Sure** |
+| **M1: The Camp** | Bunks, the cooking fire, the pay stone, the locked store, the bell | **The Camp Was Warned**, **No Raid**, **Ivridda Believes**, **Ivridda Isn't Sure** |
 | **M2: The Low Gallery** | The new props, the shift at work, the side tunnel | What happens in the camp |
