@@ -25,7 +25,7 @@ Run **Gertrude** and **Sril Brayspoke** in **The Cells** Event for the two priso
 > [!exploration]**Locks, Bars and the Chest**
 >
 > - **Cells and shackles:** The keys open each one. A character can also pick a lock with Thieves' Tools and a successful DC 15 Dexterity (Sleight of Hand) check.
-> - **Bending the bars:** A character who tries to force them makes a DC 20 Strength (Athletics) check, and bends them on a success. Maaltok hears it and comes to look, if he's in **W5**. The party needs one of the ways past him that it hasn't used (see **Past Maaltok** in **The Cells** Event), or it's **The Guard's Fight** on the **W5** page.
+> - **Bending the bars:** A character who tries to force them makes a DC 20 Strength (Athletics) check, and bends them on a success. Maaltok hears it and comes to look, if he's in **W5**. The party needs one of the ways past him that it hasn't used (see **Past Maaltok** in **The Judge on the Door** Event), or it's **The Guard's Fight** on the **W5** page.
 > - **The chest:** The keys open it. A character can also pick the lock with Thieves' Tools and a successful DC 20 Dexterity (Sleight of Hand) check.
 >
 > **In the chest:** 150 GP in mixed coin, the elf's plain wooden holy symbol of Corellon, the bugbear's dented helmet, and a small sack of good salt with a bit of red thread round its neck. The salt is Gertrude's. She was taking it to a friend.

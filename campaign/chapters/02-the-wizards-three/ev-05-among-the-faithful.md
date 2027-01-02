@@ -48,7 +48,8 @@ Run each of these Events when the party reaches its room. They can come in any o
 |---|---|---|
 | **Two at Prayer** | W2 | Makubli Khee and Torkner Ironteeth |
 | **The Unlit Candles** | W3 | Grottenelle Stonecutter |
-| **The Cells** | W5 and W6 | Maaltok, Gertrude and Sril Brayspoke |
+| **The Judge on the Door** | W5 | Maaltok |
+| **The Cells** | W6 | Gertrude and Sril Brayspoke |
 | **The War Council** | W7 | Fernitha, Jolera Hartoph, Bromtok and Shiroktu |
 
 ### Studying the Beast
@@ -83,7 +84,7 @@ This is for you. Don't explain it to the players.
 
 The party can tell one person whose web it is, or it can tell the council.
 
-- **One person:** A person who believes it loses sight of the web and stops serving it. That person tells nobody. Maaltok, the guard in W5, is the exception. **Telling Maaltok Whose It Is** in **The Cells** has what he does.
+- **One person:** A person who believes it loses sight of the web and stops serving it. That person tells nobody. Maaltok, the guard in W5, is the exception. **Telling Maaltok Whose It Is** in **The Judge on the Door** has what he does.
 - **The council:** If the party tells the council in W7 and brings proof that they can check, the house splits. Mark **The Cult Is Split**. At **Raised**, somebody in the house also has to speak up for the party: Grottenelle, if **Grottenelle Knows** or **Grottenelle Doubts** is marked, Makubli, if the party has **Makubli's Word**, or Sril, if **Sril Believes** is marked and he's there. **The War Council** has the scene.
 - **The council, without proof:** They take it for an open insult to Lolth. **Cover** gets one step worse, and nobody changes sides.
 - **Nobody:** The cult goes on as it is, and Ylellith, the demon who tends the web, is at the web when the party gets there.
