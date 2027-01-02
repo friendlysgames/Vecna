@@ -13,7 +13,7 @@
 >
 > A long fire runs down the middle under a big black pot, and the place smells of smoke and thin soup. Small gray people are mending straps and picking through baskets of stone, and their clothes hang loose on them. Beside the fire there's a flat stone, a bell on a post and a heavy door with a lock on it. On the far side, a low tunnel leads away to the north.
 
-Run **The Lamp at the Road's End** in the **Big Gert** Event as the party comes in, or **A Crowd With Picks** in **Hired Killers**. **The Meeting** and **What the Party Can Do** in **Who Sold the Wagons** are held here, around the fire.
+As the party comes in, run **The Lamp at the Road's End** in **Big Gert** if Gertrude is with them, **Strangers at the Lamp** in **Where's Gert?** if she isn't, or **A Crowd With Picks** in **Hired Killers** if Torkner got here first. **The Meeting** and **What the Party Can Do** in **Who Sold the Wagons** are held here, around the fire.
 
 > [!hazard]**Somebody Draws a Blade**
 >
@@ -53,4 +53,4 @@ When Ivridda reaches the bell, read the following aloud:
 > - **Ivridda Believes:** The whole camp is on its feet, Vundrick is held by the fire and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
 > - **Ivridda Isn't Sure:** Nobody leaves the camp before the change of shift, and miners sit watching both bosses. Go on to **Nobody Comes** or **The Raid**.
 
-For the full sequence, refer to **Big Gert**, **Hired Killers** and **Who Sold the Wagons**.
+For the full sequence, refer to **Big Gert**, **Where's Gert?**, **Hired Killers** and **Who Sold the Wagons**.
