@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when **Ivridda Gemcutter** asks the party what it has, whether **Gertrude** spoke in **Who Sold the Wagons** or somebody else did in **Nobody Left to Ask**. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when **Ivridda Gemcutter** asks the party what it has, whichever way the meeting began: **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man** or **Nobody Left to Ask**. In this Event, the party can:
 >
 > - Show Ivridda enough to make her believe it, or fail to.
 > - Get **Vundrick** to say what he did.
@@ -21,8 +21,10 @@
 > |---|---|
 > | **No Raid** | It decides which Event follows. If it isn't marked, the party can warn the camp |
 > | A paper taken from **W7** | The letter or the list proves it |
-> | **Thulwar Lives** | He's a witness. If he made the accusation in **Nobody Left to Ask**, it counts from the start |
-> | **The Camp Was Warned** | Ivridda needs to be shown one more thing |
+> | **Thulwar Lives** | He's a witness, if he's here. If he made the accusation in **Nobody Left to Ask**, it counts from the start |
+> | **The Camp Was Warned** | Ivridda needs to be shown one more thing. It's still marked after **She Has to Answer** |
+> | The meeting was **She Has to Answer** or **Blame the Needle Man** | What a character said there for Gertrude counts under **Speaking for Gertrude** |
+> | The meeting was **Blame the Needle Man** | Molgara has already said that the needle man sold the wagons. It changes **How Did the Needle Man Know?** |
 > | **The Salt Came Home** | Rockzanna doesn't wait for a silence |
 > | **Rockzanna Stood Up** | If she has done it already, it counts for one from the start |
 > | **Rockzanna Was Named** | If a character named her at the meeting, it counts for one from the start |
@@ -38,7 +40,7 @@ Ivridda needs to be shown two things. Count each row below once.
 |---|---|
 | Show her the letter or the list from **W7** | All of it. She believes at once |
 | Ask who knew what day the wagons were coming | One |
-| After **Hired Killers**, ask how the needle man knew | One |
+| After **Hired Killers**, ask how the needle man knew. After **Blame the Needle Man**, ask who brought her here or how she knows him, or call him one of the cult | One |
 | Show her the order from the tin box | One more. Shown without asking first, it counts for both |
 | Thulwar says what he heard | One |
 | Tell Vundrick what his nine were for, whose the beast was or that Torkner's dead | One, and mark **Vundrick Breaks** |
@@ -90,7 +92,7 @@ Read the following aloud:
 
 #### How Did the Needle Man Know?
 
-This applies only if the party came through **Hired Killers**. Anybody walking past could see that the wagons had burned. He knew that exactly ten were dead, when animals have scattered the bones, and that Gertrude was alive and on her way. A character has to ask it aloud at the meeting, even if somebody raised it before the bell. Read the following aloud:
+This applies only if the party came through **Hired Killers**. Anybody walking past could see that the wagons had burned. He knew that exactly ten were dead, when animals have scattered the bones, and that Gertrude was alive and on her way. A character has to ask it aloud at the meeting, even if somebody raised it before the bell. Unless the meeting was **Blame the Needle Man**, read the following aloud:
 
 > [!readaloud]
 > Ivridda watches your mouth until you've finished. Then she swings round on the pay stone to face the bell.
@@ -102,6 +104,15 @@ This applies only if the party came through **Hired Killers**. Anybody walking p
 > An old man by the fire has been frowning into his bowl. He looks up.
 >
 > > "He's the one brought you here, though," says the old man. "You and Vundrick, the pair of you. I had to shift my bunk."
+
+After **Blame the Needle Man**, Molgara has already told everybody that he sold the wagons, so asking how he knew gets no further. It counts when a character asks who brought her and Vundrick here, asks how she comes to know him so well or says that he's one of the cult. Then read the following aloud:
+
+> [!readaloud]
+> The old man has been working something out, with his lips pushed forward. He puts his bowl down on the rock.
+>
+> > "Hang on, Molgara. It were him as walked you in," says the old man. "Three year back. Him in front with the pack, and you and Vundrick coming on behind."
+>
+> Ivridda has him say it again. Then she turns on the pay stone until she's facing Molgara, and stays like that.
 
 #### The Order From the Tin
 
@@ -169,6 +180,8 @@ The next character to speak for Gertrude has Advantage.
 #### Speaking for Gertrude
 
 A character who speaks up for her makes a DC 15 Charisma (Persuasion) check. A character who fails can't try again, but another one can. It counts only once.
+
+If a character already spoke up for her at the meeting, ask for that check now, on what was said then. Don't make the player say it again.
 
 > [!exploration]**Being Heard**
 >
