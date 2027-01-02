@@ -59,6 +59,14 @@ All folder and slug names are **illustrative until the content exists**. Folders
 
 **Scenes happen in events, and fights happen in locations** (user ruling, session 12). An event page holds everything about meeting people: who they are, what is said, what the party can do about it, and the outcomes. A room page holds the layout, the description, checks, treasure and the fight, with any words shouted during it. **Scenes in different locations that aren't immediately related go in different events.** A large location has one event for the place itself and one for each scene in it. Chapter 1's finished pages stay as they are.
 
+**One moment with two outcomes is two events** (user ruling, session 12, from Ember's arrival at Helkas: *"When one event is the same event but two different outcomes, they are separated"*). When something that happened earlier means that the players live through a different scene, each version gets its own event. Ember's Chapter 1 does this twice. **Arrival at Helkas** records whether the party was on time and sends it to **Dusktide Revelry**, a festival, or **Dusktide Destruction**, a town on fire. **Alchemical Decisions** sends it, weeks later, to **Ooze Friends** or **Ooze Foes**. It works like this:
+
+1. **The event before decides.** It marks the outcome, and its Next Steps names the event for each one. A table never reads the version that it didn't get.
+2. **Each version is a whole event** with its own title, DM's Summary, boxes, Overview and Summary. What both need is written in both, fitted to the moment. Neither says "as in the other event".
+3. **They meet again.** The next event says that it happens whichever one was played, and it handles what's left of the difference with a line or a box. In Ember that's **The Smoke Clears**.
+4. **The test is the scene, not the wording.** If the place, the mood or what the party does there is different, separate them. If it's the same conversation with a few other lines, or the same fight with one person missing, keep it in one event and give each outcome its own box under its own heading.
+5. **The flowchart shows the fork** and where it closes.
+
 ---
 
 ## Foundry Journal Model
@@ -251,7 +259,7 @@ One file per scene beat. File naming: zero-padded `ev-` prefix. Example: `ev-01-
 
 > [!gamemaster]**Next Steps**
 >
-> [Named callout to the following event. Conditional: "If X occurred, proceed to the
+> [Named callout to the following event. If this event decides between two versions of the next moment, name the event for each outcome. Conditional: "If X occurred, proceed to the
 > **[Event Name]** Event. If Y, proceed to **[Event Name]**."]
 >
 > #### Level Up
