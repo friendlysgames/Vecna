@@ -265,12 +265,12 @@ Read the following aloud:
 >
 > - **Wants:** To get through the night without anybody asking him anything.
 > - **Knows:** The plan, the side tunnel and what the marks on his list were for.
-> - **Won't say:** Any of that, unless he has just done something to his goddess or somebody shows his own marks.
+> - **Won't say:** Any of that, unless he has just cursed his goddess or somebody shows his own marks.
 
 If the players are stuck, read the following aloud:
 
 > [!readaloud]
-> The old man is still muttering on his basket, shaking his head over the whole business.
+> The old man is still muttering on his basket and shaking his head.
 >
 > > "In my own camp," says the old man. "Lolth!"
 >
@@ -283,7 +283,7 @@ A character asks the two bosses to curse the Spider Queen, or dares them to. Rea
 > [!readaloud]
 > Ivridda has it said again. She thinks about it with her lips pushed out, and then she nods.
 >
-> > "Yeah, go on. That costs nowt," says Ivridda. "Molgara, Vundrick, get out where I can see your mouths."
+> > "Yeah, go on. That costs nothing," says Ivridda. "Molgara, Vundrick, get out where I can see your mouths."
 >
 > The old man doesn't wait for them. He hawks and spits into the fire.
 >
@@ -357,7 +357,7 @@ If the party holds up the letter, read this instead:
 >
 > Vundrick has come to peer over Ivridda's shoulder.
 >
-> > "You've put the day in," says Vundrick. He sounds hurt. "I told you to leave the day off, in case anybody..."
+> > "You've put the food days in," says Vundrick. He sounds hurt. "I told you to leave them off, in case anybody..."
 
 Go to **What Becomes of It**.
 

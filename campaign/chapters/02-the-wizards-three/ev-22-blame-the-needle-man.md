@@ -204,7 +204,7 @@ Stop here and let the players answer her. The six have boots to lace and lamps t
 
 > [!gamemaster]**Proving It**
 >
-> Vundrick can't watch the six walk out to Torkner. A character brings it out of him by saying to let them go, offering to go along or asking him whether six are enough. The players have to think of it before **Ivridda** sits the camp down, and a paper from **W7** proves it at any time. If a character tries either one at an earlier stop, or later in **Show Ivridda**, come straight here. Anything else they try is in **Show Ivridda**.
+> Vundrick can't watch the six walk out to Torkner. A character brings it out of him by saying to let them go, offering to go along or asking him whether six are enough. The players have to think of it before **Ivridda** sits the camp down, and a paper from **W7** proves it at any time. If a character tries either one at an earlier stop, come straight here. A paper that's shown later, in **Show Ivridda**, comes here too. Anything else they try is in **Show Ivridda**.
 
 > [!social]**The Man Watching the Six**
 >
