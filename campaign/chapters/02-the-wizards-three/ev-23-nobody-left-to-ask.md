@@ -2,11 +2,12 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together and **Gertrude** isn't there, because she's dead or still in her cell at Web's Edge. If she's with the party, use **Who Sold the Wagons** instead. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together after **Where's Gert?**, and **Gertrude** isn't there, because she's dead or still in her cell at Web's Edge. If she's with the party, use **Who Sold the Wagons** instead. If Torkner got to the camp first, use **Open the Store** or **What Roof Fall?**. In this Event, the party can:
 >
 > - Accuse the two bosses in front of everybody, or leave it to somebody else.
 > - Answer **Molgara** while she picks at a story whose source can't be asked.
 > - Tell the camp where its dead are lying.
+> - Prove in front of everybody whose the two bosses are.
 >
 > #### Where It Happens
 >
@@ -17,6 +18,7 @@
 > - **Molgara Answers:** after the accusation, and after the question about the food if it was asked.
 > - **What Were They Called?:** after Molgara's questions.
 > - **Ivridda Turns to Them:** straight after that.
+> - **Proving It:** from then on, or sooner if a character finds the way.
 >
 > #### What This Event Reads
 >
@@ -25,7 +27,7 @@
 > | **The Traitors' Names** | The party, and Thulwar with it, can name Vundrick and Molgara as Lolth's |
 > | **Thulwar Lives** | He speaks if no character does |
 > | **The Salt Came Home** | Rockzanna doesn't wait to be asked twice |
-> | **The Camp Was Warned** | Somebody in the crowd says that the party killed the caravan |
+> | A paper taken from **W7** | The letter or the list exposes both bosses |
 
 Read **The Mine Area Overview** and the **M1** page first.
 
@@ -50,7 +52,7 @@ About twenty-five people have come. Ivridda is by the pay stone, Molgara is by t
 > She doesn't have to call anybody a liar. She grants what's true, stays polite and asks what nobody here can answer.
 >
 > - **Wants:** The story left hanging on somebody who isn't here, and the camp looking at the strangers.
-> - **Knows:** The plan, the side tunnel and the day the wagons were coming. Her run sheet has eleven walking with the caravan. After **Hired Killers**, she also knows that there's no raid. She and Vundrick have known for weeks that the wagons burned, because the cult got word to them, so she's lying when she says that the camp has only just heard.
+> - **Knows:** The plan, the side tunnel and the day the wagons were coming. Her run sheet has eleven walking with the caravan. She and Vundrick have known for weeks that the wagons burned, because the cult got word to them, so she's lying when she says that the camp has only just heard.
 > - **Won't say:** Whom she serves. She never owns to it before she's lost.
 
 Read the following aloud:
@@ -125,7 +127,7 @@ Mark **Rockzanna Stood Up**. If the party never heard Gertrude's secret, it lear
 
 ### If Nobody Has Mentioned the Wagons
 
-Use this only if the camp hasn't heard that the wagons burned, which means that nobody said so in **Where's Gert?** and the party didn't come through **Hired Killers**. Read the following aloud once the accusation has been made:
+Use this only if the camp hasn't heard that the wagons burned, which means that nobody said so in **Where's Gert?**. Read the following aloud once the accusation has been made:
 
 > [!readaloud]
 > The woman with the ladle comes round from behind the pot, still holding it.
@@ -177,7 +179,7 @@ She leaves his word alone and goes after where he got it. If the party doesn't h
 >
 > > "How long have you been as frightened as this, Rockzanna?" she asks. "You could've come to anybody. You could've come to me, any shift you liked. I do wish you had."
 
-This is the only time in the Event that her voice changes.
+This is the only time before **Proving It** that her voice changes.
 
 #### Then She Turns to the Strangers
 
@@ -217,21 +219,12 @@ If nobody answers her questions about Gertrude, read the following aloud:
 > [!readaloud]
 > She gives you plenty of time. A man near the front shifts his weight and folds his arms, still looking at you.
 
-Then read the following aloud. If the party came through **Hired Killers**, replace what she says before "says Molgara" with "We only heard tonight that those wagons burned. How long have you known?"
+Then read the following aloud:
 
 > [!readaloud]
 > Molgara turns so that the back bunks can hear her.
 >
 > > "Not one of us knew those wagons had burned until you came. You knew," says Molgara. "There's eleven down on my run sheet for that caravan, and somebody sold them. So who's likelier, people who've been down here all along, or the one who walked away from it and whoever she's had round her since?"
-
-If **The Camp Was Warned** is still marked, read the following aloud:
-
-> [!readaloud]
-> > "Sold 'em? Her and this lot did for 'em, is what they did!" shouts a young miner with a pick.
->
-> > "Don't say that, please," says Molgara at once. "We don't know it, and I don't want it going round until we do. Put that down for me."
-
-Let the players answer her before you go on.
 
 ### What Were They Called?
 
@@ -260,12 +253,138 @@ Read the following aloud:
 >
 > > "She's had her questions," says Ivridda. "Now show me. What've you brought? Hold it up where I can see it. And whoever it's against, you say it to their face."
 
+### Proving It
+
+> [!gamemaster]**Proving It**
+>
+> A character can expose both bosses by asking them to curse the Spider Queen, here, in front of everybody. Any deep gnome would, because the drow have been taking their people for as long as there have been people. The players have to think of it, and a paper from **W7** proves it too. If a character tries either one at an earlier stop, or later in **Show Ivridda**, come straight here. Anything else they try is in **Show Ivridda**.
+
+> [!social]**The Man With the Cup**
+>
+> Vundrick (Svirfneblin, he/him) :: A warm, chatty boss who has a nickname for everybody and has dropped them all tonight.
+>
+> - **Wants:** To get through the night without anybody asking him anything.
+> - **Knows:** The plan, the side tunnel and what the marks on his list were for.
+> - **Won't say:** Any of that, unless he has just done something to his goddess or somebody shows his own marks.
+
+If the players are stuck, read the following aloud:
+
+> [!readaloud]
+> The old man is still muttering on his basket, shaking his head over the whole business.
+>
+> > "In my own camp," says the old man. "Lolth!"
+>
+> He spits in the fire after the name and carries on muttering. The woman next to him leans over and spits after it too. Three feet away, Molgara and Vundrick are looking into the flames.
+
+#### Curse Her
+
+A character asks the two bosses to curse the Spider Queen, or dares them to. Read the following aloud:
+
+> [!readaloud]
+> Ivridda has it said again. She thinks about it with her lips pushed out, and then she nods.
+>
+> > "Yeah, go on. That costs nowt," says Ivridda. "Molgara, Vundrick, get out where I can see your mouths."
+>
+> The old man doesn't wait for them. He hawks and spits into the fire.
+>
+> > "Rot her eight legs off," says the old man. "There. I've said worse over a stubbed toe."
+>
+> > "May she choke on her own bloody web," says the woman with the ladle, and spits after him.
+>
+> It travels on round the fire from one to the next, some shouting it and some mumbling, until it gets to Vundrick.
+
+Then read the following aloud:
+
+> [!readaloud]
+> Vundrick is off before the miner beside him has finished.
+>
+> > "Bugger the Spider Queen, she can rot, there you are, done it, who's next?" says Vundrick, all in one breath.
+>
+> His face has turned the color of wood ash. He wipes his mouth with the back of his hand, and then he wipes it again. Every head comes round to Molgara. She unfolds her hands and opens her mouth. She shuts it, wets her lips and opens it again, and stays like that while the fire pops in front of her.
+
+Nobody has to say anything. Let the players look at her for as long as they like. Then read the following aloud:
+
+> [!readaloud]
+> > "I've got a horrible taste in my mouth," says Vundrick. He spits, carefully, on the rock and well away from the fire. "I've never said a thing like that about her. Not once. Not even to myself, and I've been hers since before I walked in here, so..."
+>
+> He catches the old man's eye and stops.
+>
+> > "I've just said that, haven't I?" he asks.
+
+Go to **What Becomes of It**.
+
+#### If They Have the Papers
+
+The party may have the letter, the list of miners or both. Either is enough by itself, and whichever is shown first settles it. If the party holds up the list, read the following aloud:
+
+> [!readaloud]
+> Molgara looks at the sheet from where she stands, and her face stays just as it was.
+>
+> > "Anybody can write names on a piece of paper," says Molgara reasonably. "These people have had the whole road to do it in, Ivridda."
+>
+> Ivridda holds the paper out at arm's length and then right up to her nose. She aims her other hand at the crew board.
+>
+> > "Never mind that. You," says Ivridda to Vundrick. "Go and put your mark up there. Chalk's on the ledge."
+>
+> Vundrick looks pleased to have a job. He goes to the board and chalks a tick with a little hook on the end. Then he does a second one under it, just as neatly, and stands back so that people can see.
+
+He could make the mark some other way. It doesn't occur to him until it's up. Read the following aloud:
+
+> [!readaloud]
+> Ivridda lifts the paper beside the board, where the front row can see both. Vundrick leans in to look with the rest of them.
+>
+> > "Some of them hooks have come out short," says Vundrick. "Bad light. I wanted to get all nine done at one sitting, so I didn't have to..."
+>
+> He still has the chalk in his fingers. He looks down at it.
+
+If Thulwar is here, add the following:
+
+> [!readaloud]
+> Thulwar takes hold of one corner of the sheet and reads down it. About two thirds of the way he stops, and taps the place hard with his finger.
+>
+> > "Struck us off," says Thulwar. "Look. Me and my cousin, both."
+
+If the party holds up the letter, read this instead:
+
+> [!readaloud]
+> > "Anybody can write a letter," says Molgara reasonably. "These people have had the whole road to do it in, Ivridda."
+>
+> Ivridda takes it over to the pay stone and opens the pay book beside it. She puts one thick finger on each page and goes from one to the other, word by word.
+>
+> > "Your tails. Look," says Ivridda. "Same curl on 'em, here and here. That's your writing, that is."
+>
+> > "Plenty of people were taught the same way," says Molgara.
+>
+> Vundrick has come to peer over Ivridda's shoulder.
+>
+> > "You've put the day in," says Vundrick. He sounds hurt. "I told you to leave the day off, in case anybody..."
+
+Go to **What Becomes of It**.
+
+### What Becomes of It
+
+Mark **Ivridda Believes** and **Vundrick Breaks**. Read the following aloud:
+
+> [!readaloud]
+> Ivridda gets to her feet, taking her time about it.
+>
+> > "Get hold of him," says Ivridda. "And her."
+>
+> Two miners take Vundrick by the arms, and he holds them out to make it easy. The woman with the ladle is crying. People who have been standing next to Molgara all evening shuffle back from her, wiping their hands down their shirts. Molgara has stopped looking at any of them. Her whole face has gone soft, and she smiles for the first time tonight.
+>
+> > "Lolth," says Molgara tenderly. "Mother Lolth. I'm sorry I've got nothing to bring you."
+>
+> Then she walks into the low gallery, where the shift is working. She's through the gap and into the dark while the miners are still looking at each other.
+
+End the Event here. A character who goes after her is right behind her when the next Event begins.
+
 ### What Each Choice Closes
 
 - **Make the accusation:** Thulwar doesn't climb the crate. He can still say what he heard in **Show Ivridda**.
 - **Leave it to Thulwar:** He's used up what he has to say, and it can't count a second time.
 - **Leave it unsaid with Thulwar gone:** Rockzanna says it herself, so the party can no longer name her or keep her out of it.
 - **Name Rockzanna while Molgara is asking:** She never gets to stand up by herself.
+- **Ask for the curse, or show a paper:** Both bosses are exposed at once, and **Show Ivridda** isn't run.
 
 If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
 
@@ -273,11 +392,18 @@ If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
 >
 > Mark each outcome that occurs. Later events read them.
 >
+> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
+> - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Rockzanna Stood Up**: she spoke for herself when nobody else would. Read by **Show Ivridda** and **What They're Owed**.
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **Show Ivridda** at once. The party is standing in front of her.
+> If the bosses have been exposed:
+>
+> - **No Raid** is marked: proceed to **Nobody Comes**.
+> - **No Raid** isn't marked: proceed to **The Raid**.
+>
+> If they haven't, proceed to **Show Ivridda** at once. The party is standing in front of her.
 
 ## Overview
 

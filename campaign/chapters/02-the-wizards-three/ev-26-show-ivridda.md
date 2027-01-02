@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when **Ivridda Gemcutter** asks the party what it has, whichever way the meeting began: **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man** or **Nobody Left to Ask**. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when **Ivridda Gemcutter** has asked the party what it has and the meeting's own way of proving it hasn't been used. The meeting is **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man**, **Nobody Left to Ask**, **Open the Store** or **What Roof Fall?**. In this Event, the party can:
 >
 > - Show Ivridda enough to make her believe it, or fail to.
 > - Get **Vundrick** to say what he did.
@@ -19,26 +19,28 @@
 >
 > | Mark | What it does here |
 > |---|---|
-> | **No Raid** | It decides which Event follows. If it isn't marked, the party can warn the camp |
-> | A paper taken from **W7** | The letter or the list proves it |
-> | **Thulwar Lives** | He's a witness, if he's here. If he made the accusation in **Nobody Left to Ask**, it counts from the start |
-> | **The Camp Was Warned** | Ivridda needs to be shown one more thing. It's still marked after **She Has to Answer** |
+> | **No Raid** | It decides which Event follows |
+> | A paper taken from **W7** | Showing it goes back to **If They Have the Papers** in the meeting's own Event. A character who only read it can still say what was in it |
+> | **Thulwar Lives** | He's a witness, if he's here. If he made the accusation in **Nobody Left to Ask** or **What Roof Fall?**, it counts from the start |
+> | **The Camp Was Warned** | Ivridda needs to be shown one more thing. It's still marked after **She Has to Answer** and **Open the Store** |
 > | The meeting was **She Has to Answer** or **Blame the Needle Man** | What a character said there for Gertrude counts under **Speaking for Gertrude** |
 > | The meeting was **Blame the Needle Man** | Molgara has already said that the needle man sold the wagons. It changes **How Did the Needle Man Know?** |
 > | **The Salt Came Home** | Rockzanna doesn't wait for a silence |
-> | **Rockzanna Stood Up** | If she has done it already, it counts for one from the start |
+> | **Rockzanna Stood Up** | If she has done it already, in **Nobody Left to Ask** or **Open the Store**, it counts for one from the start |
 > | **Rockzanna Was Named** | If a character named her at the meeting, it counts for one from the start |
 
 ### What the Party Can Do
 
-Ivridda needs to be shown two things. Count each row below once.
+Ivridda needs to be shown two things. Count each row below once, and count nothing twice that was already said at the meeting.
 
 - **The Camp Was Warned** is marked: She needs one more.
 - **Somebody drew a blade:** She needs one more than she otherwise would.
 
 | What they do | What it counts for |
 |---|---|
-| Show her the letter or the list from **W7** | All of it. She believes at once |
+| Show her the letter or the list from **W7** | Go back to **If They Have the Papers** in the meeting's own Event |
+| Say what the letter said, having read it | One |
+| Find another meeting's way | See **The Other Ways** |
 | Ask who knew what day the wagons were coming | One |
 | After **Hired Killers**, ask how the needle man knew. After **Blame the Needle Man**, ask who brought her here or how she knows him, or call him one of the cult | One |
 | Show her the order from the tin box | One more. Shown without asking first, it counts for both |
@@ -55,27 +57,75 @@ When Ivridda has enough, go to **Ivridda Believes**. If the party has run out of
 >
 > Daelilah has lived through something like this (see **The Survivor's Debt** on the DM Guide's **Secret Explanations** page). Don't say it for her. It matters only if her player, or another, says that their character has been the only one left alive.
 
-#### The Letter or the List
+#### Say What the Letter Said
 
-The letter names Vundrick and Molgara. The list of miners has the strongest marked in Vundrick's hand, which everybody here knows from the crew board. If the party shows her the letter, read the following aloud:
-
-> [!readaloud]
-> Ivridda holds the letter close to her nose and reads with her lips moving, right to the bottom. Then she starts again at the top.
->
-> > "That's the days our food comes up," says Ivridda slowly. "That's your names on it, the pair of you. Who've you been writing to about my camp, Molgara?"
->
-> Molgara reads the sheet upside down from where she stands, and folds her hands again.
-
-If they show her only the list, read this one instead:
+A character who read the papers in **W7** and left them there can still repeat what was in them: the day of the raid, the change of shift and the low gallery. It counts for one. A character who has the plan from anywhere else can tell the camp too, and it counts for nothing. Read the following aloud either way:
 
 > [!readaloud]
-> Ivridda holds the paper close to her nose and reads with her lips moving. A miner looking over her shoulder puts his finger on one of the marks, and then points across the cave at the board where the crews are chalked up.
+> Ivridda makes you repeat the whole of it, louder. Molgara waits until you've got to the end.
 >
-> > "That's your tick," says Ivridda to Vundrick. "Little hook on the end. That's yours."
+> > "Where did you read that?" asks Molgara. "I only ask because you haven't brought it with you."
 >
-> > "Yeah," says Vundrick, hardly moving his mouth. "That's mine."
+> All the color has gone out of Vundrick's face. Ivridda sees it, and jabs a finger at a lamp boy.
+>
+> > "You. Go and have a look at that low gallery," says Ivridda. "Right to the end of it, and don't lean on nowt."
 
-Go to **Ivridda Believes**.
+If the character didn't read it anywhere, leave out Molgara's speech.
+
+#### The Other Ways
+
+Each meeting has its own way of proving it. A party may think of one in a room where it belongs to a different night. Use the row that fits, once.
+
+| What they do | What it counts for |
+|---|---|
+| Open the store | All of it. Mark **Vundrick Breaks** and go to **Ivridda Believes** |
+| Ask Vundrick to say to **Gertrude's** face that it isn't true (Gertrude here) | One |
+| Ask to see the last page of the pay book | One |
+| Ask the bosses to curse the Spider Queen | One |
+| Ask about the roof fall (**Thulwar** here) | One |
+
+For the store, read the following aloud:
+
+> [!readaloud]
+> Ivridda doesn't bother asking for the key. She takes the hammer to the lock, and the door gives on three sacks of barley, salt pork, dried fruit and a black stone spider with a lamp lit in front of it.
+>
+> > "Nowt left, was there?" says Ivridda, without turning round.
+>
+> Vundrick stares at the sacks, and then at Molgara.
+
+For Vundrick and Gertrude, read the following aloud:
+
+> [!readaloud]
+> Vundrick looks as high as Gertrude's chin and sticks there.
+>
+> > "It's daft, that's what it is," says Vundrick. "Anybody can see it's daft."
+>
+> > "Say it to me," says Gertrude. He drinks instead.
+
+For the pay book, read the following aloud:
+
+> [!readaloud]
+> Ivridda licks her thumb and turns over past the last line of figures. The next page is blank, without a single rule on it.
+>
+> > "I hadn't got to it," says Molgara.
+>
+> > "You always get to it," says Ivridda.
+
+For the curse, read the following aloud:
+
+> [!readaloud]
+> The old man spits in the fire and damns the Spider Queen to show how it's done. Vundrick gabbles something of the same sort after him. Molgara stands with her lips pressed together.
+>
+> > "I don't care to be made to swear," says Molgara.
+
+For the roof fall, read the following aloud:
+
+> [!readaloud]
+> Rockzanna's head comes up before anybody else's.
+>
+> > "What fall? I never got fetched to no fall," says Rockzanna. "Who shored it, then, if it weren't me?"
+>
+> Nobody puts a hand up.
 
 #### Who Knew the Day?
 
@@ -254,13 +304,6 @@ If a character casts *Zone of Truth* or a spell like it over the two bosses, rea
 > Vundrick watches her go. He stays exactly where he is.
 
 That counts for one.
-
-#### Telling Them About the Raid
-
-If **No Raid** isn't marked, the party can tell the camp the day, the tunnel and the hour. It isn't proof of anything, so it counts for nothing. Read the following aloud:
-
-> [!readaloud]
-> > "Say that again. Which tunnel?" Ivridda makes you repeat it, and then she jabs a finger at a lamp boy. "You. Go and have a look at that low gallery. Right to the end of it, and don't lean on nothing."
 
 If a character attacks, use **Somebody Draws a Blade** on the **M1** page.
 
