@@ -15,14 +15,14 @@ When the party opens the west door of C13 and stands on the landing, read the fo
 >
 > Three robed cultists stand in a row in the middle of the floor, and the one at the end has crumbs down his front. A tall man in ornate vestments paces in front of them with his hands clasped behind him. The chant you have been following is clear in here, a low voice that rises through the stone, stops, and starts over.
 >
-> > "They're not your friends. How many times do I have to say it? It's a prisoner. You don't talk to it, you don't ask it how it slept, and you don't bring it *cheese*, Brother Pell. Yes, I know about the cheese. Everybody knows about the cheese."
+> > "They're not your friends. How many times do I have to say it? It's a prisoner. You don't talk to it, you don't ask it how it slept, and you don't bring it *cheese*, Brother Randal. Yes, I know about the cheese. Everybody knows about the cheese."
 
 If the party stays on the landing and listens, the lecture goes on. Read the following aloud:
 
 > [!readaloud]
 > The tall man stops at the end of his row and lifts one finger, and the cultists straighten.
 >
-> > "We've got four of them tonight. The first one's already up there, and then it's the other three, one after another, and the Thought of Vecna wants it done without any trouble from us. So you watch the keys, and you watch the doors, and nobody talks to anybody. Is that clear? Pell?"
+> > "We've got four of them tonight. The first one's already up there, and then it's the other three, one after another, and the Thought of Vecna wants it done without any trouble from us. So you watch the keys, and you watch the doors, and nobody talks to anybody. Is that clear? Randal?"
 >
 > The three answer together, "Yes, Tooth," and the one with the crumbs is half a beat behind.
 

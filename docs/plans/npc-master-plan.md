@@ -24,7 +24,7 @@ This is the master plan. Each chapter gets its own subplan, agreed in plan mode,
 
 | Files | Chapter | Entries |
 |---|---|---|
-| 34 to 48 | 4 | **Full:** the Curator of Whispers (one entry, including its cover identity), J'mon Sa Ord, Ayira Maydak, Jamil A'alithiya, Matriarch Zuleika Dalmeer, Lord Idris Maran. **Shorter:** Merchant-Prince Orfel, Professor Quill-Ashan, Magistrate Danesh, Dame Revka Sul, Heir Dalen Mereth, Lady Teveq, Archivist Orsh, Master Pell Sorun, Tamir Maydak |
+| 34 to 48 | 4 | **Full:** the Curator of Whispers (one entry, including its cover identity), J'mon Sa Ord, Ayira Maydak, Jamil A'alithiya, Matriarch Zuleika Dalmeer, Lord Idris Maran. **Shorter:** Merchant-Prince Orfel, Professor Quill-Ashan, Magistrate Danesh, Dame Revka Sul, Heir Dalen Mereth, Lady Teveq, Archivist Orsh, Master Fazil Sorun, Tamir Maydak |
 | 49 to 55 | 5 | Sofya Kovachi, Lord Byron Weathermay, Lady Virginia Weathermay, Vasili von Holtz (the Alchemist Strahd), Docteur d'Honaire, Lord Wilfred Godefroy, the Creature Strahd (including the Soul-Echo) |
 | 56 to 60 | 5 | Held empty for the five Wild Cards, so adding them needs no second renumbering |
 | 61 to 65 | 6 | Lord Soth, Leedara, Caradoc, Lorry Wanwillow, Marantha |

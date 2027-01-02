@@ -323,7 +323,7 @@ With a drink or without one, he's gone as soon as he can walk.
 
 > [!social]**The Man from the Far End**
 >
-> Pell Undergate (Svirfneblin, he/him) :: A digger from the mine where Rockzanna works, taken nine days ago with his cousin.
+> Thulwar Seamfinder (Svirfneblin, he/him) :: A digger from the mine where Rockzanna works, taken nine days ago with his cousin.
 >
 > He's dry and worn out. He asks the practical question first and never makes a fuss.
 >
@@ -331,21 +331,21 @@ With a drink or without one, he's gone as soon as he can walk.
 > - **Knows:** How he was taken, and how things stood at the camp then.
 > - **Won't say:** Nothing. He answers whatever he's asked.
 
-If Pell is alive and Gertrude is here, read the following aloud:
+If Thulwar is alive and Gertrude is here, read the following aloud:
 
 > [!readaloud]
 > A gray, bald, wiry deep gnome gets himself up on one elbow and squints at the blood on the rock.
 >
 > > "Is there water?" he asks. "I'll do the thank-yous after." Then he sees who's standing over him. "Big Gert? What're you doing down here?"
 >
-> > "Pell," says Gertrude. "You're... you've gone thin."
+> > "Thulwar," says Gertrude. "You're... you've gone thin."
 
 Then read the following aloud:
 
 > [!readaloud]
-> Pell coughs for a long while and wipes his mouth.
+> Thulwar coughs for a long while and wipes his mouth.
 >
-> > "Camp was still standing when they had us. Me and my cousin, right at the far end," says Pell. "Rockzanna's alive. She kept on at everybody, had they seen you, was your caravan in."
+> > "Camp was still standing when they had us. Me and my cousin, right at the far end," says Thulwar. "Rockzanna's alive. She kept on at everybody, had they seen you, was your caravan in."
 > >
 > > "Them two bosses said it was a roof fall and called off the search. We weren't even out of earshot. I heard 'em do it."
 
@@ -356,33 +356,33 @@ Then read the following aloud:
 >
 > > "She was asking," says Gertrude. "After... for me?"
 >
-> > "Every shift," says Pell. "Drove us all spare."
+> > "Every shift," says Thulwar. "Drove us all spare."
 
-If Pell is alive and Gertrude isn't here, read the following aloud:
+If Thulwar is alive and Gertrude isn't here, read the following aloud:
 
 > [!readaloud]
 > A gray, bald, wiry deep gnome gets himself up on one elbow.
 >
-> > "Is there water?" he asks, and coughs. "Pell Undergate. We're off the mine, me and my cousin. Camp was standing when they had us, and Rockzanna, who does the props, was all right."
+> > "Is there water?" he asks, and coughs. "Thulwar Seamfinder. We're off the mine, me and my cousin. Camp was standing when they had us, and Rockzanna, who does the props, was all right."
 > >
 > > "Our two bosses called it a roof fall, I heard 'em stop the search. You lot going that way?"
 
 > [!qna]**How were you taken?**
 >
-> > "Working the far end, nine days back," says Pell. "Something come up behind us in the dark. Next I knew, I was all over string."
+> > "Working the far end, nine days back," says Thulwar. "Something come up behind us in the dark. Next I knew, I was all over string."
 
 > [!qna]**Who are these two bosses?**
 >
-> > "Vundrick and Molgara," says Pell. "Been there years. I'd have lent either one my pick."
+> > "Vundrick and Molgara," says Thulwar. "Been there years. I'd have lent either one my pick."
 
-Mark **Pell Lives**.
+Mark **Thulwar Lives**.
 
-If Pell's bunch burned, was drunk dry or was killed by the demon, he's dead. If Gertrude is here, read the following aloud:
+If Thulwar's bunch burned, was drunk dry or was killed by the demon, he's dead. If Gertrude is here, read the following aloud:
 
 > [!readaloud]
 > Gertrude turns one of the bodies over very gently and stays on her knees beside it.
 >
-> > "That's Pell," she says. "He's from the camp. He used to... he always saved me the end of the loaf."
+> > "That's Thulwar," she says. "He's from the camp. He used to... he always saved me the end of the loaf."
 
 #### Gertrude
 
@@ -431,14 +431,14 @@ If everybody on the council is already dead or gone, nobody comes. Otherwise the
 
 ### If the Party Runs
 
-The party can leave while Ker-arach is alive, by any of the three ways in. **If the party leaves**, under **Other Cases** on the Ker-arach page, says what is lost. The two captives who die are drow, or the duergar and Pell's cousin if the drow are already out. The party can come back. Cover stays as it was.
+The party can leave while Ker-arach is alive, by any of the three ways in. **If the party leaves**, under **Other Cases** on the Ker-arach page, says what is lost. The two captives who die are drow, or the duergar and Thulwar's cousin if the drow are already out. The party can come back. Cover stays as it was.
 
 ### What Each Choice Closes
 
 - **Bring a meal to Ylellith:** The party gets up to the web, but it has no time to prepare.
 - **Cut the lines:** Ker-arach can't climb away, and the fourth line brings the web down early.
 - **Burn the web:** The fight is shorter, and anybody still wrapped in silk dies.
-- **Leave the captives out of the demon's order:** It kills them, and Pell's news is lost.
+- **Leave the captives out of the demon's order:** It kills them, and Thulwar's news is lost.
 - **Tell Gertrude during the fight:** The party loses her club.
 - **Leave:** The party can come back, to a mended web and two dead captives.
 
@@ -447,7 +447,7 @@ The party can leave while Ker-arach is alive, by any of the three ways in. **If 
 > Mark each outcome that occurs. Later events read them.
 >
 > - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Read by **The Mine** and **What They Say Behind Doors** Events.
-> - **Pell Lives**: Pell is alive when the captives come round. Read by **The Mine** Event.
+> - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by **The Mine** Event.
 > - **A Piece of the Beast**: a character has taken a fang or the end of a leg. Read by **What They Say Behind Doors** Event.
 > - **Gertrude Was Told**: a character told her afterward whose the beast was. Read by **The Mine** Event.
 > - **The Man in Gloves**: the party has heard Raina. Read by **What They Say Behind Doors** Event.

@@ -35,7 +35,7 @@ A fact with no tag is backed by a campaign file, and the file is cited. Checks a
 | J'mon (user ruling) | Never shown, only hinted. J'mon is Devo'ssa, an ancient brass dragon, and that stays in DM Notes. Hints: molten pupils, settling heat, a brass scale. J'mon never fights in front of the party and acts through agents, a writ of passage and a liaison (Ayira Maydak). The generals' protection stops J'mon from locating the Curator, and the Link bypasses it. Lawful neutral, they/them. J'mon appears at the ball in public |
 | Kas (user ruling) | The Event 1 briefing carries one tell ("Good" lands a beat too fast). He also argues for speed and force, which DM 13 treats as his standing counsel and not a tell, and Alustriel and Tasha counsel respect for J'mon's authority. No outcome is read by Chapter 9 |
 | Chapter 5 (user ruling) | The closing event ends with a Link beat that points at Mordent and sends the party back to the Sigil sanctum. This is what the Chapter 5 document assumes |
-| Roster (facts sheet) | The Curator of Whispers, J'mon Sa Ord, Jamil A'alithiya, Ayira Maydak, the Matriarch, the seven innocent suspects, Archivist Orsh, Master Pell Sorun and Tamir Maydak: fifteen entries (user ruling, session 9). Every other speaker is written inside the chapter text |
+| Roster (facts sheet) | The Curator of Whispers, J'mon Sa Ord, Jamil A'alithiya, Ayira Maydak, the Matriarch, the seven innocent suspects, Archivist Orsh, Master Fazil Sorun and Tamir Maydak: fifteen entries (user ruling, session 9). Every other speaker is written inside the chapter text |
 
 ### Assumptions
 
@@ -265,7 +265,7 @@ The ball is open roleplay (user ruling). Everybody the party can meet has a pers
 - **Scenes (H3):** The Doors; The Mask Court; The Auction; The Unmasking; The Key Goes Out. The Interlude is a scene inside The Auction.
 - **Where:** the Golden Pavilion, GP01 to GP10 (section 5a). The Pavilion is House Dalmeer's, in the Sand-Herald District (proposed).
 - **The host (invented, decided item 14).** House Dalmeer, headed by Matriarch Zuleika Dalmeer, ruined and proud. The benefactor who bought every note it owes set the ball and the lot list as its price, and the Matriarch has never met the benefactor. She is a dupe (recommended). Her cousin, Heir Dalen Mereth, is the house's only paddle.
-- **The auctioneer (invented).** Master Pell Sorun, a quick, formal man who calls every lot in the same words.
+- **The auctioneer (invented).** Master Fazil Sorun, a quick, formal man who calls every lot in the same words.
 
 **6a. The five movements**
 
@@ -408,7 +408,7 @@ The user ruling: the ball is open roleplay, and everybody at it has a personalit
 | **Matriarch Zuleika Dalmeer** (mask: a gold fox) | Gracious, proud, and counting every glass | The night to end before anyone learns the house is ruined | Kindness, and the question of how the house paid (S2). Then the truth about her benefactor | She shuts the doors on a signal and marks Host Warned if it is not marked. Stops B2 |
 | **Jamil A'alithiya** (mask: a paper crane) | Warm, quick, and touching the chain without noticing | The Folio of Nine Hands back. His curators gave it to the charity over his objection. He also wants nobody to ask about the missing folio | Anyone who treats the order's work as worth doing | He lets a character of any cover sit within reach of him and watch the key, and never hands it over. Stops B4 |
 | **Archivist Lenna Orsh** (mask: a ribbon across the eyes) | Precise, loyal and unhappy | Jamil to admit that a folio is missing. She found the gap on her own, has told only the Professor, and must report it by the month's end. She believes Jamil knows. He does not know that she does | Anyone who asks why she keeps looking at Jamil | She gives up her own chair, within reach of the chain, to a character. Stops B4 |
-| **Master Pell Sorun** (no mask; he is working) | Vain about his craft, formal, and wounded by bad manners | A flawless night, and a post at the Cerulean Palace | Praise of his craft from someone who can name what he did well, or the question of what bothers him about Paddle 14, who never looks at a lot | He invokes the house's rule of inspection and opens Lot 6 on the dais in front of everyone. The seal is broken. Stops B3 |
+| **Master Fazil Sorun** (no mask; he is working) | Vain about his craft, formal, and wounded by bad manners | A flawless night, and a post at the Cerulean Palace | Praise of his craft from someone who can name what he did well, or the question of what bothers him about Paddle 14, who never looks at a lot | He invokes the house's rule of inspection and opens Lot 6 on the dais in front of everyone. The seal is broken. Stops B3 |
 | **Ayira Maydak** (no mask; on duty) | All business | Tamir off the left door | Already the party's ally. S1 fallback (6f) | Relieves Tamir (B1) |
 | **Tamir Maydak** (no mask; on duty) | Charmed. The start of an old joke surfaces, then is gone | Nothing. He has been told to stand there | He cannot be won while he is charmed. A character who finishes his joke gets a real smile for a moment | None |
 | **Paddle 14** (mask: plain white) | Charmed. He gives the same three polite answers to everything, in the same order | To buy Lot 6 | He cannot be won | None. A character who talks to him long enough to hear an answer repeat knows that he is charmed |
@@ -885,7 +885,7 @@ Party members (Anya, Daelilah, Rudolph, Morana) are player characters, not NPCs,
 | 14 | Heir Dalen Mereth | 6 | The host's cousin and paddle; wants out | invented | Heir Dalen Mereth (Neutral, Human, they/them) | entry (44) |
 | 15 | Lady Anshara Teveq | 6 | Widow; wants the Weeping Ledger's papers back | invented | Lady Anshara Teveq (Neutral, Elf, she/her) | entry (45) |
 | 16 | Sahir Dovan | 6, 9 | The Curator's cover | invented | form of row 7 | not a separate NPC |
-| 17 | Master Pell Sorun | 6 | The auctioneer; wants a flawless night; has noticed Paddle 14 | invented | Master Pell Sorun (Neutral, Halfling, he/him) | entry (47) |
+| 17 | Master Fazil Sorun | 6 | The auctioneer; wants a flawless night; has noticed Paddle 14 | invented | Master Fazil Sorun (Neutral, Halfling, he/him) | entry (47) |
 | 18 | Archivist Lenna Orsh | 6 | Keeps the order's table; has found the gap on the shelf | invented | Archivist Lenna Orsh (Neutral, Human, she/her) | entry (46) |
 | 19 | Tamir Maydak | 6, 7, 10 | A charmed Hand, Ayira's brother; a few lines | invented | Tamir Maydak (Neutral, Human, he/him) | entry (48) |
 
