@@ -289,11 +289,11 @@ Then read the following aloud. If nobody is holding Rockzanna, leave out the sec
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Camp Was Warned**: marked as the party arrives, and struck if the camp sees Thulwar. Read by **Who Sold the Wagons**.
+> - **The Camp Was Warned**: marked as the party arrives, and struck if the camp sees Thulwar. Read by **Who Sold the Wagons**, **Nobody Left to Ask** and **Show Ivridda**.
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **Who Sold the Wagons** when the bell rings.
+> When the bell rings, proceed to **Who Sold the Wagons** if Gertrude is here, or to **Nobody Left to Ask** if she isn't.
 
 ## Overview
 

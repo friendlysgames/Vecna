@@ -33,7 +33,7 @@
 
 Read **The Mine Area Overview** and the **M1** page first.
 
-Nobody here knows that the wagons burned. The camp thinks that the caravan is late or has turned back, and the bosses have told everyone that the road isn't safe. With Gertrude gone, **Rockzanna** is the only one left in the camp who was in on the secret about the two bosses, and nobody is going to make her say it. Thulwar, if he has come home, knows only what he picked up at Web's Edge.
+The camp thinks that the caravan is late or has turned back. **Molgara** and **Vundrick** know that it burned, because the cult got word to them. They've told everyone only that the road isn't safe, and they don't know that anybody lived. With Gertrude gone, **Rockzanna** is the only one left in the camp who was in on the secret about the two bosses, and nobody is going to make her say it. Thulwar, if he has come home, knows only what he picked up at Web's Edge.
 
 ### Strangers at the Lamp
 
@@ -77,7 +77,7 @@ Whichever way it goes, read the following aloud once the guard has stopped point
 
 > [!qna]**Who's in charge here?**
 >
-> > "It's the old girl's claim," says the guard. "You want something to eat, that's the bosses. One of them's got the key to the store, not that there's much behind it."
+> > "It's the old girl's claim," says the guard. "You want something to eat, that's the bosses. One of them's got the key to the store."
 
 > [!qna]**Why hasn't anybody gone to look for the wagons?**
 >
@@ -85,7 +85,7 @@ Whichever way it goes, read the following aloud once the guard has stopped point
 
 If **Thulwar** is here, leave out the guard's second sentence.
 
-If the party says and does nothing, the guard puts two fingers in his mouth, whistles and yells for a boss. Run **Vundrick's Question** now.
+If **Thulwar** isn't with the party and it says and does nothing, the guard puts two fingers in his mouth, whistles and yells for a boss. Run **Vundrick's Question** now.
 
 ### Thulwar Comes Home
 
@@ -158,6 +158,8 @@ If Gertrude is dead, nobody answers and **Thulwar** is here, read the following 
 >
 > > "She's dead, Rockzanna. Big Gert," says Thulwar. "I'm sorry. I've not got a better way of putting it."
 
+Then read the box about the strap, above, and leave out "When you've finished".
+
 If Gertrude is alive in her cell, nobody answers and **Thulwar** is here, read the following aloud. Then ask whether anybody adds to it.
 
 > [!readaloud]
@@ -210,7 +212,7 @@ If a character shows that the party knows about the two bosses, read the followi
 
 > [!qna]**Will you tell them yourself?**
 >
-> > "Am I fuck," says Rockzanna. "There was two of us knew. You know where the other one's got to."
+> > "Am I fuck," says the woman with the wedges. "There was two of us knew. You know where the other one's got to."
 
 #### If They Don't Know What She Means
 
@@ -244,9 +246,9 @@ She doesn't thank them.
 Gertrude's small sack of good salt, with a bit of red thread round its neck, was in the chest in **W6: Holding Cells**. If a character has it and gives it to Rockzanna, here or at any other time before the bell, read the following aloud and mark **The Salt Came Home**:
 
 > [!readaloud]
-> Rockzanna sees the red thread and stops in the middle of a word. She has her hand out before the sack is anywhere near her.
+> The woman with the wedges sees the red thread and stops in the middle of a word. She has her hand out before the sack is anywhere near her.
 >
-> > "Give it here, you've got it by the neck," says Rockzanna. "You'll have it split."
+> > "Give it here, you've got it by the neck," she says. "You'll have it split."
 >
 > She weighs it once in her palm, pushes it down inside her shirt and laces the shirt up tight over it.
 
@@ -287,7 +289,14 @@ He means it. If he's told that she's in a cell, read this instead:
 
 He doesn't ask who locked her up.
 
-When a character or **Thulwar** says that there's something to tell everybody, read the following aloud. If Thulwar is here and no character has said it by the end of this talk, he does.
+If **Thulwar** is here and no character has said by the end of this talk that there's something to tell everybody, he does. Read the following aloud:
+
+> [!readaloud]
+> Thulwar catches hold of the broad gnome's sleeve.
+>
+> > "Get the others in," says Thulwar. "All of 'em. I've got something to tell the camp, and I want it done before I drop."
+
+When a character or **Thulwar** has said it, read the following aloud:
 
 > [!readaloud]
 > He glances across the cave and back.
@@ -309,7 +318,7 @@ Once Vundrick has gone, **Thulwar** rings the bell. Without him, a character can
 > [!readaloud]
 > A stocky gnome woman walks up from the pay stone, wiping her hands, and plants herself in front of you.
 >
-> > "Who're this lot? What? Speak up," she says, far too loud. "Wagons? No, hang on. I'm not having it in dribs and drabs. Somebody ring that thing."
+> > "Who're this lot? What? Speak up," she says, far too loud. "Off the road? No, hang on. I'm not having it in dribs and drabs. Somebody ring that thing."
 
 When the bell has been rung, read the following aloud:
 
@@ -324,7 +333,7 @@ When the bell has been rung, read the following aloud:
 >
 > > "Molgara, you're there. Good," says Ivridda. "Vundrick, get in the light, I can't make you out back there."
 
-About twenty-five people have come. Proceed to **Who Sold the Wagons**.
+About twenty-five people have come. Proceed to **Nobody Left to Ask**.
 
 ### If a Character Goes to Ivridda First
 
@@ -341,7 +350,7 @@ A character can take this to **Ivridda** on the quiet. She's sitting at the pay 
 Read the following aloud:
 
 > [!readaloud]
-> The stocky gnome woman watches your mouth with her head on one side, and stops you partway.
+> A stocky gnome woman watches your mouth with her head on one side, and stops you partway.
 >
 > > "Who? Slower," she says, and her voice carries right across the cave. "Them? Then what're you whispering at me for? They've got ears, better ones than mine. Get that bell going!"
 
@@ -361,11 +370,11 @@ If a character draws a blade at any point, use **Somebody Draws a Blade** on the
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Salt Came Home**: a character gave Rockzanna the sack of salt. Read by **Who Sold the Wagons** and **What They're Owed**.
+> - **The Salt Came Home**: a character gave Rockzanna the sack of salt. Read by **Nobody Left to Ask**, **Show Ivridda** and **What They're Owed**.
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **Who Sold the Wagons** when the bell rings.
+> Proceed to **Nobody Left to Ask** when the bell rings.
 
 ## Overview
 
@@ -373,4 +382,4 @@ The party reaches a hungry mining camp as strangers, and somebody there is waiti
 
 ## Summary
 
-We got to the mine without Gertrude. Nobody there had heard about the wagons, and a woman called Rockzanna wanted to know where her friend was.
+We got to the mine without Gertrude. Nobody there had heard about the wagons, and a woman with wedges in her belt wanted to know where her friend was.

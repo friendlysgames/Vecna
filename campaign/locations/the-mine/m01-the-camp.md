@@ -13,7 +13,7 @@
 >
 > A long fire runs down the middle under a big black pot, and the place smells of smoke and thin soup. Small gray people are mending straps and picking through baskets of stone, and their clothes hang loose on them. Beside the fire there's a flat stone, a bell on a post and a heavy door with a lock on it. On the far side, a low tunnel leads away to the north.
 
-As the party comes in, run **The Lamp at the Road's End** in **Big Gert** if Gertrude is with them, **Strangers at the Lamp** in **Where's Gert?** if she isn't, or **A Crowd With Picks** in **Hired Killers** if Torkner got here first. **The Meeting** and **What the Party Can Do** in **Who Sold the Wagons** are held here, around the fire.
+As the party comes in, run **The Lamp at the Road's End** in **Big Gert** if Gertrude is with them, **Strangers at the Lamp** in **Where's Gert?** if she isn't, or **A Crowd With Picks** in **Hired Killers** if Torkner got here first. The camp meets around the fire, in **Who Sold the Wagons** or **Nobody Left to Ask**, and then **Show Ivridda**.
 
 > [!hazard]**Somebody Draws a Blade**
 >
@@ -25,7 +25,7 @@ As the party comes in, run **The Lamp at the Road's End** in **Big Gert** if Ger
 > - **Gertrude:** She puts down whatever she's holding and sits on the floor. Nothing gets her to hit a miner.
 > - **The turn:** At the start of round 2, Ivridda rings the bell with a hammer. Everybody in the camp stops at that, unless somebody's dead.
 > - **Another way out:** A character can put their weapon down or back out along the south road. The miners don't follow past the guard's lamp.
-> - **Afterward:** Ivridda has both sides put down what they're holding and hears them anyway. Run **The Meeting**. The party now needs to show her one more thing than it did before.
+> - **Afterward:** Ivridda has both sides put down what they're holding and hears them anyway. Run the meeting. The party now needs to show her one more thing than it did before.
 > - **If a character kills a miner, Molgara or Vundrick:** There's no meeting. The camp drives the party out, and Molgara is believed. If she's the one who died, Vundrick is believed.
 >
 > Dropping a miner to 0 Hit Points with a melee attack and choosing to knock them out isn't a killing. A spell that covers an area very likely is one.
@@ -53,4 +53,4 @@ When Ivridda reaches the bell, read the following aloud:
 > - **Ivridda Believes:** The whole camp is on its feet, Vundrick is held by the fire and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
 > - **Ivridda Isn't Sure:** Nobody leaves the camp before the change of shift, and miners sit watching both bosses. Go on to **Nobody Comes** or **The Raid**.
 
-For the full sequence, refer to **Big Gert**, **Where's Gert?**, **Hired Killers** and **Who Sold the Wagons**.
+For the full sequence, refer to **Big Gert**, **Where's Gert?**, **Hired Killers**, **Who Sold the Wagons**, **Nobody Left to Ask** and **Show Ivridda**.

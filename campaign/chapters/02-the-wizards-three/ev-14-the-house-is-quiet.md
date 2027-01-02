@@ -144,7 +144,7 @@ Alustriel's ring doesn't work until the party is outside the iron door.
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by **Big Gert**, **Where's Gert?**, **Hired Killers** and **Who Sold the Wagons**.
+> - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by every Event at the camp.
 > - **Gertrude Was Told**: a character told her afterward whose the beast was. Read by **The Burned Wagons** Event.
 
 > [!gamemaster]**Next Steps**

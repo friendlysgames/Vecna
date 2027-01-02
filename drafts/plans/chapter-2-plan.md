@@ -48,11 +48,13 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 | 17 | **Big Gert** | The mine | They arrive with Gertrude. The camp is glad to see her. Rockzanna begs her not to say it |
 | 18 | **Where's Gert?** | The mine | They arrive without her. Strangers in a hungry camp, and Rockzanna is the only one left who knows |
 | 19 | **Hired Killers** | The mine | Torkner got there first, and the camp is waiting with picks |
-| 20 | **Who Sold the Wagons** | The mine | Whichever happened: the accusation, and Molgara's answer. Decides between 21 and 22 |
-| 21 | **Nobody Comes** | The mine | No raid. Molgara goes for the props herself, with the night shift behind them |
-| 22 | **The Raid** | The mine | The raid comes, by the low gallery or the main road |
-| 23 | **What They're Owed** | The mine | Whichever happened: the traitors, Torkner's Bargain, Gertrude and Rockzanna |
-| 24 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
+| 20 | **Who Sold the Wagons** | The mine | The meeting with Gertrude. She says it, Molgara answers, and she gives the ten names |
+| 21 | **Nobody Left to Ask** | The mine | The meeting without her. Somebody else says it, and nobody can name the dead |
+| 22 | **Show Ivridda** | The mine | Whichever happened: proof, witnesses, Vundrick, Rockzanna. Decides between 23 and 24 |
+| 23 | **Nobody Comes** | The mine | No raid. Molgara goes for the props herself, with the night shift behind them |
+| 24 | **The Raid** | The mine | The raid comes, by the low gallery or the main road |
+| 25 | **What They're Owed** | The mine | Whichever happened: the traitors, Torkner's Bargain, Gertrude and Rockzanna |
+| 26 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
 
 ## The Sigil half
 
@@ -91,7 +93,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Sril can't find the web** (user ruling, session 12). He overheard in the silk that it answers to Vecna, he was outraged for Lolth, and it was gone. He's the clue that lets the players work out who can see a general, one cell along from Gertrude. He never connects the two himself.
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **The web answers lies (user, session 12).** Silk at Web's Edge hums and glows when somebody knowingly lies within 30 feet: in W8, in W12, and the scrap in W3. The rule is on the facts sheet. The cult thinks that Lolth enjoys it. Silk outside the hall is deaf to anyone who carries the Link. W8 and W12 need a box for the first lie, and W12 one for the first lie that a character tells.
-- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 24 answers that.
+- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 26 answers that.
 
 **Where things go (user rulings, session 12):** scenes happen in events, and fights happen in locations. Scenes in different locations that aren't immediately related go in different events. Every scene in W5 to W12 is written on its event page. The room pages hold layout, checks, treasure, Cover and fights.
 
@@ -375,5 +377,5 @@ At each step I change what you point at and leave the rest alone. There is no po
 - `scripts/writing/check.sh`, `voice_lines.py` and `repeats.py` on every new page, with no exceptions added. Anything doubtful is shown to you.
 - `overlap.py` against your draft and the book. The same check against the removed version (from git, without reading it), so nothing slips back in.
 - `consistency-checker` after Events 3, 13 and 15: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
-- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 24.
+- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 26.
 - `python3 scripts/build-viewer.py`, then `viewer-check.js`.
