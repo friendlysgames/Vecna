@@ -189,14 +189,14 @@ Now that the beast is dead she's going to the mine, with the party or without it
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by **Who Sold the Wagons** Event.
-> - **Gertrude Was Told**: a character told her afterward whose the beast was. Read by **Who Sold the Wagons** Event.
+> - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by **Big Gert**, **Hired Killers** and **Who Sold the Wagons**.
+> - **Gertrude Was Told**: a character told her afterward whose the beast was. Read by **The Burned Wagons** Event.
 
 > [!gamemaster]**Next Steps**
 >
-> Run **Will They Go?** in **Who Sold the Wagons** before the party decides.
+> Run **Will They Go?** in **The Burned Wagons** before the party decides.
 >
-> - **The party sets out for the mine,** tonight or after a night in Sigil: go on with **Who Sold the Wagons**.
+> - **The party sets out for the mine,** tonight or after a night in Sigil: go on with **The Burned Wagons**.
 > - **The party isn't going:** proceed to **What They Say Behind Doors**.
 
 ## Overview

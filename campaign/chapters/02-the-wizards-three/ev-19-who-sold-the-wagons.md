@@ -2,18 +2,13 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs when the party goes to the deep gnomes' mine, whichever Event it comes from. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together, whether the party was welcomed in **Big Gert** or met by a crowd in **Hired Killers**. In this Event, the party can:
 >
-> - Hear what **Gertrude** thinks will happen if she goes alone, and decide whether to go.
-> - Find the burned caravan on the road, and what the caravan master kept in a tin.
-> - Stand with her in front of the whole camp while **Molgara** answers her.
+> - Stand with **Gertrude** in front of the whole camp while **Molgara** answers her.
 > - Show **Ivridda Gemcutter** enough to make her believe it, or fail to.
 >
 > #### Where It Happens
 >
-> - **Will They Go?**, in the passage outside the iron door or in the sanctum: before the party decides.
-> - **The Burned Wagons**, on the road: about twelve miles in.
-> - **The Lamp at the Road's End**, in **M1: The Camp**: when the party arrives.
 > - **The Meeting**, in **M1**: when the bell brings the camp together.
 > - **What the Party Can Do**, in **M1**: when Ivridda turns to them.
 >
@@ -21,298 +16,16 @@
 >
 > | Mark | What it does here |
 > |---|---|
-> | **No Raid** | Nobody is coming, and nobody has told the two bosses |
-> | **The Raid Waits** | The raid gets here a day later |
+> | **No Raid** | It decides which Event follows. If it isn't marked, the party can warn the camp |
 > | **The Traitors' Names** | The party can name Vundrick and Molgara at once |
 > | A paper taken from **W7** | The letter or the list proves it |
 > | **Thulwar Lives** | He's a witness |
 > | **Gertrude Is Free** | She speaks. If she's dead or still at Web's Edge, Thulwar or a character has to |
-> | **A Promise to Gertrude** | She waits to be told when they're leaving |
-> | **Gertrude Was Told** | She asks on the road what else they haven't said |
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
-> | **Torkner's Bargain** | He's waiting down the road for his two. He doesn't come into the camp, and **What They're Owed** has him |
-> | Torkner alive and the house never split | He may get there first |
+> | **Torkner's Bargain** | He's waiting down the road for his two. He isn't at the meeting, and **What They're Owed** has him |
+> | **The Camp Was Warned** | Ivridda needs to be shown one more thing |
 
 Read **The Mine Area Overview** and the **M1** page first.
-
-### Getting There
-
-**Gertrude** and **Thulwar** both know the road. Without either of them, the party needs a map from **W7: Meeting Room**. The mine is twenty miles off, and the walk takes eight hours.
-
-- **The party goes tonight:** It arrives with most of a day to spare. One shift is asleep and the other is down the low gallery. If the meeting ends with nobody running, the party can take a Long Rest at the camp afterward.
-- **The party slept in Sigil first:** It arrives about an hour before the change of shift. That's the hour the two bosses expect the raid.
-- **Gertrude went ahead by herself,** because the party slept in Sigil without **A Promise to Gertrude**: She's sitting beside the road just short of the guard's lamp, and she's been there all day trying to get the words in order. She gets up and walks in with them.
-
-If **No Raid** is marked, nobody is coming, and nobody has told the two bosses. Otherwise the raid leaves Web's Edge in the morning after the party left it and gets to the mine at the change of shift. With **The Raid Waits**, it gets there a day later.
-
-### Will They Go?
-
-Run this before the party decides, in the passage outside the iron door or in the sanctum. If **Gertrude** is alive and with them, and **A Promise to Gertrude** isn't marked, read the following aloud:
-
-> [!readaloud]
-> Gertrude has been looking down the road for some minutes. She turns her eye on you.
->
-> > "I'm going to the mine," says Gertrude. "I'm the one that walked away from it. The fire. They might not... they mightn't take it, off me. Not on my own."
->
-> She gets to her feet.
->
-> > "I'm still going," she says.
-
-She doesn't ask again. If **A Promise to Gertrude** is marked, read the following aloud:
-
-> [!readaloud]
-> Gertrude sits with her back to the rock, where she can see all of you.
->
-> > "Say when," she tells you. "I'm ready when you are."
-
-If Gertrude is dead or still in her cell, and **Thulwar** is with the party, read the following aloud:
-
-> [!readaloud]
-> Thulwar knots a strip of cloth round a blistered foot, with his eyes on the knot.
->
-> > "I'm off home," says Thulwar. "Them two'll say I've had a knock on the head. One digger against two bosses, who're you having?"
-
-Then say plainly to the players that the camp may not believe Gertrude, or Thulwar, without them. If **No Raid** isn't marked, tell them that the raid is still coming and that Gertrude may die there.
-
-#### If the Party Doesn't Go
-
-These rows are for a Gertrude who is alive and free to go.
-
-| From the dungeon | What happens at the mine |
-|---|---|
-| No raid, Thulwar alive | Gertrude is believed in time, and everyone lives |
-| No raid, Thulwar dead | They believe her too late for some of the night shift. She and Rockzanna live |
-| A bad plan, a day late | She gets there in time, and everyone lives |
-| A bad plan, on time | The mine survives, and she dies holding the low gallery |
-| A good plan | The mine falls, and she dies with it |
-
-The plan is the good one if **The Good Plan** is marked. **What They Say Behind Doors** brings the party the news.
-
-### The Burned Wagons
-
-About twelve miles in, the road runs straight through what's left of the caravan. It burned five weeks ago, and ten people died here. The party finds it whether or not anyone with them knows that it's there. Read the following aloud:
-
-> [!readaloud]
-> You smell old smoke some way before you see anything. Three wagons stand nose to tail in the tunnel, burned down to their axles, and the roof above them is black. Bones and scraps of leather lie along both walls, dragged about and chewed. Under what's left of the driver's seat on the first wagon, there's a tin box.
-
-If **Gertrude** is here, read the following aloud:
-
-> [!readaloud]
-> Gertrude walks up to the first wagon and stops. After a while she goes on along the line, very slowly. She stops beside one place on the ground, then another a few steps on. She stops ten times before she reaches the end.
-
-If **Thulwar** is here, read the following aloud:
-
-> [!readaloud]
-> Thulwar stays back from the wagons with his hands tucked under his arms.
->
-> > "This road's shut. That's what we was told," says Thulwar. "Them two said it weren't safe, so nobody come to look."
-
-#### Covering Them
-
-The party can help Gertrude cover the dead with stones. It takes an hour, and they have the time. If any character helps, read the following aloud:
-
-> [!readaloud]
-> Gertrude fits a flat stone in by the shoulder and presses it with her thumb until it stops rocking.
->
-> > "This one slept sitting up. Bad back," she says. "Give us a flat one. He'd want it flat."
-
-If nobody helps, she does one of them by herself while they wait, and then she comes along. There's no mark either way.
-
-> [!exploration]**The Tin Box**
->
-> Any character who looks over the wagons can open the tin. No check is needed. Inside is a folded sheet, browned at the edges, with a long list of flour, oil, salt pork and lamp wick. Under the list are the following lines:
->
-> > *Bring it up on the fifth day of the week, by the low road past the ruins. Keep the day to yourself. Molgara.*
-
-Don't tell the players what it means. If the party starts to leave without opening it and **Gertrude** is here, read the following aloud:
-
-> [!readaloud]
-> Gertrude goes back to the first wagon, gets down on one knee and draws out the tin.
->
-> > "That's the master's. His family ought to have it," she says. She holds the sheet out to the nearest of you. "What's it say? I'm not much at reading."
-
-#### What Else Haven't You Said?
-
-If **Gertrude Was Told** is marked, she asks before they go on. Read the following aloud:
-
-> [!readaloud]
-> Gertrude stays on her knees beside the last heap of stones.
->
-> > "I'm going to stand up in front of them and say I kept something," says Gertrude. "So I'm asking... Before I do it. Is there anything else you've not told me?"
-
-If a character says that there is, and tells her, read the following aloud:
-
-> [!readaloud]
-> She hears all of it with her eye on the ground, and it's a long time before she answers.
->
-> > "All right," she says. "Better I get that down here than up there in front of them."
-
-If a character says that there's nothing, read the following aloud:
-
-> [!readaloud]
-> Gertrude looks at whoever spoke, and goes on looking.
->
-> > "All right," she says. "I'll go on that, then."
-
-If nobody answers, read the following aloud:
-
-> [!readaloud]
-> Gertrude waits. Water drips somewhere up the tunnel. At last she gets to her feet.
->
-> > "I'll walk in front," she says.
-
-Whatever they answer, she stays with them and does everything she would have done.
-
-### The Lamp at the Road's End
-
-The road ends at the camp, where one young miner sits guard with a hammer. If Torkner got here first, skip ahead to **If Torkner Got Here First**. If **Gertrude** is with the party, read the following aloud:
-
-> [!readaloud]
-> A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands. He looks at your boots first, and then his eyes travel all the way up Gertrude.
->
-> > "Big Gert?" says the guard. "No. We had you down as dead. We had the lot of you down as dead!"
-
-If she isn't, read the following aloud:
-
-> [!readaloud]
-> A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands.
->
-> > "Stop there. We're not expecting nobody," says the guard. "What've you come for?"
-
-> [!social]**The Woman Who Does the Props**
->
-> Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, and Gertrude's friend.
->
-> She talks fast, takes things out of your hands and tells you off because she likes you. She's asked after Gertrude every shift for five weeks.
->
-> - **Wants:** For nobody to look at her, and then not to have been a coward.
-> - **Knows:** That two of the bosses are Lolth's, since she's the one who found it out.
-> - **Won't say:** That she told Gertrude. A long silence gets it out of her, or somebody naming her.
-
-#### Rockzanna Comes at a Run
-
-If **Gertrude** is here, read the following aloud:
-
-> [!readaloud]
-> A gnome woman with wooden wedges stuck through her belt comes running round the fire, shoving people out of her way.
->
-> > "Where've you been? Look at the state of you!" says the woman. "What's done that to your wrists? Have you walked all that way on that ankle? Sit down before you fall on somebody, you daft great sod!"
->
-> > "Rockzanna," says Gertrude. She has to try again. "You're... all right."
->
-> > "Course I'm all right, I've been here, haven't I?" says Rockzanna, and she grabs two of Gertrude's fingers to have a look at the wrist.
-
-Then read the following aloud:
-
-> [!readaloud]
-> Rockzanna looks up into Gertrude's eye, and the scolding stops. She pulls the big hand down and drops her voice so that only those of you close by can hear.
->
-> > "No. Don't you do it," says Rockzanna. "I can see it on you. They'll know who told you, Gert. Who else do you sit with? Please. You promised me."
->
-> > "I won't say who," says Gertrude.
->
-> > "That's no bloody good, is it?" Rockzanna whispers. "They can count."
-
-This is where the players learn that Rockzanna asked for the promise, if they didn't know.
-
-If Gertrude is dead, read the following aloud:
-
-> [!readaloud]
-> A gnome woman with wooden wedges stuck through her belt comes running round the fire. She looks past each of you, back up the road.
->
-> > "Where's Gert? Big girl, one eye, brings the salt," she says. "Have you seen her? Is she behind you?"
-
-If a character tells her, read the following aloud:
-
-> [!readaloud]
-> Rockzanna listens with her mouth a little open. When you've finished, she pulls a wedge from her belt, looks at it and pushes it back.
->
-> > "Who did that strap up?" she says sharply, and seizes the nearest one on your pack. "It's through the wrong hole, it'll have your shoulder off. Hold still. ... Did she go quick?"
-
-If nobody answers and **Thulwar** is here, read the following aloud:
-
-> [!readaloud]
-> Thulwar steps out from beside you and takes hold of the woman's arm.
->
-> > "She's dead, Rockzanna. Big Gert," says Thulwar. "I'm sorry. I've not got a better way of putting it."
-
-If nobody answers and he isn't here, read the following aloud:
-
-> [!readaloud]
-> She waits, looking from face to face. Then she turns round without a word and goes back to the fire, where she stands with her back to you.
-
-If Gertrude is alive in her cell at Web's Edge, a character can tell her that. Rockzanna wants to know how thick the door is and who's got the key.
-
-> [!social]**The Man Who Picks the Crews**
->
-> Vundrick (Svirfneblin, he/him) :: A warm, chatty boss who has a nickname for everybody.
->
-> He talks while he walks and plays for time when he's cornered. He serves Lolth, and he has come to love the place.
->
-> - **Wants:** For it to stop. He hasn't decided how.
-> - **Knows:** The plan, the side tunnel and what the marks on his list were for.
-> - **Won't say:** Any of that. It comes out if somebody tells him what it was for, whose the beast was or that Torkner's dead.
-
-Read the following aloud. If Gertrude isn't with the party, leave out the nickname and what he says about her weight.
-
-> [!readaloud]
-> A broad gnome ambles over with a steaming tin cup, and his whole face opens up.
->
-> > "Gatepost! Bloody hell, look at you. Where's the rest of you gone?" says the gnome. "Get this down you. It's mostly water, mind, we've all been on short."
-
-When a character or **Gertrude** says that there's something to tell everybody, read the following aloud:
-
-> [!readaloud]
-> His cup stops halfway to her.
->
-> > "To everybody? Well... now, look, you've only just got in," he says. "No? All right, stay put. I'll fetch Molgara, she'll want to hear it."
->
-> He's off across the cave before anyone can answer, slopping the cup as he goes.
-
-> [!exploration]**Watching Him Go**
->
-> Any character who watches him and makes a successful DC 13 Wisdom (Insight) check sees that he's frightened and that he isn't surprised.
->
-> - **Has read the names:** The character automatically succeeds.
-
-#### Thulwar Comes Home
-
-If **Thulwar Lives** is marked and he's here, read the following aloud. Leave out his cousin if the cousin is dead.
-
-> [!readaloud]
-> Somebody by the pot shrieks his name. Miners crowd round Thulwar and his cousin, grabbing their shoulders and thumping their backs. Across the cave Vundrick has stopped dead. He watches Thulwar walk in, and all the color goes out of his face.
-
-Vundrick called off the search for the two of them. This is the worst moment of his day.
-
-#### Ringing the Bell
-
-Once Vundrick has gone, **Gertrude** reaches over and rings the bell herself. Without her, Thulwar does it. With neither, Ivridda comes to see who the strangers are and has it rung. It brings everybody who isn't down the gallery, about twenty-five people.
-
-Vundrick comes back behind Molgara. Go to **The Meeting**.
-
-#### If a Character Goes to Ivridda First
-
-A character can take this to **Ivridda** in private. She won't hear it that way. Read the following aloud:
-
-> [!readaloud]
-> A stocky gnome woman at the pay stone watches your mouth all the way through, frowning.
->
-> > "What? Say them names again," she says, far too loud. "No. Don't tell me. You'll say it to their faces. Somebody get on that bell!"
-
-Go to **The Meeting**.
-
-#### If Torkner Got Here First
-
-This happens if Ker-arach is dead, Torkner is alive, the house never split, **Torkner's Bargain** isn't marked and the party slept in Sigil. He came in under one of the false faces that the camp knows. He told the two bosses that the beast is dead and that there's no raid, and he's gone to wait down the road. Molgara has since told the camp that Gertrude sold the wagons and is coming back with hired killers to rob the store.
-
-Use the following box for the arrival, and skip the boxes above for the guard, Rockzanna and Vundrick. If Gertrude isn't with the party, leave her name out of what Molgara says.
-
-> [!readaloud]
-> Every lamp in the cave has been turned up high. The miners are on their feet around the fire, shoulder to shoulder, and several of them have picks in their hands. Nobody says hello. At the edge of the crowd, two big gnomes are holding a woman back by the arms while she kicks at their shins.
->
-> > "Stop there, please, Gertrude," says a neat gnome woman beside the bell. "That's near enough. You can say what you've come to say from where you are."
-
-The woman being held is **Rockzanna**, and the neat one is **Molgara**. The camp is harder to convince, and **What the Party Can Do** says by how much. Go to **The Meeting**.
 
 ### The Meeting
 
@@ -334,8 +47,8 @@ Gertrude speaks first, Molgara answers, and then Ivridda asks the party what it 
 >
 > She's level, polite and useful. She grants what's true on the other side before anything else, and she never raises her voice.
 >
-> - **Wants:** To get to the change of shift with the camp quiet, and to find out who talked.
-> - **Knows:** The plan, the side tunnel and the day the wagons were coming.
+> - **Wants:** To get to the change of shift with the camp quiet, whether or not she still expects the raid, and to find out who talked.
+> - **Knows:** The plan, the side tunnel and the day the wagons were coming. Her figures for the dead come from the run sheets she signs and from what Gertrude has just said. After **Hired Killers**, she also knows that there's no raid.
 > - **Won't say:** Whom she serves. She never owns to it before she's lost.
 
 > [!social]**The One Who Came Back**
@@ -368,9 +81,9 @@ If she doesn't know which two, read the following aloud:
 >
 > > "Somebody down here found something out," says Gertrude. "Two of your three bosses are the Spider Queen's. They mean to kill whoever won't go over. I was told, and I kept it quiet. Then my own lot walked into a fire."
 >
-> The gnome woman from the pay stone shoves to the front.
+> Ivridda shoves to the front.
 >
-> > "Which two?" says Ivridda loudly. "Don't you tell the floor. Look at all three of us and say it."
+> > "Which two?" she says loudly. "Don't you tell the floor. Look at all three of us and say it."
 >
 > > "I don't know which," says Gertrude. She looks at Vundrick, then at Molgara, and last and longest at Ivridda. "Two of you."
 
@@ -451,13 +164,14 @@ Finally, read the following aloud:
 
 Ivridda needs to be shown two things. Count each row below once.
 
-- **Torkner got here first:** She needs three.
+- **The Camp Was Warned** is marked: She needs one more.
 - **Somebody drew a blade:** She needs one more than she otherwise would.
 
 | What they do | What it counts for |
 |---|---|
 | Show her the letter or the list from **W7** | All of it. She believes at once |
 | Ask who knew what day the wagons were coming | One |
+| After **Hired Killers**, ask how the needle man knew | One |
 | Show her the order from the tin box | One more. Shown without asking first, it counts for both |
 | Thulwar says what he heard | One |
 | Tell Vundrick what his nine were for, whose the beast was or that Torkner's dead | One, and mark **Vundrick Breaks** |
@@ -497,6 +211,21 @@ Read the following aloud:
 > > "I did," says Molgara, without any fuss. "I order the stores, so I set the day. The caravan master had it too, and he's dead."
 >
 > By the pot, the woman with the ladle is counting something off on her fingers. A man behind her has started doing the same.
+
+#### How Did the Needle Man Know?
+
+This applies only if the party came through **Hired Killers**. Nobody has been up that road, yet he knew that the wagons had burned and that ten were dead. A character has to ask it aloud at the meeting, even if somebody raised it before the bell. Read the following aloud:
+
+> [!readaloud]
+> Ivridda watches your mouth until you've finished. Then she swings round on the pay stone to face the bell.
+>
+> > "This needle man. Who is he?" says Ivridda. "Molgara, you buy off him."
+>
+> > "He's been coming here for three years, every couple of months," says Molgara. "I've always paid him on the day."
+>
+> An old man by the fire has been frowning into his bowl. He looks up.
+>
+> > "He's the one brought you, though," says the old man. "You and Vundrick, the pair of you. I had to shift my bunk."
 
 #### The Order From the Tin
 
@@ -673,8 +402,6 @@ If the party came tonight, it can take a Long Rest here before the change of shi
 
 ### What Each Choice Closes
 
-- **Sleep in Sigil first:** The party is rested, but the change of shift is an hour off, and Torkner may have got there first.
-- **Leave the tin shut with Gertrude dead or gone:** The order stays on the road, and the party has one thing fewer to show.
 - **Name Rockzanna:** She never gets to stand up by herself.
 - **Draw a blade:** Ivridda wants more from them. A death ends any chance of being believed.
 - **Fail to convince Ivridda:** Both bosses are still loose in the camp, with people watching them.
