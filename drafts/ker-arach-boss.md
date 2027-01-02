@@ -193,8 +193,8 @@ Each phase is a complete stat block with its own Hit Points, and damage doesn't 
 
 ## The hall
 
-- **Size.** A cavern 100 feet square and 50 feet high. The web is a round sheet 60 feet across that fills the middle of it, with strands down to the floor here and there. The floor is bare rock.
-- **The four anchor lines** run from the edge of the web to a stalagmite in each corner, as thick as a man's leg (AC 15; HP 20; Immunity to Poison and Psychic damage).
+- **Size (changed to fit the map, session 12).** A cavern about 190 feet long from north to south, 65 feet wide and 50 feet high. The web is a round sheet 60 feet across that stretches from wall to wall in the north half, with strands down to the floor here and there. The floor is bare rock.
+- **The four anchor lines** run from the edge of the web to the rock at its four corners: northwest beside W8's hidden door, southwest beside W9's doors, and northeast and southeast on the far wall, as thick as a man's leg (AC 15; HP 20; Immunity to Poison and Psychic damage).
 - **Lies.** When anyone knowingly tells a lie aloud in the hall, the whole web hums and gives off a pale light. This only draws Ker-arach's attention. It doesn't trigger Twitch, because nobody has touched the silk. Once the web has fallen, nothing happens.
 - **When a line is destroyed,** the whole web lurches. Ker-arach takes 10 (3d6) Bludgeoning damage and is on the ground. Until the end of its next turn, it can't use Climb Away or Spiderling Breath, and its Multiattack makes one Claw attack fewer.
 - **When the fourth is destroyed,** phase 1 ends, whatever Hit Points it had left.

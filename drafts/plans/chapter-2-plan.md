@@ -244,6 +244,17 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 
 **Fights:** the council without Fernitha is 180 (Bloody), with her 295. After a split, Jolera and Torkner are 120 against a party of 248 or more, a little under Bruising.
 
+### The Sacred Web Hall, with W9 to W12 (outline approved by the user, session 12)
+
+- **The hall follows the map.** It's long and runs north to south. The web fills the north half. W8's hidden door opens beside one of the four lines, W9's doors open at the foot of the web with the bell beside them, and W11 opens at the far south end on bare rock.
+- **Sent to Feed It:** Ylellith knows that they're strangers, lets them bring the meal as far as the web, and then shrieks.
+- **Each ally does one simple thing a round,** with no stat block to run. Gertrude strikes, or carries people out if **Gertrude Knows**. The demon does what its order says.
+- **The web falls:** the secrets spill out, and Ylellith hears whom they were for. The beast vanishes for her.
+- **Raina's is the last voice.** Frightened, fast, keeps adding things to sell, to a man in gloves who only wanted to know the night of the rite. A clue, and no powerful secret.
+- **When the beast dies,** nobody with the Link feels its pull for a moment.
+- **The captives:** three drow, a duergar and two deep gnomes from Rockzanna's mine. **Pell Undergate** (new) knows Gertrude. The camp was still standing when they were taken.
+- **Afterward:** the heap of bones, Tasha's piece of the beast, and the council a minute away if the house hasn't split. Alustriel's ring takes them home from anywhere.
+
 ### Gertrude
 
 She is in the first cell, and she can fight, vouch for the party's Findings, or wait until it's over. Her secret opens to kindness, never to a bargain. After the hall she is going to the mine, with the party or without it.
