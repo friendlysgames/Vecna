@@ -16,7 +16,8 @@
 >
 > - **The Lamp at the Road's End:** when the party arrives.
 > - **Rockzanna Comes at a Run:** as soon as she hears.
-> - **Thulwar Comes Home:** if he's with them, before Vundrick goes for Molgara.
+> - **Thulwar Comes Home:** if he's with them.
+> - **Vundrick's Cup:** after that.
 > - **Ringing the Bell:** when Vundrick has gone for Molgara.
 > - **If a Character Goes to Ivridda First:** at any time before the bell.
 >
@@ -36,7 +37,7 @@ The road ends at the camp, where one young miner sits guard with a hammer. Read 
 > [!readaloud]
 > A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands. He looks at your boots first, and then all the way up Gertrude.
 >
-> > "Big Gert?" says the guard. "No. We had you down as dead. We had the lot of you down as dead!"
+> > "Big Gert?" says the guard. "No. We thought you'd turned back. We had the lot of you down as never coming!"
 
 > [!social]**The Woman Who Does the Props**
 >
@@ -74,6 +75,17 @@ Let the players get a word in if they want one. Then read the following aloud:
 
 This is where the players learn that Rockzanna asked for the promise, if they didn't know.
 
+#### Thulwar Comes Home
+
+If **Thulwar Lives** is marked and he's here, read the following aloud. Leave out his cousin if the cousin is dead.
+
+> [!readaloud]
+> Somebody by the pot shrieks his name. Miners crowd round Thulwar and his cousin, grabbing their shoulders and thumping their backs. Across the cave, a broad gnome with a tin cup has stopped dead. He stares at Thulwar, and all the color goes out of his face.
+
+The broad gnome is Vundrick, who called off the search for the two of them. This is the worst moment of his day.
+
+#### Vundrick's Cup
+
 > [!social]**The Man Who Picks the Crews**
 >
 > Vundrick (Svirfneblin, he/him) :: A warm, chatty boss who has a nickname for everybody.
@@ -104,16 +116,7 @@ When a character or **Gertrude** says that there's something to tell everybody, 
 >
 > Any character who watches him and makes a successful DC 13 Wisdom (Insight) check sees that he's frightened and that he isn't surprised.
 >
-> - **Has read the names:** The character automatically succeeds.
-
-#### Thulwar Comes Home
-
-If **Thulwar Lives** is marked and he's here, read the following aloud. Leave out his cousin if the cousin is dead.
-
-> [!readaloud]
-> Somebody by the pot shrieks his name. Miners crowd round Thulwar and his cousin, grabbing their shoulders and thumping their backs. Across the cave, a broad gnome with a tin cup has stopped dead. He stares at Thulwar, and all the color goes out of his face.
-
-The broad gnome is Vundrick, who called off the search for the two of them. This is the worst moment of his day.
+> - **Has read the names, or heard Thulwar name the two bosses:** The character automatically succeeds.
 
 #### Ringing the Bell
 
@@ -143,7 +146,7 @@ A character can take this to **Ivridda** in private. She won't hear it that way.
 >
 > > "What? Say that again," she says, far too loud. "No. Don't tell me. You'll say it to their faces. Somebody get on that bell!"
 
-Go back to **Ringing the Bell**.
+Go back to **Ringing the Bell**. She's at the pay stone already, so leave out the second sentence of the bell box.
 
 > [!gamemaster]**Next Steps**
 >
@@ -151,7 +154,7 @@ Go back to **Ringing the Bell**.
 
 ## Overview
 
-Gertrude walks into a camp that had given her up for dead.
+Gertrude walks into a camp that had given up on her.
 
 ## Summary
 
