@@ -446,7 +446,7 @@ The party can leave while Ker-arach is alive, by any of the three ways in. **If 
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Read by **The Mine** and **What They Say Behind Doors** Events.
+> - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Mark **No Raid** as well, since the nine miners were promised to the beast. Read by **The Mine** and **What They Say Behind Doors** Events.
 > - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by **The Mine** Event.
 > - **A Piece of the Beast**: a character has taken a fang or the end of a leg. Read by **What They Say Behind Doors** Event.
 > - **Gertrude Was Told**: a character told her afterward whose the beast was. Read by **The Mine** Event.

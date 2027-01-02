@@ -240,7 +240,7 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 
 **Event 12, One Name Short.** Fernitha stops flirting in the middle of a word. Her secret. What she offers: leaving the fight, keeping Ylellith busy, or getting Gertrude out. She can't take the silk to Zariel, who is against Vecna and would see nothing, so she asks a character to sign a statement. The catch is a line that lets Zariel call the signer to Avernus once, to say it again in person (**Called to Witness**, read by Chapter 8). She explains it if she's asked, and it can be struck out for half the help. Rudolph can't sign: he has a contract open already. Oganath's message, if Rudolph is alone with her. Exposing her costs an ally in Chapters 8 and 10. If that happens before she has the name, Zariel never gets it. If the party turns on her afterward, she has the name and any signed page, and she still goes home with them, but nobody in Avernus will help the party.
 
-**The mine has three endings:** the raid never leaves, it leaves with a bad plan (late or not), or it leaves with a good one.
+**The mine:** there's no raid if the cult is split, Ker-arach is dead or Jolera is dead (user, session 12). Otherwise it leaves with a bad plan (late or not) or a good one. The event reads the outcomes of the whole dungeon.
 
 **Fights:** the council without Fernitha is 180 (Bloody), with her 295. After a split, Jolera and Torkner are 120 against a party of 248 or more, a little under Bruising.
 

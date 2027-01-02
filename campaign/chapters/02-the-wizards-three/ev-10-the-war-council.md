@@ -581,13 +581,13 @@ Without the handwriting, nobody believes it, and she's amused. **Cover** doesn't
 
 ### What Each Choice Closes
 
-- **Point out all three faults:** The raid is a good one, and the miners pay for it.
+- **Point out all three faults:** The raid is a good one, and the miners pay for it if it ever leaves.
 - **Talk them into waiting:** The mine gets a day's grace, and the raid goes as planned or mended.
 - **Carry Torkner's message:** Jolera is grateful, and Makubli's help is gone.
 - **Warn Shiroktu with proof:** The twins stay behind.
 - **Buy from Fernitha:** Their answers are written down for somebody else to read.
 - **Expose her:** They lose her for good, with whatever she could have done for them later.
-- **Kill Jolera:** There's no raid.
+- **Kill Jolera:** There's no raid. There's none either if the cult splits or Ker-arach dies.
 
 > [!gamemaster]**Event Outcomes**
 >
@@ -595,7 +595,7 @@ Without the handwriting, nobody believes it, and she's amused. **Cover** doesn't
 >
 > - **The Good Plan**: the council has mended all three faults. Read by **The Mine** Event.
 > - **The Raid Waits**: the raid goes a day late. Read by **The Mine** Event.
-> - **No Raid**: Jolera is dead, or the cult has split. Read by **The Mine** Event.
+> - **No Raid**: Jolera is dead, the cult has split or Ker-arach is dead. Read by **The Mine** Event.
 > - **The Traitors' Names**: the party has read Vundrick and Molgara on the papers. Read by **The Mine** Event.
 > - **Sent to Feed It**: Jolera has asked them to take a meal to the hall, and they agreed. Read by **The Sacred Web Hall** Event.
 > - **Shiroktu Is Warned**: she knows who spoiled the plan. Read by **Whose Web It Is** and **The Mine** Events.
