@@ -64,7 +64,7 @@ All folder and slug names are **illustrative until the content exists**. Folders
 1. **The event before decides.** It marks the outcome, and its Next Steps names the event for each one. A table never reads the version that it didn't get.
 2. **Each version is a whole event** with its own title, DM's Summary, boxes, Overview and Summary. What both need is written in both, fitted to the moment. Neither says "as in the other event".
 3. **They meet again.** The next event says that it happens whichever one was played, and it handles what's left of the difference with a line or a box. In Ember that's **The Smoke Clears**.
-4. **The test is the scene, not the wording.** If the place, the mood or what the party does there is different, separate them. If it's the same conversation with a few other lines, or the same fight with one person missing, keep it in one event and give each outcome its own box under its own heading.
+4. **The test is the scene, not the wording.** If the place, the mood or what the party does there is different, separate them. If it's the same conversation with a few other lines, or the same fight with one person missing, keep it in one event and give each outcome its own box under its own heading. **A scene with its central person and the same scene without them are two scenes** (user, session 12, on Gertrude's homecoming).
 5. **The flowchart shows the fork** and where it closes.
 
 ---

@@ -2,13 +2,13 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when the party arrives and nobody there has been warned about them. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when the party arrives with **Gertrude** and nobody there has been warned about them. In this Event, the party can:
 >
 > - See Gertrude meet the friend she thought she'd lost.
 > - Learn who asked her to keep quiet.
 > - Meet **Vundrick**, and see him take fright.
 >
-> If Torkner got here first, use **Hired Killers** instead.
+> If she isn't with them, use **Where's Gert?** instead. If Torkner got here first, use **Hired Killers**.
 >
 > #### Where It Happens
 >
@@ -26,25 +26,17 @@
 > |---|---|
 > | **The Traitors' Names** | The party knows what Vundrick is before he opens his mouth |
 > | **Thulwar Lives** | The camp gets him back |
-> | **Gertrude Is Free** | She's here. If she's dead, somebody has to tell Rockzanna |
 
 Read **The Mine Area Overview** and the **M1** page first.
 
 ### The Lamp at the Road's End
 
-The road ends at the camp, where one young miner sits guard with a hammer. If **Gertrude** is with the party, read the following aloud:
+The road ends at the camp, where one young miner sits guard with a hammer. Read the following aloud:
 
 > [!readaloud]
 > A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands. He looks at your boots first, and then all the way up Gertrude.
 >
 > > "Big Gert?" says the guard. "No. We had you down as dead. We had the lot of you down as dead!"
-
-If she isn't, read the following aloud:
-
-> [!readaloud]
-> A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands.
->
-> > "Stop there. We're not expecting nobody," says the guard. "What've you come for?"
 
 > [!social]**The Woman Who Does the Props**
 >
@@ -58,7 +50,7 @@ If she isn't, read the following aloud:
 
 #### Rockzanna Comes at a Run
 
-If **Gertrude** is here, read the following aloud:
+Read the following aloud:
 
 > [!readaloud]
 > A gnome woman with wooden wedges stuck through her belt comes running round the fire, shoving people out of her way.
@@ -82,34 +74,6 @@ Let the players get a word in if they want one. Then read the following aloud:
 
 This is where the players learn that Rockzanna asked for the promise, if they didn't know.
 
-If Gertrude isn't with the party, read the following aloud:
-
-> [!readaloud]
-> A gnome woman with wooden wedges stuck through her belt comes running round the fire. She looks past each of you, back up the road.
->
-> > "Where's Gert? Big girl, one eye, brings the salt," she says. "Have you seen her? Is she behind you?"
-
-If Gertrude is dead and a character tells her, read the following aloud:
-
-> [!readaloud]
-> The woman listens with her mouth a little open. When you've finished, she pulls a wedge from her belt, looks at it and pushes it back.
->
-> > "Who did that strap up?" she says sharply, and seizes the nearest one on your pack. "It's through the wrong hole, it'll have your shoulder off. Hold still. ... Did she go quick?"
-
-If Gertrude is dead, nobody answers and **Thulwar** is here, read the following aloud:
-
-> [!readaloud]
-> Thulwar steps out from beside you and takes hold of the woman's arm.
->
-> > "She's dead, Rockzanna. Big Gert," says Thulwar. "I'm sorry. I've not got a better way of putting it."
-
-Otherwise, if nobody answers her, read the following aloud:
-
-> [!readaloud]
-> She waits, looking from face to face. Then she turns round without a word and goes back to the fire, where she stands with her back to you.
-
-If Gertrude is alive in her cell at Web's Edge, a character can tell her that. Rockzanna wants to know how thick the door is and who's got the key.
-
 > [!social]**The Man Who Picks the Crews**
 >
 > Vundrick (Svirfneblin, he/him) :: A warm, chatty boss who has a nickname for everybody.
@@ -120,7 +84,7 @@ If Gertrude is alive in her cell at Web's Edge, a character can tell her that. R
 > - **Knows:** The plan, the side tunnel and what the marks on his list were for.
 > - **Won't say:** Any of that. It comes out if somebody tells him what it was for, whose the beast was or that Torkner's dead.
 
-Read the following aloud. If Gertrude isn't with the party, leave out the nickname and what he says about her weight.
+Read the following aloud:
 
 > [!readaloud]
 > A broad gnome ambles over with a steaming tin cup, and his whole face opens up.
@@ -153,7 +117,7 @@ The broad gnome is Vundrick, who called off the search for the two of them. This
 
 #### Ringing the Bell
 
-Once Vundrick has gone, **Gertrude** reaches over and rings the bell herself. Without her, Thulwar does it. With neither, Ivridda comes to see who the strangers are and has it rung. It brings everybody who isn't down the gallery, about twenty-five people.
+Once Vundrick has gone, **Gertrude** reaches over and rings the bell herself. It brings everybody who isn't down the gallery, about twenty-five people.
 
 When the bell has been rung, read the following aloud:
 
@@ -187,8 +151,8 @@ Go back to **Ringing the Bell**.
 
 ## Overview
 
-The party reaches a mining camp that gave its food caravan up for lost.
+Gertrude walks into a camp that had given her up for dead.
 
 ## Summary
 
-We got to the mine. They'd given up on the caravan, and now the whole camp has to hear what happened to it.
+We got to the mine. They'd given up on the caravan, and on Gertrude with it, and she has something to tell them.

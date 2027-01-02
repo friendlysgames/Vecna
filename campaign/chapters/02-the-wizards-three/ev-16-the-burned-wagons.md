@@ -173,7 +173,8 @@ Whatever they answer, she stays with them and does everything she would have don
 > [!gamemaster]**Next Steps**
 >
 > - **Torkner got there first:** proceed to **Hired Killers**. This happens if Ker-arach is dead, Torkner is alive, the house never split and the party slept in Sigil.
-> - **Anything else:** proceed to **Big Gert**.
+> - **Otherwise, with Gertrude:** proceed to **Big Gert**.
+> - **Otherwise, without her:** proceed to **Where's Gert?**.
 > - **The party isn't going:** proceed to **What They Say Behind Doors**.
 
 ## Overview

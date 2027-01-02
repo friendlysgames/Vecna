@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together, whether the party was welcomed in **Big Gert** or met by a crowd in **Hired Killers**. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together, whether the party arrived in **Big Gert**, **Where's Gert?** or **Hired Killers**. In this Event, the party can:
 >
 > - Stand with **Gertrude**, or speak in her place, in front of the whole camp while **Molgara** answers.
 > - Show **Ivridda Gemcutter** enough to make her believe it, or fail to.
@@ -315,7 +315,7 @@ A character who speaks up for her makes a DC 15 Charisma (Persuasion) check. A c
 > [!exploration]**Being Heard**
 >
 > - **Says that they've been the only one left alive:** The character automatically succeeds.
-> - **Helped cover the dead on the road, or talked with Gertrude in her cell:** The character has Advantage on this check.
+> - **Helped cover the dead on the road, talked with Gertrude in her cell, or put food in the camp's pot:** The character has Advantage on this check.
 
 On a success, read the following aloud. If Gertrude isn't here, leave out the second sentence.
 
@@ -344,7 +344,7 @@ If a character names her as the one who told Gertrude, read the following aloud.
 
 Nobody has to name her. She stands up by herself in either of these cases:
 
-- The party says nothing. Let the silence run for a while first.
+- The party says nothing. Let the silence run for a while first. If **The Salt Came Home** is marked, she doesn't wait for a silence, and gets up as soon as Ivridda has asked the party what it's got.
 - The party has done everything it means to do, and Ivridda still needs more. Run this before you decide how Ivridda answers.
 
 Read the following aloud. If Gertrude isn't here, end the speech at "frightened".
