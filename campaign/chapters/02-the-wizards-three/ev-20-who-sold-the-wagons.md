@@ -15,6 +15,7 @@
 > All of it is in **M1**, around the fire.
 >
 > - **The Meeting:** when the bell brings the camp together.
+> - **Rockzanna Gets Up:** when Gertrude has refused to say who told her.
 > - **Proving It:** when Ivridda turns to the party, or sooner if a character tries it.
 >
 > #### What This Event Reads
@@ -31,7 +32,7 @@ Read **The Mine Area Overview** and the **M1** page first.
 
 ### The Meeting
 
-Gertrude speaks first, Molgara answers, and then Ivridda turns to the party. Let Molgara's speech land before you ask the players for anything.
+Gertrude speaks first, Molgara answers, Rockzanna gets up, and then Ivridda turns to the party. Let Molgara's speech land before you ask the players for anything.
 
 > [!social]**The Woman Whose Claim It Is**
 >
@@ -142,12 +143,48 @@ That's the order they fell in, from the front of the line back. Then read the fo
 >
 > > "No," says Gertrude. "You can have me for a liar."
 
-Finally, read the following aloud:
+#### Rockzanna Gets Up
+
+Skip this if a character has named her. Otherwise she gets up straight away. Nobody has to ask her, and there's no silence to wait out.
+
+> [!social]**The Woman on the End of the Bunk**
+>
+> Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, who got Gertrude to promise.
+>
+> - **Wants:** Gertrude not called a liar.
+> - **Knows:** That Molgara and Vundrick are Lolth's, because she found it out herself.
+> - **Won't say:** Nothing now. Gertrude keeping quiet for her has got it out of her.
+
+Read the following aloud:
 
 > [!readaloud]
-> Ivridda has sat down on the pay stone. She thinks for a long while with her eyes on Molgara, and then she finds you.
+> Rockzanna gets up off the end of a bunk. She walks out to Gertrude, takes hold of two of her fingers and turns the wrist over to the light.
 >
-> > "Right. You lot. What've you got?" says Ivridda. "And don't tell it me. Tell it who it's about."
+> > "Has nobody put anything on these?" says Rockzanna. "It's me she won't say. I found it out about Molgara and Vundrick, they're the Spider Queen's, and I told her, and I had her swear. So you can pack in looking at her like that."
+>
+> Gertrude pulls at her hand, but Rockzanna hangs on.
+>
+> > "No," says Gertrude. "Don't, Rockzanna. You asked me to... I was doing it."
+
+Then read the following aloud:
+
+> [!readaloud]
+> Molgara hears it all with her hands folded, and her face softens.
+>
+> > "Thank you, Rockzanna. I've been worried about whoever it was," says Molgara. "When we've done here, will you come by the stores? We'll go through it, just the two of us, and you can take as long as you like."
+
+Play this as it sounds. She has the name she's been after all night, and she's kind about it. Rockzanna doesn't explain that it was watching Gertrude that got her up, and you shouldn't have her say so. Nobody cheers.
+
+Mark **Rockzanna Stood Up**.
+
+#### Over to the Strangers
+
+Read the following aloud:
+
+> [!readaloud]
+> Ivridda has Rockzanna say her piece again. She sits on the pay stone and chews it over with her eyes on Molgara, and then she finds you.
+>
+> > "That's her saying it and Gert saying it," says Ivridda, far too loud. "Saying's not showing, though. What've you lot got? And don't hand it me, go and stand in front of whoever it's against."
 
 ### Proving It
 
@@ -266,7 +303,8 @@ Molgara has stopped explaining herself, and nobody stops her in time. End the Ev
 ### What Each Choice Closes
 
 - **Ask Vundrick to tell Gertrude himself, or show a paper:** The camp is convinced at once. **Show Ivridda** doesn't happen.
-- **Name Rockzanna:** She never gets to stand up by herself.
+- **Name Rockzanna before she gets up:** She never gets to stand up by herself.
+- **Keep her name to yourselves:** She puts herself forward once Gertrude has refused.
 - **Draw a blade:** Run **Somebody Draws a Blade** on the **M1** page. A death ends the meeting.
 
 > [!gamemaster]**Event Outcomes**
@@ -276,6 +314,7 @@ Molgara has stopped explaining herself, and nobody stops her in time. End the Ev
 > - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
+> - **Rockzanna Stood Up**: she put herself forward. Read by **Show Ivridda** and **What They're Owed**.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
 > [!gamemaster]**Next Steps**

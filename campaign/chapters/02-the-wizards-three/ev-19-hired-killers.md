@@ -20,6 +20,7 @@
 > - **Vundrick's Cup:** after Rockzanna's shouting.
 > - **Thulwar Comes Out in Front:** when he's sent, or after Vundrick's cup if nobody sends him.
 > - **Ivridda Wants to Know:** when the other scenes are done.
+> - **A Bad Bit of Roof:** when Rockzanna has been let go.
 >
 > #### What This Event Reads
 >
@@ -129,7 +130,7 @@ Don't explain it to the players if they don't ask.
 >
 > - **Wants:** Gertrude gone home before she says anything.
 > - **Knows:** That two of the bosses are Lolth's, because she found it out herself.
-> - **Won't say:** That she told Gertrude. Here, with the whole camp listening, nothing gets it out of her.
+> - **Won't say:** That she told Gertrude. Here, with the whole camp listening, nothing gets it out of her. At the meeting, it's somebody keeping quiet for her that does it: Gertrude, or the party if Gertrude isn't there.
 
 If **Gertrude** is with the party, read the following aloud:
 
@@ -278,6 +279,26 @@ Then read the following aloud. If nobody is holding Rockzanna, leave out the sec
 > > "I'll hear this properly, Molgara," says Ivridda. "And let go of Rockzanna, she's got work. What're you hanging off her for? You, get on that bell."
 >
 > Rockzanna shakes out her arms and drops onto the end of a bunk. As the bell starts to clang, Vundrick goes to the pot and fills another cup.
+
+### A Bad Bit of Roof
+
+Run this while the bell is still going and people are climbing out of their bunks. Nobody else can hear her over it.
+
+If **Gertrude** is with the party, read the following aloud:
+
+> [!readaloud]
+> Rockzanna is up again almost at once. She comes over with a wooden wedge in her hand, stops close beside you and squints up at the roof.
+>
+> > "Shift along, you're stood under a cracked bit," says Rockzanna. Her eyes stay on the rock. "I wasn't shutting Gert up for them. D'you think I want them knowing what she's got? I couldn't even take it to Ivridda, she'd have had me bawling it in their faces, and then Vundrick puts me down the far end on my tod."
+
+If she isn't, read this instead:
+
+> [!readaloud]
+> Rockzanna is up again almost at once. She comes over with a wooden wedge in her hand, stops close beside you and squints up at the roof.
+>
+> > "Shift along, you're stood under a cracked bit," says Rockzanna. Her eyes stay on the rock. "And if you've got anything on anybody here, don't go taking it to Ivridda on the quiet. There isn't a quiet with her. She'll have it yelled in their faces, and one of them says who works the far end by themselves. Why d'you think I've kept my trap shut?"
+
+She doesn't stay to be asked anything. She's back among the bunks before the bell stops, and the meeting starts.
 
 ### What Each Choice Closes
 

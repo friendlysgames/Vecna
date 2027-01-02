@@ -18,6 +18,7 @@
 > - **You've Done for Her:** when the bell stops.
 > - **Somebody Has to Say It:** when the party has answered the charge, or failed to.
 > - **Molgara Answers:** after the accusation.
+> - **Who Told You?:** partway through her answer, if a character made the accusation.
 > - **Ivridda Turns to Them:** when the party has had its say about the offer.
 > - **Proving It:** from then on, or sooner if a character finds the way.
 >
@@ -147,7 +148,46 @@ If Rockzanna spoke, read the following aloud as well:
 > [!readaloud]
 > > "Rockzanna's worn out, and she's missing her friend," says Molgara. "I'll sit with her when we've done. Nobody's to hold this against her."
 
+#### Who Told You?
+
+Run this if a character made the accusation and the party heard Gertrude's secret, so that it knows who told her. Otherwise go to **The Offer**.
+
+> [!social]**The One Who Got the Promise**
+>
+> Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, listening to strangers being asked to give her up.
+>
+> - **Wants:** Not to have somebody else answering for her.
+> - **Knows:** That Molgara and Vundrick are Lolth's, because she found it out herself.
+> - **Won't say:** That she told Gertrude, until the party is asked who told them and doesn't give her name.
+
+Read the following aloud:
+
+> [!readaloud]
+> Molgara stays where she is and looks you over with some interest.
+>
+> > "You'd never set foot in here before tonight," says Molgara. "So who told you a thing like that about us? And if it was Gertrude, who told her?"
+
+Let the players answer. If a character gives her name, run **Naming Rockzanna** in **Show Ivridda**. If they give any other answer, or none, read the following aloud:
+
+> [!readaloud]
+> The young miner's pick is creeping up off the rock again. Rockzanna shoves through from the bunks, takes him by the elbows and swings him round to face the wall.
+>
+> > "Point that over there before you stick somebody," says Rockzanna. "And leave these buggers be. It was me told Gert about those two, me, and I made her swear she'd sit on it."
+
 Then read the following aloud:
+
+> [!readaloud]
+> Molgara takes her time before she answers.
+>
+> > "Rockzanna. Thank you," says Molgara. "I can see how frightened you've been. Nobody's laying a finger on you while I'm stood here, and I'll walk you to your bunk myself when this is done."
+
+Play this as it sounds. She has the name she's been after all night, and she's kind about it. Rockzanna doesn't explain what got her up, which was hearing somebody hold her name back for her, and you shouldn't have her say so. Nobody cheers.
+
+Mark **Rockzanna Stood Up**.
+
+#### The Offer
+
+Read the following aloud:
 
 > [!readaloud]
 > Molgara turns round to you, and she speaks as politely as she would to a guest.
@@ -308,7 +348,9 @@ End the Event here. A character who goes after her is right behind her when the 
 
 ### What Each Choice Closes
 
-- **Accuse the bosses:** Rockzanna doesn't stand up here. She can still do it in **Show Ivridda**.
+- **Accuse the bosses:** Rockzanna doesn't make the accusation for them.
+- **Hold her name back when Molgara asks for it:** She puts herself forward.
+- **Name Rockzanna before she gets up:** She never gets to stand up by herself.
 - **Leave the accusation alone:** Rockzanna makes it, and the party can no longer name her or keep her out of it.
 - **Accept the offer:** The party is out of the way by the lamp, and the store stays shut unless somebody speaks up.
 - **Get the store opened, or show a paper:** Both bosses are exposed at once, and **Show Ivridda** isn't run.
@@ -322,7 +364,8 @@ If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
 >
 > - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes** and **What They're Owed**.
 > - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes** and **What They're Owed**.
-> - **Rockzanna Stood Up**: she made the accusation herself. Read by **Show Ivridda** and **What They're Owed**.
+> - **Rockzanna Stood Up**: she put herself forward. Read by **Show Ivridda** and **What They're Owed**.
+> - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
 
 > [!gamemaster]**Next Steps**
 >

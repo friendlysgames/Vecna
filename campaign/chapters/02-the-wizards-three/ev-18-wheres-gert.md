@@ -135,7 +135,7 @@ If a character does, read the following aloud:
 >
 > - **Wants:** To hear that Gertrude is all right, and then to learn what these people know.
 > - **Knows:** That two of the bosses are Lolth's, since she's the one who found it out.
-> - **Won't say:** That she told Gertrude. Before the meeting, the most she does is let on to the party, well away from the others.
+> - **Won't say:** That she told Gertrude. Before the meeting, the most she does is let on to the party, well away from the others. There, hearing the party asked for her name and seeing them hold it back gets it out of her (**Who Told You?** in **Nobody Left to Ask**).
 
 Somebody has told her that there are strangers off the road. Read the following aloud:
 
@@ -214,6 +214,12 @@ If a character shows that the party knows about the two bosses, read the followi
 >
 > > "Am I fuck," says the woman with the wedges. "There was two of us knew. You know where the other one's got to."
 
+> [!qna]**Why didn't you tell Ivridda?**
+>
+> She looks over her shoulder at the pay stone.
+>
+> > "Tell her how? She can't hear a thing unless you're yelling it, and then she wants it over again with whoever it's about stood right by you. Have you seen who chalks up the shifts? Vundrick does. One week on my own down the far end, that's all he'd need."
+
 #### If They Don't Know What She Means
 
 Use this if the party asks what she's talking about, says that Gertrude told them nothing or doesn't answer.
@@ -248,7 +254,7 @@ Gertrude's small sack of good salt, with a bit of red thread round its neck, was
 > [!readaloud]
 > The woman with the wedges sees the red thread and stops in the middle of a word. She has her hand out before the sack is anywhere near her.
 >
-> > "Give it here, you've got it dangling by the neck," she says. "What's holding that, one turn of thread? Do you want it all over the floor, you daft sod?"
+> > "Hold it from the bottom, will you?" she snaps. "Bloody hell, that's the good salt."
 >
 > She weighs it once in her palm, pushes it down inside her shirt and laces the shirt up tight over it.
 
@@ -361,7 +367,7 @@ If a character draws a blade at any point, use **Somebody Draws a Blade** on the
 ### What Each Choice Closes
 
 - **Give Rockzanna the salt:** At the meeting she won't wait for a silence before she stands up.
-- **Keep the salt back:** She only stands up once the party has fallen quiet or run out of things to show.
+- **Keep the salt back:** She waits until she's left with no choice: the party holding back her name when asked for it, falling quiet or running out of things to show.
 - **Promise to keep her name out:** Naming her at the meeting breaks it, and then she never gets to stand up by herself.
 - **Leave the wagons unmentioned:** The camp hears it first at the meeting, with both bosses there.
 - **Take it to Ivridda first:** She won't decide anything in private, and the bell rings at once.

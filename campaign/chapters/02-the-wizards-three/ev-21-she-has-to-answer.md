@@ -19,6 +19,7 @@
 > - **Gertrude Answers:** when the party has had its say about the charge.
 > - **Ten Dead:** when it has had its say about her answer.
 > - **Who Told You?:** straight after the names.
+> - **Rockzanna Gets Up:** when Gertrude has refused, even to clear herself.
 > - **Ivridda Turns to Them:** after that.
 > - **Proving It:** when she has, or sooner if a character tries it.
 >
@@ -184,6 +185,14 @@ Read the following aloud:
 
 The names don't win the room over. Let the silence last before you go on.
 
+> [!exploration]**The Bunk**
+>
+> Any character who looks Rockzanna's way during the silence and makes a successful DC 13 Wisdom (Insight) check sees that she's the one Gertrude is protecting.
+>
+> - **Has heard Gertrude's secret in the cells:** The character automatically succeeds.
+
+If a character names Rockzanna, here or at an earlier stop, run **Naming Rockzanna** in **Show Ivridda**. Then skip **Who Told You?** and **Rockzanna Gets Up**.
+
 ### Who Told You?
 
 Read the following aloud:
@@ -198,25 +207,49 @@ Read the following aloud:
 > > "Even if it would clear you?" asks Molgara.
 >
 > > "I said I wouldn't," says Gertrude. "Ask me about the road. I'll tell you anything you like about the road."
->
-> At the end of her bunk, Rockzanna has her eyes on the floor between her boots, and she keeps them there.
 
-> [!exploration]**The Bunk**
->
-> Any character who looks Rockzanna's way and makes a successful DC 13 Wisdom (Insight) check sees that she's the one Gertrude is protecting.
->
-> - **Has heard Gertrude's secret in the cells:** The character automatically succeeds.
+### Rockzanna Gets Up
 
-If a character names Rockzanna, run **Naming Rockzanna** in **Show Ivridda** now.
+Go straight on. Nobody has made her, and there's no silence to wait out.
+
+> [!social]**The Woman Who Shouted at Her**
+>
+> Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, who told Gertrude a little while ago, at the top of her voice, that she didn't know anything.
+>
+> - **Wants:** To take that back, now that Gertrude is being blamed for ten deaths.
+> - **Knows:** That Molgara and Vundrick are Lolth's, because she found it out herself.
+> - **Won't say:** Nothing now. Gertrude turning down the chance to clear herself has got it out of her.
+
+Read the following aloud:
+
+> [!readaloud]
+> Rockzanna gets up from her bunk. She walks across, catches the loose end of one of Gertrude's hide wraps and starts winding it back on.
+>
+> > "You've got this trailing, you'll go arse over tit," says Rockzanna, without looking up. "And I was talking shit before. She's not muddled. I told her Molgara and Vundrick were the Spider Queen's, I made her swear, then I hollered at her to go home so she'd keep it."
+>
+> > "Rockzanna," says Gertrude. "I hadn't said. I... I hadn't."
+
+Then read the following aloud:
+
+> [!readaloud]
+> Molgara waits for Rockzanna to tie off the wrap.
+>
+> > "That was brave, and I'm glad I know," says Molgara gently. "Five weeks is a long while to be frightened of people you see every shift. Will you come and sit by me, where I can look after you?"
+>
+> Rockzanna stays by Gertrude's shin.
+
+Play this as it sounds. She has the name she's been after all night, and she's kind about it. Rockzanna doesn't explain that it was watching Gertrude that got her up, and you shouldn't have her say so. Nobody cheers.
+
+Mark **Rockzanna Stood Up**.
 
 ### Ivridda Turns to Them
 
 Read the following aloud:
 
 > [!readaloud]
-> Ivridda has Gertrude go through the last part again, and watches every word of it. Then she sits with her chin stuck out for some while, until she finds your faces.
+> Ivridda has Rockzanna say the whole of it again, and watches every word. Then she sits with her chin stuck out for some while, until she finds your faces.
 >
-> > "I can't get to the bottom of it off them two," says Ivridda. "You walked in with her, so you've had her longer than I have tonight. What've you got that'll settle it? If it's about somebody stood here, go and get in front of 'em first."
+> > "That's two of them saying it," says Ivridda. "I want something I can see. You walked in with Gert, so what've you got that'll settle it? If it's about somebody stood here, go and get in front of 'em first."
 
 ### Proving It
 
@@ -326,7 +359,8 @@ Molgara has stopped explaining herself, and nobody stops her in time. She's into
 
 - **Speak up for Gertrude:** That character has had their say. The check in **Show Ivridda** is made on these words.
 - **Open the pay book, or show a paper:** The camp is convinced at once. **Show Ivridda** doesn't happen.
-- **Name Rockzanna:** She never gets to stand up by herself.
+- **Name Rockzanna before she gets up:** She never gets to stand up by herself.
+- **Keep her name to yourselves:** She puts herself forward once Gertrude has refused.
 - **Draw a blade:** Run **Somebody Draws a Blade** on the **M1** page. A death ends the meeting.
 
 > [!gamemaster]**Event Outcomes**
@@ -336,6 +370,7 @@ Molgara has stopped explaining herself, and nobody stops her in time. She's into
 > - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Vundrick Breaks**: mark it only if the list was shown. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
+> - **Rockzanna Stood Up**: she put herself forward. Read by **Show Ivridda** and **What They're Owed**.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
 > [!gamemaster]**Next Steps**
