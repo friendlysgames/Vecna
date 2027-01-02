@@ -228,7 +228,7 @@ Ten minutes after the party first came into **W1**, the two finish, nod and leav
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Makubli's Word**: the party took her side, or she owes them. Read by **The Cells** Event.
+> - **Makubli's Word**: the party took her side, or she owes them. Read by **The Judge on the Door** Event.
 > - **Torkner's Word**: the party took his side. Read by **The War Council** Event.
 
 > [!gamemaster]**Next Steps**

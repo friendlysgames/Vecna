@@ -16,7 +16,7 @@ When the party first comes in, read the following aloud:
 
 A character marked **The Link Is Gone** doesn't hear the hum, so leave that part of the last sentence out for that player.
 
-When somebody comes near, run **Maaltok's Door** in **The Cells** Event. If a character tells him that the web is Vecna's, run **Telling Maaltok Whose It Is** there.
+When somebody comes near, run **Maaltok's Door** in **The Judge on the Door** Event. If a character tells him that the web is Vecna's, run **Telling Maaltok Whose It Is** there.
 
 > [!exploration]**The Keys**
 >
@@ -45,7 +45,7 @@ On a failure, read the following aloud. A character who tells him the truth has 
 >
 > **Ending it**
 >
-> - **They let him go:** He drops the keys and the trident, walks out through **W1** and tells nobody. **Cover** doesn't move. If a character asks him one thing first, he answers. **Maaltok's Door** in **The Cells** Event has what he knows.
+> - **They let him go:** He drops the keys and the trident, walks out through **W1** and tells nobody. **Cover** doesn't move. If a character asks him one thing first, he answers. **Maaltok's Door** in **The Judge on the Door** Event has what he knows.
 > - **They say no, or attack him:** He fights to the death. If the party does nothing with the offer for a round, he takes that as a no.
 > - **He dies:** His body melts, and he wakes in the Abyss.
 > - **Afterward:** Nobody from the council ever comes down to see him, so he isn't missed.
@@ -77,4 +77,4 @@ If the party lets him go, read the following aloud:
 > - **Maaltok Defects:** The keys are on the floor, the barred door stands open and his trident leans on the wall.
 > - **He has left or died:** The keys are on the floor.
 
-For the full sequence, refer to **The Cells** Event.
+For the full sequence, refer to **The Judge on the Door** Event.
