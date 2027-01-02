@@ -146,7 +146,7 @@ When Fernitha leaves, read the following aloud:
 >
 > **Creatures:** **Jolera Hartoph** (**Assassin**) and **Torkner** (**Mage**). It's a little under Bruising for four characters of level 11.
 >
-> **Ylellith** (**Yochlol**) is here too. Whoever of **Grottenelle**, **Makubli** and the twins is standing holds her off at the east end of **W8**, and she doesn't reach the party. A glabrezu on Grottenelle's side fights with them, unless it's going into the great hall with the party. **Fernitha** takes neither side here, and **One Name Short** has what she does.
+> **Ylellith** (**Yochlol**) is here too. Whoever of **Grottenelle**, **Makubli** and the twins is standing holds her off at the east end of **W8**, and she doesn't reach the party. A glabrezu on Grottenelle's side fights with them, unless it's going into the great hall with the party. **Fernitha** takes neither side here, and **The Name** in **One Name Short** has what she does.
 >
 > - **Jolera** never surrenders. She goes for the one who lost sight first, which is Shiroktu, whose attention is on Ylellith, and she talks gently to her the whole time. A Shiroktu who drops to 0 Hit Points can be saved as her brother can, under **Saving Bromtok** in **Whose Web It Is**.
 > - **Torkner** casts *Fireball* where it catches two or more of the party and none of his own side. Otherwise he attacks the nearest character. With **Torkner's Word**, he attacks the character who carried his message, or who took his side in the shrine, before anyone else.
