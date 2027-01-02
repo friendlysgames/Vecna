@@ -293,3 +293,25 @@ Tired and dry, with about a quarter as many words as her brother. She skips the 
 **Shiroktu could be mistaken for:** Grottenelle (practical, no polish), but Grottenelle counts and feels things aloud before she'll say what's wrong, and Shiroktu only says what's wrong.
 
 *Jolera, Bromtok and Shiroktu were approved by the user (session 12).*
+
+## Raina Kairls
+
+Approved by the user as heard in **The Sacred Web Hall** Event (session 12). She's the clerk who sold the night and place of the rite to a man in gloves, and she's only ever heard as a voice in the web.
+
+She's frightened and talks high and very quick, in short bursts. She sells. Every time she thinks that she hasn't offered enough, she adds one more thing, and she gives some of it away for nothing. She laughs at things that aren't funny. She asks a question and takes it back before anyone can answer. Her grammar is a town clerk's at home, loose and ordinary.
+
+- **Under pressure:** she offers more, and faster.
+- **Never:** threatens, bargains upward, says outright that she's afraid, or draws attention to the gloves. They come up in passing.
+
+**Could be mistaken for:** nobody else in the chapter. She's the only one who hurries.
+
+## Thulwar Seamfinder
+
+Approved by the user as heard in **The Sacred Web Hall** Event (session 12). A deep gnome digger from Rockzanna's mine, taken nine days before with his cousin.
+
+He's dry and worn out. The practical question comes first and the thanks come later, if he remembers. He says terrible things in the same flat way as ordinary ones and doesn't stop to let anybody feel sorry for him. His sentences are short, his grammar is a working man's ("them two bosses", "I heard 'em"), and he calls Gertrude "Big Gert".
+
+- **Under pressure:** he gets shorter and looks for something useful to do.
+- **Never:** makes a fuss, makes a speech, asks to be avenged, or jokes to cheer people up.
+
+**Could be mistaken for:** Torkner (sour, a workman's complaints), but Torkner minds how he's been treated, and Thulwar only reports it.
