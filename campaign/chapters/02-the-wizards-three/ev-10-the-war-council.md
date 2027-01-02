@@ -593,15 +593,15 @@ Without the handwriting, nobody believes it, and she's amused. **Cover** doesn't
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Good Plan**: the council has mended all three faults. Read by **The Raid** Event.
-> - **The Raid Waits**: the raid goes a day late. Read by **The Raid** Event.
-> - **No Raid**: Jolera is dead, the cult has split or Ker-arach is dead. Read by **Who Sold the Wagons** Event.
+> - **The Good Plan**: the council has mended all three faults. Read by **The Burned Wagons** and **The Raid** Events.
+> - **The Raid Waits**: the raid goes a day late. Read by **The Burned Wagons** and **The Raid** Events.
+> - **No Raid**: Jolera is dead, the cult has split or Ker-arach is dead. Read by **The Burned Wagons** and **Who Sold the Wagons** Events.
 > - **The Traitors' Names**: the party has read Vundrick and Molgara on the papers. Read by **Who Sold the Wagons** Event.
 > - **Sent to Feed It**: Jolera has asked them to take a meal to the hall, and they agreed. Read by **The Sacred Web Hall** Event.
 > - **Shiroktu Is Warned**: she knows who spoiled the plan. Read by **Whose Web It Is** and **The Raid** Events.
 > - **Written Down**: Fernitha has a true answer on paper. Read by Chapter 8.
 > - **Fernitha Exposed**: the council knows what she did. Read by **One Name Short**, Chapter 8 and Chapter 10.
-> - **Gertrude Is Free**: the party bought her out of her cell. Read by **The Sacred Web Hall**, the two Events after it and **Who Sold the Wagons**.
+> - **Gertrude Is Free**: the party bought her out of her cell. Read by **The Sacred Web Hall**, the two Events after it and every Event at the mine.
 > - **Finding: The Web Isn't Lolth's** and **Finding: Four Anchor Lines**: read by **The Sacred Web Hall** Event.
 
 > [!gamemaster]**Next Steps**

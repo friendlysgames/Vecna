@@ -460,9 +460,9 @@ Mark **Finding: Four Anchor Lines**.
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Gertrude Is Free**: her shackles are off and her cell is unlocked. Read by **The Sacred Web Hall**, the two Events after it and **Who Sold the Wagons**.
+> - **Gertrude Is Free**: her shackles are off and her cell is unlocked. Read by **The Sacred Web Hall**, the two Events after it and every Event at the mine.
 > - **Gertrude Knows**: she can't perceive the beast or its web. Read by **The Sacred Web Hall** Event.
-> - **A Promise to Gertrude**: a character has promised to go to the mine. Read by **The House Is Quiet**, **Run for the Door** and **Who Sold the Wagons** Events.
+> - **A Promise to Gertrude**: a character has promised to go to the mine. Read by **The House Is Quiet**, **Run for the Door** and **The Burned Wagons** Events.
 > - **Sril Believes**: he has turned against the beast. Read by **Whose Web It Is** Event.
 > - **Finding: It Keeps Some Prey Alive**, **Finding: It Feels the Web**, **Finding: The Web Isn't Lolth's** and **Finding: Four Anchor Lines**: read by **The Sacred Web Hall** Event.
 > - **A powerful secret**: Gertrude's silence, on the party's list.

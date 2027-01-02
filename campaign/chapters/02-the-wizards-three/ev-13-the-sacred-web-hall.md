@@ -341,7 +341,7 @@ The party can leave while Ker-arach is alive, by any of the three ways in. **If 
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Mark **No Raid** as well, since the nine miners were promised to the beast. Read by **Who Sold the Wagons** and **What They Say Behind Doors** Events.
+> - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Mark **No Raid** as well, since the nine miners were promised to the beast. Read by **The Burned Wagons** and **What They Say Behind Doors** Events.
 > - **A Piece of the Beast**: a character has taken a fang or the end of a leg. Read by **What They Say Behind Doors** Event.
 > - **The Man in Gloves**: the party has heard Raina. Read by **What They Say Behind Doors** Event.
 
@@ -349,7 +349,7 @@ The party can leave while Ker-arach is alive, by any of the three ways in. **If 
 >
 > - **The Cult Is Split** is marked, or everybody on the council is dead or gone: proceed to **The House Is Quiet**.
 > - **Anything else:** the council has heard the beast die. Proceed to **Run for the Door** at once.
-> - **The party left while Ker-arach was alive:** return to **Among the Faithful** if it's still in the house. If it has gone to the mine, proceed to **Who Sold the Wagons**.
+> - **The party left while Ker-arach was alive:** return to **Among the Faithful** if it's still in the house. If it's going to the mine, proceed to **The Burned Wagons**.
 
 ## Overview
 

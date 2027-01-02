@@ -6,14 +6,14 @@
 >
 > Bunks are cut into the walls in rows. In the middle is a long cooking fire with a big pot. Near it are the flat stone where the pay is counted and a bell on a post. The store has a locked door, and **Molgara** keeps the key.
 >
-> If Torkner got here before the party, use the arrival box for that in **Who Sold the Wagons** instead of the one below.
+> If Torkner got here before the party, use the first box in **Hired Killers** instead of the one below.
 
 > [!readaloud]
 > The road opens into a wide, round cave, with lamps burning on hooks all the way round it. Bunks are cut into the walls in rows, one above another, and blankets and boots hang out of most of them.
 >
 > A long fire runs down the middle under a big black pot, and the place smells of smoke and thin soup. Small gray people are mending straps and picking through baskets of stone, and their clothes hang loose on them. Beside the fire there's a flat stone, a bell on a post and a heavy door with a lock on it. On the far side, a low tunnel leads away to the north.
 
-Run **The Lamp at the Road's End** in the **Who Sold the Wagons** Event as the party comes in. **The Meeting** and **What the Party Can Do** are held here, around the fire.
+Run **The Lamp at the Road's End** in the **Big Gert** Event as the party comes in, or **A Crowd With Picks** in **Hired Killers**. **The Meeting** and **What the Party Can Do** in **Who Sold the Wagons** are held here, around the fire.
 
 > [!hazard]**Somebody Draws a Blade**
 >
@@ -48,8 +48,8 @@ When Ivridda reaches the bell, read the following aloud:
 
 > [!gamemaster]**What Changes Here**
 >
-> - **No Raid:** Nobody is coming up either tunnel. Molgara doesn't know it and goes on waiting, which leads to **Nobody Comes**.
+> - **No Raid:** Nobody is coming up either tunnel. Molgara waits for the change of shift all the same, either because she still expects the raid or because Torkner has told her that she'll have to do it herself. That leads to **Nobody Comes**.
 > - **Ivridda Believes:** The whole camp is on its feet, Vundrick is held by the fire and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
 > - **Ivridda Isn't Sure:** Nobody leaves the camp before the change of shift, and miners sit watching both bosses. Go on to **Nobody Comes** or **The Raid**.
 
-For the full sequence, refer to the **Who Sold the Wagons** Event.
+For the full sequence, refer to **Big Gert**, **Hired Killers** and **Who Sold the Wagons**.

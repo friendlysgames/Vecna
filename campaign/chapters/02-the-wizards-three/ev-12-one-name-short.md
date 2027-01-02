@@ -429,7 +429,7 @@ If the party attacks her or tells the cult about her after she's given them the 
 > - **Called to Witness**: a character has signed the page with the last line in. Read by Chapter 8.
 > - **Fernitha's Word**: the party parted from her without a quarrel. Read by Chapters 8 and 10.
 > - **Ylellith Is Held**: Fernitha is keeping Ylellith busy. Read by **Whose Web It Is** and **The Sacred Web Hall** Events.
-> - **Gertrude Is Free**: Fernitha has walked her out of the house. Read by **The Sacred Web Hall**, the two Events after it and **Who Sold the Wagons**.
+> - **Gertrude Is Free**: Fernitha has walked her out of the house. Read by **The Sacred Web Hall**, the two Events after it and every Event at the mine.
 > - **Finding: Four Anchor Lines** and **Finding: It Keeps Some Prey Alive**: read by **The Sacred Web Hall** Event.
 > - **Written Down**: struck if the party takes the pages back. Read by Chapter 8.
 > - **Fernitha Exposed**: the party has turned on her. Read by Chapters 8 and 10.
