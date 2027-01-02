@@ -443,7 +443,7 @@ Once **Sril Believes** is marked, he tells them about the web as soon as somebod
 
 Mark **Finding: Four Anchor Lines**.
 
-- **At the council:** He'll say it in front of everybody if the party takes him there. Until then he can wait in his cell without a sound. **The War Council** Event reads **Sril Believes**.
+- **At the council:** He'll say it in front of everybody if the party takes him there. Until then he can wait in his cell without a sound. **Whose Web It Is** Event reads **Sril Believes**.
 - **The great hall:** He still can't feel the web, so if he goes in, he walks into it.
 - **Secrets:** He can't keep one. Whatever a character tells him, he tells the next of the faithful that he meets.
 - **Afterward:** When the beast is dead, he goes back to Lolth and tells everybody what was done in her house.
@@ -463,7 +463,7 @@ Mark **Finding: Four Anchor Lines**.
 > - **Gertrude Is Free**: her shackles are off and her cell is unlocked. Read by **The Sacred Web Hall** and **The Mine** Events.
 > - **Gertrude Knows**: she can't perceive the beast or its web. Read by **The Sacred Web Hall** Event.
 > - **A Promise to Gertrude**: a character has promised to go to the mine. Read by **The Mine** Event.
-> - **Sril Believes**: he has turned against the beast. Read by **The War Council** Event.
+> - **Sril Believes**: he has turned against the beast. Read by **Whose Web It Is** Event.
 > - **Finding: It Keeps Some Prey Alive**, **Finding: It Feels the Web**, **Finding: The Web Isn't Lolth's** and **Finding: Four Anchor Lines**: read by **The Sacred Web Hall** Event.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
