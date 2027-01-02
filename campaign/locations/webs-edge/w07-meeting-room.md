@@ -76,7 +76,7 @@ The council's scenes are in **The War Council** Event. Run **What They Hear** if
 >
 > At **Raised**, **Makubli**, **Torkner**, **Grottenelle** and **Maaltok** are here as well, unless they've died, left or changed sides. The **Glabrezu** is with them if **The Demon Came**, unless **The Demon Goes With Them** is marked.
 >
-> Four characters of level 11 can't win this fight. The cult chases them no farther than **W4** and **W5**. The ways to the great hall through **W9** and **W11** stand empty.
+> Four characters of level 11 can't win this fight. The cult chases them no farther than **W4** and **W5**, unless Ker-arach is dead. Then it chases them to the iron door, as **Run for the Door** has it. The ways to the great hall through **W9** and **W11** stand empty.
 
 If the party hasn't met the council before this, call each of them by their looks until somebody says a name. When the fight starts, read the following aloud:
 

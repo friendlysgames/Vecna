@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Exploration Event occurs in **W12: Sacred Web Hall** the moment that Ker-arach dies, when the house hasn't split and somebody on the council is still alive. In this Event, the party must:
+> This Exploration Event occurs in **W12: Sacred Web Hall** the moment that Ker-arach dies, when the house hasn't split and somebody on the council is still alive and there. In this Event, the party must:
 >
 > - Get to the iron door, about 250 feet away, before the council gets to them.
 > - Decide who carries whom, and what gets left behind.
@@ -13,16 +13,18 @@
 >
 > - **One Minute**, in **W12: Sacred Web Hall**: as the beast stops moving.
 > - **The Way Out**, through **W11**, **W5** and **W1**: when the party leaves the hall.
-> - **Outside**, in the passage beyond the iron door: when the party is through it.
+> - **Still in Her Cell**, in **W5: Guardian Chamber**: on the way past, if Gertrude hasn't been freed.
+> - **Outside**, in the passage beyond the iron door: when the party is through it. **The Captives** and **Gertrude** follow there.
 >
 > #### What This Event Reads
 >
 > | Mark | What it does here |
 > |---|---|
 > | **Grottenelle Knows** | She holds the north way, so the council can come only by **W9** |
-> | **Gertrude Is Free** | She can carry everybody the characters can't |
+> | **Gertrude Is Free** | She can carry everybody the characters can't. If it isn't marked, she's still in her cell |
 > | **Maaltok Defects** | He isn't with the council |
 > | **The Demon Came** | The glabrezu comes with the council, unless it went into the hall with the party |
+> | **A Promise to Gertrude** | She waits for the party if it sleeps in Sigil first |
 
 ### One Minute
 
@@ -31,7 +33,7 @@ Read the following aloud as the beast stops moving:
 > [!readaloud]
 > Somewhere to the north, a shout goes up, and a second voice answers it. A pair of iron doors scrapes open, and you hear a great many feet running on stone.
 
-The council arrives in one minute, everybody who's still alive and in the house, all of them armed. If they had gone to bed, they've gone to **W7** for their weapons first, so they come from the north all the same. They come by **W9**'s doors, and by **W8**'s too unless Grottenelle is holding the north way for the party. They'll see strangers standing over their goddess's dead beast, and talking won't help.
+The council arrives in one minute, everybody who's still alive and in the house, all of them armed. Anyone who had gone to bed has been to **W7** for weapons first, so everybody comes from the north. They come by **W9**'s doors, and by **W8**'s too unless Grottenelle is holding the north way for the party. They'll see strangers standing over their goddess's dead beast, and talking won't help.
 
 Tell the players how far it is to the iron door, and that they can't tell how long they have. Then ask what each character does.
 
@@ -41,8 +43,8 @@ Tell the players how far it is to the iron door, and that they can't tell how lo
 | **Carry a captive** | The captives can't walk yet. Each character can carry one and still keep up, and one character can carry both deep gnomes. Gertrude can carry everybody who's left |
 | **Cut off a piece of the beast** | One action. They still get out in time |
 | **Search the big heap** | The whole minute. The council reaches the hall as the character finishes |
-| **Stand and fight** | Use **The Council at Raised** on the **W7** page, fought here |
-| **Nothing** | The council comes in, and the fight is here |
+| **Stand and fight** | Use **The Council at Raised** on the **W7** page, fought here. Four characters can't win it. They can break off at any time through **W11**, and then the council is right behind them |
+| **Nothing** | The council comes in, and it's the same fight |
 
 Any captives who are left behind are in the council's hands. The cult takes back the drow and kills the others.
 
@@ -51,27 +53,42 @@ Any captives who are left behind are in the council's hands. The cult takes back
 When the party leaves the hall, read the following aloud:
 
 > [!readaloud]
-> You run past the heap of bones and along the passage with the noise coming after you. The guard's cave is empty. Behind you somebody screams, and the running stops. They've found it.
+> The heap of bones goes past, and then the long passage, with the noise coming on behind you. The guard's cave is empty. Back in the great hall somebody screams, and the running stops.
 
-Then read the following aloud:
+If **Gertrude Is Free** isn't marked and she's alive, run **Still in Her Cell** now. Otherwise the southeast doors of **W1: False Front** are next. They open from this side with a push. Read the following aloud:
 
 > [!readaloud]
 > The long cave with the wagons is ahead of you, and the iron door is in its far wall. Behind you the running starts again, a good deal faster.
 
 If Maaltok is still at his post in **W5: Guardian Chamber**, leave out the sentence about the guard's cave. He stands aside for anybody who's carrying something and running, and he tells nobody which way they went.
 
-If a character stopped for the heap, the council is right behind. The party gets to the iron door if a character takes an action in **W1: False Front** to pull the double doors shut and drag a broken wagon against them. No check is needed. Otherwise the council catches them in **W1**, and the fight is there.
+If a character stopped for the heap, the council is right behind. The party gets to the iron door if a character takes an action in **W1: False Front** to pull the southeast doors shut and drag a broken wagon against them. No check is needed. Otherwise the council catches them in **W1**, and the fight is there.
+
+#### Still in Her Cell
+
+Read the following aloud:
+
+> [!readaloud]
+> Across the cave, past the door of iron bars, somebody is pulling at a chain as hard as they can.
+
+It's Gertrude. She heard the beast die, and she can hear the council coming. The keys are on the bench here if Maaltok has gone north, and on the floor if he has left or died. If he's still at his post, he holds them out to the first character who asks.
+
+- **Somebody goes in for her:** One character can unlock her cell and her shackles and get her out in time, as long as nobody searched the heap. She can run, but her legs are stiff from the chains and she carries nobody. Mark **Gertrude Is Free**.
+- **Somebody goes in after the heap was searched:** The council catches them here, in **W5**. She's out of the cell by the end of round 1.
+- **Nobody goes:** The pulling goes on behind them until the doors shut. The council has nothing left to feed her to, and it kills her. Gertrude is dead.
+
+Then go on to the doors of **W1**, as above.
 
 ### Outside
 
 The iron door opens from inside with a push. When the party is through, read the following aloud:
 
 > [!readaloud]
-> The door swings shut, and the noise stops as if it had been cut off. There's bare rock in front of you, and the passage is dark and cold and perfectly quiet.
+> The door swings shut, and all the noise from the house stops with it. Where the door was, you can only see bare rock. The passage is dark, cold and very quiet.
 
-The council gets as far as the door and doesn't open it. It has just lost its beast to people that it can't count, and nobody wants to be first into the dark. The party is safe in the passage for an hour. After that, people come out to look.
+The council follows as far as the door and doesn't open it. It has just lost its beast, it doesn't know how many killers are out there, and nobody wants to be first into the dark. The party is safe in the passage for an hour. After that, people come out to look.
 
-Here Alustriel's ring works. It takes one action, and everybody within 10 feet can go through the portal. If the party leaves for Sigil before the captives can talk, they come round in the sanctum instead. Use the same boxes there, and leave out the question that Thulwar asks Gertrude about what she's doing.
+Alustriel's ring works out here. It takes one action, and everybody within 10 feet can go through the portal. If the party leaves for Sigil before the captives can talk, they come round in the sanctum instead. Use the same boxes there, and leave out the question that Thulwar asks Gertrude about what she's doing.
 
 #### The Captives
 
@@ -138,7 +155,7 @@ If Thulwar is alive and Gertrude isn't here, read the following aloud:
 >
 > > "Vundrick and Molgara," says Thulwar. "Been there years. I'd have lent either one my pick."
 
-Mark **Thulwar Lives**.
+If Thulwar is alive when the captives come round, mark **Thulwar Lives**.
 
 If Thulwar's bunch burned, was drunk dry or was killed by the demon, he's dead. If Gertrude carried his body out, read the following aloud:
 
@@ -162,10 +179,11 @@ Now that the beast is dead she's going to the mine, with the party or without it
 
 ### What Each Choice Closes
 
-- **Leave a captive:** That person is dead, or back with the cult.
+- **Leave a captive, or leave Gertrude in her cell:** That person is dead, or back with the cult. Without Gertrude or Thulwar, the party needs a map from **W7** to find the mine.
 - **Search the heap:** The party has the gold and the council at its heels.
 - **Stand and fight:** It's the whole council, and the party has just fought Ker-arach.
-- **Use the ring at once:** Everybody is safe, and the party won't be at the mine tonight.
+- **Use the ring at once:** Everybody is safe, and the party won't be at the mine tonight. It gets there just before tomorrow's change of shift, when the two bosses expect the raid.
+- **Tell Gertrude:** She's angry, but now she knows that the party can be honest with her. At the mine she'll ask them to be honest again.
 
 > [!gamemaster]**Event Outcomes**
 >
@@ -185,4 +203,4 @@ The beast is dead, the whole house has heard it die, and the way out is a long o
 
 ## Summary
 
-We ran for the iron door with the cult behind us, and the people from the web on our backs.
+The beast died and the cult came running, so we had to get out of Web's Edge in a hurry with whoever we could carry.

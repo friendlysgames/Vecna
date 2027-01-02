@@ -6,11 +6,11 @@
 
 ## The Passage Outside
 
-The iron door opens on a straight, narrow passage in bare rock. From outside it can't be seen without the Link and a way to see invisible things. **The Iron Door** Event has the way in.
+The iron door opens on a straight, narrow passage in bare rock. From outside, the door can't be seen without the Link and a way to see invisible things. **The Iron Door** Event has the way in.
 
 - **Light and sound:** It's dark, cold and very quiet. No sound from the house gets through the door.
 - **The silk:** Loose gray threads hang from the roof until the web comes down. Touching them brings nobody.
-- **The sweeper:** He comes out to sweep wherever the dust has been disturbed. The party can take a Short Rest here and never a Long Rest.
+- **The sweeper:** He comes out to sweep wherever the dust has been disturbed. The party can take a Short Rest here, but never a Long Rest.
 - **The ring:** Alustriel's ring works here. It stops working inside the door.
 - **The other way:** Away from the door the passage runs on into the Underdark. Gertrude and Thulwar both know the road to the mine from here.
 
@@ -38,7 +38,7 @@ The three sets of double doors in **W1: False Front** open to the password. Past
 
 ### Resting
 
-The party can't rest inside the house, unless **The Believers' Thanks** is marked. Then it can take a Short Rest in W10. It can also take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
+The party can't rest inside the house, with two exceptions. With **The Believers' Thanks** marked it can take a Short Rest in W10. Once Ker-arach and the whole council are dead or gone, it can take one in W12. It can also take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
 
 ### Inhabitants
 

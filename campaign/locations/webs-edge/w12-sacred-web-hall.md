@@ -150,6 +150,6 @@ No ally needs a stat block to act. Each one does one thing a round, after the la
 > - **Raised:** Ker-arach is awake and moving, so the party gets one thing in **Before the Fight** instead of three. If the house hasn't split and the demon is fighting here, its leash breaks at the end of round 2.
 > - **Sent to Feed It:** If the party brings a meal, Ylellith is waiting by the web.
 > - **The Cult Is Split** or **Ylellith Is Held:** Ylellith isn't at the web. The fall brings her running by **W8**'s door when the web comes down. Nobody else of the cult comes in during the fight.
-> - **After the fight:** The web is down and the hum has stopped. The heaps are where they were.
+> - **After the fight:** The web is down and the hum has stopped. The heaps are where they were. **The House Is Quiet** or **Run for the Door** comes next, as the **Next Steps** of **The Sacred Web Hall** say.
 
 For the full sequence, refer to **The Sacred Web Hall** Event.
