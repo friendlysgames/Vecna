@@ -1,4 +1,4 @@
-# Master Pell Sorun
+# Master Fazil Sorun
 
 > [!gamemaster]**DM's Summary**
 >
@@ -8,7 +8,7 @@
 > - **Featured in:** **The Curator's Gambit** (Chapter 4), **Ank'Harel and Marquet**.
 > - **Stat block:** None is given here. The chapter that uses him owns it.
 
-Pell Sorun is the auctioneer of the Dalmeer ball, a halfling with a famous voice who calls every lot in the same words and is proud of it. He is formal, quick and vain of his craft, and he wants a flawless night and a standing post at the Cerulean Palace. He has also noticed that the paddle numbered fourteen belongs to a man who never looks at what he bids on.
+Fazil Sorun is the auctioneer of the Dalmeer ball, a halfling with a famous voice who calls every lot in the same words and is proud of it. He is formal, quick and vain of his craft, and he wants a flawless night and a standing post at the Cerulean Palace. He has also noticed that the paddle numbered fourteen belongs to a man who never looks at what he bids on.
 
 ## Background
 

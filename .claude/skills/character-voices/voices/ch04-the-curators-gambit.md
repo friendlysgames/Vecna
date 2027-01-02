@@ -272,7 +272,7 @@ Two registers. As **Sahir Dovan** (he/him) it is warm, unhurried and curious abo
   - *To a monk:* "Are you frightened of the shelves? I was, my first year. It passes. Mostly."
   - *Afterward:* "The shelf is entered as recovered. I counted twice."
 
-## Master Pell Sorun
+## Master Fazil Sorun
 *A polished auctioneer whose calls have a beat you could march to, and who off the dais speaks in the stiff, wounded courtesy of a man who has been slighted.*
 
 - **Sound:** On the dais, a famous voice, crisp and rhythmic, pitched to the back of the room and never strained. Off it, quieter, precise and a degree too polite. A slight shows in a longer bow and a slower sentence.

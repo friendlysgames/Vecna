@@ -52,7 +52,7 @@ All nine were neutral when this plan was approved. The Chapter 5 plan (`docs/pla
 | 44 | Heir Dalen Mereth | Human, they/them | Out | An orphan raised on the Matriarch's charity, reminded of it often |
 | 45 | Lady Anshara Teveq | Elf, she/her | The Ledger back, with its forged papers | Her late husband was the forger. She sold his last piece to bury him |
 | 46 | Archivist Lenna Orsh | Human, she/her | Jamil to admit the folio is gone | She trained Jamil in the stacks when he was new |
-| 47 | Master Pell Sorun | Halfling, he/him | A flawless night and a post at the palace | He once dropped a lot, and still dreams of the sound |
+| 47 | Master Fazil Sorun | Halfling, he/him | A flawless night and a post at the palace | He once dropped a lot, and still dreams of the sound |
 | 48 | Tamir Maydak | Human, he/him | Nothing, while charmed. Freed, to know what he did | The joker of his barracks |
 
 ## Contradictions, and how I will settle them
@@ -98,5 +98,5 @@ You approve these after the entries are merged. The starting directions:
 - `voicecheck.py` reports no tells. Searches find no em-dashes, "GM", process talk or source names.
 - S1, S2, S3 and S4 match the draft word for word. No page tells the party what J'mon is.
 - `consistency-checker` compares the entries with the draft, the facts sheet, the Echo, Tivvum, Mirelle, Shemeshka, Vecna, the Ank'Harel page and the Cobalt Soul page.
-- No "Pel Tassun" remains in the draft, and "Pell Sorun" is unchanged.
+- No "Pel Tassun" remains in the draft, and "Fazil Sorun" is unchanged.
 - The profiles file is still CRLF throughout, and the viewer builds and lists the new entries between the Cosmic Horror and Rerak.

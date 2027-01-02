@@ -25,6 +25,7 @@ RULES = """- **The main session writes no dialogue, and this brief holds no samp
 - Boxes hold what the characters see, hear and smell. Never what they feel, think, say or do. Choices are "if", with a result for doing nothing.
 - Everything is decided in the text. No "the DM decides", no dice for the DM, nothing explained to the players out of character.
 - No strings of "and", no run of clipped sentences, no neat endings, no sentence about what isn't there. American spelling, British talk. "DM", never "GM". No em-dashes. 2024 rules words.
+- Never make up a name. Use the names in this brief. If somebody needs one and has none, leave them unnamed and say so in the report.
 - Nothing on a page says how it was made."""
 
 HABITS = """1. Who already knows, under each check.
