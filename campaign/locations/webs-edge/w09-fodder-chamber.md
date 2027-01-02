@@ -34,12 +34,12 @@ If the party knows fewer than two Findings, run **The Bell** in the **Among the 
 When a character looks at the scratches, read the following aloud:
 
 > [!readaloud]
-> The scratches are short and neat, set in rows of two that run from above your head nearly to the floor. The lowest rows are still pale where something sharp has bitten into the rock.
+> The scratches are short and neat, set in rows of two that run from above your head nearly to the floor. The lowest rows are still pale where something sharp has cut into the rock.
 
 > [!hazard]**Loose Lizards**
 >
 > - **Into W12:** A lizard that wanders through the east doors or the hatch brings the beast down, just as the bell does.
-> - **Into W4:** A lizard let out through the west doors walks into **W4** and makes trouble. Whoever is in **W3: Summoning Chamber** comes to put it back, and **Cover** doesn't move. If **W3** is empty, nobody comes.
+> - **Into W4:** A lizard let out through the west doors walks into **W4**. Whoever is in **W3: Summoning Chamber** comes to put it back, and **Cover** doesn't move. If **W3** is empty, nobody comes.
 
 > [!hazard]**The Lizards' Fight**
 >
@@ -53,8 +53,8 @@ When a character looks at the scratches, read the following aloud:
 
 > [!gamemaster]**What Changes Here**
 >
-> - **The two bodies are brought here:** This follows **The smell**, under **Past Maaltok** in **The Judge on the Door** Event. The lizards eat the bugbear by evening. They eat the elf too, unless somebody laid him out of their reach.
-> - **Raised:** Nobody comes for the lizards. They're hungry and restless.
+> - **The two bodies are brought here:** See **The smell**, under **Past Maaltok** in **The Judge on the Door** Event. The lizards eat the bugbear by evening. They eat the elf too, unless somebody laid him out of their reach.
+> - **Raised:** Nobody comes for the lizards. The noise has stirred them up, and they're restless.
 > - **Sent to Feed It:** Nobody asks what the party is doing in here.
 > - **The Cult Is Split:** Nobody comes for the lizards, even if one gets out.
 
