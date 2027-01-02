@@ -7,6 +7,7 @@
 > - See the camp try to make it up to Gertrude.
 > - Stand by her while she tells them not to be sorry.
 > - Answer **Molgara**, who has found them somebody else to go after.
+> - Prove what the bosses are before six miners leave to hunt him.
 >
 > If the camp hasn't seen Thulwar, use **She Has to Answer** instead. If Gertrude isn't there, use **Nobody Left to Ask**.
 >
@@ -20,7 +21,8 @@
 > - **Gertrude Speaks:** after the apology.
 > - **Who Was on That Run?:** when the party has had its say about Gertrude.
 > - **Molgara Has a Name for It:** after the names.
-> - **Thulwar's Question:** when the party has had its say about Molgara.
+> - **Proving It:** while her six get ready to leave, or sooner if a character tries it.
+> - **Thulwar's Question:** if nothing has been proved.
 > - **Ivridda Turns to Them:** last.
 >
 > #### What This Event Reads
@@ -31,6 +33,8 @@
 > | **The Traitors' Names** | The party can name Vundrick and Molgara, and may have given Gertrude the names |
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
 > | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
+> | A paper taken from **W7** | The letter or the list proves it, under **If They Have the Papers** |
+> | **No Raid** | It decides which Event follows once the bosses are exposed |
 
 Read **The Mine Area Overview** and the **M1** page first.
 
@@ -194,11 +198,140 @@ He did lie, and he does belong with whoever burned the wagons. She's giving him 
 >
 > - **Has read the names, or has talked with Torkner:** The character automatically succeeds.
 
-Stop here and let the players answer her. Ivridda won't let anybody leave, so they have time. A character who asks who brought Molgara and Vundrick here, or how she comes to know him so well, or who says that he's one of the cult, has made the point under **How Did the Needle Man Know?** in **Show Ivridda**. Run that box there, and don't make them say it twice.
+Stop here and let the players answer her. The six have boots to lace and lamps to light, so there's time. A character who asks who brought Molgara and Vundrick here, or how she comes to know him so well, or who says that he's one of the cult, has made the point under **How Did the Needle Man Know?** in **Show Ivridda**. Run that box there, and don't make them say it twice.
+
+### Proving It
+
+> [!gamemaster]**Proving It**
+>
+> Vundrick can't watch the six go: a character says to let them, offers to go along or asks him whether six are enough. The players have to think of it before **Ivridda** sits the camp down, and a paper from **W7** proves it at any time. If a character tries either one at an earlier stop, or later in **Show Ivridda**, come straight here. Anything else they try is in **Show Ivridda**.
+
+> [!social]**The Man Watching the Six**
+>
+> Vundrick (Svirfneblin, he/him) :: A boss who has been left out of his partner's new plan and knows where it leads.
+>
+> - **Wants:** Nobody he's worked beside walking into Torkner.
+> - **Knows:** That **Torkner** is a mage who'd burn them in a tunnel without putting his pack down, and that he isn't down the south road.
+> - **Won't say:** How he knows, until the six are about to leave and somebody backs the idea or questions it.
+
+If the players are stuck, read the following aloud:
+
+> [!readaloud]
+> The lamp boy has pushed in among the six at the south road, with a pick nearly as long as he is. Vundrick catches him by the back of his shirt.
+>
+> > "Not you," says Vundrick. "You stop here and sort the lamps."
+>
+> > "I've sorted 'em," says the lamp boy. "Why've I got to stop?"
+>
+> Vundrick's mouth opens, and for a moment it stays that way.
+>
+> > "'Cause there's... there's lamps," says Vundrick.
+
+#### Letting Them Go
+
+This starts when a character says to let them go, offers to go along or asks Vundrick whether six are enough. Read the following aloud:
+
+> [!readaloud]
+> Vundrick looks at the six, who are bunched at the mouth of the south road with their lamps lit. Molgara answers before he can.
+>
+> > "Six is plenty," says Molgara, and hands the nearest one a water skin. "He's a little man with a pack on his back. You'll be home before the soup's cold."
+>
+> Vundrick drinks from his cup, and drinks again, though it's empty by then. The first of the six steps out past the guard's lamp.
+
+Let a player add something here if one wants to. Then read the following aloud:
+
+> [!readaloud]
+> The cup hits the rock.
+>
+> > "Stop there. Come back in," says Vundrick. "It's the wrong road. He's not down it."
+>
+> The six stop and look round at him.
+>
+> > "He went round the back. And he's no peddler, he's a mage. He'd burn the whole six of you in a tunnel and not bother taking his pack off."
+>
+> > "How d'you know that?" says Ivridda, on her feet. "Vundrick. Look at me. How d'you know?"
+
+Then read the following aloud:
+
+> [!readaloud]
+> Vundrick's hands hang at his sides. He watches Ivridda's boots for a long time before he gets as far as her face.
+>
+> > "'Cause he come here to get us out," he says. "Me and her. We're what Gertrude says we are."
+>
+> Ivridda has him say the last part again. Then she turns round.
+>
+> > "You was sending them lads off," she says. "Did you know he weren't down there?"
+>
+> > "Yes," says Molgara, and stoops to pick up his cup. "They'd have walked until they were tired and come home safe."
+
+Then read the following aloud:
+
+> [!readaloud]
+> The picks that were meant for the needle man come round, one after another, until they're all pointing at Vundrick. The young miner's is shaking. The woman with the ladle walks straight in between them and stands there with her back to Vundrick.
+>
+> > "You've had one go at hitting the wrong one tonight," she says. "You'll wait for Ivridda."
+
+Mark **Vundrick Breaks** and go to **Molgara Goes**.
+
+#### If They Have the Papers
+
+Either paper is enough by itself. Mark **Vundrick Breaks** for both. If the party shows the letter, read the following aloud:
+
+> [!readaloud]
+> Ivridda pushes the letter at the woman with the ladle.
+>
+> > "Read us that," says Ivridda. "I want to watch her while you do it."
+>
+> The woman reads it out in a flat, careful voice, and the low gallery is in it, with the change of shift. Then she comes to the days that the food comes up.
+>
+> > "And it's got your name under," says the woman. "That's you, Molgara. You've only just stood there telling us it were him."
+>
+> The gray-haired woman gets stiffly off her bunk.
+>
+> > "I was nodding at you," she says. "When you said sorry to that lass. I sat there nodding."
+>
+> > "I was sorry I'd stopped her," says Molgara, and starts to button her cuffs.
+
+Then read the following aloud:
+
+> [!readaloud]
+> > "I watched her write them days down," says Vundrick, before anybody can ask him. "I blew on the ink for her."
+
+Go to **Molgara Goes**.
+
+If the party shows only the list of miners, read the following aloud:
+
+> [!readaloud]
+> Thulwar is standing there, so he takes it. He reads down the page with no change in his face, until his thumb stops.
+>
+> > "That's me, with a line through," says Thulwar. "That's my cousin under. What's the line for, Vundrick?"
+>
+> Vundrick looks at the paper, and this time he answers.
+>
+> > "I had you both down to go up to Her house," he says. "Then you went missing. So I struck you off and marked two others."
+>
+> > "Right," says Thulwar, and hands the sheet to Ivridda. "Have a good look at that."
+
+Go to **Molgara Goes**.
+
+#### Molgara Goes
+
+Mark **Ivridda Believes** and read the following aloud:
+
+> [!readaloud]
+> > "Don't none of you lay a finger on him," says Ivridda, far too loud. "Put them bloody things down and get some rope."
+>
+> The miners with picks are all down at the south end of the cave, and every one of them is looking at Vundrick. Molgara has finished with her explaining. She takes up her shawl and walks north past the empty bunks at a brisk pace.
+>
+> The lamp boy is the only one facing that way.
+>
+> > "Ivridda," says the lamp boy. Then he yells it. "Ivridda! She's going!"
+
+Nobody stops her in time. She's into the low gallery. End the Event here. A character who goes after her is right behind her when the next Event begins.
 
 ### Thulwar's Question
 
-Read the following aloud. Leave out his cousin if the cousin is dead.
+Run this if nothing has been proved. Read the following aloud, and leave out his cousin if the cousin is dead:
 
 > [!readaloud]
 > Thulwar has stood through all of it with his cousin at his shoulder. While the others are arguing about who's fit to run, he limps across to Vundrick.
@@ -215,7 +348,7 @@ He can still say what he heard in **Show Ivridda**.
 
 ### Ivridda Turns to Them
 
-Read the following aloud:
+If nothing has been proved, read the following aloud:
 
 > [!readaloud]
 > Miners are already moving toward the south road when Ivridda picks up a bowl and cracks it down on the pay stone.
@@ -228,6 +361,8 @@ Read the following aloud:
 
 ### What Each Choice Closes
 
+- **Back the six or question their number, or show a paper:** The camp is convinced at once. **Show Ivridda** doesn't happen.
+- **Let Ivridda sit the camp down:** The six stay, so Vundrick has nothing to stop. A paper still works.
 - **Name Rockzanna:** She never gets to stand up by herself. Run **Naming Rockzanna** in **Show Ivridda** as soon as it happens.
 - **Say that the needle man is one of the cult:** It counts once, in **Show Ivridda**.
 - **Draw a blade:** Run **Somebody Draws a Blade** on the **M1** page. A death ends the meeting.
@@ -236,12 +371,16 @@ Read the following aloud:
 >
 > Mark each outcome that occurs. Later events read them.
 >
+> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
+> - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **Show Ivridda** at once. The party is standing in front of her.
+> - **The bosses have been exposed, and No Raid is marked:** proceed to **Nobody Comes**.
+> - **The bosses have been exposed, and No Raid isn't marked:** proceed to **The Raid**.
+> - **They haven't been exposed:** proceed to **Show Ivridda** at once. The party is standing in front of her.
 
 ## Overview
 

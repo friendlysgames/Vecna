@@ -7,6 +7,7 @@
 > - Speak up for Gertrude while the charge is put to her.
 > - Hear her answer it, badly, with the thing she kept quiet.
 > - Watch **Molgara** be perfectly fair to her.
+> - Prove from the camp's own book, or a paper, what the bosses are.
 >
 > If the camp has seen Thulwar, use **Blame the Needle Man** instead. If Gertrude isn't there, use **Nobody Left to Ask**.
 >
@@ -18,7 +19,8 @@
 > - **Gertrude Answers:** when the party has had its say about the charge.
 > - **Ten Dead:** when it has had its say about her answer.
 > - **Who Told You?:** straight after the names.
-> - **Ivridda Turns to Them:** last.
+> - **Ivridda Turns to Them:** after that.
+> - **Proving It:** when she has, or sooner if a character tries it.
 >
 > #### What This Event Reads
 >
@@ -28,6 +30,8 @@
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
 > | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
 > | **The Camp Was Warned** | It's still marked, so Ivridda needs to be shown one more thing in **Show Ivridda** |
+> | A paper taken from **W7** | The letter or the list proves it, under **If They Have the Papers** |
+> | **No Raid** | It decides which Event follows once the bosses are exposed |
 
 Read **The Mine Area Overview** and the **M1** page first.
 
@@ -214,9 +218,114 @@ Read the following aloud:
 >
 > > "I can't get to the bottom of it off them two," says Ivridda. "You walked in with her, so you've had her longer than I have tonight. What've you got that'll settle it? If it's about somebody stood here, go and get in front of 'em first."
 
+### Proving It
+
+> [!gamemaster]**Proving It**
+>
+> The pay book on the flat stone shows it. A character asks to see it, turns to its last page, or says that there's a book and asks who paid Gertrude, and how much. The players have to think of it, and a paper from **W7** proves it too. If a character tries either one at an earlier stop, or later in **Show Ivridda**, come straight here. Anything else they try is in **Show Ivridda**.
+
+> [!social]**The Man Who Won't Chat**
+>
+> Vundrick (Svirfneblin, he/him) :: A boss who usually talks all day, and has run out tonight.
+>
+> - **Wants:** To be looked at by nobody.
+> - **Knows:** The plan, what the marks on his list were for and that there's no raid.
+> - **Won't say:** Anything, unless one of the people he marked asks him what the mark means.
+
+If the players are stuck, read the following aloud:
+
+> [!readaloud]
+> A lamp boy has been peering into the pot, and now he turns round with his wick trimmer still in his hand.
+>
+> > "Here, Molgara," says the lamp boy. "If the grub's all gone up in smoke, when are we getting us money?"
+>
+> > "Don't you worry about that," says Molgara at once. "Everybody's square up to tonight."
+
+#### The Last Page
+
+However the character gets there, read the following aloud:
+
+> [!readaloud]
+> The pay book lies open on the flat stone at its last written page. Ivridda bends over it until her nose nearly touches, and runs her finger down one line after another. Every one of them stops at today.
+>
+> > "Where's the next page?" says Ivridda. "There's nowt ruled. Why's there nowt ruled, Molgara?"
+>
+> > "I'd have ruled it tonight," says Molgara, without any hurry, "once we knew what there was left to pay with."
+
+Let a player say something here if one wants to. Then read the following aloud:
+
+> [!readaloud]
+> The gray-haired woman has got both feet out of her bunk.
+>
+> > "No, you wouldn't. You do it a week in front," says the gray-haired woman. "Every week God sends. I sit by you with me darning while you're at it, and I've watched you."
+>
+> People start coming round the fire to find their own names. The gray-haired woman pushes in among them and works down the page with her thumb.
+>
+> > "That's me," says the woman. "That's my blanket I've been paying off." Her thumb goes on across the paper and reaches the edge. "There's nowt after it."
+
+Then read the following aloud:
+
+> [!readaloud]
+> She looks up from the page at Gertrude. The young miner picks his pick up by the head, carries it to the farthest bunk and shoves it underneath as far as his arm will reach. The old man sits down on the bare rock against Gertrude's boot.
+>
+> Ivridda turns on the stone.
+>
+> > "Vundrick. Did you know she'd not ruled it?" says Ivridda.
+>
+> > "Don't," says Vundrick, into his cup. "Don't ask me."
+
+Don't mark **Vundrick Breaks** for the book. Go to **Molgara Goes**.
+
+#### If They Have the Papers
+
+Either paper is enough by itself. If the party shows the list of miners, read the following aloud:
+
+> [!readaloud]
+> The young miner is nearest, so the list goes to him. He reads it out well, one name after another, saying where there's a little hooked mark. Partway down he stops, and reads the next one again to himself.
+>
+> > "That's me," says the young miner. "I've got one. What's it for, Vundrick? What's the hook for?"
+>
+> Vundrick looks at him for a long time.
+>
+> > "You're strong," says Vundrick.
+>
+> The young miner waits for the rest of it. Vundrick's cup has started to rattle against his belt buckle.
+
+Then read the following aloud:
+
+> [!readaloud]
+> > "He notes who can manage the heavy end of a job," says Molgara, reaching down for her own shawl. "There's a lot of sense in having that written down."
+
+Mark **Vundrick Breaks** and go to **Molgara Goes**.
+
+If the party shows only the letter, read the following aloud:
+
+> [!readaloud]
+> The letter goes to the old man, who's still stood by Gertrude's knee. He holds it out at arm's length and reads it slowly, with the two names, the day and the low gallery. Then he lowers it.
+>
+> > "I stood here and said I'd believe her," says the old man. "And you let me ask it, Molgara. You stood there with this in your head and let me ask her."
+
+Go to **Molgara Goes**.
+
+#### Molgara Goes
+
+Mark **Ivridda Believes** and read the following aloud. If a character is holding on to the pay book, leave out every mention of it.
+
+> [!readaloud]
+> Molgara shuts the pay book and blows a speck off the cover.
+>
+> > "This wants putting away before it gets soup on it," she says, to nobody in particular.
+>
+> She tucks it under her arm and sets off toward the heavy door, feeling for the key at her neck. Ivridda is busy getting to her feet and shouting for somebody to run down to the shift. The gray-haired woman is still looking at the stone where the book was.
+>
+> > "Store's there," says a woman with a ladle. "Molgara? You've gone past it. Molgara!"
+
+Molgara has stopped explaining herself, and nobody stops her in time. She's into the low gallery. End the Event here. A character who goes after her is right behind her when the next Event begins.
+
 ### What Each Choice Closes
 
 - **Speak up for Gertrude:** That character has had their say. The check in **Show Ivridda** is made on these words.
+- **Open the pay book, or show a paper:** The camp is convinced at once. **Show Ivridda** doesn't happen.
 - **Name Rockzanna:** She never gets to stand up by herself.
 - **Draw a blade:** Run **Somebody Draws a Blade** on the **M1** page. A death ends the meeting.
 
@@ -224,12 +333,16 @@ Read the following aloud:
 >
 > Mark each outcome that occurs. Later events read them.
 >
+> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
+> - **Vundrick Breaks**: mark it only if the list was shown. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
 > - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
 > - **A powerful secret**: Gertrude's silence, on the party's list.
 
 > [!gamemaster]**Next Steps**
 >
-> Proceed to **Show Ivridda** at once. The party is standing in front of her.
+> - **The bosses have been exposed, and No Raid is marked:** proceed to **Nobody Comes**.
+> - **The bosses have been exposed, and No Raid isn't marked:** proceed to **The Raid**.
+> - **They haven't been exposed:** proceed to **Show Ivridda** at once. The party is standing in front of her.
 
 ## Overview
 
