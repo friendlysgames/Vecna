@@ -31,7 +31,7 @@ The council's scenes are in **The War Council** Event. A party that waits here u
 >
 > Don't explain any of this to the players.
 
-The first time that one of the cult tells a lie near the silk, run **The Raid** in **The War Council** Event, which has the box.
+The first time that one of the cult tells a lie near the silk, run **The First Lie** in **The War Council** Event, which has the box.
 
 > [!exploration]**Listening to the Silk**
 >
@@ -46,13 +46,13 @@ When a character catches the name, read the following aloud to them:
 > [!readaloud]
 > The voices are tiny and close together, and you pick them out one by one.
 >
-> > "...I've still got the letter, I never took it round to her..."
+> > "...I've still got the letter, I never took it round to her..." one of them murmurs.
 >
-> > "...he thinks the baby's his, and I've let him..."
+> > "...he thinks the baby's his, and I've let him..." says a woman, close by your ear.
 >
-> > "...two coppers a week out of Mum's tin, and when she blamed Col, I..."
+> > "...two coppers a week out of Mum's tin, and when she blamed Col, I..." a boy whispers.
 >
-> > "...told the children the dog ran off..."
+> > "...told the children the dog ran off..." an old man mutters.
 >
 > After each one, before the next begins, a hushed voice adds, "For the Whispered One."
 
@@ -83,9 +83,9 @@ If a character listens and misses the name, read the following aloud to them:
 If the party can see the silk and turns to leave without searching the east end, read the following aloud:
 
 > [!readaloud]
-> At the far end of the passage, the strands all stir together and lean in toward the cracks, as though something on the other side of the rock had drawn a breath.
+> At the far end of the passage, the strands all stir together and lean in toward the cracks, as though a draft were pulling them through.
 
-Before anyone opens the door, run **The Bell** in the **Among the Faithful** Event.
+Before anyone opens the door, if the party knows fewer than two Findings, run **The Bell** in the **Among the Faithful** Event.
 
 > [!gamemaster]**What Changes Here**
 >

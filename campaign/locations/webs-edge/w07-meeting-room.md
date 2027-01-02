@@ -15,7 +15,7 @@ When the party first comes into the room, read the following aloud:
 > [!readaloud]
 > Spiders and webs are carved all over the walls of this long, low room, some of them no bigger than your thumbnail. A long stone table with eight chairs stands in the middle, littered with plates, crusts and loose papers. More papers are pinned in rows along the north wall. To the south, a long pillar of rock separates the room from a passage, with a way round it at each end.
 
-Then read the silk box on the **W8** page to anyone who hasn't seen the silk yet.
+Then read the Link box on the **W8** page to each character who carries **Vecna's Link** and hasn't seen the silk yet.
 
 The council's scenes are in **The War Council** Event. Run **What They Hear** if the party can watch from **W3** or **W8** without being seen, and **Coming In** when somebody walks in.
 
@@ -55,7 +55,7 @@ The council's scenes are in **The War Council** Event. Run **What They Hear** if
 >
 > **Creatures:** **Jolera Hartoph** (**Assassin**, CR 8), **Bromtok** and **Shiroktu** (a **Mage** each, CR 6) and **Fernitha** (**Erinyes**, CR 12).
 >
-> This fight is as hard as it looks. Without Fernitha it's Bloody for four characters of level 11. With her trying, it would be far too hard for them, and she isn't trying.
+> Without Fernitha it's Bloody for four characters of level 11. With her trying, it would be far too hard for them, and she isn't trying.
 >
 > - **Jolera** hides behind the pillar and goes for whoever isn't looking her way. She's a drow, and she never surrenders.
 > - **Bromtok and Shiroktu** never catch each other in a spell. Bromtok casts *Fireball*, then *Cone of Cold*. Shiroktu saves *Counterspell* for the party's casters and *Misty Step* for getting to her brother.
@@ -70,10 +70,11 @@ The council's scenes are in **The War Council** Event. Run **What They Hear** if
 > - **The noise:** The fight is heard in **W3**, **W4** and **W8**. Unless everyone on the council's side is dead, gone or has given up by the end of the third round, **Cover** goes to **Raised**.
 > - **The twins go or give up:** They stay out of this chapter's fights, and they tell nobody.
 > - **Fernitha leaves:** She tells nobody either.
+> - **Afterward:** The maps, the orders and the letter are still on the table and the wall. Everybody elsewhere in the house who hasn't died, left or changed sides is still in it. If **Cover** has gone to **Raised**, use **The Council at Raised** below.
 
 > [!hazard]**The Council at Raised**
 >
-> At **Raised**, **Makubli**, **Torkner**, **Grottenelle** and **Maaltok** are here as well, unless they've died, left or changed sides. The **Glabrezu** is with them if **The Demon Came**.
+> At **Raised**, **Makubli**, **Torkner**, **Grottenelle** and **Maaltok** are here as well, unless they've died, left or changed sides. The **Glabrezu** is with them if **The Demon Came**, unless **The Demon Goes With Them** is marked.
 >
 > Four characters of level 11 can't win this fight. The cult chases them no farther than **W4** and **W5**. The ways to the great hall through **W9** and **W11** stand empty.
 
@@ -82,7 +83,7 @@ When the fight starts, read the following aloud:
 > [!readaloud]
 > The white-skinned drow gets up and pushes her chair in neatly under the table. She sounds sorry.
 >
-> > "Oh, what a shame, and we'd only just laid a place for you," she says, drawing a blade from under her cloak. "Mother of webs, these ones are yours."
+> > "Oh, that is a shame, when I was just getting used to you," she says, drawing a blade from under her cloak. "Mother of webs, these ones are yours."
 
 When Shiroktu is Bloodied, read the following aloud:
 
@@ -105,7 +106,7 @@ If the party lets one twin carry the other out, read the following aloud:
 >
 > > "That's decent of you," says the broad one, breathing heavily. "See, I wouldn't have thought it."
 >
-> > "Shut up and walk," says the thin one.
+> > "Walk, Brom," says the thin one.
 
 If both twins are standing when they're called on to give up, read the following aloud:
 
@@ -121,7 +122,7 @@ If only Bromtok is standing, read the following aloud:
 > [!readaloud]
 > The broad orc holds both big hands up level with his ears.
 >
-> > "That's me finished," says the broad orc. "Is she breathing? Somebody look, please."
+> > "That's me finished," says the broad orc. "Is Shiro breathing? Somebody look, please."
 
 If only Shiroktu is standing, read the following aloud:
 
@@ -135,7 +136,7 @@ When Fernitha leaves, read the following aloud:
 > [!readaloud]
 > The woman with the wings steps back out of reach, tucks her helm under one arm and opens her red wings as far as the room allows.
 >
-> > "I sold these people a sword, sweethearts, and my neck was extra," she says. "Enjoy the rest of your evening."
+> > "Nobody's paying me to die down here, sweethearts," she says. "Enjoy the rest of your evening."
 >
 > She goes over the table in one long beat of her wings, scattering paper, and out toward the west.
 
