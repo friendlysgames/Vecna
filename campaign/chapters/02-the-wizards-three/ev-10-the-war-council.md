@@ -55,7 +55,7 @@ Read the following aloud:
 >
 > > "Nine of them, Bromtok, the nine with the big shoulders, and I want them walking when we get them home," says the drow in a patient voice. "That's what it was promised, and we can't send it short."
 >
-> > "Now, see, I can have that hall down on the rest of them before they've got their boots on," says the broad orc, and holds his big hand flat over the map. "What I can't do is drop her and then fish nine fellows out from under her. Not in a quarter of an hour, friend."
+> > "Now, see, I can have that hall down on the rest of them before they've got their boots on," says the broad orc, with one big hand flat on the map. "What I can't do is drop her and then fish nine fellows out from under her. Not in a quarter of an hour, friend."
 >
 > > "Then you'll be a bit longer dropping it, won't you?" the drow says kindly. "Fetch mine out first."
 >
@@ -85,9 +85,9 @@ If the party does nothing more, the council goes on with the same quarrel until 
 Fernitha sees the party first. She speaks to whichever character is nearest her. Read the following aloud:
 
 > [!readaloud]
-> The woman with the wings sees you before the others do. She stays in her chair and looks you over, one after another, taking her time about it.
+> The woman with the wings sees you before the others do. She stays in her chair and takes her time looking each of you over.
 >
-> > "Oh, this is a treat, I've had the same three faces all day," she says. Her eyes settle on the nearest of you. "Look at the hands on you. What's your name, then?"
+> > "Oh, this is a treat, I've had the same three faces all day," she says. She smiles at the nearest of you. "Look at the hands on you. What's your name, then?"
 
 If the character gives a name, read the following aloud:
 
@@ -137,7 +137,7 @@ Now read the part that matches the party. **Torkner's Word** comes ahead of any 
 Fernitha has Truesight. If a character is disguised or invisible, she tells nobody, and **Cover** doesn't move. Read the following aloud to that player only:
 
 > [!readaloud]
-> Fernitha is looking down into her cup. Her mouth doesn't move, but her voice is inside your head.
+> Fernitha is looking into her cup. Her lips don't move, but her voice is inside your head.
 >
 > > "That's very well done," she says. "I like the one underneath better, though. Just between us for now."
 
@@ -146,7 +146,7 @@ Fernitha has Truesight. If a character is disguised or invisible, she tells nobo
 If the **Glabrezu** is here, or anybody brings it up, Fernitha stops flirting. She doesn't start again until it's out of her sight and the talk has moved off it. A character who's watching her sees the change with no check. If the demon is here, read the following aloud:
 
 > [!readaloud]
-> Fernitha's smile stops halfway. She moves her chair so that her back is to the wall, then draws her sword a few inches closer along the table.
+> Fernitha stops smiling. She moves her chair so that her back is to the wall, and pulls her sword closer along the table.
 >
 > > "Who let that in where we eat?" she asks in a level voice. "Put it at the far end. Now, please."
 
@@ -187,7 +187,7 @@ On a success, she's satisfied. On a failure she isn't cross, but she wants that 
 If the character carries **Vecna's Link** and says it beside the silk, read the following aloud:
 
 > [!readaloud]
-> The gray strands hang there, as dull as before. Jolera watches them for a little longer, then her whole face lights up.
+> The gray strands hang there, as dull as before. Jolera watches them for a little longer, and then she beams at you.
 >
 > > "Oh, look at that. Now I feel dreadful, hauling you about in the middle of your tea," she says. "Come and sit down. You're having first go at whatever's left, and I won't hear any argument."
 
@@ -198,14 +198,14 @@ A character marked **The Link Is Gone** who says it there lights the silk. A cha
 If the silk lights, read the following aloud, leaving its light and hum out for the liar:
 
 > [!readaloud]
-> The strands on the pillar turn pale and give a thin, high hum. Jolera looks from them to you, and every bit of chat goes out of her.
+> The strands on the pillar turn pale and give a thin, high hum. Jolera looks at them, then at you, and all of her friendliness is gone.
 >
 > > "Would you say that again for me?" she asks softly. "Slowly, if you don't mind. I want to have every word of it right."
 
 If the character refuses to go, read the following aloud:
 
 > [!readaloud]
-> Jolera looks at you without blinking for a long moment, with her arm still held out.
+> Jolera looks at you for a long moment, with her arm still held out.
 >
 > > "It's only the five words," she says softly. "I say them every morning, and they've never done me any harm. Won't you?"
 
@@ -293,7 +293,7 @@ The raid leaves tomorrow morning for a mine of deep gnomes twenty miles off. The
 When the party has been at the table for a few minutes, whatever they're doing, read the following aloud. Leave the silk's light and hum out for a character marked **The Link Is Gone**.
 
 > [!readaloud]
-> Jolera tilts her head at the thin orc, who has been bent over the same map all this while.
+> Jolera tilts her head at Shiroktu, who has been bent over the same map all this time.
 >
 > > "You've gone ever so quiet, even for you," she says. "Is there something the matter with it, Shiroktu?"
 >
@@ -303,7 +303,7 @@ When the party has been at the table for a few minutes, whatever they're doing, 
 >
 > > "Ha! She liked that one," he says, pointing up at the strands. "Give her another, Shiro, she's in a good mood."
 >
-> Jolera isn't laughing. She goes on looking at Shiroktu, and Shiroktu turns the map round and says nothing more.
+> Jolera doesn't laugh. She keeps looking at Shiroktu, who turns the map round and says nothing more.
 
 > [!exploration]**Fernitha and the Silk**
 >
@@ -327,7 +327,7 @@ Any one of the three faults on the **W7** page gets the council listening. Use t
 If they name the props, read the following aloud:
 
 > [!readaloud]
-> Bromtok's face turns a sickly color. He measures something on the map with his thumb, then measures it again.
+> Bromtok goes pale. He measures something on the map with his thumb, then measures it again.
 >
 > > "Now, hang on. If they're new, she's not settled on them yet," he says. "And I was going to let off right under there. Right on top of us, friend."
 
@@ -399,7 +399,7 @@ If Gertrude is dead or already out of her cell, Jolera hasn't heard, and a lizar
 Run this when the council breaks up, or when a character gets her by herself at the pinned papers. If a character asks what the lie was about, or what she thinks of the plan, read the following aloud:
 
 > [!readaloud]
-> Shiroktu goes on reading the wall for a moment. Then she puts her finger on the low gallery.
+> Shiroktu keeps reading the papers on the wall for a moment. Then she puts her finger on the low gallery.
 >
 > > "Props," she says. "New ones. He lets off under those, it comes down on us."
 >
@@ -412,7 +412,7 @@ If nobody asks, she goes on reading and says nothing.
 **They tell her who, and can show her.** Showing her takes one of the changed papers and something in Fernitha's own writing to lay beside it. **What Fernitha Sells** says how to get that. Read the following aloud:
 
 > [!readaloud]
-> Shiroktu holds the two sheets side by side. Her eyes go from one to the other several times before she folds them up.
+> Shiroktu holds the two sheets side by side and compares them several times. Then she folds them up.
 >
 > > "Right," she says. "Me and him are going to be ill tomorrow. Tell nobody."
 
@@ -441,14 +441,14 @@ Fernitha comes over to the character who gave her their name. If nobody did, she
 If the character flirts back, read the following aloud:
 
 > [!readaloud]
-> Her smile widens, and she hooks her ankle round the leg of your chair.
+> She grins and hooks her ankle round the leg of your chair.
 >
 > > "Oh, I hoped you'd be like this. Most of them go pink and stare at their boots," she says. "Keep going. What else have you got?"
 
 If the character laughs it off, read the following aloud:
 
 > [!readaloud]
-> Fernitha laughs with you, head back, and gives your knee one friendly slap.
+> Fernitha throws her head back and laughs with you, and she gives your knee a friendly slap.
 >
 > > "No, that's fair, I was laying it on thick," she says. "I'm still good company. Have a drink with me and tell me where you learned to laugh like that."
 
@@ -501,7 +501,7 @@ The player answers for their character. A lie from a character who carries the L
 When a character has answered, read the following aloud:
 
 > [!readaloud]
-> Fernitha listens to the last word with her eyes on your face. Then she takes a little book from behind her breastplate and writes it down in a small, neat, upright hand.
+> Fernitha watches your face until you've finished. Then she takes a little book from behind her breastplate and writes it down in a small, neat, upright hand.
 >
 > > "Oh, that's lovely," she says, and blows on the ink. "Thank you."
 
@@ -529,7 +529,7 @@ That sheet is something in her own writing. She does this for any offer that a c
 
 > [!qna]**Is that web really the Spider Queen's?**
 >
-> She answers this only when nobody else can hear. Her eyes go to the silk, then back to you.
+> She answers this only when nobody else can hear. She glances at the silk, then looks back at you.
 >
 > > "No, it isn't hers, and don't say that too loud in here," says Fernitha. "I'd dearly love to know whose it is. Come and find me if you hear."
 
@@ -551,7 +551,7 @@ When the party next sees the first cell after paying for Gertrude, read the foll
 When a character follows her to the door, read the following aloud:
 
 > [!readaloud]
-> Fernitha strolls to the end of the passage and lays her hand flat against a patch of rock that looks like all the rest. Under her fingers you can make out the straight edge of a door.
+> Fernitha strolls to the end of the passage and puts her hand on a patch of rock that looks like all the rest. Now that she's pointing at it, you can make out the straight edge of a door.
 >
 > > "Put yours just there," she says. "Paid in full."
 
@@ -566,7 +566,7 @@ A character can tell Jolera, or the whole table, that Fernitha built the plan to
 >
 > > "Oh, that's properly done," she says. "I shan't forget which of you it was."
 >
-> Her wings crack open, and she's over the table and away to the west in a storm of loose paper. Jolera picks a sheet out of the butter.
+> Her wings snap open, and she's over the table and away to the west, with papers flying everywhere. Jolera picks a sheet out of the butter.
 >
 > > "I'd have told you she was the nicest of the lot," says Jolera. "Thank you for saying something. Bromtok, get that map down."
 

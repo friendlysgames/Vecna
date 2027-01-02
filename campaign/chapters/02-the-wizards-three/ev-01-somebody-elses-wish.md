@@ -63,7 +63,7 @@ After the box, give each player one thing of their own that is still there, such
 >
 > Then something takes hold of you around the middle and hauls. You don't go anywhere. It hauls again, harder, the way you'd go at a drawer that has stuck, and all that comes loose is your weight. You're left floating just where you were.
 >
-> Neverwinter has gone thin enough to see through, and what's showing through it is another room, with people in it. There's a smell of struck flint. When you can hear again, what you can hear is voices, three of them, a long way off and getting nearer.
+> Neverwinter has gone thin enough to see through, and what's showing through it is another room, with people in it. There's a smell of struck flint. Then you can hear again. Three people are talking, a long way off and getting nearer.
 
 ### In the Middle of a Row
 
@@ -111,7 +111,7 @@ Pause here. Ask each player what their character does, and use **Half There** fo
 >
 > > "We'd probably know where they are," the woman in the hat says to him, "if you'd let me look for him when I got here."
 > >
-> > "He'd have noticed." The bald man goes on writing.
+> > "He'd have noticed." The bald man keeps writing.
 > >
 > > "That's what you told me. And I took your word for it, I put the whole lot away. That's weeks of work, that is, that's just gone." She has come along the desk until she's at his elbow. "Then tonight you have us grab hold of every single thing he's got!"
 > >
@@ -127,11 +127,11 @@ Pause here. Ask each player what their character does, and use **Half There** fo
 > >
 > > "We finish the map tonight. Then we go through his people in order, starting with the nearest, and you will stop asking me the same *damned question!*"
 >
-> By the end of it he's roaring, with his face a few inches from hers, and she has jerked her head back out of the way. Something made of glass goes on humming in one of the cabinets. He shuts his mouth, lays the pen down next to the map and turns his back on her.
+> By the end of it he's roaring, with his face a few inches from hers, and she has jerked her head back out of the way. Something made of glass is still humming in one of the cabinets. He shuts his mouth, lays the pen down next to the map and turns his back on her.
 >
 > > "It was a gamble," he tells the cabinets, in his ordinary voice.
 > >
-> > "He did warn us," says the silver-haired woman, before he has quite got to the end of it. "He told us what it might cost, and we went ahead anyway."
+> > "He did warn us," says the silver-haired woman, before he has finished. "He told us what it might cost, and we went ahead anyway."
 >
 > The woman in the hat turns all the way around to look at her. She has gone so quiet that it's hard to catch what she says.
 >
@@ -152,7 +152,7 @@ Pause again and go around the table once more. Then read the third box aloud. Al
 > >
 > > "They've been as good as dead since he took them," the woman in the hat says flatly. "We couldn't have got them out anyway. What's that got to do with what I asked?"
 >
-> The silver-haired woman puts the sheet back down on the desk and goes on flattening it with the side of her hand, long after it's flat.
+> The silver-haired woman puts the sheet back down on the desk and keeps smoothing it with the side of her hand, long after it's flat.
 >
 > > "That's enough," says the bald man, turning around. "I never gave tonight much of a chance. We take his people away from him, as I told you both at the start. He can't finish this without them."
 > >
@@ -231,7 +231,7 @@ Run this straight after the bang box. Read the following aloud to Anya's player:
 > [!readaloud]
 > The bald man has ended up an arm's length away from you, and he's as solid as you are. You can see the wax in his mustache, the gray in his beard and a wet spot of ink on one of his gloves. You know him. He came to see your father once, when you were a girl, and you met him in the study. This is Mordenkainen.
 >
-> His eyes go over you and on to the next person, at the same speed. Then he's talking to the whole floor again.
+> He looks at you, and then he looks at the next person in just the same way. Then he's talking to all of you again.
 >
 > > "I asked you a question," he says. "Who sent you?"
 
@@ -291,7 +291,7 @@ When her player has answered, or if they don't, read the following aloud:
 >
 > > "When this is dealt with, can you spare me an hour?" he asks Anya. "What are you working on these days? No, tell me then. I want to hear all of it."
 >
-> He gets to his feet, and the rest of you get the other voice again.
+> He gets to his feet, and for the rest of you his voice is hard again.
 >
 > > "That's one of you," he says. "It doesn't tell me who sent you."
 
@@ -356,14 +356,14 @@ She follows as soon as she has seen to the others. If the character stays in the
 Alustriel fetches the blanket from the parlor. Mordenkainen turns his back without being asked. Alustriel takes Tasha by the shoulders and turns her around too. None of them remarks on it, then or later. Read the following aloud:
 
 > [!readaloud]
-> A thick gray blanket arrives in front of you. The silver-haired woman is on the other end of it, holding it out at the full stretch of her arms with her face turned to the wall.
+> The silver-haired woman holds a thick gray blanket out to you at arm's length, with her face turned to the wall.
 >
 > > "You need not tell me anything until this is round you," she says. "Are you hurt?"
 
 If the character says no, she shuts her eyes, nods several times, and needs a moment before she can say anything else. If the character is hurt, she takes a *Potion of Healing* from the cupboard in S3 and gives it to them. Read the following aloud:
 
 > [!readaloud]
-> The silver-haired woman takes the stopper out of a small bottle for you, and it rattles on the glass all the way up the neck.
+> The silver-haired woman opens a small bottle for you. Her hand is shaking so much that the stopper rattles against the glass.
 >
 > > "This is for the pain," she says. "Drink all of it."
 
@@ -446,7 +446,7 @@ If Hyalma's name hasn't come up yet, read the two boxes in **Anya Recognizes Mor
 > [!readaloud]
 > > "Daelilah," Alustriel says back. "Daelilah Aman..."
 >
-> She stops. Tasha's head has come up, and the two of them are looking straight at each other. Then Tasha is on her knees in your gear, emptying packs onto the floor. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
+> She stops. Tasha looks up, and the two of them stare at each other. Then Tasha is on her knees in your gear, emptying packs onto the floor. She comes up holding the hilt of a sword, with no blade to it and a sock hanging off the guard.
 >
 > > "This is Amanya's," she says. "It's the Sunsword, and it was in a *bag*." She turns around to Daelilah with it. "What are you doing here? That spell should never have gone near you!"
 > >
@@ -476,7 +476,7 @@ The answer is up to Rudolph's player. If he says that it is Dae Goltorah, read t
 > >
 > > "No," says Alustriel.
 >
-> She has moved, and she's standing between all of you and the archway. Tasha goes along your faces one after another, and then she does it again from the other end.
+> Alustriel has moved, so that she's standing between all of you and the archway. Tasha looks at each of your faces in turn, and then she does it again from the other end.
 >
 > > "Go on, then, who's next?" she says. "Let's get it over with."
 
@@ -491,7 +491,7 @@ Tasha turns to Morana next, whether or not Morana has given her name. "And whose
 > [!readaloud]
 > > "Barovia *again*," says Tasha.
 >
-> Her eyes meet Alustriel's, past Morana's shoulder. Alustriel moves over until she's directly in front of Morana.
+> She and Alustriel look at each other past Morana's shoulder. Then Alustriel moves over until she's directly in front of Morana.
 >
 > > "Nobody here blames you for him," she says. "I will help you just as I help the others."
 

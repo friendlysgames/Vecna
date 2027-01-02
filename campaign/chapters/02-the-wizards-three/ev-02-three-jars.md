@@ -134,7 +134,7 @@ This answer leads straight into **Three Jars on the Table**.
 Describe all three jars to the players as if everybody in the room sees the same thing. Read the following aloud:
 
 > [!readaloud]
-> Mordenkainen brings three glass jars out of a leather bag, each with its stopper sealed in wax, and lines them up on the low table. The first is half full of fine gray ash. The second holds water that slops from side to side and goes on slopping after the jar has been put down. In the third lies a twist of gray silk, about as thick as a finger.
+> Mordenkainen brings three glass jars out of a leather bag, each with its stopper sealed in wax, and lines them up on the low table. The first is half full of fine gray ash. The second holds water, which keeps slopping from side to side after he has put the jar down. In the third lies a twist of gray silk, about as thick as a finger.
 >
 > > "The stolen secrets led to three places, and at each of them the trail stopped," he says. "There's something here from all three. That ash is out of a burnt temple on a dead world, and that's seawater. The third place was a passage under the Sword Coast, deep in the Underdark, and the trail was strongest there. There ought to have been something at the end of it. It was bare rock, so I scraped up whatever was on the floor."
 > >
@@ -374,7 +374,7 @@ The portal takes the party back to Neverwinter. That night, read the following a
 > [!readaloud]
 > You're standing in the dark, and there's gray silk under your feet. It runs away in front of you, thick as your finger, then thick as your arm. It's pulled tight. Somewhere far along it, something heavy shifts its weight.
 >
-> When you wake, the Link is there. It pulls straight down, through the floor, and it goes on pulling.
+> When you wake, the Link is there. It pulls straight down, through the floor, and it keeps pulling.
 
 All the characters have had the same dream. The offer stands for as long as the party takes. When they use the ring, Alustriel opens the way, and nobody blames them for having left, Mordenkainen included. Go on from **Yes**.
 

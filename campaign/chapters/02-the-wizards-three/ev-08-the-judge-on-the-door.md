@@ -38,7 +38,7 @@ Maaltok walks up and down in front of the barred door, as he has done all day. W
 Then he challenges them. Read the following aloud:
 
 > [!readaloud]
-> The demon stops and moves his trident to the other hand. The keys jingle. His small eyes travel over each of you, from your boots up to your faces, and stay there while a string of spit reaches the floor.
+> The demon stops and moves his trident to the other hand. The keys jingle. He looks each of you up and down, in no hurry at all, while a string of spit drips from his jaw to the floor.
 >
 > > "New face," he grunts, and he thumps his own chest. "Maaltok not see before. I guard door. No priestess say, nobody go in. Who you?"
 
@@ -101,7 +101,7 @@ When it happens, read the following aloud to that player:
 
 > [!qna]**What's the council planning?**
 >
-> Maaltok's ear twitches toward the north wall.
+> Maaltok nods toward the north.
 >
 > > "They're going in by the wrong tunnel," he tells you. "Whoever drew it up isn't stupid, because every distance is right. So it's meant to go wrong. Somebody at that table wants a lot of them dead, and I'd love to know which one."
 
@@ -140,7 +140,7 @@ Any one of these gets the party through the door. They all still work at **Watch
 **The smell.** No check is needed for a party that offers to shift the two bodies. They have to go somewhere he can't smell them. He doesn't care where, and the lizards in **W9: Fodder Chamber** would eat them. He unlocks W6b and W6c. Read the following aloud:
 
 > [!readaloud]
-> Maaltok's little eyes light up, and he has the bolt back before anybody can say more.
+> Maaltok brightens at once, and he has the bolt back before anybody can say more.
 >
 > > "Take two, not one," he says. "Far, so Maaltok not smell. Lizard eat. No drip on floor."
 
@@ -217,11 +217,11 @@ Everybody else who learns that the web is Vecna's turns against Vecna. Maaltok g
 He believes the character at once, because it's the one thing that he couldn't work out. If he hasn't spoken into that character's mind before, he does now. He's in a good mood, so he lets the others hear too, and every box here that speaks in your head is read to the whole table. Read the following aloud:
 
 > [!readaloud]
-> The jingling stops. Maaltok lays his free hand flat against the rock and leaves it there, while the hum carries on under his claws as it always has.
+> The jingling stops. Maaltok puts his free hand flat on the rock and listens. To you, the hum sounds just as it did before.
 >
 > > "Vecna," says a voice inside your head. "That's the piece I didn't have."
 >
-> He glances through the bars toward the fourth cell, and a low laugh shakes his belly.
+> He glances through the bars toward the fourth cell and starts to laugh.
 
 A character marked **The Link Is Gone** can't hear the hum, so leave that part out for that player. Maaltok has just worked out what's wrong with Sril. Don't explain it to the players.
 

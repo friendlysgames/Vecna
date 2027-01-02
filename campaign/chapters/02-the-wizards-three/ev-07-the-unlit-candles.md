@@ -41,7 +41,7 @@ When the party can first see her, read the following aloud:
 If **Cover** is **Watched**, read the following aloud before she asks for help. The name of anyone in the house will do:
 
 > [!readaloud]
-> The small woman stops reading and puts a finger on her place.
+> The small woman stops reading and marks her place with a finger.
 >
 > > "Hang on, stop where you are. Who was it sent you in? Let's have a name before I let anybody round my circle."
 
@@ -66,7 +66,7 @@ Then read one round of the rite going wrong:
 If a character is watching the table while she prays, read the following aloud to each one who isn't marked **The Link Is Gone**:
 
 > [!readaloud]
-> A scrap of gray silk lies under an upturned glass among the papers. As the woman prays, it shivers, though nothing has touched the glass, and it goes on shivering until she stops.
+> A scrap of gray silk lies under an upturned glass among the papers. As the woman prays, it shivers, though nothing has touched the glass, and it keeps shivering until she stops.
 
 No check is needed. To a character marked **The Link Is Gone**, the glass is empty.
 
@@ -93,7 +93,7 @@ No check is needed. To a character marked **The Link Is Gone**, the glass is emp
 What she says about not being troubled is a lie, so unless she's marked **Grottenelle Knows**, read the following aloud as she says it (a character marked **The Link Is Gone** sees only that she puts a book down on the glass):
 
 > [!readaloud]
-> As she says it, the silk under the glass gives a thin hum, and a pale light from it lies across her papers. She puts a book on top of the glass and goes on working.
+> As she says it, the silk under the glass gives a thin hum, and a pale light from it lies across her papers. She puts a book on top of the glass and carries on with her work.
 
 > [!qna]**Why did it light up?**
 >
@@ -143,7 +143,7 @@ If a character says that the prayer should be left out, read the following aloud
 >
 > > "Leave her out? You don't leave her out, it's her floor we're opening." She counts along the lines of the page with her thumb, and then counts them again. "Though it'd scan. It'd scan without. Stand back off the chalk."
 >
-> She reads it from top to bottom without stopping. One after another, all five candles light by themselves. The air inside the circle turns thick and brown, and a demon taller than two of you stands up out of the floor, clicking a huge pair of pincers. The woman nods.
+> She reads it from top to bottom without stopping. One after another, all five candles light by themselves. The air inside the circle turns thick and brown, and a demon twice as tall as you rises out of the floor, clicking a huge pair of pincers. The woman nods.
 >
 > > "There. Don't touch it, don't talk to it, and nobody step over that line."
 
@@ -212,7 +212,7 @@ If a character tells her that the beast or its web isn't Lolth's, names nobody, 
 If nobody gives her the name, read the following aloud:
 
 > [!readaloud]
-> She runs her eye along the table, over the drawings, the heaped books and the upturned glass.
+> She looks along the table at the drawings, the heaped books and the upturned glass.
 >
 > > "Then give us something I can put a rule to, or a weight," the small woman says. "What've you got?"
 
@@ -243,34 +243,34 @@ Unless she's attacked, she calls no demon today, and she doesn't pray. A glabrez
 If a character tells her that it's Vecna's and she hasn't done the test, read the following aloud:
 
 > [!readaloud]
-> The small woman goes completely still. She looks over at the north opening and speaks hardly above a breath.
+> The small woman goes completely still. She looks over at the north opening and drops her voice to a whisper.
 >
-> > "Keep your voice down," she says. "That's a piece of it sat right there." She lays her own small hand on the table beside the glass, lifts it away and nods at the spot. "I'm not having it off you just like that. Hand there, and tell me again."
+> > "Keep your voice down," she says. "That's a piece of it sat right there." She taps the table beside the glass. "I'm not having it off you just like that. Hand there, and tell me again."
 
 If there's a book on the glass, she takes it off before the character answers. The silk stays dark for anything said by a character who carries **Vecna's Link**, true or not, and she doesn't know that.
 
 If the character says it again with a hand on the table, and the silk stays dark, read the following aloud:
 
 > [!readaloud]
-> The glass stays dark. The small woman goes on watching it well after you've finished.
+> The glass stays dark. The small woman keeps watching it for a while after you've finished.
 >
-> > "That says you think it's so," she tells you, without looking up. "You could think it and be wrong. I've got to see it myself." She folds her hands and fixes both eyes on the glass.
+> > "That says you think it's so," she tells you, without looking up. "You could think it and be wrong. I've got to see it myself." She folds her hands and stares at the glass.
 
 A character marked **The Link Is Gone** who lies to her here sets off the silk. **Cover** gets one step worse, and she takes nothing that character says about the web as true, though somebody else can still tell her. Read the following aloud, leaving out the light and the hum for the liar:
 
 > [!readaloud]
-> A pale light comes up off the glass, with a thin, high hum. The small woman watches it until it dies, and then she turns her head toward the hand on her table.
+> The silk under the glass gives off a pale light and a thin, high hum. The small woman watches until it fades, and then she looks at the hand on her table.
 >
 > > "That's a lie, that is," she says. "I don't know what you're after. Get your hand off my table."
 
 If the silk stayed dark, or the character won't say it again, she tests it herself. Read the following aloud:
 
 > [!readaloud]
-> The small woman starts a prayer to Lolth under her breath, and she keeps her eyes open all the way into it. Under the glass, the scrap of gray silk begins to quiver. She breaks off halfway through a line, and the quivering dies away.
+> The small woman starts a prayer to Lolth under her breath, and this time she keeps her eyes open. Under the glass, the scrap of gray silk begins to quiver. She breaks off halfway through a line, and the quivering dies away.
 >
 > > "I'm stood on a box," she tells the glass.
 >
-> The silk stays exactly as it is. She takes up the prayer again from the word where she left it, and the scrap starts to twitch.
+> The silk stays still. She picks up the prayer where she left off, and the scrap starts to twitch.
 >
 > > "That's him getting them, then," she says. "I've been on at her for months, and she's not had one."
 
@@ -290,7 +290,7 @@ If the party hasn't learned it yet, this is **Grottenelle's failed circle**, as 
 Then read the following aloud:
 
 > [!readaloud]
-> She reaches for the glass to have another look, and stops with her hand on it. She turns the glass over, holds it up and feels around inside it with two fingers.
+> She picks up the glass to have another look, and stops. She turns it over, holds it up and feels around inside it with two fingers.
 >
 > > "Who's had it? It was just in here. Which one of you took it?"
 >
@@ -330,27 +330,27 @@ This applies once **Grottenelle Knows** is marked, when a character tells her wh
 If a character gives her that reason, read the following aloud:
 
 > [!readaloud]
-> The small woman lets you get to the end, while her eyebrows creep up toward her hair.
+> The small woman hears you out with her eyebrows raised.
 >
 > > "Because I've found out whose it is? Give over. I find things out all day long, and I've not had one thing vanish on me for it."
 >
-> She drags a pair of brass scales out from behind the books, blows the dust off one pan and squints along the beam until she's happy that it's level.
+> She drags a pair of brass scales out from behind the books, blows the dust off one pan and checks that they're level.
 >
 > > "Somebody's had that silk or it's still here, and I can find out which. One of you that can see it, put it on there. Middle of the pan, laid flat."
 
 A character who can see the silk can do it. If nobody does, she leaves the scales out and waits until somebody will. When the silk goes on the pan, read the following aloud:
 
 > [!readaloud]
-> The scrap of gray silk comes away from the glass and goes down flat on the brass, and the pan dips a little. The small woman grips the edge of the table with both hands and stares into the pan for a long moment.
+> The scrap of gray silk goes onto the brass, and the pan dips a little. The small woman grips the edge of the table and stares into the pan for a long moment.
 >
 > > "Take it off again," she says.
 >
-> The silk comes off, and the pan rises. When it goes back on, the pan dips to exactly the same mark, and her eyes follow it all the way down.
+> The silk comes off, and the pan rises. The silk goes back on, and the pan dips to exactly the same mark. She watches it all the way down.
 
 She never sees or feels the silk, only the pan moving. For a character marked **The Link Is Gone**, the pan is empty too, so leave out the silk when you read to that player. Then read the following aloud:
 
 > [!readaloud]
-> The small woman presses the heels of her hands into her eyes and lets out a long, shaky breath. When she takes them away, her mouth has gone thin.
+> The small woman presses the heels of her hands into her eyes and lets out a long, shaky breath. When she looks up again, she's angry.
 >
 > > "Same mark both times, so it's there, and the fault's in me." She shoves the scales away from her. "Anybody in this house who finds out whose it is and wants that thing dead is going to go the same road. Not one of us could ever have stopped it. Did he mean it to work like that?"
 
@@ -364,7 +364,7 @@ Nobody has to answer her. If nobody does, she carries straight on. Read the foll
 If a character gives her any other reason, a curse or a spell on her included, read the following aloud. They can try again.
 
 > [!readaloud]
-> The small woman tips the weights out of their box and counts them back in, one at a time, touching each with a fingertip.
+> The small woman tips the weights out of their box and counts them back in, one at a time.
 >
 > > "No, that won't do. I've got every weight, all five candles and the lot of you, so it's not my eyes going. It's just the one thing I'm short of. Have another go."
 
@@ -375,9 +375,9 @@ This applies once she's been told the right reason, if the glabrezu is here or c
 Read the following aloud:
 
 > [!readaloud]
-> The small woman looks across at the demon, sizes it up from its hooves to its horns, and turns back to you.
+> The small woman looks the demon up and down and turns back to you.
 >
-> > "Now then. That thing sees through anything, so it won't go blind like I have. I can send it into the big hall with you and hold the north way by myself." She raps a knuckle against her forehead. "You want to know what's up with it first, mind. It does what it's told and stops there, and if you've left something out it won't let on. I've got hold of it in here, too. If somebody knocks me about while you're in there, it's loose, and I'm the first one it comes for."
+> > "Now then. That thing sees through anything, so it won't go blind like I have. I can send it into the big hall with you and hold the north way by myself." She taps her forehead. "You want to know what's up with it first, mind. It does what it's told and stops there, and if you've left something out it won't let on. I've got hold of it in here, too. If somebody knocks me about while you're in there, it's loose, and I'm the first one it comes for."
 
 If the party wants the demon, read the following aloud:
 
@@ -393,11 +393,11 @@ Write down the exact words and who said them. Don't tell the players what they'v
 When the character has given the order, say the same words back as Grottenelle, and then read the following aloud:
 
 > [!readaloud]
-> The small woman turns to the demon and gives it your words, in the order that you said them. Then she jerks her thumb at you.
+> The small woman turns to the demon and repeats your order, word for word. Then she jerks her thumb at you.
 >
 > > "And you don't hurt any of this lot," she tells it. "That bit's from me."
 >
-> The demon heaves a sigh, examines the tip of one pincer and recites the whole order back to her at its leisure, ending with her part.
+> The demon sighs and slowly recites the whole order back to her, her part included.
 >
 > > "Certainly, little witch," it says in its deep, bored voice. "Your tiny friends are quite safe from me. I can't think what I'd do with anything so small."
 

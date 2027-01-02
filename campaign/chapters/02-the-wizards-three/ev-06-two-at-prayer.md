@@ -38,7 +38,7 @@ A character at the **W1** end of the alcove hears them with no check. Read the f
 >
 > > "Mother of webs, look on us, and have what we've brought you."
 >
-> The duergar carries straight on under his breath, without turning his head.
+> The duergar answers under his breath, without turning his head.
 >
 > > "It took me three years and a hundred and forty gold to get my two taken on down that mine. So I'd like to hear what you thought you were doing when you set fire to their suppers."
 >
@@ -66,18 +66,18 @@ If a character speaks up or steps in, stop here and go to **The Two at Prayer**.
 The two notice the party when a character shows a light, says something or steps onto the alcove's floor. They take the strangers for people like themselves and get to their feet. Each of them wants the party's support against the other. Read the following aloud:
 
 > [!readaloud]
-> The hobgoblin is up first, showing all her teeth, with one hand resting on a broad sword that has a spider etched into the blade.
+> The hobgoblin is up first. She's grinning, with one hand on a broad sword that has a spider etched into the blade.
 >
 > > "The Spider Queen smiles on you. Right, good, more heads. You lot ever had to fight on an empty belly? Tell this miserable old sod what it's like."
 >
-> The duergar climbs to his feet a knee at a time, scowling.
+> The duergar climbs slowly to his feet, scowling.
 >
 > > "The Spider Queen smiles on you, and you'll not let her put words in your mouth. She's burnt the food going to a mine we're meant to be raiding, without asking me, when it's my people inside it."
 
 If **Cover** is **Watched**, read the following aloud. Any answer will do:
 
 > [!readaloud]
-> The duergar looks you over from your boots up.
+> The duergar looks you up and down.
 >
 > > "And who was it sent you down here?"
 
@@ -202,7 +202,7 @@ If a character then tells Torkner that the prisoner knows nothing, read the foll
 **Makubli kills him.** It's over before anyone can stop it, unless a player says at once that their character steps in. That starts the fight in **W2** against both of them. If nobody steps in, read the following aloud:
 
 > [!readaloud]
-> The hobgoblin's sword is out before he has taken a second step, and it goes in under his beard. The duergar drops dead among the shelves. She drags him out into the big cave by his boots, stuffs him into a barrel and comes back wiping her hands.
+> He has taken one step when the hobgoblin draws her sword and drives it in under his beard. The duergar drops dead among the shelves. She drags him out into the big cave by his boots, stuffs him into a barrel and comes back wiping her hands.
 >
 > > "Right. He went for a walk. You never saw nothin', I never saw nothin', and I owe you one. Ask us whatever you like about this place, only keep your trap shut after."
 
@@ -211,11 +211,11 @@ Makubli now answers anything the party asks about the house, and they have **Mak
 If nobody has remarked on the prisoner by the time the party turns to leave, read the following aloud:
 
 > [!readaloud]
-> The duergar's voice goes up behind you.
+> Behind you, the duergar starts to shout.
 >
 > > "Hang about, you," he says to the hobgoblin. "Five weeks you've had that prisoner locked up, and I've not had one word out of you. You can tell me now, while these are stood here. What's she bloody said?"
 >
-> The hobgoblin turns her back on everyone and starts tidying the shelves, moving the little bone idols about one at a time.
+> The hobgoblin turns her back on everyone and starts tidying the shelves, moving the little bone idols one at a time.
 
 ### If Nobody Speaks to Them
 

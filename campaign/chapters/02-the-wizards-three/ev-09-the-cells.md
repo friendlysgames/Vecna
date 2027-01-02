@@ -40,7 +40,7 @@ Give Gertrude time and let her silences run. She's slow and plain, and she talks
 When a character comes up to the first cell, read the following aloud:
 
 > [!readaloud]
-> A cyclops sits folded up on the floor of the first cell, which is far too small for her, with her wrists and ankles chained to the wall. Her one big eye stays on the floor. A chain clinks as she shifts her foot, and she mutters "sorry" to it.
+> A cyclops sits hunched on the floor of the first cell, which is far too small for her, with her wrists and ankles chained to the wall. She keeps her one big eye on the floor. A chain clinks as she shifts her foot, and she mutters "sorry" to it.
 >
 > > "I told the red one," she says. "Gertrude. Caravan guard. I walked in front, I stood watches. Nobody tells a guard anything."
 
@@ -68,7 +68,7 @@ No check is needed for any of these. Each one reaches her.
 If somebody does something for the elf, read the following aloud:
 
 > [!readaloud]
-> Gertrude raises her eye from the floor and watches every move of it through the bars. Her mouth works for a moment.
+> Gertrude looks up and watches through the bars the whole time. It takes her a moment to speak.
 >
 > > "That blanket's never fit him," she says. "I couldn't... I can't get my arm through. I've tried it."
 
@@ -82,14 +82,14 @@ If somebody gives her the salt, read the following aloud:
 For any other kindness, read the following aloud:
 
 > [!readaloud]
-> Gertrude looks up at you properly and goes on looking.
+> Gertrude looks up at you properly for the first time.
 >
 > > "You didn't have to," she says, after a long gap. "Sit a bit, if you like. If you've got the time."
 
 If Gertrude sees the elf dragged out like rubbish, she won't speak to anybody who did it until they do something decent for him. Bringing her his holy symbol from the chest is enough, and so is laying him out properly somewhere safe from the lizards. If it happens in front of her, read the following aloud:
 
 > [!readaloud]
-> As the elf's heels scrape across the floor, the chains in the first cell pull tight. The cyclops watches him all the way to the door. Then she turns her whole body to the wall.
+> The cyclops pulls at her chains as the elf is dragged past. She watches him all the way to the door. Then she turns to the wall, with her back to you.
 
 > [!exploration]**Reading Her**
 >
@@ -116,7 +116,7 @@ This gives **Finding: It Keeps Some Prey Alive**.
 
 > [!qna]**What's the beast like?**
 >
-> Gertrude lays her palm against the rock beside her and leaves it there.
+> Gertrude puts her hand flat on the rock beside her.
 >
 > > "Rockzanna taught me. Before you go down a tunnel, you put your hand flat, and you listen. I've had five weeks of doing it."
 >
@@ -143,7 +143,7 @@ A character who has done her a kindness can ask what troubles her. If Daelilah i
 >
 > > "Two of them that run the place belong to this lot. Spider lot. They're going to kill every digger down there who won't go over to it. She was that frightened. She said don't tell a soul, Gert, they'll know it was me. Promise. So I promised."
 >
-> A long breath goes out of her.
+> She lets out a long breath.
 >
 > > "I went back to the wagons and didn't tell them. My own lot. Next run we loaded up for the mine, and I walked in front, same as always. They were behind me, moaning about their feet. Then there was fire. And it's... it's only me that got up after."
 
@@ -170,14 +170,14 @@ If somebody has been kind and nobody has asked by the time the party turns to le
 When her shackles come off, read the following aloud:
 
 > [!readaloud]
-> The last shackle drops and rings against the wall. Gertrude rubs her wrists, then stays sitting exactly where she was.
+> The last shackle drops and rings against the wall. Gertrude rubs her wrists and stays where she is.
 >
 > > "Sorry," she says. "My legs have gone. Give me a minute."
 
 When somebody gives her the club, read the following aloud:
 
 > [!readaloud]
-> The club looks smaller in Gertrude's hand than it did against the chest. She weighs it, rolls her shoulders and stands up to her full height. She looks you in the face, one of you after another.
+> The club looks smaller in Gertrude's hand than it did against the chest. She weighs it, rolls her shoulders and stands up to her full height. She looks each of you in the face.
 >
 > > "Right," she says. "Who's at the back?"
 
@@ -212,14 +212,14 @@ Once she's free, she asks them to come to the mine with her. It's twenty miles o
 If a character promises, mark **A Promise to Gertrude** and read the following aloud:
 
 > [!readaloud]
-> Gertrude looks at whoever spoke until she seems to have the face by heart.
+> Gertrude takes a long, careful look at whoever spoke.
 >
 > > "All right," she says. "I'll wait on you, then."
 
 If they say no, or say nothing, she'll go by herself when the beast is dead. Read the following aloud:
 
 > [!readaloud]
-> Gertrude nods and goes on nodding for a little while.
+> Gertrude nods slowly.
 >
 > > "I'll go by myself, then," she says. "I've walked it enough times."
 
@@ -228,11 +228,11 @@ If they say no, or say nothing, she'll go by herself when the beast is dead. Rea
 Gertrude thinks that the beast is Lolth's. She believes a character who tells her that it's Vecna's if that character has done her a kindness or helped to free her. When one of them does, read the following aloud:
 
 > [!readaloud]
-> Gertrude's lip pulls back from her teeth.
+> Gertrude bares her teeth.
 >
 > > "His? Then it's not even for her, all them that went up there..."
 >
-> She breaks off and turns her head. She puts her hand flat on the wall, moves it lower and presses again, while the hum carries on in the rock all around you.
+> She breaks off and turns her head. She puts her hand flat on the wall, then tries again lower down. You can hear the hum in the rock all around you.
 >
 > > "Has somebody killed it?" she asks. "It's stopped. It doesn't stop."
 
@@ -263,7 +263,7 @@ This applies only if Makubli asked the party to get something out of her prisone
 If they bring her something made up, read the following aloud:
 
 > [!readaloud]
-> Makubli smacks her own thigh hard enough to make the buckles jump.
+> Makubli slaps her thigh.
 >
 > > "Get in! Five bleedin' weeks I've had, an' you lot walk down there once," she says. "Right, she can hang on till tonight, then. An' don't you tell nobody else, I wanna see their faces."
 
@@ -292,7 +292,7 @@ Sril is sunny, polite and grateful, and he believes every word he says. That's w
 As soon as anybody comes near, read the following aloud:
 
 > [!readaloud]
-> The praying stops. The grimlock scrambles to the bars on hands and knees, turns his blind face from one of you to the next and sniffs. He's smiling.
+> The praying stops. The grimlock scrambles to the bars on hands and knees, sniffs at each of you in turn. He's smiling.
 >
 > > "Is it over?" he asks. "Sril hoped somebody would come today. Sril has been very patient, and prayed the whole time, so it may be over now, yes?"
 
@@ -305,11 +305,11 @@ At **Raised**, he's heard the alarm. Read the following aloud instead:
 
 > [!qna]**Why are you in here?**
 >
-> Sril settles back on his heels to tell it.
+> Sril sits back on his heels to tell you.
 >
 > > "Sril went to sweep the great hall, and there was no web in it. Not one line. So Sril swept straight across the middle, and got stuck fast on nothing at all."
 >
-> He chuckles, and bows his head for the next part.
+> He chuckles, and then he bows his head.
 >
 > > "Sril told the Lady Ylellith, very politely, that her hall was empty. It is a test, of course. A very hard one, and Sril is honored to have it."
 
@@ -325,7 +325,7 @@ At **Raised**, he's heard the alarm. Read the following aloud instead:
 >
 > > "Sril does not like to say it in her house. The silk was telling its secrets to somebody. Sril listened longer than anybody, and it was not the Spider Queen who was getting them. It was the Whispered One."
 >
-> His hands close on the bars.
+> He grips the bars.
 >
 > > "In her own hall! Sril was so angry that his teeth hurt. Sril has not told anyone. It was a dreadful thing to hear, yes?"
 
@@ -369,9 +369,9 @@ At **Trusted**, Maaltok treats it like every other day. Read the following aloud
 Nothing else happens, and from then on he only mutters. At **Watched**, Maaltok has to be seen to come. If he hasn't spoken into anybody's mind yet, read the following aloud:
 
 > [!readaloud]
-> Maaltok ducks in through the barred door with the trident first. He turns his head back toward the passage and bellows, so that it carries.
+> Maaltok ducks in through the barred door with the trident first. He turns his head back toward the passage and bellows, loud enough for anyone to hear.
 >
-> > "What go on in here? Blind one shout. Shit!" He swings his tusks round to you. "What you do? Say loud."
+> > "What go on in here? Blind one shout. Shit!" He turns to you. "What you do? Say loud."
 
 The party needs a reason good enough for him, which is any of the ways in **Past Maaltok** in **The Judge on the Door** that it hasn't used. Without one, he picks the side that he thinks is winning today, which is the house. Run **The Guard's Fight** on the **W5** page.
 
@@ -382,7 +382,7 @@ If he has spoken into somebody's mind, he only comes to shut Sril up. Read this 
 >
 > > "Quiet! Maaltok break teeth!" he roars at the fourth cell.
 >
-> His eyes slide to you, and the voice is in your head. "Get a move on, will you? I can't go on not noticing you all day."
+> He looks at you, and his voice is in your head. "Get a move on, will you? I can't go on not noticing you all day."
 
 If Maaltok isn't there, nobody comes.
 
@@ -409,14 +409,14 @@ If he gets away, **Cover** gets one step worse.
 The players have to work this out for themselves. They have it right if they say that he can't feel the web because he found out whose it is and turned against it, or against Vecna. When a character tells him that, read the following aloud:
 
 > [!readaloud]
-> Sril goes completely still. His hands drop into his lap and stay there. When he speaks, it's one word at a time.
+> Sril goes completely still, with his hands in his lap. When he speaks, it's one word at a time.
 >
 > > "Sril heard whose it was," he says. "Sril hated it. Then it was gone."
 
 Give him a moment, then read the following aloud:
 
 > [!readaloud]
-> > "The others still feel it," says Sril. "The sweeper, the Lady... they still feel it, because they have not heard." His voice climbs. "So she was not punishing Sril. Nobody was. Sril was the only one in her whole house who noticed that she was being robbed."
+> > "The others still feel it," says Sril. "The sweeper, the Lady... they still feel it, because they have not heard." His voice rises. "So she was not punishing Sril. Nobody was. Sril was the only one in her whole house who noticed that she was being robbed."
 >
 > He gets to his feet and takes hold of the bars. He's smiling again.
 >
