@@ -1,0 +1,240 @@
+# She Has to Answer
+
+> [!gamemaster]**DM's Summary**
+>
+> This Social Event occurs in **M1: The Camp** when the bell brings the camp together after **Hired Killers**, **Gertrude** is there and nobody has seen **Thulwar**, who is dead or didn't come. The camp believes that she sold ten people for money. In this Event, the party can:
+>
+> - Speak up for Gertrude while the charge is put to her.
+> - Hear her answer it, badly, with the thing she kept quiet.
+> - Watch **Molgara** be perfectly fair to her.
+>
+> If the camp has seen Thulwar, use **Blame the Needle Man** instead. If Gertrude isn't there, use **Nobody Left to Ask**.
+>
+> #### Where It Happens
+>
+> All of it is in **M1**, around the fire.
+>
+> - **The Charge:** when the bell stops.
+> - **Gertrude Answers:** when the party has had its say about the charge.
+> - **Ten Dead:** when it has had its say about her answer.
+> - **Who Told You?:** straight after the names.
+> - **Ivridda Turns to Them:** last.
+>
+> #### What This Event Reads
+>
+> | Mark | What it does here |
+> |---|---|
+> | **The Traitors' Names** | The party can name Vundrick and Molgara, and may have given Gertrude the names |
+> | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
+> | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
+> | **The Camp Was Warned** | It's still marked, so Ivridda needs to be shown one more thing in **Show Ivridda** |
+
+Read **The Mine Area Overview** and the **M1** page first.
+
+About twenty-five people have come, an hour or so before the change of shift. **Molgara** and **Vundrick** know that the beast is dead and there's no raid. If **Gertrude** has her sack of salt, she's carrying it. Don't draw attention to it, because **What They're Owed** uses it.
+
+### The Charge
+
+> [!social]**The Woman Who Wasn't Awake**
+>
+> Ivridda Gemcutter (Svirfneblin, she/her) :: The owner of the claim, hard of hearing, who has slept through the whole accusation.
+>
+> - **Wants:** To hear it from somebody who heard it, said to the person it's about.
+> - **Knows:** Gertrude, who has brought the food up for years, and the needle man, who sells needles.
+> - **Won't say:** What she makes of any of it. Nothing gets that out of her before she's decided.
+
+> [!social]**The Fair One**
+>
+> Molgara (Svirfneblin, she/her) :: The boss who keeps the bell, the stores and the pay, and who believes in Lolth completely.
+>
+> - **Wants:** Gertrude left to explain herself with everybody waiting, and to find out who talked.
+> - **Knows:** That there's no raid. She and Vundrick have known for weeks that the wagons burned.
+> - **Won't say:** Whom she serves. She never owns to it before she's lost.
+
+> [!social]**The One Who Stands Charged**
+>
+> Gertrude (Chaotic Neutral, Cyclops, she/her) :: A caravan guard who has come to own up to one thing and finds herself accused of another.
+>
+> - **Wants:** To say what she kept quiet and get these people out of the way of what's coming.
+> - **Knows:** What she was told, and what happened on the road.
+> - **Won't say:** Who told her. Nothing gets that out of her.
+
+Read the following aloud:
+
+> [!readaloud]
+> The whole crowd round the fire has turned toward Gertrude. Molgara waits by the bell with her hands folded, Vundrick stands a few steps behind her with a fresh cup, and Rockzanna sits on the end of a bunk. Ivridda has planted herself by the pay stone.
+>
+> > "I was kipping," says Ivridda, far too loud. "So I'll have it over again. What did Needles say? Somebody that heard him."
+>
+> The young miner puts his hand halfway up.
+>
+> > "I did, Ivridda. I was sat on the end there when he..." says the young miner.
+>
+> > "Don't tell me. It's her it's about," says Ivridda, and points. "Turn round and tell her."
+
+Then read the following aloud:
+
+> [!readaloud]
+> The young miner turns round, and he has to tip his head a long way back to find Gertrude's eye.
+>
+> > "He says you sold the wagons," says the young miner, and his voice cracks in the middle. "He says you walked your lot up to somebody that was waiting for 'em, and took the money, and now ten of 'em's dead."
+>
+> An old man gets up off his basket and comes round the fire until he's standing by Gertrude's knee.
+>
+> > "I've had you sat next to me more suppers than I could count," says the old man. "So I'm asking you, love, and whatever you tell me, I'll believe it. Is there owt in what the lad's come out with?"
+>
+> Before she can answer, a gray-haired woman leans out of a lower bunk.
+>
+> > "What did you get for it?" says the woman. "No, I want to know. I've give you my own supper when you've come in late, so what was it they paid you?"
+
+Read the following aloud, without rushing it:
+
+> [!readaloud]
+> Molgara lets the talk run for a little, and then she lifts one hand. The people nearest her hush at once.
+>
+> > "All we have is what a trader told us on his way through," says Molgara. "He may have it right. He may have got hold of the wrong end of it, and not one of us has seen anything for ourselves. I wouldn't like us to settle a thing like this on his word. Let her speak."
+>
+> The rest of the noise dies down, and people settle to listen.
+>
+> > "You all heard Rockzanna when they came in," Molgara goes on. "She told us that Gertrude gets muddled, and that she doesn't know one thing. Rockzanna knows her better than any of us, so we'll be patient. Take all the time you want, Gertrude. Start with the day you set out, and tell us what happened to those wagons."
+
+She accuses nobody. Play the wait that follows, with every face on Gertrude and no help from anyone.
+
+Stop here and let the players speak. Remember any character who speaks up for Gertrude. In **Show Ivridda**, that character makes the check under **Speaking for Gertrude** on what was said here, and doesn't have to say it again.
+
+If nobody says anything, read the following aloud:
+
+> [!readaloud]
+> Gertrude brings her head round and looks at you over the crowd, once. Then she looks down at the old man again.
+
+### Gertrude Answers
+
+If Gertrude has been given the two names, read the following aloud:
+
+> [!readaloud]
+> Gertrude is a long time starting.
+>
+> > "No," says Gertrude. "I didn't sell them."
+>
+> The old man begins to nod, and she watches him do it. Her mouth works.
+>
+> > "I did do something, though," says Gertrude. "They're dead off me. I had something I should've... and I walked in front of them and never said it."
+>
+> The noise goes up all round the fire. Ivridda bangs the pay stone with the flat of her hand.
+>
+> > "Shut your noise, I've lost her!" Ivridda shouts. "Go on. Never said what?"
+>
+> > "It's before that," says Gertrude, and she starts further back. "Somebody here told me. About Molgara. And him, Vundrick. That they're the Spider Queen's, and whoever won't go over gets killed. I said I wouldn't tell. So when my lot were loading up, I stood there and watched them do the straps..."
+
+If she hasn't got the names, read this instead:
+
+> [!readaloud]
+> Gertrude is a long time starting.
+>
+> > "No," says Gertrude. "I never took anything off anybody."
+>
+> The old man begins to nod, and she watches him do it. Her mouth works.
+>
+> > "It's still me that did it," says Gertrude. "I sat on something. All that road I had it, and then they were burning at my back. It was about your bosses. Two of them are the Spider Queen's, and they'll kill whoever won't have her. I was asked to say nothing... I don't know which two."
+>
+> Ivridda tugs Vundrick by the sleeve until he's standing beside Molgara, and then she plants herself next to them.
+>
+> > "There's the three of us," says Ivridda loudly. "Look at every one. Don't skip me."
+>
+> Gertrude turns her eye on Molgara, who meets it.
+>
+> > "Might be you," says Gertrude.
+>
+> She says the same to Vundrick, who is studying the inside of his cup. When she gets to Ivridda, it takes her much longer.
+>
+> > "Might be you," says Gertrude. "I hope it isn't."
+
+> [!gamemaster]**A Powerful Secret**
+>
+> A party that never heard this from Gertrude in the cells learns it now. Tell the players, "You have learned a powerful secret." Add it to the party's list as **Gertrude's silence**. Don't add it a second time.
+
+> [!exploration]**Watching Molgara**
+>
+> Any character who watches Molgara while Gertrude struggles and makes a successful DC 15 Wisdom (Insight) check sees that she's listening for a name, and that nothing about the wagons is news to her.
+>
+> - **Has the order from the tin box, or has read the names:** The character has Advantage on this check.
+
+Stop again. To a camp that is waiting for a confession, what she has said sounds very nearly like one. Give the players room to put it straight. A defense made here counts the same way as one made after **The Charge**.
+
+### Ten Dead
+
+Read the following aloud:
+
+> [!readaloud]
+> The young miner has been shifting from one foot to the other. Now he gets the pick off his shoulder and holds it across his chest.
+>
+> > "Ten, though," says the young miner, much too loud. "Say what you like about bosses. That's ten people, and you're stood here."
+>
+> Gertrude turns toward him, shuts her eye and gives him the names, with a gap after each one.
+>
+> > "Orsik... Helja... Krieger... Beliss... Lander," says Gertrude. "Kethra... Merric... Durthee... Rurik... Nalvarti."
+>
+> Partway through, the head of the pick sinks to the floor. By the last name the young miner is sitting on the rock beside it, red to the ears, and the cave is silent.
+>
+> > "I only said what he said," the young miner mumbles.
+
+The names don't win the room over. Let the silence last before you go on.
+
+### Who Told You?
+
+Read the following aloud:
+
+> [!readaloud]
+> Molgara comes a few steps nearer, and when she speaks again it's gently.
+>
+> > "Thank you, Gertrude. I can see what it took out of you," says Molgara. "Whoever told you must be very frightened, and they've been on their own with it for five weeks. Will you tell me who it is, so that I can go and sit with them?"
+>
+> > "No," says Gertrude.
+>
+> > "Even if it would clear you?" asks Molgara.
+>
+> > "I said I wouldn't," says Gertrude. "Ask me about the road. I'll tell you anything you like about the road."
+>
+> At the end of her bunk, Rockzanna has her eyes on the floor between her boots, and she keeps them there.
+
+> [!exploration]**The Bunk**
+>
+> Any character who looks Rockzanna's way and makes a successful DC 13 Wisdom (Insight) check sees that she's the one Gertrude is protecting.
+>
+> - **Has heard Gertrude's secret in the cells:** The character automatically succeeds.
+
+If a character names Rockzanna, run **Naming Rockzanna** in **Show Ivridda** now.
+
+### Ivridda Turns to Them
+
+Read the following aloud:
+
+> [!readaloud]
+> Ivridda has Gertrude go through the last part again, and watches every word of it. Then she sits with her chin stuck out for some while, until she finds your faces.
+>
+> > "I can't get to the bottom of it off them two," says Ivridda. "You walked in with her, so you've had her longer than I have tonight. What've you got that'll settle it? If it's about somebody stood here, go and get in front of 'em first."
+
+### What Each Choice Closes
+
+- **Speak up for Gertrude:** That character has had their say. The check in **Show Ivridda** is made on these words.
+- **Name Rockzanna:** She never gets to stand up by herself.
+- **Draw a blade:** Run **Somebody Draws a Blade** on the **M1** page. A death ends the meeting.
+
+> [!gamemaster]**Event Outcomes**
+>
+> Mark each outcome that occurs. Later events read them.
+>
+> - **Rockzanna Was Named**: a character gave her name. Read by **Show Ivridda** and the Events after it.
+> - **A powerful secret**: Gertrude's silence, on the party's list.
+
+> [!gamemaster]**Next Steps**
+>
+> Proceed to **Show Ivridda** at once. The party is standing in front of her.
+
+## Overview
+
+The camp has been told that Gertrude sold its food wagons, and it wants to hear what she says to that.
+
+## Summary
+
+The camp asked Gertrude whether she'd sold the wagons. She told them what she had really done, and it came out all in the wrong order.
