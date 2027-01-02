@@ -24,7 +24,7 @@ The doors are iron, and they turn on oiled hinges without a sound. Only the door
 
 ### Locks
 
-The three sets of double doors in **W1: False Front** open to the password. Past them, only the four cells in W6, the shackles and the chest there are locked.
+The three sets of double doors in **W1: False Front** open to the password. Past them, only the cells, the shackles and the chest in W6 and the five small chests in W10 are locked.
 
 ### Resting
 
@@ -73,9 +73,9 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 | **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Raised**, **Gertrude Is Free**, **Sril Believes**, what the party tells Makubli |
 | **W7: Meeting Room** | The war council | **Watched**, **The Demon Came**, **Raised**, **The Cult Is Split**, **No Raid**, the council breaking up |
 | **W8: Mission Hall** | Silk, and a secret door to the hall | **Grottenelle Knows**, **Raised**, **The Cult Is Split** |
-| **W9: Fodder Chamber** | Four giant lizards | **Raised** (no people) |
-| **W10: Barrack of the Faithful** | Five bedrolls | The two agents come here when they leave W2 |
-| **W11: Passageway** | A great heap of bones | **Raised** (no people) |
+| **W9: Fodder Chamber** | Four giant lizards, and the bell | **Raised**, **Sent to Feed It**, the two bodies from W6 |
+| **W10: Barrack of the Faithful** | Five bedrolls, a trapped desk, the feeding list | The two agents leaving W2, the council breaking up, **Raised**, **The Cult Is Split**, **The Believers' Thanks** |
+| **W11: Passageway** | A great heap of bones | **Raised**, **Sent to Feed It**, **The Cult Is Split** |
 | **W12: Sacred Web Hall** | Ker-arach, Ylellith | **Raised**, **The Cult Is Split** |
 
 ### What Changes Everywhere
