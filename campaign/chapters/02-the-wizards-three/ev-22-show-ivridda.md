@@ -25,6 +25,7 @@
 > | **The Camp Was Warned** | Ivridda needs to be shown one more thing |
 > | **The Salt Came Home** | Rockzanna doesn't wait for a silence |
 > | **Rockzanna Stood Up** | If she has done it already, it counts for one from the start |
+> | **Rockzanna Was Named** | If a character named her at the meeting, it counts for one from the start |
 
 ### What the Party Can Do
 
@@ -129,7 +130,7 @@ Read the following aloud. Leave this out if he has already said it from the crat
 > [!readaloud]
 > Thulwar pushes through until he's standing right in front of Vundrick.
 >
-> > "I weren't even out of earshot," says Thulwar. "Flat on my back in the dark, and I heard you. Roof fall, you said. Call it off."
+> > "I was lying there, Vundrick, and I heard you," says Thulwar. "You told 'em the roof was in and they could stop looking."
 >
 > Vundrick looks into his cup, then at the floor, anywhere but at the man in front of him.
 >
@@ -179,18 +180,18 @@ On a success, read the following aloud. If Gertrude isn't here, leave out the se
 > [!readaloud]
 > The woman with the ladle has stopped stirring. She looks Gertrude over, from the raw wrists down to the split boots.
 >
-> > "I've had her sat at my fire I don't know how many times," she says. "She won't take a second bowl unless you make her. I can't see her selling folk for money, Ivridda. I can't."
+> > "Every time that girl sat at my fire, I had to make her take a second bowl," she says. "And I'm meant to think she sold folk for money? I can't see it, Ivridda. I can't."
 
 On a failure, read the following aloud:
 
 > [!readaloud]
 > Molgara hears you out to the end, nodding.
 >
-> > "How long have you known her?" she asks politely. "I only ask because we've had years of her, and we still didn't see this coming."
+> > "You think a lot of her, don't you?" asks Molgara politely. "So did we, for years, and none of us saw this coming."
 
 #### Naming Rockzanna
 
-If a character names her as the one who told Gertrude, read the following aloud. Leave out the second sentence if Gertrude isn't here.
+If a character names her as the one who told Gertrude, mark **Rockzanna Was Named** and read the following aloud. Leave out the second sentence if Gertrude isn't here.
 
 > [!readaloud]
 > Every head turns at once. Rockzanna looks at Gertrude first, and Gertrude shakes her head hard.
@@ -199,7 +200,7 @@ If a character names her as the one who told Gertrude, read the following aloud.
 
 #### Rockzanna Stands Up
 
-Nobody has to name her. She stands up by herself in either of these cases:
+Skip this if she's been named or has already stood up. Otherwise nobody has to name her, and she stands up by herself in either of these cases:
 
 - The party says nothing. Let the silence run for a while first. If **The Salt Came Home** is marked, she doesn't wait for a silence, and gets up as soon as Ivridda has asked the party what it's got.
 - The party has done everything it means to do, and Ivridda still needs more. Run this before you decide how Ivridda answers.
