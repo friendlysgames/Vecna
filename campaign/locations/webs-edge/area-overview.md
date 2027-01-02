@@ -71,8 +71,8 @@ Three ways lead from W1 to the great hall. **W3: Summoning Chamber** and **W4: C
 | **W4: Corridor** | The doors to the lizards, open along one side to W3 | **Grottenelle Knows**, **Watched**, **Raised** |
 | **W5: Guardian Chamber** | Maaltok | **Makubli's Word**, **Watched**, **Raised**, **The Cult Is Split**, **Maaltok Defects**, his leaving or dying |
 | **W6: Holding Cells** | Gertrude, Sril Brayspoke | **Raised**, **Gertrude Is Free**, **Sril Believes**, what the party tells Makubli |
-| **W7: Meeting Room** | The war council | **Raised**, **The Cult Is Split** |
-| **W8: Mission Hall** | Silk, and a secret door to the hall | **Raised**, **The Cult Is Split** |
+| **W7: Meeting Room** | The war council | **Watched**, **The Demon Came**, **Raised**, **The Cult Is Split**, **No Raid**, the council breaking up |
+| **W8: Mission Hall** | Silk, and a secret door to the hall | **Grottenelle Knows**, **Raised**, **The Cult Is Split** |
 | **W9: Fodder Chamber** | Four giant lizards | **Raised** (no people) |
 | **W10: Barrack of the Faithful** | Five bedrolls | The two agents come here when they leave W2 |
 | **W11: Passageway** | A great heap of bones | **Raised** (no people) |
