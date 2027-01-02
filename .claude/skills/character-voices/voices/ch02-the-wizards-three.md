@@ -315,3 +315,58 @@ He's dry and worn out. The practical question comes first and the thanks come la
 - **Never:** makes a fuss, makes a speech, asks to be avenged, or jokes to cheer people up.
 
 **Could be mistaken for:** Torkner (sour, a workman's complaints), but Torkner minds how he's been treated, and Thulwar only reports it.
+
+## Rockzanna
+
+She talks fast and several things at once, most of them questions that she doesn't wait to have answered. About anything that holds something up she's exact: the thread on a screw jack, which way a wedge was driven, how much is left bearing. She takes the thing out of your hands while she's still telling you off about it. The telling off is for what could've happened to you, and it's how you know she likes you. Anything about herself comes late, tucked in after the practical stuff, and she gets it over with.
+
+- **Swearing:** casual and quick: "bloody", "arse", "you daft sod", "don't piss about". More of it when she's worried.
+- **Under pressure:** louder and pickier. She fastens on some small thing that's badly done, the nearest person's usually, and goes at it far harder than it deserves. When she's angry with herself it still lands on them.
+- **Never:** talks calmly about a risk, pays anyone a straight compliment, asks for comfort, leaves a badly done job alone.
+- *Example, a jack brought back late:* "Have you had it wound out like this? Under the cart, with you under there with it? There's two turns of thread holding that, you daft sod, you could be sat there now with one foot. Give it here. And who's put it away full of grit?"
+- *Example, the soup:* "Has this been on the big ring all afternoon? Don't stir it, you'll bring all the black up. Lift it off. Not on your own, it's full, you'll have the lot down your legs. Why are you holding it like that? Use the cloth!"
+- *Example, the wedding:* "Course you're going, what're you asking me for, I don't do the days. You're not walking it in those boots, the left one's split, I've been looking at it for a week. Take my spare pair and stuff the toes, properly. I missed my sister's over a job and I'm still sorry about it, so don't piss about. Have you eaten?"
+
+**Could be mistaken for:** Makubli (loud, working, orders people about), but Makubli drops her endings and hands the awkward part to somebody else, and Rockzanna uses her whole words and grabs the job herself.
+
+## Molgara
+
+She speaks in level, finished sentences, as if she'd thought about it before you came in. She usually starts by asking what everybody else there was about to ask. She gives you whatever's true on your side, plainly and first, and then she sets out the rest with figures, days and names, where anyone nearby can hear it and judge. She's polite and she's useful. People leave with their problem sorted and a clear idea of what they owe.
+
+- **Swearing:** never. Other people swear at the stores counter, and she waits until they've finished.
+- **Under pressure:** the questions get smaller and more exact, each one something that can only be answered with a yes or a number. If somebody's getting heated, she lets them, and asks the next one at the same pace.
+- **When it's over:** she stops arguing and stops looking for agreement. She says what she's going to do, to nobody in particular, and goes to do it.
+- **Never:** raises her voice, calls anyone a liar, uses a pet name, makes small talk, guesses a figure.
+- *Example, an auger brought back late:* "That's the long auger. You were due to bring it in two days ago, and I know the far end ran over, so I didn't send anyone after you. The other crew's been using the short one since, and it's taking them twice as long. Can you walk it over before you sit down?"
+- *Example, the soup:* "How badly has it caught? There's forty to feed and the barley isn't due for nine days, so we can't throw it out. Ladle the top into the clean pot and leave the bottom alone. I'll let you have two onions from stores, and I'm writing them down against today."
+- *Example, the wedding:* "When is it? That's two days' walking each way, so you'll be gone five at the least. You've got three owing and you've turned up on time all winter, so I'll give you the other two without pay. You still owe the stores for those boots. I can take it over two months instead of one, if that leaves you something for a present. Who's walking with you?"
+
+**Could be mistaken for:** Jolera (knows everybody's business and looks after them), but Jolera wanders about in it with affection, and Molgara sticks to what's owed, what's short and what day it is.
+
+## Vundrick
+
+He's warm, a bit rough and usually halfway to somewhere else, so he'll ask you to walk with him. Nearly everybody has a nickname from him, taken from their job or something they did once. He teases people about their work and knows whose back's gone and who can't be put next to whom, and that all comes out as chat. "Well," or "Now, look" means that he's playing for time. Asked a straight question that matters, he answers one next to it, quickly and pleasantly, and you can see him know that he's done it.
+
+- **Swearing:** casual and friendly: "bugger", "bloody", "piss off", mostly aimed at people he likes.
+- **Under pressure:** the chat runs out. He stops walking, drops the nicknames and uses people's real names. The sentences get short, and true things come out by accident, in the wrong order, the small one first and then the one that explains it.
+- **Never:** pulls rank for the sake of it, makes a speech, says outright that he's fond of anyone, gives a straight no if he can put it off.
+- *Example, a drill brought back late:* "There she is. Did it really take you two days to make one hole? No, hang on to it, walk with me, it wants to go on the rack. Did it stick on you? It does that. You've got to clout it low down, I should've told you."
+- *Example, the soup:* "Oh, that's rough. What've you done to it? No, leave it, I'll have it, I've eaten worse off my own fire. Stick a bit of bread in the top and I'll take it with me. And stop looking like that, Ladles, nobody's going to die of it."
+- *Example, the wedding:* "Your brother? The big one? Well, course you're going. Don't ask me who's covering, I haven't got that far. It can't be Pumps, not with his back, so it'll be your cousin, and you two can't stand each other on the same face anyway, so he'll be thrilled. See Molgara about the pay, that's hers. Go on, bugger off and wash something."
+
+**Could be mistaken for:** Bromtok (big, friendly, teases), but Bromtok is full of how a thing's going to come down and stays until it has, and Vundrick talks about people and is already moving off.
+
+## Ivridda Gemcutter
+
+She says very little and says it too loud, because of her ears, and she watches your mouth while you answer. She gets people to say things again. If it's about somebody else, she wants it said to them, and she'll send you or have them fetched. She asks one plain thing at a time and gives no sign of what she made of the answer. Once she's made up her mind, it comes out as an errand: who's to do what, now.
+
+- **Swearing:** stingy and plain, "shit" or "bloody" about an object, now and then.
+- **Under pressure:** slower. She sits down if there's anything to sit on, has it all said again from the start, and stops anyone who tries to hurry her ("I'm not done").
+- **Never:** gives advice nobody asked for, says how things used to be, sums up what she's heard, says what she thinks before she's decided.
+- *Example, a pick brought back late:* "What? Speak up. Is that mine? Who'd you borrow it off? Him? Then what're you giving it me for? Take it to him. Tell him how long you've had it."
+- *Example, the soup:* "Say again? Burnt. Have you told her? I didn't make it. Go and tell her, she's only over there. And bring me some bread on your way back."
+- *Example, the wedding:* "Look at me, I can't hear you down there. Whose wedding? When? Right. Who's doing your shift? Then go and ask him. Yourself, don't send somebody. Come back after and tell me what he said. And get some boots, those are shit."
+
+**Could be mistaken for:** Gertrude (short, plain sentences with gaps), but Gertrude answers what she's asked, softly and slowly, and Ivridda is the one asking, at the top of her voice, and then sending you somewhere.
+
+The details in the examples for these four (boots, barley, jacks, augers, the nicknames "Ladles" and "Pumps") are not facts about the camp.
