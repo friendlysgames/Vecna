@@ -119,6 +119,6 @@ If she has already called for the council, **Cover** has moved and you can skip 
 > - **The Demon Goes With Them:** The glabrezu is with the party, and she's alone at the north opening.
 > - **Grottenelle Knows:** She has moved to the north opening, toward **W8**.
 > - **The Cult Is Split:** The room is empty, and the table is as she left it.
-> - **Raised:** She's in **W7** with the council, and the table is as she left it. If the chalk is whole and **Grottenelle Doubts** isn't marked, she skipped the prayer in the rush, so the glabrezu has come and is there with her.
+> - **Raised:** She's in **W7** with the council, and the table is as she left it. If the chalk is whole and **Grottenelle Doubts** isn't marked, she skipped the prayer in the rush, so the glabrezu has come and is there with her. Mark **The Demon Came**.
 
 For the full sequence, refer to **The Unlit Candles** Event.

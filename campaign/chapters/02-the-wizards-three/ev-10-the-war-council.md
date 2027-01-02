@@ -101,11 +101,11 @@ Then read the following aloud:
 > [!readaloud]
 > The drow gets up and starts pulling out chairs, while a blind servant in a gray tunic sets down more plates.
 >
-> > "Come in out of that passage, you look perished. I'm Jolera, that's Bromtok, that's his sister Shiroktu, and the one eyeing you up is Fernitha," she says. "There's bread, and there's most of a ham. Bromtok's had the rest, bless him."
+> > "You've brought half that passage in on your boots. Never mind, get yourselves sat down. I'm Jolera, that's Bromtok, that's his sister Shiroktu, and the one eyeing you up is Fernitha," she says. "There's bread, and there's most of a ham. Bromtok's had the rest, bless him."
 
 Now read the part that matches the party. **Torkner's Word** comes ahead of any way in. A party that came in unseen and shows itself here is **Watched**, and uses that part.
 
-**Torkner's Word.** Jolera asks no questions at all, so skip **Jolera Asks About Home**.
+**Torkner's Word.** Jolera asks no questions at all, so skip **Jolera Asks About Home**. If a character says that Torkner sent them, as he told them to, read the following aloud. Otherwise use **Hired swords**.
 
 > [!readaloud]
 > > "Torkner sent you? Well, that's me done, then," says Jolera, and pats the back of a chair. "He wouldn't lend his own mother a spoon without a look at her first. Sit yourselves down."
@@ -128,7 +128,7 @@ Now read the part that matches the party. **Torkner's Word** comes ahead of any 
 **Watched.** Read this as well as the part for their way in. No check is needed.
 
 > [!readaloud]
-> Jolera hands round the bread before she sits down.
+> Jolera leans over to you before she sits down.
 >
 > > "Somebody tells me you've had feet behind you all over the house," she says, in the friendliest way. "I expect it's daft. I just thought you'd want to know."
 
@@ -137,7 +137,7 @@ Now read the part that matches the party. **Torkner's Word** comes ahead of any 
 Fernitha has Truesight. If a character is disguised or invisible, she tells nobody, and **Cover** doesn't move. Read the following aloud to that player only:
 
 > [!readaloud]
-> Fernitha is busy buttering a crust. Her mouth doesn't move, but her voice is inside your head.
+> Fernitha is looking down into her cup. Her mouth doesn't move, but her voice is inside your head.
 >
 > > "That's very well done," she says. "I like the one underneath better, though. Just between us for now."
 
@@ -167,7 +167,7 @@ Let that player answer, then read the following aloud to the next:
 Let that player answer, then read the following aloud to a third:
 
 > [!readaloud]
-> > "Who's going to be missing you, then, while you're down here with us?" she asks, and she waits with real interest.
+> > "And who've you got at home fretting about you?" she asks, and she waits with real interest.
 
 - **A true answer:** She's satisfied. No check is needed.
 - **A made-up answer:** The character makes a DC 16 Charisma (Deception) check.
@@ -177,19 +177,19 @@ Let that player answer, then read the following aloud to a third:
 >
 > - **The answer has somebody's name in it:** The character has Advantage on this check.
 
-On a failure she isn't cross. She wants that character to say it again beside the silk. Read the following aloud:
+On a success, she's satisfied. On a failure she isn't cross, but she wants that character to swear to the Spider Queen beside the silk. Read the following aloud:
 
 > [!readaloud]
 > Jolera gets up, holds out her arm to you and nods toward the pillar.
 >
-> > "Come and stand over here with me a minute, pet," she says. "Just say for me that you serve the Spider Queen. You don't mind, do you?"
+> > "Come and stand over here with me a minute, would you?" she says. "Just say for me that you serve the Spider Queen. You don't mind, do you?"
 
 If the character carries **Vecna's Link** and says it beside the silk, read the following aloud:
 
 > [!readaloud]
 > The gray strands hang there, as dull as before. Jolera watches them for a little longer, then her whole face lights up.
 >
-> > "Oh, look at that. Now I feel dreadful, hauling you about in the middle of your tea," she says. "Come and sit down. You're having the next slice off that ham, and I won't hear any argument."
+> > "Oh, look at that. Now I feel dreadful, hauling you about in the middle of your tea," she says. "Come and sit down. You're having first go at whatever's left, and I won't hear any argument."
 
 #### The Silk Lights
 
@@ -200,21 +200,21 @@ If the silk lights, read the following aloud, leaving its light and hum out for 
 > [!readaloud]
 > The strands on the pillar turn pale and give a thin, high hum. Jolera looks from them to you, and every bit of chat goes out of her.
 >
-> > "Now why would you want to tell me that, pet?" she asks softly. "Take your time. I can wait."
+> > "Would you say that again for me?" she asks softly. "Slowly, if you don't mind. I want to have every word of it right."
 
 If the character refuses to go, read the following aloud:
 
 > [!readaloud]
 > Jolera looks at you without blinking for a long moment, with her arm still held out.
 >
-> > "That's a very small thing to be asked," she says softly. "I'll remember that you wouldn't."
+> > "It's only the five words," she says softly. "I say them every morning, and they've never done me any harm. Won't you?"
 
 #### After Her Questions
 
 If nobody was caught, Jolera likes them now. Read the following aloud:
 
 > [!readaloud]
-> > "You put me in mind of a cobbler's widow I knew up in the hills, who used to cut my hair at every new moon," says Jolera, cutting more bread. "She was terrible at it. I had her shears off her the night the others came, and I've never found anybody since who'll do the back."
+> > "You put me in mind of a cobbler's widow I knew up in the hills, who used to cut my hair at every new moon," says Jolera comfortably. "She was terrible at it. I had her shears off her the night the others came, and I've never found anybody since who'll do the back."
 
 ### The Raid
 
@@ -316,7 +316,9 @@ When the party has been at the table for a few minutes, whatever they're doing, 
 Jolera wants a stranger's opinion, and she asks for one. Read the following aloud:
 
 > [!readaloud]
-> > "Here, you've got fresh eyes, and we've been staring at this thing all week," says Jolera, and turns the biggest map round to face you. "What do you make of it? Say if it's daft."
+> Jolera turns the biggest map round on the table until it faces you.
+>
+> > "We've been at this all week, and I can't even see it anymore," says Jolera. "You have a look for us. Where's it being silly?"
 
 #### They Point Out What's Wrong
 
@@ -379,9 +381,9 @@ If the party approves the plan, says nothing or fails to talk the council round,
 If Torkner asked the party to tell the council about the caravan and a character does it, Makubli loses her place at the front of the raid. She knows who told, so **Makubli's Word** is lost if the party had it and can't be had from now on. Read the following aloud:
 
 > [!readaloud]
-> Jolera puts the bread knife down and listens to the end.
+> Jolera puts her knife down and listens to the end.
 >
-> > "All those suppers, and they'll be wondering where they've got to," she says. "Thank you, I mean that. You've very likely saved somebody I'm fond of. Makubli can walk at the back with the water, and when she asks who told me, I shan't fib to her."
+> > "So that food never got there, and they'll be asking each other why," she says. "Thank you, I mean that. You've very likely saved somebody I'm fond of. Makubli can walk at the back with the water, and when she asks who told me, I shan't fib to her."
 
 #### Feeding the Beast
 
@@ -390,11 +392,11 @@ If Jolera's satisfied with the party, she asks them a favor before they leave th
 > [!readaloud]
 > > "Would you do me a kindness while you're about the place?" says Jolera, rubbing the small of her back. "It's due a feed. Walk the cyclops along to the hall for me, or one of the lizards if she's being awkward. You needn't stop and watch."
 
-If the party agrees, mark **Sent to Feed It**. Nobody stops them in **W9**, **W11** or the cells. If they turn her down or don't answer, she asks Bromtok to see to it after supper, and nothing else happens.
+If Gertrude is dead or already out of her cell, Jolera hasn't heard, and a lizard will do. If the party agrees, mark **Sent to Feed It**. Nobody stops them in **W9**, **W11** or the cells. If they turn her down or don't answer, she asks Bromtok to see to it after supper, and nothing else happens.
 
 ### Alone with Shiroktu
 
-Run this when the council breaks up, or when a character gets her by herself at the pinned papers. If a character asks what the lie was about, read the following aloud:
+Run this when the council breaks up, or when a character gets her by herself at the pinned papers. If a character asks what the lie was about, or what she thinks of the plan, read the following aloud:
 
 > [!readaloud]
 > Shiroktu goes on reading the wall for a moment. Then she puts her finger on the low gallery.
@@ -403,7 +405,7 @@ Run this when the council breaks up, or when a character gets her by herself at 
 >
 > She checks that the others are out of earshot.
 >
-> > "Somebody drew that. I want to know who," she says. "I'd sooner know than stand up and be right."
+> > "Somebody drew it like that," she says. "Till I know who, I'm not saying a word."
 
 If nobody asks, she goes on reading and says nothing.
 
@@ -430,7 +432,7 @@ Fernitha comes over to the character who gave her their name. If nobody did, she
 > [!readaloud]
 > Fernitha brings her chair round beside yours, sits down sideways on it and folds one red wing out of your way. She's close enough that you can feel how warm she is. She looks at you as though there's nobody else at the table.
 >
-> > "I've been very good. I've let Jolera feed you and Bromtok talk at you," she says. "Now it's my turn. That's a very good face you've got, and it's wasted down here in the dark."
+> > "I've been ever so patient," she says. "Now it's my turn. That's a very good face you've got, and it's wasted down here in the dark."
 >
 > She props her chin on her hand.
 >
@@ -441,7 +443,7 @@ If the character flirts back, read the following aloud:
 > [!readaloud]
 > Her smile widens, and she hooks her ankle round the leg of your chair.
 >
-> > "Oh, I hoped you'd be like this. Most of them go pink and stare at the ham," she says. "Keep going. What else have you got?"
+> > "Oh, I hoped you'd be like this. Most of them go pink and stare at their boots," she says. "Keep going. What else have you got?"
 
 If the character laughs it off, read the following aloud:
 
@@ -461,6 +463,8 @@ If the character gives her no answer, she waits comfortably for a little while a
 
 #### The Offer
 
+If none of the three things for sale applies, leave this out. She stays for the company.
+
 > [!readaloud]
 > Fernitha leans her elbows on the table and laces her fingers together.
 >
@@ -472,7 +476,7 @@ Then read whichever of these apply. The first is for a disguised or invisible ch
 > > "That face of yours," says Fernitha, very low. "Nobody hears about it from me for as long as you're under this roof."
 
 > [!readaloud]
-> > "There's a cyclops in the cells," says Fernitha. "Give me one answer, and she walks out of hers."
+> > "There's a cyclops in the cells," says Fernitha. "Give me one answer and I'll have her door open and her chains off."
 
 > [!readaloud]
 > > "There's a door in that passage that goes straight to the big hall," says Fernitha, and nods past the pillar. "I'll put your hand on it."
@@ -564,7 +568,7 @@ A character can tell Jolera, or the whole table, that Fernitha built the plan to
 >
 > Her wings crack open, and she's over the table and away to the west in a storm of loose paper. Jolera picks a sheet out of the butter.
 >
-> > "I'd have told you she was the nicest of the lot," says Jolera. "Thank you, pet. Bromtok, get that map down."
+> > "I'd have told you she was the nicest of the lot," says Jolera. "Thank you for saying something. Bromtok, get that map down."
 
 Without the handwriting, nobody believes it, and she's amused. **Cover** doesn't move. Read the following aloud:
 
@@ -573,7 +577,7 @@ Without the handwriting, nobody believes it, and she's amused. **Cover** doesn't
 >
 > > "Did I? That's a wicked thing to come out with over supper," she says. "Go on, what have you got?"
 >
-> > "You can't say that about somebody with nothing to show for it, lovey," says Jolera. "Eat your dinner."
+> > "You can't say that about somebody with nothing to show for it," says Jolera. "She's sat up with us every night this week."
 
 ### What Each Choice Closes
 
