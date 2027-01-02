@@ -50,21 +50,21 @@ If **Thulwar** isn't with the party, read the following aloud:
 > [!readaloud]
 > A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands.
 >
-> > "Stop there. We're not expecting nobody," says the guard. "What've you come for?"
+> > "Stop there! I'll fucking brain you, I will," says the guard. "We're not expecting nobody. What've you come for?"
 
 When a character says that they aren't robbers, or anything like it, read the following aloud:
 
 > [!readaloud]
 > The guard lowers the hammer a few inches and tries to see round you, up the road.
 >
-> > "Are you the wagons, then?" he asks. "Only they're dead late. Did they turn back? Are they behind you?"
+> > "Are you the wagons, then?" he asks. "Are the wagons behind you? Only they're late, they're dead late, I've been sat here looking. Have they turned back?"
 
 If **Thulwar** is here, read this instead:
 
 > [!readaloud]
 > A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands, and then he gets a proper look at who's in front.
 >
-> > "Thulwar? Is that you under all that muck?" says the guard. "Roof come down on you, they told us. We said words for you!"
+> > "Thulwar? You're dead!" says the guard. "I cried and all. We said words for you, 'cause they told us the roof come down, the whole fucking roof, right on top of you."
 >
 > > "Well, it never," says Thulwar. "Shift your hammer, I've got to sit down. These are all right, they're with me."
 
@@ -77,11 +77,11 @@ Whichever way it goes, read the following aloud once the guard has stopped point
 
 > [!qna]**Who's in charge here?**
 >
-> > "It's the old girl's claim," says the guard. "You want something to eat, that's the bosses. One of them's got the key to the store."
+> > "Her. The old girl, it's her claim," says the guard. "You want food, though? That's the bosses, you're not having mine, and one of them's got the key to the store."
 
 > [!qna]**Why hasn't anybody gone to look for the wagons?**
 >
-> > "Bosses say the road isn't safe," says the guard. "We've lost two under a roof fall already, so nobody's arguing."
+> > "I'd have gone, I'd have gone on my own, only the bosses say the road's not safe and I'm not fucking daft," says the guard. "We've lost two under a roof fall already, so nobody's arguing."
 
 If **Thulwar** is here, leave out the guard's second sentence.
 
@@ -110,7 +110,7 @@ Then read the following aloud:
 > [!readaloud]
 > The talk stops all round the fire. An old man lets himself down onto an upturned basket and stays there. The woman holding the ladle has forgotten it, and it drips on the rock.
 >
-> > "How many died?" she asks.
+> > "How many of them won't want feeding?" she asks.
 >
 > > "So it's not late," says a miner behind her, working it out. "There's nothing coming. What're we going to eat next week?"
 
@@ -123,7 +123,7 @@ If a character does, read the following aloud:
 > [!readaloud]
 > The woman with the ladle takes what she's handed, smells it and weighs it in her palm. She tips about half into the pot and stows the rest under her apron.
 >
-> > "Don't let on there's more," she says under her breath. "If they know, it'll all be gone by tonight."
+> > "Shut your pack," she says under her breath. "Let them see there's more and it's gone in one sitting, when I can stretch it to four."
 
 ### Rockzanna Asks
 
@@ -197,7 +197,7 @@ Give her a minute or so. Then she gets the party away from the others. Read the 
 >
 > She walks over to a wooden post at the mouth of the low tunnel, and stands with her back to the fire. The mallet hangs by her leg.
 >
-> > "Did she say anything?" she asks, very low. "Gert. About this place, or anybody in it?"
+> > "Did she talk? Gert," she asks, very low. "Was she making any sense, did anybody else hear her, did she say anything about this place? Or anybody in it?"
 
 If nobody goes with her, stop before the last paragraph of the box. She comes back, takes hold of the nearest pack as if to mend it and asks her question there.
 
@@ -237,7 +237,7 @@ If a character says that the party will tell the camp and leave her out, read th
 > [!readaloud]
 > She looks the speaker up and down for a long moment, then turns and gives the post a thump.
 >
-> > "Ivridda's no good for telling," she says. "She'll have you say it three times and then sit on it. Put something in her hand, or get one of them to own up where she can watch their mouth."
+> > "Don't just go and tell Ivridda, are you soft?" she says. "She'll have you say it three times and then sit on it. Shove something in her hand, have you got anything? Or get one of them owning up where she can see the mouth that's doing it, and don't mumble!"
 
 She doesn't thank them.
 
@@ -248,7 +248,7 @@ Gertrude's small sack of good salt, with a bit of red thread round its neck, was
 > [!readaloud]
 > The woman with the wedges sees the red thread and stops in the middle of a word. She has her hand out before the sack is anywhere near her.
 >
-> > "Give it here, you've got it by the neck," she says. "You'll have it split."
+> > "Give it here, you've got it dangling by the neck," she says. "What's holding that, one turn of thread? Do you want it all over the floor, you daft sod?"
 >
 > She weighs it once in her palm, pushes it down inside her shirt and laces the shirt up tight over it.
 
@@ -327,7 +327,7 @@ When the bell has been rung, read the following aloud:
 >
 > > "Come on, come on. Who're we missing?" she shouts.
 >
-> > "Shift's still down, Ivridda. Everyone else is here," says a lamp boy.
+> > "The shift, Ivridda. They're still down," says a lamp boy. "Does that count as missing?"
 >
 > A neat gnome woman comes to stand by the bell with her hands folded. The broad gnome stops a few steps behind her, holding his cup.
 >

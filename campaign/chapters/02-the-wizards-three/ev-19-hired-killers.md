@@ -89,7 +89,7 @@ If the weapons go on the ground, read the following aloud:
 > [!readaloud]
 > One pick clanks down on the rock, then another, and soon they're going down all along the front. An old gnome drags a crate up to the fire and slaps the top of it.
 >
-> > "Sit yourselves on that," says the old man. "There's soup. There's not a lot in it."
+> > "You'll have walked a long road, and I never yet had nobody come up it as didn't want a sit down," says the old man. "So sit yourselves on that. There's soup, there's nowt much in it."
 
 If the party keeps its weapons, read the following aloud:
 
@@ -105,11 +105,11 @@ If a character asks who told them, read the following aloud:
 > [!readaloud]
 > A young miner with a pick on his shoulder answers before anyone can stop him.
 >
-> > "Needle man did," says the young miner. "Little fella with the pack. Moaned about what thread costs, moaned he's not seen his money in thirteen months, and off he went. Wouldn't even stop for soup, and he always stops for soup."
+> > "The needle man! He told us," says the young miner. "Little fella, pack on, going on and on about what thread costs and how he's not had his money in thirteen months. And he didn't stop for soup, he didn't, he always stops, and he just fucked off."
 >
-> A woman holding a ladle leans round him.
+> A gray-haired woman leans round him.
 >
-> > "He knew how many," says the woman. "Ten, he said. He didn't say a few, or a lot of them. He said ten."
+> > "He was standing by the bell when he told us how many," says the woman. "He did not say a few, and he did not say a lot of them. He said ten."
 
 > [!exploration]**Who the Needle Man Is**
 >
@@ -251,7 +251,7 @@ If the picks are still up, read the following aloud:
 >
 > > "Who told you lot to pick them up?" she says, far too loud.
 >
-> > "The needle man said there's killers coming, Ivridda," says the young miner.
+> > "Killers, Ivridda! There's killers coming, the needle man said," says the young miner, "and I wasn't going to stand here like a twat waiting for them."
 >
 > > "Who? Needles? He sells needles!" says Ivridda.
 >
@@ -264,7 +264,7 @@ If the picks have come down, read the following aloud:
 >
 > > "Why's everybody up? Why's there picks all over my floor?" she says, far too loud.
 >
-> > "The needle man said there's killers coming, Ivridda," says the young miner.
+> > "It's for the killers! The needle man said there's killers coming, Ivridda," says the young miner. "Proper killers, and somebody's got to... well, we've put them down now."
 >
 > > "Who? Needles? He sells needles!" says Ivridda.
 >

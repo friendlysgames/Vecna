@@ -156,7 +156,7 @@ This applies only if the party came through **Hired Killers**. Anybody walking p
 >
 > An old man by the fire has been frowning into his bowl. He looks up.
 >
-> > "He's the one brought you here, though," says the old man. "You and Vundrick, the pair of you. I had to shift my bunk."
+> > "Only he's the one as brought you here," says the old man. "You and Vundrick, the both of you. I remember, 'cause I had to shift my bunk."
 
 After **Blame the Needle Man**, Molgara has already told everybody that he sold the wagons, so asking how he knew gets no further. It counts when a character asks who brought her and Vundrick here, asks how she comes to know him so well or says that he's one of the cult. Then read the following aloud:
 
@@ -198,7 +198,7 @@ Read the following aloud. Leave this out if he has already said it at the meetin
 >
 > Vundrick looks into his cup, then at the floor, anywhere but at the man in front of him.
 >
-> > "It was black down there, Thulwar, and there was dust everywhere," says Molgara gently. "We did what we thought was right."
+> > "That's right, Thulwar, I told them to stop, and I won't say otherwise," says Molgara gently. "I'd been told the roof was in. Was I to send more people under it after you?"
 
 #### Telling Vundrick
 
@@ -287,9 +287,9 @@ If the party never heard Gertrude's secret in the cells, it learns it here, from
 If the party is stuck and nobody has asked about the day, read the following aloud:
 
 > [!readaloud]
-> A very small gnome at the back puts his hand up, and then shouts when nobody looks.
+> A lamp boy at the back puts his hand up, and then shouts when nobody looks.
 >
-> > "Here, what day was them wagons meant in?" he asks. "Only I was told the end of the week. Dunno who by, now."
+> > "What day was the wagons meant?" he asks. "I got told end of the week. I don't know who told me."
 >
 > > "What?" says Ivridda. He says it again, louder. She thinks about it. "I don't know," she says, and looks at you.
 

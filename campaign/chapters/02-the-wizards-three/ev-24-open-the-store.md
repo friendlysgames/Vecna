@@ -57,31 +57,31 @@ Then read the following aloud:
 > [!readaloud]
 > The young miner steps out in front with his chin up, and he talks to you instead of to Ivridda.
 >
-> > "Needle man says you burnt them wagons," says the young miner. "Ten dead. Says you was paid for it, and you'd be along after for what's left."
+> > "You burnt our wagons! Needle man says," says the young miner. "Ten dead, and you got fucking paid for it, and now you've turned up for what's left, what's left of ours!"
 >
 > A gray-haired woman shoulders in beside him.
 >
-> > "And where's Gert?" says the gray-haired woman. "Her as brings it. Five weeks she's gone, and up you stroll without her, knowing your own way here. You've done for her and all, haven't you? We've worked it out."
+> > "It is five weeks since Gertrude set off," says the gray-haired woman. "She brings the food, and you have walked up here without her and without being shown the way. You have done for her as well, have you not? We have worked it out."
 >
-> > "You stop away from that door," says the old man, and points his pick past you at the store. "That door's nowt to do with you."
+> > "You stop away from that door," says the old man, and points his pick past you at the store. "What's behind it's had to last us all this while, and it's nowt to do with you."
 
 Let the party answer. Nothing it says brings the picks down yet.
 
 > [!qna]**We didn't kill anybody.**
 >
-> > "Well, you would say that," the gray-haired woman says. "I'd say it, stood where you are with this lot round me."
+> > "You would say that," the gray-haired woman says. "I would say it myself, if I were standing where you are with all of us round me."
 
 > [!qna]**Gertrude's alive.**
 >
 > Use this if she is.
 >
-> > "Then where is she?" shouts the young miner. "You've got legs. Go and fetch her here, and I'll say sorry."
+> > "Where is she, then? Alive where?" shouts the young miner. "You go and get her, and I'll say sorry on my knees. Well... I'll say sorry."
 
 > [!qna]**Gertrude's dead, but it wasn't us.**
 >
 > The woman with the ladle lets it drop to her side.
 >
-> > "I've been putting a bit of fat by for that girl," she says. "Who was it, then? Come on, if it weren't you, who?"
+> > "I've a bit of fat put by for that girl, and I've been guarding it off the whole lot of them," she says. "Who was it, then? If it wasn't you, who?"
 
 ### Somebody Has to Say It
 
@@ -230,13 +230,13 @@ Then read the following aloud:
 > [!readaloud]
 > The lamp boy's finger stops, though there's still writing below it.
 >
-> > "What've you stopped for?" asks the old man. "There's more under. I can see it from here."
+> > "What've you stopped at?" asks the old man. "You've more under your finger. There's nowt wrong with my eyes."
 >
-> > "Them two's crossed through," says the lamp boy. "It's Thulwar. Thulwar and his cousin."
+> > "These are crossed out. It's Thulwar and his cousin," says the lamp boy. "Do I read crossed ones?"
 >
-> > "You can leave them two off, son," says Vundrick. "They've gone already."
+> > "Well, that's bloody lovely reading, that is," says Vundrick. "Skip them two, though, no sense wearing your throat out. They've gone already."
 >
-> > "Gone where?" asks the old man.
+> > "Gone where?" asks the old man. "Them lads never went nowhere without saying summat."
 >
 > Vundrick looks into his cup for a long time.
 >
@@ -282,7 +282,7 @@ If a character stops them:
 > [!readaloud]
 > The front row pulls up short. The young miner has a shovel raised in both hands, and he's crying.
 >
-> > "She watched me chewing my own belt," says the young miner. "She sat there and watched me."
+> > "My belt! I was chewing my fucking belt," says the young miner. "And she sat there and watched. She watched me!"
 >
 > He holds the shovel up a while longer, and then he lets it drop to his side.
 
@@ -291,7 +291,7 @@ If nobody does:
 > [!readaloud]
 > The young miner hits Molgara across the side of the head with the flat of a shovel. Then he stares down at the thing in his hands, and goes on staring.
 >
-> > "I didn't... I never," says the young miner.
+> > "It was only the flat of it. Only the flat," says the young miner. "I didn't... I never."
 >
 > > "I made that twenty days at half measure," says Molgara. Blood runs into her eye, and she lets it. "Left to yourselves you'd have had it gone in eight."
 

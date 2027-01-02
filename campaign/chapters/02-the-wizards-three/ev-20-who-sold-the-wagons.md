@@ -138,7 +138,7 @@ That's the order they fell in, from the front of the line back. Then read the fo
 > [!readaloud]
 > It's the old man who asks it next, very gently.
 >
-> > "Who told you, Gert?" he says. "Just say, love, and we can ask them."
+> > "I've known you a long while, love, and you were never one for carrying tales, so this'll not be summat you've made up," he says. "Who told you, Gert? Just say, and we can ask them."
 >
 > > "No," says Gertrude. "You can have me for a liar."
 
@@ -220,7 +220,7 @@ Either paper is enough by itself. Mark **Vundrick Breaks** for both. If the part
 >
 > A gray-haired woman gets up close to the paper.
 >
-> > "It's us, love," says the woman. "Nine of us with his mark on. And them two lads as went missing, marked and struck out."
+> > "It is our names, Gertrude," says the woman. "Nine of us have his mark. The two lads who went missing had it as well, and he has struck them out."
 
 Then read the following aloud:
 
@@ -238,7 +238,7 @@ If the party shows only the letter, read the following aloud:
 > [!readaloud]
 > The old man takes the letter and reads it out with his finger under each line, both bosses' names first. Near the bottom he slows right down.
 >
-> > "Then it's got when the food comes up," says the old man. "Them's your days, Gert."
+> > "Here, it's got when the food comes up, wrote down proper," says the old man. "Them's the days I look out for you, love."
 >
 > > "That's how they knew where to sit," says Gertrude. "On the road. That's how they knew."
 >

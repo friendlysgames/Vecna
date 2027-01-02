@@ -71,7 +71,7 @@ Read the following aloud:
 > [!readaloud]
 > The bell is still humming when the young miner comes round the fire, without his pick. He stops in front of Gertrude and talks to her belt.
 >
-> > "I had a pick on you," says the young miner. "I don't know what I thought I was going to... Sorry, Gert."
+> > "I had a pick on you. A pick, on you!" says the young miner. "I'd have used it, I... no, I wouldn't. I don't know what I'd have done. Sorry, Gert."
 >
 > Gertrude looks at the top of his head, then up at the roof, then across at the pot.
 >
@@ -88,11 +88,11 @@ Read the following aloud:
 >
 > Everybody answers at once.
 >
-> > "Needle man. Come in by himself with his pack on," says an old man.
+> > "It were the needle man. Come in by himself, and never took his pack off, not like he does," says an old man.
 >
-> > "He said Gert sold the wagons!" says the young miner over the top of him. "Said there was ten dead."
+> > "He said Gert sold the wagons!" says the young miner over the top of him. "Said there was ten dead, and I believed it straight off, I didn't even... I just believed it."
 >
-> > "Said she was an hour behind him with folk that kill for pay," says a woman with a ladle. "And he wouldn't have a bowl. When's that little man ever walked past a bowl?"
+> > "Her and some folk that kill for pay, an hour behind him, he reckoned," says a woman with a ladle. "I'd filled him a bowl and he left it stood. When's that little man ever walked past a bowl?"
 >
 > > "He was going on about thread," a voice puts in from the top bunks. "Thirteen months he's not seen his money, he says, as if it was us that owed him."
 >
@@ -158,7 +158,7 @@ Read the following aloud:
 > [!readaloud]
 > The woman with the ladle lets go of it, and it slides down into the pot. She comes a step out from the fire.
 >
-> > "I used to have salt off one of yours, on the quiet," says the woman with the ladle. "Who was on that run, Gert? Who is it we've lost?"
+> > "One of yours used to slip me salt for this pot, enough to see out a week," says the woman with the ladle. "Who was on that run, Gert? Who is it we've lost?"
 >
 > Gertrude shuts her eye and takes them one at a time.
 >
@@ -269,7 +269,7 @@ Then read the following aloud:
 > [!readaloud]
 > The picks that were meant for the needle man come round, one after another, until they're all pointing at Vundrick. The young miner has got his pick again, and it's shaking. The woman with the ladle walks straight in between them and stands there with her back to Vundrick.
 >
-> > "You nearly did for Gert tonight on one man's say-so," says the woman with the ladle. "You'll wait for Ivridda."
+> > "Get that thing out of my face," says the woman with the ladle. "You nearly did for Gert tonight on one man's say-so, so you'll wait for Ivridda."
 
 Mark **Vundrick Breaks** and go to **Molgara Goes**.
 
@@ -284,11 +284,11 @@ Either paper is enough by itself. Mark **Vundrick Breaks** for both. If the part
 >
 > The woman reads it out in a flat, careful voice, and the low gallery is in it, with the change of shift. Then she comes to the days that the food comes up.
 >
-> > "And it's got your name under," says the woman. "That's you, Molgara. You've only just stood there telling us it was him."
+> > "Your name's on the end of it," says the woman. "That's you, Molgara. And you stood there just now, telling us it was him."
 >
 > A gray-haired woman gets stiffly off her bunk.
 >
-> > "I was nodding at you," says the gray-haired woman. "When you said sorry to that lass. I sat there nodding."
+> > "When you said sorry to that lass, I sat on my bunk and nodded at you," says the gray-haired woman. "I nodded the whole way through it."
 >
 > > "I was sorry I'd stopped her," says Molgara.
 
@@ -325,7 +325,7 @@ Mark **Ivridda Believes** and read the following aloud:
 >
 > Only one of the lamp boys is facing that way.
 >
-> > "Ivridda," says the lamp boy. Then he yells it. "Ivridda! She's going!"
+> > "Ivridda," says the lamp boy. Then he yells it. "Ivridda! Is she meant to be going?"
 
 Nobody stops her in time. She's into the low gallery. End the Event here. A character who goes after her is right behind her when the next Event begins.
 

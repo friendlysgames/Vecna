@@ -59,7 +59,7 @@ Then read the following aloud:
 >
 > The old man hasn't let go of Thulwar's arm since he got hold of it.
 >
-> > "Gert'd have had you up on her shoulder, walking you round," says the old man. "She'd have..."
+> > "Same as Gert would, if she were here," says the old man. "Up on her shoulder she'd have had you, walking you round. She'd have..."
 >
 > He stops with his mouth still open. The quiet spreads all round the fire, and it's a long time before anybody moves.
 
@@ -80,7 +80,7 @@ Read the following aloud:
 >
 > > "Right, from the start," says Ivridda, much too loud. "Who said there's killers coming?"
 >
-> > "Needle man," says the young miner.
+> > "Needle man! Killers, he said, paid ones," says the young miner, "and I had my pick up before he'd finished."
 >
 > She has him say it again. Then she turns to the stool.
 >
@@ -180,7 +180,7 @@ If the players are stuck, read the following aloud:
 > [!readaloud]
 > The gray-haired woman is mopping her eyes with her sleeve and laughing at herself.
 >
-> > "We said words over that fall," says the gray-haired woman. "All of us, stood at the mouth of the low tunnel. I sang! I feel a right fool now."
+> > "The night they told us, we stood at the mouth of the low tunnel and said words over that fall," says the gray-haired woman. "All of us did. I sang. I feel such a fool now."
 >
 > Rockzanna tips her head back and frowns at the ceiling.
 
