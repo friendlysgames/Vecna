@@ -68,7 +68,7 @@ When Ivridda reaches the bell, read the following aloud:
 >
 > - **The Camp Was Warned:** Every lamp is turned up, and the miners stand round the fire, several of them with picks. **Hired Killers** has it.
 > - **No Raid:** Nobody is coming up either tunnel. Molgara waits for the change of shift all the same, either because she still expects the raid or because Torkner has told her that she'll have to do it herself. That leads to **Nobody Comes**.
-> - **Ivridda Believes:** The whole camp is on its feet, Vundrick is held by the fire and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
+> - **Ivridda Believes:** The whole camp is on its feet, Vundrick is by the fire with people round him and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
 > - **Ivridda Isn't Sure:** Nobody leaves the camp before the change of shift, and miners sit watching both bosses. Go on to **Nobody Comes** or **The Raid**.
 
 For the full sequence, refer to **Big Gert**, **Where's Gert?**, **Hired Killers**, the meeting that follows, and **Show Ivridda**.
