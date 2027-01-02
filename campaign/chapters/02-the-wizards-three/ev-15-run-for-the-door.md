@@ -194,7 +194,9 @@ Now that the beast is dead she's going to the mine, with the party or without it
 
 > [!gamemaster]**Next Steps**
 >
-> - **The party sets out for the mine,** tonight or after a night in Sigil: proceed to **Who Sold the Wagons**.
+> Run **Will They Go?** in **Who Sold the Wagons** before the party decides.
+>
+> - **The party sets out for the mine,** tonight or after a night in Sigil: go on with **Who Sold the Wagons**.
 > - **The party isn't going:** proceed to **What They Say Behind Doors**.
 
 ## Overview
