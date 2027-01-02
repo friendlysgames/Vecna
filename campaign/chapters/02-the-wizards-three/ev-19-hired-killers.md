@@ -36,7 +36,7 @@ Read **The Mine Area Overview** and the **M1** page first.
 >
 > Torkner walked through the night. He came into the camp under a false face that it knows, a deep gnome who sells needles and thread every couple of months.
 >
-> He told **Molgara** and **Vundrick** in private that the beast is dead, there's no raid and strangers are coming with the cyclops. Then he told everybody who'd listen that the wagons had burned and ten were dead. He said that the cyclops who sold them was an hour behind him with hired killers. He wouldn't stay for soup. He went back down the road until he was out of sight of the lamps, and he's standing there now behind an illusion of bare rock, waiting for his two. The party walked right past him.
+> He told **Molgara** and **Vundrick** in private that the beast is dead, there's no raid and strangers are coming with the cyclops. Then he told everybody who'd listen that the wagons had burned and ten were dead. He said that the cyclops who sold them was an hour behind him with hired killers. He wouldn't stay for soup. He went back down the road until he was out of sight of the lamps, and he's standing there now behind an illusion of bare rock, waiting for his two. He told them where he'd be, and that he'd burn anybody else who came down there. The party walked right past him.
 >
 > Molgara hasn't had to invent anything. She has repeated what he said and told people to keep hold of their picks. Nobody here wants to fight. These are hungry people who believe that they're about to be robbed.
 

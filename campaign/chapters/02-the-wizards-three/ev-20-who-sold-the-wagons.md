@@ -157,7 +157,7 @@ Finally, read the following aloud:
 
 > [!social]**The Man With the Cup**
 >
-> Vundrick (Svirfneblin, he/him) :: A warm, chatty boss who gave Gertrude his own cup and has a nickname for her.
+> Vundrick (Svirfneblin, he/him) :: A warm, chatty boss who offered Gertrude his own cup and has a nickname for her.
 >
 > - **Wants:** To keep her comfortable and keep his eyes somewhere else.
 > - **Knows:** The plan, what the marks on his list were for and that the wagons burned weeks ago.
@@ -166,7 +166,7 @@ Finally, read the following aloud:
 If the players are stuck, read the following aloud:
 
 > [!readaloud]
-> Vundrick comes bustling back with an upturned crate for Gertrude to sit on. He's off again before she can thank him, and he returns with a blanket that would just about go round one of her arms. He tops up her cup. His eyes are on the spout while he pours, and afterward on the blanket.
+> Vundrick comes bustling back with an upturned crate for Gertrude to sit on. He's off again before she can thank him, and he returns with a blanket that would just about go round one of her arms. Then he puts a tin cup in her hands and fills it. His eyes are on the spout while he pours, and afterward on the blanket.
 >
 > > "There you go, Gatepost," he says to the blanket.
 
@@ -177,9 +177,9 @@ This starts when a character asks Vundrick to look at Gertrude and tell her that
 > [!readaloud]
 > Vundrick puts on a big smile. Then he tips his head back until he's looking Gertrude in the eye.
 >
-> > "Course it isn't, Gatepost," says Vundrick. "Look at me. Would I sit there drinking with you if I..."
+> > "Course it isn't, Gatepost," says Vundrick. "Look at me. Would I be running round getting you drinks if I..."
 >
-> He clears his throat. Gertrude holds the cup in both hands and waits.
+> He clears his throat. Gertrude waits.
 >
 > > "Bloody long way up, isn't it? I want a ladder for this," he says, with half a laugh. "What I'm telling you is, I never, not once, I've never..."
 >
@@ -203,7 +203,7 @@ Stop here. A character can press him, answer Molgara or leave him to it. Whateve
 >
 > > "Why?" asks Gertrude.
 >
-> > "'Cause we'd had word, Gertrude. About the wagons. We knew they'd burned, me and her, and we let this lot sit here hungry, waiting on you." His chin is going. "It's right, what you've said. All on it. It's us two."
+> > "'Cause we'd had word, Gertrude. About the wagons. We knew they'd burned, me and her, and we let this lot sit here hungry, waiting on you." His chin is going. "It's right, what you've said. All of it. It's us two."
 
 Mark **Vundrick Breaks** and go to **Molgara Goes**.
 
@@ -216,7 +216,7 @@ Either paper is enough by itself. Mark **Vundrick Breaks** for both. If the part
 >
 > > "Don't bother squinting," says Vundrick, before anyone's asked him. "I did them. Them's mine."
 >
-> > "What's it say?" Gertrude looks round at one face after another. "I can't read it. Somebody tell me."
+> > "What's it say?" Gertrude looks round at one face after another. "I can't make it out. Somebody tell me."
 >
 > A gray-haired woman gets up close to the paper.
 >
@@ -229,7 +229,7 @@ Then read the following aloud:
 >
 > > "I did it off the board," he says. "One night, sat just there. I wrote the big lads first." He swallows. "They're to walk up to Her house. Them nine. They don't walk back."
 >
-> > "I asked him who was fit for a long march," says Molgara, and begins to fold back her sleeves. "It was a sensible thing to ask."
+> > "I asked him who was fit for a long march," says Molgara. "It was a sensible thing to ask."
 
 Go to **Molgara Goes**.
 
@@ -253,11 +253,11 @@ Go to **Molgara Goes**.
 Mark **Ivridda Believes** and read the following aloud:
 
 > [!readaloud]
-> The old man leans his shoulder against Gertrude's shin and stays there. The lamp boy is sniffing into his sleeve. Ivridda gets up off the stone, but it's Gertrude she looks at first.
+> The old man leans his shoulder against Gertrude's shin and stays there. A lamp boy is sniffing into his sleeve. Ivridda gets up off the stone, but it's Gertrude she looks at first.
 >
 > > "Sit that lass down before she falls," says Ivridda, far too loud. "And you two. Get round that bugger and stop him moving."
 >
-> Every eye in the place is on Gertrude and Vundrick. Molgara goes to the nearest hook, takes down a lamp and trims the wick, just as she might on any other night.
+> Every eye in the place is on Gertrude and Vundrick. Molgara goes to the nearest hook, takes down a lamp and trims the wick.
 >
 > > "Where's she off to with that?" The woman with the ladle points across the fire. "Ivridda! She's going down the gallery!"
 

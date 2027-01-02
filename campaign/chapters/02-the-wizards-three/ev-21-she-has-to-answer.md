@@ -28,7 +28,7 @@
 > |---|---|
 > | **The Traitors' Names** | The party can name Vundrick and Molgara, and may have given Gertrude the names |
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
-> | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
+> | **Torkner's Bargain** | He's waiting for his two down the south road, behind his illusion. He isn't at the meeting, and **What They're Owed** has him |
 > | **The Camp Was Warned** | It's still marked, so Ivridda needs to be shown one more thing in **Show Ivridda** |
 > | A paper taken from **W7** | The letter or the list proves it, under **If They Have the Papers** |
 > | **No Raid** | It decides which Event follows once the bosses are exposed |
@@ -100,7 +100,7 @@ Read the following aloud, without rushing it:
 >
 > The rest of the noise dies down, and people settle to listen.
 >
-> > "You all heard Rockzanna when they came in," Molgara goes on. "She told us that Gertrude gets muddled, and that she doesn't know one thing. Rockzanna knows her better than any of us, so we'll be patient. Take all the time you want, Gertrude. Start with the day you set out, and tell us what happened to those wagons."
+> > "You all heard Rockzanna when they came in," Molgara goes on. "She says Gertrude doesn't know one thing, and whatever's in her head, she's got it wrong. Rockzanna knows her better than any of us, so we'll be patient. Take all the time you want, Gertrude. Start with the day you set out, and tell us what happened to those wagons."
 
 She accuses nobody. Play the wait that follows, with every face on Gertrude and no help from anyone.
 
@@ -122,7 +122,7 @@ If Gertrude has been given the two names, read the following aloud:
 >
 > The old man begins to nod, and she watches him do it. Her mouth works.
 >
-> > "I did do something, though," says Gertrude. "They're dead off me. I had something I should've... and I walked in front of them and never said it."
+> > "I did do something, though," says Gertrude. "They're dead because of me. I had something I should've... and I walked in front of them and never said it."
 >
 > The noise goes up all round the fire. Ivridda bangs the pay stone with the flat of her hand.
 >
@@ -139,7 +139,7 @@ If she hasn't got the names, read this instead:
 >
 > The old man begins to nod, and she watches him do it. Her mouth works.
 >
-> > "It's still me that did it," says Gertrude. "I sat on something. All that road I had it, and then they were burning at my back. It was about your bosses. Two of them are the Spider Queen's, and they'll kill whoever won't have her. I was asked to say nothing... I don't know which two."
+> > "It's still me that did it," says Gertrude. "I kept something to myself. All that road I had it, and then they were burning behind me. It was about your bosses. Two of them are the Spider Queen's, and they'll kill whoever won't have her. I was asked to say nothing... I don't know which two."
 >
 > Ivridda tugs Vundrick by the sleeve until he's standing beside Molgara, and then she plants herself next to them.
 >
@@ -149,7 +149,7 @@ If she hasn't got the names, read this instead:
 >
 > > "Might be you," says Gertrude.
 >
-> She says the same to Vundrick, who is studying the inside of his cup. When she gets to Ivridda, it takes her much longer.
+> She says the same to Vundrick, who has his eyes shut. When she gets to Ivridda, it takes her much longer.
 >
 > > "Might be you," says Gertrude. "I hope it isn't."
 
@@ -237,7 +237,7 @@ If the players are stuck, read the following aloud:
 > [!readaloud]
 > A lamp boy has been peering into the pot, and now he turns round with his wick trimmer still in his hand.
 >
-> > "Here, Molgara," says the lamp boy. "If the grub's all gone up in smoke, when are we getting us money?"
+> > "Here, Molgara," says the lamp boy. "If the grub's all gone up in smoke, when are we getting our money?"
 >
 > > "Don't you worry about that," says Molgara at once. "Everybody's square up to tonight."
 
@@ -248,7 +248,7 @@ However the character gets there, read the following aloud:
 > [!readaloud]
 > The pay book lies open on the flat stone at its last written page. Ivridda bends over it until her nose nearly touches, and runs her finger down one line after another. Every one of them stops at today.
 >
-> > "Where's the next page?" says Ivridda. "There's nowt ruled. Why's there nowt ruled, Molgara?"
+> > "Where's the next page?" says Ivridda. "There's nothing ruled. Why's there nothing ruled, Molgara?"
 >
 > > "I'd have ruled it tonight," says Molgara, without any hurry, "once we knew what there was left to pay with."
 
@@ -257,22 +257,22 @@ Let a player say something here if one wants to. Then read the following aloud:
 > [!readaloud]
 > The gray-haired woman has got both feet out of her bunk.
 >
-> > "No, you wouldn't. You do it a week in front," says the gray-haired woman. "Every week God sends. I sit by you with me darning while you're at it, and I've watched you."
+> > "No, you wouldn't. You do it a week in front," says the gray-haired woman. "Every bloody week. I sit by you with me darning while you're at it, and I've watched you."
 >
 > People start coming round the fire to find their own names. The gray-haired woman pushes in among them and works down the page with her thumb.
 >
-> > "That's me," says the woman. "That's my blanket I've been paying off." Her thumb goes on across the paper and reaches the edge. "There's nowt after it."
+> > "That's me," says the woman. "That's my blanket I've been paying off." Her thumb goes on across the paper and reaches the edge. "There's nothing after it."
 
 Then read the following aloud:
 
 > [!readaloud]
-> She looks up from the page at Gertrude. The young miner picks his pick up by the head, carries it to the farthest bunk and shoves it underneath as far as his arm will reach. The old man sits down on the bare rock against Gertrude's boot.
+> She looks up from the page at Gertrude. The young miner takes his pick by the head, carries it to the farthest bunk and shoves it underneath as far as his arm will reach. The old man sits down on the bare rock against Gertrude's boot.
 >
 > Ivridda turns on the stone.
 >
 > > "Vundrick. Did you know she'd not ruled it?" says Ivridda.
 >
-> > "Don't," says Vundrick, into his cup. "Don't ask me."
+> > "Don't," says Vundrick, with his eyes shut. "Don't ask me."
 
 Don't mark **Vundrick Breaks** for the book. Go to **Molgara Goes**.
 
@@ -294,7 +294,7 @@ Either paper is enough by itself. If the party shows the list of miners, read th
 Then read the following aloud:
 
 > [!readaloud]
-> > "He notes who can manage the heavy end of a job," says Molgara, reaching down for her own shawl. "There's a lot of sense in having that written down."
+> > "He notes who can manage the heavy end of a job," says Molgara from beside the bell. "There's a lot of sense in having that written down."
 
 Mark **Vundrick Breaks** and go to **Molgara Goes**.
 
@@ -309,14 +309,14 @@ Go to **Molgara Goes**.
 
 #### Molgara Goes
 
-Mark **Ivridda Believes** and read the following aloud. If a character is holding on to the pay book, leave out every mention of it.
+Mark **Ivridda Believes** and read the following aloud. If a character is holding on to the pay book, start at "Molgara sets off".
 
 > [!readaloud]
-> Molgara shuts the pay book and blows a speck off the cover.
+> Molgara shuts the pay book, blows a speck off the cover and tucks it under her arm.
 >
-> > "This wants putting away before it gets soup on it," she says, to nobody in particular.
+> > "This wants putting away before it gets soup on it," says Molgara, to nobody in particular.
 >
-> She tucks it under her arm and sets off toward the heavy door, feeling for the key at her neck. Ivridda is busy getting to her feet and shouting for somebody to run down to the shift. The gray-haired woman is still looking at the stone where the book was.
+> Molgara sets off toward the heavy door, feeling for the key at her neck. Ivridda is busy getting to her feet and shouting for somebody to run down to the shift. The gray-haired woman is still staring at the flat stone.
 >
 > > "Store's there," says a woman with a ladle. "Molgara? You've gone past it. Molgara!"
 
@@ -340,8 +340,7 @@ Molgara has stopped explaining herself, and nobody stops her in time. She's into
 
 > [!gamemaster]**Next Steps**
 >
-> - **The bosses have been exposed, and No Raid is marked:** proceed to **Nobody Comes**.
-> - **The bosses have been exposed, and No Raid isn't marked:** proceed to **The Raid**.
+> - **The bosses have been exposed:** proceed to **Nobody Comes**. There's no raid, since Ker-arach is dead.
 > - **They haven't been exposed:** proceed to **Show Ivridda** at once. The party is standing in front of her.
 
 ## Overview

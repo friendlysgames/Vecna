@@ -32,7 +32,7 @@
 > | **Thulwar Lives** | He's standing with the crowd, and so is his cousin if the cousin is alive |
 > | **The Traitors' Names** | The party can name Vundrick and Molgara, and may have given Gertrude the names |
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
-> | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
+> | **Torkner's Bargain** | He's waiting for his two down the south road, behind his illusion. He isn't at the meeting, and **What They're Owed** has him |
 > | A paper taken from **W7** | The letter or the list proves it, under **If They Have the Papers** |
 > | **No Raid** | It decides which Event follows once the bosses are exposed |
 
@@ -53,8 +53,8 @@ About twenty-five people have come, an hour or so before the change of shift. **
 > Molgara (Svirfneblin, she/her) :: The boss who keeps the bell, the stores and the pay, and who is quicker than anybody else in the cave.
 >
 > - **Wants:** The camp's anger pointed at the needle man, and away from herself.
-> - **Knows:** That he's one of her own, that there's no raid and that he's waiting in the side tunnel.
-> - **Won't say:** Whom she serves, or which way he really went. She never owns to it before she's lost.
+> - **Knows:** That he's one of her own, that there's no raid and that he's waiting down the south road behind an illusion.
+> - **Won't say:** Whom she serves, or what's waiting for anybody who goes after him. She never owns to either before she's lost.
 
 > [!social]**The One They're Sorry To**
 >
@@ -92,7 +92,7 @@ Read the following aloud:
 >
 > > "He said Gert sold the wagons!" says the young miner over the top of him. "Said there was ten dead."
 >
-> > "Said she was an hour behind him with folk that kill for pay," says the woman with the ladle. "And he wouldn't have a bowl. When's that little man ever walked past a bowl?"
+> > "Said she was an hour behind him with folk that kill for pay," says a woman with a ladle. "And he wouldn't have a bowl. When's that little man ever walked past a bowl?"
 >
 > > "He was going on about thread," a voice puts in from the top bunks. "Thirteen months he's not seen his money, he says, as if it was us that owed him."
 >
@@ -122,7 +122,7 @@ If Gertrude has been given the two names, read the following aloud:
 >
 > > "Don't," says Gertrude. "Don't any of you be sorry. I've got to... I came to say something."
 >
-> She waits for her voice.
+> She has to stop and swallow.
 >
 > > "I was told about two of your bosses. Her. And Vundrick. They belong to the Spider Queen, and anybody who won't go over is to be killed. I was asked to keep it, so I did. I kept it off my own lot too, and they walked into a fire."
 >
@@ -137,7 +137,7 @@ If she hasn't got the names, read this instead:
 >
 > > "Don't," says Gertrude. "Don't be sorry to me. There's a thing I've..."
 >
-> She waits for her voice.
+> She has to stop and swallow.
 >
 > > "Two of the three that run this place are the Spider Queen's. They mean to kill whoever won't go over. I was told, and I shut my mouth on it, even with my own lot. That's why they're dead. I haven't got which two. I wish I had."
 >
@@ -173,7 +173,7 @@ Read the following aloud:
 Let this one sound reasonable. Read the following aloud, without rushing it:
 
 > [!readaloud]
-> Molgara stays quiet until heads begin to turn her way of their own accord.
+> Molgara stays quiet until people start turning to look at her.
 >
 > > "I believe you, Gertrude. I believe somebody told you that, and it's been eating at you ever since," says Molgara. "So I'm asking myself who'd want you told. Tonight a man walked in and said you'd sold us, and we very nearly believed him. Now we're hearing that two of us three mean to cut everybody's throat. Somebody wants this camp fighting itself."
 
@@ -188,9 +188,9 @@ Then read the following aloud:
 >
 > > "He can't be far down the road," says Molgara. "Give me six who can still run, and I'll send them after him now."
 >
-> About half the camp looks ready to go. Vundrick turns his head to look at Molgara, and goes on looking while she chooses her six.
+> About half the camp looks ready to go. Vundrick turns his head to look at Molgara, and keeps looking while she chooses her six.
 
-He did lie, and he does belong with whoever burned the wagons. She's giving him up to save herself, and the road is the wrong way.
+He did lie, and he does belong with whoever burned the wagons. He's also a mage, standing down that road behind an illusion, waiting for her and Vundrick. Molgara knows that the six she sends will die.
 
 > [!exploration]**The Look**
 >
@@ -204,20 +204,20 @@ Stop here and let the players answer her. The six have boots to lace and lamps t
 
 > [!gamemaster]**Proving It**
 >
-> Vundrick can't watch the six go: a character says to let them, offers to go along or asks him whether six are enough. The players have to think of it before **Ivridda** sits the camp down, and a paper from **W7** proves it at any time. If a character tries either one at an earlier stop, or later in **Show Ivridda**, come straight here. Anything else they try is in **Show Ivridda**.
+> Vundrick can't watch the six walk out to Torkner. A character brings it out of him by saying to let them go, offering to go along or asking him whether six are enough. The players have to think of it before **Ivridda** sits the camp down, and a paper from **W7** proves it at any time. If a character tries either one at an earlier stop, or later in **Show Ivridda**, come straight here. Anything else they try is in **Show Ivridda**.
 
 > [!social]**The Man Watching the Six**
 >
 > Vundrick (Svirfneblin, he/him) :: A boss who has been left out of his partner's new plan and knows where it leads.
 >
 > - **Wants:** Nobody he's worked beside walking into Torkner.
-> - **Knows:** That **Torkner** is a mage who'd burn them in a tunnel without putting his pack down, and that he isn't down the south road.
+> - **Knows:** That **Torkner** is a mage who'd burn them in a tunnel without putting his pack down, and that he's standing down the south road behind an illusion, waiting for him and Molgara.
 > - **Won't say:** How he knows, until the six are about to leave and somebody backs the idea or questions it.
 
 If the players are stuck, read the following aloud:
 
 > [!readaloud]
-> The lamp boy has pushed in among the six at the south road, with a pick nearly as long as he is. Vundrick catches him by the back of his shirt.
+> A lamp boy has pushed in among the six at the south road, with a pick nearly as long as he is. Vundrick catches him by the back of his shirt.
 >
 > > "Not you," says Vundrick. "You stop here and sort the lamps."
 >
@@ -243,11 +243,11 @@ Let a player add something here if one wants to. Then read the following aloud:
 > [!readaloud]
 > The cup hits the rock.
 >
-> > "Stop there. Come back in," says Vundrick. "It's the wrong road. He's not down it."
+> > "Stop there. Come back in," says Vundrick. "He's down there."
 >
 > The six stop and look round at him.
 >
-> > "He went round the back. And he's no peddler, he's a mage. He'd burn the whole six of you in a tunnel and not bother taking his pack off."
+> > "He's stood just past where the lamps reach, only you'd not see him, it'll look like bare rock. And he's no peddler, he's a mage. He'd burn the whole six of you and not bother taking his pack off," says Vundrick.
 >
 > > "How d'you know that?" says Ivridda, on her feet. "Vundrick. Look at me. How d'you know?"
 
@@ -256,20 +256,20 @@ Then read the following aloud:
 > [!readaloud]
 > Vundrick's hands hang at his sides. He watches Ivridda's boots for a long time before he gets as far as her face.
 >
-> > "'Cause he come here to get us out," he says. "Me and her. We're what Gertrude says we are."
+> > "'Cause he told us," says Vundrick. "Said he'd wait down there till we came. He come here to get us out, me and her. We're what Gertrude says we are."
 >
 > Ivridda has him say the last part again. Then she turns round.
 >
-> > "You was sending them lads off," she says. "Did you know he weren't down there?"
+> > "You were sending them lads down to him," says Ivridda. "Did you know what he'd do to 'em?"
 >
-> > "Yes," says Molgara, and stoops to pick up his cup. "They'd have walked until they were tired and come home safe."
+> > "Yes, I did," says Molgara, and stoops to pick up his cup. "He'd have killed all six."
 
 Then read the following aloud:
 
 > [!readaloud]
-> The picks that were meant for the needle man come round, one after another, until they're all pointing at Vundrick. The young miner's is shaking. The woman with the ladle walks straight in between them and stands there with her back to Vundrick.
+> The picks that were meant for the needle man come round, one after another, until they're all pointing at Vundrick. The young miner has got his pick again, and it's shaking. The woman with the ladle walks straight in between them and stands there with her back to Vundrick.
 >
-> > "You've had one go at hitting the wrong one tonight," she says. "You'll wait for Ivridda."
+> > "You nearly did for Gert tonight on one man's say-so," says the woman with the ladle. "You'll wait for Ivridda."
 
 Mark **Vundrick Breaks** and go to **Molgara Goes**.
 
@@ -280,17 +280,17 @@ Either paper is enough by itself. Mark **Vundrick Breaks** for both. If the part
 > [!readaloud]
 > Ivridda pushes the letter at the woman with the ladle.
 >
-> > "Read us that," says Ivridda. "I want to watch her while you do it."
+> > "Read that out," says Ivridda. "I want to watch her while you do it."
 >
 > The woman reads it out in a flat, careful voice, and the low gallery is in it, with the change of shift. Then she comes to the days that the food comes up.
 >
-> > "And it's got your name under," says the woman. "That's you, Molgara. You've only just stood there telling us it were him."
+> > "And it's got your name under," says the woman. "That's you, Molgara. You've only just stood there telling us it was him."
 >
-> The gray-haired woman gets stiffly off her bunk.
+> A gray-haired woman gets stiffly off her bunk.
 >
-> > "I was nodding at you," she says. "When you said sorry to that lass. I sat there nodding."
+> > "I was nodding at you," says the gray-haired woman. "When you said sorry to that lass. I sat there nodding."
 >
-> > "I was sorry I'd stopped her," says Molgara, and starts to button her cuffs.
+> > "I was sorry I'd stopped her," says Molgara.
 
 Then read the following aloud:
 
@@ -308,7 +308,7 @@ If the party shows only the list of miners, read the following aloud:
 >
 > Vundrick looks at the paper, and this time he answers.
 >
-> > "I had you both down to go up to Her house," he says. "Then you went missing. So I struck you off and marked two others."
+> > "I sent you down there, Thulwar," says Vundrick. "You and him, far end, that shift. I'd marked you both to go to Her house, and I put you where you'd be took. After, I crossed you off."
 >
 > > "Right," says Thulwar, and hands the sheet to Ivridda. "Have a good look at that."
 
@@ -319,11 +319,11 @@ Go to **Molgara Goes**.
 Mark **Ivridda Believes** and read the following aloud:
 
 > [!readaloud]
-> > "Don't none of you lay a finger on him," says Ivridda, far too loud. "Put them bloody things down and get some rope."
+> > "Don't none of you lay a finger on him," says Ivridda. "You, go and get some bloody rope."
 >
-> The miners with picks are all down at the south end of the cave, and every one of them is looking at Vundrick. Molgara has finished with her explaining. She takes up her shawl and walks north past the empty bunks at a brisk pace.
+> Everybody is looking at Vundrick. Molgara walks north past the empty bunks at a brisk pace.
 >
-> The lamp boy is the only one facing that way.
+> Only one of the lamp boys is facing that way.
 >
 > > "Ivridda," says the lamp boy. Then he yells it. "Ivridda! She's going!"
 
@@ -357,7 +357,7 @@ If nothing has been proved, read the following aloud:
 >
 > She watches until the last of them has sat, and then she turns to you.
 >
-> > "I've had one tale off her and another off Gert, and I was asleep for the man himself," says Ivridda. "Give me summat I can get hold of, or somebody that saw. Which one of you's talking?"
+> > "I've had one tale off her and another off Gert, and I was asleep for the man himself," says Ivridda. "Give me something I can get hold of, or somebody that saw. Which one of you's talking?"
 
 ### What Each Choice Closes
 
@@ -378,8 +378,7 @@ If nothing has been proved, read the following aloud:
 
 > [!gamemaster]**Next Steps**
 >
-> - **The bosses have been exposed, and No Raid is marked:** proceed to **Nobody Comes**.
-> - **The bosses have been exposed, and No Raid isn't marked:** proceed to **The Raid**.
+> - **The bosses have been exposed:** proceed to **Nobody Comes**. There's no raid, since Ker-arach is dead.
 > - **They haven't been exposed:** proceed to **Show Ivridda** at once. The party is standing in front of her.
 
 ## Overview
