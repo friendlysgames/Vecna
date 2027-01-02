@@ -11,8 +11,8 @@
 
 > [!gamemaster]**What the Players Can Find Out**
 >
-> - **On the web:** It always climbs away when a second character hurts it, and always up a line that's still standing. Players who cut the lines, or who stand at the foot of them, leave it nowhere to go.
-> - **On the ground:** Its wounds close each time it drinks from somebody living in the silk. Players who stand beside those people, or cut them loose, find that the damage stays.
+> - **On the web:** It always climbs away when a second character hurts it, and it always goes up a line that's still standing. Characters who cut the lines, or who stand at the foot of them, leave it nowhere to go.
+> - **On the ground:** Its wounds close each time it drinks from somebody living in the silk. Characters who stand beside those people, or cut them loose, find that the damage stays.
 
 ## Phase 1: On the Web
 
@@ -179,15 +179,15 @@
 
 ## Fire
 
-The web catches fire if it takes 20 Fire damage or more on a single turn. At the end of the next round it falls, burning, and phase 1 ends. *Dexterity Saving Throw:* DC 17, each creature under the web. *Failure:* 22 (4d10) Fire damage. *Success:* Half damage only. **Whoever is still in a cocoon dies.** Then there's nobody left to drink from. The cries from the cocoons start as soon as the first strand catches, and there's one round in which to cut people down. A character who tested the silk, or who can tell the living from the dead, knows all of this beforehand.
+The web catches fire if it takes 20 Fire damage or more on a single turn. At the end of the next round it falls, burning, and phase 1 ends. *Dexterity Saving Throw:* DC 17, each creature under the web. *Failure:* 22 (4d10) Fire damage. *Success:* Half damage only. **Whoever is still wrapped in silk dies.** Then there's nobody left to drink from. The people in the silk start crying out as soon as the first strand catches, and there's one round in which to cut them down. A character who held a flame to the silk in **Three Jars**, or who can tell the living from the dead, knows all of this beforehand.
 
 ## Other Cases
 
-- **The *Chime of Exile*** (DC 20) uses up its Legendary Resistance first. If it fails after that, it's gone for up to a minute and comes back where it was. Everything that the party cuts or frees meanwhile counts.
-- **A character marked The Link Is Gone** can't see it, the web or the lines, and has the Blinded condition as far as they're concerned. *True Seeing* ends that for an hour. They do see people hanging in the air, and they can be told where to cut.
+- **The *Chime of Exile*** (DC 20): Ker-arach uses its Legendary Resistance against it first. If it fails a save against the chime after that, it's gone for up to a minute and comes back where it was. Whatever the party cuts or frees in the meantime stays that way.
+- **A character marked The Link Is Gone** can't see it, the web or the lines, and has the Blinded condition toward all of them. *True Seeing* ends that for an hour. That character does see people hanging in the air, and can be told where to cut.
 - **If the party leaves,** it doesn't follow. By the next day it has mended the web and has all its Hit Points back. It's in phase 1 again, and two of the captives are dead.
 
-## Adjusting the fight
+## Adjusting the Fight
 
 - **Harder:** 207 Hit Points (18d12 + 90) in each phase.
 - **Easier:** Drink restores 25 Hit Points, and Claw deals 15 (2d8 + 6) damage.
