@@ -79,7 +79,7 @@ Let the party answer. Nothing it says brings the picks down yet.
 
 > [!qna]**Gertrude's dead, but it wasn't us.**
 >
-> The woman with the ladle lets it hang at her side.
+> The woman with the ladle lets it drop to her side.
 >
 > > "I've been putting a bit of fat by for that girl," she says. "Who was it, then? Come on, if it weren't you, who?"
 
@@ -94,11 +94,11 @@ Let the player say it in their own words. Then read the following aloud:
 > [!readaloud]
 > The shouting starts again before you've got to the end. The old man spits on the rock beside your boot.
 >
-> > "Hark at that," says the old man. "Turns up to rob us, and it's our own folk as are the wrong 'uns. I've had better off a man with his hand in my coat."
+> > "Hark at that," says the old man. "Turns up after our grub, and it's our own folk as are the wrong 'uns. Pull the other one."
 >
 > Vundrick holds out the cup he's been carrying.
 >
-> > "That's a hell of a thing to say about people, friend," says Vundrick. "And you've not even had your drink."
+> > "That's a hell of a thing to say about people, friend," says Vundrick. "Here. Get that down you and have another think."
 
 To this crowd it's exactly what a robber would say. If the party doesn't know which two bosses it means, Ivridda asks, and gets no answer that satisfies her.
 
@@ -117,7 +117,7 @@ Read the following aloud:
 > [!readaloud]
 > Rockzanna walks out between you and the front row, and slaps the nearest pick handle.
 >
-> > "Put that down, the head's loose on it, you'll have somebody's eye out," says Rockzanna. "I said the little sod was lying, and you thought I was being daft about Gert. Molgara and Vundrick are Lolth's. It's go over to her or get your throat cut. I found it out, I told Gert, and I made her swear. So stop asking these buggers what they've done to her and ask me what I did!"
+> > "Put that down, the head's loose on it, you'll have somebody's eye out," says Rockzanna. "I said the little sod was lying, and you thought I was being daft about Gert. Molgara and Vundrick are Lolth's. It's go over to her or get your throat cut. I found it out, I told Gert, and I made her swear. So stop asking these buggers what they've done to Gert and ask me what I did!"
 
 Mark **Rockzanna Stood Up**. If the party never heard Gertrude's secret in the cells, it learns it now. Tell the players, "You have learned a powerful secret." Add it to the party's list as **Gertrude's silence**.
 
@@ -130,13 +130,13 @@ Mark **Rockzanna Stood Up**. If the party never heard Gertrude's secret in the c
 > She stands between the crowd and the party, and asks everybody for one small, sensible thing at a time.
 >
 > - **Wants:** The party sat down out of the way until the shift changes, and the store left shut.
-> - **Knows:** That there's no raid, what's behind the door and who is waiting in the side tunnel.
+> - **Knows:** That there's no raid, what's behind the door and that **Torkner** is waiting for her down the south road.
 > - **Won't say:** Any of it. She never owns to anything before she's lost.
 
 Read the following aloud:
 
 > [!readaloud]
-> Molgara walks through the crowd until she's standing in front of you with her back to your chests. She lays one hand on the haft of the nearest pick and presses it down.
+> Molgara walks through the crowd until she's standing right in front of you, with her back to you. She lays one hand on the haft of the nearest pick and presses it down.
 >
 > > "Lower that for me, please. And yours," says Molgara. "I don't know what these people have done. Whatever it was, nobody's going to be hurt in this cave while I'm a boss of it."
 >
@@ -160,7 +160,7 @@ It's a handsome offer, and turning it down looks like guilt. If a character refu
 
 > [!exploration]**The Store Door**
 >
-> Any character who looks the store door over and makes a successful DC 15 Wisdom (Perception) check sees a thin line of lamplight under it, and smells smoked meat.
+> Any character who looks the store door over and makes a successful DC 15 Wisdom (Perception) check sees a thin line of lamplight under it, and smells salt pork.
 >
 > - **Has a Passive Perception score of 17 or higher:** The character automatically succeeds.
 > - **Has cooked or dealt in food:** The character has Advantage on this check.
@@ -195,20 +195,20 @@ If the players are stuck, read the following aloud:
 > [!readaloud]
 > The lamp boy has been peering from one face to the next with his mouth hanging open. He tugs at the old man's sleeve.
 >
-> > "What've we got to rob, though?" asks the lamp boy. "Molgara says there's nowt left. What've they come all this way for?"
+> > "What've we got to rob, though?" asks the lamp boy. "Molgara says there's nothing left. What've they come all this way for?"
 
 #### Opening the Store
 
 When a character says to open it, read the following aloud:
 
 > [!readaloud]
-> Heads turn from you to the heavy door. Molgara gives it the same careful thought she'd give a question about somebody's pay.
+> Heads turn from you to the heavy door. Molgara looks at it too, and takes her time.
 >
 > > "There's nothing in there worth your trouble," says Molgara. "And I won't have it opened with strangers in the cave. If people see how little there is, I can't answer for what they'll do."
 >
 > > "Give us the key," says Ivridda.
 >
-> > "Later, Ivridda."
+> > "Later, Ivridda," says Molgara.
 >
 > Ivridda keeps her eyes on Molgara's mouth long after it has shut. Then she goes to the bell post and lifts the hammer off its hook.
 
@@ -221,7 +221,7 @@ The party may have the letter, the list of miners or both, and either is enough 
 > [!readaloud]
 > Ivridda squints at the sheet, holds it farther off and swears at it. Then she pushes it into the lamp boy's hands.
 >
-> > "I can't see that in this light, and you've got young eyes," says Ivridda. "Read us them as are marked. Shout."
+> > "I can't see that in this light, and you've got young eyes," says Ivridda. "Read us the marked ones. Shout."
 >
 > The lamp boy puts his finger under the first one and reads it out. Over by the bunks, a pick sinks until its head is on the floor. He reads the next, and a man by the pot lets go of his altogether. He works on down the sheet, and with each name another one drops.
 
@@ -251,7 +251,7 @@ If the party has only the letter, read this instead:
 >
 > > "That's the days our food comes up," says Ivridda. "Give us the key to that store, Molgara."
 >
-> > "Later, Ivridda."
+> > "Later, Ivridda," says Molgara.
 >
 > Ivridda folds the letter into her belt and reaches for the hammer on the bell post.
 
@@ -269,13 +269,13 @@ Then read the following aloud:
 > [!readaloud]
 > Vundrick comes to the front with the cup still in his hand. He looks in for a long while, and then he tips the cup out on the floor.
 >
-> > "That's fruit," says Vundrick. He isn't loud. "Molgara, there's fruit in there. Five weeks I've been fetching folk hot water, telling 'em there's a bit of taste in it if they leave it to stand."
+> > "That's fruit," says Vundrick quietly. "Molgara, there's fruit in there. Five weeks I've been fetching folk hot water, telling 'em there's a bit of taste in it if they leave it to stand."
 >
 > > "You'd have given it away," says Molgara.
 >
 > > "Yeah. I would've," says Vundrick. He looks at the sacks again. "That's for the walk, isn't it? For them I picked. You want 'em fed, so they get there."
 
-The camp is starving, and now it goes for her. A character who gets in the way or shouts them down stops them with no check. It only takes somebody doing it. Then read one of the following.
+The camp is starving, and now it goes for her. A character who gets in the way or shouts them down stops them with no check. Then read one of the following.
 
 If a character stops them:
 
@@ -320,16 +320,13 @@ If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
-> - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
+> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes** and **What They're Owed**.
+> - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes** and **What They're Owed**.
 > - **Rockzanna Stood Up**: she made the accusation herself. Read by **Show Ivridda** and **What They're Owed**.
 
 > [!gamemaster]**Next Steps**
 >
-> If the bosses have been exposed:
->
-> - **No Raid** is marked: proceed to **Nobody Comes**.
-> - **No Raid** isn't marked: proceed to **The Raid**.
+> If the bosses have been exposed, proceed to **Nobody Comes**. Ker-arach is dead, so there's no raid.
 >
 > If they haven't, proceed to **Show Ivridda** at once. The party is standing in front of her.
 

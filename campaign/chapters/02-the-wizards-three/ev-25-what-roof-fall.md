@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when the bell brings the camp together after **Hired Killers**, **Gertrude** isn't there and the camp has seen **Thulwar** walk in alive. **The Camp Was Warned** has been struck. Two people have come back from the dead, and the camp is happy, ashamed of its picks and trying not to think about Gertrude. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when the bell brings the camp together after **Hired Killers**, **Gertrude** isn't there and the camp has seen **Thulwar** walk in alive. **The Camp Was Warned** has been struck. Thulwar has come back from the dead, and the camp is happy, ashamed of its picks and trying not to think about Gertrude. In this Event, the party can:
 >
 > - Watch the camp fuss over **Thulwar**.
 > - Accuse the two bosses, or let Thulwar do it.
@@ -37,13 +37,13 @@ About twenty-five people have come, an hour or so before the change of shift. Iv
 
 > [!social]**The Man on the Stool**
 >
-> Thulwar Seamfinder (Svirfneblin, he/him) :: A digger who was mourned nine days ago and would like to sit down.
+> Thulwar Seamfinder (Svirfneblin, he/him) :: A digger who was mourned ten days ago and would like to sit down.
 >
 > He's worn out and dry, and he puts up with being patted.
 >
 > - **Wants:** Something to eat, and then to have the thing said that he's been carrying.
 > - **Knows:** That Molgara and Vundrick stopped the search for him, because he heard them.
-> - **Won't say:** How bad the cell was. He answers any question about it with how many days it lasted.
+> - **Won't say:** How bad it was in the silk. He answers any question about it with how many days it lasted.
 
 Read the following aloud:
 
@@ -61,7 +61,7 @@ Then read the following aloud:
 >
 > > "Gert'd have had you up on her shoulder, walking you round," says the old man. "She'd have..."
 >
-> He hears who he's talking about. The quiet spreads all round the fire, and it's a long time before anybody moves.
+> He stops with his mouth still open. The quiet spreads all round the fire, and it's a long time before anybody moves.
 
 > [!social]**The Woman Who Wants It From the Start**
 >
@@ -73,7 +73,7 @@ Then read the following aloud:
 > - **Knows:** That she was told there'd been a roof fall.
 > - **Won't say:** What she makes of it. Nothing gets that out of her before she's decided.
 
-Read the following aloud. If the party slept in Sigil first, Thulwar says "Ten days".
+Read the following aloud:
 
 > [!readaloud]
 > Ivridda drags her eyes off Thulwar and sits down on the pay stone.
@@ -86,7 +86,7 @@ Read the following aloud. If the party slept in Sigil first, Thulwar says "Ten d
 >
 > > "And where've you been?"
 >
-> > "Locked up," says Thulwar. "Spider lot, off down the old road. Nine days."
+> > "Wrapped up in silk," says Thulwar. "Spider lot, off down the old road. Something was feeding off us. Ten days."
 >
 > Ivridda's chin comes round until it's pointing at you.
 >
@@ -105,18 +105,18 @@ Let the player say it in their own words. Then read the following aloud:
 > [!readaloud]
 > The hand that was patting Thulwar's head stops where it is. Ivridda has watched every word, and now she turns to the stool.
 >
-> > "You've been with this lot," says Ivridda. "Is there owt in that?"
+> > "You've been with this lot," says Ivridda. "Is there anything in that?"
 >
 > > "Them two stopped looking for us," says Thulwar. "I know that much, 'cause I heard 'em do it."
 
 #### Thulwar Does
 
-If the party doesn't have **The Traitors' Names**, leave out the last two sentences of his speech. If it slept in Sigil first, he says "ten days".
+If the party doesn't have **The Traitors' Names**, leave out the last two sentences of his speech.
 
 > [!readaloud]
 > Thulwar puts his bowl down on the floor beside the stool.
 >
-> > "I've had nine days to chew on this," says Thulwar. "Them two stood at the top of the tunnel and told everybody we were under it. Said stop there, it's not safe. We could still hear 'em. This lot say they're the Spider Queen's. I believe it."
+> > "I've had ten days to chew on this," says Thulwar. "Them two stood at the top of the tunnel and told everybody we were under it. Said stop there, it's not safe. We could still hear 'em. This lot say they're the Spider Queen's. I believe it."
 
 Either way, Thulwar has now said what he heard. It counts for one in **Show Ivridda**, so don't run it again there.
 
@@ -129,7 +129,7 @@ Either way, Thulwar has now said what he heard. It counts for one in **Show Ivri
 > She agrees with as much as she can, owns a mistake and asks for nothing but sleep and time.
 >
 > - **Wants:** Thulwar asleep and the talk put off until after the change of shift.
-> - **Knows:** That there was no roof fall, that there's no raid and that somebody is waiting for her in the side tunnel.
+> - **Knows:** That there was no roof fall, that there's no raid and that **Torkner** is waiting for her down the south road.
 > - **Won't say:** Whom she serves. She never owns to it before she's lost.
 
 Read the following aloud:
@@ -180,7 +180,7 @@ If the players are stuck, read the following aloud:
 > [!readaloud]
 > The gray-haired woman is mopping her eyes with her sleeve and laughing at herself.
 >
-> > "We said words over that fall," says the gray-haired woman. "All on us, stood at the mouth of the low tunnel. I sang! I feel a right fool now."
+> > "We said words over that fall," says the gray-haired woman. "All of us, stood at the mouth of the low tunnel. I sang! I feel a right fool now."
 >
 > Rockzanna tips her head back and frowns at the ceiling.
 
@@ -201,16 +201,16 @@ When a character asks, read the following aloud:
 >
 > > "Props is hers," says Ivridda.
 >
-> > "Nobody sent for me," says Rockzanna at once. "Far end, near end, I never even got told where. I've been wondering all week what gave. You get a fall down the far end, I'm the first bugger you wake, you'd tip me out of my bunk to get me..."
+> > "Nobody sent for me," says Rockzanna at once. "Far end, near end, I never even got told where, and it's been doing my head in what could've gone. You get a fall down the far end, I'm the first bugger you wake, you'd tip me out of my bunk to get me..."
 >
-> She stops with her mouth still open, and looks round at the bell.
+> She stops with her mouth still open, and looks round at Molgara, by the bell.
 >
 > > "Oh, fuck," says Rockzanna.
 
 Then read the following aloud:
 
 > [!readaloud]
-> Molgara is a little longer over this one than over the others.
+> Molgara takes longer than usual to answer.
 >
 > > "I didn't see it for myself," says Molgara. "It was Vundrick who told me the roof had come in."
 >
@@ -218,7 +218,7 @@ Then read the following aloud:
 >
 > > "Yeah," says Vundrick, after a moment. "That was me told her. I'll wear that."
 >
-> He stands there holding his cup while people stare, and lets them. Then Thulwar shifts round on the stool until he can see him. Thulwar only looks.
+> He stands there while people stare, and lets them. Then Thulwar shifts round on the stool until he can see him. Thulwar only looks.
 
 Then read the following aloud:
 
@@ -267,7 +267,7 @@ Mark **Ivridda Believes** and **Vundrick Breaks**. Read the following aloud:
 >
 > > "What did we do?" asks Thulwar. "Me and him. What did we ever do to you?"
 >
-> Vundrick's cup has tipped over, and the drink is running down his leg.
+> Vundrick has a hand clapped over his mouth, and he has to take it away to answer.
 >
 > > "Nothing. You did nothing," says Vundrick. "You turned up. Every shift, bang on, and you went wherever I put you. They'd asked for strong ones, and you two I could count on."
 
@@ -279,13 +279,16 @@ Give that a long silence before you go on.
 Then read the following aloud:
 
 > [!readaloud]
-> Then the whole camp is up at once. Miners crowd in between the two of them, some hauling Thulwar back by his shirt and others getting Vundrick by the arms. Ivridda is in the thick of it, shoving.
->
+> The whole camp is up at once. Miners crowd in between the two of them, some hauling Thulwar back by his shirt and others getting Vundrick by the arms. Ivridda is in the thick of it, shoving.
+
+Let the players act in the crush if they want to. Then read the following aloud:
+
+> [!readaloud]
 > > "Somebody will have to see to the shift," says Molgara mildly, over by the bell, to the air.
 >
 > Rockzanna has climbed up on the end of a bunk, and she's looking over everybody's heads the other way.
 >
-> > "Oi! She's gone in the low gallery!" yells Rockzanna. "Them are my props in there, every fucking one, and she's watched me set 'em!"
+> > "Oi! She's gone in the low gallery!" yells Rockzanna. "Them's my props in there, every fucking one, and she's watched me set 'em!"
 
 End the Event here. A character who goes after Molgara is right behind her when the next Event begins.
 
@@ -301,21 +304,18 @@ If a character draws a blade, use **Somebody Draws a Blade** on the **M1** page.
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
-> - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes**, **The Raid** and **What They're Owed**.
+> - **Ivridda Believes**: the bosses were exposed here. Read by **Nobody Comes** and **What They're Owed**.
+> - **Vundrick Breaks**: he has owned up in front of the camp. Read by **Nobody Comes** and **What They're Owed**.
 
 > [!gamemaster]**Next Steps**
 >
-> If the bosses have been exposed:
->
-> - **No Raid** is marked: proceed to **Nobody Comes**.
-> - **No Raid** isn't marked: proceed to **The Raid**.
+> If the bosses have been exposed, proceed to **Nobody Comes**. Ker-arach is dead, so there's no raid.
 >
 > If they haven't, proceed to **Show Ivridda** at once. The party is standing in front of her.
 
 ## Overview
 
-The camp has got two of its dead back, and it would like everybody to sit down and eat.
+The camp has got somebody back from the dead, and it would like everybody to sit down and eat.
 
 ## Summary
 

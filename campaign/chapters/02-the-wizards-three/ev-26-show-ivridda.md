@@ -21,10 +21,10 @@
 > |---|---|
 > | **No Raid** | It decides which Event follows |
 > | A paper taken from **W7** | Showing it goes back to **If They Have the Papers** in the meeting's own Event. A character who only read it can still say what was in it |
-> | **Thulwar Lives** | He's a witness, if he's here. If he made the accusation in **Nobody Left to Ask** or **What Roof Fall?**, it counts from the start |
+> | **Thulwar Lives** | He's a witness, if he's here. If he has already said what he heard, as he always has in **What Roof Fall?** and may have from the crate in **Nobody Left to Ask**, it counts for one from the start |
 > | **The Camp Was Warned** | Ivridda needs to be shown one more thing. It's still marked after **She Has to Answer** and **Open the Store** |
 > | The meeting was **She Has to Answer** or **Blame the Needle Man** | What a character said there for Gertrude counts under **Speaking for Gertrude** |
-> | The meeting was **Blame the Needle Man** | Molgara has already said that the needle man sold the wagons. It changes **How Did the Needle Man Know?** |
+> | The meeting was **Blame the Needle Man** | Molgara has already said that the needle man sold the wagons. It changes **How Did the Needle Man Know?** If a character made that point at the meeting, it counts for one from the start |
 > | **The Salt Came Home** | Rockzanna doesn't wait for a silence |
 > | **Rockzanna Stood Up** | If she has done it already, in **Nobody Left to Ask** or **Open the Store**, it counts for one from the start |
 > | **Rockzanna Was Named** | If a character named her at the meeting, it counts for one from the start |
@@ -39,6 +39,7 @@ Ivridda needs to be shown two things. Count each row below once, and count nothi
 | What they do | What it counts for |
 |---|---|
 | Show her the letter or the list from **W7** | Go back to **If They Have the Papers** in the meeting's own Event |
+| Try the way that belongs to tonight's meeting | Go back to **Proving It** in the meeting's own Event |
 | Say what the letter said, having read it | One |
 | Find another meeting's way | See **The Other Ways** |
 | Ask who knew what day the wagons were coming | One |
@@ -64,11 +65,11 @@ A character who read the papers in **W7** and left them there can still repeat w
 > [!readaloud]
 > Ivridda makes you repeat the whole of it, louder. Molgara waits until you've got to the end.
 >
-> > "Where did you read that?" asks Molgara. "I only ask because you haven't brought it with you."
+> > "Was that written down somewhere?" asks Molgara. "I only ask because I don't see it in your hand."
 >
 > All the color has gone out of Vundrick's face. Ivridda sees it, and jabs a finger at a lamp boy.
 >
-> > "You. Go and have a look at that low gallery," says Ivridda. "Right to the end of it, and don't lean on nowt."
+> > "You. Go and have a look at that low gallery," says Ivridda. "Right to the end of it, and don't lean on nothing."
 
 If the character didn't read it anywhere, leave out Molgara's speech.
 
@@ -89,9 +90,11 @@ For the store, read the following aloud:
 > [!readaloud]
 > Ivridda doesn't bother asking for the key. She takes the hammer to the lock, and the door gives on three sacks of barley, salt pork, dried fruit and a black stone spider with a lamp lit in front of it.
 >
-> > "Nowt left, was there?" says Ivridda, without turning round.
+> > "Nothing left, was there?" says Ivridda, without turning round.
 >
 > Vundrick stares at the sacks, and then at Molgara.
+>
+> > "She's been saving that for the nine I marked," says Vundrick. "I picked 'em, Ivridda. Me."
 
 For Vundrick and Gertrude, read the following aloud:
 
@@ -147,7 +150,7 @@ This applies only if the party came through **Hired Killers**. Anybody walking p
 > [!readaloud]
 > Ivridda watches your mouth until you've finished. Then she swings round on the pay stone to face the bell.
 >
-> > "This needle man. Who is he?" says Ivridda. "Molgara, you buy off him."
+> > "How's Needles know all that?" says Ivridda. "Molgara, you buy off him."
 >
 > > "He's been coming here for three years, every couple of months," says Molgara. "I've always paid him on the day."
 >
@@ -186,7 +189,7 @@ If nobody has asked who knew the day, read the following aloud as well:
 
 #### Thulwar Says What He Heard
 
-Read the following aloud. Leave this out if he has already said it from the crate.
+Read the following aloud. Leave this out if he has already said it at the meeting.
 
 > [!readaloud]
 > Thulwar pushes through until he's standing right in front of Vundrick.
@@ -259,7 +262,7 @@ If a character names her as the one who told Gertrude, mark **Rockzanna Was Name
 > [!readaloud]
 > Every head turns at once. Rockzanna looks at Gertrude first, and Gertrude shakes her head hard.
 >
-> > "All right, it's true, she got it off me," says Rockzanna, and rounds on you. "And who the fuck asked you? That was mine to say. I was shit-scared, so I gave it her to carry. Happy?"
+> > "All right, it's true, she got it off me," says Rockzanna, and rounds on you. "And who the fuck asked you? That was mine to say. I was shit-scared, so I gave it Gert to carry. Happy?"
 
 #### Rockzanna Stands Up
 
@@ -324,7 +327,7 @@ Mark **Ivridda Believes** and read the following aloud. If **Vundrick Breaks** i
 >
 > She pulls the sleeve free. She's through the people nearest her and into the low gallery before any of them has understood.
 
-End the Event here, on that.
+End the Event here. A character who goes after her is right behind her when the next Event begins.
 
 #### Ivridda Isn't Sure
 
@@ -361,8 +364,8 @@ If the party came tonight, it can take a Long Rest here before the change of shi
 
 > [!gamemaster]**Next Steps**
 >
-> - **No Raid** is marked: proceed to **Nobody Comes**.
-> - **No Raid** isn't marked: proceed to **The Raid**.
+> - **No Raid** is marked, or the party came through **Hired Killers**: proceed to **Nobody Comes**.
+> - Otherwise: proceed to **The Raid**.
 >
 > If the camp drove the party out, mark neither of Ivridda's outcomes and go on the same way, with the party outside the camp and the bosses trusted.
 
