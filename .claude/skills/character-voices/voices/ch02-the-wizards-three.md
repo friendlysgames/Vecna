@@ -225,3 +225,71 @@ A craftswoman who knows her trade, brisk and matter-of-fact, with no polish for 
 - *Example, at a broken cart:* "Don't hit it yet, shift over and let's see. It's gone about an inch from an old repair, and whoever did that one never got the pin all the way through. Was it you?"
 
 *Makubli, Torkner and Grottenelle were approved by the user (session 12).*
+
+## Jolera Hartoph
+
+A drow who was born white, which was a bad sign, and was going to be given to the spiders until a priestess saw the six spots on her brow and said that she was marked. Lolth kept her, and her whole life rests on it. She goes to live in small places until everybody knows her, and then she opens the door for the others.
+
+She talks like a good neighbor, softly and without any hurry, in long easy sentences that wander from one small thing to the next. She uses people's names and remembers what goes with them: whose knee is bad, whose boy has started work, who made the decent bread. The affection is real. What she did to those people comes out in the same voice and often in the same breath, and she goes straight on, because to her it's all part of having lived there. She says "I'm afraid", "bless him" and "that's daft". She doesn't swear.
+
+- **Under pressure:** ordinary trouble doesn't change her much; she puts the kettle on and asks after somebody. When her faith is touched, the homely talk stops. She gets very quiet and exact, uses the person's name, and asks them to say it again. "Say that once more, Bren. I want to be sure what you said."
+- **Never:** threatens, gloats, jokes about what she's done, purrs or sing-songs, flirts, gives orders in a bark, doubts that she was marked and kept.
+- *Example, a lodger with a cough:* "You've had that since Sunday, and don't tell me you haven't, because I can hear you through the wall. Get your boots off and sit by the stove, I've got some onions and honey on. How's your mum managing with those stairs?"
+- *Example, returning a pot:* "I've brought your pot back, and I've put a bit of pie in it, it seemed daft to send it home empty. The handle was loose, so I've seen to that. Has your Robbie written yet? He will, he's only just got there."
+- *Example, a village she lived in:* "Hanne did the bread there, down by the ford, and she always put the crusty end by for me. Her little one had a bad chest all one winter and I used to sit up with him so she could sleep. He was asleep when I let the others in, so he didn't know much about it. She was up early for the ovens, I'm afraid, so she did. She got as far as the well."
+
+**Could be mistaken for:** Malaina (easy, familiar, a killer's past), but Malaina asks and listens for what's missing, and Jolera tells you about people and never wonders what you're hiding.
+
+## Bromtok
+
+One of twins, orcs and mages both. Their clan had no use for wizards, and Lolth's people gave them books and a roof. They owe her, which isn't the same as believing.
+
+Big, loud and glad to be asked. He talks in long rolling sentences that start with "Now" or "See", and he uses his words whole. Whatever's in front of him, he's soon working out how much of it will come down, which way it'll fall and where you'd want to be standing. His figures come out confident and a bit wrong: an hour that'll be an afternoon, a good two yards that's nearer one. He calls people "friend", and he calls a big awkward object "she". He gets his sister to back him up ("Tell him, Shiro") and carries on without waiting for her to do it.
+
+- **Swearing:** casual and cheerful, mostly about objects he likes: "a big heavy bastard", "she'll shift, the sod".
+- **Under pressure:** first he gets louder and more hopeful. When he can see it's really gone wrong, the figures stop, and he asks her what to do in very few words.
+- **Never:** drops the ends off his words, leans on anyone for money or a favor, sneers, admits an estimate was out until it's lying on the floor in front of him.
+
+## Shiroktu
+
+Tired and dry, with about a quarter as many words as her brother. She skips the greeting and answers the part of the question that decides it, usually in one short flat sentence and sometimes two. She says "It's rotten", "Other side", "We didn't". She corrects him without any heat and without looking up, as she has since they were six. She's looked already, so she names the fault and waits for everyone else to find it. If she thinks somebody's done a thing on purpose, she keeps it to herself and asks one plain question, such as "Who told you that?", and leaves it there.
+
+- **Swearing:** only when something's stupid, under her breath: "oh, for fuck's sake", "that's fucking daft".
+- **Under pressure:** fewer words still. She stops explaining, says the one thing to do and starts doing her share of it.
+- **Never:** finishes his sentences, raises her voice, says more than she's sure of, thinks aloud.
+
+### The twins, in the same three moments
+
+*A neighbor's dead tree is leaning over his shed.*
+
+- **Bromtok:** "Now, that's coming down whether you like it or not, friend, so you want it coming down our way. I'll crack her about knee height and over she goes into the lane, well clear of your shed. An hour, that is. You get your hens in and stand by the pump, or a bit past the pump, if you like."
+- **Shiroktu:** "It's rotten on the shed side. It'll go that way. Get a rope on it first."
+
+*The landlady wants to know how the bed got broken.*
+
+- **Bromtok:** "That was me, and I'm sorry for it. I only sat on the end to get my boots off and down she went, legs and all. Tell her, Shiro, I sat very gently. It's two pegs and a lick of glue, I'll have it right before supper. Have you got any glue?"
+- **Shiroktu:** "The leg was split when we came. There was a book under it. We'll pay for the slats."
+
+*A wardrobe is stuck on the stairs.*
+
+> "Tip your end up a touch and she'll go, there's a good two inches spare," Bromtok calls from the bottom.
+>
+> "It's not going," Shiroktu tells him from above.
+>
+> "It's come this far, hasn't it?" He gets his shoulder under it. "One good shove."
+>
+> "It's the lamp bracket, Brom. Your side," she says, and sits down on the step.
+>
+> He cranes round to look, and it takes him a moment. "Well, that can come off," he says.
+>
+> "It's her bracket," Shiroktu says.
+>
+> "And it'll go back on," says Bromtok. "Won't it? Shiro?"
+>
+> "Oh, for fuck's sake. Put your end down and find me a knife for the screws," says Shiroktu.
+
+**Bromtok could be mistaken for:** Makubli (loud, works with her hands), but she drops her endings, pushes until she gets what she wants and volunteers other people, and he uses whole words, wants nothing and volunteers himself.
+
+**Shiroktu could be mistaken for:** Grottenelle (practical, no polish), but Grottenelle counts and feels things aloud before she'll say what's wrong, and Shiroktu only says what's wrong.
+
+*Jolera, Bromtok and Shiroktu were approved by the user (session 12).*
