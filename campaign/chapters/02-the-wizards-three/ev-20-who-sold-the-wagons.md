@@ -45,7 +45,7 @@ Gertrude speaks first, Molgara answers, and then Ivridda turns to the party. Let
 > She's level, polite and useful. She grants what's true on the other side before anything else, and she never raises her voice.
 >
 > - **Wants:** To get to the change of shift with the camp quiet, whether or not she still expects the raid, and to find out who talked.
-> - **Knows:** The plan, the side tunnel and the day the wagons were coming. Her figures for the dead come from the run sheets she signs and from what Gertrude has just said. After **Hired Killers**, she also knows that there's no raid.
+> - **Knows:** The plan, the side tunnel and the day the wagons were coming. She and Vundrick have known for weeks that the wagons burned, because the cult got word to them. Aloud, she only uses what's on the run sheets she signs and what Gertrude has just said. After **Hired Killers**, she also knows that there's no raid.
 > - **Won't say:** Whom she serves. She never owns to it before she's lost.
 
 > [!social]**The One Who Came Back**
@@ -112,7 +112,7 @@ If anybody cuts in, Molgara waits politely until they've finished. Then read the
 >
 > > "And who told you about these two bosses, Gertrude?" Molgara asks kindly. "I'm not trying to catch you out. If somebody here's that frightened, I want to sit down with them."
 
-Give the players a moment. If a character names Rockzanna, run **Naming Rockzanna**, leave out the first sentence of the next box, and skip the old man's box after it. Then read the following aloud:
+Give the players a moment. If a character names Rockzanna, run **Naming Rockzanna** in **Show Ivridda**, leave out the first sentence of the next box, and skip the old man's box after it. Then read the following aloud:
 
 > [!readaloud]
 > She waits for a name, and none comes.
