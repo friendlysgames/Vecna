@@ -61,7 +61,7 @@ The **W7** page has the room and both of its fights. The **W8** page has the sil
 This is for a character who tells Shiroktu and nobody else, whether the council has broken up or she's alone with them at the pinned papers. She needs no check. Read the following aloud:
 
 > [!readaloud]
-> The thin orc hears you out with her back to the wall of papers. Then she crosses to the pillar, lays her ear against a strand and stays there. When she straightens, she reaches for the silk, and her fingers pass through it and touch bare rock. She does it twice more before she sits down on the floor. She's there for a long while.
+> Shiroktu hears you out. Then she crosses to the pillar and puts her ear against a strand for a long minute. When she straightens up, she reaches for the silk, and her hand goes through it and touches the rock. She tries twice more. Then she sits down on the floor and stays there for a long while.
 
 For a character marked **The Link Is Gone**, leave out the silk: she lays her ear against bare rock and then feels along it.
 
@@ -74,21 +74,21 @@ If nobody asks, she takes her brother and is gone by morning. Mark **The Twins A
 At **Trusted** or **Watched**, the council is at its table. If Jolera has the character's name, she puts it at the front of what she says. Read the following aloud:
 
 > [!readaloud]
-> Jolera puts down what she's holding, very carefully, and turns her chair round until she's facing you. The others have stopped talking.
+> Jolera carefully puts down what she's holding and turns her chair to face you. The others have stopped talking.
 >
 > > "Would you tell me that again?" she asks, without any hurry at all. "Just how you said it. I want to be certain I've not got it wrong."
 
 At **Raised**, everybody is armed and waiting, and the character has to speak before the fight starts. Read the following aloud instead:
 
 > [!readaloud]
-> The white-skinned drow already has her blade out, and all around her there are raised weapons and hands shaped for spells. She lifts two fingers off the hilt, and the others hold where they are.
+> The white-skinned drow already has her blade out. Around her, the others have raised their weapons or are ready to cast. She holds up a hand, and they stay where they are.
 >
-> > "I'd like to hear that once more," says the drow, hardly above a murmur. "All of it, please. I want to have heard you right before anybody does anything."
+> > "I'd like to hear that once more," says the drow, in a low voice. "All of it, please. I want to have heard you right before anybody does anything."
 
 The first time that the name is said where **Fernitha** can hear it, read the following aloud. This applies if she's here and hasn't heard it before. It may come here, or later from Shiroktu.
 
 > [!readaloud]
-> The woman with the red wings, who has been murmuring something under her breath, stops in the middle of a word.
+> Fernitha has been whispering something to the person beside her. She stops in the middle of a word.
 
 Don't explain it. The **One Name Short** Event carries on from there.
 
@@ -97,21 +97,21 @@ Don't explain it. The **One Name Short** Event carries on from there.
 At **Raised**, somebody in the house has to speak up for the party before the council will listen. Use the box for one of these. **Grottenelle** can do it if **Grottenelle Knows** or **Grottenelle Doubts** is marked:
 
 > [!readaloud]
-> The very small woman shoves a chair aside and plants herself between you and the blades, with her chin up.
+> The very small woman shoves a chair aside and stands between you and the others.
 >
 > > "Hang on, put them down a minute," says Grottenelle. "I've been six months looking at that web, and there's things that don't add up. I want to see what they've got before anybody's cut."
 
 **Makubli** can do it if the party has **Makubli's Word**:
 
 > [!readaloud]
-> The red-skinned hobgoblin shoulders past the drow and turns round in front of you with her sword held sideways.
+> The red-skinned hobgoblin shoulders past the drow and stands in front of you, facing the others, with her sword up.
 >
 > > "Oi, leave it," says Makubli. "These are my lot, they've been doin' a job for me. Nobody's cuttin' 'em till I've heard this, so get back a step."
 
 **Sril** can do it if **Sril Believes** is marked and he's here:
 
 > [!readaloud]
-> The grimlock scrambles in front of you on his bare knees and holds up both hands, smiling anxiously.
+> The grimlock drops to his knees in front of you and holds up both hands. He's smiling anxiously.
 >
 > > "Oh, please wait!" says Sril. "Sril told the Lady the truth about her hall, and nobody listened. Let these ones finish, yes? Sril thinks they mean it."
 
@@ -134,9 +134,9 @@ Nobody here has tried either one, because nobody puts an ear to a holy thing. Wh
 If a character says that the web is Vecna's and offers nothing to check, Shiroktu gives them one chance. Read the following aloud:
 
 > [!readaloud]
-> The thin orc looks from you to the strands on the pillar and back again.
+> Shiroktu looks at you, then at the strands on the pillar.
 >
-> > "Can you show me?" says the thin orc. "Something I can do. Here, now."
+> > "Can you show me?" says Shiroktu. "Something I can do. Here, now."
 
 If **Shiroktu Is Warned** is marked, she gets up and tries it herself with no check. Otherwise a character has to get one of them to try, and it's Shiroktu who goes.
 
@@ -151,16 +151,16 @@ If **Shiroktu Is Warned** is marked, she gets up and tries it herself with no ch
 On a success, read the following aloud. If the test is the prayer, she sees the silk shiver and then puts her ear to it without being asked.
 
 > [!readaloud]
-> The thin orc walks to the pillar and lays her ear against the nearest strand. The drow begins to say her name and stops. For a long minute nobody speaks. At last the orc lifts her head away, and she goes on facing the rock.
+> Shiroktu walks to the pillar and puts her ear against the nearest strand. Jolera starts to say her name and stops. For a long minute nobody speaks. At last Shiroktu lifts her head, with her face still to the rock.
 >
-> > "Brom," says the thin orc. "Come and listen to this."
+> > "Brom," says Shiroktu. "Come and listen to this."
 
 #### If They Won't
 
 On a failed check, or if nothing is offered after Shiroktu asks, the council takes it for an open insult to Lolth. **Cover** gets one step worse, and nobody changes sides. Read the following aloud:
 
 > [!readaloud]
-> Jolera goes on looking at your face, and the broad orc has stopped smiling.
+> Jolera looks at you for a long moment, and beside her Bromtok has stopped smiling.
 >
 > > "You've said that in her own house," says Jolera softly. "Please don't say it again."
 
@@ -171,32 +171,32 @@ At **Raised**, the fight starts now. Run **The Council at Raised** on the **W7**
 Take these one at a time, and leave a little quiet after each. To the party, the silk hangs where it did before.
 
 > [!readaloud]
-> The broad orc wipes his palm on his robe and reaches for the strand. His hand goes straight through the place where it is, and the silk doesn't so much as stir. He snorts with laughter.
+> Bromtok wipes his hand on his robe and reaches for the strand. His hand goes straight through it, and the silk doesn't move. He snorts with laughter.
 >
 > > "Oh, that's clever, that is!" says Bromtok. "Did you see her? She's slipped right round my hand."
 
 > [!readaloud]
-> He tries again, more slowly, and then with both hands. Somewhere in the middle of that he stops laughing.
+> He tries again, more slowly, and then with both hands. By then he has stopped laughing.
 
 > [!readaloud]
-> The thin orc is already down on one knee, feeling along the rock with the flats of her hands. She works up from the floor as high as she can reach, moves a step along and starts again at the bottom.
+> Shiroktu is already on one knee, feeling the rock with both hands. She works her way up from the floor to as high as she can reach. Then she moves a step to the side and starts again at the bottom.
 
 > [!readaloud]
-> Jolera watches the two of them pat at the wall, with gray silk lying across their knuckles.
+> Jolera watches the two of them patting the wall. The gray silk is lying right across their hands.
 >
 > > "Shiroktu, you've got your hand right in it," says Jolera. "It's there. It's all over your fingers. Can't you see it?"
 
 > [!readaloud]
-> The broad orc turns round, with his hands still held out in front of him.
+> Bromtok turns round with his hands still held out in front of him.
 >
 > > "Shiro?" says Bromtok. "Is she there?"
 >
-> The thin orc shakes her head and carries on feeling along the wall.
+> Shiroktu shakes her head and keeps feeling along the wall.
 
 For a character marked **The Link Is Gone**, there's nothing on the rock and never was. Read this to that player in place of the five boxes above:
 
 > [!readaloud]
-> Two orcs are running their hands over a bare stretch of wall, while a drow anxiously tells them to be careful what they're touching.
+> Bromtok and Shiroktu are running their hands over a bare wall, and Jolera keeps telling them that they're touching something.
 
 #### The Noise
 
@@ -205,27 +205,27 @@ The noise brings **Makubli**, **Torkner** and **Grottenelle**, unless they're he
 If **Makubli** arrives, read the following aloud:
 
 > [!readaloud]
-> Boots come slapping along the passage, and a red-skinned hobgoblin arrives with her sword half drawn.
+> Boots pound along the passage, and a red-skinned hobgoblin runs in with her sword half drawn.
 >
 > > "Oi, what's all the shoutin' about?" says the hobgoblin. "What're you two pawin' at it for? It's right there, isn't it?"
 >
-> > "This lot say she's the Whispered One's, Makubli," the broad orc tells her, with his hand still on the rock. "Shiro listened. Now we can't find her."
+> > "This lot say she's the Whispered One's, Makubli," Bromtok tells her, with one hand still on the rock. "Shiro listened. Now we can't find her."
 >
-> The hobgoblin starts to laugh, and looks at the wall again. She screws up her eyes, steps closer and waves her sword about where the silk hangs.
+> The hobgoblin starts to laugh, then looks at the wall again. She steps closer and waves her sword through the place where the silk hangs.
 >
 > > "Right," she says slowly. "Where's it gone, then?"
 
 If **Torkner** arrives, read the following aloud:
 
 > [!readaloud]
-> A squat, bald duergar comes in behind the noise, still fastening his black cloak.
+> A squat, bald duergar hurries in, still fastening his black cloak.
 >
 > > "I'd just got my bloody boots off," says the duergar. "Somebody tell me what's happened, from the beginning, and who was stood here when it did."
 
 If **Grottenelle** arrives and **Grottenelle Knows** is marked, she takes one look at the orcs' hands and needs no telling. If she arrives without that mark, read the following aloud:
 
 > [!readaloud]
-> The very small woman trots in from the west, holding up the hem of her robe, and makes the orcs tell her what they're feeling for. Then she lays her own small hand on a strand. She moves it an inch, and then another, while the silk hangs straight through her fingers.
+> The very small woman hurries in from the west, and the orcs tell her what they're looking for. She puts her hand on a strand. When she moves it, the silk hangs straight through her fingers.
 >
 > > "Hang on," says Grottenelle. "I had it. I had it under my hand, and now it's gone for me and all."
 
@@ -234,7 +234,7 @@ If **Grottenelle** arrives and **Grottenelle Knows** is marked, she takes one lo
 These come fast. Run them one after another, and let the players cut in wherever they like.
 
 > [!readaloud]
-> Jolera stands among the strands and lifts one on two fingers to show them.
+> Jolera picks up one of the strands and holds it out to show them.
 >
 > > "Look, I've got her," says Jolera. "She's the same as she was at breakfast. The only thing that's changed in here is who's walked in." She nods toward you without looking round.
 >
@@ -249,14 +249,14 @@ These come fast. Run them one after another, and let the players cut in wherever
 If **Torkner** is here, read the following aloud:
 
 > [!readaloud]
-> The duergar plants his feet wide.
+> The duergar folds his arms.
 >
 > > "No, I'm not having it," says Torkner. "I've had two people down that mine three years, because this house told me the Spider Queen wanted it. If there's no raid, you tell me who walks them out."
 
 If **Makubli** is here, read the following aloud. Leave out the duergar's answer if he isn't.
 
 > [!readaloud]
-> The hobgoblin swings round with her sword still in her hand.
+> The hobgoblin turns on him with her sword still in her hand.
 >
 > > "I never liked the bleedin' thing," says Makubli. "I burned a whole food caravan for this house, didn't I? I'm not doin' nothin' like that for it again."
 >
@@ -265,18 +265,18 @@ If **Makubli** is here, read the following aloud. Leave out the duergar's answer
 If **Grottenelle** is here and has lost the silk, read the following aloud:
 
 > [!readaloud]
-> The very small woman speaks quietly, looking at her own empty hand.
+> The very small woman is looking at her empty hand.
 >
 > > "Six months I've prayed at that thing and not had one word back," says Grottenelle. "Not one. Now it won't even let me feel for it, so don't tell me that's her."
 
 **Ylellith** is the last to arrive, and she comes in on the end of the argument. She never says the name. Read the following aloud:
 
 > [!readaloud]
-> At the far end of the passage, a door swings open in the bare rock. Something like yellow wax in the rough shape of a woman slides through it, with one enormous eye. It looks from the speakers to the hands on the wall.
+> At the far end of the passage, a door swings open in the bare rock. A creature like melted yellow wax slides through it, roughly in the shape of a woman, with one enormous eye. It looks at everybody in turn, and then at the hands on the wall.
 >
-> > "That is slander," it says, hardly louder than a breath. "You will take your hands off her wall. You will stand where you stood before."
+> > "That is slander," it says, very softly. "You will take your hands off her wall. You will stand where you stood before."
 >
-> The broad orc snatches his hands back at once. Nobody in the passage makes a sound.
+> Bromtok snatches his hands back from the wall, and the whole passage goes quiet.
 
 #### If a Character Speaks Into It
 
@@ -285,7 +285,7 @@ A character can say anything here, and one thing changes what happens next. The 
 If a character says so, read the following aloud:
 
 > [!readaloud]
-> The thin orc stops with both hands on the rock, and the broad one slowly turns his head. Then both of them are looking at Jolera.
+> Shiroktu stops searching, and Bromtok slowly turns his head until they're both looking at Jolera.
 
 Now Bromtok is watching Jolera when she moves.
 
@@ -308,7 +308,7 @@ Jolera can't bear to leave anybody she's fond of cut off from Lolth. Bromtok is 
 Read the following aloud:
 
 > [!readaloud]
-> The drow's face goes soft as she looks at the broad orc, who's breathing hard against the wall. She goes to him and gets her arm as far round him as it'll reach.
+> Bromtok is leaning on the wall and breathing hard. Jolera's face softens, and she goes over and puts an arm round him.
 >
 > > "Come here, you daft great thing, you're all of a shake," says Jolera. "Do something for me, Bromtok. Have one more look at her. Just for me."
 
@@ -317,15 +317,15 @@ Read the following aloud:
 Use this unless a character acts first, or the believers have been told why. Read the following aloud:
 
 > [!readaloud]
-> The broad orc does as he's asked. He stares at the strands for a long time, almost close enough to touch them with his nose.
+> Bromtok does as he's asked. He stares at the strands for a long time, with his nose almost touching them.
 >
 > > "I am looking," says Bromtok. "I'd not tell you wrong, would I? There's the crack, there's the damp patch under it, and there isn't any..."
 >
-> A knife goes in under his ribs. He looks down at it, and the drow holds on to him as his knees give way, lowering him gently to the floor.
+> Jolera slides a knife in under his ribs. He looks down at it. His knees give way, and she holds on to him and lowers him gently to the floor.
 >
 > > "I know you'd not," says Jolera, and her eyes are full. "I couldn't leave you like that, love. I couldn't do it to you. I'm so sorry."
 >
-> One short, high sound comes out of the thin orc.
+> Shiroktu cries out, once.
 
 Bromtok is down and dying.
 
@@ -341,7 +341,7 @@ Bromtok is down and dying.
 This is for a character who acts before the knife, or for believers who have been told why. Read the following aloud:
 
 > [!readaloud]
-> The knife comes out from under the purple cloak. It gets no farther than the broad orc's arm, which it opens from the wrist halfway to the elbow. One short, high sound comes out of the thin orc.
+> Jolera pulls a knife from under her cloak and stabs at Bromtok. He gets his arm up in time, and the blade cuts it open from the wrist to the elbow. Shiroktu cries out.
 >
 > > "Jolera?" says Bromtok, staring at her.
 >
@@ -358,7 +358,7 @@ Blades are out on both sides. The believers can't see the beast, so they can't k
 If **Maaltok** is here, he has just heard the name that he was missing. He goes to find his new master, as **The Judge on the Door** has it, and he leaves the keys on the bench in W5. Mark **Maaltok Defects**. Read the following aloud:
 
 > [!readaloud]
-> At the back of the room, the huge shaggy demon gives one loud bark of laughter. He props his trident against the wall, turns himself sideways and squeezes out toward the west.
+> At the back of the room, the huge shaggy demon laughs out loud. He props his trident against the wall, turns sideways and squeezes out toward the west.
 
 If Makubli is here, read the following aloud:
 
@@ -370,7 +370,7 @@ If Makubli is here, read the following aloud:
 If Makubli is dead or gone, read the following aloud instead:
 
 > [!readaloud]
-> The thin orc finds you over her shoulder.
+> Shiroktu looks at you over her shoulder.
 >
 > > "We can't see it. You can," says Shiroktu. "Help here, or go now. Pick."
 
@@ -388,7 +388,7 @@ If a round goes by with no answer and Makubli is here, read the following aloud:
 If Makubli is dead or gone, read this one instead:
 
 > [!readaloud]
-> A blade rings off the pillar, close to the thin orc's ear.
+> A blade rings off the pillar, close to Shiroktu's ear.
 >
 > > "That's a no," says Shiroktu, without looking round. "Go and kill it, then."
 
@@ -403,7 +403,7 @@ If **Ylellith Is Held** is marked, Fernitha has kept her off the believers, and 
 When the party comes back through, read the following aloud:
 
 > [!readaloud]
-> The thin orc is sitting on the floor with her back to the pillar and her brother's head in her lap. The others lie where they fell along the passage. She looks up at you and goes on holding him.
+> Shiroktu is sitting on the floor against the pillar, with her brother's head in her lap. The others are lying where they fell. She looks up at you and keeps hold of him.
 >
 > > "Did you get it?" says Shiroktu. "Tell me after. I can't shift him on my own, he's too heavy, and I'm not leaving him lying in here."
 
@@ -427,7 +427,7 @@ The believers take the party for faithful who have uncovered a blasphemy. They o
 If Shiroktu gives them, read the following aloud:
 
 > [!readaloud]
-> The thin orc speaks from the floor beside her brother.
+> Shiroktu is sitting on the floor beside her brother. She looks up when you come over.
 >
 > > "You spotted it. We didn't," says Shiroktu. "Cells are open and there's beds. Go when you like."
 
@@ -443,7 +443,7 @@ The believers know that the party came to kill the beast. This is a truce, and a
 If Shiroktu gives them, read the following aloud:
 
 > [!readaloud]
-> The thin orc watches you from the floor beside her brother.
+> Shiroktu is sitting on the floor beside her brother, and she watches you come over.
 >
 > > "I know what you came down for," says Shiroktu. "Nobody leaves till it's dead. After that you've got an hour."
 

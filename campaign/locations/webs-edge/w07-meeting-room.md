@@ -78,67 +78,67 @@ The council's scenes are in **The War Council** Event. Run **What They Hear** if
 >
 > Four characters of level 11 can't win this fight. The cult chases them no farther than **W4** and **W5**. The ways to the great hall through **W9** and **W11** stand empty.
 
-When the fight starts, read the following aloud:
+If the party hasn't met the council before this, call each of them by their looks until somebody says a name. When the fight starts, read the following aloud:
 
 > [!readaloud]
-> The white-skinned drow gets up and pushes her chair in neatly under the table. She sounds sorry.
+> Jolera gets up and pushes her chair in neatly under the table. She sounds sorry.
 >
 > > "Oh, that is a shame, when I was just getting used to you," she says, drawing a blade from under her cloak. "Mother of webs, these ones are yours."
 
 When Shiroktu is Bloodied, read the following aloud:
 
 > [!readaloud]
-> The broad orc drops the spell he was shaping and shoves a chair out of his path to reach the thin one.
+> Bromtok breaks off in the middle of a spell and shoves a chair aside to reach Shiroktu.
 >
-> > "Now you leave her be, friend," the broad orc bellows, getting between you. "Step off and I'll not throw another thing at you."
+> > "Now you leave her be, friend," Bromtok bellows, getting between you. "Step off and I'll not throw another thing at you."
 
 When Bromtok is Bloodied, read the following aloud:
 
 > [!readaloud]
-> The thin orc is beside the broad one before you see her move, with a fistful of his robe.
+> Shiroktu runs to Bromtok and pulls him back by his robe.
 >
 > > "Stay behind me," Shiroktu tells him. She looks at you over her shoulder. "Leave him, and I'm done."
 
 If the party lets one twin carry the other out, read the following aloud:
 
 > [!readaloud]
-> The two of them back toward the west end of the pillar, one leaning hard on the other.
+> Bromtok and Shiroktu back away toward the west end of the pillar, one leaning on the other.
 >
-> > "That's decent of you," says the broad one, breathing heavily. "See, I wouldn't have thought it."
+> > "That's decent of you," says Bromtok, breathing heavily. "See, I wouldn't have thought it."
 >
-> > "Walk, Brom," says the thin one.
+> > "Walk, Brom," says Shiroktu.
 
 If both twins are standing when they're called on to give up, read the following aloud:
 
 > [!readaloud]
-> The broad orc looks down at the drow on the floor, then across at the thin one.
+> Bromtok looks at Jolera on the floor, then at his sister.
 >
 > > "Shiro?" he says. "What do we do?"
 >
-> > "Hands up," says the thin orc, and shows him hers.
+> > "Hands up," says Shiroktu, and puts hers up first.
 
 If only Bromtok is standing, read the following aloud:
 
 > [!readaloud]
-> The broad orc holds both big hands up level with his ears.
+> Bromtok puts both hands up.
 >
-> > "That's me finished," says the broad orc. "Is Shiro breathing? Somebody look, please."
+> > "That's me finished," says Bromtok. "Is Shiro breathing? Somebody look, please."
 
 If only Shiroktu is standing, read the following aloud:
 
 > [!readaloud]
-> The thin orc lays her hands flat on the table where you can see them.
+> Shiroktu puts her hands flat on the table, where you can see them.
 >
-> > "Enough," says the thin orc. "I'm stopping. You stop."
+> > "Enough," says Shiroktu. "I'm stopping. You stop."
 
 When Fernitha leaves, read the following aloud:
 
 > [!readaloud]
-> The woman with the wings steps back out of reach, tucks her helm under one arm and opens her red wings as far as the room allows.
+> Fernitha steps back out of reach, tucks her helm under one arm and spreads her wings.
 >
 > > "Nobody's paying me to die down here, sweethearts," she says. "Enjoy the rest of your evening."
 >
-> She goes over the table in one long beat of her wings, scattering paper, and out toward the west.
+> She flies over the table, scattering paper, and out toward the west.
 
 > [!hazard]**The Two Sides**
 >
@@ -163,35 +163,35 @@ When Fernitha leaves, read the following aloud:
 When Jolera first goes for Shiroktu, read the following aloud:
 
 > [!readaloud]
-> The drow steps round a fallen chair toward the thin orc, holding her blade low.
+> Jolera steps round a fallen chair toward Shiroktu with her blade held low.
 >
 > > "Stand still for me, Shiroktu," says Jolera gently. "You've been poring over those maps all week, you're worn out, and that's how they got at you. Let me see to it."
 
 When Jolera gets to the silk, read the following aloud. Leave out the strands for a character marked **The Link Is Gone**.
 
 > [!readaloud]
-> The drow slips across to the pillar and puts her back flat against it, so that the gray strands fall over her shoulders. She lets out a long breath.
+> Jolera gets to the pillar and puts her back against it, with the gray strands hanging over her shoulders. She lets out a long breath.
 >
 > > "That's better," says Jolera. "I'm all right now, I've got her behind me. I can do this with her there."
 
 When Jolera falls, read the following aloud:
 
 > [!readaloud]
-> The drow goes down hard. She twists on the floor until she can see the strands on the pillar, and she's still looking at them when her breathing stops.
+> Jolera falls. She turns her head until she can see the silk on the pillar, and she's still looking at it when she stops breathing.
 
 If a character promises Torkner that his two will live, read the following aloud:
 
 > [!readaloud]
-> The duergar stops with a spell half made and stares at whoever spoke.
+> Torkner stops in the middle of a spell and stares at whoever spoke.
 >
 > > "Alive, on their own two legs?" says Torkner. "That's you saying it, in front of all these? Then I've got your face, and I'll not forget it."
 >
-> He lets his hands drop to his sides.
+> He lowers his hands.
 
 If Torkner gives up after Jolera has fallen, read the following aloud:
 
 > [!readaloud]
-> The duergar looks down at the drow for some time. Then he lays both hands on the table where you can see them.
+> Torkner looks down at Jolera for a while. Then he puts both hands on the table, where you can see them.
 >
 > > "I'm done," says Torkner heavily. "Now somebody had better tell me what happens to my two, because all I've heard about it so far is shouting."
 
