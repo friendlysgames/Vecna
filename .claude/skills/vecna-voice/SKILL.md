@@ -146,6 +146,25 @@ The Ember narrator itself uses "Suddenly", "Just then", "seems", "appears to" an
 
 Readaloud is spoken to the players: second person, present tense, only what the characters perceive. Contractions are fine ("You've never seen…").
 
+### Say what happens (user ruling, session 12)
+The user found "weird wording every now and then in narrative boxes" on two pages that were otherwise approved. All of it was the narrator going the long way round. Say what the person does, in the words that a DM would use at the table.
+
+| Written the long way round | Say what happens |
+|---|---|
+| One short, high sound comes out of the thin orc. | Shiroktu cries out. |
+| Her chin stays on her hand, her wings stay folded and her eyes stay on yours. The smile goes. | Her smile is gone. |
+| The rock comes between you and the others. | As soon as you're out of sight of the others, |
+| A knife goes in under his ribs. | Jolera slides a knife in under his ribs. |
+| hands shaped for spells | ready to cast |
+| She looks over the name for longer than it takes to read it. | She reads the name over. |
+| comes in behind the noise | hurries in |
+
+- **People act, not their parts.** Hands, eyes, chins and voices don't do things by themselves.
+- **Name whoever does it.** Use a person's name once the players have heard it, in the narration as well as in the tag. Looks are for strangers. Never both in one box.
+- **One gesture is enough.** If a box has three, keep the one that matters.
+- **"Goes on doing" is usually "keeps doing"**, or nothing at all.
+- Read the box aloud once. If you'd say it differently to a friend, write it that way.
+
 ### Arrivals and scene-setting
 Open inside the scene, on the place or the activity. Describe it generously, then narrow.
 
