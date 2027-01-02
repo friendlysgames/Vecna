@@ -2,7 +2,7 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when **Ivridda Gemcutter** asks the party what it has, whether **Gertrude** spoke in **Who Sold the Wagons** or somebody else did in **Nobody Left to Ask**. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when **Ivridda Gemcutter** asks the party what it has, whichever way the meeting began: **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man** or **Nobody Left to Ask**. In this Event, the party can:
 >
 > - Show Ivridda enough to make her believe it, or fail to.
 > - Get **Vundrick** to say what he did.

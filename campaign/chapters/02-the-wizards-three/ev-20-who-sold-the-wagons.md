@@ -2,12 +2,12 @@
 
 > [!gamemaster]**DM's Summary**
 >
-> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together and **Gertrude** is there to speak. In this Event, the party can:
+> This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together after **Big Gert**, and **Gertrude** is there to speak. In this Event, the party can:
 >
 > - Stand with Gertrude while she says what she kept quiet.
 > - Hear **Molgara** answer her, and see what the camp makes of it.
 >
-> If Gertrude is dead or isn't with the party, use **Nobody Left to Ask** instead.
+> If Gertrude is dead or isn't with the party, use **Nobody Left to Ask** instead. After **Hired Killers**, use **She Has to Answer** or **Blame the Needle Man**.
 >
 > #### Where It Happens
 >
@@ -20,7 +20,6 @@
 > | **The Traitors' Names** | The party can name Vundrick and Molgara at once |
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
 > | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
-> | **The Camp Was Warned** | The camp has been told to expect hired killers |
 
 Read **The Mine Area Overview** and the **M1** page first.
 
@@ -45,7 +44,7 @@ Gertrude speaks first, Molgara answers, and then Ivridda turns to the party. Let
 > She's level, polite and useful. She grants what's true on the other side before anything else, and she never raises her voice.
 >
 > - **Wants:** To get to the change of shift with the camp quiet, whether or not she still expects the raid, and to find out who talked.
-> - **Knows:** The plan, the side tunnel and the day the wagons were coming. She and Vundrick have known for weeks that the wagons burned, because the cult got word to them. Aloud, she only uses what's on the run sheets she signs and what Gertrude has just said. After **Hired Killers**, she also knows that there's no raid.
+> - **Knows:** The plan, the side tunnel and the day the wagons were coming. She and Vundrick have known for weeks that the wagons burned, because the cult got word to them. Aloud, she only uses what's on the run sheets she signs and what Gertrude has just said.
 > - **Won't say:** Whom she serves. She never owns to it before she's lost.
 
 > [!social]**The One Who Came Back**
