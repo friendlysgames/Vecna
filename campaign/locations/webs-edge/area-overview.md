@@ -28,7 +28,7 @@ The three sets of double doors in **W1: False Front** open to the password. Past
 
 ### Resting
 
-The party can't rest inside the house. It can take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
+The party can't rest inside the house, unless **The Believers' Thanks** is marked. Then it can take a Short Rest in W10. It can also take a Short Rest in the passage outside the iron door. For a Long Rest it has to go back to Sigil with Alustriel's ring, and **Cover** hasn't changed when it returns.
 
 ### Inhabitants
 

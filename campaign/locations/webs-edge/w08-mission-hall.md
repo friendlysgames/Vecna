@@ -90,7 +90,7 @@ Before anyone opens the door, if the party knows fewer than two Findings, run **
 > [!gamemaster]**What Changes Here**
 >
 > - **Raised:** The council and the others are armed and watching, and nobody can reach the hidden door unseen.
-> - **The Cult Is Split:** The two sides fight here and in **W7**, as **Whose Web It Is** has it.
+> - **The Cult Is Split:** The two sides fight here and in **W7**, as **Whose Web It Is** has it. The hidden door stands open, since Ylellith came in by it. The silk hangs where it did, and half the people in the passage walk through it.
 > - **Grottenelle Knows:** **Grottenelle** is holding the west end of the passage.
 
 For the full sequence, refer to **The War Council** Event.

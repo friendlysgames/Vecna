@@ -140,12 +140,67 @@ When Fernitha leaves, read the following aloud:
 >
 > She goes over the table in one long beat of her wings, scattering paper, and out toward the west.
 
+> [!hazard]**The Two Sides**
+>
+> This is for a party that stays after the house splits in **Whose Web It Is**.
+>
+> **Creatures:** **Jolera Hartoph** (**Assassin**) and **Torkner** (**Mage**). It's a little under Bruising for four characters of level 11.
+>
+> **Ylellith** (**Yochlol**) is here too. Whoever of **Grottenelle**, **Makubli** and the twins is standing holds her off at the east end of **W8**, and she doesn't reach the party. A glabrezu on Grottenelle's side fights with them. One that's going into the great hall with the party stays out of this. **Fernitha** takes neither side here, and **One Name Short** has what she does.
+>
+> - **Jolera** goes for the one who lost sight first, which is Shiroktu, whose attention is on Ylellith. She talks gently to her the whole time. She never surrenders. If Shiroktu drops to 0 Hit Points, she's saved in the same way as her brother.
+> - **Torkner** casts *Fireball* where it catches two or more of the party and none of his own side. Otherwise he attacks the nearest character. With **Torkner's Word**, he goes before anyone else for the character who carried his message, or who took his side in the shrine.
+> - **The turn:** The first time Jolera is Bloodied, she gets to the silk and puts her back against it. From there she has Advantage on attack rolls against anyone who can't see it, which includes Shiroktu and any character marked **The Link Is Gone**. She believes that she's safe there. Grappling her and dragging her away, or shoving her off it, ends the Advantage.
+> - **Another way out:** A character who promises Torkner that his two will walk out of the mine alive is believed, and he drops his hands. Mark **Torkner's Bargain**. Once Jolera has fallen, he also gives up if a character calls on him to.
+> - **Ylellith Is Held:** If **Fernitha** has promised to keep Ylellith busy, the believers are free to help. They fight beside the party, and it's Mild.
+> - **Without Torkner:** If he's dead or gone when the fight starts, Jolera is alone, and Ylellith breaks past the believers at the end of the second round. That's Bruising.
+>
+> **Ending it**
+>
+> - **Jolera falls:** Ylellith sinks into a crack in the floor and is gone. She's in **W12** when the web comes down.
+> - **Afterward:** Jolera is dead. Torkner is alive if he dropped his hands or gave up. The believers who are still standing are alive. The maps, the orders and the letter are still on the table and the wall. If Shiroktu is alive, she's beside her brother, whether he's breathing or not. Go to **After the Fight** in **Whose Web It Is**.
+
+When Jolera first goes for Shiroktu, read the following aloud:
+
+> [!readaloud]
+> The drow steps round a fallen chair toward the thin orc, holding her blade low.
+>
+> > "Stand still for me, Shiroktu," says Jolera in her kindest voice. "You've been poring over those maps all week, you're worn out, and that's how they got at you. Let me see to it."
+
+When Jolera gets to the silk, read the following aloud. Leave out the strands for a character marked **The Link Is Gone**.
+
+> [!readaloud]
+> The drow slips across to the pillar and puts her back flat against it, so that the gray strands fall over her shoulders. She lets out a long breath.
+>
+> > "That's better," says Jolera. "I'm all right now, I've got her behind me. I can do this with her there."
+
+When Jolera falls, read the following aloud:
+
+> [!readaloud]
+> The drow goes down hard. She twists on the floor until she can see the strands on the pillar, and she's still looking at them when her breathing stops.
+
+If a character promises Torkner that his two will live, read the following aloud:
+
+> [!readaloud]
+> The duergar stops with a spell half made and stares at whoever spoke.
+>
+> > "Alive, on their own two legs?" says Torkner. "That's you saying it, in front of all these? Then I've got your face, and I'll not forget it."
+>
+> He lets his hands drop to his sides.
+
+If Torkner gives up after Jolera has fallen, read the following aloud:
+
+> [!readaloud]
+> The duergar looks down at the drow for some time. Then he lays both hands on the table where you can see them.
+>
+> > "I'm done," says Torkner heavily. "Now somebody had better tell me what happens to my two, because all I've heard about it so far is shouting."
+
 > [!gamemaster]**What Changes Here**
 >
 > - **Watched:** The council has heard about the party. A grimlock stands at the west end of the pillar, and Jolera mentions that somebody's been following them.
 > - **Raised:** Use **The Council at Raised** above. **The War Council** Event doesn't happen.
 > - **The Demon Came:** The council has had the good news. **Fernitha** stops flirting as soon as the demon comes up.
-> - **The Cult Is Split:** The two sides fight here and in **W8**, as **Whose Web It Is** has it.
+> - **The Cult Is Split:** The two sides fight here and in **W8**, as **Whose Web It Is** has it. Use **The Two Sides** above if the party stays.
 > - **No Raid:** The maps stay pinned where they are, and nobody works on them.
 > - **The council has broken up:** An hour after the party first came into the house, the council goes to **W10: Barrack of the Faithful** to eat and sleep. The room is empty apart from **Shiroktu**, who sits up with the papers.
 
