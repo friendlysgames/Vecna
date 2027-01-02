@@ -2,7 +2,7 @@
 
 > [!gamemaster]**Area Map Context**
 >
-> This is a garnet mine worked by deep gnomes, twenty miles from Web's Edge through the Underdark, near some old dwarven ruins. The claim belongs to Ivridda Gemcutter. The party arrives in **Big Gert**, **Where's Gert?** or **Hired Killers**, and then the camp meets, in **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man** or **Nobody Left to Ask**. **Show Ivridda** follows whichever it was. After it come **Nobody Comes** or **The Raid**, and then **What They're Owed**.
+> This is a garnet mine worked by deep gnomes, twenty miles from Web's Edge through the Underdark, near some old dwarven ruins. The claim belongs to Ivridda Gemcutter. The party arrives in **Big Gert**, **Where's Gert?** or **Hired Killers**, and then the camp meets, in **Who Sold the Wagons**, **She Has to Answer**, **Blame the Needle Man**, **Nobody Left to Ask**, **Open the Store** or **What Roof Fall?**. **Show Ivridda** follows whichever it was. After it come **Nobody Comes** or **The Raid**, and then **What They're Owed**.
 >
 > The party comes in by the main road, which enters the camp from the south. The low gallery leaves the camp on the north side.
 
