@@ -63,7 +63,7 @@ This is for a character who tells Shiroktu and nobody else, whether the council 
 > [!readaloud]
 > The thin orc hears you out with her back to the wall of papers. Then she crosses to the pillar, lays her ear against a strand and stays there. When she straightens, she reaches for the silk, and her fingers pass through it and touch bare rock. She does it twice more before she sits down on the floor. She's there for a long while.
 
-A character marked **The Link Is Gone** sees her lay her ear against bare rock.
+For a character marked **The Link Is Gone**, leave out the silk: she lays her ear against bare rock and then feels along it.
 
 If a character asks her to wake the others, she does, or calls them over from the table. Run the rest of the Event from **Saying It**. She has listened already, so no check is needed in **The Proof**.
 
@@ -90,7 +90,7 @@ The first time that the name is said where **Fernitha** can hear it, read the fo
 > [!readaloud]
 > The woman with the red wings, who has been murmuring something under her breath, stops in the middle of a word.
 
-Don't explain it. **One Name Short** Event carries on from there.
+Don't explain it. The **One Name Short** Event carries on from there.
 
 #### Somebody Speaks Up
 
@@ -106,7 +106,7 @@ At **Raised**, somebody in the house has to speak up for the party before the co
 > [!readaloud]
 > The red-skinned hobgoblin shoulders past the drow and turns round in front of you with her sword held sideways.
 >
-> > "Oi, hold your bleedin' horses," says Makubli. "These are my lot, they've been doin' a job for me. You want a go at 'em, you come through me, an' I wanna hear it first."
+> > "Oi, leave it," says Makubli. "These are my lot, they've been doin' a job for me. Nobody's cuttin' 'em till I've heard this, so get back a step."
 
 **Sril** can do it if **Sril Believes** is marked and he's here:
 
@@ -115,7 +115,7 @@ At **Raised**, somebody in the house has to speak up for the party before the co
 >
 > > "Oh, please wait!" says Sril. "Sril told the Lady the truth about her hall, and nobody listened. Let these ones finish, yes? Sril thinks they mean it."
 
-If nobody speaks up, or there's nobody to do it, run **The Council at Raised** on the **W7** page. Maaltok, if he's here, is still one of them. The Event ends.
+If nobody speaks up, or there's nobody to do it, run **The Council at Raised** on the **W7** page. Maaltok, if he's here, isn't one of them: he has just heard the name, and he leaves as **What They Want From the Party** describes. The Event ends.
 
 ### The Proof
 
@@ -162,7 +162,7 @@ On a failed check, or if nothing is offered after Shiroktu asks, the council tak
 > [!readaloud]
 > Jolera goes on looking at your face, and the broad orc has stopped smiling.
 >
-> > "That's her own house you've said it in," says Jolera softly. "I'm asking you nicely not to say it again."
+> > "You've said that in her own house," says Jolera softly. "Please don't say it again."
 
 At **Raised**, the fight starts now. Run **The Council at Raised** on the **W7** page, and leave out whoever spoke up for the party. Otherwise the party can try again with something better.
 
@@ -184,7 +184,7 @@ Take these one at a time, and leave a little quiet after each. To the party, the
 > [!readaloud]
 > Jolera watches the two of them pat at the wall, with gray silk lying across their knuckles.
 >
-> > "Shiroktu, love, you've got your hand right in it," says Jolera. "It's there. It's all over your fingers. Can't you see it?"
+> > "Shiroktu, you've got your hand right in it," says Jolera. "It's there. It's all over your fingers. Can't you see it?"
 
 > [!readaloud]
 > The broad orc turns round, with his hands still held out in front of him.
@@ -200,14 +200,14 @@ For a character marked **The Link Is Gone**, there's nothing on the rock and nev
 
 #### The Noise
 
-The noise brings the others, unless they're here already. Leave out anybody who's dead or gone. Nobody comes from **W10** if the two agents have left the house.
+The noise brings **Makubli**, **Torkner** and **Grottenelle**, unless they're here already. Leave out anybody who's dead or gone.
 
 If **Makubli** arrives, read the following aloud:
 
 > [!readaloud]
 > Boots come slapping along the passage, and a red-skinned hobgoblin arrives with her sword half drawn.
 >
-> > "What's all the bleedin' racket?" says the hobgoblin. "What you two pawin' at it for? It's right there, ain't it?"
+> > "Oi, what's all the shoutin' about?" says the hobgoblin. "What're you two pawin' at it for? It's right there, isn't it?"
 >
 > > "This lot say she's the Whispered One's, Makubli," the broad orc tells her, with his hand still on the rock. "Shiro listened. Now we can't find her."
 >
@@ -238,9 +238,9 @@ These come fast. Run them one after another, and let the players cut in wherever
 >
 > > "Look, I've got her," says Jolera. "She's the same as she was at breakfast. The only thing that's changed in here is who's walked in." She nods toward you without looking round.
 >
-> > "Now, see, I had my hand right on the place," says Bromtok. "Eleven years I've been under this roof. What have I been doing? Come on, somebody tell me."
+> > "Now, see, I had my hand right on the place," says Bromtok. "Eleven years we've been with her people. What have I been doing all that time? Come on, somebody tell me."
 >
-> > "You've been looked after," Jolera tells him. "You've had a bed and your books. You've had a fright, that's all this is. Come and sit by me, love."
+> > "You've been looked after," Jolera tells him. "You've had a bed and your books. You've had a fright, that's all this is. Come and sit by me."
 >
 > > "I heard it," says Shiroktu from the floor. "Whispered One."
 >
@@ -258,7 +258,7 @@ If **Makubli** is here, read the following aloud. Leave out the duergar's answer
 > [!readaloud]
 > The hobgoblin swings round with her sword still in her hand.
 >
-> > "I never liked the bleedin' thing," says Makubli. "I set fire to a whole wagon of dinners for this house, didn't I? I'm not doin' nothin' like that for it again."
+> > "I never liked the bleedin' thing," says Makubli. "I burned a whole food caravan for this house, didn't I? I'm not doin' nothin' like that for it again."
 >
 > > "You did that off your own bat," the duergar snaps, "so don't you go dressing it up as religion now."
 
@@ -267,7 +267,7 @@ If **Grottenelle** is here and has lost the silk, read the following aloud:
 > [!readaloud]
 > The very small woman speaks quietly, looking at her own empty hand.
 >
-> > "Six months I've been asking for one word back," says Grottenelle. "I've counted the nights and measured every line, and she was never on the end of any of them."
+> > "Six months I've prayed at that thing and not had one word back," says Grottenelle. "Not one. Now it won't even let me feel for it, so don't tell me that's her."
 
 **Ylellith** is the last to arrive, and she comes in on the end of the argument. She never says the name. Read the following aloud:
 
@@ -287,7 +287,7 @@ If a character says so, read the following aloud:
 > [!readaloud]
 > The thin orc stops with both hands on the rock, and the broad one slowly turns his head. Then both of them are looking at Jolera.
 
-Bromtok now has his eyes on her when she moves.
+Now Bromtok is watching Jolera when she moves.
 
 ### Jolera and Bromtok
 
@@ -349,23 +349,23 @@ This is for a character who acts before the knife, or for believers who have bee
 
 Bromtok is hurt and standing.
 
-Now mark **The Cult Is Split** and **No Raid**. **Cover** stops mattering.
+Whichever way it went, mark **The Cult Is Split** and **No Raid**. **Cover** stops mattering.
 
 ### What They Want From the Party
 
-Blades are out on both sides. The believers can't see the beast, so they can't kill it, and the party can. If **Fernitha** has just heard the name, she draws the character who said it behind the pillar now. Run **One Name Short**, then come back here.
+Blades are out on both sides. The believers can't see the beast, so they can't kill it, but the party can. If **Fernitha** has just heard the name, she draws the character who said it behind the pillar now. Run **One Name Short**, then come back here.
 
 If **Maaltok** is here, he has just heard the name that he was missing. He goes to find his new master, as **The Judge on the Door** has it, and he leaves the keys on the bench in W5. Mark **Maaltok Defects**. Read the following aloud:
 
 > [!readaloud]
 > At the back of the room, the huge shaggy demon gives one loud bark of laughter. He props his trident against the wall, turns himself sideways and squeezes out toward the west.
 
-Read the following aloud:
+If Makubli is here, read the following aloud:
 
 > [!readaloud]
 > The hobgoblin backs toward you without taking her eyes off the others.
 >
-> > "Oi, you lot!" Makubli shouts over her shoulder. "We can't see the fuckin' thing no more, so we can't kill it, can we? You can. Give us a hand here, or piss off an' do it now while we hang on to this end. Which is it?"
+> > "Oi, you lot!" Makubli shouts over her shoulder. "We can't see the fuckin' thing, so we can't kill it. You can. Either give us a hand here or piss off an' do it now, while we hold this end. Which is it?"
 
 If Makubli is dead or gone, read the following aloud instead:
 
@@ -378,12 +378,19 @@ If Makubli is dead or gone, read the following aloud instead:
 - **They go for the beast:** The believers hold the north. The hidden door in W8, **W9** and **W11** are all open.
 - **They do nothing for a round:** Makubli takes it as a no, and it goes as if they'd left.
 
-If a round goes by with no answer, read the following aloud. If Makubli isn't here, Shiroktu says it.
+If a round goes by with no answer and Makubli is here, read the following aloud:
 
 > [!readaloud]
 > A blade rings off the pillar, close to the hobgoblin's ear.
 >
 > > "Right, that's a no, is it?" she yells. "Then bugger off an' kill it!"
+
+If Makubli is dead or gone, read this one instead:
+
+> [!readaloud]
+> A blade rings off the pillar, close to the thin orc's ear.
+>
+> > "That's a no," says Shiroktu, without looking round. "Go and kill it, then."
 
 #### If They Go for the Beast
 
@@ -400,34 +407,55 @@ When the party comes back through, read the following aloud:
 >
 > > "Did you get it?" says Shiroktu. "Tell me after. I can't shift him on my own, he's too heavy, and I'm not leaving him lying in here."
 
-Then give the terms under **After the Fight** that match **Cover**. Shiroktu gives them in the same substance, or Grottenelle does if she's here.
+Then read Shiroktu's box under **After the Fight** that matches **Cover**.
 
 ### After the Fight
 
 How the believers treat the party depends on what **Cover** was when the house split. If Makubli is dead or gone, Shiroktu offers the same terms.
 
+If both of them are dead, Grottenelle gives the terms in Shiroktu's words. If she's gone too, nobody is left to stop the party from doing as it likes.
+
 #### Trusted or Watched
 
-The believers take the party for faithful who have uncovered a blasphemy. They open the cells, let the party take a Short Rest in **W10** and let it leave when it likes. Mark **The Believers' Thanks**. Read the following aloud:
+The believers take the party for faithful who have uncovered a blasphemy. They open the cells, let the party take a Short Rest in **W10** and let it leave when it likes. Mark **The Believers' Thanks**. If Makubli gives the terms, read the following aloud:
 
 > [!readaloud]
 > The hobgoblin drops into the nearest chair and lays her sword across the plates.
 >
-> > "Well, you done her a proper good turn, the Spider Queen," says Makubli. "All that bowin' an' scrapin', an' it's you lot what spotted it. Ta. Cells are open, there's bedrolls down the barracks, have a kip. Clear off when you like."
+> > "Right. You done the Spider Queen a good turn there," says Makubli. "We was all prayin' to it, an' it's you that spotted it. Ta. Cells are open. There's beds in the barracks, so get your heads down, an' go when you like."
+
+If Shiroktu gives them, read the following aloud:
+
+> [!readaloud]
+> The thin orc speaks from the floor beside her brother.
+>
+> > "You spotted it. We didn't," says Shiroktu. "Cells are open and there's beds. Go when you like."
 
 #### Raised
 
-The believers know that the party came to kill the beast. This is a truce, and a cold one. Nobody leaves the house until the beast is dead, so there's no rest. The party then has an hour to be gone. Mark **The Truce**. Read the following aloud:
+The believers know that the party came to kill the beast. This is a truce, and a cold one. Nobody leaves the house until the beast is dead, so there's no rest. The party then has an hour to be gone. Mark **The Truce**. If Makubli gives the terms, read the following aloud:
 
 > [!readaloud]
 > The hobgoblin keeps her sword out while she talks.
 >
-> > "I know what you are," says Makubli. "You come down here to kill it before any of us knew nothin'. Good, 'cause we want it dead an' all. Nobody goes out that door till it is. After that you get one hour, an' I'm countin'."
+> > "I know what you are," says Makubli. "You come down here to kill it before any of us knew what it was. Fine, we want it dead an' all. Nobody leaves till it is, an' after that you got an hour to be gone."
 
-The prisoners come into it only if a character asks. If one does, read the following aloud:
+If Shiroktu gives them, read the following aloud:
 
 > [!readaloud]
-> > "Them? They was only down there to be its dinner, an' it ain't gettin' no dinner," says Makubli. "Have 'em. Keys is down by the cells somewhere."
+> The thin orc watches you from the floor beside her brother.
+>
+> > "I know what you came down for," says Shiroktu. "Nobody leaves till it's dead. After that you've got an hour."
+
+The prisoners come into it only if a character asks. If one asks Makubli, read the following aloud:
+
+> [!readaloud]
+> > "Them? They was only in there to feed it, an' we're not feedin' it now, are we?" says Makubli. "Have 'em. Keys'll be down by the cells somewhere."
+
+If one asks Shiroktu, read the following aloud:
+
+> [!readaloud]
+> > "Take them," says Shiroktu. "Keys are down by the cells."
 
 ### What Each Choice Closes
 
@@ -435,7 +463,7 @@ The prisoners come into it only if a character asks. If one does, read the follo
 - **Speak without proof:** The council takes offense, and at **Raised** it attacks.
 - **Say why the believers can't see the web:** Bromtok sees the knife coming.
 - **Stay and help:** The believers live, but the party has to get through this fight before the beast.
-- **Go for the beast:** The party loses Makubli and Bromtok. Nobody can promise Torkner anything.
+- **Go for the beast:** The party loses Makubli and Bromtok, unless **Ylellith Is Held** is marked. Nobody can promise Torkner anything.
 
 > [!gamemaster]**Event Outcomes**
 >
@@ -443,7 +471,7 @@ The prisoners come into it only if a character asks. If one does, read the follo
 >
 > - **The Cult Is Split**: Jolera's knife is out. Read by every room of Web's Edge and by **The Sacred Web Hall** Event.
 > - **No Raid**: the cult has split. Read by **The Mine** Event.
-> - **Bromtok Lives**: he's still alive when the fighting in the north is over. Don't mark it if the party left him for the beast.
+> - **Bromtok Lives**: he's still alive when the fighting in the north is over. Don't mark it if the party left him for the beast. Read by **The Sacred Web Hall** Event.
 > - **Maaltok Defects**: he was here and heard the name. Read by **The War of Pandesmos** in Chapter 10.
 > - **Torkner's Bargain**: a character has promised that his two will walk out of the mine alive. Read by **The Mine** Event.
 > - **The Believers' Thanks** or **The Truce**: how the believers see the party. Read by **The Sacred Web Hall** Event.
@@ -459,4 +487,4 @@ The party tells the cult's war council whose web it has been praying to.
 
 ## Summary
 
-We told the council at Web's Edge whose web they've been praying beside. Some of them could check it for themselves, and what they found has turned them on their friends.
+We told the cult at Web's Edge whose web they've been praying beside. Some of them could check it for themselves, and they can't find it now.
