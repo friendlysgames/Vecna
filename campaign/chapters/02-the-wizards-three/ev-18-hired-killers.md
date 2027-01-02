@@ -18,7 +18,7 @@
 > - **A Crowd With Picks:** when the party arrives.
 > - **Rockzanna Shouts Across:** once the party has stopped, or come in.
 > - **Vundrick's Cup:** after Rockzanna's shouting.
-> - **Thulwar Comes Out in Front:** when he's sent, or when he's had enough.
+> - **Thulwar Comes Out in Front:** when he's sent, or after Vundrick's cup if nobody sends him.
 > - **Ivridda Wants to Know:** when the other scenes are done.
 >
 > #### What This Event Reads
@@ -36,7 +36,7 @@ Read **The Mine Area Overview** and the **M1** page first.
 >
 > Torkner walked through the night. He came into the camp under a false face that it knows, a deep gnome who sells needles and thread every couple of months.
 >
-> He told **Molgara** and **Vundrick** in private that the beast is dead, there's no raid and strangers are coming with the cyclops. Then he told everybody who'd listen that the wagons had burned and ten were dead. He said that the cyclops who sold them was an hour behind him with hired killers. He wouldn't stay for soup, and now he's waiting down the road.
+> He told **Molgara** and **Vundrick** in private that the beast is dead, there's no raid and strangers are coming with the cyclops. Then he told everybody who'd listen that the wagons had burned and ten were dead. He said that the cyclops who sold them was an hour behind him with hired killers. He wouldn't stay for soup. He set off down the road and then went round to the side tunnel behind the low gallery, where he's waiting for his two.
 >
 > Molgara hasn't had to invent anything. She has repeated what he said and told people to keep hold of their picks. Nobody here wants to fight. These are hungry people who believe that they're about to be robbed.
 
@@ -113,7 +113,7 @@ If a character asks who told them, read the following aloud:
 
 > [!exploration]**Who the Needle Man Is**
 >
-> Any character who hears the miners' answer and makes a successful DC 15 Wisdom (Insight) check sees that the story doesn't fit. Nobody has been up that road in five weeks, so a peddler couldn't know that the wagons had burned.
+> Any character who hears the miners' answer and makes a successful DC 15 Wisdom (Insight) check sees that the story doesn't fit. A peddler walking past would see that the wagons had burned. He couldn't count the dead, because animals have scattered the bones, and he couldn't know that Gertrude was alive, let alone that she was on her way.
 >
 > - **Has talked with Torkner:** The character automatically succeeds and also knows who the needle man is. The thread, the grievance and the count of months are all Torkner.
 
@@ -136,11 +136,11 @@ If **Gertrude** is with the party, read the following aloud:
 > [!readaloud]
 > The woman who's being held gets her feet back under her and shouts over everybody's heads.
 >
-> > "It's not true, Gert!" Rockzanna yells. "You don't know anything, d'you hear me? Not one thing. Whatever you've got in your head, you've got it wrong, so turn your bloody great self round and go home. Please. Go home!"
+> > "It's not true, Gert!" the woman yells. "You don't know anything, d'you hear me? Not one thing. Whatever you've got in your head, you've got it wrong, so turn your bloody great self round and go home. Please. Go home!"
 >
 > Gertrude looks at her over the picks for a long while.
 >
-> > "I can't," says Gertrude. "I did try. I... I can't."
+> > "Rockzanna, I can't," says Gertrude. "I did try. I... I can't."
 
 In front of everybody, Rockzanna is begging Gertrude to keep her promise. Only Gertrude and the party can hear that that's what it is.
 
@@ -164,9 +164,9 @@ If **Gertrude** is dead or still in her cell, read the following aloud:
 If **Gertrude** is dead and a character says so, read the following aloud:
 
 > [!readaloud]
-> Rockzanna stops kicking. The two gnomes feel her go slack and swap a look over her head.
+> The woman stops kicking. The two gnomes feel her go slack and swap a look over her head.
 >
-> > "I've got her blanket under my bunk," says Rockzanna. "It's the size of a bloody sail. Somebody'll have to... Somebody'll have to have it."
+> > "I've got her blanket under my bunk," says the woman. "It's the size of a bloody sail. Somebody'll have to... Somebody'll have to have it."
 
 If nobody answers her, read the following aloud:
 
@@ -223,7 +223,7 @@ If she isn't, he takes the cup to the character who has lost the most Hit Points
 
 ### Thulwar Comes Out in Front
 
-Run this if **Thulwar** is here. If nobody sends him out, he goes by himself after Rockzanna's shouting. Leave out his cousin if the cousin is dead.
+Run this if **Thulwar** is here. If nobody sends him out, he goes by himself once Vundrick's cup has been handed over. Leave out his cousin if the cousin is dead. If the party sends him out before Vundrick has crossed the floor, run **Vundrick's Cup** afterward and leave out the walk across it.
 
 > [!readaloud]
 > Thulwar limps out into the empty floor with his cousin behind him, and stops where the lamps show his face.
@@ -242,7 +242,7 @@ Strike **The Camp Was Warned**. The picks go down, and the party comes in to the
 
 ### Ivridda Wants to Know
 
-Run this last. **Ivridda** has been asleep, or she hasn't heard a word of it. If there's been a fight, use **Somebody Draws a Blade** on the **M1** page instead.
+Run this last. **Ivridda** has been asleep and hasn't heard a word of it. If there's been a fight, use **Somebody Draws a Blade** on the **M1** page instead.
 
 If the picks are still up, read the following aloud:
 
@@ -253,7 +253,7 @@ If the picks are still up, read the following aloud:
 >
 > > "The needle man said there's killers coming, Ivridda," says the young miner.
 >
-> > "Who? Needles? He sells needles!"
+> > "Who? Needles? He sells needles!" says Ivridda.
 >
 > > "I told them to hang on to them," says the neat gnome woman, stepping in. "If he was right, I didn't want anybody caught with empty hands."
 
@@ -266,7 +266,7 @@ If the picks have come down, read the following aloud:
 >
 > > "The needle man said there's killers coming, Ivridda," says the young miner.
 >
-> > "Who? Needles? He sells needles!"
+> > "Who? Needles? He sells needles!" says Ivridda.
 >
 > > "I told them to have something in their hands, in case he was right," says the neat gnome woman, stepping in.
 
@@ -275,7 +275,7 @@ Then read the following aloud. If nobody is holding Rockzanna, leave out the sec
 > [!readaloud]
 > Ivridda watches the neat gnome's mouth to the last word, frowning.
 >
-> > "I'll hear this properly, Molgara," says Ivridda. "And let go of her, she's got work. What're you hanging off her for? You, get on that bell."
+> > "I'll hear this properly, Molgara," says Ivridda. "And let go of Rockzanna, she's got work. What're you hanging off her for? You, get on that bell."
 >
 > Rockzanna shakes out her arms and drops onto the end of a bunk. As the bell starts to clang, Vundrick goes to the pot and fills another cup.
 

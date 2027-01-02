@@ -4,7 +4,7 @@
 >
 > This Social Event occurs in **M1: The Camp** when the bell brings the whole camp together, whether the party was welcomed in **Big Gert** or met by a crowd in **Hired Killers**. In this Event, the party can:
 >
-> - Stand with **Gertrude** in front of the whole camp while **Molgara** answers her.
+> - Stand with **Gertrude**, or speak in her place, in front of the whole camp while **Molgara** answers.
 > - Show **Ivridda Gemcutter** enough to make her believe it, or fail to.
 >
 > #### Where It Happens
@@ -22,7 +22,7 @@
 > | **Thulwar Lives** | He's a witness |
 > | **Gertrude Is Free** | She speaks. If she's dead or still at Web's Edge, Thulwar or a character has to |
 > | **Gertrude Knows** | She knows whose the beast was, and leaves it to the party to tell Vundrick |
-> | **Torkner's Bargain** | He's waiting down the road for his two. He isn't at the meeting, and **What They're Owed** has him |
+> | **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. He isn't at the meeting, and **What They're Owed** has him |
 > | **The Camp Was Warned** | Ivridda needs to be shown one more thing |
 
 Read **The Mine Area Overview** and the **M1** page first.
@@ -106,10 +106,19 @@ He's now said what he heard, so count it under **What the Party Can Do**. If the
 
 #### Molgara Answers
 
-Read the following aloud, without rushing it. If Gertrude isn't here, Molgara puts the same case about her to whoever spoke, and leaves out her questions.
+If **Gertrude** isn't here, read the following aloud, and then go to the last box in this part:
 
 > [!readaloud]
-> The neat gnome by the bell has listened with her hands folded. She lets the muttering run down before she steps out.
+> Molgara has listened by the bell with her hands folded. She lets the muttering run down before she steps out.
+>
+> > "Gertrude brought our food up for years and I signed for every sack, so I'll not speak ill of her work," says Molgara. "But those wagons burned on a road nobody knew they'd be on except the people walking it. There were eleven of them, and I'm told one walked away."
+> >
+> > "She isn't here to answer for it. You are. You've come in with sharp things and a story about the people who hold the keys to our food, so I'll ask it. Who sold the wagons?"
+
+If she is here, read the following aloud, without rushing it:
+
+> [!readaloud]
+> Molgara has listened by the bell with her hands folded. She lets the muttering run down before she steps out.
 >
 > > "Gertrude's brought our food up for years, and I've signed for it," says Molgara. "She's never been a sack short. I don't think anybody here has a word to say against her work. What happened to her must've been terrible, and I'm sorry for it."
 >
@@ -117,7 +126,7 @@ Read the following aloud, without rushing it. If Gertrude isn't here, Molgara pu
 >
 > > "I'll tell you what I've got," Molgara goes on. "Those wagons burned on a road that nobody knew they'd be on but the people walking it. There were eleven on that run. Ten are dead and one isn't."
 
-Then read the following aloud:
+If anybody cuts in, Molgara waits politely until they've finished. Then read the following aloud:
 
 > [!readaloud]
 > Molgara turns a little, so that the back rows can hear her.
@@ -128,7 +137,7 @@ Then read the following aloud:
 >
 > > "And who told you about these two bosses, Gertrude?" Molgara asks kindly. "I'm not trying to catch you out. If somebody here's that frightened, I want to sit down with them."
 
-Then read the following aloud:
+Give the players a moment. If a character names Rockzanna, run **Naming Rockzanna**, leave out the first sentence of the next box, and skip the old man's box after it. Then read the following aloud:
 
 > [!readaloud]
 > She waits for a name, and none comes.
@@ -142,12 +151,12 @@ If Gertrude is here, read the following aloud:
 >
 > > "Orsik... Helja... Krieger... Beliss... Lander," she says. "Kethra... Merric... Durthee... Rurik... Nalvarti."
 >
-> That's the order they fell in, from the front of the line back. Molgara waits until the last one is finished. She opens her mouth, and shuts it again.
+> Molgara waits until the last one is finished. She opens her mouth, and shuts it again.
 
-Then read the following aloud:
+That's the order they fell in, from the front of the line back. Then read the following aloud:
 
 > [!readaloud]
-> It's the old man who asks it next, in a gentler voice than you'd expect.
+> It's the old man who asks it next, very gently.
 >
 > > "Who told you, Gert?" he says. "Just say, love, and we can ask them."
 >
@@ -156,9 +165,9 @@ Then read the following aloud:
 Finally, read the following aloud:
 
 > [!readaloud]
-> Ivridda has sat down on the pay stone. She looks long at Gertrude, longer at Molgara, and then she finds you.
+> Ivridda has sat down on the pay stone. She thinks for a long while with her eyes on Molgara, and then she finds you.
 >
-> > "Right. You lot. What've you got?" says Ivridda, much too loud. "And don't tell it me. Tell it who it's about."
+> > "Right. You lot. What've you got?" says Ivridda. "And don't tell it me. Tell it who it's about."
 
 ### What the Party Can Do
 
@@ -184,11 +193,20 @@ When Ivridda has enough, go to **Ivridda Believes**. If the party has run out of
 
 > [!gamemaster]**Daelilah**
 >
-> Daelilah has lived through something like this (DM Guide, **The Survivor's Debt**). Don't say it for her. It matters only if her player, or another, says that their character has been the only one left alive.
+> Daelilah has lived through something like this (see **The Survivor's Debt** on the DM Guide's **Secret Explanations** page). Don't say it for her. It matters only if her player, or another, says that their character has been the only one left alive.
 
 #### The Letter or the List
 
-The letter names Vundrick and Molgara. The list of miners has the strongest marked in Vundrick's hand, which everybody here knows from the crew board. Read the following aloud:
+The letter names Vundrick and Molgara. The list of miners has the strongest marked in Vundrick's hand, which everybody here knows from the crew board. If the party shows her the letter, read the following aloud:
+
+> [!readaloud]
+> Ivridda holds the letter close to her nose and reads with her lips moving, right to the bottom. Then she starts again at the top.
+>
+> > "That's the days our food comes up," says Ivridda slowly. "That's your names on it, the pair of you. Who've you been writing to about my camp, Molgara?"
+>
+> Molgara reads the sheet upside down from where she stands, and folds her hands again.
+
+If they show her only the list, read this one instead:
 
 > [!readaloud]
 > Ivridda holds the paper close to her nose and reads with her lips moving. A miner looking over her shoulder puts his finger on one of the marks, and then points across the cave at the board where the crews are chalked up.
@@ -204,7 +222,7 @@ Go to **Ivridda Believes**.
 Read the following aloud:
 
 > [!readaloud]
-> Ivridda opens her mouth to answer, and finds that she can't.
+> Ivridda starts to answer, stops and frowns.
 >
 > > "I don't know," she says. "I never had the day. Molgara, who did?"
 >
@@ -214,7 +232,7 @@ Read the following aloud:
 
 #### How Did the Needle Man Know?
 
-This applies only if the party came through **Hired Killers**. Nobody has been up that road, yet he knew that the wagons had burned and that ten were dead. A character has to ask it aloud at the meeting, even if somebody raised it before the bell. Read the following aloud:
+This applies only if the party came through **Hired Killers**. Anybody walking past could see that the wagons had burned. He knew that exactly ten were dead, when animals have scattered the bones, and that Gertrude was alive and on her way. A character has to ask it aloud at the meeting, even if somebody raised it before the bell. Read the following aloud:
 
 > [!readaloud]
 > Ivridda watches your mouth until you've finished. Then she swings round on the pay stone to face the bell.
@@ -225,18 +243,27 @@ This applies only if the party came through **Hired Killers**. Nobody has been u
 >
 > An old man by the fire has been frowning into his bowl. He looks up.
 >
-> > "He's the one brought you, though," says the old man. "You and Vundrick, the pair of you. I had to shift my bunk."
+> > "He's the one brought you here, though," says the old man. "You and Vundrick, the pair of you. I had to shift my bunk."
 
 #### The Order From the Tin
 
-Read the following aloud. If nobody has asked who knew the day, Ivridda asks it herself when she's read the sheet.
+Read the following aloud:
 
 > [!readaloud]
 > Ivridda reads the sheet right down to the bottom, then goes back up a line.
 >
 > > "Keep the day to yourself," she reads out. "That's your name under it, Molgara."
 >
-> > "It is. I tell every caravan master that," says Molgara. "A load of food's worth robbing, and people talk. I'd tell him the same tomorrow."
+> > "It is. I tell every caravan master that," says Molgara. "A load of food's worth robbing, and people talk. I'll tell the next one the same."
+
+If nobody has asked who knew the day, read the following aloud as well:
+
+> [!readaloud]
+> Ivridda keeps her finger under the line.
+>
+> > "Who picked the day, then? Was it you?" she asks.
+>
+> > "I order the stores, Ivridda," says Molgara. "Yes."
 
 #### Thulwar Says What He Heard
 
@@ -273,7 +300,7 @@ Any one of these will do it: what his nine were for, whose the beast was or that
 A character who asks Vundrick whether it's true gets an answer to some other question. Read the following aloud:
 
 > [!readaloud]
-> > "Have I been all right to you lot or haven't I?" Vundrick asks the room, quick and friendly. "Who got your brother off nights when his chest was bad, eh?"
+> > "Have I been all right to you lot or haven't I?" Vundrick asks the room, quick and friendly, with his free hand held out. "Who got your brother off nights when his chest was bad, eh?"
 >
 > He stops with his hand still out. Somebody's brother, a thin young man by the bunks, answers him quietly.
 >
@@ -290,7 +317,7 @@ A character who speaks up for her makes a DC 15 Charisma (Persuasion) check. A c
 > - **Says that they've been the only one left alive:** The character automatically succeeds.
 > - **Helped cover the dead on the road, or talked with Gertrude in her cell:** The character has Advantage on this check.
 
-On a success, read the following aloud:
+On a success, read the following aloud. If Gertrude isn't here, leave out the second sentence.
 
 > [!readaloud]
 > The woman with the ladle has stopped stirring. She looks Gertrude over, from the raw wrists down to the split boots.
@@ -320,12 +347,12 @@ Nobody has to name her. She stands up by herself in either of these cases:
 - The party says nothing. Let the silence run for a while first.
 - The party has done everything it means to do, and Ivridda still needs more. Run this before you decide how Ivridda answers.
 
-Read the following aloud:
+Read the following aloud. If Gertrude isn't here, end the speech at "frightened".
 
 > [!readaloud]
-> The fire spits. Rockzanna gets up off the end of a bunk with her arms folded tight.
+> The fire spits. Rockzanna steps out from among the bunks with her arms folded tight.
 >
-> > "Somebody lift that pot, it's catching," she says. "No, use the cloth. ... It was me. I found it out, and I told Gert. I made her swear, because I was frightened, and she's stood there eating shit for it."
+> > "Somebody lift that pot, it's catching," she says. "Not by the rim, you'll have it over. ... It was me. I found it out, and I told Gert. I made her swear, because I was frightened, and she's stood there eating shit for it."
 
 If she was being held back, she shakes the two off before she speaks.
 
@@ -334,7 +361,7 @@ If she was being held back, she shakes the two off before she speaks.
 If the party is stuck and nobody has asked about the day, read the following aloud:
 
 > [!readaloud]
-> An old gnome at the back puts his hand up, and then shouts when nobody looks.
+> A very small gnome at the back puts his hand up, and then shouts when nobody looks.
 >
 > > "Here, what day was them wagons meant in?" he asks. "Only I was told the end of the week. Dunno who by, now."
 >
@@ -347,7 +374,7 @@ This counts for nothing unless a character takes it up.
 If a character casts *Zone of Truth* or a spell like it over the two bosses, read the following aloud:
 
 > [!readaloud]
-> Molgara feels it take hold, and walks straight out of it.
+> Molgara goes stiff for a moment. Then she walks briskly out from under the spell.
 >
 > > "I've got the store and everybody's pay in my head," she says calmly. "I'm not having strangers pull things out of it."
 >

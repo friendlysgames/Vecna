@@ -6,7 +6,7 @@
 >
 > Bunks are cut into the walls in rows. In the middle is a long cooking fire with a big pot. Near it are the flat stone where the pay is counted and a bell on a post. The store has a locked door, and **Molgara** keeps the key.
 >
-> If Torkner got here before the party, use the first box in **Hired Killers** instead of the one below.
+> If Torkner got here before the party, use the boxes under **A Crowd With Picks** in **Hired Killers** instead of the one below.
 
 > [!readaloud]
 > The road opens into a wide, round cave, with lamps burning on hooks all the way round it. Bunks are cut into the walls in rows, one above another, and blankets and boots hang out of most of them.
@@ -48,6 +48,7 @@ When Ivridda reaches the bell, read the following aloud:
 
 > [!gamemaster]**What Changes Here**
 >
+> - **The Camp Was Warned:** Every lamp is turned up, and the miners stand round the fire, several of them with picks. **Hired Killers** has it.
 > - **No Raid:** Nobody is coming up either tunnel. Molgara waits for the change of shift all the same, either because she still expects the raid or because Torkner has told her that she'll have to do it herself. That leads to **Nobody Comes**.
 > - **Ivridda Believes:** The whole camp is on its feet, Vundrick is held by the fire and Molgara has gone into the low gallery. Go on to **Nobody Comes** or **The Raid**.
 > - **Ivridda Isn't Sure:** Nobody leaves the camp before the change of shift, and miners sit watching both bosses. Go on to **Nobody Comes** or **The Raid**.

@@ -16,7 +16,7 @@
 >
 > - **The Lamp at the Road's End:** when the party arrives.
 > - **Rockzanna Comes at a Run:** as soon as she hears.
-> - **Thulwar Comes Home:** if he's with them.
+> - **Thulwar Comes Home:** if he's with them, before Vundrick goes for Molgara.
 > - **Ringing the Bell:** when Vundrick has gone for Molgara.
 > - **If a Character Goes to Ivridda First:** at any time before the bell.
 >
@@ -35,7 +35,7 @@ Read **The Mine Area Overview** and the **M1** page first.
 The road ends at the camp, where one young miner sits guard with a hammer. If **Gertrude** is with the party, read the following aloud:
 
 > [!readaloud]
-> A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands. He looks at your boots first, and then his eyes travel all the way up Gertrude.
+> A lamp hangs where the road comes out into a big cave. A young gnome scrambles up from under it with a hammer in both hands. He looks at your boots first, and then all the way up Gertrude.
 >
 > > "Big Gert?" says the guard. "No. We had you down as dead. We had the lot of you down as dead!"
 
@@ -50,7 +50,7 @@ If she isn't, read the following aloud:
 >
 > Rockzanna (Svirfneblin, she/her) :: The camp's tunnel-shorer, and Gertrude's friend.
 >
-> She talks fast, takes things out of your hands and tells you off because she likes you. She's asked after Gertrude every shift for five weeks.
+> She talks fast, takes things out of people's hands and tells them off because she likes them. She's asked after Gertrude every shift for five weeks.
 >
 > - **Wants:** For nobody to look at her, and then not to have been a coward.
 > - **Knows:** That two of the bosses are Lolth's, since she's the one who found it out.
@@ -69,7 +69,7 @@ If **Gertrude** is here, read the following aloud:
 >
 > > "Course I'm all right, I've been here, haven't I?" says Rockzanna, and she grabs two of Gertrude's fingers to have a look at the wrist.
 
-Then read the following aloud:
+Let the players get a word in if they want one. Then read the following aloud:
 
 > [!readaloud]
 > Rockzanna looks up into Gertrude's eye, and the scolding stops. She pulls the big hand down and drops her voice so that only those of you close by can hear.
@@ -78,32 +78,32 @@ Then read the following aloud:
 >
 > > "I won't say who," says Gertrude.
 >
-> > "That's no bloody good, is it?" Rockzanna whispers. "They can count."
+> > "That's no bloody good, is it? It's not as if they've got far to look," Rockzanna whispers.
 
 This is where the players learn that Rockzanna asked for the promise, if they didn't know.
 
-If Gertrude is dead, read the following aloud:
+If Gertrude isn't with the party, read the following aloud:
 
 > [!readaloud]
 > A gnome woman with wooden wedges stuck through her belt comes running round the fire. She looks past each of you, back up the road.
 >
 > > "Where's Gert? Big girl, one eye, brings the salt," she says. "Have you seen her? Is she behind you?"
 
-If a character tells her, read the following aloud:
+If Gertrude is dead and a character tells her, read the following aloud:
 
 > [!readaloud]
-> Rockzanna listens with her mouth a little open. When you've finished, she pulls a wedge from her belt, looks at it and pushes it back.
+> The woman listens with her mouth a little open. When you've finished, she pulls a wedge from her belt, looks at it and pushes it back.
 >
 > > "Who did that strap up?" she says sharply, and seizes the nearest one on your pack. "It's through the wrong hole, it'll have your shoulder off. Hold still. ... Did she go quick?"
 
-If nobody answers and **Thulwar** is here, read the following aloud:
+If Gertrude is dead, nobody answers and **Thulwar** is here, read the following aloud:
 
 > [!readaloud]
 > Thulwar steps out from beside you and takes hold of the woman's arm.
 >
 > > "She's dead, Rockzanna. Big Gert," says Thulwar. "I'm sorry. I've not got a better way of putting it."
 
-If nobody answers and he isn't here, read the following aloud:
+Otherwise, if nobody answers her, read the following aloud:
 
 > [!readaloud]
 > She waits, looking from face to face. Then she turns round without a word and goes back to the fire, where she stands with her back to you.
@@ -130,7 +130,7 @@ Read the following aloud. If Gertrude isn't with the party, leave out the nickna
 When a character or **Gertrude** says that there's something to tell everybody, read the following aloud:
 
 > [!readaloud]
-> His cup stops halfway to her.
+> His cup stops halfway.
 >
 > > "To everybody? Well... now, look, you've only just got in," he says. "No? All right, stay put. I'll fetch Molgara, she'll want to hear it."
 >
@@ -147,15 +147,28 @@ When a character or **Gertrude** says that there's something to tell everybody, 
 If **Thulwar Lives** is marked and he's here, read the following aloud. Leave out his cousin if the cousin is dead.
 
 > [!readaloud]
-> Somebody by the pot shrieks his name. Miners crowd round Thulwar and his cousin, grabbing their shoulders and thumping their backs. Across the cave Vundrick has stopped dead. He watches Thulwar walk in, and all the color goes out of his face.
+> Somebody by the pot shrieks his name. Miners crowd round Thulwar and his cousin, grabbing their shoulders and thumping their backs. Across the cave, a broad gnome with a tin cup has stopped dead. He stares at Thulwar, and all the color goes out of his face.
 
-Vundrick called off the search for the two of them. This is the worst moment of his day.
+The broad gnome is Vundrick, who called off the search for the two of them. This is the worst moment of his day.
 
 #### Ringing the Bell
 
 Once Vundrick has gone, **Gertrude** reaches over and rings the bell herself. Without her, Thulwar does it. With neither, Ivridda comes to see who the strangers are and has it rung. It brings everybody who isn't down the gallery, about twenty-five people.
 
-Vundrick comes back behind Molgara. Proceed to **Who Sold the Wagons**.
+When the bell has been rung, read the following aloud:
+
+> [!readaloud]
+> The bell clangs and clangs, and people climb out of their bunks with their boots half on. A stocky gnome woman shoulders through to the pay stone and plants herself beside it.
+>
+> > "Is that everybody?" she says, at the top of her voice.
+>
+> > "All but the shift, Ivridda," says a young gnome.
+>
+> > "Right. Molgara, Vundrick, get round here where I can see your mouths," says Ivridda.
+>
+> A neat gnome woman comes to stand by the bell with her hands folded. The broad gnome follows a few steps behind her, carrying his cup.
+
+Vundrick has come back behind Molgara. Proceed to **Who Sold the Wagons**.
 
 #### If a Character Goes to Ivridda First
 
@@ -164,9 +177,9 @@ A character can take this to **Ivridda** in private. She won't hear it that way.
 > [!readaloud]
 > A stocky gnome woman at the pay stone watches your mouth all the way through, frowning.
 >
-> > "What? Say them names again," she says, far too loud. "No. Don't tell me. You'll say it to their faces. Somebody get on that bell!"
+> > "What? Say that again," she says, far too loud. "No. Don't tell me. You'll say it to their faces. Somebody get on that bell!"
 
-Proceed to **Who Sold the Wagons**.
+Go back to **Ringing the Bell**.
 
 > [!gamemaster]**Next Steps**
 >
@@ -174,8 +187,8 @@ Proceed to **Who Sold the Wagons**.
 
 ## Overview
 
-The camp has given Gertrude up for dead, and here she comes up the road.
+The party reaches a mining camp that gave its food caravan up for lost.
 
 ## Summary
 
-We got to the mine, and they were glad to see Gertrude. She has something to tell them.
+We got to the mine. They'd given up on the caravan, and now the whole camp has to hear what happened to it.

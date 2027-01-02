@@ -288,14 +288,14 @@ She is in the first cell, and she can fight, vouch for the party's Findings, or 
 |---|---|
 | Cult split, or Ker-arach or Jolera dead | No raid |
 | Torkner alive, and the cult not split | He gets there first and warns his two, so Molgara has already told the camp that Gertrude sold the caravan |
-| **Torkner's Bargain** | He's waiting outside for his two. Keeping the promise angers the camp |
+| **Torkner's Bargain** | He's waiting for his two in the side tunnel behind the low gallery. Keeping the promise angers the camp |
 | Torkner dead | The traitors hear it from the party, and Vundrick breaks |
 | **The Traitors' Names**, or a paper from W7 | The party can name them at once, or prove it |
 | **Thulwar Lives** | He's a witness. If he died, Gertrude has to tell his friends |
 | **Gertrude Is Free**, or dead | She speaks, or Thulwar or the party has to |
 | **A Promise to Gertrude** | She waits for them. Without it she goes alone |
 | **Gertrude Was Told** | Before she speaks, she asks whether they're keeping anything else from her |
-| Makubli alive | She burned the caravan. The camp asks what became of whoever did it |
+| Makubli alive | She burned the caravan. In **What They're Owed**, the camp asks what became of whoever did it |
 
 **With a raid** (only if the party leaves with the beast alive and the house whole): **The Good Plan**, **The Raid Waits**, **Shiroktu Is Warned**, **The Twins Are Gone** and Grottenelle's demon count. Web's Edge is nearly empty while they're out.
 

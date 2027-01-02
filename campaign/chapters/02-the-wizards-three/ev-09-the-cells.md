@@ -181,7 +181,7 @@ When somebody gives her the club, read the following aloud:
 >
 > > "Right," she says. "Who's at the back?"
 
-From then on she stops apologizing, wiping her eye and starting her questions twice. The party can do any of these with her:
+From then on she stops apologizing and starting her questions twice. The party can do any of these with her:
 
 - **She waits.** She sits in her cell with the door shut and unlocked until they come for her. Nobody notices.
 - **They walk her out as the beast's next meal.** Everybody in the house expects it, so **Cover** doesn't move as long as she's in her chains and somebody carries the club as loot. If Maaltok is told, he's glad.
