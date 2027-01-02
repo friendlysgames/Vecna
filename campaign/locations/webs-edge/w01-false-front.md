@@ -40,7 +40,7 @@ The bang brings the two agents from **W2** to look, if they're still there. Ever
 
 > [!exploration]**The Three Pairs of Doors**
 >
-> Each pair is held by *Arcane Lock*, and neither tools nor force opens it. The password is the greeting of the Spider Queen's people, **The Spider Queen smiles on you.** Spoken within 5 feet, it opens that pair for 1 minute. The people who live here pass without it.
+> Each pair is held by *Arcane Lock*, and neither tools nor force opens it. The password is the greeting of the Spider Queen's people, **The Spider Queen smiles on you.** Spoken within 5 feet, it opens that pair for 1 minute. The people who live here pass without it, and from the inside each pair opens with a push.
 >
 > A character can learn the greeting in these ways:
 >
@@ -71,6 +71,7 @@ If the party is stuck and the two agents are dead or gone, the old sweeper opens
 >
 > - **Watched:** A blind servant sits beside the iron door and listens to everyone who goes by.
 > - **Raised:** All three pairs of doors stand open, and nobody's here. Tell the players that the doors are open when they come in.
+> - **The party is running from the council:** Run **The Way Out** in the **Run for the Door** Event.
 > - **Makubli killed Torkner:** His body is in a barrel by one of the wagons.
 
 Run **Inside the House** in the **Among the Faithful** Event when the party first gets past the doors.

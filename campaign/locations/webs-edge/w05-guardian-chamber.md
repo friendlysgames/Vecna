@@ -76,5 +76,6 @@ If the party lets him go, read the following aloud:
 > - **The Cult Is Split:** Unless he has left or died, he's back at the bars, because he doesn't know yet who's winning. He gives the keys to anybody who asks.
 > - **Maaltok Defects:** The keys are on the floor, the barred door stands open and his trident leans on the wall.
 > - **He has left or died:** The keys are on the floor.
+> - **The party is running from the council:** Run **The Way Out** in the **Run for the Door** Event.
 
 For the full sequence, refer to **The Judge on the Door** Event.
