@@ -8,7 +8,6 @@
 > - Get six captives out of the web alive.
 > - Use or survive **Ylellith**, who finds out whose web she has been keeping.
 > - Hear what the web was carrying.
-> - Get out of Web's Edge.
 >
 > Read the **W12** page and the **Ker-arach** page first. They have the hall, the web, the captives, the allies, the stat blocks and the tactics.
 >
@@ -21,7 +20,7 @@
 > - **During the Fight:** once Initiative is rolled.
 > - **The Web Comes Down:** when phase 1 ends.
 > - **The Beast Dies:** when Ker-arach drops to 0 Hit Points on the ground.
-> - **Afterward:** once the fighting is over.
+> - **Before They Go:** once the fighting is over.
 > - **If the Party Runs:** if it leaves while Ker-arach is alive.
 >
 > #### What This Event Reads
@@ -35,7 +34,7 @@
 > | **The Web Isn't Lolth's** | Nothing by itself. Ylellith is here unless the house split |
 > | **Cover** at **Raised** | One thing before the fight instead of three, and the leash can break |
 > | **Sent to Feed It** | Ylellith lets the party bring its meal up to the web |
-> | **The Cult Is Split** | No Ylellith until the web falls, and no council afterward |
+> | **The Cult Is Split** | No Ylellith until the web falls. Afterward it's **The House Is Quiet** |
 > | **Ylellith Is Held** | Fernitha has her until the web falls |
 > | **Gertrude Is Free** | She can fight here, if the party brought her |
 > | **Gertrude Knows** | She carries captives and can't fight |
@@ -304,98 +303,11 @@ If Ylellith is alive and was here for the fall, read the following aloud:
 >
 > > "The Queen will hear of this from me," she says.
 
-### Afterward
+### Before They Go
+
+If the council is on its way, as under **Next Steps**, somebody can still do one of the things below before the party runs.
 
 If **The Demon Goes With Them** is marked and the leash broke, the demon comes back as soon as Ker-arach is dead and attacks anybody who has harmed the demon. If nobody has, it doesn't come back.
-
-If the house hasn't split, go to **Getting Out** first. The captives haven't come round yet, so run the scenes with them once they're out.
-
-#### The Captives
-
-Whoever's still alive comes round within the hour. Any drow leave without a word to find whoever's left of the cult. If the duergar is alive, read the following aloud when he can talk:
-
-> [!readaloud]
-> The duergar sits up, picks silk out of his beard and looks round at all of you.
->
-> > "Somebody get us a drink," he says. "And then point me at the way out."
-
-With a drink or without one, he's gone as soon as he can walk.
-
-> [!social]**The Man from the Far End**
->
-> Thulwar Seamfinder (Svirfneblin, he/him) :: A digger from the mine where Rockzanna works, taken nine days ago with his cousin.
->
-> He's dry and worn out. He asks the practical question first and never makes a fuss.
->
-> - **Wants:** Water, and to get home.
-> - **Knows:** How he was taken, and how things stood at the camp then.
-> - **Won't say:** Nothing. He answers whatever he's asked.
-
-If Thulwar is alive and Gertrude is here, read the following aloud:
-
-> [!readaloud]
-> A gray, bald, wiry deep gnome gets himself up on one elbow and squints at the blood on the rock.
->
-> > "Is there water?" he asks. "I'll do the thank-yous after." Then he sees who's standing over him. "Big Gert? What're you doing down here?"
->
-> > "Thulwar," says Gertrude. "You're... you've gone thin."
-
-Then read the following aloud:
-
-> [!readaloud]
-> Thulwar coughs for a long while and wipes his mouth.
->
-> > "Camp was still standing when they had us. Me and my cousin, right at the far end," says Thulwar. "Rockzanna's alive. She kept on at everybody, had they seen you, was your caravan in."
-> >
-> > "Them two bosses said it was a roof fall and called off the search. We weren't even out of earshot. I heard 'em do it."
-
-Then read the following aloud:
-
-> [!readaloud]
-> Gertrude sits down beside him on the rock. It's some time before she speaks.
->
-> > "She was asking," says Gertrude. "After... for me?"
->
-> > "Every shift," says Thulwar. "Drove us all spare."
-
-If Thulwar is alive and Gertrude isn't here, read the following aloud:
-
-> [!readaloud]
-> A gray, bald, wiry deep gnome gets himself up on one elbow.
->
-> > "Is there water?" he asks, and coughs. "Thulwar Seamfinder. We're off the mine, me and my cousin. Camp was standing when they had us, and Rockzanna, who does the props, was all right."
-> >
-> > "Our two bosses called it a roof fall, I heard 'em stop the search. You lot going that way?"
-
-> [!qna]**How were you taken?**
->
-> > "Working the far end, nine days back," says Thulwar. "Something come up behind us in the dark. Next I knew, I was all over string."
-
-> [!qna]**Who are these two bosses?**
->
-> > "Vundrick and Molgara," says Thulwar. "Been there years. I'd have lent either one my pick."
-
-Mark **Thulwar Lives**.
-
-If Thulwar's bunch burned, was drunk dry or was killed by the demon, he's dead. If Gertrude is here, read the following aloud:
-
-> [!readaloud]
-> Gertrude turns one of the bodies over very gently and stays on her knees beside it.
->
-> > "That's Thulwar," she says. "He's from the camp. He used to... he always saved me the end of the loaf."
-
-#### Gertrude
-
-If Gertrude fought the beast and nobody has told her whose it was, a character who has done her a kindness or helped free her can tell her now. If one does, read the following aloud:
-
-> [!readaloud]
-> Gertrude stares at the place where the creature lies. She wipes her eye with the back of her wrist.
->
-> > "His," she says. "And you knew, before we... You had that, and you sat on it." She breathes for a while. "I did that. I did that to mine. What else haven't you said?"
-
-Mark **Gertrude Was Told**. She doesn't leave them. If nobody tells her, nothing happens.
-
-Now that the beast is dead she's going to the mine. **The Mine** Event has what comes of it.
 
 #### The Demon Goes
 
@@ -412,33 +324,16 @@ If **The Demon Goes With Them** is marked, the glabrezu is alive and the leash h
 
 A character who can see the carcass can take an action with a blade to cut off a fang or the end of a leg. Tasha asked for one. Mark **A Piece of the Beast**.
 
-### Getting Out
-
-#### If the House Has Split
-
-Nobody comes. With **The Believers' Thanks** the party has as long as it likes, and with **The Truce** it has an hour. If the party left the believers to fight alone, run **Coming Back Through** in **Whose Web It Is**, unless **Ylellith Is Held** is marked. Otherwise **After the Fight** there has already settled how they stand.
-
-#### If the House Hasn't Split
-
-If everybody on the council is already dead or gone, nobody comes. Otherwise the council comes at a run one minute after the beast dies, everybody who's still alive and in the house, all of them armed. They see strangers standing over their goddess's dead beast. Talking won't help now. Use **The Council at Raised** on the **W7** page. They come by **W9**'s doors, and by **W8**'s too unless Grottenelle is holding the north way for the party. Read the following aloud as the beast stops moving:
-
-> [!readaloud]
-> Somewhere to the north, a shout goes up, and a second voice answers it. A pair of iron doors scrapes open, and you hear a great many feet running on stone.
-
-- **The way out:** The way through **W11**, **W5** and **W1** is open, and it's about 250 feet to the iron door. A party that leaves at once gets there ahead of the council. Alustriel's ring doesn't work until they're outside the door. There it takes one action, and everybody within 10 feet can go through the portal.
-- **The captives:** They can't walk yet. Each character can carry one of them and still keep up, and one character can carry both deep gnomes. Gertrude can carry everybody who's left. The cult takes back any drow who are left behind, and kills the others.
-- **The heap:** Searching it takes the whole minute. The council reaches the hall as the character finishes.
-
 ### If the Party Runs
 
-The party can leave while Ker-arach is alive, by any of the three ways in. **If the party leaves**, under **Other Cases** on the Ker-arach page, says what is lost. The two captives who die are drow, or the duergar and Thulwar's cousin if the drow are already out. The party can come back. Cover stays as it was.
+The party can leave while Ker-arach is alive, by any of the three ways in. **If the party leaves**, under **Other Cases** on the Ker-arach page, says what is lost. The two captives who die are drow, or the duergar and Thulwar's cousin if the drow are already out. The party can come back. Cover stays as it was. The council doesn't come after them.
 
 ### What Each Choice Closes
 
 - **Bring a meal to Ylellith:** The party gets up to the web, but it has no time to prepare.
 - **Cut the lines:** Ker-arach can't climb away, and the fourth line brings the web down early.
 - **Burn the web:** The fight is shorter, and anybody still wrapped in silk dies.
-- **Leave the captives out of the demon's order:** It kills them, and Thulwar's news is lost.
+- **Leave the captives out of the demon's order:** It kills them, and whatever they could have told the party is lost.
 - **Tell Gertrude during the fight:** The party loses her club.
 - **Leave:** The party can come back, to a mended web and two dead captives.
 
@@ -446,15 +341,15 @@ The party can leave while Ker-arach is alive, by any of the three ways in. **If 
 >
 > Mark each outcome that occurs. Later events read them.
 >
-> - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Mark **No Raid** as well, since the nine miners were promised to the beast. Read by **The Mine** and **What They Say Behind Doors** Events.
-> - **Thulwar Lives**: Thulwar is alive when the captives come round. Read by **The Mine** Event.
+> - **The Beast Is Dead**: Ker-arach has dropped to 0 Hit Points on the ground. Mark **No Raid** as well, since the nine miners were promised to the beast. Read by **Who Sold the Wagons** and **What They Say Behind Doors** Events.
 > - **A Piece of the Beast**: a character has taken a fang or the end of a leg. Read by **What They Say Behind Doors** Event.
-> - **Gertrude Was Told**: a character told her afterward whose the beast was. Read by **The Mine** Event.
 > - **The Man in Gloves**: the party has heard Raina. Read by **What They Say Behind Doors** Event.
 
 > [!gamemaster]**Next Steps**
 >
-> If the party is going to the mine with Gertrude, proceed to **The Mine**. Otherwise proceed to **What They Say Behind Doors**.
+> - **The Cult Is Split** is marked, or everybody on the council is dead or gone: proceed to **The House Is Quiet**.
+> - **Anything else:** the council has heard the beast die. Proceed to **Run for the Door** at once.
+> - **The party left while Ker-arach was alive:** return to **Among the Faithful** if it's still in the house. If it has gone to the mine, proceed to **Who Sold the Wagons**.
 
 ## Overview
 

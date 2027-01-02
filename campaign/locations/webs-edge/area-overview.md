@@ -2,7 +2,17 @@
 
 > [!gamemaster]**Area Map Context**
 >
-> Web's Edge is the cult's house. The party comes in from the passage, through the iron door in the middle of the west wall of **W1: False Front**. **The Iron Door** Event sets **Cover** there. **Among the Faithful** runs the party's time inside, and **Two at Prayer**, **The Unlit Candles**, **The Judge on the Door**, **The Cells**, **The War Council**, **Whose Web It Is** and **One Name Short** hold its scenes. **The Sacred Web Hall** Event begins at W12.
+> Web's Edge is the cult's house. The party comes in from the passage, through the iron door in the middle of the west wall of **W1: False Front**. **The Iron Door** Event sets **Cover** there. **Among the Faithful** runs the party's time inside, and **Two at Prayer**, **The Unlit Candles**, **The Judge on the Door**, **The Cells**, **The War Council**, **Whose Web It Is** and **One Name Short** hold its scenes. **The Sacred Web Hall** Event begins at W12, and **The House Is Quiet** or **Run for the Door** follows it.
+
+## The Passage Outside
+
+The iron door opens on a straight, narrow passage in bare rock. From outside it can't be seen without the Link and a way to see invisible things. **The Iron Door** Event has the way in.
+
+- **Light and sound:** It's dark, cold and very quiet. No sound from the house gets through the door.
+- **The silk:** Loose gray threads hang from the roof until the web comes down. Touching them brings nobody.
+- **The sweeper:** He comes out to sweep wherever the dust has been disturbed. The party can take a Short Rest here and never a Long Rest.
+- **The ring:** Alustriel's ring works here. It stops working inside the door.
+- **The other way:** Away from the door the passage runs on into the Underdark. Gertrude and Thulwar both know the road to the mine from here.
 
 ## Gameplay Details
 
@@ -36,6 +46,8 @@ The party can't rest inside the house, unless **The Believers' Thanks** is marke
 
 - **Grottenelle Stonecutter**, the high summoner.
 - Three blind grimlock servants in gray tunics: the old sweeper, Roltharni and Sharlotte. None of them ever speaks.
+
+**Where they sleep:** The visitors use the five bedrolls in **W10: Barrack of the Faithful**. Fernitha doesn't sleep, so five are enough. Grottenelle sleeps on a blanket under her table in **W3: Summoning Chamber**, and the servants on the benches in the mess.
 
 **Visiting:** Makubli Khee, Torkner Ironteeth, Fernitha, Jolera Hartoph, Bromtok and Shiroktu.
 

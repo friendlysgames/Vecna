@@ -42,8 +42,13 @@ The removed version is not used for anything. Items marked **(new)** are my inve
 | 11 | **Whose Web It Is** | W7, W8 | The party tells the council. The cult can split |
 | 12 | **One Name Short** | Wherever she's told | Fernitha hears the name and stops pretending |
 | 13 | **The Sacred Web Hall** | W12 | Ker-arach, at a time the party chooses |
-| 14 | **The Mine** (optional) | Underdark | The two traitors, Rockzanna, and Gertrude's chance to speak up |
-| 15 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
+| 14 | **The House Is Quiet** | W12 | The cult has split, or the council is dead. Time for the captives, Gertrude and the gold |
+| 15 | **Run for the Door** | W12 to the passage | The council is whole and coming. One minute, and people to carry |
+| 16 | **Who Sold the Wagons** (optional) | The mine | Gertrude speaks up in front of the camp, and Molgara answers her. Decides between 17 and 18 |
+| 17 | **Nobody Comes** | The mine | No raid. Molgara goes for the props herself, with the night shift behind them |
+| 18 | **The Raid** | The mine | The raid comes, by the low gallery or the main road |
+| 19 | **What They're Owed** | The mine | Whichever happened: the traitors, Torkner's Bargain, Gertrude and Rockzanna |
+| 20 | **What They Say Behind Doors** | Sanctum | The report, the next argument, Malaina, Level 12. The Link starts to pull |
 
 ## The Sigil half
 
@@ -82,7 +87,7 @@ Mordenkainen sets out three sealed jars, each holding something taken from a pla
 - **Sril can't find the web** (user ruling, session 12). He overheard in the silk that it answers to Vecna, he was outraged for Lolth, and it was gone. He's the clue that lets the players work out who can see a general, one cell along from Gertrude. He never connects the two himself.
 - **Who sees it.** Gertrude stops seeing the beast if the party tells her whose it is and she believes it. Fernitha has Truesight, so she always sees it.
 - **The web answers lies (user, session 12).** Silk at Web's Edge hums and glows when somebody knowingly lies within 30 feet: in W8, in W12, and the scrap in W3. The rule is on the facts sheet. The cult thinks that Lolth enjoys it. Silk outside the hall is deaf to anyone who carries the Link. W8 and W12 need a box for the first lie, and W12 one for the first lie that a character tells.
-- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 15 answers that.
+- **Tasha** wants a piece of the beast, to see if she can see it once it's dead. Event 20 answers that.
 
 **Where things go (user rulings, session 12):** scenes happen in events, and fights happen in locations. Scenes in different locations that aren't immediately related go in different events. Every scene in W5 to W12 is written on its event page. The room pages hold layout, checks, treasure, Cover and fights.
 
@@ -268,8 +273,40 @@ She is in the first cell, and she can fight, vouch for the party's Findings, or 
 - **They never admit it:** Nothing punishes them.
 - **Nobody explains the rule to the players** (user: "They need to figure it out. Not have it spelled out by me OOC"). Events 5 to 12 have to show it in play. They already know that three archmages couldn't see the silk, and at Web's Edge they find a whole cult that can. If they blind Gertrude by accident, that's how they learn it.
 
-- **The party goes:** Event 14. She has to say aloud, to the people she failed, what she kept quiet. The two traitors call her a liar.
-- **It doesn't:** a short summary. If the council was broken, she arrives in time. If it wasn't, the mine falls and she dies in it. The party is told both odds before it chooses.
+### The mine (outline approved by the user, session 12)
+
+**What's at stake without a raid.** Nobody has told the two traitors that it's off. They expect the raiders at tomorrow's shift change. When nobody comes, Molgara decides to shut the night shift in the low gallery and knock out the props. Going tonight gets the party there before she has any reason to act. Sleeping in Sigil first gets them there as she's heading for the gallery.
+
+- **About forty deep gnomes, and three bosses.** **Ivridda Gemcutter** (honest, the claim is hers), **Molgara** (the bell, the stores and the pay) and **Vundrick** (picks the crews). The last two are Lolth's. Molgara believes completely. Vundrick has come to love the place, and he put the marks on the list of the strongest.
+- **The meeting:** Gertrude says aloud what she kept quiet. Molgara asks why a whole caravan burned and only Gertrude walked away. Gertrude won't say who warned her. If nobody else does, Rockzanna stands up herself.
+- **Proof:** Thulwar heard the two call off the search for him, and a paper from W7 has the names.
+
+| From the dungeon | What it changes |
+|---|---|
+| Cult split, or Ker-arach or Jolera dead | No raid |
+| Torkner alive, and the cult not split | He gets there first and warns his two, so Molgara has already told the camp that Gertrude sold the caravan |
+| **Torkner's Bargain** | He's waiting outside for his two. Keeping the promise angers the camp |
+| Torkner dead | The traitors hear it from the party, and Vundrick breaks |
+| **The Traitors' Names**, or a paper from W7 | The party can name them at once, or prove it |
+| **Thulwar Lives** | He's a witness. If he died, Gertrude has to tell his friends |
+| **Gertrude Is Free**, or dead | She speaks, or Thulwar or the party has to |
+| **A Promise to Gertrude** | She waits for them. Without it she goes alone |
+| **Gertrude Was Told** | Before she speaks, she asks whether they're keeping anything else from her |
+| Makubli alive | She burned the caravan. The camp asks what became of whoever did it |
+
+**With a raid** (only if the party leaves with the beast alive and the house whole): **The Good Plan**, **The Raid Waits**, **Shiroktu Is Warned**, **The Twins Are Gone** and Grottenelle's demon count. Web's Edge is nearly empty while they're out.
+
+**If the party doesn't go** (tell the players the odds before they choose):
+
+| | What happens |
+|---|---|
+| No raid, Thulwar alive | Gertrude is believed in time, and everyone lives |
+| No raid, Thulwar dead | They believe her too late for some of the night shift. She and Rockzanna live |
+| A bad plan, a day late | She gets there in time, and everyone lives |
+| A bad plan, on time | The mine survives, and she dies holding the gallery |
+| A good plan | The mine falls, and she dies with it |
+
+**To write:** voices first (Rockzanna, Vundrick, Molgara, Ivridda), then the events, two location pages (the camp, the low gallery) and an NPC page for Rockzanna. No powerful secret and no magic item.
 
 ### What the party's choices change
 
@@ -334,5 +371,5 @@ At each step I change what you point at and leave the rest alone. There is no po
 - `scripts/writing/check.sh`, `voice_lines.py` and `repeats.py` on every new page, with no exceptions added. Anything doubtful is shown to you.
 - `overlap.py` against your draft and the book. The same check against the removed version (from git, without reading it), so nothing slips back in.
 - `consistency-checker` after Events 3, 13 and 15: names, Cover, Findings, outcomes, Secrets, Kas's tell, and that nothing assumes what a player does.
-- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 15.
+- A walk through the chapter four ways: sneaking, lying, splitting the cult, and fighting everything. Each must reach Event 20.
 - `python3 scripts/build-viewer.py`, then `viewer-check.js`.
