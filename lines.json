@@ -1,0 +1,2452 @@
+[
+[
+"Gertrude",
+"I'm going to the mine, I'm the one that walked away from it. The fire. They might not... they mightn't take it, off me. Not on my own.",
+"ev-16-the-burned-wagons",
+56,
+"| says Gertrude. |"
+],
+[
+"?",
+"I'm still going,",
+"ev-16-the-burned-wagons",
+60,
+"| she says."
+],
+[
+"Gertrude",
+"Say when, I'm ready when you are.",
+"ev-16-the-burned-wagons",
+67,
+"| she tells you. |"
+],
+[
+"Thulwar",
+"I'm off home, Them two'll say I've had a knock on the head. One digger against two bosses, who're you having?",
+"ev-16-the-burned-wagons",
+74,
+"| says Thulwar. |"
+],
+[
+"Thulwar",
+"This road's shut. That's what we was told, Them two said it weren't safe, so nobody come to look.",
+"ev-16-the-burned-wagons",
+109,
+"| says Thulwar. |"
+],
+[
+"Gertrude",
+"This one slept sitting up. Bad back, Give us a flat one. He'd want it flat.",
+"ev-16-the-burned-wagons",
+118,
+"| she says. |"
+],
+[
+"Gertrude",
+"That's the master's. His family ought to have it, What's it say? I'm not much at reading.",
+"ev-16-the-burned-wagons",
+133,
+"| she says. She holds the sheet out to the nearest of you. |"
+],
+[
+"Gertrude",
+"I'm going to stand up in front of them and say I kept something, So I'm asking... Before I do it. Is there anything else you've not told me?",
+"ev-16-the-burned-wagons",
+142,
+"| says Gertrude. |"
+],
+[
+"?",
+"All right, Better I get that down here than up there in front of them.",
+"ev-16-the-burned-wagons",
+149,
+"| she says. |"
+],
+[
+"Gertrude",
+"All right, I'll go on that, then.",
+"ev-16-the-burned-wagons",
+156,
+"| she says. |"
+],
+[
+"Gertrude",
+"I'll walk in front,",
+"ev-16-the-burned-wagons",
+163,
+"| she says."
+],
+[
+"Guard",
+"Big Gert? No. We thought you'd turned back. We had the lot of you down as never coming!",
+"ev-17-big-gert",
+40,
+"| says the guard. |"
+],
+[
+"Rockzanna",
+"Where've you been? Look at the state of you! What's done that to your wrists? Have you walked all that way on that ankle? Sit down before you fall on somebody, you daft great sod!",
+"ev-17-big-gert",
+59,
+"| says the woman. |"
+],
+[
+"Gertrude",
+"Rockzanna, You're... all right.",
+"ev-17-big-gert",
+61,
+"| says Gertrude. She has to try again. |"
+],
+[
+"Rockzanna",
+"Course I'm all right, I've been here, haven't I?",
+"ev-17-big-gert",
+63,
+"| says Rockzanna, and she grabs two of Gertrude's fingers to have a look at the wrist."
+],
+[
+"Rockzanna",
+"No. Don't you do it, I can see it on you. They'll know who told you, Gert. Who else do you sit with? Please. You promised me.",
+"ev-17-big-gert",
+70,
+"| says Rockzanna. |"
+],
+[
+"Gertrude",
+"I won't say who,",
+"ev-17-big-gert",
+72,
+"| says Gertrude."
+],
+[
+"Other",
+"That's no bloody good, is it? It's not as if they've got far to look,",
+"ev-17-big-gert",
+74,
+"| Rockzanna whispers."
+],
+[
+"Vundrick",
+"Gatepost! Bloody hell, look at you. Where's the rest of you gone? Get this down you. It's mostly water, mind, we've all been on short.",
+"ev-17-big-gert",
+104,
+"| says the gnome. |"
+],
+[
+"?",
+"To everybody? Well... now, look, you've only just got in, No? All right, stay put. I'll fetch Molgara, she'll want to hear it.",
+"ev-17-big-gert",
+111,
+"| he says. |"
+],
+[
+"Ivridda",
+"Is that everybody?",
+"ev-17-big-gert",
+130,
+"| she says, at the top of her voice."
+],
+[
+"Other",
+"All but the shift, Ivridda,",
+"ev-17-big-gert",
+132,
+"| says a young gnome."
+],
+[
+"Ivridda",
+"Right. Molgara, Vundrick, get round here where I can see your mouths,",
+"ev-17-big-gert",
+134,
+"| says Ivridda."
+],
+[
+"Ivridda",
+"What? Say that again, No. Don't tell me. You'll say it to their faces. Somebody get on that bell!",
+"ev-17-big-gert",
+147,
+"| she says, far too loud. |"
+],
+[
+"Guard",
+"Stop there. We're not expecting nobody, What've you come for?",
+"ev-18-wheres-gert",
+53,
+"| says the guard. |"
+],
+[
+"Guard",
+"Are you the wagons, then? Only they're dead late. Did they turn back? Are they behind you?",
+"ev-18-wheres-gert",
+60,
+"| he asks. |"
+],
+[
+"Guard",
+"Thulwar? Is that you under all that muck? Roof come down on you, they told us. We said words for you!",
+"ev-18-wheres-gert",
+67,
+"| says the guard. |"
+],
+[
+"Thulwar",
+"Well, it never, Shift your hammer, I've got to sit down. These are all right, they're with me.",
+"ev-18-wheres-gert",
+69,
+"| says Thulwar. |"
+],
+[
+"Guard",
+"It's the old girl's claim, You want something to eat, that's the bosses. One of them's got the key to the store.",
+"ev-18-wheres-gert",
+80,
+"| says the guard. |"
+],
+[
+"Guard",
+"Bosses say the road isn't safe, We've lost two under a roof fall already, so nobody's arguing.",
+"ev-18-wheres-gert",
+84,
+"| says the guard. |"
+],
+[
+"Thulwar",
+"They're not coming, They got burnt, out on the low road past the ruins. I've walked through what's left.",
+"ev-18-wheres-gert",
+106,
+"| says Thulwar. |"
+],
+[
+"Ladle",
+"How many died?",
+"ev-18-wheres-gert",
+113,
+"| she asks."
+],
+[
+"Other",
+"So it's not late, There's nothing coming. What're we going to eat next week?",
+"ev-18-wheres-gert",
+115,
+"| says a miner behind her, working it out. |"
+],
+[
+"Ladle",
+"Don't let on there's more, If they know, it'll all be gone by tonight.",
+"ev-18-wheres-gert",
+126,
+"| she says under her breath. |"
+],
+[
+"Rockzanna",
+"Where's Gert? Big girl, one eye, brings the salt, Have you seen her? Is she behind you?",
+"ev-18-wheres-gert",
+145,
+"| she says. |"
+],
+[
+"?",
+"Who did that strap up? It's through the wrong hole, it'll have your shoulder off. Hold still. ... Did she go quick?",
+"ev-18-wheres-gert",
+152,
+"| she says sharply, and seizes the nearest one on your pack. |"
+],
+[
+"Thulwar",
+"She's dead, Rockzanna. Big Gert, I'm sorry. I've not got a better way of putting it.",
+"ev-18-wheres-gert",
+159,
+"| says Thulwar. |"
+],
+[
+"Thulwar",
+"She's locked up, Rockzanna, where they had us, She was breathing, last I knew.",
+"ev-18-wheres-gert",
+168,
+"| says Thulwar. |"
+],
+[
+"?",
+"What sort of door? Bars, is it? Set in the rock, or hung in a frame? And who's got the key?",
+"ev-18-wheres-gert",
+175,
+"| she asks. |"
+],
+[
+"?",
+"So you've seen the door, and here you are, Why'd you leave her behind it?",
+"ev-18-wheres-gert",
+182,
+"| she says. |"
+],
+[
+"Rockzanna",
+"That prop by the gallery's on the skew, Come and hold a lamp for me, I'm not asking this useless lot.",
+"ev-18-wheres-gert",
+196,
+"| she says, loud enough for the whole fire. |"
+],
+[
+"?",
+"Did she say anything? Gert. About this place, or anybody in it?",
+"ev-18-wheres-gert",
+200,
+"| she asks, very low. |"
+],
+[
+"?",
+"Keep your bloody voice down, I've had that going round my head every shift, thinking, well, at least Gert knows it and all. Now it's only me. And you lot know, and I don't even know your names! What're you going to do with it?",
+"ev-18-wheres-gert",
+211,
+"| she hisses. |"
+],
+[
+"Rockzanna",
+"Am I fuck, There was two of us knew. You know where the other one's got to.",
+"ev-18-wheres-gert",
+215,
+"| says the woman with the wedges. |"
+],
+[
+"?",
+"Nothing. It's nothing, forget I asked, And who's left that basket in the gangway? Somebody's going to break their neck on that!",
+"ev-18-wheres-gert",
+222,
+"| she says quickly. |"
+],
+[
+"?",
+"Ivridda's no good for telling, She'll have you say it three times and then sit on it. Put something in her hand, or get one of them to own up where she can watch their mouth.",
+"ev-18-wheres-gert",
+240,
+"| she says. |"
+],
+[
+"Rockzanna",
+"Give it here, you've got it by the neck, You'll have it split.",
+"ev-18-wheres-gert",
+251,
+"| she says. |"
+],
+[
+"Vundrick",
+"Have a drop of this. It's hot, which is the best I can say for it, Now, you've come up the low road, so where's Gatepost? Big lass, one eye. Did you not run into her?",
+"ev-18-wheres-gert",
+274,
+"| says the gnome. |"
+],
+[
+"Vundrick",
+"Ah, bugger. No, Not her. She never did anything to anybody, that one. I'm sorry. Honest, I'm sorry.",
+"ev-18-wheres-gert",
+281,
+"| says the broad gnome. |"
+],
+[
+"Vundrick",
+"Locked up. Right, Well... she's alive, then. That's something, isn't it?",
+"ev-18-wheres-gert",
+288,
+"| says the broad gnome. |"
+],
+[
+"Thulwar",
+"Get the others in, All of 'em. I've got something to tell the camp, and I want it done before I drop.",
+"ev-18-wheres-gert",
+297,
+"| says Thulwar. |"
+],
+[
+"?",
+"Everybody? Can't it wait till you've had your boots off? No. No, course it can't. Don't move, I'll get Molgara.",
+"ev-18-wheres-gert",
+304,
+"| he says. |"
+],
+[
+"Ivridda",
+"Who're this lot? What? Speak up, Off the road? No, hang on. I'm not having it in dribs and drabs. Somebody ring that thing.",
+"ev-18-wheres-gert",
+321,
+"| she says, far too loud. |"
+],
+[
+"Ivridda",
+"Come on, come on. Who're we missing?",
+"ev-18-wheres-gert",
+328,
+"| she shouts."
+],
+[
+"Lamp boy",
+"Shift's still down, Ivridda. Everyone else is here,",
+"ev-18-wheres-gert",
+330,
+"| says a lamp boy."
+],
+[
+"Ivridda",
+"Molgara, you're there. Good, Vundrick, get in the light, I can't make you out back there.",
+"ev-18-wheres-gert",
+334,
+"| says Ivridda. |"
+],
+[
+"Ivridda",
+"Who? Slower, Them? Then what're you whispering at me for? They've got ears, better ones than mine. Get that bell going!",
+"ev-18-wheres-gert",
+355,
+"| she says, and her voice carries right across the cave. |"
+],
+[
+"Molgara",
+"Stop there, please, Gertrude, That's near enough. You can say what you've come to say from where you are.",
+"ev-19-hired-killers",
+50,
+"| says a neat gnome woman beside the bell. |"
+],
+[
+"Molgara",
+"Stop there, please, We were told there'd be a cyclops with you. Is she still on the road?",
+"ev-19-hired-killers",
+57,
+"| says a neat gnome woman beside the bell. |"
+],
+[
+"Molgara",
+"A trader we know, Ten dead, he told us, and one walking about with armed friends. I haven't made my mind up. You'd want me to be careful, wouldn't you, if it was your store?",
+"ev-19-hired-killers",
+71,
+"| says the neat gnome woman. |"
+],
+[
+"Molgara",
+"I couldn't tell you, There's more sharp metal on your lot than on anything we own. I'd be very pleased to be wrong.",
+"ev-19-hired-killers",
+75,
+"| the neat gnome woman says. |"
+],
+[
+"Old man",
+"Sit yourselves on that, There's soup. There's not a lot in it.",
+"ev-19-hired-killers",
+92,
+"| says the old man. |"
+],
+[
+"Molgara",
+"Will you leave those over there, please? Nobody's going to touch them. I'll count them down, and I'll count them back to you.",
+"ev-19-hired-killers",
+99,
+"| she asks. |"
+],
+[
+"Young miner",
+"Needle man did, Little fella with the pack. Moaned about what thread costs, moaned he's not seen his money in thirteen months, and off he went. Wouldn't even stop for soup, and he always stops for soup.",
+"ev-19-hired-killers",
+108,
+"| says the young miner. |"
+],
+[
+"Ladle",
+"He knew how many, Ten, he said. He didn't say a few, or a lot of them. He said ten.",
+"ev-19-hired-killers",
+112,
+"| says the woman. |"
+],
+[
+"Rockzanna",
+"It's not true, Gert! You don't know anything, d'you hear me? Not one thing. Whatever you've got in your head, you've got it wrong, so turn your bloody great self round and go home. Please. Go home!",
+"ev-19-hired-killers",
+139,
+"| the woman yells. |"
+],
+[
+"Gertrude",
+"Rockzanna, I can't, I did try. I... I can't.",
+"ev-19-hired-killers",
+143,
+"| says Gertrude. |"
+],
+[
+"Rockzanna",
+"Anything! She gets muddled, Take her off home, will you? And somebody shift that crate, it's right where people walk!",
+"ev-19-hired-killers",
+155,
+"| says Rockzanna, still pulling. |"
+],
+[
+"Rockzanna",
+"Here! He said Gertrude was with you, I could see her from here if she was. What've you done, left her sat on the road somewhere? Where is she?",
+"ev-19-hired-killers",
+162,
+"| the woman yells. |"
+],
+[
+"?",
+"I've got her blanket under my bunk, It's the size of a bloody sail. Somebody'll have to... Somebody'll have to have it.",
+"ev-19-hired-killers",
+169,
+"| says the woman. |"
+],
+[
+"Vundrick",
+"Here. You look bloody awful,",
+"ev-19-hired-killers",
+195,
+"| says the broad gnome."
+],
+[
+"Molgara",
+"Vundrick, What are you doing?",
+"ev-19-hired-killers",
+199,
+"| says the neat gnome woman. |"
+],
+[
+"Vundrick",
+"Well, look at her,",
+"ev-19-hired-killers",
+201,
+"| says Vundrick over his shoulder."
+],
+[
+"Vundrick",
+"Here, friend. You look like shit,",
+"ev-19-hired-killers",
+208,
+"| says the broad gnome."
+],
+[
+"Molgara",
+"Vundrick, What are you doing?",
+"ev-19-hired-killers",
+210,
+"| says the neat gnome woman. |"
+],
+[
+"Vundrick",
+"Giving somebody a drink,",
+"ev-19-hired-killers",
+212,
+"| says Vundrick over his shoulder."
+],
+[
+"Vundrick",
+"Me? Bloody marvelous, You want to get sat down, before your legs go.",
+"ev-19-hired-killers",
+222,
+"| says Vundrick, looking anywhere else. |"
+],
+[
+"Thulwar",
+"Put them down. It's me, This lot got us out. If they'd been paid to kill folk, they've gone a funny way about it.",
+"ev-19-hired-killers",
+231,
+"| says Thulwar. |"
+],
+[
+"Molgara",
+"Thank you for bringing him home, I mean that. I'd wiped his name off the board, and I'll be very glad to chalk it up again.",
+"ev-19-hired-killers",
+235,
+"| she says to you. |"
+],
+[
+"Ivridda",
+"Who told you lot to pick them up?",
+"ev-19-hired-killers",
+252,
+"| she says, far too loud."
+],
+[
+"Young miner",
+"The needle man said there's killers coming, Ivridda,",
+"ev-19-hired-killers",
+254,
+"| says the young miner."
+],
+[
+"Ivridda",
+"Who? Needles? He sells needles!",
+"ev-19-hired-killers",
+256,
+"| says Ivridda."
+],
+[
+"Molgara",
+"I told them to hang on to them, If he was right, I didn't want anybody caught with empty hands.",
+"ev-19-hired-killers",
+258,
+"| says the neat gnome woman, stepping in. |"
+],
+[
+"Ivridda",
+"Why's everybody up? Why's there picks all over my floor?",
+"ev-19-hired-killers",
+265,
+"| she says, far too loud."
+],
+[
+"Young miner",
+"The needle man said there's killers coming, Ivridda,",
+"ev-19-hired-killers",
+267,
+"| says the young miner."
+],
+[
+"Ivridda",
+"Who? Needles? He sells needles!",
+"ev-19-hired-killers",
+269,
+"| says Ivridda."
+],
+[
+"Molgara",
+"I told them to have something in their hands, in case he was right,",
+"ev-19-hired-killers",
+271,
+"| says the neat gnome woman, stepping in."
+],
+[
+"Ivridda",
+"I'll hear this properly, Molgara, And let go of Rockzanna, she's got work. What're you hanging off her for? You, get on that bell.",
+"ev-19-hired-killers",
+278,
+"| says Ivridda. |"
+],
+[
+"Gertrude",
+"Somebody down here found something out, About your bosses. Vundrick. And Molgara. They're the Spider Queen's, and they mean to kill whoever won't go over.",
+"ev-20-who-sold-the-wagons",
+73,
+"| says Gertrude. |"
+],
+[
+"?",
+"I was told. Weeks back. I was asked not to say, so I didn't. Not here, and not to my own lot. I let them load up... They walked into a fire behind me.",
+"ev-20-who-sold-the-wagons",
+77,
+"| She breathes. |"
+],
+[
+"Gertrude",
+"Somebody down here found something out, Two of your three bosses are the Spider Queen's. They mean to kill whoever won't go over. I was told, and I kept it quiet. Then my own lot walked into a fire.",
+"ev-20-who-sold-the-wagons",
+84,
+"| says Gertrude. |"
+],
+[
+"Ivridda",
+"Which two? Don't you tell the floor. Look at all three of us and say it.",
+"ev-20-who-sold-the-wagons",
+88,
+"| she says loudly. |"
+],
+[
+"Gertrude",
+"I don't know which, Two of you.",
+"ev-20-who-sold-the-wagons",
+90,
+"| says Gertrude. She looks at Vundrick, then at Molgara, and last and longest at Ivridda. |"
+],
+[
+"Molgara",
+"Gertrude's brought our food up for years, and I've signed for it, She's never been a sack short. I don't think anybody here has a word to say against her work. What happened to her must've been terrible, and I'm sorry for it.",
+"ev-20-who-sold-the-wagons",
+103,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"I'll tell you what I've got, Those wagons burned on a road that nobody knew they'd be on but the people walking it. There were eleven on that run. Ten are dead and one isn't.",
+"ev-20-who-sold-the-wagons",
+107,
+"| Molgara goes on. |"
+],
+[
+"Molgara",
+"That one's been gone five weeks, Today she walks in with armed people we've never seen, and a story about the people who hold the keys to the store. We've all been hungry. Somebody's going to ask it, so I will. Who sold the wagons?",
+"ev-20-who-sold-the-wagons",
+114,
+"| she says. |"
+],
+[
+"Molgara",
+"And who told you about these two bosses, Gertrude? I'm not trying to catch you out. If somebody here's that frightened, I want to sit down with them.",
+"ev-20-who-sold-the-wagons",
+118,
+"| Molgara asks kindly. |"
+],
+[
+"Molgara",
+"There were ten of them, Do you even know what they were called?",
+"ev-20-who-sold-the-wagons",
+125,
+"| says Molgara. |"
+],
+[
+"Gertrude",
+"Orsik... Helja... Krieger... Beliss... Lander, Kethra... Merric... Durthee... Rurik... Nalvarti.",
+"ev-20-who-sold-the-wagons",
+132,
+"| she says. |"
+],
+[
+"Old man",
+"Who told you, Gert? Just say, love, and we can ask them.",
+"ev-20-who-sold-the-wagons",
+141,
+"| he says. |"
+],
+[
+"Gertrude",
+"No, You can have me for a liar.",
+"ev-20-who-sold-the-wagons",
+143,
+"| says Gertrude. |"
+],
+[
+"Ivridda",
+"Right. You lot. What've you got? And don't tell it me. Tell it who it's about.",
+"ev-20-who-sold-the-wagons",
+150,
+"| says Ivridda. |"
+],
+[
+"Gertrude",
+"There you go, Gatepost,",
+"ev-20-who-sold-the-wagons",
+171,
+"| he says to the blanket."
+],
+[
+"Vundrick",
+"Course it isn't, Gatepost, Look at me. Would I be running round getting you drinks if I...",
+"ev-20-who-sold-the-wagons",
+180,
+"| says Vundrick. |"
+],
+[
+"Gertrude",
+"Bloody long way up, isn't it? I want a ladder for this, What I'm telling you is, I never, not once, I've never...",
+"ev-20-who-sold-the-wagons",
+184,
+"| he says, with half a laugh. |"
+],
+[
+"Gertrude",
+"I can wait,",
+"ev-20-who-sold-the-wagons",
+186,
+"| says Gertrude."
+],
+[
+"Molgara",
+"He's worn out, Gertrude, the same as all of us, Of course it isn't true. He's too upset to get it out.",
+"ev-20-who-sold-the-wagons",
+193,
+"| says Molgara. |"
+],
+[
+"Gertrude",
+"I stopped looking up the road for you, Weeks back. I used to have a look, end of every shift, and I packed it in.",
+"ev-20-who-sold-the-wagons",
+202,
+"| he says. |"
+],
+[
+"Gertrude",
+"Why?",
+"ev-20-who-sold-the-wagons",
+204,
+"| asks Gertrude."
+],
+[
+"Gertrude",
+"'Cause we'd had word, Gertrude. About the wagons. We knew they'd burned, me and her, and we let this lot sit here hungry, waiting on you. It's right, what you've said. All of it. It's us two.",
+"ev-20-who-sold-the-wagons",
+206,
+"| His chin is going. |"
+],
+[
+"Vundrick",
+"Don't bother squinting, I did them. Them's mine.",
+"ev-20-who-sold-the-wagons",
+217,
+"| says Vundrick, before anyone's asked him. |"
+],
+[
+"Ivridda",
+"What's it say? I can't make it out. Somebody tell me.",
+"ev-20-who-sold-the-wagons",
+219,
+"| Gertrude looks round at one face after another. |"
+],
+[
+"Gray-haired woman",
+"It's us, love, Nine of us with his mark on. And them two lads as went missing, marked and struck out.",
+"ev-20-who-sold-the-wagons",
+223,
+"| says the woman. |"
+],
+[
+"Vundrick",
+"I did it off the board, One night, sat just there. I wrote the big lads first. They're to walk up to Her house. Them nine. They don't walk back.",
+"ev-20-who-sold-the-wagons",
+230,
+"| he says. | He swallows. |"
+],
+[
+"Molgara",
+"I asked him who was fit for a long march, It was a sensible thing to ask.",
+"ev-20-who-sold-the-wagons",
+232,
+"| says Molgara. |"
+],
+[
+"Old man",
+"Then it's got when the food comes up, Them's your days, Gert.",
+"ev-20-who-sold-the-wagons",
+241,
+"| says the old man. |"
+],
+[
+"Gertrude",
+"That's how they knew where to sit, On the road. That's how they knew.",
+"ev-20-who-sold-the-wagons",
+243,
+"| says Gertrude. |"
+],
+[
+"Vundrick",
+"I never thought who'd be walking it, I never let myself.",
+"ev-20-who-sold-the-wagons",
+247,
+"| he says through his fingers. |"
+],
+[
+"Ivridda",
+"Sit that lass down before she falls, And you two. Get round that bugger and stop him moving.",
+"ev-20-who-sold-the-wagons",
+258,
+"| says Ivridda, far too loud. |"
+],
+[
+"Molgara",
+"Where's she off to with that? Ivridda! She's going down the gallery!",
+"ev-20-who-sold-the-wagons",
+262,
+"| The woman with the ladle points across the fire. |"
+],
+[
+"Ivridda",
+"I was kipping, So I'll have it over again. What did Needles say? Somebody that heard him.",
+"ev-21-she-has-to-answer",
+71,
+"| says Ivridda, far too loud. |"
+],
+[
+"Young miner",
+"I did, Ivridda. I was sat on the end there when he...",
+"ev-21-she-has-to-answer",
+75,
+"| says the young miner."
+],
+[
+"Ivridda",
+"Don't tell me. It's her it's about, Turn round and tell her.",
+"ev-21-she-has-to-answer",
+77,
+"| says Ivridda, and points. |"
+],
+[
+"Young miner",
+"He says you sold the wagons, He says you walked your lot up to somebody that was waiting for 'em, and took the money, and now ten of 'em's dead.",
+"ev-21-she-has-to-answer",
+84,
+"| says the young miner, and his voice cracks in the middle. |"
+],
+[
+"Old man",
+"I've had you sat next to me more suppers than I could count, So I'm asking you, love, and whatever you tell me, I'll believe it. Is there owt in what the lad's come out with?",
+"ev-21-she-has-to-answer",
+88,
+"| says the old man. |"
+],
+[
+"Gray-haired woman",
+"What did you get for it? No, I want to know. I've give you my own supper when you've come in late, so what was it they paid you?",
+"ev-21-she-has-to-answer",
+92,
+"| says the woman. |"
+],
+[
+"Molgara",
+"All we have is what a trader told us on his way through, He may have it right. He may have got hold of the wrong end of it, and not one of us has seen anything for ourselves. I wouldn't like us to settle a thing like this on his word. Let her speak.",
+"ev-21-she-has-to-answer",
+99,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"You all heard Rockzanna when they came in, She says Gertrude doesn't know one thing, and whatever's in her head, she's got it wrong. Rockzanna knows her better than any of us, so we'll be patient. Take all the time you want, Gertrude. Start with the day you set out, and tell us what happened to those wagons.",
+"ev-21-she-has-to-answer",
+103,
+"| Molgara goes on. |"
+],
+[
+"Gertrude",
+"No, I didn't sell them.",
+"ev-21-she-has-to-answer",
+121,
+"| says Gertrude. |"
+],
+[
+"Gertrude",
+"I did do something, though, They're dead because of me. I had something I should've... and I walked in front of them and never said it.",
+"ev-21-she-has-to-answer",
+125,
+"| says Gertrude. |"
+],
+[
+"Ivridda",
+"Shut your noise, I've lost her! Go on. Never said what?",
+"ev-21-she-has-to-answer",
+129,
+"| Ivridda shouts. |"
+],
+[
+"Gertrude",
+"It's before that, Somebody here told me. About Molgara. And him, Vundrick. That they're the Spider Queen's, and whoever won't go over gets killed. I said I wouldn't tell. So when my lot were loading up, I stood there and watched them do the straps...",
+"ev-21-she-has-to-answer",
+131,
+"| says Gertrude, and she starts further back. |"
+],
+[
+"Gertrude",
+"No, I never took anything off anybody.",
+"ev-21-she-has-to-answer",
+138,
+"| says Gertrude. |"
+],
+[
+"Gertrude",
+"It's still me that did it, I kept something to myself. All that road I had it, and then they were burning behind me. It was about your bosses. Two of them are the Spider Queen's, and they'll kill whoever won't have her. I was asked to say nothing... I don't know which two.",
+"ev-21-she-has-to-answer",
+142,
+"| says Gertrude. |"
+],
+[
+"Ivridda",
+"There's the three of us, Look at every one. Don't skip me.",
+"ev-21-she-has-to-answer",
+146,
+"| says Ivridda loudly. |"
+],
+[
+"Gertrude",
+"Might be you,",
+"ev-21-she-has-to-answer",
+150,
+"| says Gertrude."
+],
+[
+"Gertrude",
+"Might be you, I hope it isn't.",
+"ev-21-she-has-to-answer",
+154,
+"| says Gertrude. |"
+],
+[
+"Young miner",
+"Ten, though, Say what you like about bosses. That's ten people, and you're stood here.",
+"ev-21-she-has-to-answer",
+175,
+"| says the young miner, much too loud. |"
+],
+[
+"Gertrude",
+"Orsik... Helja... Krieger... Beliss... Lander, Kethra... Merric... Durthee... Rurik... Nalvarti.",
+"ev-21-she-has-to-answer",
+179,
+"| says Gertrude. |"
+],
+[
+"Other",
+"I only said what he said,",
+"ev-21-she-has-to-answer",
+183,
+"| the young miner mumbles."
+],
+[
+"Molgara",
+"Thank you, Gertrude. I can see what it took out of you, Whoever told you must be very frightened, and they've been on their own with it for five weeks. Will you tell me who it is, so that I can go and sit with them?",
+"ev-21-she-has-to-answer",
+194,
+"| says Molgara. |"
+],
+[
+"Gertrude",
+"No,",
+"ev-21-she-has-to-answer",
+196,
+"| says Gertrude."
+],
+[
+"Molgara",
+"Even if it would clear you?",
+"ev-21-she-has-to-answer",
+198,
+"| asks Molgara."
+],
+[
+"Gertrude",
+"I said I wouldn't, Ask me about the road. I'll tell you anything you like about the road.",
+"ev-21-she-has-to-answer",
+200,
+"| says Gertrude. |"
+],
+[
+"Ivridda",
+"I can't get to the bottom of it off them two, You walked in with her, so you've had her longer than I have tonight. What've you got that'll settle it? If it's about somebody stood here, go and get in front of 'em first.",
+"ev-21-she-has-to-answer",
+219,
+"| says Ivridda. |"
+],
+[
+"Lamp boy",
+"Here, Molgara, If the grub's all gone up in smoke, when are we getting our money?",
+"ev-21-she-has-to-answer",
+240,
+"| says the lamp boy. |"
+],
+[
+"Molgara",
+"Don't you worry about that, Everybody's square up to tonight.",
+"ev-21-she-has-to-answer",
+242,
+"| says Molgara at once. |"
+],
+[
+"Ivridda",
+"Where's the next page? There's nothing ruled. Why's there nothing ruled, Molgara?",
+"ev-21-she-has-to-answer",
+251,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"I'd have ruled it tonight, once we knew what there was left to pay with.",
+"ev-21-she-has-to-answer",
+253,
+"| says Molgara, without any hurry, |"
+],
+[
+"Gray-haired woman",
+"No, you wouldn't. You do it a week in front, Every bloody week. I sit by you with me darning while you're at it, and I've watched you.",
+"ev-21-she-has-to-answer",
+260,
+"| says the gray-haired woman. |"
+],
+[
+"Gray-haired woman",
+"That's me, That's my blanket I've been paying off. There's nothing after it.",
+"ev-21-she-has-to-answer",
+264,
+"| says the woman. | Her thumb goes on across the paper and reaches the edge. |"
+],
+[
+"Ivridda",
+"Vundrick. Did you know she'd not ruled it?",
+"ev-21-she-has-to-answer",
+273,
+"| says Ivridda."
+],
+[
+"Vundrick",
+"Don't, Don't ask me.",
+"ev-21-she-has-to-answer",
+275,
+"| says Vundrick, with his eyes shut. |"
+],
+[
+"Young miner",
+"That's me, I've got one. What's it for, Vundrick? What's the hook for?",
+"ev-21-she-has-to-answer",
+286,
+"| says the young miner. |"
+],
+[
+"Vundrick",
+"You're strong,",
+"ev-21-she-has-to-answer",
+290,
+"| says Vundrick."
+],
+[
+"Molgara",
+"He notes who can manage the heavy end of a job, There's a lot of sense in having that written down.",
+"ev-21-she-has-to-answer",
+297,
+"| says Molgara from beside the bell. |"
+],
+[
+"Old man",
+"I stood here and said I'd believe her, And you let me ask it, Molgara. You stood there with this in your head and let me ask her.",
+"ev-21-she-has-to-answer",
+306,
+"| says the old man. |"
+],
+[
+"Molgara",
+"This wants putting away before it gets soup on it,",
+"ev-21-she-has-to-answer",
+317,
+"| says Molgara, to nobody in particular."
+],
+[
+"Ladle",
+"Store's there, Molgara? You've gone past it. Molgara!",
+"ev-21-she-has-to-answer",
+321,
+"| says a woman with a ladle. |"
+],
+[
+"Young miner",
+"I had a pick on you, I don't know what I thought I was going to... Sorry, Gert.",
+"ev-22-blame-the-needle-man",
+74,
+"| says the young miner. |"
+],
+[
+"Gertrude",
+"That's all right, You didn't swing it.",
+"ev-22-blame-the-needle-man",
+78,
+"| she says, after a long gap. |"
+],
+[
+"Ivridda",
+"Who told my camp that lot? Who was it, and what did he say?",
+"ev-22-blame-the-needle-man",
+87,
+"| says Ivridda at the top of her voice. |"
+],
+[
+"Old man",
+"Needle man. Come in by himself with his pack on,",
+"ev-22-blame-the-needle-man",
+91,
+"| says an old man."
+],
+[
+"Young miner",
+"He said Gert sold the wagons! Said there was ten dead.",
+"ev-22-blame-the-needle-man",
+93,
+"| says the young miner over the top of him. |"
+],
+[
+"Ladle",
+"Said she was an hour behind him with folk that kill for pay, And he wouldn't have a bowl. When's that little man ever walked past a bowl?",
+"ev-22-blame-the-needle-man",
+95,
+"| says a woman with a ladle. |"
+],
+[
+"Other",
+"He was going on about thread, Thirteen months he's not seen his money, he says, as if it was us that owed him.",
+"ev-22-blame-the-needle-man",
+97,
+"| a voice puts in from the top bunks. |"
+],
+[
+"Molgara",
+"He did say all of that, and I'm the one who passed it on, I told people to keep hold of their picks. You've carried our food up here for years, you walked in hurt, and I stopped you at the edge of your own friends before I'd asked you a single thing. I was wrong, Gertrude. I'm sorry.",
+"ev-22-blame-the-needle-man",
+110,
+"| says Molgara. |"
+],
+[
+"Gertrude",
+"Don't, Don't any of you be sorry. I've got to... I came to say something.",
+"ev-22-blame-the-needle-man",
+123,
+"| says Gertrude. |"
+],
+[
+"Gertrude",
+"I was told about two of your bosses. Her. And Vundrick. They belong to the Spider Queen, and anybody who won't go over is to be killed. I was asked to keep it, so I did. I kept it off my own lot too, and they walked into a fire.",
+"ev-22-blame-the-needle-man",
+127,
+"|"
+],
+[
+"Other",
+"So you weren't all wrong, Holding that on me.",
+"ev-22-blame-the-needle-man",
+131,
+"| she tells him. |"
+],
+[
+"Gertrude",
+"Don't, Don't be sorry to me. There's a thing I've...",
+"ev-22-blame-the-needle-man",
+138,
+"| says Gertrude. |"
+],
+[
+"Gertrude",
+"Two of the three that run this place are the Spider Queen's. They mean to kill whoever won't go over. I was told, and I shut my mouth on it, even with my own lot. That's why they're dead. I haven't got which two. I wish I had.",
+"ev-22-blame-the-needle-man",
+142,
+"|"
+],
+[
+"Other",
+"So you weren't all wrong, Holding that on me.",
+"ev-22-blame-the-needle-man",
+146,
+"| she tells him. |"
+],
+[
+"Ladle",
+"I used to have salt off one of yours, on the quiet, Who was on that run, Gert? Who is it we've lost?",
+"ev-22-blame-the-needle-man",
+161,
+"| says the woman with the ladle. |"
+],
+[
+"Gertrude",
+"Orsik... Helja... Krieger... Beliss... Lander, Kethra... Merric... Durthee... Rurik... Nalvarti.",
+"ev-22-blame-the-needle-man",
+165,
+"| says Gertrude. |"
+],
+[
+"Old man",
+"Merric... that's the one as whistled right through every bloody meal,",
+"ev-22-blame-the-needle-man",
+169,
+"| says the old man, and there he stops."
+],
+[
+"Molgara",
+"I believe you, Gertrude. I believe somebody told you that, and it's been eating at you ever since, So I'm asking myself who'd want you told. Tonight a man walked in and said you'd sold us, and we very nearly believed him. Now we're hearing that two of us three mean to cut everybody's throat. Somebody wants this camp fighting itself.",
+"ev-22-blame-the-needle-man",
+178,
+"| says Molgara. |"
+],
+[
+"?",
+"Who goes up and down that road on his own? Who knew ten had died, when none of us had been to look? He asked me once what day our food came in, and I'm afraid I told him. I think he sold those wagons. I've been paying that man for three years, and I'll never forgive myself for it.",
+"ev-22-blame-the-needle-man",
+185,
+"|"
+],
+[
+"Molgara",
+"He can't be far down the road, Give me six who can still run, and I'll send them after him now.",
+"ev-22-blame-the-needle-man",
+189,
+"| says Molgara. |"
+],
+[
+"Vundrick",
+"Not you, You stop here and sort the lamps.",
+"ev-22-blame-the-needle-man",
+222,
+"| says Vundrick. |"
+],
+[
+"Lamp boy",
+"I've sorted 'em, Why've I got to stop?",
+"ev-22-blame-the-needle-man",
+224,
+"| says the lamp boy. |"
+],
+[
+"Vundrick",
+"'Cause there's... there's lamps,",
+"ev-22-blame-the-needle-man",
+228,
+"| says Vundrick."
+],
+[
+"Molgara",
+"Six is plenty, He's a little man with a pack on his back. You'll be home before the soup's cold.",
+"ev-22-blame-the-needle-man",
+237,
+"| says Molgara, and hands the nearest one a water skin. |"
+],
+[
+"Vundrick",
+"Stop there. Come back in, He's down there.",
+"ev-22-blame-the-needle-man",
+246,
+"| says Vundrick. |"
+],
+[
+"Vundrick",
+"He's stood just past where the lamps reach, only you'd not see him, it'll look like bare rock. And he's no peddler, he's a mage. He'd burn the whole six of you and not bother taking his pack off,",
+"ev-22-blame-the-needle-man",
+250,
+"| says Vundrick."
+],
+[
+"Ivridda",
+"How d'you know that? Vundrick. Look at me. How d'you know?",
+"ev-22-blame-the-needle-man",
+252,
+"| says Ivridda, on her feet. |"
+],
+[
+"Vundrick",
+"'Cause he told us, Said he'd wait down there till we came. He come here to get us out, me and her. We're what Gertrude says we are.",
+"ev-22-blame-the-needle-man",
+259,
+"| says Vundrick. |"
+],
+[
+"Ivridda",
+"You were sending them lads down to him, Did you know what he'd do to 'em?",
+"ev-22-blame-the-needle-man",
+263,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"Yes, I did, He'd have killed all six.",
+"ev-22-blame-the-needle-man",
+265,
+"| says Molgara, and stoops to pick up his cup. |"
+],
+[
+"Ladle",
+"You nearly did for Gert tonight on one man's say-so, You'll wait for Ivridda.",
+"ev-22-blame-the-needle-man",
+272,
+"| says the woman with the ladle. |"
+],
+[
+"Ivridda",
+"Read that out, I want to watch her while you do it.",
+"ev-22-blame-the-needle-man",
+283,
+"| says Ivridda. |"
+],
+[
+"Other",
+"And it's got your name under, That's you, Molgara. You've only just stood there telling us it was him.",
+"ev-22-blame-the-needle-man",
+287,
+"| says the woman. |"
+],
+[
+"Gray-haired woman",
+"I was nodding at you, When you said sorry to that lass. I sat there nodding.",
+"ev-22-blame-the-needle-man",
+291,
+"| says the gray-haired woman. |"
+],
+[
+"Molgara",
+"I was sorry I'd stopped her,",
+"ev-22-blame-the-needle-man",
+293,
+"| says Molgara."
+],
+[
+"Vundrick",
+"I watched her write them days down, I blew on the ink for her.",
+"ev-22-blame-the-needle-man",
+298,
+"| says Vundrick, before anybody can ask him. |"
+],
+[
+"Thulwar",
+"That's me, with a line through, That's my cousin under. What's the line for, Vundrick?",
+"ev-22-blame-the-needle-man",
+307,
+"| says Thulwar. |"
+],
+[
+"Vundrick",
+"I sent you down there, Thulwar, You and him, far end, that shift. I'd marked you both to go to Her house, and I put you where you'd be took. After, I crossed you off.",
+"ev-22-blame-the-needle-man",
+311,
+"| says Vundrick. |"
+],
+[
+"Thulwar",
+"Right, Have a good look at that.",
+"ev-22-blame-the-needle-man",
+313,
+"| says Thulwar, and hands the sheet to Ivridda. |"
+],
+[
+"Ivridda",
+"Don't none of you lay a finger on him, You, go and get some bloody rope.",
+"ev-22-blame-the-needle-man",
+322,
+"| says Ivridda. |"
+],
+[
+"Lamp boy",
+"Ivridda, Ivridda! She's going!",
+"ev-22-blame-the-needle-man",
+328,
+"| says the lamp boy. Then he yells it. |"
+],
+[
+"Thulwar",
+"Vundrick, How long did you dig for us?",
+"ev-22-blame-the-needle-man",
+339,
+"| says Thulwar. |"
+],
+[
+"Vundrick",
+"Now, look at the state of your feet, You want them in some warm water before they turn. Sit yourself down, go on, I'll find you a bucket.",
+"ev-22-blame-the-needle-man",
+343,
+"| says Vundrick brightly. |"
+],
+[
+"Ivridda",
+"Sit down. Nobody's going nowhere, You and all, Molgara. He can wait.",
+"ev-22-blame-the-needle-man",
+356,
+"| says Ivridda. |"
+],
+[
+"Ivridda",
+"I've had one tale off her and another off Gert, and I was asleep for the man himself, Give me something I can get hold of, or somebody that saw. Which one of you's talking?",
+"ev-22-blame-the-needle-man",
+360,
+"| says Ivridda. |"
+],
+[
+"Ivridda",
+"Is that the lot? Right, Somebody's got something for me. Out with it.",
+"ev-23-nobody-left-to-ask",
+63,
+"| says Ivridda loudly. |"
+],
+[
+"Ivridda",
+"Say that again, Not to me, they're stood right there. Turn round, use their names, and say it to them.",
+"ev-23-nobody-left-to-ask",
+79,
+"| says Ivridda. |"
+],
+[
+"Ivridda",
+"Which two? You've not got that? Then you say it again, and you look at all three of us while you do, Me and all. Come on.",
+"ev-23-nobody-left-to-ask",
+86,
+"| says Ivridda. |"
+],
+[
+"Thulwar",
+"Big Gert's not here, so you'll have to make do, Them two said the roof was down and stopped looking for me and my cousin. I heard 'em say it. And this lot tell me they're Spider Queen's, the pair of 'em, and it's go over or get killed. Big Gert was told and all, and she sat on it.",
+"ev-23-nobody-left-to-ask",
+95,
+"| says Thulwar. |"
+],
+[
+"Thulwar",
+"It was Molgara and Vundrick stopped the search for me and my cousin, Said it was a roof fall. I heard 'em.",
+"ev-23-nobody-left-to-ask",
+102,
+"| says Thulwar. |"
+],
+[
+"Ivridda",
+"Well? Somebody must've wanted something, I've not got all night. Who's talking?",
+"ev-23-nobody-left-to-ask",
+113,
+"| says Ivridda, louder. |"
+],
+[
+"Rockzanna",
+"Who left that lamp smoking like that? It's blacking the whole wall, trim the bloody thing,",
+"ev-23-nobody-left-to-ask",
+120,
+"| says Rockzanna."
+],
+[
+"Rockzanna",
+"It's me you want, Ivridda. Molgara and Vundrick are the Spider Queen's, the pair of them, and anybody who won't go over gets killed, I found it out and I was scared stiff, so I told Gert and made her swear. You know what she's like once she's said she'll do a thing. Don't any of you put that on her.",
+"ev-23-nobody-left-to-ask",
+124,
+"| says Rockzanna, very fast. |"
+],
+[
+"Ladle",
+"Hang on. You lot came up the low road, and that's the road our food comes on, I've had the same bones on the boil all week. What's happened to it? Did you see?",
+"ev-23-nobody-left-to-ask",
+135,
+"| says the woman with the ladle. |"
+],
+[
+"Thulwar",
+"It's burnt, Wagons and all. We come past 'em on the way in, and there's nothing there you could eat.",
+"ev-23-nobody-left-to-ask",
+142,
+"| says Thulwar. |"
+],
+[
+"Ivridda",
+"Burnt, Put some water in that. Now, before anybody has any more.",
+"ev-23-nobody-left-to-ask",
+149,
+"| says Ivridda, much lower than before. She points at the pot without looking at it. |"
+],
+[
+"Molgara",
+"That was a fair thing to ask people who've just come up that road, You've all gone very quiet about it. Before anybody here takes your word about us, I think they'd like to know what you saw down there.",
+"ev-23-nobody-left-to-ask",
+156,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"Nine days down there in the dark, I don't like to think about it. I'm very glad to have you home, Thulwar, and I wouldn't call you a liar for anything. Which part of that did you see for yourself, and which part were you told, and who by?",
+"ev-23-nobody-left-to-ask",
+171,
+"| says Molgara. |"
+],
+[
+"Thulwar",
+"I never saw nothing, it was black. I heard you, though, Rest I got off them.",
+"ev-23-nobody-left-to-ask",
+173,
+"| says Thulwar. He jerks a thumb back your way. |"
+],
+[
+"Other",
+"How long have you been as frightened as this, Rockzanna? You could've come to anybody. You could've come to me, any shift you liked. I do wish you had.",
+"ev-23-nobody-left-to-ask",
+180,
+"| she asks. |"
+],
+[
+"Molgara",
+"Gertrude carried our food for years, and I never had to count her sacks twice, I'm sorry about her. I'd like to know how long you'd known her. Was it as much as a week?",
+"ev-23-nobody-left-to-ask",
+191,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"You say she's dead. Did one of you see it happen? Was there anybody with her apart from yourselves? Whatever she told people, I can't go and ask her now.",
+"ev-23-nobody-left-to-ask",
+196,
+"| asks Molgara. |"
+],
+[
+"Molgara",
+"You say she's locked up, and you've come away without her, Who's seen her in there apart from your lot? I can't go and ask her, can I?",
+"ev-23-nobody-left-to-ask",
+201,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"And where is she tonight? I'd like to have it from somebody who didn't walk in with you. Is there anybody like that?",
+"ev-23-nobody-left-to-ask",
+206,
+"| asks Molgara. |"
+],
+[
+"Molgara",
+"That may very well be how it was, Is there one other person in this cave who can say the same? Yes or no will do.",
+"ev-23-nobody-left-to-ask",
+213,
+"| she says. |"
+],
+[
+"Molgara",
+"Not one of us knew those wagons had burned until you came. You knew, There's eleven down on my run sheet for that caravan, and somebody sold them. So who's likelier, people who've been down here all along, or the one who walked away from it and whoever she's had round her since?",
+"ev-23-nobody-left-to-ask",
+227,
+"| says Molgara. |"
+],
+[
+"Old man",
+"Them as burned, Who was they, though? Had any of 'em sat down here with us?",
+"ev-23-nobody-left-to-ask",
+236,
+"| says the old man. |"
+],
+[
+"Molgara",
+"I've got eleven on the sheet, It doesn't give names. I'll find out for you.",
+"ev-23-nobody-left-to-ask",
+238,
+"| says Molgara. | She waits a moment. |"
+],
+[
+"Old man",
+"Under stones, are they? By the road? Well. That's summat.",
+"ev-23-nobody-left-to-ask",
+245,
+"| says the old man. He puts his cap back on. |"
+],
+[
+"Ivridda",
+"She's had her questions, Now show me. What've you brought? Hold it up where I can see it. And whoever it's against, you say it to their face.",
+"ev-23-nobody-left-to-ask",
+254,
+"| says Ivridda. |"
+],
+[
+"Old man",
+"In my own camp, Lolth!",
+"ev-23-nobody-left-to-ask",
+275,
+"| says the old man. |"
+],
+[
+"Ivridda",
+"Yeah, go on. That costs nothing, Molgara, Vundrick, get out where I can see your mouths.",
+"ev-23-nobody-left-to-ask",
+286,
+"| says Ivridda. |"
+],
+[
+"Old man",
+"Rot her eight legs off, There. I've said worse over a stubbed toe.",
+"ev-23-nobody-left-to-ask",
+290,
+"| says the old man. |"
+],
+[
+"Ladle",
+"May she choke on her own bloody web,",
+"ev-23-nobody-left-to-ask",
+292,
+"| says the woman with the ladle, and spits after him."
+],
+[
+"Vundrick",
+"Bugger the Spider Queen, she can rot, there you are, done it, who's next?",
+"ev-23-nobody-left-to-ask",
+301,
+"| says Vundrick, all in one breath."
+],
+[
+"Vundrick",
+"I've got a horrible taste in my mouth, I've never said a thing like that about her. Not once. Not even to myself, and I've been hers since before I walked in here, so...",
+"ev-23-nobody-left-to-ask",
+308,
+"| says Vundrick. He spits, carefully, on the rock and well away from the fire. |"
+],
+[
+"Old man",
+"I've just said that, haven't I?",
+"ev-23-nobody-left-to-ask",
+312,
+"| he asks."
+],
+[
+"Molgara",
+"Anybody can write names on a piece of paper, These people have had the whole road to do it in, Ivridda.",
+"ev-23-nobody-left-to-ask",
+323,
+"| says Molgara reasonably. |"
+],
+[
+"Vundrick",
+"Never mind that. You, Go and put your mark up there. Chalk's on the ledge.",
+"ev-23-nobody-left-to-ask",
+327,
+"| says Ivridda to Vundrick. |"
+],
+[
+"Vundrick",
+"Some of them hooks have come out short, Bad light. I wanted to get all nine done at one sitting, so I didn't have to...",
+"ev-23-nobody-left-to-ask",
+336,
+"| says Vundrick. |"
+],
+[
+"Thulwar",
+"Struck us off, Look. Me and my cousin, both.",
+"ev-23-nobody-left-to-ask",
+345,
+"| says Thulwar. |"
+],
+[
+"Molgara",
+"Anybody can write a letter, These people have had the whole road to do it in, Ivridda.",
+"ev-23-nobody-left-to-ask",
+350,
+"| says Molgara reasonably. |"
+],
+[
+"Ivridda",
+"Your tails. Look, Same curl on 'em, here and here. That's your writing, that is.",
+"ev-23-nobody-left-to-ask",
+354,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"Plenty of people were taught the same way,",
+"ev-23-nobody-left-to-ask",
+356,
+"| says Molgara."
+],
+[
+"Vundrick",
+"You've put the food days in, I told you to leave them off, in case anybody...",
+"ev-23-nobody-left-to-ask",
+360,
+"| says Vundrick. He sounds hurt. |"
+],
+[
+"Ivridda",
+"Get hold of him, And her.",
+"ev-23-nobody-left-to-ask",
+371,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"Lolth, Mother Lolth. I'm sorry I've got nothing to bring you.",
+"ev-23-nobody-left-to-ask",
+375,
+"| says Molgara tenderly. |"
+],
+[
+"Ivridda",
+"Shut it! Shut your bloody noise! I can't make out one word of that. You, lad. You first, and slow.",
+"ev-24-open-the-store",
+53,
+"| she bellows. |"
+],
+[
+"Young miner",
+"Needle man says you burnt them wagons, Ten dead. Says you was paid for it, and you'd be along after for what's left.",
+"ev-24-open-the-store",
+60,
+"| says the young miner. |"
+],
+[
+"Gray-haired woman",
+"And where's Gert? Her as brings it. Five weeks she's gone, and up you stroll without her, knowing your own way here. You've done for her and all, haven't you? We've worked it out.",
+"ev-24-open-the-store",
+64,
+"| says the gray-haired woman. |"
+],
+[
+"Old man",
+"You stop away from that door, That door's nowt to do with you.",
+"ev-24-open-the-store",
+66,
+"| says the old man, and points his pick past you at the store. |"
+],
+[
+"Gray-haired woman",
+"Well, you would say that, I'd say it, stood where you are with this lot round me.",
+"ev-24-open-the-store",
+72,
+"| the gray-haired woman says. |"
+],
+[
+"Young miner",
+"Then where is she? You've got legs. Go and fetch her here, and I'll say sorry.",
+"ev-24-open-the-store",
+78,
+"| shouts the young miner. |"
+],
+[
+"Ladle",
+"I've been putting a bit of fat by for that girl, Who was it, then? Come on, if it weren't you, who?",
+"ev-24-open-the-store",
+84,
+"| she says. |"
+],
+[
+"Old man",
+"Hark at that, Turns up after our grub, and it's our own folk as are the wrong 'uns. Pull the other one.",
+"ev-24-open-the-store",
+97,
+"| says the old man. |"
+],
+[
+"Vundrick",
+"That's a hell of a thing to say about people, friend, Here. Get that down you and have another think.",
+"ev-24-open-the-store",
+101,
+"| says Vundrick. |"
+],
+[
+"Rockzanna",
+"Put that down, the head's loose on it, you'll have somebody's eye out, I said the little sod was lying, and you thought I was being daft about Gert. Molgara and Vundrick are Lolth's. It's go over to her or get your throat cut. I found it out, I told Gert, and I made her swear. So stop asking these buggers what they've done to Gert and ask me what I did!",
+"ev-24-open-the-store",
+120,
+"| says Rockzanna. |"
+],
+[
+"Molgara",
+"Lower that for me, please. And yours, I don't know what these people have done. Whatever it was, nobody's going to be hurt in this cave while I'm a boss of it.",
+"ev-24-open-the-store",
+141,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"Rockzanna's worn out, and she's missing her friend, I'll sit with her when we've done. Nobody's to hold this against her.",
+"ev-24-open-the-store",
+148,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"I've a favor to ask, Will you sit down over by the lamp, and leave the store alone? I'll bring you something hot myself. In the morning somebody will walk you out to the road, with everything you came in with.",
+"ev-24-open-the-store",
+155,
+"| says Molgara. |"
+],
+[
+"Ivridda",
+"That's handsome of her, You can go and sit by your lamp in a bit. First, what've you got to say for yourselves? If it's about somebody here, you go and stand by 'em.",
+"ev-24-open-the-store",
+175,
+"| says Ivridda. |"
+],
+[
+"Lamp boy",
+"What've we got to rob, though? Molgara says there's nothing left. What've they come all this way for?",
+"ev-24-open-the-store",
+198,
+"| asks the lamp boy. |"
+],
+[
+"Molgara",
+"There's nothing in there worth your trouble, And I won't have it opened with strangers in the cave. If people see how little there is, I can't answer for what they'll do.",
+"ev-24-open-the-store",
+207,
+"| says Molgara. |"
+],
+[
+"Ivridda",
+"Give us the key,",
+"ev-24-open-the-store",
+209,
+"| says Ivridda."
+],
+[
+"Molgara",
+"Later, Ivridda,",
+"ev-24-open-the-store",
+211,
+"| says Molgara."
+],
+[
+"Ivridda",
+"I can't see that in this light, and you've got young eyes, Read us the marked ones. Shout.",
+"ev-24-open-the-store",
+224,
+"| says Ivridda. |"
+],
+[
+"Old man",
+"What've you stopped for? There's more under. I can see it from here.",
+"ev-24-open-the-store",
+233,
+"| asks the old man. |"
+],
+[
+"Lamp boy",
+"Them two's crossed through, It's Thulwar. Thulwar and his cousin.",
+"ev-24-open-the-store",
+235,
+"| says the lamp boy. |"
+],
+[
+"Vundrick",
+"You can leave them two off, son, They've gone already.",
+"ev-24-open-the-store",
+237,
+"| says Vundrick. |"
+],
+[
+"Old man",
+"Gone where?",
+"ev-24-open-the-store",
+239,
+"| asks the old man."
+],
+[
+"Vundrick",
+"Under the roof, I meant under the roof.",
+"ev-24-open-the-store",
+243,
+"| he says. |"
+],
+[
+"Ivridda",
+"That's the days our food comes up, Give us the key to that store, Molgara.",
+"ev-24-open-the-store",
+252,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"Later, Ivridda,",
+"ev-24-open-the-store",
+254,
+"| says Molgara."
+],
+[
+"Vundrick",
+"That's fruit, Molgara, there's fruit in there. Five weeks I've been fetching folk hot water, telling 'em there's a bit of taste in it if they leave it to stand.",
+"ev-24-open-the-store",
+272,
+"| says Vundrick quietly. |"
+],
+[
+"Molgara",
+"You'd have given it away,",
+"ev-24-open-the-store",
+274,
+"| says Molgara."
+],
+[
+"Vundrick",
+"Yeah. I would've, That's for the walk, isn't it? For them I picked. You want 'em fed, so they get there.",
+"ev-24-open-the-store",
+276,
+"| says Vundrick. He looks at the sacks again. |"
+],
+[
+"Young miner",
+"She watched me chewing my own belt, She sat there and watched me.",
+"ev-24-open-the-store",
+285,
+"| says the young miner. |"
+],
+[
+"Young miner",
+"I didn't... I never,",
+"ev-24-open-the-store",
+294,
+"| says the young miner."
+],
+[
+"Molgara",
+"I made that twenty days at half measure, Left to yourselves you'd have had it gone in eight.",
+"ev-24-open-the-store",
+296,
+"| says Molgara. Blood runs into her eye, and she lets it. |"
+],
+[
+"Molgara",
+"There's hardly any oil left in this, We'd better get on.",
+"ev-24-open-the-store",
+303,
+"| says Molgara, to the flame. |"
+],
+[
+"Young miner",
+"Sorry about before, I'd have had your head off. Well, I'd have had a go.",
+"ev-25-what-roof-fall",
+58,
+"| says the young miner. |"
+],
+[
+"Old man",
+"Gert'd have had you up on her shoulder, walking you round, She'd have...",
+"ev-25-what-roof-fall",
+62,
+"| says the old man. |"
+],
+[
+"Ivridda",
+"Right, from the start, Who said there's killers coming?",
+"ev-25-what-roof-fall",
+81,
+"| says Ivridda, much too loud. |"
+],
+[
+"Young miner",
+"Needle man,",
+"ev-25-what-roof-fall",
+83,
+"| says the young miner."
+],
+[
+"Young miner",
+"And where've you been?",
+"ev-25-what-roof-fall",
+87,
+"|"
+],
+[
+"Thulwar",
+"Wrapped up in silk, Spider lot, off down the old road. Something was feeding off us. Ten days.",
+"ev-25-what-roof-fall",
+89,
+"| says Thulwar. |"
+],
+[
+"Thulwar",
+"So who's this when they're at home?",
+"ev-25-what-roof-fall",
+93,
+"|"
+],
+[
+"Ivridda",
+"You've been with this lot, Is there anything in that?",
+"ev-25-what-roof-fall",
+108,
+"| says Ivridda. |"
+],
+[
+"Thulwar",
+"Them two stopped looking for us, I know that much, 'cause I heard 'em do it.",
+"ev-25-what-roof-fall",
+110,
+"| says Thulwar. |"
+],
+[
+"Thulwar",
+"I've had ten days to chew on this, Them two stood at the top of the tunnel and told everybody we were under it. Said stop there, it's not safe. We could still hear 'em. This lot say they're the Spider Queen's. I believe it.",
+"ev-25-what-roof-fall",
+119,
+"| says Thulwar. |"
+],
+[
+"Thulwar",
+"Thank you for bringing him home, I'll keep on saying it. You've been somewhere I can't picture, Thulwar. I think anybody would want a reason for it afterward.",
+"ev-25-what-roof-fall",
+140,
+"| she says to you. | She crouches by the stool. |"
+],
+[
+"Molgara",
+"I did stop that search, With the roof down and everybody else's life to think of, I'd stop it again. I was wrong that you were dead, and I'm sorry for that with all my heart.",
+"ev-25-what-roof-fall",
+145,
+"| says Molgara. |"
+],
+[
+"Molgara",
+"Will you eat that and have a sleep? Then we'll go through it together, all of it, for as long as you want.",
+"ev-25-what-roof-fall",
+149,
+"|"
+],
+[
+"Ivridda",
+"He can eat while I'm hearing you, What've you got? And don't hand it me sideways. Go and stand in front of whoever it's against.",
+"ev-25-what-roof-fall",
+162,
+"| says Ivridda. |"
+],
+[
+"Gray-haired woman",
+"We said words over that fall, All of us, stood at the mouth of the low tunnel. I sang! I feel a right fool now.",
+"ev-25-what-roof-fall",
+183,
+"| says the gray-haired woman. |"
+],
+[
+"Ivridda",
+"Props is hers,",
+"ev-25-what-roof-fall",
+202,
+"| says Ivridda."
+],
+[
+"Rockzanna",
+"Nobody sent for me, Far end, near end, I never even got told where, and it's been doing my head in what could've gone. You get a fall down the far end, I'm the first bugger you wake, you'd tip me out of my bunk to get me...",
+"ev-25-what-roof-fall",
+204,
+"| says Rockzanna at once. |"
+],
+[
+"Rockzanna",
+"Oh, fuck,",
+"ev-25-what-roof-fall",
+208,
+"| says Rockzanna."
+],
+[
+"Molgara",
+"I didn't see it for myself, It was Vundrick who told me the roof had come in.",
+"ev-25-what-roof-fall",
+215,
+"| says Molgara. |"
+],
+[
+"Vundrick",
+"Yeah, That was me told her. I'll wear that.",
+"ev-25-what-roof-fall",
+219,
+"| says Vundrick, after a moment. |"
+],
+[
+"Vundrick",
+"I fetched your lamps in, After. Gave 'em a wipe and hung 'em back on the hooks. There wasn't anything to dig, Thulwar. Not one stone.",
+"ev-25-what-roof-fall",
+226,
+"| says Vundrick to the man on the stool. His mouth isn't working properly. |"
+],
+[
+"Thulwar",
+"You've put a line through me, And through him. With your hook still sat there.",
+"ev-25-what-roof-fall",
+237,
+"| says Thulwar. He turns the sheet round and holds it out toward Vundrick. |"
+],
+[
+"Vundrick",
+"I borrowed her rule for them lines, So they'd not run into the names underneath. I wanted it tidy, 'cause I'd put you both on the far end myself that shift, and I didn't...",
+"ev-25-what-roof-fall",
+246,
+"| says Vundrick. |"
+],
+[
+"Molgara",
+"That'll do, Vundrick,",
+"ev-25-what-roof-fall",
+248,
+"| says Molgara pleasantly."
+],
+[
+"Old man",
+"Low gallery, at change of shift, That's the road to the far end, is that. That's where you two was sent.",
+"ev-25-what-roof-fall",
+255,
+"| reads the old man. He lowers the page. |"
+],
+[
+"Vundrick",
+"I only gave 'em the long auger to take down, I had to have some reason for sending 'em that far.",
+"ev-25-what-roof-fall",
+257,
+"| says Vundrick quickly. |"
+],
+[
+"Thulwar",
+"What did we do? Me and him. What did we ever do to you?",
+"ev-25-what-roof-fall",
+268,
+"| asks Thulwar. |"
+],
+[
+"Vundrick",
+"Nothing. You did nothing, You turned up. Every shift, bang on, and you went wherever I put you. They'd asked for strong ones, and you two I could count on.",
+"ev-25-what-roof-fall",
+272,
+"| says Vundrick. |"
+],
+[
+"Molgara",
+"Somebody will have to see to the shift,",
+"ev-25-what-roof-fall",
+287,
+"| says Molgara mildly, over by the bell, to the air."
+],
+[
+"Rockzanna",
+"Oi! She's gone in the low gallery! Them's my props in there, every fucking one, and she's watched me set 'em!",
+"ev-25-what-roof-fall",
+291,
+"| yells Rockzanna. |"
+],
+[
+"Molgara",
+"Was that written down somewhere? I only ask because I don't see it in your hand.",
+"ev-26-show-ivridda",
+68,
+"| asks Molgara. |"
+],
+[
+"Ivridda",
+"You. Go and have a look at that low gallery, Right to the end of it, and don't lean on nothing.",
+"ev-26-show-ivridda",
+72,
+"| says Ivridda. |"
+],
+[
+"Ivridda",
+"Nothing left, was there?",
+"ev-26-show-ivridda",
+93,
+"| says Ivridda, without turning round."
+],
+[
+"Vundrick",
+"She's been saving that for the nine I marked, I picked 'em, Ivridda. Me.",
+"ev-26-show-ivridda",
+97,
+"| says Vundrick. |"
+],
+[
+"Vundrick",
+"It's daft, that's what it is, Anybody can see it's daft.",
+"ev-26-show-ivridda",
+104,
+"| says Vundrick. |"
+],
+[
+"Gertrude",
+"Say it to me,",
+"ev-26-show-ivridda",
+106,
+"| says Gertrude. He drinks instead."
+],
+[
+"Molgara",
+"I hadn't got to it,",
+"ev-26-show-ivridda",
+113,
+"| says Molgara."
+],
+[
+"Ivridda",
+"You always get to it,",
+"ev-26-show-ivridda",
+115,
+"| says Ivridda."
+],
+[
+"Molgara",
+"I don't care to be made to swear,",
+"ev-26-show-ivridda",
+122,
+"| says Molgara."
+],
+[
+"Rockzanna",
+"What fall? I never got fetched to no fall, Who shored it, then, if it weren't me?",
+"ev-26-show-ivridda",
+129,
+"| says Rockzanna. |"
+],
+[
+"Ivridda",
+"I don't know, I never had the day. Molgara, who did?",
+"ev-26-show-ivridda",
+140,
+"| she says. |"
+],
+[
+"Molgara",
+"I did, I order the stores, so I set the day. The caravan master had it too, and he's dead.",
+"ev-26-show-ivridda",
+142,
+"| says Molgara, without any fuss. |"
+],
+[
+"Ivridda",
+"How's Needles know all that? Molgara, you buy off him.",
+"ev-26-show-ivridda",
+153,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"He's been coming here for three years, every couple of months, I've always paid him on the day.",
+"ev-26-show-ivridda",
+155,
+"| says Molgara. |"
+],
+[
+"Old man",
+"He's the one brought you here, though, You and Vundrick, the pair of you. I had to shift my bunk.",
+"ev-26-show-ivridda",
+159,
+"| says the old man. |"
+],
+[
+"Old man",
+"Hang on, Molgara. It were him as walked you in, Three year back. Him in front with the pack, and you and Vundrick coming on behind.",
+"ev-26-show-ivridda",
+166,
+"| says the old man. |"
+],
+[
+"Ivridda",
+"Keep the day to yourself, That's your name under it, Molgara.",
+"ev-26-show-ivridda",
+177,
+"| she reads out. |"
+],
+[
+"Molgara",
+"It is. I tell every caravan master that, A load of food's worth robbing, and people talk. I'll tell the next one the same.",
+"ev-26-show-ivridda",
+179,
+"| says Molgara. |"
+],
+[
+"Ivridda",
+"Who picked the day, then? Was it you?",
+"ev-26-show-ivridda",
+186,
+"| she asks."
+],
+[
+"Molgara",
+"I order the stores, Ivridda, Yes.",
+"ev-26-show-ivridda",
+188,
+"| says Molgara. |"
+],
+[
+"Thulwar",
+"I was lying there, Vundrick, and I heard you, You told 'em the roof was in and they could stop looking.",
+"ev-26-show-ivridda",
+197,
+"| says Thulwar. |"
+],
+[
+"Molgara",
+"It was black down there, Thulwar, and there was dust everywhere, We did what we thought was right.",
+"ev-26-show-ivridda",
+201,
+"| says Molgara gently. |"
+],
+[
+"Vundrick",
+"Well... now, look, I kept rubbing one of them out. Off the list. I'd put him back in the morning.",
+"ev-26-show-ivridda",
+210,
+"| he says, and nothing else comes for a while. |"
+],
+[
+"Vundrick",
+"I marked you. Nine of you, off my own crews. Me. It wanted strong ones, and I picked.",
+"ev-26-show-ivridda",
+214,
+"|"
+],
+[
+"Molgara",
+"Vundrick,",
+"ev-26-show-ivridda",
+216,
+"| says Molgara."
+],
+[
+"Vundrick",
+"Have I been all right to you lot or haven't I? Who got your brother off nights when his chest was bad, eh?",
+"ev-26-show-ivridda",
+225,
+"| Vundrick asks the room, quick and friendly, with his free hand held out. |"
+],
+[
+"Other",
+"That's not what you got asked,",
+"ev-26-show-ivridda",
+229,
+"| says the young man."
+],
+[
+"Gertrude",
+"Every time that girl sat at my fire, I had to make her take a second bowl, And I'm meant to think she sold folk for money? I can't see it, Ivridda. I can't.",
+"ev-26-show-ivridda",
+249,
+"| she says. |"
+],
+[
+"Molgara",
+"You think a lot of her, don't you? So did we, for years, and none of us saw this coming.",
+"ev-26-show-ivridda",
+256,
+"| asks Molgara politely. |"
+],
+[
+"Rockzanna",
+"All right, it's true, she got it off me, And who the fuck asked you? That was mine to say. I was shit-scared, so I gave it Gert to carry. Happy?",
+"ev-26-show-ivridda",
+265,
+"| says Rockzanna, and rounds on you. |"
+],
+[
+"Rockzanna",
+"Somebody lift that pot, it's catching, Not by the rim, you'll have it over. ... It was me. I found it out, and I told Gert. I made her swear, because I was frightened, and she's stood there eating shit for it.",
+"ev-26-show-ivridda",
+279,
+"| she says. |"
+],
+[
+"Old man",
+"Here, what day was them wagons meant in? Only I was told the end of the week. Dunno who by, now.",
+"ev-26-show-ivridda",
+292,
+"| he asks. |"
+],
+[
+"Ivridda",
+"What? I don't know,",
+"ev-26-show-ivridda",
+294,
+"| says Ivridda. He says it again, louder. She thinks about it. | she says, and looks at you."
+],
+[
+"Molgara",
+"I've got the store and everybody's pay in my head, I'm not having strangers pull things out of it.",
+"ev-26-show-ivridda",
+305,
+"| she says calmly. |"
+],
+[
+"Ivridda",
+"You and you, get hold of him. You two, have her, You, run down and fetch the shift up. Tools down, all of them, now.",
+"ev-26-show-ivridda",
+322,
+"| says Ivridda. |"
+],
+[
+"Molgara",
+"Then I'll see to the props myself,",
+"ev-26-show-ivridda",
+326,
+"| says Molgara, to nobody in particular."
+],
+[
+"Ivridda",
+"I'm not hanging nobody on that, I'm not chucking anybody out, neither. Nobody leaves this camp till change of shift, and that's you two and all. I'll have the whole lot again then.",
+"ev-26-show-ivridda",
+339,
+"| she says. |"
+],
+[
+"Molgara",
+"That seems right to me, Thank you, Ivridda.",
+"ev-26-show-ivridda",
+343,
+"| says Molgara. |"
+],
+[
+"Old man",
+"Not them! You don't touch them!",
+"m01-the-camp",
+56,
+"| an old man shouts, with a shovel held across his chest."
+],
+[
+"Ladle",
+"Put it down! Put it down, there's people here!",
+"m01-the-camp",
+58,
+"| yells a woman with a ladle. |"
+],
+[
+"?",
+"Stop it! All of you! Picks on the floor. Yours and all, whatever that is. I can't hear a bloody thing.",
+"m01-the-camp",
+65,
+"| she bellows. |"
+]
+]

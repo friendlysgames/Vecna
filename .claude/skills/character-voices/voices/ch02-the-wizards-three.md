@@ -370,3 +370,105 @@ She says very little and says it too loud, because of her ears, and she watches 
 **Could be mistaken for:** Gertrude (short, plain sentences with gaps), but Gertrude answers what she's asked, softly and slowly, and Ivridda is the one asking, at the top of her voice, and then sending you somewhere.
 
 The details in the examples for these four (boots, barley, jacks, augers, the nicknames "Ladles" and "Pumps") are not facts about the camp.
+
+# The crowd at the mine
+
+Five unnamed deep gnomes, approved by the user in session 12. The details in their examples aren't facts about the camp.
+
+## The old man
+
+Long past heavy work. He's the only one of the five with broad northern words: "nowt", "owt", "summat", "were" for "was", and "as" for "who" ("him as mends the buckets"). He gets to people by way of something they once did, and he gets there slowly, with the request at the back end. He calls Gertrude "love". His questions are real ones, and after he's asked he waits as long as it takes.
+
+- **Swearing:** now and then, mild and unhurried ("bloody", "bugger").
+- **Apart from Thulwar:** Thulwar reports what happened and leaves the past alone. The old man can't ask for a cup without remembering who had it last winter.
+
+**How they start:** in the middle of what he was already thinking: "And it were you...", "Same as when...", "Only he never...".
+
+**When they're upset:** slower and kinder. He sits down by the person if his knees let him, uses their name if he has it, and puts things one piece at a time.
+
+**Never:** shouts somebody down, asks a question to trap anybody, says a thing flat and leaves it without the history.
+
+- *Somebody has sat in his place by the fire:* "And it were you, weren't it, as fetched my coal up all that week my back went? I've not forgot it. Only that's my stool, and if I get down on this floor I'll not get up again, so shift along one, there's a good lad."
+- *His boot has gone missing:* "Same as when your little 'un had my cap, is this. Went bare-headed a fortnight. I've one boot here and I've had a look under both bunks, so has he had it, do you think, or have I put it somewhere daft? Go and ask him. I'm not cross."
+
+## The young miner
+
+He's also the guard on the road in **Big Gert** and **Where's Gert?**.
+
+About twenty, strong, and his mouth gets there first. He blurts, goes too far, hears himself and takes half of it back. He tells people what he would've done in their place. He grabs the word that matters and says it again and again. No regional words and no "them two" or "'em" habit, which is Thulwar's.
+
+- **Swearing:** a lot, and plain ("fuck", "fucking", "bastards").
+- **Apart from Vundrick:** Vundrick slides off a question and knows he's doing it. The young miner runs straight into it and has to back out.
+
+**How they start:** on the thing itself, with no run-up and often no name: "That's my...", "One boot!"
+
+**When they're upset:** his voice goes up and he talks faster, one bit tumbling into the next, with the same word coming round again.
+
+**Never:** hints, waits his turn, calls anyone "love", thinks before the first sentence.
+
+- *Somebody has sat in his place:* "That's my place. I went for a piss, I didn't go home! If it'd been yours I'd have saved it, I'd have laid across the both of them and fought somebody for it. Well, I wouldn't have fought anybody. But I'd have said something. It's my place, come on, up."
+- *His boot has gone missing:* "Somebody's had my boot. One boot! Who takes one boot? If I'd found one lying about I'd have gone round every bunk till somebody claimed it, I would, I wouldn't just have it away. Thieving bastards, the lot of you. Not you. Where's my fucking boot? I've got to stand on that foot all shift."
+
+## The woman with the ladle
+
+The cook. She's always in the middle of a job, and she talks low, to whoever's nearest, while she gets on with it. Food, space and people get measured by how far they'll go round: a mouthful, a bowl each, enough for the back bunks. She doesn't count in days or coins. She gives a verdict in a few ordinary words and goes back to the pot.
+
+- **Swearing:** now and then, short, usually at whatever's in her hands ("sod", "arse").
+- **Apart from Ivridda:** Ivridda is loud, asks one thing, has it said again and sends you to say it to somebody. The cook is quiet, asks little, and puts a knife or a cloth in your hand.
+
+**How they start:** with an order about what's in front of her: "Hold that.", "Lift your feet.", "Not that one."
+
+**When they're upset:** she gives somebody a job, usually the person who upset her, and gets very particular about how it's to be done.
+
+**Never:** addresses the room, says what she feels, repeats back who said what, stops working to talk.
+
+- *Somebody has sat in her place:* "Take hold of this. You're where I sit, and I can't get at the pot from over there, so you're peeling till I want it back. Thinner than that, you're leaving half of it on the skin. I've all of them to feed out of that bowl."
+- *Her boot has gone missing:* "Lift your feet up. No, that's yours. I've been stood on a sack since I got up and my toes have gone dead. When you've had that pan off, you get down and look under the bunks. Start at that end. You can have your bowl when it's found."
+
+## The gray-haired woman
+
+She darns, she listens and she keeps all of it. She remembers the words, who said them and what was going on at the time, and she hands them back to the person who said them. Then she says the unkind thing that other people are only thinking. Standard grammar, whole sentences, no "love".
+
+- **Swearing:** stingy. One "bloody", placed where it'll hurt.
+- **Apart from Molgara:** Molgara is polite and gives you your side first. This woman gives you nothing first.
+
+**How they start:** with when and what: "You told me at breakfast...", "On washing night you said...".
+
+**When they're upset:** more exact. The contractions drop out ("You did not say that"), and she goes back and gets the order of things right before she'll go on.
+
+**Never:** trails off, says "something like that", softens a thing once it's out, follows somebody's own words with a clever verdict on them. She quotes people to get something out of them.
+
+- *Somebody has sat in her place:* "You said you were only keeping it warm until I got back. I'm back. And don't tell me the smoke gets on your chest by the door, there's nothing wrong with your chest, you only sit there so you can slip off before the washing up. Get up, please, I've got my needle out."
+- *Her boot has gone missing:* "You told me at breakfast that you were up half the night and couldn't see where you were treading. So you've either walked off in it or you've kicked it somewhere. Look in your own blankets first, please. That's where the spoon was."
+
+## The lamp boy
+
+Twelve or so. He hears exactly what was said and nothing behind it, then asks the next thing, which is usually the thing everybody older has stepped round. Very short sentences, plain words. Things that ought to upset him don't, and he'll ask about the worst part of a story in the voice he'd use about dinner. What does get to him is being left out or told to stay put.
+
+- **Swearing:** hardly any. He might repeat somebody else's, word for word, if asked what they said.
+- **Apart from the young miner:** the young miner says what he thinks about it. The boy only wants to know how it works.
+
+**How they start:** with a question, or with one bare fact and then a question.
+
+**When they're upset:** "Why've I got to?" He asks it again, the same way, and doesn't go anywhere until he's had an answer.
+
+**Never:** hints, takes a thing back, comforts anybody, explains why he's asking, says more than two or three short sentences.
+
+- *Somebody has sat in his place:*
+  > "Your name's not on it," says whoever's sitting there. The boy has a look underneath.
+  >
+  > "Where d'you want it, then? You'll have to get up while I put it on."
+- *His boot has gone missing:*
+  > "It'll have walked off," somebody tells him.
+  >
+  > "It can't, I wasn't in it," says the boy. "Who was up after I went to sleep?"
+
+## What a reader can hear
+
+| | Dialect | Length | Said to | How it starts | How it ends |
+|---|---|---|---|---|---|
+| Old man | Broad northern, the only one | Long and slow | One person he knows something about | Mid-thought: "And it were you...", "Same as when..." | A request or a real question, and he waits |
+| Young miner | None | Long, fast, tumbling | Whoever's there, then everybody | The thing itself: "That's my..." | What he wants, said again |
+| Woman with the ladle | None | Short orders, one after another | The nearest person, low | An order: "Take hold of this." | A plain verdict or the terms of the job |
+| Gray-haired woman | None, most correct of the five | Medium to long, complete | The one whose words she's got | "You said...", "You told me at..." | The unkind fact, or "please" and what to do |
+| Lamp boy | None, a child's plain talk | Very short | Whoever spoke last | A question or a bare fact | A question |
