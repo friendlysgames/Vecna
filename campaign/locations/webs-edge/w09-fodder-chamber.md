@@ -27,7 +27,7 @@ If the party knows fewer than two Findings, run **The Bell** in the **Among the 
 >
 > Short scratches run down the rock beside the rope. There's one row for each day, with two strokes in it for the morning and evening feeds.
 >
-> A character who looks at the scratches, the rope and the hatch understands how the beast is fed. Somebody rings the bell, opens the hatch and sends a lizard through, and the beast comes down for it. No check is needed. Mark **Finding: It Eats When the Bell Rings**.
+> A character who looks at the scratches, the rope and the hatch understands how the beast is fed. Somebody pulls the rope, which rings the bell and slides the hatch open, and sends a lizard through, and the beast comes down for it. No check is needed. Mark **Finding: It Eats When the Bell Rings**.
 >
 > **The Sacred Web Hall** Event has what happens when a character rings the bell to start the fight.
 
