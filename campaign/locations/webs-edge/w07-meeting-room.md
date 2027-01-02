@@ -153,7 +153,7 @@ When Fernitha leaves, read the following aloud:
 > - **The turn:** The first time Jolera is Bloodied, she gets to the silk and puts her back against it. From there she has Advantage on attack rolls against anyone who can't see it, which includes Shiroktu and any character marked **The Link Is Gone**. She believes that she's safe there. Grappling her and dragging her away, or shoving her off it, ends the Advantage.
 > - **Another way out:** A character who promises Torkner that his two will walk out of the mine alive is believed, and he drops his hands. Mark **Torkner's Bargain**. Once Jolera has fallen, he also gives up if a character calls on him to.
 > - **Ylellith Is Held:** If **Fernitha** has promised to keep Ylellith busy, the believers are free to help. They fight beside the party, and it's Mild.
-> - **Without Torkner:** If he's dead or gone when the fight starts, Jolera is alone, and Ylellith breaks past the believers at the end of the second round. That's Bruising.
+> - **Without Torkner:** If he's dead or gone when the fight starts, Jolera is alone, and Ylellith breaks past the believers at the end of the second round, unless **Ylellith Is Held** is marked. That's Bruising.
 >
 > **Ending it**
 >
@@ -201,6 +201,7 @@ If Torkner gives up after Jolera has fallen, read the following aloud:
 > - **Raised:** Use **The Council at Raised** above. **The War Council** Event doesn't happen.
 > - **The Demon Came:** The council has had the good news. **Fernitha** stops flirting as soon as the demon comes up.
 > - **The Cult Is Split:** The two sides fight here and in **W8**, as **Whose Web It Is** has it. Use **The Two Sides** above if the party stays.
+> - **Fernitha has left:** Once she's gone in **One Name Short** or after **Fernitha Exposed**, leave her out of every scene and fight here.
 > - **No Raid:** The maps stay pinned where they are, and nobody works on them.
 > - **The council has broken up:** An hour after the party first came into the house, the council goes to **W10: Barrack of the Faithful** to eat and sleep. The room is empty apart from **Shiroktu**, who sits up with the papers.
 

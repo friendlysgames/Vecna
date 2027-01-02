@@ -45,7 +45,7 @@ The officer is disciplined and exact, and contemptuous of anybody who is no use.
 > - **The name:** If anyone tells her that the web is Vecna's, she stops pretending with them and tells the truth about herself. She would leave every one of them dead in that building to get it home, and says so plainly if asked. This is the powerful secret **Fernitha's true purpose**. She also says that her other employer is Zariel's enemy in Avernus and that she won't give the name, because it would get her killed. If nobody tells her, she stays a hired sword.
 > - **In a fight:** In the council room she fights on the cult's side, badly on purpose, and leaves as soon as one of the others has fallen. She never dies for the cult.
 > - **If the party tells on her:** If they can show that the plan is in her hand, the cult turns on her. She's over the table and gone in a few seconds, and she never forgives the party.
-> - **Afterward:** Parting on good terms marks the outcome **Fernitha's Word**, and she is an ally for as long as the war needs it. She can turn up again at the Red Belvedere in Chapter 8, and Zariel owes a debt that could be paid in Chapter 10. If she is killed or exposed, neither happens.
+> - **Afterward:** Parting on good terms marks the outcome **Fernitha's Word**, and she is an ally for as long as the war needs it. She can turn up again at the Red Belvedere in Chapter 8, and Zariel owes a debt that could be paid in Chapter 10. If she is killed or exposed, neither happens. If the party turns on her after giving her the name, she still takes it to Zariel, and a signed page with it.
 
 ## Roleplaying
 
