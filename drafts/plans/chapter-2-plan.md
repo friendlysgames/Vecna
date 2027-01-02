@@ -253,7 +253,7 @@ So Zariel staged a disgrace. Fernitha, one of her officers, was stripped of her 
 - **Raina's is the last voice.** Frightened, fast, keeps adding things to sell, to a man in gloves who only wanted to know the night of the rite. A clue, and no powerful secret.
 - **When the beast dies,** nobody with the Link feels its pull for a moment.
 - **The captives:** three drow, a duergar and two deep gnomes from Rockzanna's mine. **Pell Undergate** (new) knows Gertrude. The camp was still standing when they were taken.
-- **Afterward:** the heap of bones, Tasha's piece of the beast, and the council a minute away if the house hasn't split. Alustriel's ring takes them home from anywhere.
+- **Afterward:** the heap of bones, Tasha's piece of the beast, and the council a minute away if the house hasn't split. Alustriel's ring doesn't work inside the iron door, so a party that hasn't split the house has to run for it with the captives.
 
 ### Gertrude
 
